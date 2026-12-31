@@ -1,0 +1,126 @@
+kind: model
+tier: A
+id: stanley-sl18199p
+brand: stanley
+name: "Stanley SL18199P"
+model_number:
+  v: "SL18199P"
+  src: stanley-sl18199p-manual-20261213
+  loc: line 212
+  quote: "                                                   Model       SL18199P"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "Model number as printed in the manufacturer's manual."
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: stanley-sl18199p-manual-20261213
+  loc: lines 212 and 9
+  quote: "                                                   Model       SL18199P"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "The manual cover names this machine a wet/dry vacuum."
+sources:
+- stanley-sl18199p-manual-20261213
+status: stub
+family: stanley-sl18199p-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 12
+    unit: gal
+    src: stanley-sl18199p-manual-20261213
+    loc: line 214
+    quote: "Remove the plug from the socket before                Tank capacity    12 Gallon"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Tank capacity from the English specification row."
+  motor_current_a:
+    v: 10
+    unit: A
+    src: stanley-sl18199p-manual-20261213
+    loc: line 215
+    quote: "performing maintenance. Before using the              Power            120 V / 60 Hz / 10 A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Motor current from the English power row."
+  voltage_v:
+    v: 120
+    unit: V
+    src: stanley-sl18199p-manual-20261213
+    loc: line 215
+    quote: "performing maintenance. Before using the              Power            120 V / 60 Hz / 10 A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Supply voltage from the English power row."
+  hose_diameter:
+    v: "1-7/8"
+    unit: in
+    src: stanley-sl18199p-manual-20261213
+    loc: line 219
+    quote: "with the mains voltage. Specifications and            Hose             1-7/8 in. x 6 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose diameter from the English hose row."
+  hose_length_ft:
+    v: 6
+    unit: ft
+    src: stanley-sl18199p-manual-20261213
+    loc: line 219
+    quote: "with the mains voltage. Specifications and            Hose             1-7/8 in. x 6 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose length from the English hose row."
+  cord_length_ft:
+    v: 10
+    unit: ft
+    src: stanley-sl18199p-manual-20261213
+    loc: line 220
+    quote: "details are subject to change without prior           Power cord       SJTW18AWG / 10 ft. Length"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Power-cord length from the English power-cord row. The extension-cord gauge table is not this cord."
+  blower:
+    v: true
+    src: stanley-sl18199p-manual-20261213
+    loc: line 374
+    quote: "COULD CLOSED SUCTION. IF THIS OCCURS,                   The vacuum contains a blowing feature. It has"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "The manual states this vacuum has a blowing feature."
+consumables:
+- kind: bag
+  name: Disposable filter bag
+  part_number:
+    src: stanley-sl18199p-manual-20261213
+    loc: line 69
+    quote: '  1 Handle               13 Disposable filter bag (19-3101)'
+    v: 19-3101
+    conf: high
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    src: stanley-sl18199p-manual-20261213
+    loc: line 70
+    quote: '  2 Power switch         14 Cartridge filter (08-2566B)'
+    v: 08-2566B
+    conf: high
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Slide the cartridge up and off its cage. Shake it up and down to remove excess dust.
+  refs:
+  - src: stanley-sl18199p-manual-20261213
+    loc: line 337
+    quote: '                                                           cartridge filter by sliding it up and off the'
+  - src: stanley-sl18199p-manual-20261213
+    loc: line 338
+    quote: '                                                           filter cage.'
+  - src: stanley-sl18199p-manual-20261213
+    loc: line 339
+    quote: '                                                        2. Shake excess dust off the cartridge filter with'
+  - src: stanley-sl18199p-manual-20261213
+    loc: line 340
+    quote: '                                                           a rapid up and down movement.'

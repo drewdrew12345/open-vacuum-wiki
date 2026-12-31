@@ -1,0 +1,845 @@
+# Vacuum wiki data schema (JSON Schema 2020-12, written in YAML).
+# Core rule: every spec / part-number / dimension is a `claim` with per-field
+# provenance (src -> data/sources.yaml, loc = page, quote = verbatim snippet
+# from the source, conf). If there is no source, the field is null.
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://vacuum-wiki.local/schema/wiki.schema.yaml
+$defs:
+  id: {type: string, pattern: "^[a-z0-9][a-z0-9-]*$"}
+  conf: {enum: [high, medium, low]}
+  claim:
+    description: A sourced fact. `v` must appear in `quote` (validator checks) unless `derived` is set.
+    type: object
+    required: [v, src, quote, conf]
+    additionalProperties: false
+    properties:
+      v: {type: [string, number, boolean]}
+      unit: {type: string}
+      src: {$ref: "#/$defs/id"}
+      loc: {type: string, description: "page or section in the source, e.g. p.2"}
+      quote: {type: string, minLength: 3, maxLength: 300}
+      conf: {$ref: "#/$defs/conf"}
+      derived: {type: string, description: "how v was derived from the quote, e.g. 'converted from kg'"}
+      note: {type: string}
+      method: {enum: [jsonld, spec_table, data_layer, shopify_json, page_title, url, sitemap], description: "Tier B/C only: how the value was machine-extracted from the manufacturer page"}
+      retrieved: {type: string, description: "Tier B/C only: fetch date (YYYY-MM-DD) of the page the value was extracted from"}
+  oclaim: {oneOf: [{type: "null"}, {$ref: "#/$defs/claim"}]}
+  ref:
+    description: A pointer to a source supporting a block of own-words text.
+    type: object
+    required: [src, quote]
+    additionalProperties: false
+    properties:
+      src: {$ref: "#/$defs/id"}
+      loc: {type: string}
+      quote: {type: string, minLength: 3, maxLength: 300}
+  part:
+    type: object
+    required: [name, category]
+    anyOf:
+      - required: [part_number]
+      - required: [replacement_name]
+    additionalProperties: false
+    properties:
+      name: {type: string}
+      category: {enum: [bag, filter, belt, brush_roll, hose, wand, power_head, floor_tool, attachment, motor, cord, wheel, switch, housing, seal, electrical, battery, lamp, solution_tank, recovery_tank, pump, heater, squeegee, pad_driver, conversion_kit, upholstery_tool, inlet_valve, other]}
+      part_number: {$ref: "#/$defs/oclaim"}
+      replacement_name: {$ref: "#/$defs/oclaim", description: "a replacement the manufacturer lists for this model by name, when it prints no usable part number"}
+      variants: {type: array, items: {$ref: "#/$defs/claim"}, description: "colour/region variants of the same part"}
+      qty: {type: integer}
+      notes: {type: string}
+  consumable:
+    type: object
+    required: [kind, name]
+    additionalProperties: false
+    properties:
+      kind: {enum: [bag, filter, belt, extraction_detergent, encapsulation_chemical, dry_compound, foam_shampoo, spotter, protector, floor_detergent, bonnet_pad, scrub_pad, mop_pad, squeegee_blade]}
+      method: {type: [string, "null"], description: "cleaning method the consumable serves (cleaning_method vocabulary)"}
+      heat: {enum: [hot, cold, either, null]}
+      chemical_for: {type: array, items: {$ref: "#/$defs/chemical_link"}, description: "method or model ids this chemical is stated (by its maker) to be for"}
+      name: {type: string, description: "own-words label, e.g. 'Exhaust filter'"}
+      type_code: {$ref: "#/$defs/oclaim", description: "system code e.g. Miele GN, Kenmore Type C/Q"}
+      part_number: {$ref: "#/$defs/oclaim"}
+      replacement_name: {$ref: "#/$defs/oclaim", description: "A replacement product explicitly listed for this model by the manufacturer. Carries no part number or factory fit implication."}
+      standard_fit: {$ref: "#/$defs/oclaim", description: "what the OEM says is fitted as standard (e.g. Miele 'HEPA AirClean filter') when no orderable number is given"}
+      interval: {$ref: "#/$defs/oclaim", description: "replacement interval as stated by OEM"}
+      bag_type: {oneOf: [{type: "null"}, {$ref: "#/$defs/id"}], description: "link to data/consumables bag type id"}
+  issue:
+    type: object
+    required: [symptom, causes, refs]
+    additionalProperties: false
+    properties:
+      symptom: {type: string}
+      causes: {type: array, items: {type: object, required: [cause, fix], additionalProperties: false,
+               properties: {cause: {type: string}, fix: {type: string}}}}
+      notes: {type: string}
+      refs: {type: array, minItems: 1, items: {$ref: "#/$defs/ref"}}
+  procedure:
+    type: object
+    required: [task, steps, refs]
+    additionalProperties: false
+    properties:
+      task: {type: string}
+      interval: {$ref: "#/$defs/oclaim"}
+      steps: {type: array, minItems: 1, items: {type: string}}
+      parts_needed: {type: array, items: {type: string}}
+      refs: {type: array, minItems: 1, items: {$ref: "#/$defs/ref"}}
+  fit:
+    type: object
+    additionalProperties: false
+    properties:
+      hose_to_machine: {oneOf: [{type: "null"}, {$ref: "#/$defs/id"}], description: "fitting id from data/fittings/fittings.yaml"}
+      hose_to_wand: {oneOf: [{type: "null"}, {$ref: "#/$defs/id"}]}
+      wand_to_tool: {oneOf: [{type: "null"}, {$ref: "#/$defs/id"}]}
+      power_nozzle_connection: {$ref: "#/$defs/oclaim"}
+      notes: {type: string}
+      refs: {type: array, items: {$ref: "#/$defs/ref"}}
+  specs:
+    type: object
+    additionalProperties: false
+    properties:
+      motor_power_w: {$ref: "#/$defs/oclaim"}
+      motor_current_a: {$ref: "#/$defs/oclaim"}
+      rated_current_a: {$ref: "#/$defs/oclaim", description: "Manufacturer rating for the complete machine in amperes. Exclude component and circuit ratings."}
+      brush_motor_w: {$ref: "#/$defs/oclaim"}
+      water_lift_in: {$ref: "#/$defs/oclaim"}
+      airflow_cfm: {$ref: "#/$defs/oclaim"}
+      sound_dba: {$ref: "#/$defs/oclaim"}
+      weight_lb: {$ref: "#/$defs/oclaim"}
+      weight_kg: {$ref: "#/$defs/oclaim"}
+      cord_length_ft: {$ref: "#/$defs/oclaim"}
+      suction_control: {$ref: "#/$defs/oclaim", description: "Control used to adjust suction on a canister vacuum. Record the number of settings only when stated."}
+      storage_park_system: {$ref: "#/$defs/oclaim", description: "Where the canister's park system can be used for storage. A parking position for breaks alone does not establish this."}
+      suction_wand: {$ref: "#/$defs/oclaim", description: "Wand supplied with the canister as described by the manufacturer. Do not infer a connector size or compatibility."}
+      operating_radius_ft: {$ref: "#/$defs/oclaim"}
+      bag_capacity: {$ref: "#/$defs/oclaim"}
+      dust_cup_capacity: {$ref: "#/$defs/oclaim", description: "bagless bin/dust cup volume"}
+      cleaning_width_in: {$ref: "#/$defs/oclaim"}
+      dimensions: {$ref: "#/$defs/oclaim", description: "full L x W x H only; a single width goes in width_in"}
+      width_in: {$ref: "#/$defs/oclaim", description: "machine/head width (not cleaning path)"}
+      height_in: {$ref: "#/$defs/oclaim", description: "Machine height in inches as labeled by the manufacturer. Exclude packaging, clearance and dock height."}
+      depth_in: {$ref: "#/$defs/oclaim", description: "Machine depth in inches as labeled by the manufacturer. Exclude packaging and dock depth."}
+      voltage_v: {$ref: "#/$defs/oclaim"}
+      power_configuration: {$ref: "#/$defs/oclaim", description: "Corded or cordless operation as described by the manufacturer. Do not infer battery specifications."}
+      power_plug: {$ref: "#/$defs/oclaim", description: "Plug description from the cited edition of the manual. Do not infer pin count, voltage or region."}
+      assembly: {$ref: "#/$defs/oclaim", description: "Manufacturer statement about initial assembly of the machine."}
+      accessory_storage: {$ref: "#/$defs/oclaim", description: "Onboard storage for accessories, with any stated restrictions."}
+      filtration: {$ref: "#/$defs/oclaim"}
+      battery: {$ref: "#/$defs/oclaim"}
+      runtime_min: {$ref: "#/$defs/oclaim"}
+      hose_diameter: {$ref: "#/$defs/oclaim"}
+      hose_type: {$ref: "#/$defs/oclaim", description: "Hose design as described for the machine. Exclude replacement part listings."}
+      charge_time_h: {$ref: "#/$defs/oclaim"}
+      # --- category-specific (all optional; see CATEGORY_FIELDS in tools/validate.py) ---
+      # Upright construction and controls
+      hood: {$ref: "#/$defs/oclaim", description: "Manufacturer's hood description. A finish alone does not identify the underlying material."}
+      brush_roll_design: {$ref: "#/$defs/oclaim", description: "Construction or service features of the installed brush roll."}
+      handle_design: {$ref: "#/$defs/oclaim", description: "Handle shape or positions as described for the machine."}
+      cord_design: {$ref: "#/$defs/oclaim", description: "Cord configuration, separate from length or reach."}
+      floor_guards: {$ref: "#/$defs/oclaim", description: "Components intended to help protect floors or baseboards."}
+      edge_cleaning_side: {$ref: "#/$defs/oclaim", description: "Side the manufacturer directs the operator to position along an edge."}
+      # Mattress vacuums. Equipment descriptions alone do not establish treatment efficacy.
+      heated_airflow_c: {$ref: "#/$defs/oclaim", description: "Temperature of the heated airflow in degrees Celsius. Exclude surface and steam temperatures."}
+      suction_inlet_width_mm: {$ref: "#/$defs/oclaim", description: "Width of a mattress vacuum's suction inlet in millimetres. Exclude overall head width and cleaning path."}
+      light_source: {$ref: "#/$defs/oclaim", description: "Light source named by the manufacturer."}
+      dust_cup_design: {$ref: "#/$defs/oclaim", description: "Manufacturer description of the dust cup arrangement. Capacity requires a separate claim."}
+      mattress_sensor: {$ref: "#/$defs/oclaim", description: "Sensor identified by the mattress vacuum manufacturer. Its name alone does not establish detection or cleaning performance."}
+      ultrasonic_feature: {$ref: "#/$defs/oclaim", description: "Manufacturer's description of the ultrasonic feature."}
+      # Handheld vacuums and stationary dustpans
+      low_gear_suction_kpa: {$ref: "#/$defs/oclaim", description: "Manufacturer-stated suction in low gear, in kPa. Exclude maximum suction."}
+      peak_suction_kpa: {$ref: "#/$defs/oclaim", description: "Maximum suction in kPa stated for a handheld vacuum. Exclude low-gear ratings."}
+      handheld_functions: {$ref: "#/$defs/oclaim", description: "Functions the manufacturer explicitly lists for the handheld device."}
+      dustpan_capacity_l: {$ref: "#/$defs/oclaim", description: "Nominal vacuum dustpan capacity in liters. Exclude usable fill and replacement bag sizes."}
+      dustpan_capacity_min_l: {$ref: "#/$defs/oclaim", description: "Manufacturer-stated lower bound on vacuum dustpan bin capacity in liters. Exclude nominal, usable fill and replacement bag sizes."}
+      dry_pickup_materials: {$ref: "#/$defs/oclaim", description: "Examples of dry debris the manufacturer directs users to sweep toward a vacuum dustpan."}
+      # Wet floor cleaners
+      downward_force_n: {$ref: "#/$defs/oclaim", description: "Downward force in newtons. Exclude suction and pressure per unit area."}
+      roller_spray_holes: {$ref: "#/$defs/oclaim", description: "Number of openings that spray water onto the cleaning roller."}
+      water_adjustment_levels: {$ref: "#/$defs/oclaim", description: "Number of selectable water levels for floor cleaning. Exclude suction settings and cleaning modes."}
+      self_cleaning: {$ref: "#/$defs/oclaim", description: "Whether the wet floor cleaner has a self-cleaning function. This alone does not establish how the cycle works."}
+      dirt_response: {$ref: "#/$defs/oclaim", description: "Settings that change automatically in response to detected dirt."}
+      dirt_indicator: {$ref: "#/$defs/oclaim", description: "How the machine shows the user where it detects dirt."}
+      area_per_charge_sqft: {$ref: "#/$defs/oclaim", description: "Cleaning area on one charge in square feet. Preserve limits and test conditions."}
+      voice_notifications: {$ref: "#/$defs/oclaim", description: "Topics of spoken notifications. Exclude voice control and language support."}
+      pickup_materials: {$ref: "#/$defs/oclaim", description: "Materials the manufacturer explicitly names for pickup."}
+      combined_cleaning: {$ref: "#/$defs/oclaim", description: "Cleaning actions the manufacturer says can run together. Separate wet and dry modes do not establish simultaneous operation."}
+      # central vacuum power units / systems
+      air_watts: {$ref: "#/$defs/oclaim"}
+      coverage_sqft: {$ref: "#/$defs/oclaim", description: "house size the OEM rates the unit for"}
+      tubing_diameter_in: {$ref: "#/$defs/oclaim"}
+      inlet_hose_length_ft: {$ref: "#/$defs/oclaim"}
+      dirt_capacity_gal: {$ref: "#/$defs/oclaim"}
+      motor_stages: {$ref: "#/$defs/oclaim"}
+      # shop / wet-dry vacs
+      tank_capacity_gal: {$ref: "#/$defs/oclaim", description: "drum volume as stated by the OEM (not usable capacity)"}
+      peak_hp: {$ref: "#/$defs/oclaim"}
+      hose_length_ft: {$ref: "#/$defs/oclaim"}
+      blower: {$ref: "#/$defs/oclaim"}
+      filter_types: {$ref: "#/$defs/oclaim"}
+      dust_class: {$ref: "#/$defs/oclaim"}
+      sealed_pressure: {$ref: "#/$defs/oclaim", description: "sealed suction in the OEM's unit (in H2O, mbar, kPa)"}
+      suction_kpa: {$ref: "#/$defs/oclaim", description: "Manufacturer-stated suction in kPa for a wet/dry vacuum. Keep measured sealed pressure in its own field."}
+      mounting: {$ref: "#/$defs/oclaim", description: "How the wet/dry vacuum itself mounts. Exclude hose reels, tool holders and storage hooks."}
+      airflow_ls: {$ref: "#/$defs/oclaim"}
+      # Robots and wet floor cleaners
+      suction_pa: {$ref: "#/$defs/oclaim", description: "Manufacturer-stated suction in pascals. Exclude adhesion pressure."}
+      # robots
+      battery_wh: {$ref: "#/$defs/oclaim"}
+      bin_capacity: {$ref: "#/$defs/oclaim"}
+      control_method: {$ref: "#/$defs/oclaim", description: "A documented way to control the robot. Other methods may also be available."}
+      scheduled_cleaning: {$ref: "#/$defs/oclaim", description: "Whether the robot can clean on a schedule. Remote or app control alone does not establish this."}
+      selective_room_cleaning: {$ref: "#/$defs/oclaim", description: "Whether individual rooms can be selected on a map. A live path trace alone cannot establish room selection."}
+      virtual_wall_limit: {$ref: "#/$defs/oclaim", description: "Maximum number of virtual walls. Exclude limits for restricted areas and no-mop zones."}
+      cleaning_modes: {$ref: "#/$defs/oclaim", description: "Cleaning programs or their count as described by the manufacturer."}
+      suction_levels: {$ref: "#/$defs/oclaim", description: "Selectable suction settings. Keep these distinct from peak suction pressure."}
+      wifi_band: {$ref: "#/$defs/oclaim", description: "Wi-Fi band supported by the robot as stated by its manufacturer. An app or phone requirement alone does not establish support."}
+      mapping: {$ref: "#/$defs/oclaim"}
+      obstacle_avoidance: {$ref: "#/$defs/oclaim", description: "Manufacturer's name for the robot's obstacle detection or avoidance system. Mapping alone does not establish this capability."}
+      path_adjustment: {$ref: "#/$defs/oclaim", description: "System that automatically adjusts a robot's cleaning path. This does not establish mapping capability."}
+      cliff_sensors: {$ref: "#/$defs/oclaim", description: "Sensors for detecting drops. Sensor presence alone cannot establish fall prevention."}
+      carpet_detection: {$ref: "#/$defs/oclaim", description: "Documented carpet detection or sensor. Actions such as raising a mop require separate evidence."}
+      robot_brush_features: {$ref: "#/$defs/oclaim", description: "Brush design or anti-tangle system named for the robot. Exclude performance promises and replacement part numbers."}
+      suction_inlet: {$ref: "#/$defs/oclaim", description: "Design of the robot's suction opening, independent of its motor and brushes."}
+      dock: {$ref: "#/$defs/oclaim"}
+      high_pile_rug_avoid_above_mm: {$ref: "#/$defs/oclaim", description: "Rug thickness above which the manufacturer advises against cleaning high-pile rugs, in millimetres. This warning does not guarantee performance on thinner rugs."}
+      threshold_crossing_mm: {$ref: "#/$defs/oclaim", description: "Maximum doorway threshold height the robot can cross, in millimetres, as stated by the manufacturer. Exclude rug thickness and furniture clearance."}
+      robot_body_height_mm: {$ref: "#/$defs/oclaim", description: "Manufacturer-stated robot body height in millimetres. Exclude furniture clearance, thresholds and dock measurements."}
+      robot_body_diameter_in: {$ref: "#/$defs/oclaim", description: "Manufacturer-stated robot diameter in inches. Exclude cleaning paths, turning circles and dock measurements."}
+      window_grip_lab_max_pa: {$ref: "#/$defs/oclaim", description: "Maximum fan suction for adhesion to glass in manufacturer laboratory tests"}
+      window_area_per_fill_lab: {$ref: "#/$defs/oclaim", description: "Window area per tank in manufacturer lab tests. Preserve the reported limit and units."}
+      edge_sensor_response_lab: {$ref: "#/$defs/oclaim", description: "Edge sensor response in manufacturer lab tests. Retain minimum or maximum qualifiers."}
+      voice_notification_languages: {$ref: "#/$defs/oclaim", description: "Language support for spoken status notifications. This does not establish voice control."}
+      window_protection_system: {$ref: "#/$defs/oclaim", description: "Manufacturer's description of a window robot's protection system. Exclude safety guarantees and insurance terms."}
+      window_edge_mode: {$ref: "#/$defs/oclaim", description: "Named mode for cleaning along window edges. Exclude claimed performance gains."}
+      direct_connection: {$ref: "#/$defs/oclaim", description: "Direct wireless connection options specified by the manufacturer. Do not infer a frequency band or app requirement."}
+      mopping: {$ref: "#/$defs/oclaim"}
+      mop_cleaning: {$ref: "#/$defs/oclaim", description: "How the robot cleans its mop. Keep this separate from the kind of mop it uses on floors."}
+      vacuum_only_wood_tile_min: {$ref: "#/$defs/oclaim", description: "Vacuum-only runtime on wood or tile in minutes. Preserve the manufacturer’s range and qualifiers."}
+      vacuum_mop_standard_water_min: {$ref: "#/$defs/oclaim", description: "Runtime when vacuuming and mopping at standard water output in minutes. Preserve the manufacturer’s range and qualifiers."}
+      # steam mops / wet-clean
+      water_tank_capacity: {$ref: "#/$defs/oclaim"}
+      steam_temp: {$ref: "#/$defs/oclaim"}
+      heat_up_time: {$ref: "#/$defs/oclaim"}
+      steam_indicator: {$ref: "#/$defs/oclaim", description: "Indicator used to show steam readiness."}
+      steam_lock: {$ref: "#/$defs/oclaim", description: "Control that holds the steam button down. Exclude child safety locks."}
+      boiler_capacity: {$ref: "#/$defs/oclaim"}
+      clean_tank_capacity: {$ref: "#/$defs/oclaim"}
+      dirty_tank_capacity: {$ref: "#/$defs/oclaim"}
+      # commercial floor scrubbers
+      solution_tank: {$ref: "#/$defs/oclaim"}
+      recovery_tank: {$ref: "#/$defs/oclaim"}
+      cleaning_path: {$ref: "#/$defs/oclaim"}
+      squeegee_width: {$ref: "#/$defs/oclaim"}
+      battery_system: {$ref: "#/$defs/oclaim"}
+      brush_deck: {$ref: "#/$defs/oclaim"}
+      brush_rpm: {$ref: "#/$defs/oclaim"}
+      productivity: {$ref: "#/$defs/oclaim"}
+      run_time_h: {$ref: "#/$defs/oclaim"}
+  attachment:
+    type: object
+    required: [name]
+    additionalProperties: false
+    properties:
+      name: {type: string}
+      standard: {type: boolean}
+      part_number: {$ref: "#/$defs/oclaim"}
+      ref: {$ref: "#/$defs/ref"}
+
+  cleaning_method_entry:
+    type: object
+    required: [method, via, claim]
+    additionalProperties: false
+    description: "one cleaning method a machine performs, each sourced by its own claim (quote names the method)"
+    properties:
+      method: {enum: [dry_vacuum, water_rinse_extraction, roller_extraction, encapsulation, absorbent_compound, dry_foam, rotary_shampoo, bonnet, steam, scrub_dry, wet_dry_pickup]}
+      via: {enum: [native, accessory, conversion_kit]}
+      claim: {$ref: "#/$defs/claim"}
+      moisture_level: {enum: [high, low, very_low, null], description: "editorial (CRI/IICRC framing), not an OEM claim"}
+      heated: {enum: [true, false, null], description: "water_rinse_extraction only: does the machine heat the water (true), use tap water only (false) or the source does not say (null)"}
+      basis: {enum: [oem_term, editorial], description: "oem_term = the quote names the method in the OEM's own words; editorial = our classification of what the OEM describes (render as such, conf <= medium)"}
+      oem_term: {type: string, description: "the OEM's own name for the process, e.g. 'Dry Cleaning System'"}
+  converts_with:
+    type: object
+    required: [kit, method, ref]
+    additionalProperties: false
+    properties:
+      kit: {type: string, description: "kit / accessory name as the OEM gives it"}
+      kit_part: {oneOf: [{type: "null"}, {$ref: "#/$defs/id"}], description: "model/part page id of the kit when it has one"}
+      method: {enum: [dry_vacuum, water_rinse_extraction, roller_extraction, encapsulation, absorbent_compound, dry_foam, rotary_shampoo, bonnet, steam, scrub_dry, wet_dry_pickup]}
+      ref: {$ref: "#/$defs/ref"}
+  chemical_link:
+    type: object
+    required: [target, ref]
+    additionalProperties: false
+    properties:
+      target: {type: string, description: "a cleaning_method value, a model/family id, or 'brand:<name>' for a maker-stated cross-brand fit"}
+      ref: {$ref: "#/$defs/ref"}
+  part_listings:
+    type: object
+    description: "Tier B: replacement parts and accessories listed in a manufacturer's own store catalogue, with the machines each listing names. A fit link exists only where the listing's title or description names a model number or model name that matches a model page of the same brand exactly; the quote is the manufacturer's wording. Fit is the manufacturer's listing, not checked against a manual."
+    required: [kind, id, brand, tier, auto, items]
+    additionalProperties: false
+    properties:
+      kind: {const: part_listings}
+      id: {$ref: "#/$defs/id"}
+      brand: {type: string}
+      tier: {const: B}
+      auto:
+        type: object
+        required: [extractor, catalogue_url, retrieved]
+        additionalProperties: false
+        properties:
+          extractor: {type: string}
+          catalogue_url: {type: string, format: uri}
+          retrieved: {type: string}
+      items:
+        type: array
+        items:
+          type: object
+          required: [name, url, fits]
+          additionalProperties: false
+          properties:
+            name: {type: string}
+            category: {type: string}
+            url: {type: string, format: uri}
+            part_number: {$ref: "#/$defs/claim"}
+            fits:
+              type: array
+              minItems: 1
+              items:
+                type: object
+                required: [match]
+                oneOf:
+                  - required: [model]
+                  - required: [unlinked]
+                additionalProperties: false
+                properties:
+                  model: {$ref: "#/$defs/id"}
+                  unlinked:
+                    const: true
+                    description: "Show the maker's quoted name only. No compatibility link to a wiki model."
+                  match: {$ref: "#/$defs/claim"}
+  recall:
+    type: object
+    description: "one government recall notice (CPSC), ingested from the agency's own recall API record; every model number carries a quote from that record. Linked to model pages by exact model number, by an explicit model series named in the notice, or by a named product confirmed on the manufacturer's page."
+    required: [kind, id, agency, recall_number, date, title, url, hazard, models, sources]
+    additionalProperties: false
+    properties:
+      kind: {const: recall}
+      id: {$ref: "#/$defs/id"}
+      agency: {enum: [CPSC]}
+      recall_number: {type: string}
+      date: {type: string}
+      title: {type: string}
+      url: {type: string, format: uri}
+      api_url: {type: string, format: uri}
+      brands: {type: array, items: {type: string}}
+      product: {type: string}
+      units: {type: [string, "null"]}
+      hazard: {$ref: "#/$defs/ref"}
+      remedy: {$ref: "#/$defs/ref"}
+      scope: {$ref: "#/$defs/ref", description: "date code / serial range limiting the recall, quoted"}
+      component_only: {type: boolean, description: "the recall covers an accessory or battery sold with these models, not the machine itself"}
+      models:
+        type: array
+        items:
+          type: object
+          required: [model_number, brand, ref]
+          additionalProperties: false
+          properties:
+            model_number: {type: string}
+            brand: {type: string}
+            series: {type: boolean, description: "the notice names a model series; pages whose number starts with it are linked"}
+            type: {type: [string, "null"]}
+            subtype: {type: [string, "null"]}
+            line: {type: [string, "null"], description: "product line as named in the notice"}
+            ref: {$ref: "#/$defs/ref"}
+      pages:
+        type: array
+        description: "explicit links to model pages for a named product without a model number on the page"
+        items:
+          type: object
+          required: [id, basis, ref]
+          additionalProperties: false
+          properties:
+            id: {$ref: "#/$defs/id"}
+            basis: {enum: [named_product_on_mfr_page]}
+            ref: {$ref: "#/$defs/ref"}
+      sources: {type: array, minItems: 1, items: {$ref: "#/$defs/id"}}
+  chemical:
+    type: object
+    required: [kind, id, brand, name, consumable_kind, sources]
+    additionalProperties: false
+    description: "stand-alone chemical/consumable page (detergent, encapsulation chemical, compound, spotter)"
+    properties:
+      kind: {const: chemical}
+      id: {$ref: "#/$defs/id"}
+      brand: {$ref: "#/$defs/id"}
+      name: {type: string}
+      consumable_kind: {enum: [extraction_detergent, encapsulation_chemical, dry_compound, foam_shampoo, spotter, protector, floor_detergent]}
+      method: {type: array, items: {$ref: "#/$defs/cleaning_method_entry"}}
+      heat: {enum: [hot, cold, either, null]}
+      chemical_for: {type: array, items: {$ref: "#/$defs/chemical_link"}}
+      region: {type: string}
+      notes: {type: array, items: {type: string}}
+      sources: {type: array, minItems: 1, items: {$ref: "#/$defs/id"}}
+  family:
+    type: object
+    required: [kind, id, brand, name, type, models, sources, status]
+    additionalProperties: false
+    properties:
+      kind: {const: family}
+      id: {$ref: "#/$defs/id"}
+      brand: {$ref: "#/$defs/id"}
+      name: {type: string}
+      type: {enum: [canister, upright, stick, handheld, robot, central, wet_dry, power_head, steam_mop, floor_scrubber, wet_clean, carpet_cleaner, backpack, sweeper, ash_vacuum, mattress_vacuum, vacuum_dustpan, mixed, null], description: "null/mixed for hub families"}
+      subtype: {type: [string, "null"], description: "same vocabulary as model.subtype"}
+      cleaning_methods: {type: array, items: {$ref: "#/$defs/cleaning_method_entry"}, description: "multi-valued; a machine can be e.g. dry_vacuum + encapsulation"}
+      converts_with: {type: array, items: {$ref: "#/$defs/converts_with"}}
+      years: {$ref: "#/$defs/oclaim"}
+      summary: {type: string, description: "own words, no marketing copy"}
+      models: {type: array, items: {$ref: "#/$defs/id"}}
+      covered_model_numbers: {type: array, items: {$ref: "#/$defs/claim"}, description: "model numbers the manual says it covers"}
+      specs: {$ref: "#/$defs/specs"}
+      consumables: {type: array, items: {$ref: "#/$defs/consumable"}}
+      parts: {type: array, items: {$ref: "#/$defs/part"}}
+      attachments: {type: array, items: {$ref: "#/$defs/attachment"}}
+      fit: {oneOf: [{$ref: "#/$defs/fit"}, {type: "null"}]}
+      issues: {type: array, items: {$ref: "#/$defs/issue"}}
+      maintenance: {type: array, items: {$ref: "#/$defs/procedure"}}
+      sources: {type: array, description: "may be empty only for hub families whose models carry their own sources", items: {$ref: "#/$defs/id"}}
+      status: {enum: [full, partial, stub]}
+      todo: {type: array, items: {type: string}}
+
+  model:
+    type: object
+    required: [kind, id, brand, name, model_number, type, status, sources]
+    additionalProperties: false
+    description: "family is required for tier A (validator); tier B/C pages may omit it"
+    properties:
+      kind: {const: model}
+      tier: {enum: [A, B, C], description: "A (default when absent) = quote-checked quotes against cached sources; B = auto-extracted from the manufacturer's own product page, not checked against a manual; C = known model number + source only (noindex)"}
+      auto:
+        type: object
+        additionalProperties: false
+        required: [extractor, page_url, retrieved]
+        properties:
+          extractor: {type: string}
+          page_url: {type: string, format: uri}
+          retrieved: {type: string}
+          confidence: {enum: [high, medium, low]}
+          skus: {type: array, items: {type: string}}
+          note: {type: string}
+      type_basis: {$ref: "#/$defs/claim", description: "Tier B: the page value the type was mapped from (e.g. the manufacturer's category)"}
+      listed_attributes:
+        type: array
+        description: "Tier B: other label/value pairs from the manufacturer's spec table, as listed (facts only, no marketing copy)"
+        items: {type: object, required: [label, value], additionalProperties: false, properties: {label: {type: string}, value: {type: string}}}
+      id: {$ref: "#/$defs/id"}
+      brand: {$ref: "#/$defs/id"}
+      family: {$ref: "#/$defs/id"}
+      name: {type: string}
+      model_number: {$ref: "#/$defs/claim"}
+      type: {enum: [canister, upright, stick, handheld, robot, central, wet_dry, power_head, steam_mop, floor_scrubber, wet_clean, carpet_cleaner, backpack, sweeper, ash_vacuum, mattress_vacuum, vacuum_dustpan, unknown], description: "unknown: Tier C known-number rows only, when the source names the model but not its machine type (validator enforces; never shown as a real type)"}
+      subtype: {enum: [power_unit, garage_unit, hose, inlet, tool_kit, retractable_hose, drum, portable, backpack, cordless_tool, robot_vacuum, robot_vacuum_mop, steam_mop, steam_cleaner, walk_behind, ride_on, compact, wet_dry_hard_floor, commercial_wet_vac, portable_spot, attachable_head, carpet_extractor, dry_carpet_cleaner, wide_area, commercial, upright_extractor, box_extractor, truckmount, crb, rotary, roller, power_brush, attachment, mattress, window_vac, handheld_steamer, manual_carpet_sweeper, vacuum_sweeper, null], description: "allowed values per type are enforced by tools/validate.py SUBTYPES"}
+      use_surface: {type: array, items: {enum: [carpet, rugs, upholstery, stairs, auto, hard_floor]}, description: "wet_clean/carpet_extractor (incl. upholstery/spot extractors)"}
+      cleaning_methods: {type: array, items: {$ref: "#/$defs/cleaning_method_entry"}, description: "multi-valued; a machine can be e.g. dry_vacuum + encapsulation"}
+      converts_with: {type: array, items: {$ref: "#/$defs/converts_with"}}
+      region: {type: string}
+      aliases: {type: array, items: {$ref: "#/$defs/claim"}, description: "other numbers a cited source prints for this same machine: full label numbers (Kenmore 125.21814610), suffix variants (NV356E), rating-plate codes (SW010100US). Used by search; each needs a quote like any claim"}
+      years: {$ref: "#/$defs/oclaim"}
+      variants:
+        type: array
+        items: {type: object, required: [label], additionalProperties: false,
+                properties: {label: {type: string}, number: {$ref: "#/$defs/oclaim"}, color: {$ref: "#/$defs/oclaim"}, ean: {$ref: "#/$defs/oclaim"}}}
+      specs: {$ref: "#/$defs/specs"}
+      consumables: {type: array, items: {$ref: "#/$defs/consumable"}}
+      parts: {type: array, items: {$ref: "#/$defs/part"}}
+      attachments: {type: array, items: {$ref: "#/$defs/attachment"}}
+      fit: {$ref: "#/$defs/fit"}
+      issues: {type: array, items: {$ref: "#/$defs/issue"}}
+      maintenance: {type: array, items: {$ref: "#/$defs/procedure"}}
+      accuracy: {enum: [sourced], description: "manufacturer pages are always 'sourced' (every value traces to an OEM document or is null)"}
+      inherit_from_family: {type: boolean, description: "page shows family consumables/parts/issues/maintenance because the family manual covers this model number"}
+      sources: {type: array, minItems: 1, items: {$ref: "#/$defs/id"}}
+      status: {enum: [full, partial, stub]}
+      todo: {type: array, items: {type: string}}
+
+  bag_type:
+    type: object
+    required: [kind, id, brand, code, sources]
+    additionalProperties: false
+    properties:
+      kind: {const: bag_type}
+      id: {$ref: "#/$defs/id"}
+      brand: {$ref: "#/$defs/id"}
+      code: {type: string}
+      part_numbers: {type: array, items: {$ref: "#/$defs/claim"}}
+      notes: {type: string}
+      sources: {type: array, items: {$ref: "#/$defs/id"}}
+
+  fitting:
+    type: object
+    required: [id, name, system, nominal, measured, status]
+    additionalProperties: false
+    properties:
+      id: {$ref: "#/$defs/id"}
+      name: {type: string}
+      system: {type: string, description: "brand/system family, e.g. 'Miele canister accessory (wand-to-tool)'"}
+      gender: {enum: [male, female, null]}
+      role: {enum: [hose_to_machine, hose_to_wand, wand_to_wand, wand_to_tool, power_nozzle, central_inlet, tubing, hose, other, null],
+             description: "which joint this fitting is (phase 5 adapter data model)"}
+      connector_system:
+        enum: ["32mm", "35mm", "1-1/4in", "1-3/8in", "1-1/2in", "1-7/8in", "2in", "2-1/2in", miele, sebo, kenmore, dyson_click, central_cuff, other, null]
+        description: "nominal size family or brand-specific system. Size families only from an OEM-stated nominal; brand systems name the maker's own system, not a measured size"
+      connector_type:
+        enum: [friction_taper, button_latch, twist_lock, threaded, cuff, unknown, null]
+        description: "how the joint is held; 'unknown' until a source or a measurement establishes it"
+      connector_basis: {enum: [oem_stated, measured, unverified, null], description: "evidence for connector_system / connector_type"}
+      nominal: {$ref: "#/$defs/oclaim", description: "size as published by an OEM (rarely available)"}
+      measured:
+        type: object
+        additionalProperties: false
+        description: "caliper measurements; null until someone measures a real part"
+        properties:
+          od_mm: {type: [number, "null"]}
+          id_mm: {type: [number, "null"]}
+          taper: {type: [string, "null"]}
+          lock: {type: [string, "null"]}
+          measured_by: {type: [string, "null"]}
+          measured_on: {type: [string, "null"]}
+          photo: {type: [string, "null"]}
+          od_tip_mm: {type: [number, "null"], description: "outside diameter at the very end (male parts)"}
+          od_root_mm: {type: [number, "null"], description: "outside diameter at the far end of the insertion length (gives the taper)"}
+          id_mouth_mm: {type: [number, "null"], description: "inside diameter at the opening (female parts)"}
+          id_depth_mm: {type: [number, "null"], description: "inside diameter at the bottom of the socket"}
+          insertion_mm: {type: [number, "null"], description: "how far the male end goes in before it stops"}
+          latch_from_end_mm: {type: [number, "null"], description: "distance from the end to the latch hole or button"}
+          readings: {type: [integer, "null"], description: "number of readings averaged per diameter"}
+          instrument: {type: [string, "null"], description: "e.g. 'digital caliper, 0.01 mm resolution'"}
+          method: {type: [string, "null"], description: "free text: where and how each figure was taken"}
+          sample: {type: [string, "null"], description: "what was measured: part number / model and whether genuine OEM"}
+          source: {type: [string, "null"], description: "where the sample came from (owner's own machine, borrowed, bought)"}
+      used_by: {type: array, items: {$ref: "#/$defs/id"}, description: "family ids"}
+      refs: {type: array, items: {$ref: "#/$defs/ref"}}
+      status: {enum: [measured, oem_stated, unmeasured]}
+      notes: {type: string}
+
+  fit_relation:
+    type: object
+    required: [a, b, relation, basis]
+    additionalProperties: false
+    properties:
+      a: {$ref: "#/$defs/id"}
+      b: {$ref: "#/$defs/id"}
+      relation: {enum: [direct, loose, adapter, "no", unknown]}
+      basis: {enum: [oem_stated, measured, contributor_photo, unverified]}
+      adapter: {type: [string, "null"], description: "adapter part / future Etsy listing id"}
+      refs: {type: array, items: {$ref: "#/$defs/ref"}}
+      notes: {type: string}
+
+  fitting_chart:
+    type: object
+    required: [kind, fittings, relations]
+    additionalProperties: false
+    properties:
+      kind: {const: fitting_chart}
+      fittings: {type: array, items: {$ref: "#/$defs/fitting"}}
+      relations: {type: array, items: {$ref: "#/$defs/fit_relation"}}
+
+  listed_value:
+    type: object
+    description: "a value AS LISTED by a seller. Not verified or corrected. Display as 'seller-claimed'."
+    required: [v, src, retrieved, quote, provenance, display_label]
+    additionalProperties: false
+    properties:
+      v: {type: [string, number]}
+      unit: {type: [string, "null"]}
+      src: {$ref: "#/$defs/id"}
+      retrieved: {type: string}
+      loc: {type: string}
+      quote: {type: string, description: "verbatim fragment of the listing as retrieved (proves it was listed, says nothing about accuracy)"}
+      provenance: {const: seller_listing_unverified}
+      display_label: {const: seller-claimed}
+      alias: {type: string, description: "which alias label's listing this value came from"}
+
+  alias_label:
+    type: object
+    required: [label, src, retrieved]
+    additionalProperties: false
+    properties:
+      label: {type: string, description: "brand + model as sold, e.g. 'XYZ V8 Pro'"}
+      seller_model: {type: [string, "null"]}
+      src: {$ref: "#/$defs/id", description: "listing source id (source_type seller_listing_unverified)"}
+      retrieved: {type: string}
+      notes: {type: string}
+
+  identity_evidence:
+    type: object
+    required: [basis, detail, refs]
+    additionalProperties: false
+    properties:
+      basis: {enum: [matching_manufacturer_model, matching_spec_sheet, documented_rebrand, shared_regulatory_id, shared_manual]}
+      detail: {type: string}
+      refs: {type: array, minItems: 1, items: {$ref: "#/$defs/ref"}}
+
+  spec_cluster:
+    type: object
+    description: "one entry per OEM unit sold under several white-box / marketplace labels. Specs are seller-claimed and UNVERIFIED by design."
+    required: [kind, id, name, type, alias_labels, identity_evidence, accuracy, specs_as_listed, sources, status]
+    additionalProperties: false
+    properties:
+      kind: {const: spec_cluster}
+      id: {$ref: "#/$defs/id"}
+      name: {type: string}
+      type: {enum: [canister, upright, stick, handheld, robot, wet_dry, mixed]}
+      oem: {type: [object, "null"], additionalProperties: false, properties: {name: {type: string}, refs: {type: array, items: {$ref: "#/$defs/ref"}}}}
+      alias_labels: {type: array, minItems: 2, items: {$ref: "#/$defs/alias_label"}}
+      identity_evidence: {type: array, minItems: 1, items: {$ref: "#/$defs/identity_evidence"}}
+      accuracy: {const: unverified}
+      specs_as_listed: {type: object, additionalProperties: {type: array, items: {$ref: "#/$defs/listed_value"}}, description: "spec key -> values as listed per alias (conflicts kept, not resolved)"}
+      consumables_as_listed: {type: array, items: {type: object}}
+      sources: {type: array, minItems: 1, items: {$ref: "#/$defs/id"}}
+      status: {enum: [partial, stub]}
+      todo: {type: array, items: {type: string}}
+
+  # ---------------- HISTORY (compiled from authoring/history.py; every fact is a claim/ref) ----------------
+  hdate:
+    description: Normalised date of an event. start/end are ISO prefixes (YYYY, YYYY-MM or YYYY-MM-DD). The verbatim support lives in the event's date_claims.
+    type: object
+    required: [start, precision]
+    additionalProperties: false
+    properties:
+      start: {type: string, pattern: "^\\d{4}(-\\d{2}(-\\d{2})?)?$"}
+      end: {type: [string, "null"], pattern: "^\\d{4}(-\\d{2}(-\\d{2})?)?$"}
+      precision: {enum: [day, month, year, range, decade]}
+  dispute:
+    description: A point on which sources disagree. Both (all) readings are kept, none is chosen.
+    type: object
+    required: [point, claims]
+    additionalProperties: false
+    properties:
+      point: {type: string}
+      claims: {type: array, minItems: 2, items: {$ref: "#/$defs/claim"}}
+      note: {type: string}
+  history_event:
+    type: object
+    required: [kind, id, date, date_status, date_claims, type, title, description, claims, sources]
+    additionalProperties: false
+    properties:
+      kind: {const: history_event}
+      id: {$ref: "#/$defs/id"}
+      date: {$ref: "#/$defs/hdate"}
+      date_status: {enum: [confirmed, approximate, disputed]}
+      date_claims: {type: array, minItems: 1, items: {$ref: "#/$defs/claim"}, description: "claims whose v is the year/date; for disputed dates >=2 with different values"}
+      type: {enum: [invention, product, company, patent, standard]}
+      subtype: {type: [string, "null"], description: "e.g. founding, acquisition, licence, rename, listing, launch, demonstration"}
+      title: {type: string}
+      description: {type: string, description: "own words; facts in it are backed by claims"}
+      manufacturers: {type: array, items: {$ref: "#/$defs/id"}}
+      tech: {type: array, items: {$ref: "#/$defs/id"}}
+      claims: {type: array, items: {$ref: "#/$defs/claim"}}
+      disputes: {type: array, items: {$ref: "#/$defs/dispute"}}
+      notes: {type: array, items: {type: string}}
+      sources: {type: array, minItems: 1, items: {$ref: "#/$defs/id"}}
+  mfr_relation:
+    type: object
+    required: [rel, target, claim]
+    additionalProperties: false
+    properties:
+      rel: {enum: [acquired_by, acquired, parent, subsidiary, licensee_of, licensor_of, brand_owned_by, owns_brand, predecessor_of, successor_of, merged_into, spun_off_from, invested_in, invested_by, made_for, sold_business_to]}
+      target: {$ref: "#/$defs/id"}
+      date: {type: [string, "null"], pattern: "^\\d{4}(-\\d{2}(-\\d{2})?)?$"}
+      event: {type: [string, "null"]}
+      claim: {$ref: "#/$defs/claim"}
+  manufacturer:
+    type: object
+    required: [kind, id, name, founded, hq, relations, sources]
+    additionalProperties: false
+    properties:
+      kind: {const: manufacturer}
+      id: {$ref: "#/$defs/id"}
+      name: {type: string}
+      aka: {type: array, items: {type: string}}
+      founded: {$ref: "#/$defs/oclaim"}
+      founders: {$ref: "#/$defs/oclaim"}
+      hq: {$ref: "#/$defs/oclaim"}
+      summary: {type: string}
+      key_dates: {type: array, items: {type: object, required: [date, event], additionalProperties: false, properties: {date: {type: string}, event: {$ref: "#/$defs/id"}}}}
+      relations: {type: array, items: {$ref: "#/$defs/mfr_relation"}}
+      brands_in_wiki: {type: array, items: {type: string}}
+      gaps: {type: array, items: {type: string}}
+      sources: {type: array, minItems: 1, items: {$ref: "#/$defs/id"}}
+  tech_milestone:
+    type: object
+    required: [kind, id, technology, first_known, predecessors, successors, events, description, sources]
+    additionalProperties: false
+    properties:
+      kind: {const: tech_milestone}
+      id: {$ref: "#/$defs/id"}
+      technology: {type: string}
+      first_known:
+        description: earliest appearance found in the sources used here (not a claim of absolute priority unless the quote says so)
+        type: object
+        required: [event, claim]
+        additionalProperties: false
+        properties: {event: {$ref: "#/$defs/id"}, claim: {$ref: "#/$defs/claim"}}
+      predecessors: {type: array, items: {$ref: "#/$defs/id"}}
+      successors: {type: array, items: {$ref: "#/$defs/id"}}
+      events: {type: array, items: {$ref: "#/$defs/id"}}
+      description: {type: string}
+      evolution: {type: array, items: {type: object, required: [event, note], additionalProperties: false, properties: {event: {$ref: "#/$defs/id"}, note: {type: string}}}}
+      disputes: {type: array, items: {$ref: "#/$defs/dispute"}}
+      sources: {type: array, minItems: 1, items: {$ref: "#/$defs/id"}}
+  lineage_edge:
+    type: object
+    required: [from, to, rel, evidence, conf]
+    additionalProperties: false
+    properties:
+      from: {$ref: "#/$defs/id", description: "model or family id"}
+      to: {$ref: "#/$defs/id", description: "tech_milestone or manufacturer id"}
+      rel: {enum: [design_lineage, made_by, brand_of, licensed_by]}
+      evidence: {type: array, minItems: 1, items: {$ref: "#/$defs/ref"}, description: "quote from the model/family's own source showing the feature or maker"}
+      conf: {$ref: "#/$defs/conf"}
+      basis: {type: string}
+  lineage_set:
+    type: object
+    required: [kind, id, brand, edges]
+    additionalProperties: false
+    properties:
+      kind: {const: lineage_set}
+      id: {$ref: "#/$defs/id"}
+      brand: {type: string}
+      method: {type: string}
+      edges: {type: array, items: {$ref: "#/$defs/lineage_edge"}}
+  timeline:
+    description: Hub page generated at build time by tools/build_history.py; holds only ids (no facts of its own).
+    type: object
+    required: [kind, id, generated_by, eras]
+    additionalProperties: false
+    properties:
+      kind: {const: timeline}
+      id: {$ref: "#/$defs/id"}
+      title: {type: string}
+      generated_by: {type: string}
+      eras: {type: array, items: {type: object, required: [id, label, start, end, events], additionalProperties: false,
+             properties: {id: {type: string}, label: {type: string}, start: {type: integer}, end: {type: [integer, "null"]}, events: {type: array, items: {$ref: "#/$defs/id"}}}}}
+      tech_chains: {type: array, items: {type: array, items: {$ref: "#/$defs/id"}}}
+      counts: {type: object}
+
+  image:
+    type: object
+    description: "one picture with its licence record (reports/copyright.md section 3). Bytes live in R2 (key = file, e.g. img/...; served at /img/...), never in git; data/assets-manifest.json records them (reports/assets-r2.md). No hotlinks."
+    required: [file, kind, title, source_url, license, license_url, author, attribution, retrieved, depicts]
+    additionalProperties: false
+    properties:
+      file: {type: string, pattern: "^img/[a-z0-9/_.-]+\\.(jpg|jpeg|png|webp)$", description: "path under site/static/"}
+      kind: {enum: [commons, own, press_kit, permission, user, ai_illustration, patent, pd_archive, demo_web]}
+      title: {type: string, description: "file title at the source"}
+      source_url: {type: string, format: uri, description: "file description page"}
+      original_url: {type: string, format: uri}
+      license: {enum: [CC0-1.0, PD, PD-self, PD-US-gov, CC-BY-2.0, CC-BY-2.5, CC-BY-3.0, CC-BY-4.0, CC-BY-SA-2.0, CC-BY-SA-2.5, CC-BY-SA-3.0, CC-BY-SA-4.0, owner, press-kit, permission, unlicensed-demo]}
+      license_note: {type: [string, "null"], description: "why the licence applies (e.g. US patent issued before 1981, no copyright notice; PD-US-gov)"}
+      patent_number: {type: [string, "null"], description: "patent drawings: e.g. US 889,823"}
+      patent_date: {type: [string, "null"], description: "patent drawings: issue date YYYY-MM-DD"}
+      publisher: {type: [string, "null"], description: "demo_web: site the picture was copied from (manufacturer or retailer)"}
+      role: {enum: [lead, gallery], description: "lead = infobox picture; gallery = the 'More pictures' strip"}
+      image_type: {enum: [photo, detail, marketing_graphic, infographic, diagram, spec_sheet, manual_page, patent_drawing, illustration, logo, video_still],
+                   description: "what the picture is (tools/imagetypes.py). Only photo may be role lead (history/tech pages may fall back to a patent drawing); everything else is gallery-only with its type shown in the caption"}
+      license_url: {type: [string, "null"], format: uri}
+      author: {type: string}
+      attribution: {type: string, description: "credit line as shown on the page (TASL)"}
+      retrieved: {type: string}
+      permission_note: {type: [string, "null"], description: "required for press_kit/permission/user: where the licence or permission is recorded"}
+      depicts: {type: string, description: "what the picture shows, checked against the file title/description"}
+      depicts_basis: {type: string, description: "why we believe it shows this product (title/description text)"}
+      modified: {type: [string, "null"], description: "changes made (e.g. resized to 480 px wide, recompressed)"}
+      width: {type: integer}
+      height: {type: integer}
+      bytes: {type: integer}
+      sha256: {type: string}
+      alt: {type: string}
+  image_set:
+    type: object
+    description: "data/images/<target>.yaml: images attached to one wiki page (kept apart from generated page YAML so regeneration never drops licence records)"
+    required: [kind, id, target_kind, target, images]
+    additionalProperties: false
+    properties:
+      kind: {const: image_set}
+      id: {$ref: "#/$defs/id"}
+      target_kind: {enum: [model, family, brand, history_event, tech_milestone, manufacturer]}
+      target: {$ref: "#/$defs/id"}
+      images: {type: array, minItems: 1, items: {$ref: "#/$defs/image"}}
+  video:
+    type: object
+    description: "one external video, linked out only (never downloaded, re-hosted or transcribed). Existence and title/channel are confirmed through the platform's public oEmbed endpoint."
+    required: [url, platform, video_id, title, channel, kind, language, note, retrieved, verified]
+    additionalProperties: false
+    properties:
+      url: {type: string, format: uri, pattern: "^https://(www\\.youtube\\.com/watch\\?v=[A-Za-z0-9_-]{11}|vimeo\\.com/[0-9]+)$"}
+      platform: {enum: [youtube, vimeo]}
+      video_id: {type: string, pattern: "^([A-Za-z0-9_-]{11}|[0-9]{6,12})$"}
+      title: {type: string, description: "title exactly as returned by oEmbed"}
+      channel: {type: string, description: "channel name as returned by oEmbed (author_name)"}
+      channel_url: {type: [string, "null"], format: uri}
+      official: {type: boolean, description: "true when the channel is the manufacturer's own"}
+      kind: {enum: [operation-guide, review, teardown, repair, history]}
+      published: {type: [string, "null"], pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", description: "upload date from the public watch page metadata; null if not read"}
+      language: {type: string, pattern: "^[a-z]{2}(-[A-Z]{2})?$"}
+      note: {type: string, maxLength: 300, description: "what the video covers, in our own words (no transcript text)"}
+      match_basis: {type: string, description: "why it belongs on this page (title names the model/family)"}
+      retrieved: {type: string, pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+      verified: {type: boolean, description: "true only when oEmbed returned this id with this title and channel"}
+      verified_via: {enum: [oembed]}
+      found_via: {type: [string, "null"], format: uri, description: "page where the link was found (e.g. the maker's how-to page that embeds it)"}
+      thumbnail_url: {type: [string, "null"], format: uri, pattern: "^https://(i\\.ytimg\\.com|i\\.vimeocdn\\.com)/", description: "platform-hosted thumbnail (hotlinked, never copied)"}
+  video_set:
+    type: object
+    description: "data/videos/<target_kind>-<target>.yaml: external videos linked from one wiki page"
+    required: [kind, id, target_kind, target, videos]
+    additionalProperties: false
+    properties:
+      kind: {const: video_set}
+      id: {$ref: "#/$defs/id"}
+      target_kind: {enum: [model, family, brand, tech_milestone]}
+      target: {$ref: "#/$defs/id"}
+      videos: {type: array, minItems: 1, items: {$ref: "#/$defs/video"}}
+  source_archive:
+    type: object
+    required: [archive_url, checked]
+    additionalProperties: false
+    properties:
+      archive_url: {type: [string, "null"], pattern: "^https://web\\.archive\\.org/web/"}
+      snapshot: {type: [string, "null"]}
+      checked: {type: string}
+
+  source:
+    type: object
+    required: [url, title, source_type, retrieved, sha256]
+    properties:
+      url: {type: string, format: uri}
+      title: {type: string}
+      publisher: {type: [string, "null"]}
+      source_type: {enum: [oem_manual, oem_parts_list, oem_spec_sheet, oem_web, oem_era_retailer_manual, dealer_spotcheck, forum, own_measurement, seller_listing_unverified, regulatory_filing, company_registry, patent, museum, company_history, encyclopedia_pointer, book, news_archive, press_release, government, mfr_product_page_auto, retailer_listing, review_site, manual_library]}
+      retrieved: {type: string}
+      sha256: {type: string}
+      pages: {type: [integer, "null"]}
+      text_extractable: {type: boolean}
+      covers_models: {type: array, items: {type: string}}
+
+oneOf:
+  - {$ref: "#/$defs/family"}
+  - {$ref: "#/$defs/model"}
+  - {$ref: "#/$defs/bag_type"}
+  - {$ref: "#/$defs/fitting_chart"}
+  - {$ref: "#/$defs/spec_cluster"}
+  - {$ref: "#/$defs/history_event"}
+  - {$ref: "#/$defs/manufacturer"}
+  - {$ref: "#/$defs/tech_milestone"}
+  - {$ref: "#/$defs/lineage_set"}
+  - {$ref: "#/$defs/timeline"}
+  - {$ref: "#/$defs/chemical"}
+  - {$ref: "#/$defs/recall"}
+  - {$ref: "#/$defs/part_listings"}
+  - {$ref: "#/$defs/image_set"}
+  - {$ref: "#/$defs/video_set"}

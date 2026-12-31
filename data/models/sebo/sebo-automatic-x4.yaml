@@ -1,0 +1,138 @@
+kind: model
+id: sebo-automatic-x4
+brand: sebo
+family: sebo-automatic-x4-x5
+name: SEBO AUTOMATIC X4
+model_number:
+  v: 9570AM
+  src: sebo-x-parts
+  quote: '#9570AM AUTOMATIC X4 - Arctic White/Dark Gray'
+  conf: high
+  loc: line 102
+type: upright
+subtype: commercial
+region: US/CA
+variants:
+- label: Arctic White/Gray
+  number:
+    v: 9570AM
+    src: sebo-x-parts
+    quote: '#9570AM AUTOMATIC X4 - Arctic White/Dark Gray'
+    conf: high
+    loc: line 102
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-x4-manual
+- sebo-x-parts
+status: full
+consumables:
+- kind: bag
+  name: Filter bag pack
+  part_number:
+    src: sebo-x-parts
+    loc: line 32
+    quote: '                                                                                                   24 5093AM    AeraPure™ filter bag pack'
+    v: 5093AM
+    conf: high
+- kind: filter
+  name: Pre-motor microfilter
+  part_number:
+    src: sebo-x-parts
+    loc: line 33
+    quote: '                                           51                                                      25 5036AM    Pre-motor microfilter'
+    v: 5036AM
+    conf: high
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    src: sebo-x-parts
+    loc: line 112
+    quote: '        101                                                                          102   5143     Exhaust filter'
+    v: '5143'
+    conf: high
+- kind: belt
+  name: Omega belt
+  part_number:
+    src: sebo-x-parts
+    loc: line 167
+    quote: '        124                                                                          153   5463     Opti-belt/Omega 2MR-310-6'
+    v: '5463'
+    conf: high
+- kind: belt
+  name: Belt 219 3M HTD
+  part_number:
+    src: sebo-x-parts
+    loc: line 168
+    quote: '                                                                             159     154   5110     Belt 219 3M HTDII-6'
+    v: '5110'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-x-parts
+    loc: line 136
+    quote: '                                                                                     123   5010AM   Brush roller'
+    v: 5010AM
+    conf: high
+maintenance:
+- task: Fit a new bag
+  steps:
+  - Slide the new bag’s sealing plate firmly into the holder. Refit the cover, push it forward and press the release flap down to lock it.
+  refs:
+  - src: sebo-x4-manual
+    loc: line 548
+    quote: er (29) and push the cap on to seal the bag. Slide the seal-
+  - src: sebo-x4-manual
+    loc: line 550
+    quote: ing plate (28) of a new bag into the holder and push it in           Filter Bags
+  - src: sebo-x4-manual
+    loc: line 551
+    quote: 'firmly. Re-insert cover into bag housing, push it forward,          Part #5093AM'
+  - src: sebo-x4-manual
+    loc: line 552
+    quote: then lock it in place by pushing down the cover release                                   Figure 10
+  - src: sebo-x4-manual
+    loc: line 553
+    quote: flap. You may find it convenient to store the bag cap inside
+specs:
+  water_lift_in:
+    v: '92'
+    unit: in
+    src: sebo-x4-manual
+    loc: line 52
+    quote: '    Water lift (at motor)   92 inches                                                               Interupteur principal'
+    conf: high
+    note: Measured at the motor.
+  airflow_cfm:
+    v: '103.8'
+    unit: CFM
+    src: sebo-x4-manual
+    loc: line 55
+    quote: '    Airflow (at motor)      103.8 CFM                   Tube de manche'
+    conf: high
+    note: Measured at the motor.
+  bag_capacity:
+    v: '1.4'
+    unit: gal
+    src: sebo-x4-manual
+    loc: line 58
+    quote: '    Filter bag capacity     1.4 gal.'
+    conf: high
+  sound_dba:
+    v: '69'
+    unit: dBA
+    src: sebo-x4-manual
+    loc: line 59
+    quote: '    Sound level             69 dBA'
+    conf: high
+  weight_lb:
+    v: '16.7'
+    unit: lb
+    src: sebo-x4-manual
+    loc: line 60
+    quote: '    Body weight             16.7 lbs                            Filter housing'
+    conf: high
+    note: Body weight.

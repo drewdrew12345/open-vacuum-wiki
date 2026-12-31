@@ -1,0 +1,120 @@
+kind: model
+tier: B
+id: lg-lrv5900
+brand: lg
+name: LG HOM-BOT Robot Vacuum Cleaner LRV5900
+model_number:
+  v: LRV5900
+  src: lg-auto-lrv5900
+  loc: JSON-LD
+  quote: 'BreadcrumbList item: LRV5900'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: lg-auto-lrv5900
+  loc: jsonld
+  quote: 'name: LG HOM-BOT Robot Vacuum Cleaner'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  cleaning_width_in:
+    v: '7.4'
+    unit: in
+    src: lg-auto-lrv5900
+    loc: spec table
+    quote: 'Cleaning Width: 7 2/5" (Without) / 14 1/5" (With Side Brushes)'
+    conf: high
+    derived: converted from the printed fraction 7 2/5" (= 7.4 in)
+    note: without side brushes as printed; the same row gives 14 1/5" (14.2 in) with side brushes
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: DC 16.8V
+    src: lg-auto-lrv5900
+    loc: spec table
+    quote: 'Battery: DC 16.8V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: 'page also lists Battery Type: Li-Ion Polymer'
+listed_attributes:
+- label: Design Type
+  value: Robot
+- label: Designer Color
+  value: Wild Cherry Red
+- label: Warranty
+  value: 2 Years
+- label: Filter
+  value: HEPA
+- label: Dimension - Product (WxH)
+  value: 14 1/5" x 3 1/2"
+- label: Dimension - Home Station (WxH)
+  value: 8" x 4 9/10"
+- label: Hom-Bot
+  value: 18 Watts
+- label: Home Station
+  value: 23 Watts
+- label: Carton (WxDxH)
+  value: 17 1/2" x 6 1/4" x 21"
+- label: 'Weight: Product / Shipping'
+  value: 7 lbs. / 12 lbs.
+- label: Product (WxH)
+  value: 14 1/5" x 3 1/2"
+- label: Home Station (WxH)
+  value: 8" x 4 9/10"
+- label: Decibels
+  value: 50dB
+- label: '*'
+  value: Ceiling Vision based Simultaneous Localization and Mapping
+- label: '**'
+  value: Optical Flow Sensor
+- label: Floor Type
+  value: Bare Floor, Tile, Carpet
+- label: Navigation Method
+  value: Absolute Mapping
+- label: Mapping Algorithm
+  value: CV-SLAM* and OFS**
+- label: Cleaning Modes
+  value: '4 Cleaning Modes - Auto: Zigzag and Cell by Cell / Manual: Spiral Cleaning and “As you Drive”'
+- label: Scheduled Cleaning
+  value: 1 – 12 Hours
+- label: Sensors
+  value: Vision, Optical Flow, Ultrasonic, Infrared, Gyro, Accelerometer
+- label: Stair Recognition
+  value: 'Yes'
+- label: Easy-to-Empty Dust Bin
+  value: 'Yes'
+- label: Voice Alert
+  value: 'Yes'
+- label: Auto Docking and Recharging
+  value: 'Yes'
+- label: Auto Power Saving
+  value: 'Yes'
+- label: Approximate Running Time
+  value: 75 Minutes
+- label: Approximate Charging Time
+  value: 180 Minutes
+- label: Cleaning Path Width (Without / With Side Brushes)
+  value: 7 2/5" / 14 1/5"
+- label: Edge Cleaning
+  value: 2 Brushes
+- label: Remote Control
+  value: 'Yes'
+- label: Limited Warranty
+  value: 2 Years
+auto:
+  extractor: extract_b/1:lg_json
+  page_url: https://www.lg.com/us/vacuum-cleaners/lg-LrV5900-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - LRV5900
+sources:
+- lg-auto-lrv5900
+status: stub

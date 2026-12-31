@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: ryobi-p7131
+brand: ryobi
+name: Ryobi P7131
+model_number:
+  v: P7131
+  src: ryobi-p7131-manual-20261213
+  loc: line 7
+  quote: P7131
+  conf: high
+  retrieved: '2026-12-13'
+  note: Model number as printed in the manufacturer's manual.
+type: handheld
+type_basis:
+  v: hand vac
+  src: ryobi-p7131-manual-20261213
+  loc: lines 7 and 4
+  quote: P7131
+  conf: high
+  retrieved: '2026-12-13'
+  note: The manual cover names this machine a hand vac.
+sources:
+- ryobi-p7131-manual-20261213
+status: stub
+family: ryobi-p7131-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  voltage_v:
+    v: 18
+    unit: V
+    src: ryobi-p7131-manual-20261213
+    loc: line 4
+    quote: 18 VOLT DRY HAND VAC
+    conf: high
+    retrieved: '2026-12-13'
+    note: Voltage printed for this vacuum on the manual cover or the motor row.
+consumables:
+- kind: filter
+  name: Replacement filter
+  part_number:
+    src: ryobi-p7131-manual-20261213
+    loc: line 251
+    quote: '                                                              part number 533907001 (model no. A32VC04).'
+    v: '533907001'
+    conf: high
+  type_code:
+    src: ryobi-p7131-manual-20261213
+    loc: line 251
+    quote: '                                                              part number 533907001 (model no. A32VC04).'
+    v: A32VC04
+    conf: high
+maintenance:
+- task: Clean the filter
+  steps:
+  - Shake or gently brush dirt and dust off the filter.
+  refs:
+  - src: ryobi-p7131-manual-20261213
+    loc: line 242
+    quote: clean cloths to remove dirt, dust, oil, grease, etc.           Shake or lightly brush any dust or dirt off the filter.

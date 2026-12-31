@@ -1,0 +1,88 @@
+kind: model
+id: miele-scout-rx3-home-vision-hd
+brand: miele
+family: miele-scout-rx3
+name: Miele Scout RX3 Home Vision HD robot (SPQL0, 11830070, UK)
+model_number:
+  v: Scout RX3 Home Vision HD
+  src: miele-scout-rx3-spec
+  loc: line 1
+  quote: Scout RX3 Home Vision HD
+  conf: high
+type: robot
+type_basis:
+  v: Robot vacuum cleaner
+  src: miele-scout-rx3-spec
+  loc: lines 1 and 2
+  quote: Scout RX3 Home Vision HD
+  conf: high
+subtype: robot_vacuum
+region: UK
+variants: []
+specs:
+  battery:
+    v: '5200'
+    unit: mAh
+    src: miele-scout-rx3-spec
+    loc: line 50
+    quote: '                                                          Nominal battery capacity in mAh                    5200'
+    conf: high
+  runtime_min:
+    v: '170'
+    unit: min
+    src: miele-scout-rx3-spec
+    loc: line 25
+    quote: • Particularly long battery charge* –                     Operating time in min.                             170
+    conf: high
+    note: "Measured in Silent mode."
+  charge_time_h:
+    v: '240'
+    unit: min
+    src: miele-scout-rx3-spec
+    loc: line 26
+    quote: '  170 minutes non-stop                                    Recharging time in min.                            240'
+    conf: high
+  mapping:
+    v: 3D Smart Navigation
+    src: miele-scout-rx3-spec
+    loc: line 20
+    quote: '  Navigation                                              Navigation system                                  3D Smart Navigation'
+    conf: high
+  bin_capacity:
+    v: '0.4'
+    unit: L
+    src: miele-scout-rx3-spec
+    loc: line 47
+    quote: '                                                          Dustbox volume in l                                0.4'
+    conf: high
+  weight_kg:
+    v: '3.2'
+    unit: kg
+    src: miele-scout-rx3-spec
+    loc: line 54
+    quote: '                                                          Weight in kg                                       3.2'
+    conf: high
+  filtration:
+    v: AirClean Plus filter
+    src: miele-scout-rx3-spec
+    loc: line 46
+    quote: '                                                          Exhaust filter                                     AirClean Plus filter'
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    src: miele-scout-rx3-spec
+    loc: line 56
+    quote: '                                                          Filter                                             AirClean Plus filter'
+    v: AirClean Plus filter
+    conf: high
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- miele-scout-rx3-spec
+status: partial
+todo: []

@@ -1,0 +1,137 @@
+kind: model
+tier: A
+id: vacmaster-vq1030siwdc-110
+brand: vacmaster
+name: Vacmaster Power WDL30 PTO | 110V L Class Dust Extractor
+model_number:
+  v: VQ1030SIWDC-110
+  src: vacmaster-vq1030siwdc-110-oem-20261210
+  quote: VQ1030SIWDC-110
+  conf: high
+  loc: line 264
+type: wet_dry
+type_basis:
+  v: Wet Dry Vacuum
+  src: vacmaster-vq1030siwdc-110-oem-20261210
+  loc: line 164, title and line 220
+  quote: VQ1030SIWDC-110
+  conf: high
+subtype: portable
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p1
+- vacmaster-vq1030siwdc-110-oem-20261210
+- vacmaster-vq1030siwdc-110-guide-20261230-328
+status: stub
+family: vacmaster-vq1030siwdc-110-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '30'
+    unit: L
+    src: vacmaster-vq1030siwdc-110-oem-20261210
+    loc: lines 277 and 278, model line 264
+    quote: Tank Size 30L
+    conf: high
+  cord_length_ft:
+    v: '7'
+    unit: m
+    src: vacmaster-vq1030siwdc-110-oem-20261210
+    loc: lines 303 and 304, model line 264
+    quote: Cable Length 7m
+    conf: high
+  weight_kg:
+    v: '10.25'
+    unit: kg
+    src: vacmaster-vq1030siwdc-110-oem-20261210
+    loc: lines 309 and 310, model line 264
+    quote: Weight 10.25kg
+    conf: high
+  voltage_v:
+    v: '110'
+    conf: high
+    src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 564
+    quote: ' Motor                                                                    110V~50Hz'
+    unit: V
+consumables:
+- kind: filter
+  name: HEPA H13 cartridge filter
+  standard_fit:
+    v: HEPA H13 Cartridge Filter
+    conf: high
+    src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 238
+    quote: 7    Container                  22   HEPA H13 Cartridge Filter (pre-installed)
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    v: Pre-filter
+    conf: high
+    src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 242
+    quote: 9    Power Take-off Socket      24   Pre-filter
+- kind: filter
+  name: Foam filter for liquids
+  standard_fit:
+    v: Foam Filter
+    conf: high
+    src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 230
+    quote: 3    Latch                      18   Foam Filter
+- kind: bag
+  name: Dust bag for dry pickup
+  standard_fit:
+    v: Dust Bag
+    conf: high
+    src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 232
+    quote: 4    Rear Wheel                 19   Dust Bag
+maintenance:
+- task: Clean the tank and check the dust bag
+  steps:
+  - Clear the tank after every use and leave it to dry before putting back the power head. Change the dust bag when full.
+  refs:
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 467
+    quote: 2) Clear all dirt or debris from the collection tank after each use. Allow to dry
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 468
+    quote: '   before replacing the power head. Do not use cleaning agents or solvents;'
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 497
+    quote: replace or clean cartridge filters as necessary. Replace full dust bags to prevent
+- task: Service the dry filters
+  steps:
+  - Gently tap or brush loose dirt from the cartridge and pre-filter.
+  refs:
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 473
+    quote: 1. Cleaning Cartridge Filter & Pre-filter
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 474
+    quote: Remove the filter and clean by gently tapping or brushing off dirt. For optimal performance
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 475
+    quote: it is recommended to replace the old filter with a new filter regularly.
+- task: Switch to wet pickup and clean the foam filter
+  steps:
+  - For liquids, leave out the dust bag and replace the cartridge and pre-filter with the foam filter.
+  - Wash the foam filter in mild soapy water. Rinse it with clean water and air-dry completely before storage or refitting.
+  refs:
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 304
+    quote: 7. For wet vacuuming, replace the cartridge filter and pre-filter with the foam filter
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 305
+    quote: '   supplied. Do not use a dust bag when wet vacuuming. If the foam filter is not'
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 477
+    quote: 2. Cleaning Foam Filter
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 478
+    quote: Remove the foam filter and use a mild soap and water solution to wash and rinse with
+  - src: vacmaster-vq1030siwdc-110-guide-20261230-328
+    loc: line 479
+    quote: clean water (Fig. 14). Allow filter to air dry completely before storing or reinstalling.

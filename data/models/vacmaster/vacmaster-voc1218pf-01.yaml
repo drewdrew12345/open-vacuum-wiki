@@ -1,0 +1,95 @@
+kind: model
+tier: A
+id: vacmaster-voc1218pf-01
+brand: vacmaster
+name: Vacmaster WD18 AG | Garden & Artificial Grass Vacuum Cleaner
+model_number:
+  v: VOC1218PF-01
+  src: vacmaster-voc1218pf-01-oem-20261210
+  quote: VOC1218PF-01
+  conf: high
+  loc: line 220
+type: wet_dry
+subtype: portable
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p2
+- vacmaster-voc1218pf-01-oem-20261210
+- vacmaster-voc1218pf-01-guide-20261230-327
+status: stub
+family: vacmaster-voc1218pf-01-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '18'
+    unit: L
+    src: vacmaster-voc1218pf-01-oem-20261210
+    loc: lines 227 and 228, model line 220
+    quote: Tank Size 18L
+    conf: high
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: vacmaster-voc1218pf-01-oem-20261210
+    loc: lines 253 and 254, model line 220
+    quote: Cord Length 10m
+    conf: high
+  weight_kg:
+    v: '4.4'
+    unit: kg
+    src: vacmaster-voc1218pf-01-oem-20261210
+    loc: lines 259 and 260, model line 220
+    quote: Weight 4.4kg
+    conf: high
+  voltage_v:
+    v: 220-240
+    conf: high
+    src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 424
+    quote: '     Motor                                                                        220-240V~50Hz'
+    unit: V
+consumables:
+- kind: filter
+  name: Washable cartridge filter
+  standard_fit:
+    v: Washable Cartridge Filter
+    conf: high
+    src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 355
+    quote: '     1. Cleaning Washable Cartridge Filter & Nylon Pre-filter'
+- kind: filter
+  name: Nylon pre-filter
+  standard_fit:
+    v: Nylon Pre-filter
+    conf: high
+    src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 355
+    quote: '     1. Cleaning Washable Cartridge Filter & Nylon Pre-filter'
+maintenance:
+- task: Clean the cartridge and nylon pre-filter
+  steps:
+  - Tap or brush off loose dirt. Wash both filters with mild soap and water, rinse with clean water and let them air-dry before refitting them.
+  refs:
+  - src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 355
+    quote: '     1. Cleaning Washable Cartridge Filter & Nylon Pre-filter'
+  - src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 356
+    quote: '     1) Remove the filter and clean by gently tapping or brushing dirt off. For optimal performance it is'
+  - src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 358
+    quote: '     2) Use a mild soap and water solution to wash cartridge filter and nylon pre-filter and rinse with'
+  - src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 359
+    quote: '        clean water. Allow the filters to air dry before re-installing (Fig. 19 & 20).'
+- task: Empty the tank
+  steps:
+  - Clear the tank after each use. Wait for it to dry before replacing the power head.
+  refs:
+  - src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 350
+    quote: '     2) Clear all dirt or debris from the collection tank after each use. Allow to dry before replacing the'
+  - src: vacmaster-voc1218pf-01-guide-20261230-327
+    loc: line 351
+    quote: '        power head. Do not use cleaning agents or solvents; these may damage the appliance.'

@@ -1,0 +1,66 @@
+kind: model
+tier: A
+id: dewalt-dxv12p
+brand: dewalt
+name: DeWALT DXV12P
+model_number:
+  v: DXV12P
+  conf: high
+  quote: DXV12P DeWALT 12 Gallon Poly Wet/Dry Vacuum   $139.99
+  src: alton-dewalt-wet-dry-catalog-20261224
+  loc: line 79
+type: wet_dry
+type_basis:
+  v: Wet/Dry
+  conf: high
+  quote: DXV12P DeWALT 12 Gallon Poly Wet/Dry Vacuum   $139.99
+  src: alton-dewalt-wet-dry-catalog-20261224
+  loc: line 79
+sources:
+- dewalt-dxv12p-20261128
+- alton-dewalt-wet-dry-catalog-20261224
+- dewalt-dxv12p-parts-pm25-20261229
+status: stub
+family: dewalt-dxv12p-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: 12
+    unit: gal
+    conf: high
+    quote: DXV12P DeWALT 12 Gallon Poly Wet/Dry Vacuum   $139.99
+    src: alton-dewalt-wet-dry-catalog-20261224
+    loc: line 79
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: dewalt-dxv12p-parts-pm25-20261229
+    loc: line 59, model line 39
+    quote: 'Hose Length: 7'''
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: DXVC6910
+    src: dewalt-dxv12p-parts-pm25-20261229
+    loc: line 62
+    quote: 'Cartridge Filter: DXVC6910, DXVC6912, DXVC6914'
+    conf: high
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: DXVC6912
+    src: dewalt-dxv12p-parts-pm25-20261229
+    loc: line 62
+    quote: 'Cartridge Filter: DXVC6910, DXVC6912, DXVC6914'
+    conf: high
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: DXVC6914
+    src: dewalt-dxv12p-parts-pm25-20261229
+    loc: line 62
+    quote: 'Cartridge Filter: DXVC6910, DXVC6912, DXVC6914'
+    conf: high

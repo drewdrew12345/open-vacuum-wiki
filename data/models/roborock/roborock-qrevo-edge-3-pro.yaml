@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: roborock-qrevo-edge-3-pro
+brand: roborock
+name: Roborock Qrevo Edge 3 Pro Robot Vacuum and Mop with Hot Water Mopping & Intelligent Dock
+model_number:
+  v: Qrevo Edge 3 Pro
+  src: roborock-auto-catalogue
+  loc: store record 8192240484470
+  quote: Roborock Qrevo Edge 3 Pro Robot Vacuum and Mop with Hot Water Mopping & Intelligent Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: "Product name. Regulatory model number unconfirmed."
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot
+  src: roborock-auto-catalogue
+  loc: store record 8192240484470
+  quote: Roborock Qrevo Edge 3 Pro Robot Vacuum and Mop with Hot Water Mopping & Intelligent Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 352*350*79.8 mm
+    src: roborock-auto-qrevo-edge-3-pro
+    loc: line 406, heading line 404, store record 8192240484470
+    quote: 'Robot (W × D × H): 352*350*79.8 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Robot only, in width, depth and height order.
+  weight_kg:
+    v: '4.96'
+    src: roborock-auto-qrevo-edge-3-pro
+    loc: line 408, heading line 404, store record 8192240484470
+    quote: 'Net Weight: Robot 4.96kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: kg
+listed_attributes:
+- label: Robot & Dock (W × D × H)
+  value: 402*494*450 mm
+- label: Dock (W × D × H)
+  value: 402*494*450 mm
+- label: Rated Power
+  value: 60W
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-qrevo-edge-3-pro
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Qrevo Edge 3 Pro
+sources:
+- roborock-auto-catalogue
+- roborock-auto-qrevo-edge-3-pro
+status: stub
+family: roborock-qrevo-edge-3-pro-family
+inherit_from_family: false
+accuracy: sourced

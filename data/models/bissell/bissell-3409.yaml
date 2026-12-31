@@ -1,0 +1,94 @@
+kind: model
+tier: A
+id: bissell-3409
+brand: bissell
+name: BISSELL Multiclean Allergen Pet Rewind Upright Vacuum 3409
+model_number:
+  v: '3409'
+  conf: high
+  quote: Model No. 3409
+  src: bissell-wb-3409-20250616215640
+  loc: line 14
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: bissell-wb-3409-20250616215640
+  loc: line 14 and title
+  quote: Model No. 3409
+  conf: high
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3409-20250616215640
+- bissell-guide-64-cb6495915a-20261230
+status: stub
+family: bissell-3409-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wb-3409-20250616215640
+    loc: lines 19 and 20, model line 37
+    quote: Power Cord Length 25'
+    conf: high
+  motor_current_a:
+    v: '7.5'
+    unit: A
+    src: bissell-wb-3409-20250616215640
+    loc: lines 21 and 22, model line 37
+    quote: Power Rating 7.5 Amps
+    conf: high
+  hose_length_ft:
+    v: '8.5'
+    unit: ft
+    src: bissell-wb-3409-20250616215640
+    loc: lines 31 and 32, model line 37
+    quote: Hose Length 8.5'
+    conf: high
+  cleaning_width_in:
+    v: '11.75'
+    unit: in
+    src: bissell-wb-3409-20250616215640
+    loc: lines 53 and 54, model line 37
+    quote: Cleaning Path Width 11.75"
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-wb-3409-20250616215640
+    loc: lines 61 and 62, model line 37
+    quote: Dirty Tank Capacity 1.0 L
+    conf: high
+  weight_lb:
+    v: '15.5'
+    unit: lb
+    src: bissell-wb-3409-20250616215640
+    loc: lines 81 and 82, model line 37
+    quote: Weight 15.5 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: bissell-guide-64-cb6495915a-20261230
+    loc: line 61
+    quote: '                                                                                                                                                    Every Purchase Saves Pets™                                                                          7. Pre-Motor Filter'
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-motor filter
+  standard_fit:
+    src: bissell-guide-64-cb6495915a-20261230
+    loc: line 117
+    quote: '                                                                                                                                                                                                                                                         Post-Motor Filter'
+    v: Post-Motor Filter
+    conf: high
+maintenance:
+- task: Dry the filters before reassembly
+  steps:
+  - Let the filters and other components dry before reassembling the dirt tank. Never run the vacuum with damp filters.
+  refs:
+  - src: bissell-guide-64-cb6495915a-20261230
+    loc: line 33
+    quote: Using Your Vacuum                                                                                             • Do not operate vacuum with damp or wet filters. Allow components to dry before reassembling the dirt tank.                              Cleaning the Inner Cyclone Separator. ............4

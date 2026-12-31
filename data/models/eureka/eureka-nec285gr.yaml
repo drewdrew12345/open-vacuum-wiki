@@ -1,0 +1,67 @@
+kind: model
+tier: B
+id: eureka-nec285gr
+brand: eureka
+name: Eureka NEC285GR
+model_number:
+  v: NEC285GR
+  src: eureka-auto-nec285gr
+  loc: line 203
+  quote: NEC285GR
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: eureka-auto-nec285gr
+  loc: line 203 and title
+  quote: NEC285GR
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 10.04"L x 10.12"W x 49.61"H
+    src: eureka-auto-nec285gr
+    loc: lines 204 and 205, model line 203
+    quote: Product Dimensions 10.04"L x 10.12"W x 49.61"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '5.5'
+    unit: lb
+    src: eureka-auto-nec285gr
+    loc: lines 206 and 207, model line 203
+    quote: Item Weight 5.5 Pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: HEPA Filter
+    src: eureka-auto-nec285gr
+    loc: lines 212 and 213, model line 203
+    quote: Filter Type HEPA Filter
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Runtime Unit
+  value: 50 minutes
+- label: Surface Recommendation
+  value: Hard Floor
+- label: Capacity
+  value: 0.5 Liters
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/nec285gr
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEC285GR
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nec285gr
+status: partial

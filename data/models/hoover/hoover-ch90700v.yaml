@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: hoover-ch90700v
+brand: hoover
+name: Hoover ALO HVRPWR BRUSHLESS MOTOR 15 UPRIGHT BARE CH90700V
+model_number:
+  v: CH90700V
+  conf: high
+  quote: CH90700V
+  src: hoover-us-ch90700v-20261211
+  loc: line 335
+type: upright
+subtype: commercial
+region: US
+listed_attributes:
+- label: Safety Rated
+  value: UL
+- label: Headlight
+  value: 'Yes'
+- label: On Demand Wand
+  value: 'Yes'
+- label: Onboard Tools
+  value: All Tools On Board
+- label: Performance Check Indicator
+  value: 'Yes'
+- label: Fingertip Controls
+  value: 'Yes'
+- label: Cordless
+  value: 'Yes'
+- label: Assembled Unit Depth
+  value: 11.5 In
+- label: Assembled Unit Height
+  value: 45 In
+- label: Assembled Unit Width
+  value: 15 In
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/hvrpwr-brushless-motor-15-upright-bare
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - CH90700V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-ch90700v
+- hoover-us-ch90700v-20261211
+status: stub
+family: hoover-ch90700v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '15'
+    unit: in
+    src: hoover-auto-ch90700v
+    loc: line 367, heading line 364, store record 9109554364567
+    quote: Cleaning Path15 In
+    conf: high
+  voltage_v:
+    v: '40'
+    unit: V
+    src: hoover-auto-ch90700v
+    loc: line 378, heading line 364, store record 9109554364567
+    quote: Battery Volts40 Volts
+    conf: high

@@ -1,0 +1,95 @@
+kind: model
+tier: A
+id: dreame-f9
+brand: dreame
+family: dreame-f9-family
+name: "Dreame Robot Vacuum-Mop F9"
+model_number:
+  v: "F9"
+  src: dreame-manual-f9-20261218
+  loc: "line 1"
+  quote: "Dreame Robot Vacuum-Mop F9"
+  conf: high
+type: robot
+type_basis:
+  v: "Robot"
+  src: dreame-manual-f9-20261218
+  loc: "line 1"
+  quote: "Dreame Robot Vacuum-Mop F9"
+  conf: high
+sources:
+- dreame-manual-f9-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dustbin filter
+  standard_fit:
+    src: dreame-manual-f9-20261218
+    loc: line 395
+    quote: '     Dust Bin and Filter'
+    v: Filter
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    src: dreame-manual-f9-20261218
+    loc: line 446
+    quote: 2. Empty the remaining water in the water tank and keep it dry naturally.   • Pad should be cleaned before each use. It is recommended to change the mop pad
+    v: mop pad
+    conf: high
+  interval:
+    src: dreame-manual-f9-20261218
+    loc: line 447
+    quote: '                                                                              every 3 to 6 months.'
+    v: 3 to 6 months
+    conf: high
+maintenance:
+- task: Clean the dustbin and filter
+  steps:
+  - Rinse the dustbin and filter with clean water. Keep detergent off the filter and allow at least 24 hours for it to dry completely before refitting.
+  refs:
+  - src: dreame-manual-f9-20261218
+    loc: line 407
+    quote: '                                                                                 4. Wash the dust bin and filter with water, and then place it aside to'
+  - src: dreame-manual-f9-20261218
+    loc: line 408
+    quote: '                                                                                 dry fully before reinstalling it.'
+  - src: dreame-manual-f9-20261218
+    loc: line 422
+    quote: '                                                                                 • Only clean water should be used to clean the filter. Do not use detergent.'
+  - src: dreame-manual-f9-20261218
+    loc: line 423
+    quote: '                                                                                 • Filter must be fully dry before use (allow at least 24 hours).'
+specs:
+  motor_power_w:
+    v: '40'
+    unit: W
+    src: dreame-manual-f9-20261218
+    loc: line 596
+    quote: '       Rated Power                     40W'
+    conf: high
+    note: Rated power of the robot.
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: dreame-manual-f9-20261218
+    loc: line 594
+    quote: '       Rated Voltage                   14.4V'
+    conf: high
+  battery:
+    v: '5200'
+    unit: mAh
+    src: dreame-manual-f9-20261218
+    loc: line 590
+    quote: '       Battery                         14.4 V     5200 mAh(Rated Capacity)                   Rated Input             100-240 V ~ 50/60 Hz 0.5 A'
+    conf: high
+    note: Rated capacity of the robot battery.
+  wifi_band:
+    v: '2.4'
+    unit: GHz
+    src: dreame-manual-f9-20261218
+    loc: line 592
+    quote: '       Wireless Connectivity           Wi-Fi IEEE 802.11b/g/n 2.4 GHz                        Rated Output            19.8 V    1A'
+    conf: high

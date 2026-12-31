@@ -1,0 +1,139 @@
+kind: model
+tier: A
+id: narwal-freo-z-ultra
+brand: narwal
+family: narwal-freo-z-ultra-family
+name: "Narwal Freo Z Ultra"
+model_number:
+  v: "Freo Z Ultra"
+  src: narwal-manual-freo-z-ultra-20261218
+  loc: "line 8"
+  quote: "Narwal Freo Z Ultra Robot Vacuum and Mop"
+  conf: high
+type: robot
+type_basis:
+  v: "Robot"
+  src: narwal-manual-freo-z-ultra-20261218
+  loc: "line 8"
+  quote: "Narwal Freo Z Ultra Robot Vacuum and Mop"
+  conf: high
+sources:
+- narwal-manual-freo-z-ultra-20261218
+- narwal-auto-catalogue
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust bin filter
+  standard_fit:
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 193
+    quote: '                                                                                                                                                                                  Dust bin filter'
+    v: Dust bin filter
+    conf: high
+- kind: bag
+  name: Base station dust bag
+  standard_fit:
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 207
+    quote: Base station dust bag × 1                 Baseboard cleaning module × 1                       Baseboard rag × 3
+    v: Base station dust bag
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 217
+    quote: '                                                                                                                     Mop pad × 2'
+    v: Mop pad
+    conf: high
+- kind: filter
+  name: Clean water tank sponge filter
+  standard_fit:
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 265
+    quote: '                                                         Clean water tank sponge filter                            Press and hold for 2s                    Restart mapping'
+    v: Clean water tank sponge filter
+    conf: high
+- kind: filter
+  name: Dust bin filter
+  replacement_name:
+    v: Dust Bin Filter for Flow/Freo Z Ultra/Freo X Ultra/ Freo X Plus/Freo Pro/Freo Z10/Freo Z10 Ultra/Freo X10 Pro (2 pcs)
+    src: narwal-auto-catalogue
+    loc: store record 7680524222645
+    quote: Dust Bin Filter for Flow/Freo Z Ultra/Freo X Ultra/ Freo X Plus/Freo Pro/Freo Z10/Freo Z10 Ultra/Freo X10 Pro (2 pcs)
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  replacement_name:
+    v: Narwal Mop Pad for  Freo Z Ultra/Freo X Ultra/Freo Pro/Freo/Freo Z10/Freo Z10 Ultra/Freo X10 Pro
+    src: narwal-auto-catalogue
+    loc: store record 7680518488245
+    quote: Narwal Mop Pad for  Freo Z Ultra/Freo X Ultra/Freo Pro/Freo/Freo Z10/Freo Z10 Ultra/Freo X10 Pro
+    conf: high
+maintenance:
+- task: Remove a used base station bag
+  steps:
+  - Open the front of the station. Pull the purple ring in the direction shown by the arrow to take out the dust bag, then discard it.
+  refs:
+  - src: narwal-manual-freo-z-ultra-20261218
+    loc: line 346
+    quote: Connect and bind the robot in the App                                    Replace the base station dust bag
+  - src: narwal-manual-freo-z-ultra-20261218
+    loc: line 347
+    quote: Download the Narwal App and follow the instructions for                  •Remove the base station front cover.
+  - src: narwal-manual-freo-z-ultra-20261218
+    loc: line 348
+    quote: connecting and binding the robot.                                        •Pull the purple ring in the direction of the arrow to pull
+  - src: narwal-manual-freo-z-ultra-20261218
+    loc: line 349
+    quote: 'Note:                                                                      out and discard the dust bag.'
+specs:
+  weight_kg:
+    v: '4.5'
+    unit: kg
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 370
+    quote: '•set cleaning parameters based on the environmental data collected by sensors;                                                        Weight: 4.5 kg                                Weight: 12.3 kg'
+    conf: high
+    note: Robot only. The 12.3 kg value is for the base station.
+  battery:
+    v: '5000'
+    unit: mAh
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 416
+    quote: '                                                                                                                                      Rated Capacity, Rated Energy:                 5000mAh, 72Wh'
+    conf: high
+    note: Rated battery capacity.
+  battery_wh:
+    v: '72'
+    unit: Wh
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 416
+    quote: '                                                                                                                                      Rated Capacity, Rated Energy:                 5000mAh, 72Wh'
+    conf: high
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 377
+    quote: '                                                                                                                                      Rated voltage: 14.4V                          Rated output: 20V    2.0A'
+    conf: high
+    note: Rated voltage of the robot.
+  motor_power_w:
+    v: '65'
+    unit: W
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 378
+    quote: 'Start cleaning task                                                                                                                   Rated power: 65W                              Rated power:'
+    conf: high
+    note: Rated power of the robot.
+  dimensions:
+    v: 355*350*109.6
+    unit: mm
+    src: narwal-manual-freo-z-ultra-20261218
+    loc: line 368
+    quote: '                                                                                                                                      Dimensions: 355*350*109.6 mm                  Dimensions: 430.8*462*388.3 mm'
+    conf: high
+    note: Robot only.

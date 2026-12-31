@@ -1,0 +1,114 @@
+kind: model
+id: bissell-steam-shot-39n7
+brand: bissell
+family: bissell-steam-shot
+name: BISSELL Steam Shot handheld steam cleaner (39N7 / 2994 series)
+model_number:
+  v: 39N7
+  src: bissell-39n7a-guide
+  loc: p.1
+  quote: SERIES 2994, 39N7
+  conf: high
+type: steam_mop
+subtype: handheld_steamer
+type_basis:
+  v: HANDHELD STEAM CLEANER
+  src: bissell-39n7a-guide
+  loc: p.1
+  quote: STEAM SHOT™ HANDHELD STEAM CLEANER AND SANITIZER
+  conf: high
+  note: machine type as printed in the cited user guide
+region: US
+variants: []
+specs:
+  water_tank_capacity:
+    v: '300'
+    unit: mL
+    src: bissell-39n7a-guide
+    loc: p.6
+    quote: DO NOT FILL WITH MORE THAN 300 mL or 10 oz
+    conf: high
+    note: maximum fill stated by the guide
+  heat_up_time:
+    v: 2 to 3
+    unit: min
+    src: bissell-39n7a-guide
+    loc: p.8
+    quote: After 2 to 3 minutes, the
+    conf: high
+consumables: []
+parts: []
+issues:
+- symptom: 'SAFETY RECALL (2024): steam or hot water may escape - burn hazard'
+  causes:
+  - cause: 'Recalled product: Model Series 39N7 and 2994'
+    fix: Stop using it immediately and contact BISSELL for the recall remedy (see the recall notice).
+  - cause: 'Which units: model number on the rating label on the bottom'
+    fix: Check the label against the model list in the notice.
+  refs:
+  - src: hc-steamshot-recall-2024
+    loc: p.1
+    quote: Steam or hot water may escape from the recalled Steam Shot™ Handheld Steam Cleaner while heating or during use, posing a burn hazard.
+  - src: hc-steamshot-recall-2024
+    loc: p.1
+    quote: Model Series 39N7 and 2994
+- symptom: Reduced steam or no steam
+  causes:
+  - cause: No water in tank
+    fix: Pour in 300 mL / 10 oz of distilled water; do not overfill.
+  - cause: Water tank overfilled
+    fix: Depressurize and empty the tank safely, then refill to the stated amount.
+  - cause: Mineral deposits clogging the internal valve
+    fix: Contact BISSELL.
+  refs:
+  - src: bissell-39n7a-guide
+    loc: p.10
+    quote: No water in tank.
+  - src: bissell-39n7a-guide
+    loc: p.10
+    quote: Water tank overfilled.
+  - src: bissell-39n7a-guide
+    loc: p.10
+    quote: Mineral deposits from hard
+maintenance:
+- task: Depressurize before refilling or emptying
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug and wait 5 minutes.
+  - Press the steam trigger until no more steam comes out; the tank is now depressurized.
+  - Push down and turn the safety cap counter-clockwise; use an oven mitt if it is still hot.
+  refs:
+  - src: bissell-39n7a-guide
+    loc: p.7
+    quote: the water tank MUST be depressurized before opening the safety cap
+- task: After-cleaning care
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug, wait 5 minutes and release any remaining pressure.
+  - Remove and rinse the tools; hand-wash the fabric-steamer cloth (no softener or bleach).
+  - Wipe the body with a damp cloth.
+  refs:
+  - src: bissell-39n7a-guide
+    loc: p.9
+    quote: Wipe down machine with
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-39n7a-guide
+- hc-steamshot-recall-2024
+status: partial
+todo:
+- The guide gives no wattage, cord length, steam temperature or weight.
+- Recall remedy details (refund / credit amounts) differ by country and are not recorded here; follow the linked notice or BISSELL.
+cleaning_methods:
+- method: steam
+  via: native
+  basis: oem_term
+  claim:
+    v: Your handheld steam cleaner features a water tank with a boiler system
+    src: bissell-39n7a-guide
+    loc: p.6
+    quote: Your handheld steam cleaner features a water tank with a boiler system
+    conf: high

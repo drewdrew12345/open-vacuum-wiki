@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: vacmaster-scm301
+brand: vacmaster
+name: Vacmaster® 30 Series Mini Carpet & Upholstery Cleaner
+model_number:
+  v: SCM301
+  src: vacmaster-scm301-oem-20261210
+  quote: '                          SCM301 0101'
+  conf: high
+  loc: line 11
+type: carpet_cleaner
+subtype: portable_spot
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manua-ls-vacuum-cleaners
+- vacmaster-scm301-oem-20261210
+status: stub
+family: vacmaster-scm301-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    conf: high
+    quote: 'Rated Voltage: 120V AC'
+    src: vacmaster-scm301-oem-20261210
+    loc: line 180
+  motor_current_a:
+    v: '3.5'
+    unit: A
+    conf: high
+    quote: 'Nominal Current: 3.5A'
+    src: vacmaster-scm301-oem-20261210
+    loc: line 182
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - Rinse the dirty water tank with clean water after every use.
+  refs:
+  - src: vacmaster-scm301-oem-20261210
+    loc: line 431
+    quote: water tank. To keep the spot cleaner functioning properly, rinse out the dirty water
+  - src: vacmaster-scm301-oem-20261210
+    loc: line 432
+    quote: tank with clean water after each use.
+parts:
+- name: Dirty water tank (0101)
+  category: recovery_tank
+  part_number:
+    src: vacmaster-scm301-oem-20261210
+    loc: line 243
+    quote: '      Dirty Water Tank                    671049102'
+    v: '671049102'
+    conf: high
+- name: Clean water tank (0101)
+  category: solution_tank
+  part_number:
+    src: vacmaster-scm301-oem-20261210
+    loc: line 244
+    quote: '      Clean Water Tank                    671049104'
+    v: '671049104'
+    conf: high

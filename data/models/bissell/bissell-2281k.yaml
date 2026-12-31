@@ -1,0 +1,90 @@
+kind: model
+tier: A
+id: bissell-2281k
+brand: bissell
+name: BISSELL Pet Hair Eraser Turbo Pro 2281K
+model_number:
+  v: 2281K
+  src: bissell-us-guide-2281k-20261211
+  loc: p.1
+  quote: 2281K Series
+  conf: high
+type: upright
+sources:
+- bissell-vacuumsrus-api-p5
+- bissell-us-guide-2281k-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: 2281K Series
+  src: bissell-us-guide-2281k-20261211
+  loc: lines 6 and 19
+family: bissell-2281k-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Felt and foam pre-motor filters
+  standard_fit:
+    src: bissell-us-guide-2281k-20261211
+    loc: line 429
+    quote: '                                                       Both Pre-Motor Felt and Foam Filters are'
+    v: felt and foam
+    conf: high
+  interval:
+    src: bissell-us-guide-2281k-20261211
+    loc: line 437
+    quote: '      NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for filter replacements.'
+    v: 3 to 6 months
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-2281k-20261211
+    loc: line 447
+    quote: Clean/Replace Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-us-guide-2281k-20261211
+    loc: line 480
+    quote: ' NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for filter replacements.'
+    v: 3 to 6 months
+    conf: high
+maintenance:
+- task: Maintain the pre-motor and post-motor filters
+  steps:
+  - Wash the felt and foam with mild detergent, rinse and squeeze out the water. Dry fully before refitting.
+  - Tap dust off the pleated filter inside a bin. Do not wash it. Replace both filter stages every three to six months.
+  refs:
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 429
+    quote: '                                                       Both Pre-Motor Felt and Foam Filters are'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 430
+    quote: '                                                       washable. Clean with mild detergent, rinse'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 431
+    quote: '                                                       and squeeze all excess water. Allow filters'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 432
+    quote: '                                                       to dry completely before reinserting. Return'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 437
+    quote: '      NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for filter replacements.'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 474
+    quote: '                                                  filter back into place. The pleated filter'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 475
+    quote: '                                                  may NOT be washed. If dust/debris'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 476
+    quote: ' Twist filter counter-clockwise to                accumulates, gently tap the filter on the'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 477
+    quote: ' unlock and remove from vacuum.                   inside of a trash container.'
+  - src: bissell-us-guide-2281k-20261211
+    loc: line 480
+    quote: ' NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for filter replacements.'

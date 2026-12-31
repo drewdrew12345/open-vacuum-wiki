@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: dreame-h16-flexreach
+brand: dreame
+family: dreame-h16-flexreach-family
+name: "Dreame H16 FlexReach"
+model_number:
+  v: "H16 FlexReach"
+  src: dreame-manual-h16-flexreach-20261218
+  loc: "line 1"
+  quote: "H16 FlexReach"
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Wet and Dry Vacuum"
+  src: dreame-manual-h16-flexreach-20261218
+  loc: "lines 1 and 2"
+  quote: "H16 FlexReach"
+  conf: high
+sources:
+- dreame-manual-h16-flexreach-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    src: dreame-manual-h16-flexreach-20261218
+    loc: line 450
+    quote: remove the filter, and rinse    floating dust on the filter       reinstall it into the used water
+    v: filter
+    conf: high
+maintenance:
+- task: Clean the tank filter
+  steps:
+  - Tap the filter gently to clear dust. If dirty, rinse it with water. Dry it completely before putting it back in the used water tank lid.
+  refs:
+  - src: dreame-manual-h16-flexreach-20261218
+    loc: line 449
+    quote: 1. Pour dirty water out,        2. Gently knock off the           3. After fully drying the filter,
+  - src: dreame-manual-h16-flexreach-20261218
+    loc: line 450
+    quote: remove the filter, and rinse    floating dust on the filter       reinstall it into the used water
+  - src: dreame-manual-h16-flexreach-20261218
+    loc: line 451
+    quote: tank and tank cover with        surface. When the filter is       tank cover. Insert used water
+  - src: dreame-manual-h16-flexreach-20261218
+    loc: line 452
+    quote: clean water.                    dirty and needs washing,          tank cover into the tank.
+  - src: dreame-manual-h16-flexreach-20261218
+    loc: line 453
+    quote: '                                rinse it with water.'
+specs:
+  voltage_v:
+    src: dreame-manual-h16-flexreach-20261218
+    loc: line 653
+    quote: '  Rated Voltage          21.6 V             Rated Power            400 W'
+    v: '21.6'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: dreame-manual-h16-flexreach-20261218
+    loc: line 653
+    quote: '  Rated Voltage          21.6 V             Rated Power            400 W'
+    v: '400'
+    conf: high
+    unit: W

@@ -1,0 +1,85 @@
+kind: model
+tier: A
+id: roborock-s6-pure
+brand: roborock
+name: Roborock S6 Pure
+model_number:
+  v: S6 Pure
+  src: roborock-s6-pure-manual-20261218
+  loc: line 1
+  quote: Roborock S6 Pure Robot Vacuum
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-s6-pure-manual-20261218
+  loc: line 1
+  quote: Roborock S6 Pure Robot Vacuum
+  conf: high
+sources:
+- roborock-gap-roborock-s6
+- roborock-s6-pure-manual-20261218
+status: stub
+family: roborock-s6-pure-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  battery:
+    v: 14.4V/5200mAh lithium battery
+    src: roborock-s6-pure-manual-20261218
+    loc: line 791
+    quote: '     Battery               14.4V/5200mAh lithium battery                   Rated power       28W'
+    conf: high
+    note: "Robot battery. The 28 W rating is for the dock."
+  weight_kg:
+    v: 3.2
+    src: roborock-s6-pure-manual-20261218
+    loc: line 794
+    quote: '     Weight                Approx. 3.2kg                                   Rated input       100-240VAC'
+    conf: high
+    unit: kg
+    note: Robot weight. The 100-240 VAC figure is the dock input and is not stored.
+  voltage_v:
+    v: 14.4
+    src: roborock-s6-pure-manual-20261218
+    loc: line 800
+    quote: '     Rated voltage         14.4VDC                                         Rated frequency   50-60Hz'
+    conf: high
+    unit: V
+    note: Robot rated voltage.
+  motor_power_w:
+    v: 58
+    src: roborock-s6-pure-manual-20261218
+    loc: line 803
+    quote: '     Rated power           58W'
+    conf: high
+    unit: W
+    note: Robot rated power.
+consumables:
+- kind: filter
+  name: Air filter
+  standard_fit:
+    src: roborock-s6-pure-manual-20261218
+    loc: line 212
+    quote: '               Air ﬁlter                    ·Fast ﬂashing: Connecting'
+    v: Air ﬁlter
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  standard_fit:
+    src: roborock-s6-pure-manual-20261218
+    loc: line 268
+    quote: '                 Mop cloth'
+    v: Mop cloth
+    conf: high
+maintenance:
+- task: Clean the mop cloth
+  steps:
+  - After mopping, remove the mopping module, drain the remaining water and clean the cloth to prevent mildew or odors.
+  refs:
+  - src: roborock-s6-pure-manual-20261218
+    loc: line 424
+    quote: ·Remove the mopping module after mopping, empty residual water and clean
+  - src: roborock-s6-pure-manual-20261218
+    loc: line 425
+    quote: ' the mop cloth to prevent mildew or unpleasant odors.'

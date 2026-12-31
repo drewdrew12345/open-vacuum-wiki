@@ -1,0 +1,53 @@
+kind: model
+tier: A
+id: gtech-multi-atf036
+brand: gtech
+name: Gtech Multi ATF036
+model_number:
+  v: ATF036
+  conf: high
+  quote: Multi ATF036 Manual
+  src: gtech-wb-atf036-20260521081953
+  loc: line 244
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: gtech-wb-atf036-20260521081953
+  loc: line 244 and title
+  quote: Multi ATF036 Manual
+  conf: high
+sources:
+- gtech-web-multi-mk2
+- gtech-wb-atf036-20260521081953
+status: stub
+family: gtech-multi-atf036-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '22'
+    unit: V
+    src: gtech-web-multi-mk2
+    loc: line 262, model line 259
+    quote: Battery Voltage    22V
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: gtech-web-multi-mk2
+    loc: line 265, model line 259
+    quote: Charging Time    4 hours
+    conf: high
+  weight_kg:
+    v: '1.5'
+    unit: kg
+    src: gtech-web-multi-mk2
+    loc: line 267, model line 259
+    quote: Weight    1.5kg
+    conf: high
+  battery:
+    v: Rechargeable Lithium-ion
+    src: gtech-web-multi-mk2
+    loc: line 263, model line 259
+    quote: Battery Type    Rechargeable Lithium-ion
+    conf: high

@@ -1,0 +1,68 @@
+kind: model
+tier: A
+id: bissell-2897
+brand: bissell
+name: BISSELL Pet Hair Eraser Slim Corded Vacuum Cleaner 2897
+model_number:
+  v: '2897'
+  conf: high
+  quote: Model No. 2897
+  src: bissell-wb-2897-20250315204033
+  loc: line 18
+type: handheld
+sources:
+- bissell-part-1623102-20261231
+- bissell-part-1624521-20261230
+- bissell-auto-sitemap
+- bissell-wb-2897-20250315204033
+status: stub
+family: bissell-2897-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '27'
+    unit: ft
+    src: bissell-wb-2897-20250315204033
+    loc: lines 22 and 23, model line 42
+    quote: Power Cord Length 27'
+    conf: high
+  motor_current_a:
+    v: '4.2'
+    unit: A
+    src: bissell-wb-2897-20250315204033
+    loc: lines 24 and 25, model line 42
+    quote: Power Rating 4.2 Amps
+    conf: high
+  dust_cup_capacity:
+    v: '0.5'
+    unit: L
+    src: bissell-wb-2897-20250315204033
+    loc: lines 66 and 67, model line 42
+    quote: Dirty Tank Capacity 0.5 L
+    conf: high
+  weight_lb:
+    v: '9.25'
+    unit: lb
+    src: bissell-wb-2897-20250315204033
+    loc: lines 84 and 85, model line 42
+    quote: Weight 9.25 lbs
+    conf: high
+parts:
+- name: ChaCha Lime brush roll
+  category: brush_roll
+  part_number:
+    v: '1624521'
+    src: bissell-part-1624521-20261230
+    loc: line 24, part data series 2897
+    quote: Model No. 1624521
+    conf: high
+consumables:
+- kind: filter
+  name: Corded Slim filter
+  part_number:
+    v: '1623102'
+    src: bissell-part-1623102-20261231
+    loc: line 24, part data series 2897
+    quote: Model No. 1623102
+    conf: high

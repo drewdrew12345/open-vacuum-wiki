@@ -1,0 +1,90 @@
+kind: model
+id: sebo-airbelt-d4-premium
+brand: sebo
+family: sebo-airbelt-d
+name: SEBO AIRBELT D4 Premium
+model_number:
+  v: 90940AM
+  src: sebo-d-parts
+  loc: line 162
+  quote: '                      54   42                                                          #90940AM D4 Premium, #90940FC D4 Premium'
+  conf: high
+type: canister
+region: US/CA
+variants:
+- label: Onyx (Black) (USA)
+  number:
+    v: 90940AM
+    src: sebo-d-parts
+    loc: line 162
+    quote: '                      54   42                                                          #90940AM D4 Premium, #90940FC D4 Premium'
+    conf: high
+- label: Onyx (Black) (Canada)
+  number:
+    v: 90940FC
+    src: sebo-d-parts
+    loc: line 162
+    quote: '                      54   42                                                          #90940AM D4 Premium, #90940FC D4 Premium'
+    conf: high
+- label: Arctic White (USA)
+- label: Arctic White (Canada)
+  number:
+    v: 90941FC
+    src: sebo-d-parts
+    loc: line 155
+    quote: '                                                                     7                 #90941FC D4 Premium'
+    conf: high
+- label: Red (Canada)
+  number:
+    v: 90948FC
+    src: sebo-d-parts
+    loc: line 171
+    quote: '                                                                                       #90948FC D4 Premium'
+    conf: high
+inherit_from_family: true
+sources:
+- sebo-d-manual
+- sebo-d-parts
+status: partial
+consumables:
+- kind: bag
+  name: AeraPure filter bags
+  part_number:
+    src: sebo-d-parts
+    loc: line 101
+    quote: '                                                               27                       6 8120AM     AeraPure™ filter bag'
+    v: 8120AM
+    conf: high
+- kind: filter
+  name: Microfilter box D
+  part_number:
+    src: sebo-d-parts
+    loc: line 96
+    quote: '                                                     26                                 4 8191AM     Microfilter box D'
+    v: 8191AM
+    conf: high
+maintenance:
+- task: Respond to the bag or clog light
+  steps:
+  - Switch off and unplug the vacuum. Check for a full bag, a clog or a very dirty filter. Replace a full bag or clear the obstruction.
+  refs:
+  - src: sebo-d-manual
+    loc: line 512
+    quote: When the “BAG FULL OR CLOG” indicator, located on top of the canister (12), turns orange, air-                     Figure 9
+  - src: sebo-d-manual
+    loc: line 513
+    quote: flow is reduced due to a full bag, a clog in the airflow pathway, or an excessively dirty filter. Turn
+  - src: sebo-d-manual
+    loc: line 515
+    quote: the power off, unplug the machine and immediately insert a new bag (see page 12) or remove the                9
+  - src: sebo-d-manual
+    loc: line 516
+    quote: clog (see page 14).
+specs:
+  sound_dba:
+    v: '63'
+    unit: dBA
+    src: sebo-d-manual
+    loc: line 52
+    quote: '        Sound level                    63 dBA'
+    conf: high

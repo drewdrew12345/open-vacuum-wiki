@@ -1,0 +1,66 @@
+kind: model
+tier: A
+id: vacmaster-vf409
+brand: vacmaster
+name: Vacmaster 4-Gallon* 5 Peak HP† Household Wet/Dry Vac
+model_number:
+  v: VF409
+  src: vacmaster-vf409-oem-20261210
+  quote: '                  VF409'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vf409-oem-20261210
+status: stub
+family: vacmaster-vf409-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vf409-oem-20261210
+    loc: line 554
+    quote: ' 18      VFF51       Foam Wet Filter                        1'
+    v: VFF51
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vf409-oem-20261210
+    loc: line 555
+    quote: ' 19      VFCF        Cartridge Filter                       1'
+    v: VFCF
+    conf: high
+- kind: filter
+  name: HEPA Exhaust Filter
+  part_number:
+    src: vacmaster-vf409-oem-20261210
+    loc: line 557
+    quote: ' 21      VFHF        HEPA Exhaust Filter                    1'
+    v: VFHF
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vf409-oem-20261210
+    loc: line 496
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vf409-oem-20261210
+    loc: line 497
+    quote: 3. Allow filter to air dry before installing and using again.
+specs:
+  tank_capacity_gal:
+    v: '4'
+    unit: gal
+    src: vacmaster-vf409-oem-20261210
+    loc: line 10
+    quote: '                 4 Gallon'
+    conf: high
+    note: Nominal tank size.

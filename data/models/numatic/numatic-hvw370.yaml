@@ -1,0 +1,80 @@
+kind: model
+tier: B
+id: numatic-hvw370
+brand: numatic
+name: Numatic Henry Wash HVW370
+model_number:
+  v: HVW370
+  src: numatic-auto-hvw370
+  loc: JSON-LD
+  quote: 'title: Henry Wash HVW370'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: carpet_cleaner
+subtype: box_extractor
+type_basis:
+  v: Carpet Cleaning
+  src: numatic-auto-hvw370
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > HomeCare > Carpet Cleaning > Henry Wash'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-hvw370
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '10.6'
+    unit: kg
+    src: numatic-auto-hvw370
+    loc: spec table
+    quote: 'Weight: 10.6 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 360 mm x 370 mm x 510 mm
+    src: numatic-auto-hvw370
+    loc: spec table
+    quote: 'Dimensions: 360 mm x 370 mm x 510 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.9 m
+- label: Airflow
+  value: 49 l/s
+- label: Filter Type
+  value: N/A
+- label: Bottle Capacity
+  value: 0.5 L
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Wet
+  value: 9 L
+- label: Extraction Capacity
+  value: 6 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/henry-wash-hvw370/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HVW370
+sources:
+- numatic-auto-hvw370
+status: partial

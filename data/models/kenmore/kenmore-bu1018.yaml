@@ -1,0 +1,83 @@
+kind: model
+id: kenmore-bu1018
+brand: kenmore
+family: kenmore-bu-series
+name: Kenmore Elite BU1018
+model_number:
+  v: BU1018
+  src: kenmore-bu1018-manual
+  quote: BU1018
+  conf: high
+  loc: line 14
+type: upright
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: kenmore-web-pet-friendly-bagged-upright-vacuum
+    loc: line 140
+    quote: 'EXTENDED REACH: Extension wand extends to 10ft for a floor-to-ceiling clean plus the vacuum has an extra-long 30ft cord for less interruptions'
+    conf: high
+  bag_capacity:
+    v: '3.3'
+    unit: L
+    src: kenmore-web-pet-friendly-bagged-upright-vacuum
+    loc: line 142
+    quote: 'BAGGED DESIGN WITH XL CAPACITY: Dust bag holds 3.3 liters of debris, so you don’t have to deal with dirty dust cups ever again'
+    conf: high
+  filtration:
+    v: HEPA
+    src: kenmore-web-pet-friendly-bagged-upright-vacuum
+    loc: line 135
+    quote: 'COMPLETELY SEALED SYSTEM: AllergenSeal™† System with HEPA filtration traps 99.97% of dust and particles down to 0.3 microns inside your vacuum, keeping them out of the air you breathe'
+    conf: high
+  brush_roll_design:
+    v: DIRECT DRIVE
+    src: kenmore-web-pet-friendly-bagged-upright-vacuum
+    loc: line 136
+    quote: '3-MOTOR DIRECT DRIVE SYSTEM: Combination of two motors in the nozzle with no belts to change plus an Inducer Motor for powerful suction'
+    conf: high
+    note: The nozzle has two motors and no belts to change.
+consumables:
+- kind: filter
+  name: Exhaust Filter
+  part_number:
+    src: kenmore-bu1018-manual
+    loc: line 162
+    quote: Exhaust Filter                    20-53296
+    v: 20-53296
+    conf: high
+- kind: bag
+  name: Dust Bag (2-pack)
+  part_number:
+    src: kenmore-bu1018-manual
+    loc: line 163
+    quote: Dust Bag (2-pack)                 20-53293
+    v: 20-53293
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack)
+  part_number:
+    src: kenmore-bu1018-manual
+    loc: line 164
+    quote: Dust Bag (6-pack)                 20-53294
+    v: 20-53294
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-bu1018-manual
+    loc: line 711
+    quote: dust escape. Do not reuse dust bag.
+inherit_from_family: false
+sources:
+- kenmore-bu1018-manual
+- kenmore-web-pet-friendly-bagged-upright-vacuum
+status: stub
+todo: []

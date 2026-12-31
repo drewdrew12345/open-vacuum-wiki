@@ -1,0 +1,29 @@
+name: Missing model
+description: A vacuum model the wiki does not list yet
+title: "Missing model: <brand> <model number>"
+labels: [missing-model]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! We add a model only when the maker's own page, manual or listing prints its model number.
+        Maintainers: `python3 tools/add_model.py c --brand BRAND --model MODEL --url URL` adds it as Tier C
+        (see README, "Missing a model?"). Parts-store or reseller listings are not used as sources.
+  - type: input
+    id: brand
+    attributes: {label: Brand, placeholder: "Roborock"}
+    validations: {required: true}
+  - type: input
+    id: model
+    attributes: {label: Model number exactly as printed, placeholder: "S6 MaxV"}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes:
+      label: Official source (maker's product page, manual or support page)
+      placeholder: "https://..."
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (other names, region, years sold)

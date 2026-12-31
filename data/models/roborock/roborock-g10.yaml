@@ -1,0 +1,92 @@
+kind: model
+id: roborock-g10
+brand: roborock
+family: roborock-g10
+name: Roborock G10
+model_number:
+  v: G10
+  src: roborock-oem-g10-20261110
+  loc: line 1
+  quote: 石头自清洁扫拖机器人 G10
+  conf: high
+type: robot
+subtype: robot_vacuum_mop
+region: CN
+aliases: []
+variants: []
+specs:
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: roborock-oem-g10-20261110
+    loc: line 641
+    quote: '        额定电压                14.4V'
+    conf: high
+  motor_power_w:
+    v: '68'
+    unit: W
+    src: roborock-oem-g10-20261110
+    loc: line 643
+    quote: '        额定功率                68W'
+    conf: high
+  weight_kg:
+    v: '4.7'
+    unit: kg
+    src: roborock-oem-g10-20261110
+    loc: line 637
+    quote: '        产品重量                约 4.7kg'
+    conf: high
+  battery:
+    src: roborock-oem-g10-20261110
+    loc: line 635
+    quote: '        电   池               14.4V/5200mAh 锂离子电池                （Pb）     （Hg）      （Cd）   (Cr(VI))   （PBB）'
+    v: 14.4V/5200mAh
+    conf: high
+consumables:
+- kind: filter
+  name: Washable top filter
+  standard_fit:
+    src: roborock-oem-g10-20261110
+    loc: line 180
+    quote: '                                                 上置可水洗滤网'
+    v: 上置可水洗滤网
+    conf: high
+- kind: mop_pad
+  name: Antibacterial vibrating mop cloth
+  standard_fit:
+    src: roborock-oem-g10-20261110
+    loc: line 192
+    quote: '                 抗菌震动拖布'
+    v: 抗菌震动拖布
+    conf: high
+- kind: filter
+  name: Cleaning tray filter
+  standard_fit:
+    src: roborock-oem-g10-20261110
+    loc: line 217
+    quote: '                          清洗槽滤网'
+    v: 清洗槽滤网
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the washable filter and mop cloth
+  steps:
+  - Clean the top filter every two weeks. Dry it completely before refitting, and replace it every six to twelve months.
+  - Clean the mop cloth as needed and replace it every three to six months.
+  refs:
+  - src: roborock-oem-g10-20261110
+    loc: line 448
+    quote: 清洁模式调节                                         上置可水洗滤网          每 2 周清理         每 6-12 个月
+  - src: roborock-oem-g10-20261110
+    loc: line 449
+    quote: 4 档清扫吸力｜ 3 档擦地强度｜ 3 档洗布模式｜定制模式                 抗菌震动拖布           按需清理            每 3-6 个月
+  - src: roborock-oem-g10-20261110
+    loc: line 539
+    quote: 上置可水洗滤网                              3. 晾晒滤网到干透，并装回使用。
+inherit_from_family: false
+accuracy: sourced
+sources:
+- roborock-oem-g10-20261110
+status: stub
+todo: []

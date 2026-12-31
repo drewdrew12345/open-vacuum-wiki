@@ -1,0 +1,129 @@
+kind: model
+id: kenmore-du1040
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU1040
+model_number:
+  v: DU1040
+  src: kenmore-du1040-manual
+  quote: 'Model/Modelo/Modèle: DU1040'
+  conf: high
+  loc: line 11
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-web-kenmore-featherlite-bagless-upright-vacuum
+  loc: line 105 and title
+  quote: DU1040
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: kenmore-web-kenmore-featherlite-bagless-upright-vacuum
+    loc: line 161, model line 123
+    quote: Cord Length (ft.)            25'
+    conf: high
+  hose_length_ft:
+    v: '6'
+    unit: ft
+    src: kenmore-web-kenmore-featherlite-bagless-upright-vacuum
+    loc: line 162, model line 123
+    quote: 'Hose Length(ft):            6'''
+    conf: high
+  cleaning_width_in:
+    v: '10'
+    unit: in
+    src: kenmore-web-kenmore-featherlite-bagless-upright-vacuum
+    loc: line 175, model line 123
+    quote: Cleaning Width (in.)            10"
+    conf: high
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    v: '561055105'
+    src: kenmore-du1040-manual
+    loc: line 153
+    quote: ' Foam Filter                    561055105         561055105'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    v: '561055106'
+    src: kenmore-du1040-manual
+    loc: line 154
+    quote: ' Felt Filter                    561055106         561055106'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: belt
+  name: Belt
+  part_number:
+    v: '571025101'
+    src: kenmore-du1040-manual
+    loc: line 155
+    quote: ' Belt                           571025101         571025101'
+    conf: high
+    note: The US and Canadian columns list the same number.
+parts:
+- name: Brushroll
+  category: brush_roll
+  part_number:
+    v: '571025104'
+    src: kenmore-du1040-manual
+    loc: line 156
+    quote: ' Brushroll                      571025104         571025104'
+    conf: high
+    note: The US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Clean and check the filters
+  steps:
+  - Wash the foam and felt filters monthly in cold water without soap. Squeeze by hand. Let them air-dry for 24 hours before refitting. Replace worn or broken filters, or filters that no longer restore suction after cleaning.
+  - Do not put the foam or felt filters in the dishwasher.
+  refs:
+  - src: kenmore-du1040-manual
+    loc: line 692
+    quote: It is recommended to clean the foam and
+  - src: kenmore-du1040-manual
+    loc: line 693
+    quote: felt filters with cold water every month.
+  - src: kenmore-du1040-manual
+    loc: line 695
+    quote: 'NOTE: When the cleaning of filters no                 Foam Filter'
+  - src: kenmore-du1040-manual
+    loc: line 696
+    quote: longer restores vacuum cleaner suction
+  - src: kenmore-du1040-manual
+    loc: line 697
+    quote: to full power, or the filters are worn or              Felt Filter
+  - src: kenmore-du1040-manual
+    loc: line 698
+    quote: broken, replace the filters. To purchase
+  - src: kenmore-du1040-manual
+    loc: line 713
+    quote: 3. Wash with cold water only. DO NOT             4. Replace foam and felt filters into the
+  - src: kenmore-du1040-manual
+    loc: line 714
+    quote: '   use detergent or soap. Squeeze by hand           vacuum cleaner.'
+  - src: kenmore-du1040-manual
+    loc: line 715
+    quote: '   and allow to air dry. Allow all filters to'
+  - src: kenmore-du1040-manual
+    loc: line 716
+    quote: '   dry 24 hours before putting back into'
+  - src: kenmore-du1040-manual
+    loc: line 717
+    quote: '   vacuum cleaner.'
+  - src: kenmore-du1040-manual
+    loc: line 721
+    quote: DO NOT wash in the dishwasher.
+inherit_from_family: false
+sources:
+- kenmore-du1040-manual
+- kenmore-web-kenmore-featherlite-bagless-upright-vacuum
+status: stub
+todo: []

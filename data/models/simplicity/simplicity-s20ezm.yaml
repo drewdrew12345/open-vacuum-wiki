@@ -1,0 +1,209 @@
+kind: model
+id: simplicity-s20ezm
+brand: simplicity
+family: simplicity-allergy
+name: Simplicity Allergy S20EZM
+model_number:
+  v: S20EZM
+  src: simplicity-s20ezm-us-20261223
+  loc: line 35
+  quote: S20EZM
+  conf: high
+type: upright
+region: US
+variants: []
+specs:
+  filtration:
+    v: HEPA media
+    conf: medium
+    quote: HEPA media bag and filter catch particles 0.3 microns or smaller
+    src: simplicity-s20ezm-us-20261223
+    loc: line 37
+  handle_design:
+    v: two positions
+    conf: high
+    quote: The handle has two positions – upright for storage and
+    src: simplicity-s20ezm-manual
+    loc: line 200
+    note: "Stand the handle upright for storage and recline it for cleaning."
+  edge_cleaning_side:
+    v: right side
+    conf: high
+    quote: '  stationary furniture. For maximum edge cleaning, position the right side of the'
+    src: simplicity-s20ezm-manual
+    loc: line 237
+    note: "Keep the right side of the vacuum along the wall, as seen from the operating position."
+  floor_guards:
+    v: Rubber wheels and bumper guard
+    conf: high
+    quote: Rubber wheels and bumper guard help protect floors and baseboards.
+    src: simplicity-s20ezm-us-20261223
+    loc: line 55
+  weight_lb:
+    v: '16'
+    unit: lb
+    src: simplicity-s20ezm-us-20261223
+    loc: lines 77 and 78, model line 35
+    quote: Weight (lb) 16
+    conf: high
+consumables:
+- kind: bag
+  name: HEPA media bags (6 per package)
+  type_code: null
+  bag_type: null
+  interval:
+    v: when it is 2/3 full
+    conf: high
+    quote: '     • Replace the bag when it is 2/3 full.'
+    src: simplicity-s20ezm-manual
+    loc: line 442
+  part_number:
+    v: SAH-6
+    conf: high
+    quote: SAH-6
+    src: simplicity-s20ezm-bags-20261223
+    loc: line 35
+- kind: filter
+  name: HEPA media and secondary filter set
+  type_code: null
+  bag_type: null
+  interval:
+    v: once a year or as needed
+    conf: high
+    derived: Translated from the French instructions on printed page 10. The English instructions on line 444 give the same interval.
+    quote: ' • Remplacez les filtres une fois par an ou selon les besoins.'
+    src: simplicity-s20ezm-manual
+    loc: line 969
+  part_number:
+    v: SF20EZM
+    conf: high
+    note: "Set of HEPA media and secondary filters."
+    quote: '                                                               Part # SF20EZM'
+    src: simplicity-s20ezm-manual
+    loc: line 160
+- kind: belt
+  name: Belt (2 per package)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    v: EZM-B2
+    conf: high
+    note: "Two belts per pack."
+    quote: '      Part # EZM-B2, 2 per package'
+    src: simplicity-s20ezm-manual
+    loc: line 162
+parts: []
+issues:
+- symptom: Full bag indicator turns red
+  causes:
+  - cause: The bag is full
+    fix: Turn the controls off and unplug the vacuum before changing the bag. Simplicity recommends replacing it when it is two-thirds full.
+  - cause: A blockage may be restricting airflow
+    fix: If the bag is not full, check the hose for a clog with the vacuum switched off and unplugged.
+  notes: The light can also come on while the dusting brush or crevice tool is in use. Simplicity says you can keep cleaning in that case.
+  refs:
+  - quote: '  The full bag indicator changes to red when the bag is full or when'
+    src: simplicity-s20ezm-manual
+    loc: line 243
+  - quote: '  there is a clog in the vacuum.'
+    src: simplicity-s20ezm-manual
+    loc: line 244
+  - quote: '                                                 • Turn off all controls before unplugging.'
+    src: simplicity-s20ezm-manual
+    loc: line 82
+  - quote: "  1.\t Unplug the vacuum. Remove the bag"
+    src: simplicity-s20ezm-manual
+    loc: line 263
+  - quote: '      compartment cover (Fig.1).'
+    src: simplicity-s20ezm-manual
+    loc: line 264
+  - quote: '     • Replace the bag when it is 2/3 full.'
+    src: simplicity-s20ezm-manual
+    loc: line 442
+  - quote: '       • Si le sac de l’aspirateur n’est pas plein, vérifiez que le'
+    src: simplicity-s20ezm-manual
+    loc: line 764
+  - quote: '         tuyau n’est pas bouché.'
+    src: simplicity-s20ezm-manual
+    loc: line 765
+  - quote: '    • Lorsque vous nettoyez à l’aide d’un accessoire (brosse'
+    src: simplicity-s20ezm-manual
+    loc: line 766
+  - quote: '      dépoussiérante ou accessoires pour fentes), l’indicateur'
+    src: simplicity-s20ezm-manual
+    loc: line 767
+  - quote: '      rouge peut s’allumer. Dans ce cas, continuez d’aspirer.'
+    src: simplicity-s20ezm-manual
+    loc: line 768
+maintenance:
+- task: Replace the secondary filter
+  steps:
+  - Turn off all controls and unplug the vacuum.
+  - Open the bag compartment and take out the bag. Slide the filter out from beneath the bag support.
+  - Fit a new filter, then reinstall the bag and close the compartment. Simplicity says the filters cannot be washed or reused.
+  refs:
+  - quote: '                                                 • Turn off all controls before unplugging.'
+    src: simplicity-s20ezm-manual
+    loc: line 82
+  - quote: How to Change the Secondary Filter
+    src: simplicity-s20ezm-manual
+    loc: line 292
+  - quote: "1.\t Unplug the vacuum. Remove the bag compartment"
+    src: simplicity-s20ezm-manual
+    loc: line 293
+  - quote: '    cover and remove the vacuum bag.'
+    src: simplicity-s20ezm-manual
+    loc: line 295
+  - quote: "2.\t Remove the secondary filter by sliding it out from"
+    src: simplicity-s20ezm-manual
+    loc: line 296
+  - quote: '    under the bag supporter (Fig. 3).'
+    src: simplicity-s20ezm-manual
+    loc: line 297
+  - quote: "3.\t Insert a new filter, replace the bag and bag"
+    src: simplicity-s20ezm-manual
+    loc: line 298
+  - quote: '    compartment cover.'
+    src: simplicity-s20ezm-manual
+    loc: line 299
+  - quote: 'Note: Filters cannot be washed or re-used.'
+    src: simplicity-s20ezm-manual
+    loc: line 300
+inherit_from_family: false
+accuracy: sourced
+sources:
+- simplicity-s20ezm-manual
+- simplicity-s20ezm-page
+- simplicity-s20ezm-pdp-20261211
+- simplicity-s20ezm-us-20261223
+- simplicity-s20ezm-bags-20261223
+status: full
+tier: A
+type_basis:
+  v: Upright
+  src: simplicity-s20ezm-us-20261223
+  loc: lines 35 and 36
+  quote: S20EZM
+  conf: high
+attachments:
+- name: Metal telescopic wand
+  ref:
+    quote: tools, including a metal telescopic wand, stretch
+    src: simplicity-s20ezm-manual
+    loc: line 310
+- name: Stretch hose
+  ref:
+    quote: métal, un tuyau extensible, une brosse à épousseter
+    src: simplicity-s20ezm-manual
+    loc: line 829
+- name: Dusting brush
+  ref:
+    quote: hose, dusting brush and crevice tool.
+    src: simplicity-s20ezm-manual
+    loc: line 311
+- name: Crevice tool
+  ref:
+    quote: hose, dusting brush and crevice tool.
+    src: simplicity-s20ezm-manual
+    loc: line 311

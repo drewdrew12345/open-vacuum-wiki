@@ -1,0 +1,337 @@
+kind: model
+tier: A
+id: hoover-fh62000
+brand: hoover
+name: Hoover SmartWash Pet XL Carpet Cleaner FH62000
+model_number:
+  v: FH62000
+  conf: high
+  quote: FH62000
+  src: hoover-us-fh62000-20261211
+  loc: line 332
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: hoover-auto-fh62000
+  loc: line 335 and title
+  quote: FH62000
+  conf: high
+subtype: upright_extractor
+region: US
+listed_attributes:
+- label: Perfect for Pets
+  value: 'Yes'
+- label: Surface Type
+  value: Carpet and Rugs
+- label: HeatForce
+  value: 'Yes'
+- label: Motor Warranty
+  value: '5'
+- label: Safety Rated
+  value: UL
+- label: Removable Solution Tank
+  value: 'Yes'
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Tank System
+  value: Dual Tank System
+- label: Grip Type
+  value: Comfort Grip Handle
+- label: Fingertip Controls
+  value: 'Yes'
+- label: Removable Brushes
+  value: 'Yes'
+- label: Color
+  value: Gray
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/smartwash-pet-xl
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH62000
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh62000
+- hoover-us-fh62000-20261211
+- hoover-p4-961152326-r0-swxl-mnl-lo-1
+status: stub
+family: hoover-fh62000-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '1'
+    unit: gal
+    src: hoover-auto-fh62000
+    loc: line 411, model line 335
+    quote: Clean Water Capacity1.0 Gallons
+    conf: high
+  dirty_tank_capacity:
+    v: '0.7'
+    unit: gal
+    src: hoover-auto-fh62000
+    loc: line 412, model line 335
+    quote: Dirty Water Capacity0.7 Gallons
+    conf: high
+  cord_length_ft:
+    v: '22'
+    unit: ft
+    src: hoover-auto-fh62000
+    loc: line 421, model line 335
+    quote: Cord Length22 Ft
+    conf: high
+  weight_lb:
+    v: '22.24'
+    unit: lb
+    src: hoover-auto-fh62000
+    loc: line 423, model line 335
+    quote: Product Weight22.24 Lbs
+    conf: high
+maintenance:
+- task: Empty the dirty water tank and rinse its filter
+  steps:
+  - Turn the cleaner off and unplug it. Pull the dirty water tank up by its handle and lift it out at an angle.
+  - Set it on a flat surface, unlatch the lid and empty it. Rinse the tank and let it air dry.
+  - Take out the dirty water tank filter, rinse it and put it back. A clean filter keeps the suction strong.
+  refs:
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 248
+    quote: CLEANING CARPETED                                     described in steps.                              cleanliness of the Brushes and internal Brush       Turn the cleaner off and unplug from electrical
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 249
+    quote: '                                                                                                                                                           outlet.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 263
+    quote: '                                                                                                                                                           Grab the Dirty Water Tank Handle and pull up to'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 264
+    quote: '                                                                                                                                                           release. Remove Tank from carpet cleaner'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 265
+    quote: '                                                                                                                                                           base at an angle.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 284
+    quote: '                                                                                                       1.                                                  Place on a flat surface and unlatch Dirty Water'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 285
+    quote: '                                                                                                                                                           Tank lid to remove top of tank.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 296
+    quote: '                                                      water out once finished with Self-Rinse cycle.                                                       Empty tank, rinse, and allow to air dry. Remove'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 297
+    quote: '                                                                                                                                                           Dirty Water Tank Filter, rinse and reinsert into'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 298
+    quote: 5.                                                                                                                                                         Dirty Water Tank.
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 302
+    quote: 'NOTE:        Keeping the filter clean is criti-'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 303
+    quote: cal to maintain strong suction performance.
+- task: Run the self-rinse cycle with water only
+  steps:
+  - Plug the cleaner in and stand it on the Self-Rinse Tray.
+  - Empty any solution out of the clean water tank. Fill the tank with warm water to the Self-Rinse Tray line.
+  - Press the Self-Rinse button. Repeat until the brushes and brush chamber are clean.
+  - After each extra cycle, empty the dirty water tank and refill the clean water tank to the line. Do not add solution, because the tray can overflow.
+  - Clear hair and debris from the tray and pour out the leftover water.
+  refs:
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 212
+    quote: '                                                                                                       Plug the unit in and place it on the Self-Rinse'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 213
+    quote: '                                                      Pre-spray the area by holding the tool about     Tray.                                               With Handle in upright position, lift up on the'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 218
+    quote: '                                                      8.                                               Ensure Clean Water Tank is filled to the'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 221
+    quote: '                                                                                                       Self-Rinse Tray Line with water only. If your'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 222
+    quote: '                                                                                                       tank still has solution in it from cleaning your'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 223
+    quote: '                                                                                                       carpets, empty the entire tank and refill with'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 227
+    quote: to unit by inserting FIRMLY into Hose Solution                                                         WATER ONLY. If your Clean Water Tank is empty
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 228
+    quote: Port.                                                                                                  or does not reach that line, fill the tank to the
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 229
+    quote: '                                                                                                       SELF-RINSE TRAY Line with warm water.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 241
+    quote: proper suction when NOT cleaning with the                                                              Press the Self-Rinse Button on the screen to
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 242
+    quote: '                                                                                                       start rinsing cycle. The unit will run multiple'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 245
+    quote: properly.                                             11.                                              cycles of dispensing, agitating and suctioning.
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 246
+    quote: '                                                                                                       Repeat until you are satisfied with the             1.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 248
+    quote: CLEANING CARPETED                                     described in steps.                              cleanliness of the Brushes and internal Brush       Turn the cleaner off and unplug from electrical
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 250
+    quote: STAIRS & UPHOLSTERY                                                                                    Chamber.
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 253
+    quote: '                                                 TIP                                                   IMPORTANT: Always empty dirty water from'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 254
+    quote: '                                                                                                       Dirty Water Tank and refill Clean Water Tank'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 256
+    quote: ' cleaning on stairs. To avoid personal injury or                use more than 4 wet strokes over       with water to the Self-Rinse Tray line after'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 257
+    quote: ' damage, and to prevent the cleaner from                        any one area. Always end with dry      each additional cycle. SOLUTION WILL NOT'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 258
+    quote: ' falling, always place cleaner at the bottom of                 strokes.                               IMPROVE YOUR SELF-RINSE CYCLE AND CAN'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 259
+    quote: ' stairs or on floor. Do not place cleaner on                                                           MAKE THE TRAY OVERFLOW. Use your Nozzle'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 294
+    quote: '4.                                                    IMPORTANT: Remove excess hair and debris                                                             4.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 295
+    quote: Attach tool to end of Hose.                           from the base of the tray and dump any excess
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 296
+    quote: '                                                      water out once finished with Self-Rinse cycle.                                                       Empty tank, rinse, and allow to air dry. Remove'
+- task: Clean the nozzle
+  steps:
+  - Unplug the cleaner. Remove and empty both water tanks so they do not leak.
+  - Stand the handle upright. Lift the nozzle release latch while tilting up the foot, then pull the nozzle forward.
+  - Rinse out the debris. Use the Nozzle Clean Out Tool if you need it.
+  refs:
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 213
+    quote: '                                                      Pre-spray the area by holding the tool about     Tray.                                               With Handle in upright position, lift up on the'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 214
+    quote: '                                                      one inch above the carpet while pressing the                                                         Nozzle Release Latch while slightly tilting up'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 216
+    quote: '                                                                                                       2.                                                  the foot of the cleaner, then pull the Nozzle'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 217
+    quote: '                                                                                                                                                           forward to remove from carpet cleaner.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 237
+    quote: '                                                                                                                                                           Rinse debris from Nozzle and use Nozzle Clean'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 238
+    quote: '                                                                                                                                                           Out Tool if needed.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 276
+    quote: '                                                                                                        WARNING:             Risk of personal injury'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 277
+    quote: '                                                                                                        – Brush Rolls may suddenly restart – unplug'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 280
+    quote: '                                                      SELF-RINSING FUNCTION                             before cleaning or servicing.                      3.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 286
+    quote: '                                                                                                       To prevent possible leaking, remove and empty'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 287
+    quote: Attach Hose as instructed above.                       after use and may puddle. To avoid damage       Clean Water Tank and Dirty Water Tank.
+- task: Clean the brushes
+  steps:
+  - Unplug the cleaner first, because the brush rolls can restart suddenly. Take out both water tanks and remove the nozzle.
+  - Grab side A of the brush and pull it up to remove it. Clean the brush under running water.
+  - To refit it, line up side B with the drive gear at an angle. Press tab A down until the brush snaps in.
+  refs:
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 308
+    quote: 'AUTO SHUT OFF                                 WARNING: Risk of personal injury'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 309
+    quote: '                                              – Brush Rolls may suddenly restart – unplug'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 310
+    quote: 'FLOAT: Your carpet cleaner is equipped before cleaning or servicing.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 318
+    quote: '                                                                                                     At an angle, align Side B on the Brush to the'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 320
+    quote: '                                                                                                     drive gear.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 324
+    quote: in place. If misplaced, poor or no suction         To prevent possible leaking, remove Clean
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 325
+    quote: will result. For full suction, it is important     Water Tank and Dirty Water Tank.                            A
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 331
+    quote: '                                                                                                     Press Tab A down until Brush snaps in place.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 335
+    quote: '                                                   With Handle in upright position, lift up on the    sufficient lubrication for their lifetime. The'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 336
+    quote: '                                                   Nozzle Release Latch then pull Nozzle forward      addition of lubricant could cause damage. Do'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 337
+    quote: '                                                   to open or remove from carpet cleaner.             not add lubricant to motor or Brush Rolls.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 349
+    quote: '                                                   Grab Side A and pull up to remove.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 355
+    quote: '                                                   The Brushes can be cleaned under running'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 356
+    quote: '                                                   water.'
+- task: Dry it before storage
+  steps:
+  - Empty the clean water tank, let it air dry and put it back.
+  - Empty the dirty water tank and clean its filter. Rinse the tank and lid, then let them air dry.
+  - Let the brushes and the underside dry fully before the cleaner stands on carpet or wood.
+  - Store it indoors in a dry place that does not freeze.
+  refs:
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 8
+    quote: '                                                                                                                   • Store appropriately indoors in a dry place. Do                        C'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 9
+    quote: '                                                                                                                   not expose machine to freezing temperatures.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 338
+    quote: '                                                                                                      STORAGE: Before storing: Empty Clean Water'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 339
+    quote: '                                                                                                      Tank and let air dry. Replace on cleaner.'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 340
+    quote: '                                                                                                      Empty Dirty Water Tank, clean filter of dirt/'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 341
+    quote: '                                                                                                      debris, rinse tank and lid thoroughly with'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 342
+    quote: '                                                                                                      clean water and let air dry. Allow Brushes'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 343
+    quote: '                                                                                                      and underside of carpet cleaner to air dry'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 344
+    quote: '                                                                           A                          thoroughly before storing carpet cleaner on a'
+  - src: hoover-p4-961152326-r0-swxl-mnl-lo-1
+    loc: line 345
+    quote: '                                                                                                      carpeted or wood surface.'

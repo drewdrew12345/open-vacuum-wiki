@@ -1,0 +1,117 @@
+kind: model
+tier: A
+id: beko-bkk-1194
+brand: beko
+name: Beko BKK 1194
+model_number:
+  v: BKK 1194
+  src: beko-oem-bkk-1194
+  loc: line 2
+  quote: '                          BKK 1194'
+  conf: medium
+type: handheld
+type_basis:
+  v: El Süpürgesi
+  src: beko-oem-bkk-1194
+  loc: lines 2 and 1
+  quote: '                          BKK 1194'
+  conf: medium
+sources:
+- beko-oem-bkk-1194
+status: stub
+family: beko-bkk-1194-family
+inherit_from_family: false
+specs:
+  voltage_v:
+    v: '7.2'
+    unit: V
+    src: beko-oem-bkk-1194
+    loc: line 191
+    quote: '7. Şarj girişi                        Batarya Voltajı : 7.2 V'
+    conf: high
+    note: Battery voltage.
+  charge_time_h:
+    v: '14'
+    unit: h
+    src: beko-oem-bkk-1194
+    loc: line 195
+    quote: '11. Toz fırçası                       Şarj süresi     : 14 saat'
+    conf: high
+  runtime_min:
+    v: '10'
+    unit: min
+    src: beko-oem-bkk-1194
+    loc: line 196
+    quote: '12. Islak emiş ağzı                   Kullanım süresi : 10 dakika'
+    conf: high
+consumables:
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    v: Sünger filtre
+    src: beko-oem-bkk-1194
+    loc: line 194
+    quote: '10. Sünger filtre                     Şarj Çıkışı     : 13.5V 200mA'
+    conf: high
+maintenance:
+- task: Prepare for wet pickup
+  steps:
+  - Remove the foam filter and fit the wet nozzle to the container.
+  - Wash the container after wet pickup.
+  refs:
+  - src: beko-oem-bkk-1194
+    loc: line 259
+    quote: 3.5 Islak süpürme
+  - src: beko-oem-bkk-1194
+    loc: line 260
+    quote: 1. Sünger filtreyi (10) çıkarın.
+  - src: beko-oem-bkk-1194
+    loc: line 261
+    quote: 2. Toz haznesinin (1) ucuna ıslak
+  - src: beko-oem-bkk-1194
+    loc: line 262
+    quote: '   emiş ağzını (12) takın.'
+  - src: beko-oem-bkk-1194
+    loc: line 272
+    quote: '              UYARI: Islak'
+  - src: beko-oem-bkk-1194
+    loc: line 274
+    quote: ' A            süpürme işleminden'
+  - src: beko-oem-bkk-1194
+    loc: line 275
+    quote: '              sonra toz haznesini'
+  - src: beko-oem-bkk-1194
+    loc: line 276
+    quote: '              yıkayın (bkz. 4.2).'
+- task: Wash the container and foam filter
+  steps:
+  - Lift out the filter cassette and remove the foam filter. Tip the dirt into the trash.
+  - Wash the container and foam filter under running water and leave them to dry.
+  refs:
+  - src: beko-oem-bkk-1194
+    loc: line 300
+    quote: 2. Filtre    kasedini      (2)    toz     Cihazın ambalajı, cihazı fiziksel
+  - src: beko-oem-bkk-1194
+    loc: line 301
+    quote: '   haznesinden (1) çıkarın.               hasarlara karşı koruyacaktır.'
+  - src: beko-oem-bkk-1194
+    loc: line 302
+    quote: 3. Filtre kasedinin (2) içinden
+  - src: beko-oem-bkk-1194
+    loc: line 304
+    quote: '   sünger filtreyi (10) çıkarın.'
+  - src: beko-oem-bkk-1194
+    loc: line 306
+    quote: 4. Toz haznesini (1) ters çevirerek
+  - src: beko-oem-bkk-1194
+    loc: line 308
+    quote: '   çöp kutusuna boşaltın.'
+  - src: beko-oem-bkk-1194
+    loc: line 309
+    quote: 5. Toz haznesi (1) ve sünger filtreyi • • Cihazın düşürülmesi durumunda
+  - src: beko-oem-bkk-1194
+    loc: line 310
+    quote: '   (10) akan suyun altında yıkayın        cihaz çalışmayabilir veya kalıcı'
+  - src: beko-oem-bkk-1194
+    loc: line 311
+    quote: '   ve kurumaya bırakın.                   hasar oluşabilir.'

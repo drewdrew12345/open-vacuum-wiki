@@ -1,0 +1,60 @@
+kind: model
+tier: A
+id: irobot-n184020
+brand: irobot
+name: iRobot Roomba Plus 505X Combo robot + AutoWash dock N184020
+model_number:
+  v: N184020
+  src: irobot-wb-n184020-20261006104735
+  quote: 'Item # N184020 n184020'
+  conf: medium
+  loc: line 118
+type: robot
+type_basis:
+  v: robot
+  src: irobot-wb-n184020-20261006104735
+  loc: line 118 and title
+  quote: 'Item # N184020 n184020'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-wb-n184020-20261006104735
+    loc: line 250, answer to line 249
+    quote: 'Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contacts & brushes, and change the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-wayback-n184020-20260731
+- irobot-wb-n184020-20261006104735
+status: stub
+family: irobot-n184020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '9.44'
+    unit: lb
+    src: irobot-wayback-n184020-20260731
+    loc: line 221, model line 114
+    quote: 'Robot Weight (lb): 9.44'
+    conf: high
+  dimensions:
+    v: 14.1 x 13.8 x 4.2
+    unit: in
+    src: irobot-wayback-n184020-20260731
+    loc: line 222, model line 114
+    quote: 'Robot Dimensions (in): 14.1 x 13.8 x 4.2'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-wayback-n184020-20260731
+    loc: line 223, model line 114
+    quote: 'Battery Type: Lithium-ion'
+    conf: high

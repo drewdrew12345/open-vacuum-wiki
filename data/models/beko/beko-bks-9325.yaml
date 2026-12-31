@@ -1,0 +1,161 @@
+kind: model
+tier: A
+id: beko-bks-9325
+brand: beko
+name: Beko BKS 9325
+model_number:
+  v: BKS 9325
+  src: beko-oem-bks-9325
+  loc: line 7
+  quote: BKS 9325
+  conf: medium
+type: wet_dry
+type_basis:
+  v: Islak / Kuru Elektrik Süpürgesi
+  src: beko-oem-bks-9325
+  loc: lines 7 and 1
+  quote: BKS 9325
+  conf: medium
+sources:
+- beko-oem-bks-9325
+status: stub
+family: beko-bks-9325-family
+inherit_from_family: false
+specs:
+  motor_power_w:
+    v: '2400'
+    unit: W
+    src: beko-oem-bks-9325
+    loc: line 196
+    quote: 'A3 : Hava çıkış filtresi                                           Güç                                 : 2400 W Max'
+    conf: high
+    note: Maximum power.
+  voltage_v:
+    v: '230'
+    unit: V
+    src: beko-oem-bks-9325
+    loc: line 195
+    quote: 'A2 : Hava çıkış yuvası                                             Besleme gerilimi                    : 230V~, 50Hz'
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    v: Hava çıkış filtresi
+    src: beko-oem-bks-9325
+    loc: line 196
+    quote: 'A3 : Hava çıkış filtresi                                           Güç                                 : 2400 W Max'
+    conf: high
+- kind: filter
+  name: Motor protection sponge filter
+  standard_fit:
+    v: Sünger filtre
+    src: beko-oem-bks-9325
+    loc: line 200
+    quote: 'A6: Sünger filtre'
+    conf: high
+- kind: filter
+  name: Water filter sponges (pair)
+  standard_fit:
+    v: Su filtresi süngeri
+    src: beko-oem-bks-9325
+    loc: line 205
+    quote: 'B3 : Su filtresi süngeri (2 adet) (Su filtresi'
+    conf: high
+- kind: filter
+  name: Foam disc filter
+  standard_fit:
+    v: Sünger pul filtre
+    src: beko-oem-bks-9325
+    loc: line 409
+    quote: '             Sünger pul filtre motora su ve •• Cihazın veya ambalajının üzerine ağır cisimler'
+    conf: high
+maintenance:
+- task: Clean the tank after every use
+  steps:
+  - Switch off and unplug the vacuum. Detach the hose before emptying the tank.
+  - Clean and dry the clear water tank after each use.
+  refs:
+  - src: beko-oem-bks-9325
+    loc: line 366
+    quote: Temizlik yapmadan önce cihazı kapatın ve fişini
+  - src: beko-oem-bks-9325
+    loc: line 368
+    quote: prizden çekin.
+  - src: beko-oem-bks-9325
+    loc: line 384
+    quote: 1. Şeffaf su tankını (B1) boşaltmadan önce hortum
+  - src: beko-oem-bks-9325
+    loc: line 388
+    quote: '   grubunu çıkarın.                                  •• Periyodik olarak üst gövde grubunun'
+  - src: beko-oem-bks-9325
+    loc: line 379
+    quote: •• Her kullanımdan sonra şeffaf su tankını (B1)                     (çeşmede) yıkanabilir.
+  - src: beko-oem-bks-9325
+    loc: line 380
+    quote: '   temizleyin ve kurutun.'
+- task: Wash the water filter sponges
+  steps:
+  - Lift out the water filter body and remove its sponges.
+  - Wash them in lukewarm soapy water or rinse under a tap. Avoid hot machine washing.
+  - Dry the sponges before reinstalling them.
+  refs:
+  - src: beko-oem-bks-9325
+    loc: line 369
+    quote: '                                                     4. Su filtresi gövdesini (B2) çekerek çıkarın.'
+  - src: beko-oem-bks-9325
+    loc: line 372
+    quote: ' A           kesinlikle benzin, solvent, aşındırıcı                 Su filtresi gövdesi (B2) üzerindeki'
+  - src: beko-oem-bks-9325
+    loc: line 376
+    quote: '             temizleyiciler, metal nesneler veya                    su filtresi süngerlerini (B3) çıkarın.'
+  - src: beko-oem-bks-9325
+    loc: line 377
+    quote: '             sert fırçalar kullanmayın.                             Su filtresi süngerlerini (B3) ılık'
+  - src: beko-oem-bks-9325
+    loc: line 378
+    quote: '                                                                    ve sabunlu suda ya da akar suda'
+  - src: beko-oem-bks-9325
+    loc: line 379
+    quote: •• Her kullanımdan sonra şeffaf su tankını (B1)                     (çeşmede) yıkanabilir.
+  - src: beko-oem-bks-9325
+    loc: line 381
+    quote: '•• Hijyenik nedenlerle ve cihazınızın ömrünün                       UYARI: Yıkadıktan sonra yerine'
+  - src: beko-oem-bks-9325
+    loc: line 385
+    quote: '                                                        A           takmadan önce kurutun. Kesinlikle'
+  - src: beko-oem-bks-9325
+    loc: line 386
+    quote: '                                                                    su filtresi süngerlerini (B3) çamaşır'
+  - src: beko-oem-bks-9325
+    loc: line 387
+    quote: '                                                                    makinesinde sıcak su ile yıkamayın.'
+- task: Clean the motor protection filter and foam disc
+  steps:
+  - Wash the motor protection sponge and foam disc in lukewarm soapy water or rinse under a tap. Do not put them through a hot machine wash.
+  - Let both dry before refitting them.
+  refs:
+  - src: beko-oem-bks-9325
+    loc: line 364
+    quote: '                                                                   UYARI: Sünger filtreyi (A6)'
+  - src: beko-oem-bks-9325
+    loc: line 365
+    quote: '                                                                   ve sünger pul filtreyi çamaşır'
+  - src: beko-oem-bks-9325
+    loc: line 367
+    quote: '                                                                   makinesinde sıcak su ile yıkamayın.'
+  - src: beko-oem-bks-9325
+    loc: line 415
+    quote: '             UYARI: Motor koruyucu sünger'
+  - src: beko-oem-bks-9325
+    loc: line 419
+    quote: '             filtre (A6) ve sünger pul filtre ılık'
+  - src: beko-oem-bks-9325
+    loc: line 420
+    quote: '             ve sabunlu suda ya da akar suda'
+  - src: beko-oem-bks-9325
+    loc: line 421
+    quote: '             yıkanabilir. Yıkadıktan sonra yerine'
+  - src: beko-oem-bks-9325
+    loc: line 422
+    quote: '             takmadan önce kurutun.'

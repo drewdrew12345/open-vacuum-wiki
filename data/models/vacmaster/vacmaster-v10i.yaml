@@ -1,0 +1,114 @@
+kind: model
+tier: A
+id: vacmaster-v10i
+brand: vacmaster
+name: Vacmaster 3-in-1 Robot Vacuum with Self-Empty Station, V10i
+model_number:
+  v: V10I
+  src: vacmaster-v10i-oem-20261210
+  quote: 'Model: V10i'
+  conf: high
+  loc: line 220
+type: robot
+type_basis:
+  v: ROBOT VACUUM CLEANER
+  src: vacmaster-v10i-oem-20261210
+  loc: lines 220 and 10
+  quote: 'Model: V10i'
+  conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-v10i-oem-20261210
+status: stub
+family: vacmaster-v10i-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '30'
+    unit: W
+    conf: high
+    quote: 'Rated Power: 30W'
+    src: vacmaster-v10i-oem-20261210
+    loc: line 219
+  voltage_v:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 218
+    quote: 'Rated Voltage: 14.4VDC'
+    v: '14.4'
+    conf: high
+    unit: V
+    note: Robot rating in DC volts.
+  battery:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 228
+    quote: 'Type: 14.4V rechargeable Lithium-Ion 2600mAh'
+    v: 14.4V rechargeable Lithium-Ion 2600mAh
+    conf: high
+consumables:
+- kind: filter
+  name: High Efficiency Filter
+  part_number:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 386
+    quote: '            High Efficiency Filter                                  611007112'
+    v: '611007112'
+    conf: high
+  interval:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 978
+    quote: High Efficiency Filter    Once every week          Every 3 months
+    v: Every 3 months
+    conf: high
+    note: "Clean weekly. Replacement frequency depends on use. In homes with pets, perform maintenance twice as often."
+- kind: mop_pad
+  name: Mop pad
+  part_number:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 396
+    quote: '                    Mop                                             611007108'
+    v: '611007108'
+    conf: high
+- kind: bag
+  name: Dust Bag
+  part_number:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 397
+    quote: '                  Dust Bag                                          611007116'
+    v: '611007116'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 389
+    quote: '                  Brushroll                                         611007105'
+    v: '611007105'
+    conf: high
+- category: other
+  name: Side brush
+  part_number:
+    src: vacmaster-v10i-oem-20261210
+    loc: line 387
+    quote: '                 Side Brush                                         611007102'
+    v: '611007102'
+    conf: high
+maintenance:
+- task: Clean the filter and brushroll
+  steps:
+  - Clean the high efficiency filter and brushroll weekly. The guide recommends more frequent care in homes with pets.
+  refs:
+  - src: vacmaster-v10i-oem-20261210
+    loc: line 975
+    quote: For homes with pets, maintenance should be doubled in frequency per cycle.
+  - src: vacmaster-v10i-oem-20261210
+    loc: line 977
+    quote: '       Robot Part          Cleaning Frequency        Replacement Frequency'
+  - src: vacmaster-v10i-oem-20261210
+    loc: line 978
+    quote: High Efficiency Filter    Once every week          Every 3 months
+  - src: vacmaster-v10i-oem-20261210
+    loc: line 979
+    quote: Brushroll                 Once every week          Every 4 months

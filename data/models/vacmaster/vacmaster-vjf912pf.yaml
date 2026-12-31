@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: vacmaster-vjf912pf
+brand: vacmaster
+name: Vacmaster Professional 9-GALLON* 4.5 PEAK HP† WET/DRY VACUUM
+model_number:
+  v: VJF912PF
+  src: vacmaster-vjf912pf-oem-20261210
+  quote: '                                    VJF912PF 0202'
+  conf: high
+  loc: p.1
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '9'
+    unit: gal
+    src: vacmaster-vjf912pf-oem-20261210
+    loc: p.1
+    quote: '                          9 Gallon / 9 Galones / 9 Gal (34 L)'
+    conf: high
+    note: "Nominal tank capacity, also given as 34 L."
+  blower:
+    src: vacmaster-vjf912pf-oem-20261210
+    loc: line 536
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature, follow the instructions
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vjf912pf-oem-20261210
+status: stub
+family: vacmaster-vjf912pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vjf912pf-oem-20261210
+    loc: line 737
+    quote: 15     551254103                   Cartridge Filter             1
+    v: '551254103'
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vjf912pf-oem-20261210
+    loc: line 739
+    quote: 17     551002118                  Foam Wet Filter               1
+    v: '551002118'
+    conf: high
+maintenance:
+- task: Empty the collection tank
+  steps:
+  - Empty the tank, then clean and dry it inside and out.
+  refs:
+  - src: vacmaster-vjf912pf-oem-20261210
+    loc: line 516
+    quote: off and remove plug from power supply. Empty the collection tank, clean and dry the inside and
+  - src: vacmaster-vjf912pf-oem-20261210
+    loc: line 517
+    quote: outside before storage.

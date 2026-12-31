@@ -1,0 +1,150 @@
+kind: model
+tier: A
+id: karcher-1-517-301-0
+brand: karcher
+name: Kärcher CVS 65/1 Bp 1.517-301.0
+model_number:
+  v: 1.517-301.0
+  src: karcher-pi-15173010-20261211
+  loc: line 8
+  quote: Order no.                                 1.517-301.0
+  conf: high
+type: sweeper
+subtype: vacuum_sweeper
+type_basis:
+  v: carpet vacuum sweeper
+  src: karcher-pi-15173010-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                 1.517-301.0
+  conf: high
+family: karcher-1-517-301-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-15173010
+- karcher-pi-15173010-20261211
+specs:
+  voltage_v:
+    v: '36'
+    unit: V
+    src: karcher-pi-15173010-20261211
+    loc: line 36
+    quote: Voltage                           V       36
+    conf: high
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: karcher-pi-15173010-20261211
+    loc: line 31
+    quote: Rated input power                 W       300
+    conf: high
+  sound_dba:
+    v: '56'
+    unit: dBA
+    src: karcher-pi-15173010-20261211
+    loc: line 32
+    quote: Sound pressure level              dB(A)   56
+    conf: high
+  dimensions:
+    v: 980 × 675 × 1070
+    unit: mm
+    src: karcher-pi-15173010-20261211
+    loc: line 40
+    quote: Dimensions (L × W × H)            mm      980 × 675 × 1070
+    conf: high
+  battery:
+    src: karcher-pi-15173010-20261211
+    loc: line 33
+    quote: '                                          Lithium-ion exchangeable'
+    v: Lithium-ion
+    conf: high
+  runtime_min:
+    src: karcher-pi-15173010-20261211
+    loc: line 44
+    quote: ■ Up to 60 minutes of continuous operation on a   ■ Automatic prefilter cleaning for dust-free           ■ For uses in noise-sensitive areas and during
+    v: '60'
+    conf: high
+    unit: min
+    note: Up to 60 minutes per charge.
+  dust_cup_capacity:
+    v: '20'
+    unit: L
+    src: karcher-int-15173010
+    loc: line 145, model line 119
+    quote: Container capacity (l)       20
+    conf: high
+status: stub
+consumables:
+- kind: filter
+  name: PTFE flat pleated filter
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 78
+    quote: Flat pleated filter, PTFE                             1 6.907-449.0   Polyester fleece with PTFE coating, dust class M, for Tact² vacuum cleaners. Particularly suitable for 
+    v: 6.907-449.0
+    conf: high
+- kind: filter
+  name: Prefilter
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 86
+    quote: Prefilter                                             3 5.745-280.0   The prefilter of the CVS 65/1 carpet cleaner is cleaned automatically by a scraper. Coarse dirt is      
+    v: 5.745-280.0
+    conf: high
+- kind: bag
+  name: Dust disposal bag set
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 99
+    quote: 'Set of dust disposal bags                             7 2.884-358.0   Dust-free and without coming into direct contact with dirt: The dust disposal bag securely holds the '
+    v: 2.884-358.0
+    conf: high
+parts:
+- category: brush_roll
+  name: Antistatic roller brush package
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 90
+    quote: Reversing rolling mill antistatic packag              4 2.886-002.0   The antistatic roller brush is specially tailored to gentle and thorough carpet cleaning with the CVS   
+    v: 2.886-002.0
+    conf: high
+- category: brush_roll
+  name: Antistatic short-bristle roller brush
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 92
+    quote: Antistatic roller brush, short bristles               5 4.762-686.0   Antistatic roller brush with short bristles, specially designed to pick up fibrous dirt, such as that   
+    v: 4.762-686.0
+    conf: high
+- category: other
+  name: Standard side brush
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 96
+    quote: Standard side brush                                   6 2.884-355.0   The side brush is designed for gentle and deep carpet cleaning with the CVS 65/1 close to the edge. 
+    v: 2.884-355.0
+    conf: high
+- category: battery
+  name: Battery Power 36/50
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 102
+    quote: Battery Power 36/50                                   8 2.445-031.0   36 V / 5.0 Ah Battery Power exchangeable battery with innovative Real Time Technology incl. LCD         
+    v: 2.445-031.0
+    conf: high
+- category: battery
+  name: Battery Power+ 36/75
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 109
+    quote: Battery Power+ 36/75                                  9 2.445-043.0   A capacity of 7.5 Ah guarantees long runtimes for the Battery Power+ 36 V lithium-ion battery.          
+    v: 2.445-043.0
+    conf: high
+- category: battery
+  name: Battery Power+ 36/60
+  part_number:
+    src: karcher-pi-15173010-20261211
+    loc: line 111
+    quote: Battery Power+ 36/60                                 10 2.042-022.0   Extremely powerful Battery Power+ 36 V lithium-ion battery with a capacity of 6.0 Ah for a long         
+    v: 2.042-022.0
+    conf: high

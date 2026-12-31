@@ -1,0 +1,107 @@
+kind: model
+tier: A
+id: vacmaster-uc0101
+brand: vacmaster
+name: Vacmaster UC0101 Bagless Upright
+model_number:
+  v: UC0101
+  src: vacmaster-uc0101-oem-20261210
+  quote: 'Model: UC0101'
+  conf: high
+  loc: line 101
+type: upright
+type_basis:
+  v: Upright Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 166
+  quote: UC0101 | Bagless Upright Vac
+  conf: high
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-uc0101-oem-20261210
+- vacmaster-cleva-us-vacmaster-collection
+status: stub
+family: vacmaster-uc0101-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    conf: high
+    quote: 'Rated Voltage: 120V AC'
+    src: vacmaster-uc0101-oem-20261210
+    loc: line 102
+  motor_current_a:
+    v: '10'
+    unit: A
+    conf: high
+    quote: 'Nominal Current: 10A'
+    src: vacmaster-uc0101-oem-20261210
+    loc: line 104
+consumables:
+- kind: filter
+  name: Primary Filter
+  part_number:
+    src: vacmaster-uc0101-oem-20261210
+    loc: line 170
+    quote: '        Primary Filter                    571003122'
+    v: '571003122'
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    src: vacmaster-uc0101-oem-20261210
+    loc: line 171
+    quote: '             Belt                         571003165'
+    v: '571003165'
+    conf: high
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the cup after each use. Refit the cup and filters before running the vacuum.
+  refs:
+  - src: vacmaster-uc0101-oem-20261210
+    loc: line 543
+    quote: 'Note: For best performance, empty dust cup after every use. Never operate'
+  - src: vacmaster-uc0101-oem-20261210
+    loc: line 544
+    quote: vacuum cleaner without dust cup and filters in place.
+parts:
+- name: Extension wand
+  category: wand
+  part_number:
+    v: '571003110'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371632398615, fit list
+    quote: '571003110'
+    conf: high
+  notes: 'Store title: Vacmaster Extension Wand for UC0101 Upright Vacuum, 571003110'
+- name: Dusting brush
+  category: attachment
+  part_number:
+    v: '571003112'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371632333079, fit list
+    quote: '571003112'
+    conf: high
+  notes: 'Store title: Vacmaster Dusting Brush for UC0101 Upright Vacuum, 571003112'
+- name: Crevice tool
+  category: attachment
+  part_number:
+    v: '571003111'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371632267543, fit list
+    quote: '571003111'
+    conf: high
+  notes: 'Store title: Vacmaster Crevice Tool for UC0101 Upright Vacuum, 571003111'
+- name: Hose
+  category: hose
+  part_number:
+    v: '571003109'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371632464151, fit list
+    quote: '571003109'
+    conf: high
+  notes: 'Store title: Vacmaster Hose for UC0101 Upright Vacuum, 571003109'

@@ -1,0 +1,134 @@
+kind: model
+tier: B
+id: numatic-wv570
+brand: numatic
+name: Numatic WV570 / WVD570
+model_number:
+  v: WV570
+  src: numatic-auto-wv570
+  loc: line 136
+  quote: Simplex One-Motored Model – WV570
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: wet_dry
+subtype: portable
+type_basis:
+  v: Wet or Dry
+  src: numatic-auto-wv570
+  loc: lines 136 and 142
+  quote: Simplex One-Motored Model – WV570
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+  note: "Use the dry filter for dry pickup and the safety float valve for wet pickup."
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-wv570
+    loc: line 150, heading line 149, page title
+    quote: Power Cord      10 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '16.3'
+    unit: kg
+    src: numatic-auto-wv570
+    loc: line 151, heading line 149, page title
+    quote: Weight      16.3 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "Single-motor version."
+  dimensions:
+    v: 415 mm x 415 mm x 645 mm
+    src: numatic-auto-wv570
+    loc: line 154, heading line 149, page title
+    quote: Dimensions      415 mm x 415 mm x 645 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Permatex
+    src: numatic-auto-wv570
+    loc: line 155, heading line 149, page title
+    quote: Filter Type      Permatex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 49 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Wet
+  value: 15 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/wv570/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - WV570
+sources:
+- numatic-auto-wv570
+status: partial
+consumables:
+- kind: filter
+  name: Primary PermaTex Filter
+  part_number:
+    conf: high
+    loc: accessory card 252
+    method: data_layer
+    note: "Available accessory."
+    quote: '604116'
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv570
+    v: '604116'
+  replacement_name:
+    conf: high
+    loc: accessory card 252
+    method: data_layer
+    note: "Available accessory."
+    quote: Primary PermaTex Filter
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv570
+    v: Primary PermaTex Filter
+- kind: bag
+  name: HepaFlo Filter Bags
+  part_number:
+    conf: high
+    loc: accessory card 6873
+    method: data_layer
+    note: "Available accessory."
+    quote: '604017'
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv570
+    v: '604017'
+  replacement_name:
+    conf: high
+    loc: accessory card 6873
+    method: data_layer
+    note: "Available accessory."
+    quote: NVM-3BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv570
+    v: NVM-3BH HepaFlo Filter Bags
+  type_code:
+    conf: high
+    loc: accessory card 6873
+    method: data_layer
+    note: "Available accessory."
+    quote: NVM-3BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv570
+    v: NVM-3BH

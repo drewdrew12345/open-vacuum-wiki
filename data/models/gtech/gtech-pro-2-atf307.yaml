@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: gtech-pro-2-atf307
+brand: gtech
+name: Gtech Pro 2 ATF307
+model_number:
+  v: ATF307
+  conf: high
+  quote: Pro 2 ATF307 Manual
+  src: gtech-wb-atf307-20260812122703
+  loc: line 280
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: gtech-wb-atf307-20260812122703
+  loc: line 280 and title
+  quote: Pro 2 ATF307 Manual
+  conf: high
+sources:
+- gtech-web-pro2
+- gtech-wb-atf307-20260812122703
+status: stub
+family: gtech-pro-2-atf307-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '22'
+    unit: V
+    src: gtech-web-pro2
+    loc: line 267, model line 265
+    quote: Battery Voltage     22V
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: gtech-web-pro2
+    loc: line 270, model line 265
+    quote: Charging Time     4 Hours
+    conf: high
+  weight_kg:
+    v: '2.8'
+    unit: kg
+    src: gtech-web-pro2
+    loc: line 272, model line 265
+    quote: Weight     2.8kg
+    conf: high
+  battery:
+    v: Rechargeable Lithium-ion
+    src: gtech-web-pro2
+    loc: line 268, model line 265
+    quote: Battery Type     Rechargeable Lithium-ion
+    conf: high
+consumables:
+- kind: bag
+  name: Triple-filtered bags
+  standard_fit:
+    src: gtech-wb-atf307-20260812122703
+    loc: line 177
+    quote: 'Triple-Filtered Dust Bags: Hygienic contained disposal'
+    v: Triple-Filtered Dust Bags
+    conf: high

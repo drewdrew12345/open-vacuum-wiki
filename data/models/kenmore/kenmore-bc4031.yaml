@@ -1,0 +1,62 @@
+kind: model
+id: kenmore-bc4031
+brand: kenmore
+family: kenmore-bc-series
+name: Kenmore BC4031
+model_number:
+  v: BC4031
+  src: kenmore-bc4031-manual
+  quote: 'Model/Modelo: BC4031'
+  conf: high
+  loc: line 13
+type: canister
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: "Dust Bag (2-pack) (US)"
+  part_number:
+    src: kenmore-bc4031-manual
+    loc: line 201
+    quote: ' Dust Bag (2-pack)              20-53291'
+    v: 20-53291
+    conf: high
+- kind: bag
+  name: "Dust Bag (6-pack) (US)"
+  part_number:
+    src: kenmore-bc4031-manual
+    loc: line 202
+    quote: ' Dust Bag (6-pack)              20-53292'
+    v: 20-53292
+    conf: high
+- kind: filter
+  name: "HEPA Media Exhaust Filter (US)"
+  part_number:
+    src: kenmore-bc4031-manual
+    loc: line 203
+    quote: ' HEPA Media Exhaust Filter      20-52731'
+    v: 20-52731
+    conf: high
+- kind: filter
+  name: "Motor Safety Filter (US)"
+  part_number:
+    src: kenmore-bc4031-manual
+    loc: line 204
+    quote: ' Motor Safety Filter            20-81002'
+    v: 20-81002
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-bc4031-manual
+    loc: line 892
+    quote: '  replace. See MOTOR SAFETY                   NEVER REUSE A DUST BAG.'
+inherit_from_family: false
+sources:
+- kenmore-bc4031-manual
+status: stub

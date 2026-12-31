@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: bissell-2746
+brand: bissell
+name: BISSELL ICONpet Pro Cordless Vacuum 2746
+model_number:
+  v: '2746'
+  src: bissell-wb-us-guide-2746-20261109
+  loc: p.1
+  quote: MODEL 2746
+  conf: high
+type: stick
+sources:
+- bissell-part-1620762-20261231
+- bissell-part-2792-20261231
+- bissell-wb-us-guide-2746-20261109
+status: stub
+type_basis:
+  v: stick vacuum
+  conf: high
+  quote: MODEL 2746
+  src: bissell-wb-us-guide-2746-20261109
+  loc: lines 2 and 202
+family: bissell-2746-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-Motor Filters
+  standard_fit:
+    src: bissell-wb-us-guide-2746-20261109
+    loc: line 345
+    quote: Pre-Motor Filters
+    v: Pre-Motor Filters
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-wb-us-guide-2746-20261109
+    loc: line 361
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+- kind: filter
+  name: ICONpet pre-motor and post-motor filter pack
+  part_number:
+    v: '2792'
+    src: bissell-part-2792-20261231
+    loc: line 24, part data series 2746
+    quote: Model No. 2792
+    conf: high
+maintenance:
+- task: Wash the pre-motor filter
+  steps:
+  - After each use, rinse the pre-motor filter in warm water and squeeze out the dirt. Leave it to dry for 24 hours and refit only when dry.
+  refs:
+  - src: bissell-wb-us-guide-2746-20261109
+    loc: line 345
+    quote: Pre-Motor Filters
+  - src: bissell-wb-us-guide-2746-20261109
+    loc: line 346
+    quote: For best cleaning performance, always clean your pre-motor filter after each use.
+  - src: bissell-wb-us-guide-2746-20261109
+    loc: line 351
+    quote: ' 1. To clean the pre-motor                     2. Pull filter from the top of                 3. To clean, rinse under warm'
+  - src: bissell-wb-us-guide-2746-20261109
+    loc: line 352
+    quote: ' filter, turn OFF machine and                  the tank. Remove the filter                    water and squeeze to remove'
+  - src: bissell-wb-us-guide-2746-20261109
+    loc: line 353
+    quote: ' remove dirt tank from the                     from the filter frame housing.                 dirt. Lay out for 24 hours, until'
+  - src: bissell-wb-us-guide-2746-20261109
+    loc: line 354
+    quote: ' hand vacuum.                                  Tap the filter against the side                completely dry. Make sure'
+specs:
+  charge_time_h:
+    src: bissell-wb-us-guide-2746-20261109
+    loc: line 202
+    quote: Before first use, make sure to fully charge your stick vacuum for 4 hours to get a full charge.
+    v: '4'
+    conf: high
+    unit: h
+    note: Initial charge.
+parts:
+- name: ICONpet hard floor brush roll
+  category: brush_roll
+  part_number:
+    v: '1620762'
+    src: bissell-part-1620762-20261231
+    loc: line 24, part data series 2746
+    quote: Model No. 1620762
+    conf: high

@@ -1,0 +1,3238 @@
+# Dirt Devil family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: dirtdevil
+note: 'Family checklist for Dirt Devil (brand id dirtdevil; Royal Appliance Mfg. Co. 1984-2003, then TTI Floor Care; Dirt Devil Europe under Royal Appliance International /
+  Dirt Devil GmbH). Built 2026-11-05 from the dirtdevil.com store products.json (current range; title/product_type/SKU only), the Wayback CDX index of archived dirtdevil.com
+  /products/details/<sku>/<slug>/ URLs (historic/discontinued US range), the Manua.ls Dirt Devil category indexes, and a Wayback snapshot of the ManualsLib Dirt Devil vacuum
+  index (live ManualsLib served a Cloudflare challenge). Coverage 2 (2026-11-07): Vacuums and More schematic-models.json + Vacuums R-Us Dirt Devil parts-diagram API (577 names;
+  M-prefix prints of existing M#### pages and lettered colorways of already-filed bases were not added as new pages), dirtdevil.com products.json recapture (SD20000VR Simplistik
+  Stick Vacuum), and a dedicated Wayback CDX of /products/details/<sku>/<slug>/. Every new row is Tier C: model number/name as printed, a type only where the cited wording names
+  stick / hand vac / upright / canister / carpet washer / spot scrubber / steam mop / sweeper / robot; never a retailer or index spec. Handheld is exclusively handheld with no
+  wand; detachable-handheld sticks stay sticks (2-in-1 / 3-in-1 wording never typed handheld). Existing dirtdevil pages count as present; Royal-lane pages that already cover Dirt
+  Devil-index rows are reused (see covered in tools/gap_sources.yaml). Coverage 3 (2026-11-10, review repair): Internet Archive item titles plus DjVu full-text recaptures
+  (manual-library discovery) and one Wayback playback of a dirtdevil.com product-page body (M085460; toolbar included, not an id_ snapshot). Official dirtdevil.com
+  products.json recapture and instructional-manuals page named no new whole-machine keys (UD76200V/UD76210V/UD20121V held as V-suffixes of existing pages). BG-1 dropped
+  (product name of existing M3200). M3310 dropped (covered by royal-m3310). M5050-7 held as a suffix of Infinity Excell M5050 already covered by royal-infinity-excell.
+  MAGNUM MPR typed canister from the manual full-text (not from the item-title Carpet Cleaner wording). Handheld remains exclusively handheld with no wand; sticks with
+  detachable handhelds stay sticks. Retailer specs never treated as validated.'
+sources:
+  dirtdevil-products-json-20261105:
+    kind: maker_document
+    era: current
+    url: https://dirtdevil.com/products.json?limit=250&page=1
+  dirtdevil-wayback-cdx-products:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.dirtdevil.com/product/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=5000
+  dirtdevil-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/dirt-devil
+  dirtdevil-manua-ls-robot-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/dirt-devil
+  dirtdevil-manua-ls-dustbusters:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/dustbusters/dirt-devil
+  dirtdevil-manua-ls-steam-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/steam-cleaners/dirt-devil
+  dirtdevil-manua-ls-brooms:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/brooms/dirt-devil
+  dirtdevil-manua-ls-not-categorized:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/not-categorized/dirt-devil
+  dirtdevil-manualslib-wayback-20260311:
+    kind: manual_library
+    era: both
+    url: https://web.archive.org/web/20260311040121/https://www.manualslib.com/brand/dirt-devil/vacuum-cleaner.html
+  dirtdevil-vam-schematic-models-20261107:
+    kind: parts_diagram
+    era: historic
+    url: https://evacuumsandmore.com/cdn/shop/t/16/assets/schematic-models.json?v=125994902044364136011793907582
+  dirtdevil-vacuumsrus-api-dirt-devil-p1:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=dirt-devil&per_page=100&page=1
+  dirtdevil-vacuumsrus-api-dirt-devil-p2:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=dirt-devil&per_page=100&page=2
+  dirtdevil-vacuumsrus-api-dirt-devil-p3:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=dirt-devil&per_page=100&page=3
+  dirtdevil-vacuumsrus-api-dirt-devil-p4:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=dirt-devil&per_page=100&page=4
+  dirtdevil-vacuumsrus-api-dirt-devil-p5:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=dirt-devil&per_page=100&page=5
+  dirtdevil-vacuumsrus-api-dirt-devil-p6:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=dirt-devil&per_page=100&page=6
+  dirtdevil-products-json-20261107:
+    kind: maker_document
+    era: current
+    url: https://dirtdevil.com/products.json?limit=250&page=1
+  dirtdevil-wayback-cdx-products-details-20261107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.dirtdevil.com/products/details/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=8000
+  dirtdevil-ia-search-20261110:
+    kind: encyclopedia
+    era: historic
+    url: https://archive.org/advancedsearch.php?q=title%3A(%22dirt+devil%22)+AND+(vacuum+OR+cleaner+OR+manual+OR+guide)&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=mediatype&output=json&rows=200&page=1
+  dirtdevil-ia-m3310-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7121375
+  dirtdevil-ia-m5050-7-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7207683
+  dirtdevil-ia-m8000-8-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7199552
+  dirtdevil-ia-magnum-mpr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7287695
+  dirtdevil-ia-cv1800-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-c623cd92-afb2-2b54-0d33-8200fbf80401
+  dirtdevil-ia-cv3200-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-6437992
+  dirtdevil-ia-m7123-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7203463
+  dirtdevil-ia-bg-1-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7287700
+  dirtdevil-wayback-m085460-20261110:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20150924114101/http://dirtdevil.com/products/details/m085460/nla-11-amp-featherlite-hardshell-magnum-blue/
+  dirtdevil-ia-m266-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7205692
+  dirtdevil-ia-m219-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7205693
+  dirtdevil-ia-f65-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-b522701a-8746-4ce4-8bcf-98cf6f567560
+  dirtdevil-ia-y05-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-396436fc-5259-4ce5-b720-d96ac22f65da
+  dirtdevil-products-json-20261110:
+    kind: maker_document
+    era: current
+    url: https://dirtdevil.com/products.json?limit=250&page=1
+  dirtdevil-instructional-manuals-20261110:
+    kind: maker_document
+    era: current
+    url: https://dirtdevil.com/pages/instructional-manuals
+  dirtdevil-ia-magnum-mpr-djvu-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7287695/7287695_djvu.txt
+  dirtdevil-ia-cv1800-djvu-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsonline-id-c623cd92-afb2-2b54-0d33-8200fbf80401/c623cd92-afb2-2b54-0d33-8200fbf80401_djvu.txt
+  dirtdevil-ia-m8000-8-djvu-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7199552/7199552_djvu.txt
+  dirtdevil-ia-m7123-djvu-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7203463/7203463_djvu.txt
+  dirtdevil-ia-bg-1-djvu-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7287700/7287700_djvu.txt
+  dirtdevil-ia-m5050-7-djvu-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7207683/7207683_djvu.txt
+families:
+- family: Uprights
+  models:
+  - model: M084015
+    name: Dirt Devil Touch Up
+    src: dirtdevil-wayback-cdx-products
+  - model: M084460
+    name: Dirt Devil Power Sweep M084460
+    src: dirtdevil-wayback-cdx-products
+  - model: M084500V
+    name: Dirt Devil Vibe Quick Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M084501V
+    name: Dirt Devil Vibe Lite
+    src: dirtdevil-wayback-cdx-products
+  - model: M084505
+    name: Dirt Devil Extreme Quick Vac
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M084506
+    name: Dirt Devil Extreme Quick Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M084507
+    name: Dirt Devil Extreme Quick Vac M084507
+    src: dirtdevil-wayback-cdx-products
+  - model: M084510
+    name: Dirt Devil Vibe Lite
+    src: dirtdevil-wayback-cdx-products
+  - model: M084590
+    name: Dirt Devil Aspire Bagless Upright M084590
+    src: dirtdevil-wayback-cdx-products
+  - model: M084600
+    name: Dirt Devil Dynamite Quick Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M084600HD
+    name: Dirt Devil Dynamite Quick Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M084600Q
+    name: Dirt Devil Dynamite Quick Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M084605
+    name: Dirt Devil Dynamite Quick Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M084610
+    name: Dirt Devil Dynamite Quick Vac Wide Bumper Red
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M084610RED
+    name: Dirt Devil Dynamite
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M084611
+    name: Dirt Devil Dynamite Quick Vac With Wide Bumper Blue
+    src: dirtdevil-wayback-cdx-products
+  - model: M084612
+    name: Dirt Devil Dynamite Quick Vac With Wide Bumper Green
+    src: dirtdevil-wayback-cdx-products
+  - model: M084613
+    name: Dirt Devil Dynamite Quick Vac With Wide Bumper Silver
+    src: dirtdevil-wayback-cdx-products
+  - model: M084615
+    name: Dirt Devil Dynamite Quick Vac Black
+    src: dirtdevil-wayback-cdx-products
+  - model: M084616
+    name: Dirt Devil Dynamite Quick Vac Magenta
+    src: dirtdevil-wayback-cdx-products
+  - model: M084650
+    name: Dirt Devil Dynamite M084650
+    src:
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M084650RED
+    name: Dirt Devil M084650RED
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M084651
+    name: Dirt Devil Dynamite Plus Bagless Upright Green
+    src: dirtdevil-wayback-cdx-products
+  - model: M085300
+    name: Dirt Devil Lite Plus Red
+    src: dirtdevil-wayback-cdx-products
+  - model: M085500
+    name: Dirt Devil Featherlite Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085500A
+    name: Dirt Devil Featherlite Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085500B
+    name: Dirt Devil Featherlite Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085525
+    name: Dirt Devil Featherlite Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085530
+    name: Dirt Devil Featherlite Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085530B
+    name: Dirt Devil Featherlite Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085535
+    name: Dirt Devil Featherlite Bagged Upright Sand
+    src: dirtdevil-wayback-cdx-products
+  - model: M085540
+    name: Dirt Devil Featherlite Bagged Upright Sage Green
+    src: dirtdevil-wayback-cdx-products
+  - model: M085545
+    name: Dirt Devil Jaguar Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085550
+    name: Dirt Devil Featherlite Plus Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085560
+    name: Dirt Devil Featherlite Plus Bagged Upright Sand
+    src: dirtdevil-wayback-cdx-products
+  - model: M085570
+    name: Dirt Devil Featherlite Bagged Upright Black
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M085575
+    name: Dirt Devil Jaguar Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085580
+    name: Dirt Devil Featherlite Bagged Upright Light Green
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M085585
+    name: Dirt Devil Featherlite Bagged Upright Red
+    src: dirtdevil-wayback-cdx-products
+  - model: M085585RED
+    name: Dirt Devil Featherlite Bagged Upright Red
+    src: dirtdevil-wayback-cdx-products
+  - model: M085590
+    name: Dirt Devil Featherlight Bagged
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M085590RED
+    name: Dirt Devil Featherlite Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085600
+    name: Dirt Devil Breeze Lightweight Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085610
+    name: Dirt Devil Breeze Lightweight Bagged Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M085610RDI
+    name: Dirt Devil Breeze Lightweight Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085610RED
+    name: Dirt Devil Breeze Lightweight Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085650
+    name: Dirt Devil Breeze Lightweight Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085700
+    name: Dirt Devil Feather Glide
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M085805
+    name: Dirt Devil Ultra Swivel Glide Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M085806
+    name: Dirt Devil Ultra Swivel Glide Bagless Yellow
+    src: dirtdevil-wayback-cdx-products
+  - model: M085807HD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085810
+    name: Dirt Devil Breeze Lightweight Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085830
+    name: Dirt Devil Jaguar Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085830T
+    name: Dirt Devil Jaguar Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085835
+    name: Dirt Devil Jaguar Bagless Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M085840HD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085845
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085845RDI
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M085845RED
+    name: Dirt Devil Featherlite Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M085850
+    name: Dirt Devil Featherlite Bagless Upright M085850
+    src: dirtdevil-wayback-cdx-products
+  - model: M085855
+    name: Dirt Devil Express Quick Vac M085855
+    src: dirtdevil-wayback-cdx-products
+  - model: M086010
+    name: Dirt Devil Ultra Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086020
+    name: Dirt Devil Ultra Swivel Glide
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M086030
+    name: Dirt Devil Swerve Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086035
+    name: Dirt Devil Ez Rewind
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M086300
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086301
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086305
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086305B
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086310
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086315
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086320
+    name: Dirt Devil Swivel Glide Bagged Upright Khaki
+    src: dirtdevil-wayback-cdx-products
+  - model: M086320B
+    name: Dirt Devil Swivel Glide Bagged Upright Khaki
+    src: dirtdevil-wayback-cdx-products
+  - model: M086321
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086325
+    name: Dirt Devil Swivel Glide Bagged Upright Green
+    src: dirtdevil-wayback-cdx-products
+  - model: M086325B
+    name: Dirt Devil Swivel Glide Bagged Upright Green
+    src: dirtdevil-wayback-cdx-products
+  - model: M086325C
+    name: Dirt Devil Swivel Glide Bagged Upright Green
+    src: dirtdevil-wayback-cdx-products
+  - model: M086330
+    name: Dirt Devil Swivel Glide Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086335
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086335ST
+    name: Dirt Devil Not Sellable Cobalt Swivel Glide W Sensormatic Tag
+    src: dirtdevil-wayback-cdx-products
+  - model: M086340
+    name: Dirt Devil Swivel Glide Plus Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086345
+    name: Dirt Devil Ultra Swivel Glide
+    src: dirtdevil-wayback-cdx-products
+  - model: M086345TT
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086350
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086355
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086365
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086370
+    name: Dirt Devil Swivel Glide
+    src: dirtdevil-wayback-cdx-products
+  - model: M086400
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086425RC
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086435
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086500
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086505
+    name: Dirt Devil Swivel Glide Bagged Upright Cobalt Blue
+    src: dirtdevil-wayback-cdx-products
+  - model: M086505CA
+    name: Dirt Devil Swivel Glide
+    src: dirtdevil-wayback-cdx-products
+  - model: M086510RC
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086540
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086700
+    name: Dirt Devil Vision Wide Glide
+    src: dirtdevil-wayback-cdx-products
+  - model: M086700W
+    name: Dirt Devil Vision Wide Glide
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M086700WCA
+    name: Dirt Devil Vision Wide Glide
+    src: dirtdevil-wayback-cdx-products
+  - model: M086710
+    name: Dirt Devil Vision Wide Glide
+    src: dirtdevil-wayback-cdx-products
+  - model: M086715
+    name: Dirt Devil En Vision Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086910
+    name: Dirt Devil Not Sellable Swivel Glide Vision Gold
+    src: dirtdevil-wayback-cdx-products
+  - model: M086910DLR
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086910RCY
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086915
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086915TT
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086920HV
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086921HV
+    name: Dirt Devil Vision Bagless Upright Blue
+    src: dirtdevil-wayback-cdx-products
+  - model: M086925
+    name: Dirt Devil Vision
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M086925EF
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086925SV
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086925TT
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086925W
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086927
+    name: Dirt Devil Vision Bagless Upright Plum
+    src: dirtdevil-wayback-cdx-products
+  - model: M086930
+    name: Dirt Devil Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M086935
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086935RC
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086935SV
+    name: Dirt Devil Vision Plus Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M086940
+    name: Dirt Devil Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M087300
+    name: Dirt Devil Ultra Vision Turbo Bagless Upright M087300
+    src: dirtdevil-wayback-cdx-products
+  - model: M087305
+    name: Dirt Devil Ultra Vision Turbo M087305
+    src: dirtdevil-wayback-cdx-products
+  - model: M087400
+    name: Dirt Devil Vision Self Propelled Bagless Upright M087400
+    src: dirtdevil-wayback-cdx-products
+  - model: M087500
+    name: Dirt Devil Vision Self Propelled Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M087500CA
+    name: Dirt Devil Vision Self Propelled Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M087700
+    name: Dirt Devil Kinetix Self Propelled Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M087800
+    name: Dirt Devil Ultra Vision Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M087800CA
+    name: Dirt Devil Ultra Vision Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M087800W
+    name: Dirt Devil Ultra Vision Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M087900
+    name: Dirt Devil Vision Self Propelled
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M087900QVC
+    name: Dirt Devil Vision Self Propelled
+    src: dirtdevil-wayback-cdx-products
+  - model: M088105
+    name: Dirt Devil Jaguar Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088110
+    name: Dirt Devil Not Sellable Bagless Upright Home Depot
+    src: dirtdevil-wayback-cdx-products
+  - model: M088110HD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088150
+    name: Dirt Devil Breeze Bagless Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M088155
+    name: Dirt Devil Featherlight Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088160
+    name: Dirt Devil Breeze Bagless Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M088160BHD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088160HD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088160RED
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088160RHD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088161HD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088162HD
+    name: Dirt Devil Breeze Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M088175
+    name: Dirt Devil Bagless Extra Light
+    src: dirtdevil-wayback-cdx-products
+  - model: M088175TT
+    name: Dirt Devil Bagless Extra Light
+    src: dirtdevil-wayback-cdx-products
+  - model: M088300
+    name: Dirt Devil Vision Turbo
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M088300B
+    name: Dirt Devil Vision Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M088400B
+    name: Dirt Devil Vision Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M088500
+    name: Dirt Devil Featherlite Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088500W
+    name: Dirt Devil Featherlite Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088520
+    name: Dirt Devil Featherlite Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088520SV
+    name: Dirt Devil Featherlite Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088525
+    name: Dirt Devil Featherlight Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088525B
+    name: Dirt Devil Featherlight Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088600
+    name: Dirt Devil Featherlite Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088600C
+    name: Dirt Devil Featherlite Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088600HD1
+    name: Dirt Devil Featherlite Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088600HDC
+    name: Dirt Devil Featherlite Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088600W
+    name: Dirt Devil Not Sellable Vision Lite Cobalt Walmart Pkg
+    src: dirtdevil-wayback-cdx-products
+  - model: M088650
+    name: Dirt Devil Featherlite Vision With Hepa Filtration
+    src: dirtdevil-wayback-cdx-products
+  - model: M088650HSN
+    name: Dirt Devil Featherlite Vision With Hepa Filtration
+    src: dirtdevil-wayback-cdx-products
+  - model: M088705
+    name: Dirt Devil Swivel Glide Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088750TT
+    name: Dirt Devil Powerlite Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088760
+    name: Dirt Devil Powerlite Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088800
+    name: Dirt Devil Swivel Glide Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088900
+    name: Dirt Devil Swivel Glide Vision
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M088905
+    name: Dirt Devil Swivel Glide Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088910
+    name: Dirt Devil Swivel Glide Vision
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M088910HD
+    name: Dirt Devil Swivel Glide Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088911B
+    name: Dirt Devil Swivel Glide Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088915
+    name: Dirt Devil Swivel Glide Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088915V
+    name: Dirt Devil Vibe Swivel Glide Vision
+    src: dirtdevil-wayback-cdx-products
+  - model: M088920
+    name: Dirt Devil Swivel Glide Vision
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M088925V
+    name: Dirt Devil Vibe Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M089890
+    name: Dirt Devil Vision Bagless Upright M089890
+    src: dirtdevil-wayback-cdx-products
+  - model: M091000
+    name: Dirt Devil Platinum Force Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M091010
+    name: Dirt Devil Platinum Force Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M091015
+    name: Dirt Devil Magna Power Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M091020V
+    name: Dirt Devil Vibe Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M091200
+    name: Dirt Devil Not Sellable Platinum Force Upright M091200
+    src: dirtdevil-wayback-cdx-products
+  - model: M091210
+    name: Dirt Devil Platinum Force Vision M091210
+    src: dirtdevil-wayback-cdx-products
+  - model: M091400
+    name: Dirt Devil Platinum Force Vision With Sensor M091400
+    src: dirtdevil-wayback-cdx-products
+  - model: M091600
+    name: Dirt Devil Power Streak
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M091700
+    name: Dirt Devil Cruiser Self Propelled
+    src: dirtdevil-wayback-cdx-products
+  - model: M091750
+    name: Dirt Devil Cruiser
+    src: dirtdevil-wayback-cdx-products
+  - model: M091800HD
+    name: Dirt Devil Platinum Force Self Propelled
+    src: dirtdevil-wayback-cdx-products
+  - model: M091900
+    name: Dirt Devil Vision Self Propelled M091900
+    src: dirtdevil-wayback-cdx-products
+  - model: M091950A
+    name: Dirt Devil Outlast
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M091980HD
+    name: Dirt Devil Vision Self Propelled M091980HD
+    src: dirtdevil-wayback-cdx-products
+  - model: M110000
+    name: Dirt Devil Reaction Dual Cyclonic
+    src: dirtdevil-wayback-cdx-products
+  - model: M110002
+    name: Dirt Devil M110002
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M110003
+    name: Dirt Devil Reaction Dual Cyclonic M110003
+    src: dirtdevil-wayback-cdx-products
+  - model: M110005
+    name: Dirt Devil Reaction Dual Cyclonic Blue
+    src: dirtdevil-wayback-cdx-products
+  - model: M110006
+    name: Dirt Devil Reaction Fresh
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M110008
+    name: Dirt Devil Reaction All Surface
+    src: dirtdevil-wayback-cdx-products
+  - model: M110009
+    name: Dirt Devil Reaction Soft Touch
+    src: dirtdevil-wayback-cdx-products
+  - model: M110020
+    name: Dirt Devil Action
+    src: dirtdevil-wayback-cdx-products
+  - model: M110020CA
+    name: Dirt Devil Action
+    src: dirtdevil-wayback-cdx-products
+  - model: M110026
+    name: Dirt Devil Action
+    src: dirtdevil-wayback-cdx-products
+  - model: M120000
+    name: Dirt Devil Spinnergy
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M130000
+    name: Dirt Devil I M130000
+    src: dirtdevil-wayback-cdx-products
+  - model: M130005
+    name: Dirt Devil I M130005
+    src: dirtdevil-wayback-cdx-products
+  - model: M130100
+    name: Dirt Devil I Everclean M130100
+    src: dirtdevil-wayback-cdx-products
+  - model: M140000
+    name: Dirt Devil Purpose For Pets Bagless Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M140000WM
+    name: Dirt Devil Purpose For Pets Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M140005
+    name: Dirt Devil Vision Cyclonic
+    src: dirtdevil-wayback-cdx-products
+  - model: M140005RED
+    name: Dirt Devil M140005RED
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: MHDU200
+    name: Dirt Devil Regina Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: MHDU500
+    name: Dirt Devil Lightweight Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY5000
+    name: Dirt Devil Commercial Lite
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY5200
+    name: Dirt Devil Procision Lite
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY7000
+    name: Dirt Devil Swivel Glide Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY7050
+    name: Dirt Devil Dealer Swivel Gluide
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY7200
+    name: Dirt Devil Protege MRY7200
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY7300
+    name: Dirt Devil Royal Protege MRY7300
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY7500
+    name: Dirt Devil Royal Privilege
+    src: dirtdevil-wayback-cdx-products
+  - model: MRY8000
+    name: Dirt Devil Dealer Swivel Bopp
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20000
+    name: Dirt Devil Dynamite
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD20000OS
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20000PP
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20000RS
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20005
+    name: Dirt Devil Easy Lite Cyclonic Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-brooms
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD20005BSP
+    name: Dirt Devil UD20005BSP
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD20005EBN
+    name: Dirt Devil UD20005EBN
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD20010
+    name: Dirt Devil Extreme Cyclonic Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD20015
+    name: Dirt Devil Quick Lite Plus
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD20020
+    name: Dirt Devil Quick Lite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20020DI
+    name: Dirt Devil Quick Lite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20020RM
+    name: Dirt Devil Quick Lite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20025
+    name: Dirt Devil Power Lite Cyclonic Quick Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20100
+    name: Dirt Devil Dynamite Cyclonic II Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD20100EB
+    name: Dirt Devil Dynamite Cyclonic Ii
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20120
+    name: Dirt Devil Power Express
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD20121
+    name: Dirt Devil Endura Lite Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD20124
+    name: Dirt Devil UD20124
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD20125
+    name: Dirt Devil Power DUO UD20125
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD30000
+    name: Dirt Devil Ez Rewind
+    src: dirtdevil-wayback-cdx-products
+  - model: UD30005B
+    name: Dirt Devil Breeze Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD30005BCD
+    name: Dirt Devil Breeze Bagged Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD30007
+    name: Dirt Devil Breeze Stretch Bagged Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: UD30010
+    name: Dirt Devil Featherlite Bagged Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD40000
+    name: Dirt Devil Dynamite Supreme Electric Sky UD40000
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40005
+    name: Dirt Devil Dynamite Supreme Raspberry UD40005
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40030
+    name: Dirt Devil Extreme Quick Vac Electric Sky
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40035
+    name: Dirt Devil Extreme Quik Vac Raspberry
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40045
+    name: Dirt Devil Easy Clean
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40050
+    name: Dirt Devil Easy Clean
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40085
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40090
+    name: Dirt Devil Featherlight Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40095
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40100
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40105
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40130
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40135
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40140
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40180
+    name: Dirt Devil Ultra Vision Turbo Bagless Vacuum UD40180
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40195
+    name: Dirt Devil Extreme Quick Vac
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD40210
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40215
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40220
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40225
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40225DI
+    name: Dirt Devil Dynamite Bagless Up Royal Di
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40230
+    name: Dirt Devil Easy Lite Quick Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD40235
+    name: Dirt Devil Ultra Swivel Glide Bagless
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD40235DI
+    name: Dirt Devil Ultra Swivel Glide Bagless
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD40235HD
+    name: Dirt Devil Ultra Swivel Glide Bagless
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD40240
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40245
+    name: Dirt Devil Dynamite Quick Vac Pink
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40250
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40255
+    name: Dirt Devil Express
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40260
+    name: Dirt Devil En Vision Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40270
+    name: Dirt Devil Quick Power UD40270
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40275
+    name: Dirt Devil Power Path Cyclonic Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40280
+    name: Dirt Devil Dynamo Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40285
+    name: Dirt Devil Featherlite Ultra Compact UD40285
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40290
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40295
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40300
+    name: Dirt Devil Dynamite
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40330
+    name: Dirt Devil Classic Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40335
+    name: Dirt Devil Clean Vision UD40335
+    src: dirtdevil-wayback-cdx-products
+  - model: UD40350
+    name: Dirt Devil Total Pet Compact UD40350
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70010
+    name: Dirt Devil Ultra Vision Cyclonic Upright UD70010
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70025CA
+    name: Dirt Devil I Upright UD70025CA
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70060HD
+    name: Dirt Devil Vision Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70065
+    name: Dirt Devil Vision Cyclonic Pet UD70065
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70080
+    name: Dirt Devil Vision Cyclonic
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70090
+    name: Dirt Devil Power Reach UD70090
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70095
+    name: Dirt Devil Power Reach Pet UD70095
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70100
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70100CDI
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70100DI
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70100FDI
+    name: Dirt Devil Featherlite Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70105
+    name: Dirt Devil Breeze Bagless Cyclonic Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD70105B
+    name: Dirt Devil Breeze Cyclonic Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70107
+    name: Dirt Devil Breeze Cyclonic Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70110
+    name: Dirt Devil Vigor Cyclonic Bagless Upright Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD70110CDI
+    name: Dirt Devil Vigor Turbo Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70110DI
+    name: Dirt Devil Vigor Turbo Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70115
+    name: Dirt Devil Quick Power
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70120
+    name: Dirt Devil Feather Lite Cyclonic Upright Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70120FDI
+    name: Dirt Devil Featherlite Bagless Upright Di
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70125
+    name: Dirt Devil Express Power Cyclonic Upright Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70150
+    name: Dirt Devil Swerve Multi Cyclonic Bagless Upright UD70150
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70161
+    name: Dirt Devil Power MAX UD70161
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD70163
+    name: Dirt Devil Power Max Upright Bagless Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70164
+    name: Dirt Devil Direct Power UD70164
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70167
+    name: Dirt Devil Power Max Pet Bagless Upright Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70167P
+    name: Dirt Devil Power Max Pet Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70169
+    name: Dirt Devil Power Flex Pet Bagless Upright Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70170
+    name: Dirt Devil LET'S GO UD70170
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70171
+    name: Dirt Devil UD70171
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD70172
+    name: Dirt Devil Pro Power
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70174VB
+    name: Dirt Devil ENDURA MAX
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70180
+    name: Dirt Devil Pro Power Xl Upright Bagless Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70182
+    name: Dirt Devil UD70182
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD70183
+    name: Dirt Devil Power Max XL UD70183
+    src:
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70185
+    name: Dirt Devil UD70185
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD70186V
+    name: Dirt Devil Endura Max Xl Pet Upright Vacuum
+    src: dirtdevil-products-json-20261105
+  - model: UD70200PC
+    name: Dirt Devil Prime Rewind Bagless Upright UD70200PC
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70210
+    name: Dirt Devil Total Pet Cyclonic Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70210CA
+    name: Dirt Devil Total Pet Compact Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70212
+    name: Dirt Devil Total Power Cyclonic Upright Vacuum UD70212
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70220
+    name: Dirt Devil Total Vision
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD70220RPC
+    name: Dirt Devil Repackaged Total Vision Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70222
+    name: Dirt Devil Vigor Cyclonic Pet Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70230
+    name: Dirt Devil Jag Pet Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70230CDI
+    name: Dirt Devil Jaguar Pet Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: UD70250B
+    name: Dirt Devil Dash Cyclonic Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70255
+    name: Dirt Devil LET'S GO DASH UD70255
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD70300B
+    name: Dirt Devil Lift & Go™
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD70350VB
+    name: Dirt Devil Razor Upright Vacuum
+    src: dirtdevil-products-json-20261105
+  - model: UD70355B
+    name: Dirt Devil Razor Vac UD70355B
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD76200
+    name: Dirt Devil Multi-Surface+ Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: UD76210
+    name: Dirt Devil Multi-Surface+
+    src: dirtdevil-products-json-20261105
+  - model: UD76300V
+    name: Dirt Devil Multi-Surface Extended Reach+ Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD76310
+    name: Dirt Devil UD76310
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD76330
+    name: Dirt Devil UD76330
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD76340
+    name: Dirt Devil UD76340
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD76400V
+    name: Dirt Devil Multi-Surface Total Pet+ Upright Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: UD76410
+    name: Dirt Devil MULTI-SURFACE UD76410
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD76430
+    name: Dirt Devil MULTI-SURFACE UD76430
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD76440
+    name: Dirt Devil MULTI-SURFACE UD76440
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: UD78110
+    name: Dirt Devil Power Max XL Upright Vacuum
+    src: dirtdevil-products-json-20261105
+  - model: UD78110V
+    name: Dirt Devil Power Max Xl
+    src: dirtdevil-products-json-20261105
+  - model: UD78710V
+    name: Dirt Devil Power Max Rewind Pet
+    src: dirtdevil-products-json-20261105
+- family: Canisters
+  models:
+  - model: SD30035
+    name: Dirt Devil Express
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD30040BB
+    name: Dirt Devil Tattoo Crimson Bouquet Bagged Canister Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: SD30040BI
+    name: Dirt Devil Tattoo Black Ivy Bagged Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30040BR
+    name: Dirt Devil Tattoo Bronze Butterflies Bagged Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30040CBT
+    name: Dirt Devil Tattoo Crimson Bouquet Bagged Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30040CS
+    name: Dirt Devil Tattoo Crimson Star Bagged Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30040PI
+    name: Dirt Devil Tattoo Purple Ivy Bagged Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30050
+    name: Dirt Devil Turbo Canister Plus SD30050
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30055CDI
+    name: Dirt Devil jag3 Pet Canister SD30055CDI
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30060
+    name: Dirt Devil Jag 3 Multi Bagged Canister Vacuum SD30060
+    src: dirtdevil-wayback-cdx-products
+  - model: SD30070
+    name: Dirt Devil Express Bagged Canister SD30070
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40000
+    name: Dirt Devil Purpose For Pets Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40005CA
+    name: Dirt Devil Breeze Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40010
+    name: Dirt Devil Ez Lite Bagless Canister
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD40020
+    name: Dirt Devil Jaguar Bagged Canister SD40020
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40025
+    name: Dirt Devil Quick Power Cyclonic Canister SD40025
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40030
+    name: Dirt Devil Power Reach Multi-Cyclonic Canister Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: SD40060
+    name: Dirt Devil Dash Multi Canister SD40060
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40100
+    name: Dirt Devil Featherlite SD40100
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40120
+    name: Dirt Devil Featherlite Cyclonic
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: SD40120CDI
+    name: Dirt Devil Featherlite Cyclonic Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40130
+    name: Dirt Devil Breeze Canister SD40130
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40190
+    name: Dirt Devil ExpressLite Canister Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD40201
+    name: Dirt Devil Bagless Canister Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+- family: Stick vacuums
+  models:
+  - model: BD20010
+    name: Dirt Devil Sonic Sweep Sweeper BD20010
+    src: dirtdevil-wayback-cdx-products
+  - model: BD20020
+    name: Dirt Devil Power Sweep BD20020
+    src: dirtdevil-wayback-cdx-products
+  - model: BD20035
+    name: Dirt Devil BD20035
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-brooms
+  - model: BD20040RDK
+    name: Dirt Devil Dd Extreme Power Sv 14.4 V Single Pk BD20040RDK
+    src: dirtdevil-wayback-cdx-products
+  - model: BD20045
+    name: Dirt Devil Power Flex 2 In 1 BD20045
+    src: dirtdevil-wayback-cdx-products
+  - model: BD21005
+    name: Dirt Devil Vac + Dust Cordless Stick Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD21005U
+    name: Dirt Devil Quick Clean Cordless Dust Vac Unassembled
+    src: dirtdevil-wayback-cdx-products
+  - model: BD22025
+    name: Dirt Devil Versa Cordless BD22025
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: BD22050
+    name: Dirt Devil Power Swerve Cordless Stick Vacuum BD22050
+    src: dirtdevil-wayback-cdx-products
+  - model: BD22052V
+    name: Dirt Devil Power Swerve Pet Stick Vacuum
+    src: dirtdevil-products-json-20261105
+  - model: BD22510
+    name: Dirt Devil Reach Max BD22510
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD22520
+    name: Dirt Devil Reach Max 3 In 1 Cordless Stick Vacuum BD22520
+    src: dirtdevil-wayback-cdx-products
+  - model: BD22522
+    name: Dirt Devil Reach Max Multi Cordless Stick Vacuum BD22522
+    src: dirtdevil-wayback-cdx-products
+  - model: BD57000V
+    name: Dirt Devil Cordless Standing Stick Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M083400
+    name: Dirt Devil Swift Stick Bagless Stick Vacuum M083400
+    src: dirtdevil-wayback-cdx-products
+  - model: M083405
+    name: Dirt Devil Versa Power M083405
+    src: dirtdevil-wayback-cdx-products
+  - model: M083408
+    name: Dirt Devil Direct Power Stick Vac M083408
+    src: dirtdevil-wayback-cdx-products
+  - model: M083410
+    name: Dirt Devil Swift Stick M083410
+    src: dirtdevil-wayback-cdx-products
+  - model: M083411
+    name: Dirt Devil Swift Stick With Edge Wedge M083411
+    src: dirtdevil-wayback-cdx-products
+  - model: M083414
+    name: Dirt Devil Extreme Power Cordless Stick Vac M083414
+    src: dirtdevil-wayback-cdx-products
+  - model: M083415VX
+    name: Dirt Devil Vibe Cordless Stick Vac M083415VX
+    src: dirtdevil-wayback-cdx-products
+  - model: M083423
+    name: Dirt Devil Accucharge 15.6 Volt Stick Vac M083423
+    src: dirtdevil-wayback-cdx-products
+  - model: M083424
+    name: Dirt Devil Accucharge 15.6 Volt Stick Vac M083424
+    src: dirtdevil-wayback-cdx-products
+  - model: M083460
+    name: Dirt Devil 2 In 1 Convertible Hand Stick Vac M083460
+    src: dirtdevil-wayback-cdx-products
+  - model: M083472
+    name: Dirt Devil Quick Power M083472
+    src: dirtdevil-wayback-cdx-products
+  - model: M083700
+    name: Dirt Devil Power Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M083900
+    name: Dirt Devil Power Flex M083900
+    src: dirtdevil-wayback-cdx-products
+  - model: M083975
+    name: Dirt Devil 12 Amp Power Stick M083975
+    src: dirtdevil-wayback-cdx-products
+  - model: M084100
+    name: Dirt Devil Power Stick
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M084100RED
+    name: Dirt Devil Power Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M084100X
+    name: Dirt Devil Power Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M084105
+    name: Dirt Devil Jaguar Power Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M084200
+    name: Dirt Devil Flip Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M087600B
+    name: Dirt Devil Vision
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M087900SV
+    name: Dirt Devil Vision Self Propelled
+    src: dirtdevil-wayback-cdx-products
+  - model: M088400
+    name: Dirt Devil Vision Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M088450B
+    name: Dirt Devil Kinetix Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M089800
+    name: Dirt Devil M089800
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M089900
+    name: Dirt Devil Vision Wideglide All Surface With Swift Stick M089900
+    src: dirtdevil-wayback-cdx-products
+  - model: SD12515CDI
+    name: Dirt Devil 360 Reach Bagless Stick Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: SD12517BPC
+    name: Dirt Devil 360° Reach™ Pro Pet Stick Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: SD12524PC
+    name: Dirt Devil 360° Reach™ Power Premium Stick Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: SD12530
+    name: Dirt Devil Power Stick 4 In 1 Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20000DI
+    name: Dirt Devil Simplistik Stick Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD20000RED
+    name: Dirt Devil Simpli Stik Corded Bagless Stick Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD20009
+    name: Dirt Devil Simpli Stik Corded Bagless Stick Vacuum Dark Blue SD20009
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20010
+    name: Dirt Devil Versa Clean SD20010
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20015
+    name: Dirt Devil Tri Lite Corded Stick Vacuum SD20015
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20017
+    name: Dirt Devil Tri Lite Corded Stick Vacuum Limpet Blue SD20017
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20019
+    name: Dirt Devil Tri Lite Corded Stick Vacuum Snorkel Blue SD20019
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20020
+    name: Dirt Devil Vibe 3 In 1 Corded Bagless Stick Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: SD20100
+    name: Dirt Devil Trio Corded Bagless Stick Vacuum SD20100
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20505
+    name: Dirt Devil Power Air
+    src: dirtdevil-wayback-cdx-products
+  - model: SD21000U
+    name: Dirt Devil Quick Clean Corded Dust Vac Unassembled
+    src: dirtdevil-wayback-cdx-products
+  - model: SD22010
+    name: Dirt Devil Simplistik Plus 3 In 1 Corded Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD22010V
+    name: Dirt Devil Simplistik Plus 3-in-1 Corded Stick Vacuum
+    src: dirtdevil-products-json-20261105
+  - model: SD22015PC
+    name: Dirt Devil LET'S GO SD22015
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: SD22020V
+    name: Dirt Devil Power Express Lite
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: SD22030V
+    name: Dirt Devil Power Stick Lite
+    src: dirtdevil-products-json-20261105
+- family: Broom Vac
+  models:
+  - model: BD20005CTR
+    name: Dirt Devil 7.2 Volt Broom Vac Citron Green BD20005CTR
+    src: dirtdevil-wayback-cdx-products
+  - model: BD45000V
+    name: Dirt Devil Broom Vac BD45000V
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: MBV2020
+    name: Dirt Devil Broom Vac Extra Translucent MBV2020
+    src: dirtdevil-wayback-cdx-products
+  - model: MBV2030
+    name: Dirt Devil Broom Vac MBV2030
+    src: dirtdevil-wayback-cdx-products
+- family: Hand vacs (Hand Vac / Scorpion / Gator / Dust Devil / Quick Flip)
+  models:
+  - model: BD10000SLV
+    name: Dirt Devil Kwik BD10000SLV
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10025
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vac
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD10025RED
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10025W
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10025WX
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10025X
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10027
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10029
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10035RED
+    name: Dirt Devil Easy Lite 7.2 Volt Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10040RED
+    name: Dirt Devil Accucharge 15.6v Cordless Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10045RDK
+    name: Dirt Devil Accucharge 15.6v Cordless Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10045RED
+    name: Dirt Devil Accucharge 15.6v Cordless Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10050RED
+    name: Dirt Devil Scorpion Cordless Hand Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: BD10085
+    name: Dirt Devil Gator 9.6 Volt Cordless Hand Vac BD10085
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10090
+    name: Dirt Devil Gator 9.6 Volt Cordless Hand Vac BD10090
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10100
+    name: Dirt Devil Gator 10.8v Cordless Bagless Handheld Vacuum BD10100
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10125
+    name: Dirt Devil Gator 15.6v Cordless Bagless Handheld Vacuum BD10125
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10167
+    name: Dirt Devil Total Power Pet Bagless Handheld Vacuum BD10167
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10175
+    name: Dirt Devil Gator 18v Cordless Bagless Handheld Vacuum BD10175
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10200
+    name: Dirt Devil Express v6 BD10200
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10205
+    name: Dirt Devil Express v6 Bagless Wet Dry Handheld Vacuum BD10205
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10250
+    name: Dirt Devil Easy Lite Bagless Handheld Vacuum BD10250
+    src: dirtdevil-wayback-cdx-products
+  - model: BD10255
+    name: Dirt Devil BD10255
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: BD10315B
+    name: Dirt Devil Flipout Lithium Powered Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: BD11000V
+    name: Dirt Devil DogWalker
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD20050
+    name: Dirt Devil Quick Flex 2 In 1 Bagless Handheld Stick Vacuum BD20050
+    src: dirtdevil-wayback-cdx-products
+  - model: BD30010PL
+    name: Dirt Devil Quick Flip 8V Cordless Hand Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: BD30015
+    name: Dirt Devil Quick Flip 12v Cordless Bagless Handheld Vacuum BD30015
+    src: dirtdevil-wayback-cdx-products
+  - model: BD30025B
+    name: Dirt Devil Quick Flip Pro Cordless Bagless Handheld Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD30100V
+    name: Dirt Devil Grab & Go+ 8V Cordless Hand Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD30225
+    name: Dirt Devil BD30225
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: BD30300V
+    name: Dirt Devil Deep Clean+ 16V Hand Vacuum with Motorized Pet Tool
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD30400V
+    name: Dirt Devil Wet Dry 16V BD30400V
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD40200V
+    name: Dirt Devil Whole Home 12V Cordless Hand Vacuum
+    src: dirtdevil-products-json-20261105
+  - model: M0802RED
+    name: Dirt Devil Scorpion Handi Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M0802X
+    name: Dirt Devil Scorpion Handi Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M08055
+    name: Dirt Devil Devil Ray M08055
+    src: dirtdevil-wayback-cdx-products
+  - model: M08100
+    name: Dirt Devil Classic Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M08100RED
+    name: Dirt Devil Classic Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M08130
+    name: Dirt Devil Poi Hand Vac Red
+    src: dirtdevil-wayback-cdx-products
+  - model: M08200
+    name: Dirt Devil Scorpion Turbo M08200
+    src: dirtdevil-wayback-cdx-products
+  - model: M08201X
+    name: Dirt Devil Scorpion M08201X
+    src: dirtdevil-wayback-cdx-products
+  - model: M08210
+    name: Dirt Devil Scorpion Turbo Handheld Vacuum M08210
+    src: dirtdevil-wayback-cdx-products
+  - model: M082120
+    name: Dirt Devil Royal M082120
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M08215X
+    name: Dirt Devil Scorpion Turbo M08215X
+    src: dirtdevil-wayback-cdx-products
+  - model: M08220
+    name: Dirt Devil Scorpion Quick Flip
+    src: dirtdevil-wayback-cdx-products
+  - model: M08225
+    name: Dirt Devil Scorpion Quick Flip Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M08225X
+    name: Dirt Devil Scorpion Quick Flip Turbo Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M08226X
+    name: Dirt Devil Jaguar Quick Flip Turbo
+    src: dirtdevil-wayback-cdx-products
+  - model: M08230
+    name: Dirt Devil Ultra Corded Bagged Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M08230RED
+    name: Dirt Devil Ultra Corded Bagged Hand Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M08230TC
+    name: Dirt Devil Ultra Corded Bagged Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M08230X
+    name: Dirt Devil Ultra Corded Bagged Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M08240
+    name: Dirt Devil Platinum Force Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M08245
+    name: Dirt Devil Power Reach
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M08245HD
+    name: Dirt Devil Power Reach Hand Vac 6 5a
+    src: dirtdevil-wayback-cdx-products
+  - model: M08245X
+    name: Dirt Devil Power Reach
+    src: dirtdevil-wayback-cdx-products
+  - model: M082476
+    name: Dirt Devil Jaguar Power Pak M082476
+    src: dirtdevil-wayback-cdx-products
+  - model: M082500
+    name: Dirt Devil Breeze Canister
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M082505
+    name: Dirt Devil Jaguar Compact Canister
+    src: dirtdevil-wayback-cdx-products
+  - model: M082600
+    name: Dirt Devil Vision Canister
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: M082660
+    name: Dirt Devil Vision Canister M082660
+    src: dirtdevil-wayback-cdx-products
+  - model: M082700
+    name: Dirt Devil Vision Canister M082700
+    src: dirtdevil-wayback-cdx-products
+  - model: M082750
+    name: Dirt Devil Breeze Canister M082750
+    src: dirtdevil-wayback-cdx-products
+  - model: M085800
+    name: Dirt Devil Scorpion Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: M0871X
+    name: Dirt Devil Scorpion Hand Vac And Inflator
+    src: dirtdevil-wayback-cdx-products
+  - model: M0880DV
+    name: Dirt Devil Scorpion Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M088100
+    name: Dirt Devil Scorpion Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088100CA
+    name: Dirt Devil Scorpion Bagless
+    src: dirtdevil-wayback-cdx-products
+  - model: M088115
+    name: Dirt Devil Scorpion Bagless Upright
+    src: dirtdevil-wayback-cdx-products
+  - model: M0881X
+    name: Dirt Devil Scorpion Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0888VX
+    name: Dirt Devil Vibe Scorpion Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0889X
+    name: Dirt Devil Breeze Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0896BDI
+    name: Dirt Devil Hand Vac Di Blue
+    src: dirtdevil-wayback-cdx-products
+  - model: M0896RED
+    name: Dirt Devil Quick Power Cordless Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M0914X
+    name: Dirt Devil Extreme Power Cordless Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M0915X
+    name: Dirt Devil Quick Power Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0944QVC
+    name: Dirt Devil Extreme Power Cordless Bagless Wet Dry Handheld Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M0946V
+    name: Dirt Devil Vibe 15.6 Volt All Purpose Wet Dry Hand Vac M0946V
+    src: dirtdevil-wayback-cdx-products
+  - model: Scorpion
+    name: Dirt Devil Scorpion
+    src:
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: Scorpion+
+    name: Dirt Devil Scorpion+
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: SD10200
+    name: Dirt Devil Express v12 Bagless Car Vac SD10200
+    src: dirtdevil-wayback-cdx-products
+  - model: SD12000
+    name: Dirt Devil The Hand Vac 2 0 Bagless Handheld Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD12515B
+    name: Dirt Devil 360° Reach™ Pro Bagless Stick Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: SD12520
+    name: Dirt Devil 360° Reach™ Power Bagless Hand Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-brooms
+  - model: SD20005RED
+    name: Dirt Devil Scorpion Quick Flip Corded Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: SD20007MS
+    name: Dirt Devil Simpli Stik Corded Bagless Stick Vacuum Light Blue
+    src: dirtdevil-wayback-cdx-products
+- family: Kone / Kurv / Kruz / Brum designer hand vacs
+  models:
+  - model: M0201SLV
+    name: Dirt Devil Kwik Desktop Utility Hand Vac M0201SLV
+    src: dirtdevil-wayback-cdx-products
+  - model: M0213BLU
+    name: Dirt Devil Kone By Karim Rashid Blue M0213BLU
+    src: dirtdevil-wayback-cdx-products
+  - model: M0216CHL
+    name: Dirt Devil Kurv Choco Latte M0216CHL
+    src: dirtdevil-wayback-cdx-products
+  - model: M0313SLV
+    name: Dirt Devil Kruz M0313SLV
+    src: dirtdevil-wayback-cdx-products
+  - model: M0414CHL
+    name: Dirt Devil Brum Choco Latte M0414CHL
+    src: dirtdevil-wayback-cdx-products
+- family: Robots
+  models:
+  - model: EV0201BU
+    name: Dirt Devil Quick Clean EV0201BU
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: EV1101HH
+    name: Dirt Devil EV1101HH
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: EV1106HH
+    name: Dirt Devil EV1106HH
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: EV1426CS
+    name: Dirt Devil EV1426CS
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: EV1615CS
+    name: Dirt Devil EV1615CS
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: EV2420RT
+    name: Dirt Devil EV2420RT
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: EV3320
+    name: Dirt Devil EV3320
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: EV3420
+    name: Dirt Devil EV3420 Lidar Robot Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manualslib-wayback-20260311
+- family: Carpet cleaners / spot scrubbers
+  models:
+  - model: FD10005XB
+    name: Dirt Devil Spot Scrubber FD10005XB
+    src: dirtdevil-wayback-cdx-products
+  - model: FD50005
+    name: Dirt Devil Quick & Light™ Carpet Washer
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: FD50010
+    name: Dirt Devil Quick Light Carpet Washer With Power Brush
+    src: dirtdevil-wayback-cdx-products
+  - model: FD50030
+    name: Dirt Devil Quick Light Carpet Washer With Power Brush FD50030
+    src: dirtdevil-wayback-cdx-products
+  - model: FD50035
+    name: Dirt Devil FD50035
+    src:
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: FD50100
+    name: Dirt Devil Revive Carpet Washer FD50100
+    src: dirtdevil-wayback-cdx-products
+  - model: FD50105
+    name: Dirt Devil Quick Light Carpet Washer FD50105
+    src: dirtdevil-wayback-cdx-products
+  - model: FD50110
+    name: Dirt Devil Enhance™ Carpet  Washer
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: FD50300
+    name: Dirt Devil Carpet Cleaner
+    src: dirtdevil-products-json-20261105
+  - model: FH50010
+    name: Dirt Devil Quick & Light FH50010
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: MCE6000
+    name: Dirt Devil Featherlite Carpet Cleaner
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manualslib-wayback-20260311
+  - model: MCE6100
+    name: Dirt Devil Featherlite Carpet Extractor
+    src: dirtdevil-wayback-cdx-products
+  - model: MPG5000
+    name: Dirt Devil Carpet Cpr MPG5000
+    src: dirtdevil-wayback-cdx-products
+  - model: MSE2800
+    name: Dirt Devil Spot Scrubber MSE2800
+    src: dirtdevil-wayback-cdx-products
+  - model: MSE2850
+    name: Dirt Devil Spot Scrubber MSE2850
+    src: dirtdevil-wayback-cdx-products
+  - model: MSE3800
+    name: Dirt Devil Spot Scrubber MSE3800
+    src: dirtdevil-wayback-cdx-products
+  - model: MSE3890
+    name: Dirt Devil Purpose For Pets Portable Extractor MSE3890
+    src: dirtdevil-wayback-cdx-products
+  - model: MSE5000X
+    name: Dirt Devil Spot Scrubber Power Reach MSE5000X
+    src: dirtdevil-wayback-cdx-products
+  - model: SD40050
+    name: Dirt Devil Dash Multi Carpet And Hard Floor Cyclonic Canister Vacuum SD40050
+    src: dirtdevil-wayback-cdx-products
+  - model: UD20125B
+    name: Dirt Devil Power Duo Carpet And Hard Floor Cyclonic Upright
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+- family: Steam mops / steamers / hard-floor
+  models:
+  - model: MCE6200
+    name: Dirt Devil Easy Steamer
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE6600
+    name: Dirt Devil Easy Steamer Deluxe MCE6600
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7000
+    name: Dirt Devil Easy Steamer
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7000W
+    name: Dirt Devil Easy Steamer
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7100
+    name: Dirt Devil Easy Steamer Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7100CBP
+    name: Dirt Devil Easy Steamer Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7100HSC
+    name: Dirt Devil Easy Steamer Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7100HSN
+    name: Dirt Devil Easy Steamer Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7100W
+    name: Dirt Devil Easy Steamer Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7150
+    name: Dirt Devil Easy Steamer Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7150B
+    name: Dirt Devil Easy Steamer Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7350
+    name: Dirt Devil Vision Easy Steamer
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7450
+    name: Dirt Devil Vision Easy Steamer
+    src: dirtdevil-wayback-cdx-products
+  - model: PD11030U
+    name: Dirt Devil 2-in-1 Steam+Clean™ with SWIPES™
+    src: dirtdevil-products-json-20261105
+  - model: PD20000
+    name: Dirt Devil Steam Mop
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-steam-cleaners
+  - model: PD20000BBC
+    name: Dirt Devil Easy Steam Mop
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20000BPC
+    name: Dirt Devil Steam Mop
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20001
+    name: Dirt Devil Easy Steam Mop
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20005
+    name: Dirt Devil Easy Steam Hand Held PD20005
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20010
+    name: Dirt Devil Easy Steam Mop
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20015
+    name: Dirt Devil Easy Steam Mop
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20020
+    name: Dirt Devil Easy Steam Canister PD20020
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20030
+    name: Dirt Devil Easy Steam Express Ii
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20031
+    name: Dirt Devil Easy Steam Express
+    src: dirtdevil-wayback-cdx-products
+  - model: PD20100
+    name: Dirt Devil Versa Steam Mop + Handheld Steam Cleaner
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-steam-cleaners
+  - model: WD20000
+    name: Dirt Devil Steam Mop
+    src: dirtdevil-products-json-20261105
+  - model: WD21000
+    name: Dirt Devil 7-in-1 Handheld Steamer
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-steam-cleaners
+- family: Sweepers / power sweeps
+  models:
+  - model: M083000
+    name: Dirt Devil Sweeper Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: PD10005
+    name: Dirt Devil Manual Push Sweeper PD10005
+    src: dirtdevil-wayback-cdx-products
+  - model: PD10010
+    name: Dirt Devil Simpli-Sweep Push Sweeper PD10010
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-wayback-cdx-products
+  - model: PD11050
+    name: Dirt Devil Quick Clean Sweep Dust Dry Mop Unassembled
+    src: dirtdevil-wayback-cdx-products
+- family: 'Dirt Devil Europe (Royal Appliance International / Dirt Devil GmbH: DD- and short M- numbers, Rebel, Centrino, Infinity, Popster)'
+  models:
+  - model: DD1400
+    name: Dirt Devil DUSTY 360 DD1400
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2001
+    name: Dirt Devil DD2001
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2002
+    name: Dirt Devil DD2002
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 2200
+    name: Dirt Devil Rebel 20 DD 2200
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2220
+    name: Dirt Devil DD2220
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2221
+    name: Dirt Devil DD2221
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2224
+    name: Dirt Devil DD2224
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2225
+    name: Dirt Devil REBEL25 DD2225
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2226
+    name: Dirt Devil DD2226
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2324
+    name: Dirt Devil Popster DD2324
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD2325
+    name: Dirt Devil Yazz 2.1 DD2325
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD2424
+    name: Dirt Devil DD2424
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2425
+    name: Dirt Devil DD2425 Series
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2501
+    name: Dirt Devil DD2501
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2502
+    name: Dirt Devil DD2502
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD2503
+    name: Dirt Devil DD2503
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2504
+    name: Dirt Devil DD2504
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2505
+    name: Dirt Devil DD2505
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD2620
+    name: Dirt Devil Ultima DD2620
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD2630
+    name: Dirt Devil Bibox DD2630
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD2650
+    name: Dirt Devil Pick-Up DD2650
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD2720
+    name: Dirt Devil Ultima Power DD2720
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD2750
+    name: Dirt Devil Pick Up Power DD2750
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD 2820
+    name: Dirt Devil popster DD 2820
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD301
+    name: Dirt Devil Aqua Clean DD301
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: DD302
+    name: Dirt Devil AQUAclean 2in1 DD302
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: DD 3201
+    name: Dirt Devil DD 3201
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD3221
+    name: Dirt Devil DD3221
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 3241
+    name: Dirt Devil DD 3241
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD3251
+    name: Dirt Devil DD3251
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD3254
+    name: Dirt Devil DD3254
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 3255
+    name: Dirt Devil DD 3255
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD3274
+    name: Dirt Devil DD3274
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD360
+    name: Dirt Devil 360 REACH DD360
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 400
+    name: Dirt Devil DD 400
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD4600
+    name: Dirt Devil DD4600
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD4800
+    name: Dirt Devil DD4800
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD5001
+    name: Dirt Devil DD5001
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD5110
+    name: Dirt Devil INFINITY AC DD5110
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD5254
+    name: Dirt Devil DD5254
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD5255
+    name: Dirt Devil Infinity Rebel 55HF DD5255
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD 5500
+    name: Dirt Devil Infinity rebel 50 DD 5500
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 5501
+    name: Dirt Devil DD 5501
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 5510
+    name: Dirt Devil DD 5510
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 5550
+    name: Dirt Devil Infinity Rebel 52 DD 5550
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 5551
+    name: Dirt Devil DD 5551
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD698
+    name: Dirt Devil Cavalier DD698
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD699
+    name: Dirt Devil Samurai DD699
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7001
+    name: Dirt Devil DD7001
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: DD7003
+    name: Dirt Devil DD7003
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: DD7004
+    name: Dirt Devil DD7004
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: DD7014
+    name: Dirt Devil Beat DD7014
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD 7070
+    name: Dirt Devil DD 7070
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 7071
+    name: Dirt Devil DD 7071
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7114
+    name: Dirt Devil DD7114
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7274
+    name: Dirt Devil DD7274
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7275
+    name: Dirt Devil DD7275
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7276
+    name: Dirt Devil DD7276
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7358-0
+    name: Dirt Devil EQU8 DD7358-0
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7374
+    name: Dirt Devil DD7374
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD7375
+    name: Dirt Devil DD7375
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD767
+    name: Dirt Devil Blade 24V DD767
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD7700
+    name: Dirt Devil DD7700
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD 7710
+    name: Dirt Devil Rebel 71 DD 7710
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD777
+    name: Dirt Devil Blade DD777
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD778
+    name: Dirt Devil DD778
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD788
+    name: Dirt Devil BLADE 2 MAX DD788
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD9001
+    name: Dirt Devil DD9001
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD9002
+    name: Dirt Devil DD9002
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD9003
+    name: Dirt Devil DD9003
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DD9006
+    name: Dirt Devil DD9006
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DD9007
+    name: Dirt Devil DD9007
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DDBC1400
+    name: Dirt Devil DDBC1400
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDC05-E01
+    name: Dirt Devil DDC05-E01
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDC06-E01
+    name: Dirt Devil DDC06-E01
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDC1800
+    name: Dirt Devil DDC1800
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDCW600
+    name: Dirt Devil DDCW600
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDH01-E01
+    name: Dirt Devil DDH01-E01
+    src: dirtdevil-manua-ls-not-categorized
+  - model: DDH06-E02
+    name: Dirt Devil DDH06-E02
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDHV6
+    name: Dirt Devil DDHV6
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDHV7V
+    name: Dirt Devil HandiMate DDHV7V
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: DDHVWD6V
+    name: Dirt Devil DDHVWD6V
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDQC205
+    name: Dirt Devil DDQC205
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDRC3
+    name: Dirt Devil DDRC3
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDS04-E01
+    name: Dirt Devil DDS04-E01
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: DDST12V
+    name: Dirt Devil Swift DDST12V
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDST14V
+    name: Dirt Devil DDST14V
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDST6V
+    name: Dirt Devil DDST6V
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDU01-E01-P01
+    name: Dirt Devil DDU01-E01-P01
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDU03-E01
+    name: Dirt Devil 360 REACH DDU03-E01
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDUP1800
+    name: Dirt Devil DDUP1800
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDW01-E01
+    name: Dirt Devil DDW01-E01
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: DDW02-E01
+    name: Dirt Devil LET'S GO. DDW02-E01
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: DDW03-E01
+    name: Dirt Devil DDW03-E01
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: INFINITY rebel 51
+    name: Dirt Devil INFINITY rebel 51
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: INFINITY REBEL 53
+    name: Dirt Devil INFINITY REBEL 53
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: INFINITY REBEL 54
+    name: Dirt Devil INFINITY REBEL 54
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M0100
+    name: Dirt Devil Classic 7 Amp Bagless Handheld Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M0105
+    name: Dirt Devil Purpose For Pets Hand Vac
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M0212
+    name: Dirt Devil Kone By Karim Rashid M0212
+    src: dirtdevil-wayback-cdx-products
+  - model: M0802
+    name: Dirt Devil Scorpion Handi Stick
+    src: dirtdevil-wayback-cdx-products
+  - model: M0820
+    name: Dirt Devil Dust Devil Cordless Hand Vac M0820
+    src: dirtdevil-wayback-cdx-products
+  - model: M0825
+    name: Dirt Devil Dust Devil Cordless Hand Vac M0825
+    src: dirtdevil-wayback-cdx-products
+  - model: M0835
+    name: Dirt Devil Rechargeable Hand Vac M0835
+    src: dirtdevil-wayback-cdx-products
+  - model: M0850
+    name: Dirt Devil M0850
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M0860
+    name: Dirt Devil Dust Devil Deluxe Cordless Hand Vac M0860
+    src: dirtdevil-wayback-cdx-products
+  - model: M0871
+    name: Dirt Devil Scorpion Hand Vac And Inflator
+    src: dirtdevil-wayback-cdx-products
+  - model: M0880
+    name: Dirt Devil Scorpion Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0881
+    name: Dirt Devil Scorpion Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0882
+    name: Dirt Devil Scorpion Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0883
+    name: Dirt Devil Quick Power 7.2 Volt Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0886
+    name: Dirt Devil Scorpion Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0890
+    name: Dirt Devil Platinum Force Rechargable Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0895
+    name: Dirt Devil Quick Power Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0896
+    name: Dirt Devil Quick Power Cordless Bagless Handheld Vacuum
+    src:
+    - dirtdevil-wayback-cdx-products
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: M0914
+    name: Dirt Devil Extreme Power Cordless Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M0915
+    name: Dirt Devil Extreme Power Cordless Bagless Handheld Vacuum
+    src: dirtdevil-wayback-cdx-products
+  - model: M0923
+    name: Dirt Devil Accucharge 15.6 Volt Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0924
+    name: Dirt Devil Accucharge 15.6 Volt Cordless Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M0950
+    name: Dirt Devil Kinetix Wet Dry Hand Vac M0950
+    src: dirtdevil-wayback-cdx-products
+  - model: M103
+    name: Dirt Devil Not Sellable Red Dd Hand Vac
+    src: dirtdevil-wayback-cdx-products
+  - model: M1144
+    name: Dirt Devil M1144
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M131
+    name: Dirt Devil Handy Pro M131
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M132
+    name: Dirt Devil Handy Pro M132
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M133
+    name: Dirt Devil Handy Pro M133
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M134
+    name: Dirt Devil Handy Pro M134
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M135
+    name: Dirt Devil Gator M135
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M137
+    name: Dirt Devil Gator M137
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M138
+    name: Dirt Devil gator m138
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M158
+    name: Dirt Devil Handimate M158
+    src: dirtdevil-manua-ls-dustbusters
+  - model: M2009
+    name: Dirt Devil M2009
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2011
+    name: Dirt Devil M2011
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2037
+    name: Dirt Devil Not Sellable Can Vac Green
+    src: dirtdevil-wayback-cdx-products
+  - model: M2288
+    name: Dirt Devil Centec 2 M2288
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2700
+    name: Dirt Devil centrino sx3 M2700
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2725-7
+    name: Dirt Devil Popster M2725-7
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M277
+    name: Dirt Devil M277 Series
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2770
+    name: Dirt Devil M2770
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2779
+    name: 'Dirt Devil M2779
+
+      M277QV'
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2814
+    name: Dirt Devil C-POWER XS M2814
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2819
+    name: Dirt Devil M2819
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2828-0
+    name: Dirt Devil M2828-0
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M2831-4
+    name: Dirt Devil M2831-4
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M288
+    name: Dirt Devil Fello Care M288 Series
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2991-5
+    name: Dirt Devil Centrino Cleancontrol M2991-5
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M2992-1
+    name: Dirt Devil M2992-1
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M299-3
+    name: Dirt Devil M299-3
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M3121
+    name: Dirt Devil HANDYDUO M3121
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M317
+    name: Dirt Devil AquaClean M317
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: M318
+    name: Dirt Devil M318
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: M319
+    name: Dirt Devil M319
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: M3200
+    name: Dirt Devil Bagged Cylinder Black Label Bg 1 M3200
+    src: dirtdevil-wayback-cdx-products
+  - model: M3210
+    name: Dirt Devil M3210
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M3230
+    name: Dirt Devil M3230
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M325
+    name: Dirt Devil M325
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: M3250
+    name: Dirt Devil M3250
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M3320
+    name: Dirt Devil Factory M3320
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M3330
+    name: Dirt Devil Factory M3330
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M3340
+    name: Dirt Devil M3340
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M 388
+    name: Dirt Devil M 388
+    src: dirtdevil-manua-ls-steam-cleaners
+  - model: M3883
+    name: Dirt Devil M3883
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M3887
+    name: Dirt Devil M3887
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M3888
+    name: Dirt Devil M3888
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M3999
+    name: Dirt Devil centrino M3999
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M410
+    name: Dirt Devil VERSO wet & dry M410
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5011
+    name: Dirt Devil M5011
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5019
+    name: Dirt Devil M5019
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5020
+    name: Dirt Devil Infinity V8 M5020
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M5035
+    name: Dirt Devil M5035
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M 5036
+    name: Dirt Devil M 5036 Infinity VS8 Turbo Loop
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M5037
+    name: Dirt Devil Infinity VS8 Turbo M5037
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5038
+    name: Dirt Devil M5038
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5039-7
+    name: Dirt Devil M5039-7
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5040
+    name: Dirt Devil twinfinity m5040
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5045-5
+    name: Dirt Devil M5045-5
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5052
+    name: Dirt Devil Proxima M5052
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M5080
+    name: Dirt Devil M5080 Equ Turbo Silence
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M606
+    name: Dirt Devil Libero M606
+    src: dirtdevil-manua-ls-robot-vacuum-cleaners
+  - model: M607
+    name: Dirt Devil Spider M607
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M608
+    name: Dirt Devil Navigator M608
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M610
+    name: Dirt Devil M610
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M612
+    name: Dirt Devil M612 Spider 2.0
+    src: dirtdevil-manua-ls-robot-vacuum-cleaners
+  - model: M613
+    name: Dirt Devil M613
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M678
+    name: Dirt Devil EVO M678
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M680
+    name: Dirt Devil M680
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M695
+    name: Dirt Devil Joker 12V M695
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M696
+    name: Dirt Devil Joker M696
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7003
+    name: Dirt Devil M7003
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7004
+    name: Dirt Devil M7004
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7005
+    name: Dirt Devil M7005
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7007
+    name: Dirt Devil Cooper M7007
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7008
+    name: Dirt Devil Cooper M7008
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7011-1
+    name: Dirt Devil Skuppy M7011-1
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M7012
+    name: Dirt Devil Popster M7012
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M7023
+    name: Dirt Devil M7023
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7050
+    name: Dirt Devil Bagline M7050
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7066
+    name: Dirt Devil Cargo M7066
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7100
+    name: Dirt Devil M7100-3
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M7101-7
+    name: Dirt Devil EQU 2 M7101-7
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M7118
+    name: Dirt Devil MATRIXX M7118
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7120
+    name: Dirt Devil EQU Silence M7120
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: M7121
+    name: Dirt Devil M7121
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: M7200
+    name: Dirt Devil Upright Deluxe
+    src: dirtdevil-wayback-cdx-products
+  - model: M8020
+    name: Dirt Devil M8020
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: rebel 21
+    name: Dirt Devil rebel 21
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL22HE
+    name: Dirt Devil REBEL22HE
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL23
+    name: Dirt Devil REBEL23
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL24
+    name: Dirt Devil REBEL24
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL25HE
+    name: Dirt Devil REBEL25HE
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL26
+    name: Dirt Devil REBEL26
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: Rebel 34
+    name: Dirt Devil Rebel 34
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: REBEL35
+    name: Dirt Devil REBEL35
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: rebel 70
+    name: Dirt Devil rebel 70
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL 73
+    name: Dirt Devil REBEL 73
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL74
+    name: Dirt Devil REBEL74
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL 75
+    name: Dirt Devil REBEL 75
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: REBEL76
+    name: Dirt Devil REBEL76
+    src: dirtdevil-manualslib-wayback-20260311
+- family: Other Dirt Devil models (type not stated by the source)
+  models:
+  - model: 360 Reach Pro
+    name: Dirt Devil 360 Reach Pro
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: BD70000
+    name: Dirt Devil Whiskers Sv BD70000
+    src: dirtdevil-wayback-cdx-products
+  - model: BD70050
+    name: Dirt Devil Roommate BD70050
+    src: dirtdevil-wayback-cdx-products
+  - model: Blade 32V Total
+    name: Dirt Devil Blade 32V Total
+    src: dirtdevil-manua-ls-brooms
+  - model: Centrino Cleancontrol 3.1
+    name: Dirt Devil Centrino Cleancontrol 3.1
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Centrino XL3
+    name: Dirt Devil Centrino XL3
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Dynamite Cyclonic II
+    name: Dirt Devil Dynamite Cyclonic II
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Endura Express
+    name: Dirt Devil Endura Express
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Endura Express Compact
+    name: Dirt Devil Endura Express Compact
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Endura Lite
+    name: Dirt Devil Endura Lite
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Endura Max XL
+    name: Dirt Devil Endura Max XL
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Endura Pro Pet
+    name: Dirt Devil Endura Pro Pet
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Endura Reach
+    name: Dirt Devil Endura Reach
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Express Lithium
+    name: Dirt Devil Express Lithium
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: MCE4500
+    name: Dirt Devil Vac N Mop MCE4500
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE5500
+    name: Dirt Devil Floor Keeper MCE5500
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE5700
+    name: Dirt Devil Floor Keeper Plus MCE5700
+    src: dirtdevil-wayback-cdx-products
+  - model: MCE7900
+    name: Dirt Devil Platinum Force MCE7900
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: MCV1000
+    name: Dirt Devil Detailer MCV1000
+    src: dirtdevil-wayback-cdx-products
+  - model: MCV2000
+    name: Dirt Devil Detailer MCV2000
+    src: dirtdevil-wayback-cdx-products
+  - model: MDD1400LT
+    name: Dirt Devil 1400 Series MDD1400LT
+    src: dirtdevil-wayback-cdx-products
+  - model: Multi-Surface Rewind+
+    name: Dirt Devil Multi-Surface Rewind+
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: PD11000
+    name: Dirt Devil PD11000
+    src: dirtdevil-manua-ls-not-categorized
+  - model: PD11030
+    name: Dirt Devil PD11030
+    src: dirtdevil-manualslib-wayback-20260311
+  - model: Power Swerve
+    name: Dirt Devil Power Swerve
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: QuickFlip Wet/Dry
+    name: Dirt Devil QuickFlip Wet/Dry
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Razor Pet
+    name: Dirt Devil Razor Pet
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Renegade 36
+    name: Dirt Devil Renegade 36
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Samurai 18
+    name: Dirt Devil Samurai 18
+    src: dirtdevil-manua-ls-brooms
+  - model: SD65000
+    name: Dirt Devil 5 Gallon Wet/Dry Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: SD66000
+    name: Dirt Devil 6 Gallon Wet/Dry Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: SD68000
+    name: Dirt Devil 8 Gallon Wet/Dry Vacuum
+    src:
+    - dirtdevil-products-json-20261105
+    - dirtdevil-manua-ls-vacuum-cleaners
+  - model: Simplistik Plus
+    name: Dirt Devil Simplistik Plus
+    src:
+    - dirtdevil-manua-ls-vacuum-cleaners
+    - dirtdevil-manualslib-wayback-20260311
+  - model: Versa Cordless 3-in-1
+    name: Dirt Devil Versa Cordless 3-in-1
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: VT9
+    name: Dirt Devil VT9
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  - model: Whole Home 12V
+    name: Dirt Devil Whole Home 12V
+    src: dirtdevil-manua-ls-vacuum-cleaners
+  unconfirmed:
+  - 'Name-only Manua.ls / ManualsLib titles that match a numbered line already listed (not split into a second page): 360 REACH; BEAT; BLADE 2; BLADE 2 MAX; BLADE 24V; BLADE
+    32V; Black Label BG-1; Breeze; C-POWER XS; CAVALIER; Centrino; Centrino X3; Classic; Cooper; Dirt Devil 360° Reach; Dirt Devil Accucharge; Dirt Devil Blade 24V; Dirt Devil
+    Breeze; Dirt Devil Cavalier; Dirt Devil Classic; Dirt Devil DASH; Dirt Devil DUSTY 360; Dirt Devil Direct Power; Dirt Devil Dynamite Plus; Dirt Devil Easy Steam; Dirt Devil
+    Easy Steam Express II; Dirt Devil Endura Max; Dirt Devil Express V12; Dirt Devil Extreme; Dirt Devil Featherlite; Dirt Devil Featherlite Cyclonic; Dirt Devil Flipout; Dirt
+    Devil Gator 9.6V; Dirt Devil Grab Go+; Dirt Devil INFINITY AC; Dirt Devil Jag 3 Multi; Dirt Devil Joker; Dirt Devil Lift & Go; Dirt Devil Power Duo; Dirt Devil Power Express;
+    Dirt Devil Power Express Lite; Dirt Devil Power Flex; Dirt Devil Power MAX Pet; Dirt Devil Power Stick Lite; Dirt Devil Power Sweep; Dirt Devil Pro Power XL; Dirt Devil
+    Quick Flip; Dirt Devil Quick Flip Plus; Dirt Devil Quick Lite Plus; Dirt Devil Reach Max; Dirt Devil Scorpion Quick Flip; Dirt Devil SimpliStik; Dirt Devil Spider 2.0;
+    Dirt Devil Swift Stick; Dirt Devil Versa Clean; Dirt Devil Vibe 3-in-1; Dirt Devil Vigor Cyclonic Pet; EQU 2; EQU Silence; EQU Turbo Silence; Evo; FLIPOUT; Featherlite;
+    Handy Duo; Handy Pro; INFINITY REBEL 55; Infinity REBEL52; Infinity V8; Libero; POWER MAX REWIND PET; POWER STICK; Platinum Force; Popster; QUICK FLIP; REBEL 20; REBEL
+    72; Rocco; SPIDER; Skuppy; Spider 2.0; Swift Stick; Swivel Glide; Swivel Glide Vision; Tracker; Trendino; infinity rebel 50'
+  - 'ManualsLib-only index rows not added (the ManualsLib Dirt Devil index mixes bag/filter type codes, other brands'' titles, and part/EAN numbers; kept unconfirmed until
+    a second source prints them as Dirt Devil machines): All Surface Swivel Glide; BEAT 1; BEAT 1.1; BEAT 2; BEAT 2.1; BG-2; BLACK LABEL BG72; BLACK LABEL BG74; BLACK LABEL
+    MC-1; BLACK LABEL MC52; BLACK LABEL MC53; Bag Line 7050; Bag Line 7059; Bandit DDBBC; Bean; Black Label CP -1; Black Label CP-1; Black Label CP-2; C-Vac; CAPOERA; CAPOERA
+    1; CAPOERA 1.1; CAPOERA 2; CAPOERA 2.1; CE6600; CENTRINO XL; CP24 Black; CV1500; CV3400; CY06; CY08; CY09; Centrino Cleancontrol 2; Centrino Cleancontrol
+    3.0; Centrino M3; Centrixx CPR; Centrixx TS; Cherry; Chubby; DACBLV21E2; DB3000; DB5000; DB7000; DB8000; DB9000; DD3224; DD3224KIT; DDRHFS; DH-G15-HKA; DQC-DVB-HKA; DSV22G2;
+    EQU SILENCE MC; EQU Silence BG; EV-607; EVO PLUS; Endura Upright ID115147; F21; F23; F62; F63; F66; F90; F91; HANDiMATE 9.6V; HH12; HS-V01; Handy Deluxe; Handy
+    Zip; INFINITY MC54 Black; INFINITY VT10 plus; Infinity MCC; Infinity V12 eco; Infinity VT9; Jam; LET''S GOSD22010; Lifty PLUS; MAGNUM MPR 2; MC55; MO870; Magnum
+    PR; ND40100BPC; POPSTER Coral; POPSTER Limejuice; POPSTER Splash; POWER CYCLONE 2300; POWERCYCLONE 2300; Powercyclone XS; Quickstep; R084600; REBEL 3.0; REBEL 4.0; Raider
+    upright DDRU; Rocco Swirl Y101; Scrub Devil; Star collection Infinity V12 Eco; Swirl Y293; TROPHY; UH70055RM; UP04; V8221; V8274-2; V8285-B2; VERSO DSV-VS-KA; VS8; Vapormate;
+    Vision 087500; Vision 087600; Vision 087700; Vision 087900; Vision V1; Y05; cooper swirl Y 298; fusion; magnummvp; paroly; rebel pet; ultramvp; vito 5.0. Coverage 3 removed
+    CV1800 and MAGNUM MPR from this ManualsLib-only hold (now listed stubs). CV2200/CV2600 moved to the Coverage 3 unconfirmed line (named as Dirt Devil central vacuum systems
+    in the CV1800 manual; distinctness unresolved, not an alias).'
+  - 'Coverage 2 (2026-11-07) parts-diagram / CDX rows not added as new pages: M-prefix aliases of existing M / MCE / MBV
+    / MSE / MHDU / MCV pages (0100 = M0100, CE4500 = MCE4500, BV2005 = MBV2005, SE2010 = MSE2010, HDU2005 = MHDU2005);
+    unlettered parents of already-filed colour SKUs (0213 of M0213BLU, 0216 of M0216CHL); 0213PNK colourway of 0213;
+    CR5158Z suffix of CR5158; BD20005CRT likely mistype of existing BD20005CTR; UD76300VX suffix of UD76300V; NLA /
+    cancelled CDX SKUs; ND pressure washers; accessory / bundle titles; Amazon search titles with no SKU'
+- family: Coverage 2 — Vacuums and More / Vacuums R-Us historic numbers
+  models:
+  - model: "0804"
+    name: Dirt Devil 0804 Scorpion Cordless Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "0840"
+    name: Dirt Devil 0840 Dust Devil Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "0870"
+    name: Dirt Devil 0870 Dust Devil Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "0887"
+    name: Dirt Devil 0887(X) Jaguar Cordless Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "08050"
+    name: Dirt Devil 08050 Devil Ray Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082037"
+    name: Dirt Devil 082037 Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082060"
+    name: Dirt Devil 082060 Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082155"
+    name: Dirt Devil 082155 Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082160"
+    name: Dirt Devil 082160 Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082165"
+    name: Dirt Devil 082165 Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082400"
+    name: Dirt Devil 082400 Can Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082425"
+    name: Dirt Devil 082425 Can Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082475"
+    name: Dirt Devil 082475 Power Pak Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082555"
+    name: Dirt Devil 082555 Breeze Vision Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "082576"
+    name: Dirt Devil 082576 Jaguar Pet Canister Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "083450"
+    name: Dirt Devil 083450 Swift Stick Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "083500"
+    name: Dirt Devil 083500 Shadow
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "083910"
+    name: Dirt Devil 083910 Power Flex Stick Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "084300"
+    name: Dirt Devil 084300 Flip Stick Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "084400"
+    name: Dirt Devil 084400 Platinum Force
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "084450"
+    name: Dirt Devil 084450(X) Power Sweep Sweeper
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "084700"
+    name: Dirt Devil 084700 Powerlite
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "085750CAB"
+    name: Dirt Devil 085750CAB Feather Glide
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "089210"
+    name: Dirt Devil 089210 MVP ULTRA
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "089300"
+    name: Dirt Devil 089300 MVP ULTRA
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: "110001B"
+    name: Dirt Devil 110001B Reaction Dual Cyclonic with Dymano
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: BD10165
+    name: Dirt Devil BD10165 Gator Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: BV2000
+    name: Dirt Devil BV2000 Broom Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: BV2010
+    name: Dirt Devil BV2010 Broom Vac Extra
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: CE6605
+    name: Dirt Devil CE6605 Jaguar Carpet Steamer/Extractor
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: CE6680V
+    name: Dirt Devil CE6680V Vibe Deluxe Carpet Steamer/Extractor
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: COR35
+    name: Dirt Devil COR35 Nomad
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: CR5158
+    name: Dirt Devil CR5158 Commercial
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: CR50005
+    name: Dirt Devil CR50005 Commercial Lightweight Upright
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: DW301
+    name: Dirt Devil DW301 Dirt Worker
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: HD650
+    name: Dirt Devil HD650 Lightweight Residential
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: HDG600
+    name: Dirt Devil HDG600 Steamer - Dirt Devil Platinum Force
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: HDH400
+    name: Dirt Devil HDH400 Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: HDH500
+    name: Dirt Devil HDH500 Platinum Hand Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: HDS400
+    name: Dirt Devil HDS400 Extreme Power Stick Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: HDU600
+    name: Dirt Devil HDU600 Upright
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: NOM35
+    name: Dirt Devil NOM35 Nomad
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: PD20025
+    name: Dirt Devil PD20025 Hand Steamer
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: PINR35
+    name: Dirt Devil PINR35 Nomad
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD20000E
+    name: Dirt Devil SD20000E Versa Power
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD20000P
+    name: Dirt Devil SD20000P Versa Power
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD20000T
+    name: Dirt Devil SD20000T Versa Power
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD22020B
+    name: Dirt Devil SD22020B Power Express Lite Pet
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD30025
+    name: Dirt Devil SD30025 Can Vac 10
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD30030
+    name: Dirt Devil SD30030 Can Vac
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD40055B
+    name: Dirt Devil SD40055B Dash Multi Power
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD40140CA
+    name: Dirt Devil SD40140CA Canister
+    src: dirtdevil-vam-schematic-models-20261107
+  - model: SD40140CDI
+    name: Dirt Devil SD40140CDI Canister
+    src: dirtdevil-vam-schematic-models-20261107
+- family: Coverage 2 — current OEM store recapture
+  models:
+  - model: SD20000VR
+    name: Dirt Devil Simplistik Stick Vacuum SD20000VR
+    src: dirtdevil-products-json-20261107
+- family: Coverage 2 — Wayback /products/details/ CDX
+  models: []
+  unconfirmed:
+  - 'UD70305: Wayback CDX is timestamp+URL only (dirtdevil.com/products/details/ud70305/...), not an archived product body; deferred, not a valid page'
+  - 'M0888X: Wayback CDX is timestamp+URL only (dirtdevil.com/products/details/m0888x/...), not an archived product body; deferred, not a valid page'
+  - 'PD11050U: Wayback CDX is timestamp+URL only (dirtdevil.com/products/details/pd11050u/...), not an archived product body; distinctness vs existing PD11050 unresolved; deferred, not aliased'
+- family: Coverage 3 — IA historic manuals / Wayback product body
+  models:
+  - model: M8000-8
+    name: Dirt Devil Galileo M8000-8
+    src:
+    - dirtdevil-ia-m8000-8-20261110
+    - dirtdevil-ia-m8000-8-djvu-20261110
+  - model: MAGNUM MPR
+    name: Dirt Devil MAGNUM MPR
+    src:
+    - dirtdevil-ia-magnum-mpr-20261110
+    - dirtdevil-ia-magnum-mpr-djvu-20261110
+  - model: CV1800
+    name: Dirt Devil CV1800
+    src:
+    - dirtdevil-ia-cv1800-20261110
+    - dirtdevil-ia-cv1800-djvu-20261110
+  - model: CV3200
+    name: Dirt Devil CV3200
+    src: dirtdevil-ia-cv3200-20261110
+  - model: M7123
+    name: Dirt Devil M7123
+    src:
+    - dirtdevil-ia-m7123-20261110
+    - dirtdevil-ia-m7123-djvu-20261110
+  - model: M085460
+    name: Dirt Devil Featherlite Hardshell Magnum Blue M085460
+    src: dirtdevil-wayback-m085460-20261110
+  unconfirmed:
+  - 'M266: IA title prints Dirt Devil M266 only (SID dirtdevil-ia-m266-20261110); does not clearly name a floor-care product; held, not an alias'
+  - 'M219: IA title prints Dirt Devil M219 only (SID dirtdevil-ia-m219-20261110); does not clearly name a floor-care product; held, not an alias'
+  - 'F65: IA title prints Dirt Devil Vacuum Cleaner F65 User Guide (SID dirtdevil-ia-f65-20261110); ambiguous bag/filter-type code; held unconfirmed, not an alias'
+  - 'Y05: IA title prints Dirt Devil Vacuum Cleaner Y05 User Guide (SID dirtdevil-ia-y05-20261110); ambiguous bag/filter-type code; held unconfirmed, not an alias'
+  - 'BG-1: product name of existing M3200 (dirtdevil-m3200; IA item SID dirtdevil-ia-bg-1-20261110; manual full-text SID dirtdevil-ia-bg-1-djvu-20261110 prints M3200.book / BLACK LABEL BG-1 / Model M3200 (-0/.../-9)); held, not a second page'
+  - 'M5050-7: suffix form of Infinity Excell M5050 (-0/-1.../-8/-9) already covered by royal-infinity-excell (IA item SID dirtdevil-ia-m5050-7-20261110; manual full-text SID dirtdevil-ia-m5050-7-djvu-20261110); held, distinctness unresolved, not an alias'
+  - 'M7123 (EQU SILENCE BG) vs existing M7120 (EQU Silence M7120): distinctness unresolved, not an alias (added M7123 with counterpart note; existing page not aliased). Manual prints M7123 (-0/-1/.../-8/-9) (SID dirtdevil-ia-m7123-djvu-20261110)'
+  - 'M8000-8: IA title prints Galileo M8000-8; the associated manual prints M8000 (-0/-1/.../-8/-9) (SID dirtdevil-ia-m8000-8-djvu-20261110). Stub kept on the printed M8000-8 title; range siblings not split into extra pages'
+  - 'MAGNUM MPR vs existing royal-magnum-mpr-2 (MAGNUM MPR 2): distinctness unresolved, not an alias (added MAGNUM MPR with counterpart note; Royal page not aliased)'
+  - 'UD76200V / UD76210V / UD20121V: V-suffix of existing UD76200 / UD76210 / UD20121 on dirtdevil-ud76200v / dirtdevil-ud76210v / dirtdevil-ud20121v; distinctness unresolved, not an alias (SID dirtdevil-products-json-20261110)'
+  - 'UD76300VX: X-suffix of existing UD76300V; distinctness unresolved, not an alias (Coverage 2 hold left in place)'
+  - 'UD70250 / SD20007 / SD12515: unsuffixed parents of already-filed UD70250B / SD20007MS / SD12515B colour/regional SKUs; distinctness unresolved, not an alias'
+  - 'M2725-8: dash variant of existing M2725-7; distinctness unresolved, not an alias'
+  - 'M5038-1 / M7008-1 / M7100-3 / M680-1 / BD10165K / UD40235B / SD40050B / UD20005DI / UD20005BDI: suffix/dash/colour/regional variants of existing keys; distinctness unresolved, not an alias'
+  - 'CV2200 / CV2600: named in the CV1800 user-manual full-text as Dirt Devil central vacuum systems (same guide as CV1800; SID dirtdevil-ia-cv1800-djvu-20261110 prints For Models CV1800, CV2200 & CV2600); held, distinctness unresolved, not an alias'
+  - 'MA8424-1 + Clean-Check: IA title does not clearly name a floor-care product; held'
+  - 'Platinum Force name-only IA title: matches numbered Platinum Force pages already listed; not split into a second page'
+  - 'Name-only IA leftovers of already-paged lines (Popster / Cargo / Matrixx / Cavalier / Blade 24V / Vito Plus / Aquaclean 2-in-1 steam mop / Gator / Rebel 71 / Centrino SX 3): not split into a second page'
+excluded:
+- 'Royal-branded pages already cover these Dirt Devil-index rows (reused, not duplicated; listed in gap_sources covered): M2881 -> royal-m2881-0, royal-m2881-7; Centrino SX
+  3 -> royal-centrino-sx3; M2012 -> royal-m2012-2; Gator -> royal-gator; M7020 -> royal-m7020; CENTEC -> royal-centec; Centrino Cleancontrol -> royal-centrino-cleancontrol;
+  M2881-6 -> royal-m2881-0, royal-m2881-7; M2881-9 -> royal-m2881-0, royal-m2881-7; M288-1 -> royal-m2881-0, royal-m2881-7; Infinity Excell -> royal-infinity-excell; M2012-2
+  -> royal-m2012-2; M2012-4 -> royal-m2012-2; Rebel 71 -> royal-rebel-71; centrino SX3 -> royal-centrino-sx3; M3310 -> royal-m3310 (Coverage 3 IA title SID dirtdevil-ia-m3310-20261110;
+  Royal Factory wet and dry; no evidence the Dirt Devil-titled scan is a distinct machine)'
+- Suffix variants (colour / retailer / -n market codes) of SKUs that already have a dirtdevil page are listed via the existing page's number; their extra suffixes were not
+  added as new pages
+- Refurbished / reconditioned (RM suffix, R-prefix), NLA / cancelled / WBD / display / X- and DU-prefixed clearance SKUs on archived dirtdevil.com URLs
+- 'Non-floorcare dirtdevil.com products: ND pressure washers, leaf blower, junk-mail shredder, thermostats/air purifiers (Manua.ls categories not used), slippers, bundles'
+- 'Parts and accessories: filters, belts, bags, brush rolls, tools, hoses, batteries, chargers, pads, formulas, powders'
+- 'Generic / unusable index titles: CORDLESS CONVENIENCE; Carpet + Hard Floor Cyclonic Upright; Compact Upright; Dirt Devil; Dirt Devil 3-IN-1 Mini Stick Vacuum; Dirt Devil
+  Aquaclean 2-in-1 steam mop; Dirt Devil Breeze Stretch Bagged; Dirt Devil Express Bagged Canister; Dirt Devil Power Reach Multi-Cyclonic Bagless Canister; Easy Steamer; Endura
+  Upright; Featherlite Bagless; Featherlitea; Hand Vac; Lightweight; Lithium Cordless Hand Vacuum; MULTI-SURFACE; Rocco series; SLIM VAC; Scorpion Hand Vac; Scorpion hand held
+  vacuum; Stick Vac; UPRIGHT Series; Upright vacuum; Upright vacuum cleaner; Vac & Dust Series; Vacuum; Vacuum Cleaner; Vision Canister; Wet Dry; featherlite Carpet Shampooer;
+  1-113191-000; 1-113217-000; 1-113225-000; 1-113354-000; 1490; 299e; 302526; 390; 599e; 690; 799e; 8245; 871125247502; 871125247503; 871125247504; 871125247505; 871125247506;
+  871125247510; 871125247530; 871125247531; 871125247532; 871125247533; 871125247534; 871125247537; 871125247539; 87500; 87600; 87700; 87900; 88150; 960-009-627; 961151970;
+  990; 999e; Antiinfective R1; Black Lebel CP22; Matrixx Swirl Y12; Royal CENTRINO SX; Royal Swiffy; SWIRL; TWIN MOTOR 1099e'
+- Amazon.com search HTML had no extractable listing titles from this host; CPSC search 403; fccid.io search returned no Dirt Devil grantee list; ManualsLib live page served
+  a Cloudflare challenge (skipped; a Wayback snapshot was used instead); Wikipedia Dirt Devil article prints only the Royal Prince (Model 157), already royal-prince
+- 'Coverage 2 (2026-11-07) hosts skipped, not bypassed: fccid.io HTTP 403; appliancefactoryparts.com HTTP 403; www.fcc.gov/oet/ea/fccid robots 403; CPSC Recalls API returned
+  a provider error JSON; dirtdevil.co.uk and dirtdevil.fr robots 599 (treated as disallow_all); device.report 403; live ManualsLib not recrawled (Cloudflare). Amazon Dirt Devil
+  search titles printed no new SKUs.'
+- 'Coverage 3: live www.amazon.com Dirt Devil vacuum search HTTP 503; not bypassed.'
+- 'Coverage 3: live ManualsLib / fccid.io / Appliance Factory Parts not recrawled (prior 403; not bypassed).'
+- 'Coverage 3: dirtdevil.com instructional-manuals PDF filenames named already-paged SKUs; no new whole-machine keys.'
+- 'Coverage 3: VRU short codes without M-prefix (0100=M0100 family) and colour/suffix SKUs of already-filed bases not added as new pages.'
+- 'Coverage 3: Wikipedia Dirt Devil article still prints only the Royal Prince (Model 157), already royal-prince.'
+- 'Coverage 3: retailer specs never treated as validated specs.'
+- 'Coverage 3 review: dropped BG-1 (product name of dirtdevil-m3200), M3310 (covered by royal-m3310), and M5050-7 (suffix of Infinity Excell / royal-infinity-excell). MAGNUM MPR type reset to canister from the DjVu full-text. M085460 kept with pinned /web/20150924114101/ URL (Wayback playback with toolbar, not id_; quote joined across a line break; admitted because the product-page body names a Dirt Devil Featherlite vacuum, unlike Coverage 2 CDX URL-only NLA rows).'

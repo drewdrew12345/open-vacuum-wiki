@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: hoover-fh54020
+brand: hoover
+name: Hoover Dual Spin Pet Carpet Cleaner FH54020
+model_number:
+  v: FH54020
+  conf: high
+  quote: FH54020
+  src: hoover-us-fh54020-20261211
+  loc: line 325
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: hoover-us-fh54020-20261211
+  loc: page title
+  quote: Hoover Dual Spin Pet Carpet Cleaner | FH54020
+  conf: high
+subtype: upright_extractor
+region: US
+listed_attributes:
+- label: Perfect for Pets
+  value: 'Yes'
+- label: HeatForce
+  value: 'Yes'
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Tank System
+  value: Dual Tank System
+- label: Removable Nozzle
+  value: 'Yes'
+- label: Storage
+  value: Self-Standing
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/dual-spin-pet-1
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH54020
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh54020
+- hoover-us-fh54020-20261211
+- hoover-p4-fh54020-fh54050-dsp-manual-lr-trilingual-r0
+status: stub
+family: hoover-fh54020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '22'
+    unit: ft
+    src: hoover-auto-fh54020
+    loc: line 377, model line 328
+    quote: Cord Length22 Ft
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: hoover-auto-fh54020
+    loc: line 378, model line 328
+    quote: Hose Length8 Ft
+    conf: high
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - When suction cuts off because the tank is full, unlatch the lid and clear the filter basket. Empty the tank, rinse and air-dry it.
+  refs:
+  - src: hoover-p4-fh54020-fh54050-dsp-manual-lr-trilingual-r0
+    loc: line 164
+    quote: '                                                 Unlatch the lid to remove the top. Remove'
+  - src: hoover-p4-fh54020-fh54050-dsp-manual-lr-trilingual-r0
+    loc: line 165
+    quote: '                                                 the filter basket and clear any debris.                 Cleaner won’t run                  1. Not firmly plugged in.                              1. Plug unit in firmly.'
+  - src: hoover-p4-fh54020-fh54050-dsp-manual-lr-trilingual-r0
+    loc: line 166
+    quote: '                                                 Empty the tank, rinse, and allow to air dry.                                               2. No voltage in wall plug.                            2. Check fuse or breaker in home.'
+  - src: hoover-p4-fh54020-fh54050-dsp-manual-lr-trilingual-r0
+    loc: line 172
+    quote: '                                                 through the nozzle. Once the air flow is shut off,      Low suction                        1. Dirty Water Tank full/automatic shut off engaged. 1. Remove and empty Dirty Water Tank. See "How to Empty."'
+  - src: hoover-p4-fh54020-fh54050-dsp-manual-lr-trilingual-r0
+    loc: line 173
+    quote: 1                                                empty the Dirty Water Tank.                                                                2. Blockage in tool on end of hose.
+consumables:
+- kind: filter
+  name: Dual Power Max Pet and Dual Spin filter basket
+  part_number:
+    v: '440014293'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301653565591, fit list
+    quote: '440014293'
+    conf: high
+  replacement_name:
+    v: Filter Basket Power Max Pet
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301653565591, fit list
+    quote: Filter Basket Power Max Pet
+    conf: high

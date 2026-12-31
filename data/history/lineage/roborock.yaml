@@ -1,0 +1,42 @@
+kind: lineage_set
+id: lineage-roborock
+brand: roborock
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: roborock-s7
+  to: roborock
+  rel: brand_of
+  evidence:
+  - src: roborock-s7-manual
+    loc: p.1
+    quote: Roborock S7 Robotic Vacuum Cleaner User Manual
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: roborock-s7
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: roborock-s7-manual
+    loc: p.1
+    quote: Roborock S7 Robotic Vacuum Cleaner User Manual Read this
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (roborock-s7-manual); type robot'
+- from: roborock-s8
+  to: roborock
+  rel: brand_of
+  evidence:
+  - src: roborock-s8-manual
+    loc: p.1
+    quote: Roborock S8 Robotic Vacuum Cleaner User Manual
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: roborock-s8
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: roborock-s8-manual
+    loc: p.1
+    quote: Roborock S8 Robotic Vacuum Cleaner User Manual Read this
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (roborock-s8-manual); type robot'

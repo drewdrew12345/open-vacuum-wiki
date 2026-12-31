@@ -1,0 +1,143 @@
+kind: model
+tier: B
+id: dreame-l60-ultra-fe
+brand: dreame
+name: Dreame L60 Ultra FE
+model_number:
+  v: L60 Ultra FE
+  src: dreame-auto-parts
+  loc: store record 15012399055220
+  quote: Dreame L60 Ultra FE Robot Vacuum
+  conf: medium
+  note: model name as printed in the title of the manufacturer's own page
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-auto-parts
+  loc: store record 15012399055220
+  quote: Dreame L60 Ultra FE Robot Vacuum
+  conf: medium
+  note: wiki type mapped from the manufacturer's own category or product name
+  method: shopify_json
+  retrieved: '2026-11-02'
+specs:
+  dimensions:
+    v: 13.78 × 13.78 × 3.82in (350 × 350 × 97mm)
+    src: dreame-auto-l60-ultra-fe
+    loc: lines 822 and 823, model line 821
+    quote: Robot Vacuum Dimensions 13.78 × 13.78 × 3.82in (350 × 350 × 97mm)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.88'
+    unit: lb
+    src: dreame-auto-l60-ultra-fe
+    loc: lines 828 and 829, model line 821
+    quote: Robot Vacuum Weight 8.88 lbs (4.03kg)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '30000'
+    unit: Pa
+    src: dreame-auto-l60-ultra-fe
+    loc: lines 842 and 843, model line 821
+    quote: Maximum Suction (Pa) 30,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-l60-ultra-fe
+    loc: lines 856 and 857, model line 821
+    quote: Battery Capacity (mAh) 5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: L60 Ultra FE
+- label: Base Station Dimensions
+  value: 18.0 × 13.39 × 23.23in (457 × 340 × 590mm)
+- label: Base Station Weight
+  value: 20.1 lbs (9.12kg)
+- label: Obstacle Crossing Height
+  value: 0.79in (2cm)
+- label: Navigation
+  value: LDS
+- label: Obstacle Avoidance
+  value: 3D Structured Light
+- label: Main Brush Type
+  value: TriCut Brush 3.0
+- label: Mop Type
+  value: Dual Omni-Scrub Mops
+- label: Mop Material
+  value: Regular Mop Pad
+- label: Mop Lifting
+  value: 0.41in (10.5mm)
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Dust Box Capacity
+  value: 250ml
+- label: Voice Control
+  value: Third-Party
+- label: Clean/Used Water Tank Capacity
+  value: 4.5L/4.0L
+- label: Auto Mop Cleaning with Hot Water
+  value: ✓ (212°F/100°C)
+- label: Self-Cleaning Washboard
+  value: ✓ (AceClean DryBoard)
+- label: Auto Solution Adding
+  value: ✓ (Single-Tank Compartment)
+- label: Auto-Empty
+  value: ✓(100 Days)
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/l60-ultra-fe-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - L60 Ultra FE
+sources:
+- dreame-auto-parts
+- dreame-auto-l60-ultra-fe
+status: partial
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100002571'
+    src: dreame-auto-catalogue
+    loc: store record 15033525338484
+    quote: '20010100002571'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame L60 Ultra FE Accessory Cleaning Kit'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001781'
+    src: dreame-auto-catalogue
+    loc: store record 14989158580596, fit list
+    quote: '20010100001781'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Robot Vacuum Side Brush for L40 Ultra Gen 2/D20 Pro Plus'
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame TriCut Brush'

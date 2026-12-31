@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: dirtdevil-ud70300b
+brand: dirtdevil
+name: Dirt Devil Lift & Go UD70300B
+model_number:
+  v: 'UD70300B'
+  src: dirtdevil-live-ud70300b-20261211
+  loc: line 86
+  quote: 'Model #:UD70300B'
+  conf: high
+type: upright
+region: US
+specs:
+  weight_lb:
+    v: '13'
+    unit: lb
+    src: dirtdevil-auto-ud70300b
+    loc: line 118, model line 97
+    quote: Cord Length 30 Ft   Weight 13 Lbs
+    conf: high
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: dirtdevil-auto-ud70300b
+    loc: line 118, model line 97
+    quote: Cord Length 30 Ft   Weight 13 Lbs
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/lift-go-trade
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UD70300B
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-ud70300b
+- dirtdevil-live-ud70300b-20261211
+status: stub
+family: dirtdevil-ud70300b-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: F78 pre-motor filter
+  part_number:
+    v: '440004273'
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095962964134, fit list
+    quote: '440004273'
+    conf: high
+  replacement_name:
+    v: F78 Pre-Motor Filter
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095962964134, fit list
+    quote: F78 Pre-Motor Filter
+    conf: high

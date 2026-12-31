@@ -1,0 +1,93 @@
+kind: model
+tier: A
+id: vacmaster-scb301
+brand: vacmaster
+name: Vacmaster 400 Series Portable Carpet & Upholstery Spot Cleaner
+model_number:
+  v: SCB301
+  src: vacmaster-scb301-oem-20261210
+  quote: 'Model: SCB301'
+  conf: high
+  loc: line 179
+type: carpet_cleaner
+subtype: portable_spot
+sources:
+- vacmaster-cleva-collection-p15-20261204
+- vacmaster-scb301-oem-20261210
+- vacmaster-cleva-us-vacmaster-collection
+status: stub
+family: vacmaster-scb301-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    conf: high
+    quote: 'Rated Voltage: 120V AC'
+    src: vacmaster-scb301-oem-20261210
+    loc: line 180
+  motor_current_a:
+    v: '3.5'
+    unit: A
+    conf: high
+    quote: 'Nominal Current: 3.5A'
+    src: vacmaster-scb301-oem-20261210
+    loc: line 182
+  solution_tank:
+    v: '1.6'
+    src: vacmaster-scb301-oem-20261210
+    loc: line 331
+    quote: '   LARGE CLEANING AREA - 1.6L/0.4G Liquid ( 3 )'
+    conf: high
+    unit: L
+    note: Use the 1.6 L fill mark for large areas or the 0.8 L mark for small areas.
+maintenance:
+- task: Rinse the recovery tank
+  steps:
+  - After each use, empty the dirty water tank and rinse it thoroughly with clean water.
+  refs:
+  - src: vacmaster-scb301-oem-20261210
+    loc: line 455
+    quote: water tank. In order to keep the spot cleaner functioning properly, rinse out the
+  - src: vacmaster-scb301-oem-20261210
+    loc: line 456
+    quote: dirty water tank with clean water after each use.
+  - src: vacmaster-scb301-oem-20261210
+    loc: line 477
+    quote: 3. Empty the tank into a sink or toilet. Rinse the tank thoroughly with clean water.
+parts:
+- name: Dirty water tank
+  category: recovery_tank
+  part_number:
+    src: vacmaster-scb301-oem-20261210
+    loc: line 236
+    quote: '        Dirty Water Tank                  671008102'
+    v: '671008102'
+    conf: high
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    src: vacmaster-scb301-oem-20261210
+    loc: line 237
+    quote: '        Clean Water Tank                  671008103'
+    v: '671008103'
+    conf: high
+- name: Spot cleaner accessory kit
+  category: other
+  part_number:
+    v: VSAK3
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371639673111, fit list
+    quote: VSAK3
+    conf: high
+  notes: 'Store title: Vacmaster Spot Cleaner Accessory Kit, VSAK3'
+- name: Spot cleaner accessory kit
+  category: other
+  part_number:
+    v: VSAK4
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371639443735, fit list
+    quote: VSAK4
+    conf: high
+  notes: 'Store title: Vacmaster Spot Cleaner Accessory Kit, VSAK4'

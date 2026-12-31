@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: vacmaster-vjc1612pf
+brand: vacmaster
+name: Vacmaster 16g Wet/Dry Vac
+model_number:
+  v: VJC1612PF
+  src: vacmaster-vjc1612pf-oem-20261210
+  quote: '          VJC1612PF 0201'
+  conf: high
+  loc: line 13
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '16'
+    src: vacmaster-vjc1612pf-oem-20261210
+    loc: line 11
+    quote: '               16 Gallon'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vjc1612pf-oem-20261210
+    loc: line 332
+    quote: This Wet/Dry Vac has blowing capabilities. To use the blower feature follow the instructions listed.
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vjc1612pf-oem-20261210
+status: stub
+family: vacmaster-vjc1612pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vjc1612pf-oem-20261210
+    loc: line 191
+    quote: '                      L      Cartridge Filter…………………..……...... 1'
+    v: Cartridge Filter
+    conf: high
+- kind: filter
+  name: Foam Sleeve
+  standard_fit:
+    src: vacmaster-vjc1612pf-oem-20261210
+    loc: line 193
+    quote: '                      N      Foam Sleeve.......………………………... 1'
+    v: Foam Sleeve
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vjc1612pf-oem-20261210
+    loc: line 423
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vjc1612pf-oem-20261210
+    loc: line 424
+    quote: 3. Allow filter to air dry before installing and using again.

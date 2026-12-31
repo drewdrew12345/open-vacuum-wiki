@@ -1,0 +1,58 @@
+kind: model
+id: oreck-bb1200db
+brand: oreck
+family: oreck-bb1200-series
+name: Oreck Compact Canister Vacuum BB1200DB
+model_number:
+  v: BB1200
+  src: oreck-p4-bb1200db-oreck-user-manual
+  loc: line 22
+  quote: '                                              BB1200'
+  conf: high
+type: canister
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Twelve bags and one micro filter
+  part_number:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 180
+    quote: However, some states do not allow limitations on how long an                 Bags (12 pk. with 1 Micro Filter)        Part No. PKBB12DW
+    v: PKBB12DW
+    conf: high
+- kind: filter
+  name: Micro filter
+  part_number:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 182
+    quote: '                                                                             Replacement Micro Filter                 Part No. 72005-01'
+    v: 72005-01
+    conf: high
+- kind: filter
+  name: HEPA filter
+  part_number:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 184
+    quote: '                                                                             Replacement HEPA Filter                  Part No. HF1000'
+    v: HF1000
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the filter bag
+  steps:
+  - Change the bag every 30 days, even if it is not full.
+  refs:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 97
+    quote: '  excessive motor heat that could damage the motor. A good                                 • Do not use to pick up anything that is burning or smoking,'
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 98
+    quote: '  practice is to change filter bag every 30 days even if it is not full.                     such as cigarettes, matches, or hot ashes.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- oreck-p4-bb1200db-oreck-user-manual
+status: stub

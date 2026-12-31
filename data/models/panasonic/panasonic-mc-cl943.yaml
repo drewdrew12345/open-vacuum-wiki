@@ -1,0 +1,79 @@
+kind: model
+tier: A
+id: panasonic-mc-cl943
+brand: panasonic
+name: Panasonic JetForce MC-CL943
+model_number:
+  v: MC-CL943
+  src: panasonic-mc-cl943-manual-20261218
+  loc: line 6
+  quote: '                                                             MC-CL943'
+  conf: high
+  retrieved: '2026-12-18'
+  note: Model number as printed on the Panasonic owner's manual.
+type: canister
+type_basis:
+  v: CANISTER
+  src: panasonic-mc-cl943-manual-20261218
+  loc: lines 6 and 401
+  quote: '                                                             MC-CL943'
+  conf: high
+  retrieved: '2026-12-18'
+  note: The parts identification labels this machine a canister.
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- panasonic-mc-cl943-manual-20261218
+- panasonic-manua-ls-vacuum-cleaners
+status: stub
+family: panasonic-mc-cl943-family
+consumables:
+- kind: filter
+  name: HEPA media exhaust filter
+  part_number:
+    src: panasonic-mc-cl943-manual-20261218
+    loc: line 438
+    quote: '              Filtre d’évacuation HEPA                        AC38KDWCZV07'
+    v: AC38KDWCZV07
+    conf: high
+- kind: filter
+  name: Washable primary filter
+  part_number:
+    src: panasonic-mc-cl943-manual-20261218
+    loc: line 442
+    quote: '              Filtre primaire lavable                         AC44KDMTZ000'
+    v: AC44KDMTZ000
+    conf: high
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: panasonic-mc-cl943-manual-20261218
+    loc: line 1348
+    quote: '                               cup. Check the pre-filter frequently'
+    v: pre-filter
+    conf: high
+specs:
+  filtration:
+    src: panasonic-mc-cl943-manual-20261218
+    loc: line 437
+    quote: '              HEPA Media Exhaust Filter'
+    v: HEPA
+    conf: high
+maintenance:
+- task: Wash the primary filter
+  steps:
+  - Clean the primary filter with cold water at least once a month. Check it often and clean it sooner if it is dirty.
+  refs:
+  - src: panasonic-mc-cl943-manual-20261218
+    loc: line 1500
+    quote: '                   Couvercle du godet         It is recommended to clean the primary'
+  - src: panasonic-mc-cl943-manual-20261218
+    loc: line 1501
+    quote: Latch              à poussière                filter with cold water at least every (1)
+  - src: panasonic-mc-cl943-manual-20261218
+    loc: line 1503
+    quote: '                   compartimiento             month. Check the primary filter'
+  - src: panasonic-mc-cl943-manual-20261218
+    loc: line 1505
+    quote: '                   de polvo                   frequently and clean when dirty.'

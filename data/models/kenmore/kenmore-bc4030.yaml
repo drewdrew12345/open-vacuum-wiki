@@ -1,0 +1,78 @@
+kind: model
+id: kenmore-bc4030
+brand: kenmore
+family: kenmore-bc-series
+name: Kenmore BC4030
+model_number:
+  v: BC4030
+  src: kenmore-bc4030-manual
+  loc: line 17
+  quote: 'Model/Modelo/Modèle: BC4030'
+  conf: high
+type: canister
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Dust Bag (2-pack)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-bc4030-manual
+    loc: line 201
+    quote: Dust Bag (2-pack)               20-53291     20-53291
+    v: 20-53291
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: bag
+  name: Dust Bag (6-pack)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-bc4030-manual
+    loc: line 202
+    quote: Dust Bag (6-pack)               20-53292     20-53292
+    v: 20-53292
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-bc4030-manual
+    loc: line 203
+    quote: HEPA Media Exhaust Filter       20-52731     20-52731
+    v: 20-52731
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Motor Safety Filter
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-bc4030-manual
+    loc: line 204
+    quote: Motor Safety Filter             20-81002     20-81002
+    v: 20-81002
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-bc4030-manual
+    loc: line 896
+    quote: '  replace. See MOTOR SAFETY                   NEVER REUSE A DUST BAG.'
+inherit_from_family: false
+sources:
+- kenmore-bc4030-manual
+status: stub

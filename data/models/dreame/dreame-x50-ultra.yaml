@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: dreame-x50-ultra
+brand: dreame
+family: dreame-x50-ultra
+name: Dreame X50 Ultra Robot Vacuum
+model_number:
+  v: X50 Ultra
+  src: dreame-us-x50-ultra-20261118-20261209
+  quote: This bundle includes one white X50 Ultra robot vacuum and 3 pieces solutions.
+  conf: high
+  note: product heading on this exact-model US store page
+  loc: line 672
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-us-x50-ultra-20261118-20261209
+  quote: This bundle includes one white X50 Ultra robot vacuum and 3 pieces solutions.
+  conf: high
+  note: machine type as printed in the product heading
+  loc: line 672
+region: US
+specs:
+  suction_pa:
+    v: '20000'
+    unit: Pa
+    src: dreame-us-x50-ultra-20261118-20261209
+    loc: lines 999 and 1000, model line 926
+    quote: Maximum Suction (Pa) 20,000Pa
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-us-x50-ultra-20261118
+- dreame-auto-catalogue
+- dreame-us-x50-ultra-20261118-20261209
+status: stub
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001360'
+    src: dreame-gap-products-json
+    loc: store record 14694378668404
+    quote: '20010100001360'
+    conf: high
+  replacement_name:
+    v: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    src: dreame-gap-products-json
+    loc: store record 14694378668404
+    quote: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    conf: high
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001357'
+    src: dreame-gap-products-json
+    loc: store record 14633497756020
+    quote: '20010100001357'
+    conf: high
+  notes: 'Store title: Dreame L60 Ultra PE/X50 Ultra/L50 Ultra/L40s Ultra Robot Vacuum Accessory Cleaning Kit'
+- name: Auto-lifting side brush 1.0
+  category: other
+  part_number:
+    v: '20010100001070'
+    src: dreame-gap-products-json
+    loc: store record 14694376505716, fit list
+    quote: '20010100001070'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 1.0'

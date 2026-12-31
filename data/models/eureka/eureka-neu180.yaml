@@ -1,0 +1,182 @@
+kind: model
+id: eureka-neu180
+brand: eureka
+family: eureka-neu180-series
+name: Eureka NEU180
+model_number:
+  v: NEU180
+  src: eureka-neu180-manual
+  loc: line 1
+  quote: '                                                            NEU180 series'
+  conf: high
+type: upright
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Washable foam filter
+  standard_fit:
+    v: foam filter
+    src: eureka-neu180-manual
+    loc: line 244
+    quote: '      foam filter'
+    conf: high
+  part_number:
+    v: E0202
+    src: eureka-neu180-manual
+    loc: line 641
+    quote: '        Washable foam filter                 E0202 (all)'
+    conf: high
+- kind: belt
+  name: Belt
+  standard_fit:
+    v: Belt
+    src: eureka-neu180-manual
+    loc: line 245
+    quote: '                                                                                   Belt'
+    conf: high
+  part_number:
+    v: E0205
+    src: eureka-neu180-manual
+    loc: line 650
+    quote: '        Belt                                 E0205 (all)'
+    conf: high
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: E0203B
+    src: eureka-neu180-manual
+    loc: line 644
+    quote: '        Brushroll                           E0203B (all)'
+    conf: high
+- name: Hose
+  category: hose
+  part_number:
+    v: E0204
+    src: eureka-neu180-manual
+    loc: line 647
+    quote: '        Hose                                 E0204 (all)'
+    conf: high
+- name: Detachable handle
+  category: other
+  part_number:
+    v: E0206A
+    src: eureka-neu180-manual
+    loc: line 652
+    quote: '                                    E0206A (NEU180, NEU180C)'
+    conf: high
+- name: Dust cup
+  category: other
+  part_number:
+    v: E0207
+    src: eureka-neu180-manual
+    loc: line 658
+    quote: '                                    E0207 (NEU180, NEU180C)'
+    conf: high
+- name: Dusting brush
+  category: attachment
+  part_number:
+    v: E0101
+    src: eureka-neu180-manual
+    loc: line 622
+    quote: '        Dusting brush tool                   E0101 (all)'
+    conf: high
+    note: Listed as fitting all models in the guide. Included accessories may vary.
+- name: Crevice tool
+  category: attachment
+  part_number:
+    v: E0102
+    src: eureka-neu180-manual
+    loc: line 625
+    quote: '        Crevice tool                         E0102 (all)'
+    conf: high
+    note: Listed as fitting all models in the guide. Included accessories may vary.
+- name: Upholstery tool
+  category: attachment
+  part_number:
+    v: E0201
+    src: eureka-neu180-manual
+    loc: line 628
+    quote: '        Upholstery tool                      E0201 (all)'
+    conf: high
+    note: Listed as fitting all models in the guide. Included accessories may vary.
+- name: Flexible telescoping crevice tool
+  category: attachment
+  part_number:
+    v: S3006
+    src: eureka-neu180-manual
+    loc: line 631
+    quote: '        Flexible telescoping                 S3006 (all)'
+    conf: high
+    note: Listed as fitting all models in the guide. Included accessories may vary.
+- name: 2-in-1 upholstery tool
+  category: attachment
+  part_number:
+    v: S3007
+    src: eureka-neu180-manual
+    loc: line 635
+    quote: '        2-in-1 upholstery tool               S3007 (all)'
+    conf: high
+    note: Listed as fitting all models in the guide. Included accessories may vary.
+- name: Turbo brush
+  category: attachment
+  part_number:
+    v: E0208
+    src: eureka-neu180-manual
+    loc: line 638
+    quote: '        Turbo brush                          E0208 (all)'
+    conf: high
+    note: Listed as fitting all models in the guide. Included accessories may vary.
+issues: []
+maintenance:
+- task: Clean the dust cup filters monthly
+  steps:
+  - Lift the lid and shake out the foam filter. Rinse it and leave it to dry thoroughly.
+  - Turn the base of the screen counterclockwise to separate it. Shake off dust and rinse the screen and cup.
+  - Once everything is fully dry, twist the screen clockwise to lock it.
+  refs:
+  - src: eureka-neu180-manual
+    loc: line 345
+    quote: '                       Washable dust cup filters – Clean monthly'
+  - src: eureka-neu180-manual
+    loc: line 350
+    quote: Pull dust cup latch to lift up    Lift out foam filter and     Grip tabs and lift out filter screen. Twist
+  - src: eureka-neu180-manual
+    loc: line 351
+    quote: dust cup lid.                     shake off dust. Rinse        bottom of filter screen counterclockwise
+  - src: eureka-neu180-manual
+    loc: line 352
+    quote: '                                  foam filter and dry          to unlock and pull apart. Shake off dust.'
+  - src: eureka-neu180-manual
+    loc: line 353
+    quote: '                                  THOROUGHLY.                  Rinse screen and dust cup. Dry all'
+  - src: eureka-neu180-manual
+    loc: line 354
+    quote: '                                                               THOROUGHLY. Reassemble screen;'
+  - src: eureka-neu180-manual
+    loc: line 355
+    quote: '                                                               twist clockwise to lock.'
+- task: Check for a stalled brush roll or burning smell
+  steps:
+  - Clear tangled debris from the roll. Replace the belt if it has snapped or lost its shape.
+  refs:
+  - src: eureka-neu180-manual
+    loc: line 536
+    quote: Burning smell;               • Check brushroll for debris.
+  - src: eureka-neu180-manual
+    loc: line 537
+    quote: brushroll will not turn.     • Replace broken or out of shape belt. Page 12.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-neu180-manual
+status: stub
+tier: A
+type_basis:
+  v: Upright vacuum cleaner
+  src: eureka-neu180-manual
+  loc: lines 1 and 2
+  quote: '                                                            NEU180 series'
+  conf: high

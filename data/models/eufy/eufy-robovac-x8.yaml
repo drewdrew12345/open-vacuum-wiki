@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: eufy-robovac-x8
+brand: eufy
+family: eufy-robovac-x8
+name: eufy RoboVac X8
+model_number:
+  v: RoboVac X8
+  src: eufy-robovac-x8-manual-en
+  quote: '                                                                 RoboVac X8'
+  conf: high
+  loc: line 9
+type: robot
+subtype: robot_vacuum
+specs:
+  bin_capacity:
+    v: '0.6'
+    unit: L
+    src: eufy-robovac-x8-manual-en
+    loc: line 1054
+    quote: '                                                                                                                    Dust Collector Capacity               0.6 L'
+    conf: high
+  voltage_v:
+    v: 14.4
+    unit: V
+    src: eufy-robovac-x8-manual-en
+    loc: line 1981
+    quote: '                                                                                                                          Tensión de la batería                  14,4 V'
+    conf: high
+  motor_power_w:
+    v: '60'
+    unit: W
+    src: eufy-robovac-x8-manual-en
+    loc: line 1983
+    quote: '                                                                                                                          Consumo de energía                     60 W'
+    conf: high
+  runtime_min:
+    v: '150'
+    unit: min
+    src: eufy-robovac-x8-manual-en
+    loc: line 1990
+    quote: '                                                                                                                          Tiempo de limpieza                     150 minutos máx.'
+    conf: high
+  battery:
+    src: eufy-robovac-x8-manual-en
+    loc: line 1053
+    quote: '                                         different area.                                                                                                  Li-ion 5200 mAh (Typical)'
+    v: Li-ion 5200 mAh
+    conf: high
+sources:
+- eufy-robovac-x8-manual-en
+status: stub
+consumables:
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    src: eufy-robovac-x8-manual-en
+    loc: line 784
+    quote: '          Filter              Once every week                    Every 3 months'
+    v: Filter
+    conf: high
+  interval:
+    src: eufy-robovac-x8-manual-en
+    loc: line 784
+    quote: '          Filter              Once every week                    Every 3 months'
+    v: 3 months
+    conf: high
+maintenance:
+- task: Maintain the filter and rolling brush
+  steps:
+  - Clean the filter weekly and replace it every three months. Clean the rolling brush weekly and replace it every six to twelve months.
+  refs:
+  - src: eufy-robovac-x8-manual-en
+    loc: line 784
+    quote: '          Filter              Once every week                    Every 3 months'
+  - src: eufy-robovac-x8-manual-en
+    loc: line 785
+    quote: '          Rolling Brush       Once every week                    Every 6-12 months'

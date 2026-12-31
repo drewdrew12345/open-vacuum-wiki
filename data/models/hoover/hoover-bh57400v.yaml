@@ -1,0 +1,114 @@
+kind: model
+id: hoover-bh57400v
+brand: hoover
+family: hoover-bh57400v-family
+name: Hoover Cordless Hand Vacuum BH57400V
+model_number:
+  v: BH57400V
+  conf: high
+  quote: BH57400V
+  src: hoover-us-bh57400v-20261210
+  loc: line 329
+type: handheld
+type_basis:
+  v: Hand Vacuum
+  src: hoover-us-bh57400v-20261210
+  loc: line 329 and title
+  quote: BH57400V
+  conf: high
+region: US
+variants: []
+specs:
+  weight_lb:
+    v: '3'
+    unit: lb
+    src: hoover-us-bh57400v-20261210
+    loc: line 406, model line 329
+    quote: Product Weight3 Lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Filter assembly
+  part_number:
+    v: '440015854'
+    src: hoover-auto-catalogue
+    loc: store record 8239638773911, fit list
+    quote: '440015854'
+    conf: high
+  replacement_name:
+    v: Filter Assembly for ONEPWR Hand Vacuum
+    src: hoover-auto-catalogue
+    loc: store record 8239638773911, fit list
+    quote: Filter Assembly for ONEPWR Hand Vacuum
+    conf: high
+parts:
+- category: battery
+  name: 2.0 Ah ONEPWR battery
+  part_number:
+    src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: line 234
+    quote: 2.                                                    2.0 Ah                     BH19020V                  0.5A Compact Charger   440014913
+    v: BH19020V
+    conf: high
+- category: battery
+  name: 4.0 Ah ONEPWR battery
+  part_number:
+    src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: line 235
+    quote: Store the vacuum by hanging the product on the        4.0 Ah                     BH19240V, BH29040V        1.5A Charger           440014914
+    v: BH19240V
+    conf: high
+- category: battery
+  name: 4.0 Ah ONEPWR battery
+  part_number:
+    src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: line 235
+    quote: Store the vacuum by hanging the product on the        4.0 Ah                     BH19240V, BH29040V        1.5A Charger           440014914
+    v: BH29040V
+    conf: high
+- category: battery
+  name: 8.0 Ah ONEPWR battery
+  part_number:
+    src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: line 236
+    quote: mount against the bottom of the hand vac with         8.0 Ah                     BH29280V                  4.0A Charger           BH05140
+    v: BH29280V
+    conf: high
+- name: Dirt cup assembly
+  category: other
+  part_number:
+    v: '440015853'
+    src: hoover-auto-catalogue
+    loc: store record 8239606038679, fit list
+    quote: '440015853'
+    conf: high
+  notes: 'Store title: Dirt Cup Assembly for ONEPWR Hand Vacuum'
+- name: 2-in-1 crevice tool
+  category: attachment
+  part_number:
+    v: '440015857'
+    src: hoover-auto-catalogue
+    loc: store record 8239651782807, fit list
+    quote: '440015857'
+    conf: high
+  notes: 'Store title: 2-in-1 Crevice Tool for ONEPWR Hand Vacuum'
+issues: []
+maintenance:
+- task: Clean the filter
+  steps:
+  - Remove loose dirt by shaking or gently brushing the filter. Replace it as needed.
+  refs:
+  - src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: line 213
+    quote: WALL MOUNT ASSEMBLY                                   Shake or lightly brush any dust or dirt off the
+  - src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: line 214
+    quote: '                                                      filter. Replace as necessary.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-p4-961152279-r0-onepwr-handvac-mnl
+- hoover-us-bh57400v-20261210
+- hoover-auto-catalogue
+status: stub
+tier: A

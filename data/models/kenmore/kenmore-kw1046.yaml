@@ -1,0 +1,67 @@
+kind: model
+id: kenmore-kw1046
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW1046
+model_number:
+  v: KW1046
+  src: kenmore-kw1046-manual
+  quote: 'Model/Modelo/Modèle: KW1046'
+  conf: high
+  loc: line 16
+type: carpet_cleaner
+subtype: portable_spot
+region: US/CA
+variants: []
+specs:
+  solution_tank:
+    v: '1.6'
+    unit: L
+    src: kenmore-kw1046-manual
+    loc: line 382
+    quote: '                                         1.6L/0.4G Liquid'
+    conf: high
+    note: Large-area fill line for cleaning liquid. This is the specified fill volume.
+consumables: []
+parts:
+- name: Dirty water tank
+  category: recovery_tank
+  part_number:
+    src: kenmore-kw1046-manual
+    loc: line 236
+    quote: Dirty Water Tank       671047101   671047101
+    v: '671047101'
+    conf: high
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    src: kenmore-kw1046-manual
+    loc: line 237
+    quote: Clean Water Tank       671047102   671047102
+    v: '671047102'
+    conf: high
+issues: []
+maintenance:
+- task: Rinse the recovery tank
+  steps:
+  - Empty and rinse the dirty water tank thoroughly with clean water after every use.
+  refs:
+  - src: kenmore-kw1046-manual
+    loc: line 539
+    quote: properly, rinse out the dirty water
+  - src: kenmore-kw1046-manual
+    loc: line 540
+    quote: tank with clean water after each       3. Empty the tank into a sink
+  - src: kenmore-kw1046-manual
+    loc: line 541
+    quote: use.                                      or toilet. Rinse the tank
+  - src: kenmore-kw1046-manual
+    loc: line 542
+    quote: 1. Lift up the dirty water tank           thoroughly with clean water.
+inherit_from_family: false
+sources:
+- kenmore-kw1046-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

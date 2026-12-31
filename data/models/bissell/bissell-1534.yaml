@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: bissell-1534
+brand: bissell
+name: BISSELL PowerGlide Cordless Vacuum Cleaner 1534
+model_number:
+  v: '1534'
+  src: bissell-us-guide-1534-20261211
+  loc: line 6
+  quote: 1534 SERIES      USER GUIDE
+  conf: high
+type: upright
+sources:
+- bissell-part-1606359-20261231
+- bissell-wayback-cdx-product-urls
+- bissell-us-guide-1534-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: 1534 SERIES      USER GUIDE
+  src: bissell-us-guide-1534-20261211
+  loc: lines 6 and 9
+family: bissell-1534-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: bissell-us-guide-1534-20261211
+    loc: line 131
+    quote: '                             7 Pre-Motor Filter'
+    v: Pre-Motor Filter
+    conf: high
+- kind: belt
+  name: Roller belt
+  standard_fit:
+    src: bissell-us-guide-1534-20261211
+    loc: line 348
+    quote: '    by pulling, and then thread it through the belt.'
+    v: belt
+    conf: high
+- kind: filter
+  name: PowerGlide cordless filter
+  part_number:
+    v: '1606359'
+    src: bissell-part-1606359-20261231
+    loc: line 24, part data series 1534
+    quote: Model No. 1606359
+    conf: high
+maintenance:
+- task: Wash the pre-motor filter
+  steps:
+  - Clean the filter with mild detergent and rinse it. Let it dry completely before returning it to the dirt container.
+  refs:
+  - src: bissell-us-guide-1534-20261211
+    loc: line 131
+    quote: '                             7 Pre-Motor Filter'
+  - src: bissell-us-guide-1534-20261211
+    loc: line 317
+    quote: '                                                                                  Do not operate cleaner with damp or wet filters or without'
+  - src: bissell-us-guide-1534-20261211
+    loc: line 318
+    quote: '    then remove Pre-motor Filter, clean with mild                                 vacuum bags and all filters in place.'
+  - src: bissell-us-guide-1534-20261211
+    loc: line 319
+    quote: '    detergent and rinse.'
+  - src: bissell-us-guide-1534-20261211
+    loc: line 320
+    quote: '    2. Reinsert inside Dirt Container, once                                  1.                                       2.'
+  - src: bissell-us-guide-1534-20261211
+    loc: line 321
+    quote: '    completely dried.'

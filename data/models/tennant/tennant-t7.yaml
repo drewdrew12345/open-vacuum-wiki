@@ -1,0 +1,137 @@
+kind: model
+id: tennant-t7
+brand: tennant
+family: tennant-t7
+name: Tennant T7 rider scrubber
+model_number:
+  v: T7
+  src: tennant-t7-manual
+  loc: line 759
+  quote: 12                                                                                          T7 331040 (NIL)
+  conf: high
+type: floor_scrubber
+subtype: ride_on
+region: US
+variants: []
+specs:
+  solution_tank:
+    v: '110'
+    unit: L
+    src: tennant-t7-manual
+    loc: line 2361
+    quote: Solution tank capacity                                      110 L (29 gallons)
+    conf: high
+    note: Same capacity for all four scrub head configurations.
+  recovery_tank:
+    v: '110'
+    unit: L
+    src: tennant-t7-manual
+    loc: line 2362
+    quote: Recovery tank capacity                                      110 L (29 gallons)
+    conf: high
+    note: Same capacity for all four scrub head configurations.
+  height_in:
+    v: '50'
+    unit: in
+    src: tennant-t7-manual
+    loc: line 2352
+    quote: Height                                                      1270 mm (50 in)
+    conf: high
+consumables:
+- kind: scrub_pad
+  name: White polishing pad
+  replacement_name:
+    src: tennant-t7-manual
+    loc: line 529
+    quote: Polishing pad - This white pad is for polishing         REPLACING CYLINDRICAL SCRUB BRUSHES
+    v: Polishing pad
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Red buffing pad
+  replacement_name:
+    src: tennant-t7-manual
+    loc: line 525
+    quote: Buffing pad - This red pad is for buffing floors.       INSTALLING BRUSHES/PADS
+    v: Buffing pad
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Blue scrubbing pad
+  replacement_name:
+    src: tennant-t7-manual
+    loc: line 521
+    quote: Scrubbing pad - This blue pad is for scrubbing
+    v: Scrubbing pad
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Brown stripping pad
+  replacement_name:
+    src: tennant-t7-manual
+    loc: line 517
+    quote: Stripping pad - This brown pad is for stripping
+    v: Stripping pad
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Black heavy duty stripping pad
+  replacement_name:
+    src: tennant-t7-manual
+    loc: line 513
+    quote: Heavy duty stripping pad - This black pad is for
+    v: Heavy duty stripping pad
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Maroon surface preparation pad
+  replacement_name:
+    src: tennant-t7-manual
+    loc: line 510
+    quote: Surface preparation pad - This maroon pad is
+    v: Surface preparation pad
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: filter
+  name: Vacuum fan filter
+  standard_fit:
+    src: tennant-t7-manual
+    loc: line 1109
+    quote: 8. Remove and clean the vacuum fan filter.               12. Flush the solution tank and rinse the float
+    v: vacuum fan filter
+    conf: high
+- kind: filter
+  name: Solution tank filter
+  standard_fit:
+    src: tennant-t7-manual
+    loc: line 1215
+    quote: '                                Clogged solution tank filter        Drain solution tank. remove'
+    v: solution tank filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the vacuum fan filter
+  steps:
+  - Remove the filter. Use a damp cloth or low-pressure water if it is dirty. Let it dry completely before reinstalling.
+  refs:
+  - src: tennant-t7-manual
+    loc: line 1109
+    quote: 8. Remove and clean the vacuum fan filter.               12. Flush the solution tank and rinse the float
+  - src: tennant-t7-manual
+    loc: line 1110
+    quote: '   Clean the filter with a damp cloth or low                 sensor located inside the back part of the'
+  - src: tennant-t7-manual
+    loc: line 1111
+    quote: '   pressure water hose if dirty. Allow the vacuum            solution tank. Rinse the screen filter on the'
+  - src: tennant-t7-manual
+    loc: line 1112
+    quote: '   fan filter to dry completely before reinstalling it       bottom of the tank.'
+  - src: tennant-t7-manual
+    loc: line 1113
+    quote: '   in the machine.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tennant-t7-manual
+status: stub

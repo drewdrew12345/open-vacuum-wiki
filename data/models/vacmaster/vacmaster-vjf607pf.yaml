@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: vacmaster-vjf607pf
+brand: vacmaster
+name: Vacmaster VJF607PF
+model_number:
+  v: VJF607PF
+  src: vacmaster-vjf607pf-oem-20261211
+  quote: '                 VJF607PF 1101'
+  conf: high
+  loc: line 13
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vjf607pf-oem-20261211
+status: stub
+family: vacmaster-vjf607pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vjf607pf-oem-20261211
+    loc: line 693
+    quote: 13         VCFS                    Cartridge Filter         1
+    v: VCFS
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vjf607pf-oem-20261211
+    loc: line 694
+    quote: 14         VFF51                  Foam Wet Filter           1
+    v: VFF51
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vjf607pf-oem-20261211
+    loc: line 624
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vjf607pf-oem-20261211
+    loc: line 625
+    quote: 3. Allow wet filters to air dry for 24 hours before installing onto the filter cage.

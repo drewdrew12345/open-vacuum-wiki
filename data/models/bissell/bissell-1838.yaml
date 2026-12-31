@@ -1,0 +1,67 @@
+kind: model
+tier: A
+id: bissell-1838
+brand: bissell
+name: BISSELL CleanView Deluxe Pet Rewind Vacuum Cleaner 1838
+model_number:
+  v: '1838'
+  src: bissell-us-guide-1838-20261211
+  loc: p.1
+  quote: '            1838 SERIES'
+  conf: high
+type: upright
+sources:
+- bissell-wayback-cdx-product-urls
+- bissell-us-guide-1838-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: '            1838 SERIES'
+  src: bissell-us-guide-1838-20261211
+  loc: lines 6 and 19
+family: bissell-1838-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-1838-20261211
+    loc: line 356
+    quote: '    Maintenance: Pre-Motor Filter'
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Pleated post-motor filter
+  standard_fit:
+    src: bissell-us-guide-1838-20261211
+    loc: line 405
+    quote: '    NOTE: The pleated post-motor filter may NOT be washed with water or detergent. Replace the'
+    v: pleated post-motor filter
+    conf: high
+  interval:
+    src: bissell-us-guide-1838-20261211
+    loc: line 406
+    quote: '    post-motor filter every 3 to 6 months.'
+    v: 3 to 6 months
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-us-guide-1838-20261211
+    loc: line 423
+    quote: Unplug vacuum, turn over and unscrew                                                         Check belt for wear
+    v: belt
+    conf: high
+maintenance:
+- task: Replace the post-motor filter
+  steps:
+  - Keep the pleated filter dry. Change it every three to six months instead of washing it.
+  refs:
+  - src: bissell-us-guide-1838-20261211
+    loc: line 405
+    quote: '    NOTE: The pleated post-motor filter may NOT be washed with water or detergent. Replace the'
+  - src: bissell-us-guide-1838-20261211
+    loc: line 406
+    quote: '    post-motor filter every 3 to 6 months.'

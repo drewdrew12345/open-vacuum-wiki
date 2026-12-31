@@ -1,0 +1,84 @@
+kind: model
+id: sebo-felix-premium
+brand: sebo
+family: sebo-felix
+name: SEBO FELIX Premium
+model_number:
+  v: 9807AM
+  src: sebo-felix-parts
+  quote: '     #9807AM   FELIX Premium - Onyx (Black/Silver)'
+  conf: high
+  loc: line 2
+type: upright
+region: US/CA
+variants:
+- label: Onyx (Black/Silver)
+  number:
+    v: 9807AM
+    src: sebo-felix-parts
+    quote: '     #9807AM   FELIX Premium - Onyx (Black/Silver)'
+    conf: high
+    loc: line 2
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-felix-manual
+- sebo-felix-parts
+status: full
+consumables:
+- kind: belt
+  name: Belt 333 3M HTD
+  part_number:
+    src: sebo-felix-parts
+    loc: line 111
+    quote: '                                                               103 2923        Belt 333 3M HTDII-6'
+    v: '2923'
+    conf: high
+- kind: bag
+  name: AeraPure filter bag
+  part_number:
+    src: sebo-felix-parts
+    loc: line 37
+    quote: '                                                                         16                 40 7029AM      AeraPure™ filter bag'
+    v: 7029AM
+    conf: high
+- kind: filter
+  name: Onyx exhaust filter
+  part_number:
+    src: sebo-felix-parts
+    loc: line 38
+    quote: '                                                                                            41 7095ER04 Exhaust filter, onyx'
+    v: 7095ER04
+    conf: high
+- kind: filter
+  name: Pre-motor filter
+  part_number:
+    src: sebo-felix-parts
+    loc: line 39
+    quote: '                                                                                            42 7012AM      Pre-motor filter'
+    v: 7012AM
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-felix-parts
+    loc: line 112
+    quote: '                                                               104 5010AM      Brush roller, cpl.'
+    v: 5010AM
+    conf: high
+maintenance:
+- task: Clean the brush roller
+  steps:
+  - Unplug the vacuum and pull hair and fibers free as you turn the roller by hand.
+  refs:
+  - src: sebo-felix-manual
+    loc: line 520
+    quote: Unplug the vacuum before attempting to clean the brush.
+  - src: sebo-felix-manual
+    loc: line 521
+    quote: The brush should be cleaned regularly. Fibers and hair can be pulled out                         12” Brush roller
+  - src: sebo-felix-manual
+    loc: line 522
+    quote: 'of the brush while manually rotating the roller, or the roller can be                            Part # 5010AM'

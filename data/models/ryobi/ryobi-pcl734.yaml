@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: ryobi-pcl734
+brand: ryobi
+name: Ryobi PCL734
+model_number:
+  v: PCL734
+  src: ryobi-pcl734-manual-20261213
+  loc: line 11
+  quote: PCL734
+  conf: high
+  retrieved: '2026-12-13'
+  note: Model number as printed in the manufacturer's manual.
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: ryobi-pcl734-manual-20261213
+  loc: lines 11 and 5
+  quote: PCL734
+  conf: high
+  retrieved: '2026-12-13'
+  note: The manual cover names this machine a wet/dry vacuum.
+sources:
+- ryobi-pcl734-manual-20261213
+status: stub
+family: ryobi-pcl734-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  voltage_v:
+    v: 18
+    unit: V
+    src: ryobi-pcl734-manual-20261213
+    loc: line 5
+    quote: ONE+ 18V WET/DRY VAC
+    conf: high
+    retrieved: '2026-12-13'
+    note: Voltage printed for this vacuum on the manual cover or the motor row.
+consumables:
+- kind: filter
+  name: Dry use filter
+  part_number:
+    src: ryobi-pcl734-manual-20261213
+    loc: line 347
+    quote: '  to avoid liquid entering the battery pack.                        part number 312711007 (Model number A32VC05).'
+    v: '312711007'
+    conf: high
+  type_code:
+    src: ryobi-pcl734-manual-20261213
+    loc: line 347
+    quote: '  to avoid liquid entering the battery pack.                        part number 312711007 (Model number A32VC05).'
+    v: A32VC05
+    conf: high
+maintenance:
+- task: Clean the dry filter
+  steps:
+  - Gently shake dust and loose dirt off the dry filter.
+  refs:
+  - src: ryobi-pcl734-manual-20261213
+    loc: line 329
+    quote: "                                                                    \x84 Lightly shake any dust or dirt off the filter."

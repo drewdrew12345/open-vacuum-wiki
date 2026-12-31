@@ -1,0 +1,75 @@
+kind: model
+tier: A
+id: dreame-h16-gt
+brand: dreame
+family: dreame-h16-gt-family
+name: "Dreame H16 GT"
+model_number:
+  v: "H16 GT"
+  src: dreame-manual-h16-gt-20261218
+  loc: "line 1"
+  quote: "H16 GT"
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Wet and Dry Vacuum"
+  src: dreame-manual-h16-gt-20261218
+  loc: "lines 1 and 2"
+  quote: "H16 GT"
+  conf: high
+sources:
+- dreame-manual-h16-gt-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    src: dreame-manual-h16-gt-20261218
+    loc: line 488
+    quote: '      • Replace the filter every 3 to 6 months is recommended.'
+    v: filter
+    conf: high
+  interval:
+    src: dreame-manual-h16-gt-20261218
+    loc: line 488
+    quote: '      • Replace the filter every 3 to 6 months is recommended.'
+    v: 3 to 6 months
+    conf: high
+maintenance:
+- task: Maintain the filter and roller
+  steps:
+  - If the filter gets dirty, rinse it in clean water and dry it fully before use. Replace both the filter and roller brush every three to six months.
+  refs:
+  - src: dreame-manual-h16-gt-20261218
+    loc: line 487
+    quote: '      • If the filter is dirty, rinse it with clean water and dry it completely before use.'
+  - src: dreame-manual-h16-gt-20261218
+    loc: line 488
+    quote: '      • Replace the filter every 3 to 6 months is recommended.'
+  - src: dreame-manual-h16-gt-20261218
+    loc: line 545
+    quote: '      • Clean as needed. Replace the'
+  - src: dreame-manual-h16-gt-20261218
+    loc: line 546
+    quote: '          roller brush every 3 to 6 months is'
+  - src: dreame-manual-h16-gt-20261218
+    loc: line 547
+    quote: '          recommended.'
+specs:
+  voltage_v:
+    src: dreame-manual-h16-gt-20261218
+    loc: line 672
+    quote: '          Rated Voltage              21.6V                   Rated Power                300W'
+    v: '21.6'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: dreame-manual-h16-gt-20261218
+    loc: line 672
+    quote: '          Rated Voltage              21.6V                   Rated Power                300W'
+    v: '300'
+    conf: high
+    unit: W

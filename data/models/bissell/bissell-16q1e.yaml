@@ -1,0 +1,41 @@
+kind: model
+tier: A
+id: bissell-16q1e
+brand: bissell
+family: bissell-16q1e-family
+name: "BISSELL Steam Shot 16Q1E"
+model_number:
+  v: "16Q1E"
+  src: bissell-argos-16q1e-20261211
+  loc: line 3
+  quote: "            16Q1E SERIES"
+  conf: high
+type: steam_mop
+subtype: handheld_steamer
+type_basis:
+  v: "steam cleaner"
+  src: bissell-argos-16q1e-20261211
+  loc: lines 3 and 177
+  quote: "            16Q1E SERIES"
+  conf: high
+sources:
+- bissell-ia-16q1e-20261109
+- bissell-argos-16q1e-20261211
+status: stub
+maintenance:
+- task: Clear a blocked steam nozzle
+  steps:
+  - Unplug the Steam Shot and let it cool. For a blockage, the guide recommends inserting a paper clip into the brass spray tip.
+  refs:
+  - src: bissell-argos-16q1e-20261211
+    loc: line 310
+    quote: '       Reduce steam or no steam'
+  - src: bissell-argos-16q1e-20261211
+    loc: line 312
+    quote: '       1. Blocked steam nozzle 1. Unplug from outlet. After unit has'
+  - src: bissell-argos-16q1e-20261211
+    loc: line 313
+    quote: "       \t\t\t cooled, clear blockage by inserting a"
+  - src: bissell-argos-16q1e-20261211
+    loc: line 314
+    quote: "       \t\t\t paper clip into the brass spray tip"

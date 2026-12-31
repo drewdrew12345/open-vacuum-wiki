@@ -1,0 +1,81 @@
+kind: model
+id: hoover-uh73100
+brand: hoover
+family: hoover-react-upright
+name: Hoover REACT upright UH73100
+model_number:
+  v: UH73100
+  src: hoover-us-uh73100-20261211
+  loc: line 125
+  quote: 'Model # UH73100'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: hoover-us-uh73100-20261211
+  loc: page title
+  quote: Hoover REACT Upright Vacuum | UH73100
+  conf: high
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Rinsable Filters
+  standard_fit:
+    src: hoover-uh73100-manual
+    loc: line 395
+    quote: Rinsable Filters
+    v: Rinsable Filters
+    conf: high
+- kind: filter
+  name: HEPA Filters
+  standard_fit:
+    src: hoover-uh73100-manual
+    loc: line 403
+    quote: HEPA Filters
+    v: HEPA Filters
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: hoover-uh73100-manual
+    loc: line 421
+    quote: "    \t\t Tip - Rotate brush roll manually to ensure the belt is properly installed. Vacuum"
+    v: belt
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the rinsable filters
+  steps:
+  - Rinse the filters under the dirt cup with running water every four to six uses. Let them dry for 24 hours before refitting. Keep the HEPA filters dry.
+  refs:
+  - src: hoover-uh73100-manual
+    loc: line 397
+    quote: '     2. Access the rinsable filters under the dirt cup.'
+  - src: hoover-uh73100-manual
+    loc: line 399
+    quote: '     4. Rinse under running water until all dirt is out of the filters.'
+  - src: hoover-uh73100-manual
+    loc: line 400
+    quote: '     5. Let your filters dry for 24 hours before replacing into vacuum.'
+  - src: hoover-uh73100-manual
+    loc: line 412
+    quote: "    \t\t Tip - DO NOT RINSE HEPA FILTERS. Replace filters when"
+  - src: hoover-uh73100-manual
+    loc: line 474
+    quote: '    Be sure to empty the dirt cup if it is full. You may have a clogged filter. Your filter'
+  - src: hoover-uh73100-manual
+    loc: line 475
+    quote: '    should be rinsed every 4-6 uses. Refer to the Maintenance section or the Hoover App'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-uh73100-manual
+- hoover-us-uh73100-20261211
+status: stub
+todo:
+- The manual also covers UH73100CDI, UH73110 and variants.
+- "The guide does not give the wattage, weight or replacement part numbers."
+tier: A

@@ -1,0 +1,63 @@
+kind: model
+tier: A
+id: bissell-3111g
+brand: bissell
+family: bissell-poweredge
+name: BISSELL PowerEdge Cordless Stick Vacuum 3111G
+model_number:
+  v: 3111G
+  src: bissell-ae-3111g-20261120-refresh-20261230
+  loc: line 96
+  quote: Model No 3111G
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: bissell-ae-3111g-20261120-refresh-20261230
+  loc: line 96 and title
+  quote: Model No 3111G
+  conf: high
+  derived: The manufacturer title “PowerEdge Cordless Stick Vacuum | 3111G” gives the type. Line 96 identifies the exact model.
+region: AE
+specs:
+  runtime_min:
+    v: '30'
+    unit: min
+    src: bissell-ae-3111g-20261120-refresh-20261230
+    loc: line 145, model line 139
+    quote: Run Time       30 Minutes
+    conf: high
+    note: "Maximum run time."
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: bissell-ae-3111g-20261120-refresh-20261230
+    loc: line 146, model line 139
+    quote: Charging Time       5 Hours
+    conf: high
+  weight_kg:
+    v: '3.7'
+    unit: kg
+    src: bissell-ae-3111g-20261120-refresh-20261230
+    loc: line 154, model line 139
+    quote: Weight       3.7 KG
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-ae-3111g-20261120
+- bissell-ae-3111g-20261113
+- bissell-ae-3111g-20261120-refresh-20261230
+status: partial
+consumables: []
+maintenance:
+- task: Empty the dirt tank
+  steps:
+  - Use the CleanSlide mechanism when emptying the bin so the dirt goes directly into the trash.
+  refs:
+  - src: bissell-ae-3111g-20261120-refresh-20261230
+    loc: line 101
+    quote: Maintenance Made Easy. CleanSlide™ Technology gives you control over dust and dander while you empty the Easy Empty™ Dirt Tank.
+  - src: bissell-ae-3111g-20261120-refresh-20261230
+    loc: line 128
+    quote: Sends dirt and debris directly from the dirt tank into the trash, so you don't have to touch the yuck.

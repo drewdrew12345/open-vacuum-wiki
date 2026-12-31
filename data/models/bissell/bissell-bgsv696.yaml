@@ -1,0 +1,89 @@
+kind: model
+tier: A
+id: bissell-bgsv696
+brand: bissell
+name: BISSELL BigGreen Commercial BGSV696
+model_number:
+  v: BGSV696
+  src: bissell-comm-bgsv696-spec-20261121
+  loc: p.1
+  quote: ' • Item Number: BGSV696'
+  conf: high
+type: stick
+sources:
+- bissell-comm-bgsv696-spec-20261121
+- bissell-comm-bgsv696-page-20261121
+- bissell-manua-ls-vc-p2
+- bissell-comm-bgsv696-page-20261127
+- bissell-comm-bgsv696-manual-20261127
+status: partial
+family: bissell-commercial-stick
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: '      Model: BGSV696'
+  src: bissell-comm-bgsv696-manual-20261127
+  loc: lines 5 and 1
+  v: Stick/Hand Cyclone Vacuum
+  conf: high
+specs:
+  motor_power_w:
+    quote: '      Power:                    120 watts'
+    src: bissell-comm-bgsv696-manual-20261127
+    loc: line 33
+    v: '120'
+    conf: high
+    unit: W
+  voltage_v:
+    quote: '      Battery Voltage:          22.2V'
+    src: bissell-comm-bgsv696-manual-20261127
+    loc: line 32
+    v: '22.2'
+    conf: high
+    unit: V
+  battery:
+    quote: '      Battery Type:              Li-ion Battery Pack'
+    src: bissell-comm-bgsv696-manual-20261127
+    loc: line 36
+    v: Li-ion
+    conf: high
+  dust_cup_capacity:
+    quote: '      Dirt Cup Capacity:         0.5 Liters'
+    src: bissell-comm-bgsv696-manual-20261127
+    loc: line 38
+    v: '0.5'
+    conf: high
+    unit: L
+  runtime_min:
+    quote: '      Battery Operating Time:     45 Minutes Max'
+    src: bissell-comm-bgsv696-manual-20261127
+    loc: line 41
+    v: '45'
+    conf: high
+    unit: min
+  filtration:
+    src: bissell-comm-bgsv696-manual-20261127
+    loc: line 37
+    quote: '      Filtration Type:           HEPA'
+    v: HEPA
+    conf: high
+consumables:
+- kind: filter
+  name: Plastic filter
+  standard_fit:
+    src: bissell-comm-bgsv696-manual-20261127
+    loc: line 173
+    quote: Remove the dirt cup, remove the filter and the plastic filter. Wash and
+    v: plastic filter
+    conf: high
+maintenance:
+- task: Clean the two filters
+  steps:
+  - After taking out the dirt cup, remove both filters. Wash them and allow them to air-dry.
+  refs:
+  - src: bissell-comm-bgsv696-manual-20261127
+    loc: line 173
+    quote: Remove the dirt cup, remove the filter and the plastic filter. Wash and
+  - src: bissell-comm-bgsv696-manual-20261127
+    loc: line 174
+    quote: air dry both filters.

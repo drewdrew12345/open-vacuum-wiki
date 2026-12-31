@@ -1,0 +1,62 @@
+kind: model
+id: kenmore-sm2070
+brand: kenmore
+family: kenmore-sm-series
+name: Kenmore SM2070
+model_number:
+  v: SM2070
+  src: kenmore-sm2070-manual
+  quote: 'Model/Modelo/Modèle: SM2070'
+  conf: high
+  loc: line 11
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: kenmore-sm2070-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: SM2070'
+  conf: high
+subtype: steam_mop
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: mop_pad
+  name: Gray Cotton Mop Pads
+  part_number:
+    src: kenmore-sm2070-manual
+    loc: line 210
+    quote: Gray Cotton Mop Pads       731005104     731005104
+    v: '731005104'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: mop_pad
+  name: Striped Mop Pads
+  part_number:
+    src: kenmore-sm2070-manual
+    loc: line 211
+    quote: Striped Mop Pads           731005105     731005105
+    v: '731005105'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Wash the mop pads
+  steps:
+  - Wash with mild detergent at no more than 104°F (40°C).
+  refs:
+  - src: kenmore-sm2070-manual
+    loc: line 523
+    quote: 3. Wash the mop pads with mild         dried on a low setting, as this will
+  - src: kenmore-sm2070-manual
+    loc: line 524
+    quote: '   detergent at max temperature        extend the life of the microfiber'
+  - src: kenmore-sm2070-manual
+    loc: line 525
+    quote: '   104°F (40°C).                       fabric. Loose fibers can indicate'
+inherit_from_family: false
+sources:
+- kenmore-sm2070-manual
+status: stub
+cleaning_methods: []

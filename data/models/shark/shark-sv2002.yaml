@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: shark-sv2002
+brand: shark
+family: shark-sv2002-family
+name: Shark Freestyle Max SV2002
+model_number:
+  v: SV2002
+  conf: high
+  quote: 'This supports the following models: SV2000, SV2002, SV2002HBL, SV2002HST, SV2002HRG, SV2000C.SV2002HBL1 and SV2002HGN.'
+  src: shark-sv2002-support-20261229
+  loc: line 2
+type: upright
+type_basis:
+  v: Upright Vacuum
+  conf: high
+  quote: 'This supports the following models: SV2000, SV2002, SV2002HBL, SV2002HST, SV2002HRG, SV2000C.SV2002HBL1 and SV2002HGN.'
+  src: shark-sv2002-support-20261229
+  loc: line 2 and title
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-xskpremfl-20261230
+- shark-part-xskbrushro-20261230
+- shark-part-sv2000eve25p-20261230
+- shark-browser-sharkninja-listings-20261104
+- shark-sv2002-support-20261229
+status: stub
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  part_number:
+    v: XSKPREMFL
+    src: shark-part-xskpremfl-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XSKPREMFL'
+    conf: high
+parts:
+- name: Replacement Battery
+  category: battery
+  part_number:
+    v: SV2000EVE25P
+    src: shark-part-sv2000eve25p-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: SV2000EVE25P'
+    conf: high
+- name: Brushroll
+  category: brush_roll
+  part_number:
+    v: XSKBRUSHRO
+    src: shark-part-xskbrushro-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XSKBRUSHRO'
+    conf: high

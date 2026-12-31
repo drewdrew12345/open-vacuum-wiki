@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: sanitaire-sl4110a
+brand: sanitaire
+name: Sanitaire PROFESSIONAL Upright with Tools SL4110A
+model_number:
+  v: SL4110A
+  src: sanitaire-ug-sl4110a-20261211
+  loc: line 3
+  quote: Series SL4110A
+  conf: high
+  note: Model number as printed on this line of the OEM document.
+type: upright
+type_basis:
+  v: upright
+  src: sanitaire-ug-sl4110a-20261211
+  loc: lines 3 and 2
+  quote: Series SL4110A
+  conf: high
+  note: The model line and the form line are on this model's own sheet.
+specs:
+  filter_types:
+    v: Post-Motor Filter
+    src: sanitaire-ug-sl4110a-20261211
+    loc: line 310
+    quote: ' 8. Post-Motor Filter                               19. Quick Reach® Handle'
+    conf: high
+  cord_design:
+    v: Quick Release™ Cord Wrap
+    src: sanitaire-ug-sl4110a-20261211
+    loc: line 309
+    quote: ' 7. Bag Door                                        18. Quick Release™ Cord Wrap'
+    conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-manua-ls-brand
+- sanitaire-ug-sl4110a-20261211
+status: stub
+family: sanitaire-sl4110a-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Style B belts, two-pack
+  part_number:
+    v: '2923'
+    src: sanitaire-ug-sl4110a-20261211
+    loc: line 1319
+    quote: '                         Banda style B (2 bandas)                         2923'
+    conf: high
+    note: The trilingual table on page 24 gives the English name on line 1318.
+- kind: bag
+  name: Style BU premium bags, five-pack
+  part_number:
+    v: '2922'
+    src: sanitaire-ug-sl4110a-20261211
+    loc: line 1326
+    quote: '                         Bolsas Premium Style BU (5 bolsas)               2922'
+    conf: high
+    note: The trilingual table on page 24 gives the English name on line 1325.
+maintenance:
+- task: Clean the pre-motor filter
+  steps:
+  - Switch off the vacuum and unplug it. Take the dirty filter out of the bag compartment and clear debris. Rinse it under warm water and let it air-dry completely before refitting.
+  refs:
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 742
+    quote: Cleaning the Pre-Motor Filter (Fig. 3)
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 745
+    quote: • Turn power OFF. Unplug vacuum cord from
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 746
+    quote: '  electrical outlet.'
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 747
+    quote: • The Pre-Motor Filter, located in the bottom of the
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 748
+    quote: '  bag compartment, protects the motor from dirt'
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 749
+    quote: '  particles. If filter becomes dirty, lift out filter and'
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 750
+    quote: '  clean.'
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 751
+    quote: • Remove the filter and any debris on top of it. Rinse
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 752
+    quote: '  under warm water; air dry completely before                                                Fig. 4'
+  - src: sanitaire-ug-sl4110a-20261211
+    loc: line 753
+    quote: '  replacing.                                                                                 Post-motor filter'

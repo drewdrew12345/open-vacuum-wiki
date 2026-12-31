@@ -1,0 +1,143 @@
+kind: model
+tier: A
+id: ilife-v2
+brand: ilife
+name: ILIFE V2
+model_number:
+  v: V2
+  src: ilife-collection-all-20261224
+  loc: line 86
+  quote: ILIFE V2 Robot Vacuum Cleaner, Tangle-Free Suction, 120 Mins Runtime, Schedule Cleaning, Slim, Quiet, Self-Charging Robotic Vacuum Cleaner, Ideal for Pet Hair and Hard Floors
+  conf: high
+  retrieved: '2026-12-24'
+type: robot
+type_basis:
+  v: Robotic Vacuum
+  src: ilife-collection-all-20261224
+  loc: line 86
+  quote: ILIFE V2 Robot Vacuum Cleaner, Tangle-Free Suction, 120 Mins Runtime, Schedule Cleaning, Slim, Quiet, Self-Charging Robotic Vacuum Cleaner, Ideal for Pet Hair and Hard Floors
+  conf: high
+  retrieved: '2026-12-24'
+sources:
+- ilife-wayback-cdx-product-urls
+- ilife-v2-manual-20261213
+- ilife-collection-all-20261224
+- ilife-v2-product-us-20261224
+- ilife-v2-guide-20261224
+status: partial
+family: ilife-v2-family
+inherit_from_family: false
+accuracy: sourced
+subtype: robot_vacuum
+specs:
+  cleaning_modes:
+    v: four cleaning modes
+    conf: high
+    quote: The V2 demonstration introduces four cleaning modes, giving you several ways to approach floor cleaning.
+    src: ilife-v2-guide-20261224
+    loc: line 79
+  scheduled_cleaning:
+    v: true
+    conf: high
+    quote: ILIFE V2 Robot Vacuum Cleaner, Tangle-Free Suction, 120 Mins Runtime, Schedule Cleaning, Slim, Quiet, Self-Charging Robotic Vacuum Cleaner, Ideal for Pet Hair and Hard Floors
+    src: ilife-collection-all-20261224
+    loc: line 86
+    note: ILIFE lists scheduled cleaning for the V2 without specifying scheduling options.
+  runtime_min:
+    v: 120
+    conf: high
+    unit: min
+    note: ILIFE lists this runtime without specifying a cleaning mode.
+    quote: ILIFE V2 Robot Vacuum Cleaner, Tangle-Free Suction, 120 Mins Runtime, Schedule Cleaning, Slim, Quiet, Self-Charging Robotic Vacuum Cleaner, Ideal for Pet Hair and Hard Floors
+    src: ilife-collection-all-20261224
+    loc: line 86
+  dock:
+    v: charging dock
+    conf: high
+    note: The V2 returns to charge when the battery runs low. Empty the dustbin by hand.
+    quote: V2 returns to its charging dock when the battery runs low. The dock charges the robot; dustbin emptying is a manual maintenance step.
+    src: ilife-v2-product-us-20261224
+    loc: line 95
+  mopping:
+    v: false
+    conf: high
+    note: The V2 vacuums only. ILIFE specifies remote control and excludes mopping.
+    quote: Use the remote to choose your cleaning routine. V2 is a robot vacuum with remote control; it does not include app control, LiDAR mapping or mopping.
+    src: ilife-v2-product-us-20261224
+    loc: line 99
+  control_method:
+    v: remote
+    conf: high
+    note: The V2 remote works without Wi-Fi.
+    quote: Prefer to start cleaning with a remote? The ILIFE V2 requires no Wi-Fi connection for its remote-control operation.
+    src: ilife-v2-guide-20261224
+    loc: line 75
+  bin_capacity:
+    v: 300
+    unit: mL
+    conf: high
+    quote: The V2’s 300mL dustbin sits beneath the top lid. The demonstration shows the lid opening, the bin being lifted out by its handle, and its contents being emptied into a waste bin.
+    src: ilife-v2-guide-20261224
+    loc: line 86
+maintenance:
+- task: Empty the bin and check the suction inlet
+  steps:
+  - After each use, switch off the robot and unplug the power cords from the charging dock before cleaning.
+  - Open the top lid, lift the bin by its handle and empty it. Check the suction inlet and clear any debris.
+  - Refit the filters and bin before running the robot.
+  - Separately, the maintenance schedule calls for high performance filter care weekly, or twice a week in homes with pets. Shake off dust. Never wash this filter with water.
+  refs:
+  - quote: The V2’s 300mL dustbin sits beneath the top lid. The demonstration shows the lid opening, the bin being lifted out by its handle, and its contents being emptied into a waste bin.
+    src: ilife-v2-guide-20261224
+    loc: line 86
+  - src: ilife-v2-manual-20261213
+    loc: line 147
+    quote: 22. Turn off the power switch before cleaning or maintaining the robot.
+  - src: ilife-v2-manual-20261213
+    loc: line 148
+    quote: 23. Unplug power cords from the charging dock before cleaning or maintaining
+  - src: ilife-v2-manual-20261213
+    loc: line 149
+    quote: '     the robot.'
+  - src: ilife-v2-manual-20261213
+    loc: line 730
+    quote: '        Dustbin          After each use                          N/A'
+  - src: ilife-v2-manual-20261213
+    loc: line 692
+    quote: • Remove the dustbin and check if there is any debris in the suction inlet,
+  - src: ilife-v2-manual-20261213
+    loc: line 693
+    quote: '  and then clean it.'
+  - src: ilife-v2-manual-20261213
+    loc: line 142
+    quote: 18. Install dustbin and ﬁlters properly before using the robot.
+  - src: ilife-v2-manual-20261213
+    loc: line 732
+    quote: '                              Weekly'
+  - src: ilife-v2-manual-20261213
+    loc: line 733
+    quote: High performance ﬁlter   (Twice a week for             3-5 months interval
+  - src: ilife-v2-manual-20261213
+    loc: line 734
+    quote: '                         families with pets)'
+  - src: ilife-v2-manual-20261213
+    loc: line 697
+    quote: • High Performance Filter can not be cleaned with water.
+  - src: ilife-v2-manual-20261213
+    loc: line 698
+    quote: '  To prolong the life of the ﬁlter it can be cleaned by shaking the ﬁlter.'
+consumables:
+- kind: filter
+  name: High Performance Filter
+  standard_fit:
+    src: ilife-v2-manual-20261213
+    loc: line 188
+    quote: '    User Manual                 High Performance Filter            AAA Battery X2'
+    v: High Performance Filter
+    conf: high
+  interval:
+    src: ilife-v2-manual-20261213
+    loc: line 733
+    quote: High performance ﬁlter   (Twice a week for             3-5 months interval
+    v: 3-5 months
+    conf: high

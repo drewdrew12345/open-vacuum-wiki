@@ -1,0 +1,15 @@
+midea:
+  label: Midea
+  needs: 'browser: robots.txt Disallow /*?* so products.json is unused; live global/UK category pages stay client-rendered; coverage 2 regional www.midea.com product pages + Wayback ManualsLib; coverage 3 (2026-11-09) live AU/GE/ID/AZ product pages + MY 2026 catalogue PDF + Wayback id_ of live-404 MY/ID/global historic pages + manuals.ca H3 (live ManualsLib 403, fcc.gov robots 403, Amazon 503, www.midea.ge Disallow / — not bypassed). Coverage 4 (2026-11-17 ET / 2026-11-18 UTC): live regional www.midea.com PDPs (ME/SA/IL-EN/KZ/VN/TH/KR/HK/KH/Levant/AU/AZ/GE-EN/IN) plus midearussia.ru official shop (www.midea.com/ru sitemap); shop.midea.com 599, www.midea.ge Disallow /, fcc.gov 403, vacuumsandmore 599 — not bypassed. Coverage 5 (2026-11-18 ET / 2026-11-18 UTC): Kazakhstan VCS43A14H aliased onto existing 14H; VCR M7 EVO WH aliased onto existing M7 EVO; VCR M7 EVO held as an unresolved alias-candidate of M7 EVO; Wayback id_ DE MSK 5.600bs / VCR20B as Tier C stubs. Remaining 68 locale sitemaps were already-filed SKUs or category shells. fccid.io 403 HostBlocked, fcc.gov robots 403, shop.midea.com/support.midea.com/www.mideausa.com 599 — not bypassed. Coverage 6 (2026-11-21 ET / 2026-11-21 UTC): live www.midea.cn mall PDPs add China OEM identities (S60 / S60 Pro / F30 Station factory codes, SC861A, U2, Q7, Q7 Slim, Q8 Pro, S8, F10 Station, X11, X11Pro, GX6, TK2C, V12 Pro code R23W06AV12PCN, V16 pearl code R23W02KV15ECN, two V16s Pro product-model codes). P6 Pro / P6 Plus / Q3 Pro live URLs are SPU-unlinked shells. manua.ls vacuum and robot indexes named no new machine. fccid.io HTTP 403 HostBlocked, not bypassed. Tier B not used: www.midea.cn is not a host in tools/crawl_brands.yaml.'
+  checklist: tools/gap_checklists/midea.yaml
+  covered:
+    M7 Pro: 'midea-m7 (manual quote Product Model: M7/M7 Pro; page name Midea M7 / M7 Pro)'
+  type_map:
+  - re: robot|robotic
+    type: robot
+  - re: wet\s*&?\s*dry
+    type: wet_dry
+  - re: mattress
+    type: handheld
+  - re: cord(?:ed)?\s*stick|cordless|handstick|2\s*in\s*1
+    type: stick

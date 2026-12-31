@@ -1,0 +1,98 @@
+kind: model
+id: tineco-go-mini
+brand: tineco
+family: tineco-go-mini-series
+name: Tineco Go Mini
+model_number:
+  v: GO MINI
+  src: tineco-p4-zb2228c-01-go-mini
+  quote: '    GO MINI'
+  conf: high
+  loc: line 1
+type: handheld
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '10.8'
+    unit: V
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 160
+    quote: ' Voltage                 10.8V'
+    conf: high
+  dust_cup_capacity:
+    v: '0.2'
+    unit: L
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 164
+    quote: ' Dustbin Capacity        0.2L'
+    conf: high
+  battery:
+    v: '2000'
+    unit: mAh
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 166
+    quote: ' Battery                 2000mAh'
+    conf: high
+consumables:
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 317
+    quote: '     Mesh Filter & HEPA Filter'
+    v: Mesh Filter
+    conf: high
+  interval:
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 285
+    quote: '  bi-weekly, replace both parts every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  standard_fit:
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 317
+    quote: '     Mesh Filter & HEPA Filter'
+    v: HEPA Filter
+    conf: high
+  interval:
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 285
+    quote: '  bi-weekly, replace both parts every 6 months.'
+    v: 6 months
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: Charger, model YLJXA-T144040
+    src: tineco-p4-zb2228c-01-go-mini
+    loc: line 149
+    quote: '     29. For use only Charger, model YLJXA-T144040.'
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues: []
+maintenance:
+- task: Care for both filters
+  steps:
+  - Switch off and unplug the appliance before maintenance. Wash and dry the mesh and HEPA filters. Replace both every six months.
+  refs:
+  - src: tineco-p4-zb2228c-01-go-mini
+    loc: line 282
+    quote: • Turn power switch off and disconnect plug from electrical outlet
+  - src: tineco-p4-zb2228c-01-go-mini
+    loc: line 283
+    quote: '  before performing maintenance.'
+  - src: tineco-p4-zb2228c-01-go-mini
+    loc: line 284
+    quote: • For optimal performance, wash and dry the mesh filter and HEPA
+  - src: tineco-p4-zb2228c-01-go-mini
+    loc: line 285
+    quote: '  bi-weekly, replace both parts every 6 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2228c-01-go-mini
+status: stub

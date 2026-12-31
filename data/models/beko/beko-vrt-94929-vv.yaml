@@ -1,0 +1,107 @@
+kind: model
+tier: A
+id: beko-vrt-94929-vv
+brand: beko
+name: Beko VRT 94929 VV
+model_number:
+  v: VRT 94929 VV
+  src: beko-oem-vrt94929vv-20261121
+  loc: line 8
+  quote: VRT 94929 VV
+  conf: medium
+type: stick
+sources:
+- beko-oem-vrt94929vv-20261121
+status: stub
+family: beko-vrt-94929-vv-family
+inherit_from_family: false
+type_basis:
+  v: Cordless Stick
+  src: beko-oem-vrt94929vv-20261121
+  loc: lines 8 and 1
+  quote: VRT 94929 VV
+  conf: high
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    v: Hepa filter
+    src: beko-oem-vrt94929vv-20261121
+    loc: line 400
+    quote: 4.2 Hepa filter                                   •• Dropping the appliance may render it non-
+    conf: high
+  interval:
+    v: 3-6 months
+    src: beko-oem-vrt94929vv-20261121
+    loc: line 403
+    quote: '   and replace it after 3-6 months. (Depending on 4.5 Compliance with the WEEE'
+    conf: high
+maintenance:
+- task: Service the HEPA filter
+  steps:
+  - Clean regularly and replace after three to six months depending on use.
+  refs:
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 400
+    quote: 4.2 Hepa filter                                   •• Dropping the appliance may render it non-
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 401
+    quote: •• In order to ensure the performance of the         operational or cause permanent damage.
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 402
+    quote: '   product, we recommend you clean regularly,'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 403
+    quote: '   and replace it after 3-6 months. (Depending on 4.5 Compliance with the WEEE'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 404
+    quote: '   usage)                                         Directive and disposal of the'
+- task: Store the battery during long breaks
+  steps:
+  - Keep the battery partly charged in a cool, dry location. Wrap it in nonconductive material to prevent contact with metal.
+  refs:
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 405
+    quote: '            WARNING: Long-term no use,'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 407
+    quote: '            please keep the battery intact, stored              This product complies with EU WEEE'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 408
+    quote: '            in a cool dry place, and leave the                  Directive (2012/19/EU). This product'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 411
+    quote: '            battery in the semi-state of charge.                bears a classification symbol for waste'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 412
+    quote: '            Not full or empty. Please enclose                   electrical and electronic equipment'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 413
+    quote: '            the battery with non-conductive                     (WEEE).'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 414
+    quote: '            material to avoid the metal touching'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 415
+    quote: '            the battery directly, causing the        This symbol indicates that this product shall not be'
+  - src: beko-oem-vrt94929vv-20261121
+    loc: line 416
+    quote: '            battery to be damaged.                   disposed with other household wastes at the end'
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    v: ZB1858
+    conf: high
+    src: beko-oem-vrt94929vv-20261121
+    loc: line 311
+    quote: •• Only use with ZB1858 battery.
+specs:
+  runtime_min:
+    v: '7'
+    unit: min
+    src: beko-oem-vrt94929vv-20261121
+    loc: line 200
+    quote: '                                                        Running time max. power: 7 min.'
+    conf: high
+    note: At maximum power.

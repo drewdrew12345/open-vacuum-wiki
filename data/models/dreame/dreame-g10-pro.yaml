@@ -1,0 +1,49 @@
+kind: model
+tier: B
+id: dreame-g10-pro
+brand: dreame
+name: Dreame G10 Pro Wet Dry Vacuum
+model_number:
+  v: G10 Pro
+  src: dreame-auto-g10-pro
+  loc: og:title
+  quote: 'title: Dreame G10 Pro Wet Dry Vacuum | Dreame US'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry Vacuum
+  src: dreame-auto-g10-pro
+  loc: og:title
+  quote: 'title: Dreame G10 Pro Wet Dry Vacuum | Dreame US'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+region: US
+specs:
+  runtime_min:
+    v: '35'
+    unit: min
+    src: dreame-auto-g10-pro
+    loc: page body
+    quote: 35min Long Runtime
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: as printed on the product feature line (no Specifications table; no mode given)
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/g10-pro-wet-and-dry-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - G10 Pro
+sources:
+- dreame-auto-g10-pro
+- dreame-auto-catalogue
+- dreame-browser-g10-pro-wet-and-dry-vacuum-20261105
+status: stub

@@ -1,0 +1,110 @@
+kind: model
+tier: A
+id: eufy-robovac-30c-max
+brand: eufy
+name: eufy RoboVac 30C Max
+model_number:
+  v: T2130
+  src: eufy-robovac-30c-max-manual-us
+  loc: line 7
+  quote: T2130 51005001750 V01
+  conf: high
+type: robot
+type_basis:
+  quote: T2130 51005001750 V01
+  src: eufy-robovac-30c-max-manual-us
+  loc: lines 7 and 541
+  v: robot
+  conf: high
+sources:
+- eufy-robovac-30c-max-manual-us
+specs:
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: eufy-robovac-30c-max-manual-us
+    loc: line 954
+    quote: '                  Battery Voltage                     DC 14.4 V'
+    conf: high
+  motor_power_w:
+    v: '40'
+    unit: W
+    src: eufy-robovac-30c-max-manual-us
+    loc: line 955
+    quote: '                  Power Consumption                   40 W'
+    conf: high
+  battery:
+    v: '2600'
+    unit: mAh
+    src: eufy-robovac-30c-max-manual-us
+    loc: line 958
+    quote: '                                                      Li-ion 2600 mAh'
+    conf: high
+  bin_capacity:
+    v: '0.6'
+    unit: L
+    src: eufy-robovac-30c-max-manual-us
+    loc: line 959
+    quote: '                  Dust Collector Capacity             0.6 L'
+    conf: high
+  runtime_min:
+    v: '100'
+    unit: min
+    src: eufy-robovac-30c-max-manual-us
+    loc: line 960
+    quote: '                  Cleaning Time                       Max. 100 mins'
+    conf: high
+status: stub
+family: eufy-robovac-30c-max-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust collector filter
+  standard_fit:
+    src: eufy-robovac-30c-max-manual-us
+    loc: line 663
+    quote: 'Before you start, make sure that:                                                     Filter              (Twice a week if you have'
+    v: Filter
+    conf: high
+maintenance:
+- task: Clean the dust collector and filter
+  steps:
+  - Empty the collector after each use. Clean the filter weekly, or twice a week with pets. Rinse both pieces in water without a brush, hot water or detergent and air-dry completely. Replace the filter every six months or after 50 washes.
+  refs:
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 658
+    quote: '                                                                                      RoboVac Part        Cleaning Frequency             Replacement Frequency'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 660
+    quote: you to control RoboVac with your voice.                                               Dust Collector      After each use                 -
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 661
+    quote: '                                                                                                          Once every week'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 662
+    quote: '                                                                                                                                         Every 6 months or after every 50'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 663
+    quote: 'Before you start, make sure that:                                                     Filter              (Twice a week if you have'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 664
+    quote: '                                                                                                                                         rounds of washing'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 665
+    quote: '                                                                                                          a pet)'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 687
+    quote: '                                                                                      2 Open and empty the dust collector.'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 700
+    quote: 4    Rinse the dust collector and filter thoroughly with water.
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 714
+    quote: '          Do not use a brush, hot water, or any detergent to clean the filter.           clicking into place.'
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 717
+    quote: 5 Air-dry the dust collector and filter completely before next use. You may change   1                                2                           3
+  - src: eufy-robovac-30c-max-manual-us
+    loc: line 718
+    quote: '     to use the other filter if the original one is not completely dry.'

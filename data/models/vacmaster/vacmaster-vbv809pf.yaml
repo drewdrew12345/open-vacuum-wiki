@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: vacmaster-vbv809pf
+brand: vacmaster
+name: Vacmaster 8g Wet/Dry Vac w/Detachable Blower
+model_number:
+  v: VBV809PF
+  src: vacmaster-vbv809pf-oem-20261210
+  quote: '                 VBV809PF'
+  conf: high
+  loc: line 12
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 121
+  quote: VBV809PF | 8g Wet/Dry Vac w/Detachable Blower
+  conf: high
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '8'
+    src: vacmaster-vbv809pf-oem-20261210
+    loc: line 10
+    quote: '                  8 Gallon'
+    conf: high
+    unit: gal
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vbv809pf-oem-20261210
+status: stub
+family: vacmaster-vbv809pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter Assembly
+  part_number:
+    src: vacmaster-vbv809pf-oem-20261210
+    loc: line 698
+    quote: 16     551027139           Cartridge Filter Assembly            1
+    v: '551027139'
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vbv809pf-oem-20261210
+    loc: line 700
+    quote: 17     551002118           Foam Wet Filter                      1
+    v: '551002118'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vbv809pf-oem-20261210
+    loc: line 635
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vbv809pf-oem-20261210
+    loc: line 636
+    quote: 3. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

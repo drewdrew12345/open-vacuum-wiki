@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: vacmaster-ha2202
+brand: vacmaster
+name: Vacmaster Cordless Hard Floor Cleaner
+model_number:
+  v: HA2202
+  src: vacmaster-ha2202-oem-20261210
+  quote: 'Model: HA2202'
+  conf: high
+  loc: line 238
+type: wet_clean
+subtype: wet_dry_hard_floor
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manua-ls-vacuum-cleaners
+- vacmaster-ha2202-oem-20261210
+specs:
+  voltage_v:
+    v: '22.2'
+    unit: V
+    src: vacmaster-ha2202-oem-20261210
+    loc: line 239
+    quote: 'Rated Voltage: 22.2V, 2.2Ah'
+    conf: high
+  battery:
+    v: '2.2Ah'
+    unit: Ah
+    src: vacmaster-ha2202-oem-20261210
+    loc: line 239
+    quote: 'Rated Voltage: 22.2V, 2.2Ah'
+    conf: high
+  clean_tank_capacity:
+    v: '700'
+    unit: mL
+    src: vacmaster-ha2202-oem-20261210
+    loc: line 240
+    quote: 'Clean Water Tank Capacity: 700mL'
+    conf: high
+  dirty_tank_capacity:
+    v: '500'
+    unit: mL
+    src: vacmaster-ha2202-oem-20261210
+    loc: line 241
+    quote: 'Dirty Water Tank Capacity: 500mL'
+    conf: high
+status: partial
+family: vacmaster-ha2202-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    v: '741001102'
+    src: vacmaster-ha2202-oem-20261210
+    loc: line 317
+    quote: '         HEPA Filter                      741001102'
+    conf: high
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '741001105'
+    src: vacmaster-ha2202-oem-20261210
+    loc: line 320
+    quote: '          Brushroll                       741001105'
+    conf: high
+maintenance:
+- task: Wash the brushroll
+  steps:
+  - Wash the brushroll with clean water and leave it in the accessory holder until fully dry before reinstalling.
+  refs:
+  - src: vacmaster-ha2202-oem-20261210
+    loc: line 697
+    quote: 4. Wash the brushroll with clean water.
+  - src: vacmaster-ha2202-oem-20261210
+    loc: line 702
+    quote: 5. Put the brushroll into the accessory holder, and allow it to dry completely
+  - src: vacmaster-ha2202-oem-20261210
+    loc: line 703
+    quote: '   before reinstalling.'

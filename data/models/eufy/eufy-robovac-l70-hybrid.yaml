@@ -1,0 +1,107 @@
+kind: model
+tier: A
+id: eufy-robovac-l70-hybrid
+brand: eufy
+family: eufy-robovac-l70-hybrid
+name: eufy RoboVac L70 Hybrid
+model_number:
+  v: RoboVac L70 Hybrid
+  src: eufy-robovac-l70-hybrid-manual-int
+  quote: '                             RoboVac L70 Hybrid'
+  conf: high
+  loc: line 2
+type: robot
+subtype: robot_vacuum
+specs:
+  voltage_v:
+    v: '14.4'
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 1089
+    quote: "                            Battery Voltage               14.4 V                               48	 Über Ihren RoboVac"
+    conf: high
+    unit: V
+  motor_power_w:
+    v: '50'
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 1090
+    quote: '                            Power Consumption             50 W                                     Im Lieferumfang'
+    conf: high
+    unit: W
+  battery:
+    v: '5200'
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 1094
+    quote: '                                                          Li-ion 5200 mAh (Typical)'
+    conf: high
+    unit: mAh
+  bin_capacity:
+    v: '0.45'
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 1095
+    quote: '                            Dust Collector Capacity       0.45 L                                   Kartennavigation und -verwaltung'
+    conf: high
+    unit: L
+  runtime_min:
+    v: '150'
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 1096
+    quote: '                            Cleaning Time                 Max. 150 mins'
+    conf: high
+    unit: min
+sources:
+- eufy-robovac-l70-hybrid-manual-int
+status: stub
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 757
+    quote: '                                                                                                       9. Replace the pre-filter, foam filter, and high-performance filter.'
+    v: pre-filter
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 757
+    quote: '                                                                                                       9. Replace the pre-filter, foam filter, and high-performance filter.'
+    v: foam filter
+    conf: high
+- kind: filter
+  name: High-performance filter
+  standard_fit:
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 757
+    quote: '                                                                                                       9. Replace the pre-filter, foam filter, and high-performance filter.'
+    v: high-performance filter
+    conf: high
+- kind: mop_pad
+  name: Mopping Cloth
+  standard_fit:
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 708
+    quote: '                                                                                                      Mopping Cloth           After each use           Every 3-6 months (or when visibly worn)'
+    v: Mopping Cloth
+    conf: high
+  interval:
+    src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 708
+    quote: '                                                                                                      Mopping Cloth           After each use           Every 3-6 months (or when visibly worn)'
+    v: 3-6 months
+    conf: high
+    note: Or when visibly worn.
+maintenance:
+- task: Follow the filter and mop schedule
+  steps:
+  - Clean the mopping cloth after every use. Clean the filter and rolling brush weekly. Replace the filter every six months and the brush every six to twelve months.
+  refs:
+  - src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 708
+    quote: '                                                                                                      Mopping Cloth           After each use           Every 3-6 months (or when visibly worn)'
+  - src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 737
+    quote: '          Filter                 Once every week        Every 6 months'
+  - src: eufy-robovac-l70-hybrid-manual-int
+    loc: line 738
+    quote: '          Rolling Brush          Once every week        Every 6-12 months'

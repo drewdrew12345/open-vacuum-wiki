@@ -1,0 +1,132 @@
+kind: model
+tier: A
+id: panasonic-mc-ug471
+brand: panasonic
+name: Panasonic MC-UG471
+model_number:
+  v: MC-UG471
+  src: panasonic-mc-ug471-manual-20261218
+  loc: line 6
+  quote: Model No. / N° de modèle / N° de modelo   MC-UG471
+  conf: high
+  retrieved: '2026-12-18'
+  note: Model number as printed on the Panasonic owner's manual.
+type: upright
+type_basis:
+  v: upright
+  src: panasonic-mc-ug471-manual-20261218
+  loc: lines 6 and 855
+  quote: Model No. / N° de modèle / N° de modelo   MC-UG471
+  conf: high
+  retrieved: '2026-12-18'
+  note: The manual calls this machine a Panasonic upright vacuum.
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- panasonic-mc-ug471-manual-20261218
+- panasonic-manua-ls-vacuum-cleaners
+status: stub
+family: panasonic-mc-ug471-family
+consumables:
+- kind: bag
+  name: Standard dust bag
+  type_code:
+    src: panasonic-mc-ug471-manual-20261218
+    loc: line 1257
+    quote: Always operate vacuum cleaner with genuine Panasonic Type U3 Standard or U6
+    v: U3
+    conf: high
+- kind: bag
+  name: Electrostatic dust bag
+  type_code:
+    src: panasonic-mc-ug471-manual-20261218
+    loc: line 1257
+    quote: Always operate vacuum cleaner with genuine Panasonic Type U3 Standard or U6
+    v: U6
+    conf: high
+- kind: belt
+  name: Drive belt
+  type_code:
+    src: panasonic-mc-ug471-manual-20261218
+    loc: line 1620
+    quote: '                                                         ➢ Loop new belt (Panasonic Type UB8'
+    v: UB8
+    conf: high
+- kind: filter
+  name: Secondary foam filter
+  standard_fit:
+    src: panasonic-mc-ug471-manual-20261218
+    loc: line 1403
+    quote: '                                         ➢ Secondary foam filter protects motor.'
+    v: Secondary foam filter
+    conf: high
+- kind: filter
+  name: HEPA media exhaust filter
+  standard_fit:
+    src: panasonic-mc-ug471-manual-20261218
+    loc: line 1424
+    quote: '                                         ➢ The HEPA Media exhaust filter'
+    v: HEPA Media exhaust filter
+    conf: high
+maintenance:
+- task: Check the filters at each bag change
+  steps:
+  - Use a Panasonic Type U3 standard bag or U6 electrostatic bag. Check both filters when fitting the new bag.
+  - Rinse a dirty secondary foam filter in water. Wait until dry and slide it under the plastic ribs.
+  - If the HEPA exhaust cartridge is dirty, replace it. Do not wash it with water.
+  refs:
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1257
+    quote: Always operate vacuum cleaner with genuine Panasonic Type U3 Standard or U6
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1258
+    quote: Electrostatic dust bags installed. Panasonic dust bags may be purchased through
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1403
+    quote: '                                         ➢ Secondary foam filter protects motor.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1406
+    quote: '                                         ➢ Check filter when installing a new'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1407
+    quote: '                                           dust bag.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1409
+    quote: ' Secondary                               ➢ If dirty, pull filter from bottom of dust'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1410
+    quote: ' Foam Filter                               compartment and clean by rinsing in'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1413
+    quote: '                                           water.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1415
+    quote: '  de goma espuma                         ➢ When dry, slide filter back into place.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1417
+    quote: '                                         ➢ Ensure filter is fully inserted under'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1418
+    quote: '                                           plastic rib projections.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1424
+    quote: '                                         ➢ The HEPA Media exhaust filter'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1429
+    quote: '                                         ➢ Check filter when installing a new'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1430
+    quote: '                                           dust bag.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1432
+    quote: '                                         ➢ If dirty, remove exhaust filter'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1433
+    quote: '                                           cartridge.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1435
+    quote: '                                         ➢ Insert new exhaust filter cartridge.'
+  - src: panasonic-mc-ug471-manual-20261218
+    loc: line 1436
+    quote: '                                           DO NOT CLEAN WITH WATER*.'

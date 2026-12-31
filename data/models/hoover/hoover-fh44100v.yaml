@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: hoover-fh44100v
+brand: hoover
+name: Hoover FloorMate Lux Hard Floor Cleaner FH44100V
+model_number:
+  v: FH44100V
+  conf: high
+  quote: 'Model #:FH44100V'
+  src: hoover-ca-fh44100v-20261211
+  loc: line 69
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+listed_attributes:
+- label: Brush System
+  value: Spin Scrub Brush
+- label: Wheel Type
+  value: Soft
+- label: Motor Warranty
+  value: 2 Year(s)
+- label: Safety Rated
+  value: UL
+- label: Cleaning Solutions Included
+  value: 12 oz Multi-Floor Plus 2X
+- label: Brush Speed
+  value: One - Speed
+- label: Removable Brushes
+  value: 'Yes'
+- label: Removable Nozzle
+  value: 'Yes'
+- label: Assembled Unit Depth
+  value: 12 In
+- label: Assembled Unit Height
+  value: 43.25 In
+- label: Assembled Unit Width
+  value: 11.5 In
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/floormate-deluxe-hard-floor-cleaner-1
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH44100V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh44100v
+- hoover-ca-fh44100v-20261211
+status: stub
+family: hoover-fh44100v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: hoover-auto-fh44100v
+    loc: line 393, model line 331
+    quote: Cord Length20 Ft
+    conf: high
+  motor_current_a:
+    v: '3.5'
+    unit: A
+    src: hoover-auto-fh44100v
+    loc: line 394, model line 331
+    quote: Motor Amps3.5 Amps
+    conf: high
+  weight_lb:
+    v: '13.8'
+    unit: lb
+    src: hoover-auto-fh44100v
+    loc: line 400, model line 331
+    quote: Product Weight13.8 Lbs
+    conf: high

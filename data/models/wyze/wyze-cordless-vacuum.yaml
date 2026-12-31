@@ -1,0 +1,106 @@
+kind: model
+id: wyze-cordless-vacuum
+brand: wyze
+family: wyze-cordless-sticks
+name: Wyze Cordless Vacuum (First Generation)
+model_number:
+  v: Cordless Vacuum
+  src: wyze-cordless-vacuum-wayback-20220518
+  loc: p.1
+  quote: 'Wyze Cordless Vacuum | Portable, Handheld, Lightweight Stick Vacuum'
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: wyze-cordless-vacuum-wayback-20220518
+  loc: p.1
+  quote: 'Wyze Cordless Vacuum | Portable, Handheld, Lightweight Stick Vacuum'
+  conf: high
+  note: maker title calls it a stick vacuum; handheld in that title is the detachable main unit, so the wiki type stays stick
+region: US
+aliases:
+- v: WCLVAC
+  src: wyze-cordless-vacuum-wayback-20220518
+  loc: p.1
+  quote: '"sku": "WCLVAC"'
+  conf: medium
+  note: variant SKU on the 2022 store product page
+specs:
+  weight_lb:
+    v: '2.8'
+    unit: lb
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: 'Main unit: 2.8 lbs'
+    conf: high
+    note: main unit only, as printed
+  runtime_min:
+    v: '50'
+    unit: min
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: 'ECO Mode: 50 minutes'
+    conf: high
+    note: ECO mode, as printed
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: 4-5 hours to 100%
+    conf: high
+    note: printed range, as on the page
+  voltage_v:
+    v: '25.2'
+    unit: V
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: DC 25.2 V
+    conf: high
+  motor_power_w:
+    v: '400'
+    unit: W
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: 400 W
+    conf: high
+  battery:
+    v: 2,000mAh*7
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: 2,000mAh*7
+    conf: high
+  dust_cup_capacity:
+    v: 0.7 L
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: 0.7 L
+    conf: high
+  sound_dba:
+    v: '80'
+    unit: dBA
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: 80 dBA in Turbo Mode
+    conf: high
+    note: Turbo mode, as printed
+cleaning_methods:
+- method: dry_vacuum
+  via: native
+  basis: oem_term
+  oem_term: vacuum
+  claim:
+    v: vacuum
+    src: wyze-cordless-vacuum-wayback-20220518
+    loc: p.1
+    quote: Wyze Cordless Vacuum
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- wyze-cordless-vacuum-wayback-20220518
+- wyze-support-cordless-compare
+- wyze-support-about-cordless
+status: partial
+todo:
+- Live store URL /products/wyze-cordless-vacuum now redirects to Cordless Vacuum S; this page uses the 2022 maker snapshot.

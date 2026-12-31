@@ -1,0 +1,173 @@
+kind: model
+tier: A
+id: shopvac-5430523
+brand: shopvac
+name: Shop-Vac 2.5 Gallon 2.5 Peak HP Wet/Dry Vacuum
+model_number:
+  v: '5430523'
+  src: shopvac-5430523-oem-20261210
+  quote: 'Item: #5430523'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-5430523-oem-20261210
+  loc: line 46, title and line 58
+  quote: 'Item: #5430523'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430523-oem-20261210
+- shopvac-5430523-manual-20261230
+status: stub
+family: shopvac-5430523-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '6'
+    unit: ft
+    src: shopvac-5430523-oem-20261210
+    loc: line 56, model line 46
+    quote: 'Cord Length: 6 Feet'
+    conf: high
+  motor_current_a:
+    v: '6'
+    unit: A
+    src: shopvac-5430523-oem-20261210
+    loc: line 71, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 6.0Amps'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shopvac-5430523-oem-20261210
+    loc: line 71, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 6.0Amps'
+    conf: high
+consumables:
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    src: shopvac-5430523-manual-20261230
+    loc: line 63
+    quote: '   Foam sleeve'
+    v: Foam sleeve
+    conf: high
+- kind: filter
+  name: Reusable cloth filter
+  standard_fit:
+    src: shopvac-5430523-manual-20261230
+    loc: line 64
+    quote: '   Reusable cloth filter'
+    v: Reusable cloth filter
+    conf: high
+maintenance:
+- task: Clean the reusable cloth filter
+  steps:
+  - Unplug the vacuum, remove the tank cover and slide the cloth filter off the cage. Shake off loose dirt. Rinse under running water as needed.
+  - Replace a torn filter. Let the filter dry completely for at least 24 hours before refitting it. Do not use a washing machine or dryer.
+  refs:
+  - src: shopvac-5430523-manual-20261230
+    loc: line 289
+    quote: FIGURE 10                                                    22. To clean the reusable cloth filter, disconnect the plug
+  - src: shopvac-5430523-manual-20261230
+    loc: line 290
+    quote: '                         16. Or rinse (from the inside of    from the wall outlet. Remove the tank cover and place'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 291
+    quote: '                         the filter) with water.             the cover in an upside-down position. Remove the'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 292
+    quote: '                         FIGURE 11.                          reusable cloth filter by sliding it up and off of the lid'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 293
+    quote: '                         Dry completely                      cage.'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 294
+    quote: '                         (approximately 24 hours).           23. Shake excess debris off of the reusable cloth filter'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 295
+    quote: '                                                             with a rapid up and down movement.'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 297
+    quote: '                                                             24. Hold the reusable cloth filter under running water,'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 298
+    quote: 17. Check the filter for tears or small holes. If none are   rinsing thoroughly. A water wash is not always required,
+  - src: shopvac-5430523-manual-20261230
+    loc: line 299
+    quote: found, reinstall the filter. To prevent damage to your       depending on the condition of the filter.
+  - src: shopvac-5430523-manual-20261230
+    loc: line 301
+    quote: '                                                             25. Check the filter for tears. If any are found replace it'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 302
+    quote: '      WARNING!                                               with a new filter.'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 303
+    quote: KEEP FILTERS CLEAN. EFFICIENCY OF THE VACUUM IS              26. Allow the filter to dry completely, at least 24 hours
+  - src: shopvac-5430523-manual-20261230
+    loc: line 304
+    quote: LARGELY DEPENDENT ON THE FILTER. A CLOGGED                   before re-installing. DO NOT MACHINE WASH OR DRY
+  - src: shopvac-5430523-manual-20261230
+    loc: line 305
+    quote: FILTER CAN CAUSE OVERHEATING AND POSSIBLY                    FILTER.
+- task: Clean the foam sleeve
+  steps:
+  - Unplug the vacuum, remove the tank cover and turn it upside down. Turn the retainer counterclockwise and remove it. Slide the sleeve off the cage.
+  - Shake out loose dirt. If needed, rinse the sleeve from the inside under running water for one to two minutes. Replace it if torn.
+  - Before dry pickup or storage, clean and dry the inside of the tank and the underside of the cover. Clean the filters and let them dry completely.
+  refs:
+  - src: shopvac-5430523-manual-20261230
+    loc: line 327
+    quote: '                                                                35. To clean the foam sleeve, disconnect the plug from'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 328
+    quote: '                                                                the wall outlet. Remove the tank cover and place the'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 329
+    quote: 27. Your vacuum can be used for wet pick up. Remove             cover in an upside-down position. Turn the filter retainer
+  - src: shopvac-5430523-manual-20261230
+    loc: line 330
+    quote: ALL dirt and debris found in the tank. Remove all dry use       counter-clockwise and remove. Remove foam sleeve by
+  - src: shopvac-5430523-manual-20261230
+    loc: line 331
+    quote: only filters, including the filter bag, from the vacuum.        sliding it up and off the filter cage.
+  - src: shopvac-5430523-manual-20261230
+    loc: line 332
+    quote: 28. A clean cartridge filter may be used to pick up small       36. Shake excess debris off of the foam sleeve with a
+  - src: shopvac-5430523-manual-20261230
+    loc: line 333
+    quote: quantities of liquid. To use the cartridge filter; follow the   rapid up and down movement.
+  - src: shopvac-5430523-manual-20261230
+    loc: line 334
+    quote: cleaning and installation instructions under dry pick up.       37. Hold foam sleeve under running water for a minute or
+  - src: shopvac-5430523-manual-20261230
+    loc: line 335
+    quote: '                                                                two, rinsing from the inside of the filter. A water wash is'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 336
+    quote: 29. For vacuuming large quantities of liquid use a foam         not always required, depending on the condition of the
+  - src: shopvac-5430523-manual-20261230
+    loc: line 337
+    quote: sleeve (not standard with all models). A foam sleeve            foam sleeve.
+  - src: shopvac-5430523-manual-20261230
+    loc: line 339
+    quote: on the Shop-Vac® website, or by contacting Shop-Vac®            38. Check the filter for tears. If any are found, replace
+  - src: shopvac-5430523-manual-20261230
+    loc: line 340
+    quote: '                                                                with a new filter.'
+  - src: shopvac-5430523-manual-20261230
+    loc: line 354
+    quote: 32. Before storing the vacuum cleaner or using for dry
+  - src: shopvac-5430523-manual-20261230
+    loc: line 355
+    quote: pick up, clean and dry the interior of the tank and the
+  - src: shopvac-5430523-manual-20261230
+    loc: line 356
+    quote: underside of the tank cover. Clean and allow the filters
+  - src: shopvac-5430523-manual-20261230
+    loc: line 357
+    quote: to dry completely.

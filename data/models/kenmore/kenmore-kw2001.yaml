@@ -1,0 +1,43 @@
+kind: model
+id: kenmore-kw2001
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW2001
+model_number:
+  v: KW2001
+  src: kenmore-kw2001-manual
+  quote: 'Model/Modelo/Modèle: KW2001'
+  conf: high
+  loc: line 16
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: kenmore-kw2001-manual
+  loc: lines 16 and 29
+  quote: 'Model/Modelo/Modèle: KW2001'
+  conf: high
+subtype: portable_spot
+region: US/CA
+variants: []
+specs: {}
+consumables: []
+parts: []
+issues: []
+maintenance:
+- task: Clean the hose
+  steps:
+  - Clean the hose with clean water after every use.
+  refs:
+  - src: kenmore-kw2001-manual
+    loc: line 566
+    quote: It is recommended to clean the hose with
+  - src: kenmore-kw2001-manual
+    loc: line 567
+    quote: clean water after each use.
+inherit_from_family: false
+sources:
+- kenmore-kw2001-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

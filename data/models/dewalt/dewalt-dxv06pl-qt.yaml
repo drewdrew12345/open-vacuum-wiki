@@ -1,0 +1,220 @@
+kind: model
+tier: A
+id: dewalt-dxv06pl-qt
+brand: dewalt
+family: dewalt-dxv06pl-qt-family
+name: DEWALT DXV06PL-QT
+model_number:
+  v: DXV06PL-QT
+  src: dewalt-dxv06pl-qt-manual-20261231
+  loc: line 8
+  quote: DXV06PL-QT
+  conf: high
+type: wet_dry
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- alton-vacuum-warranty-list-20261224
+- dewalt-dxv06pl-qt-manual-20261231
+status: partial
+specs:
+  tank_capacity_gal:
+    v: '6'
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 223
+    quote: voltage shown on the rating plate correspond      Tank Capacity        6 Gallon**
+    conf: high
+    unit: gal
+    note: DEWALT gives tank volume here. Actual pickup capacity can vary.
+  voltage_v:
+    v: '120'
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 225
+    quote: details are subject to change without prior       Power                120 V / 60 Hz / 8 A
+    conf: high
+    unit: V
+  rated_current_a:
+    v: '8'
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 225
+    quote: details are subject to change without prior       Power                120 V / 60 Hz / 8 A
+    conf: high
+    unit: A
+  hose_diameter:
+    v: 1-7/8
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 227
+    quote: pictures may vary from model to model.            Hose                1-7/8 in. x 7 ft.
+    conf: high
+    unit: in
+  hose_length_ft:
+    v: '7'
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 227
+    quote: pictures may vary from model to model.            Hose                1-7/8 in. x 7 ft.
+    conf: high
+    unit: ft
+  cord_length_ft:
+    v: '10'
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 228
+    quote: IMPORTANT SAFEGUARDS                              Power Cord           SJTW18AWG / 10 ft. Length
+    conf: high
+    unit: ft
+consumables:
+- kind: filter
+  name: Clean Connect filter
+  part_number:
+    v: DXVC4001
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 90
+    quote: ' 1    Handle                15    Clean ConnectTM filter (DXVC4001）                                                                              AA Caster'
+    conf: high
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: DXVA20-1200A
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 91
+    quote: ' 2    Power switch          16    Foam filter (DXVA20-1200A）                                                                                     BB   Self-tapping screw'
+    conf: high
+- kind: bag
+  name: Disposable filter bag
+  part_number:
+    v: DXVA19-4104
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 103
+    quote: ' 12 Disposable filter bag (DXVA19-4104)'
+    conf: high
+parts:
+- name: Hose, 1-7/8 in
+  category: hose
+  part_number:
+    v: DXVA19-2558
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 98
+    quote: ' 8 1-7/8" Hose (DXVA19-2558)'
+    conf: high
+- name: Extension wand
+  category: wand
+  part_number:
+    v: DXVA19-1202
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 100
+    quote: ' 9 Extension wand (DXVA19-1202)                                                   instructions may result in electric shock, fire and/or'
+    conf: high
+- name: Floor brush
+  category: floor_tool
+  part_number:
+    v: DXVA19-2591
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 101
+    quote: ' 10 Floor brush (DXVA19-2591)'
+    conf: high
+- name: Accessory bag
+  category: other
+  part_number:
+    v: DXVA19-5158
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 102
+    quote: ' 11 Accessory bag (DXVA19-5158)                                                   WARNING: To reduce the risk of injury, read the'
+    conf: high
+- name: Crevice nozzle
+  category: attachment
+  part_number:
+    v: DXVA19-1400
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 104
+    quote: ' 13 Crevice nozzle (DXVA19-1400)                       If you have any questions or comments about this or'
+    conf: high
+- name: Utility nozzle
+  category: attachment
+  part_number:
+    v: DXVA19-1300
+    src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 105
+    quote: ' 14 Utility nozzle (DXVA19-1300)                       any DEWALT tool, call us toll free at: 1-888-899-0146.'
+    conf: high
+maintenance:
+- task: Empty the tank after each use
+  steps:
+  - Turn off all controls and unplug the vacuum. Empty the tank after each use.
+  refs:
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 150
+    quote: • Turn off all controls before unplugging appliance. • If an extension cord is to be used outdoors it
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 385
+    quote: '                                                            To reduce the risk of injury from accidental'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 387
+    quote: '                                                            starting, unplug power cord before emptying'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 389
+    quote: '                                                            the dust tank.'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 168
+    quote: • To avoid spontaneous combustion, empty the dust
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 169
+    quote: '  tank after each use.'
+- task: Clean the cartridge filter
+  steps:
+  - Turn off all controls and unplug the vacuum. Clean the cartridge outdoors in an open area. Shake or brush off loose dirt. If you rinse the cartridge, run water from the inside and let it dry completely before refitting it. Allow about 24 hours.
+  refs:
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 150
+    quote: • Turn off all controls before unplugging appliance. • If an extension cord is to be used outdoors it
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 419
+    quote: '                                                            To reduce the risk of injury from accidental'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 420
+    quote: '                                                            starting, unplug power cord before changing or'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 421
+    quote: '                                                            cleaning the filter. The filter should be cleaned'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 324
+    quote: ' After you plug the power cord into the wall              4. To clean the cartridge filter, shake or brush off'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 325
+    quote: ' receptacle, turn the unit “ON” by pushing the               excess dirt or rinse (from the inside of the filter)'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 326
+    quote: ' switch from position “O” to position “I”.                   with water, dry completely (approximately 24'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 327
+    quote: ' The “O” is the “OFF” position and the “I” is                hours) and re-install.'
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 462
+    quote: Clean the filter in an open area. Cleaning should                               filter bag.
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 463
+    quote: be done outdoors and not in living quarters.                Suction capacity    Check for proper installation of the
+- task: Check the filter for damage
+  steps:
+  - After cleaning, look for pinholes and tears. Replace a damaged filter immediately.
+  refs:
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 447
+    quote: After cleaning, check the filter for tears or small
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 448
+    quote: holes. Do not use a filter with holes or tears
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 449
+    quote: in it. Even a small hole can cause a lot of
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 450
+    quote: dust to come out of the vac.
+  - src: dewalt-dxv06pl-qt-manual-20261231
+    loc: line 451
+    quote: Replace it immediately.                                    TROUBLESHOOTING
+type_basis:
+  v: WET/DRY VACUUM
+  src: dewalt-dxv06pl-qt-manual-20261231
+  loc: lines 8 and 9
+  quote: DXV06PL-QT
+  conf: high

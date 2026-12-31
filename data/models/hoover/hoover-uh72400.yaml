@@ -1,0 +1,62 @@
+kind: model
+tier: B
+id: hoover-uh72400
+brand: hoover
+name: Hoover UH72400
+model_number:
+  v: UH72400
+  src: hoover-manuals-index-20261211
+  loc: line 348
+  quote: 'WindTunnel Air Steerable Upright Vacuum  UH72400'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+type: upright
+type_basis:
+  v: 'Upright Vacuum'
+  src: hoover-manuals-index-20261211
+  loc: line 348
+  quote: 'WindTunnel Air Steerable Upright Vacuum  UH72400'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+auto:
+  extractor: manuals-index/1
+  page_url: https://hoover.com/pages/product-manuals
+  retrieved: '2026-12-11'
+  confidence: high
+sources:
+- hoover-auto-parts
+- hoover-manuals-index-20261211
+status: stub
+consumables:
+- kind: filter
+  name: HEPA lift filter
+  part_number:
+    v: '440003905'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301625712791, fit list
+    quote: '440003905'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: HEPA Lift Filter for Air Steerable
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301625712791, fit list
+    quote: HEPA Lift Filter for Air Steerable
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: 11-inch crevice tool
+  category: attachment
+  part_number:
+    v: '440013856'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 7323859615895, fit list
+    quote: '440013856'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: 11" Crevice Tool for Hoover Bagless Uprights'

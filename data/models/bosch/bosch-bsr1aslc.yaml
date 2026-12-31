@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: bosch-bsr1aslc
+brand: bosch
+name: Bosch Roxxter BSR1ASLC
+model_number:
+  v: BSR1ASLC
+  src: bosch-bsr1aslc-spec-fr-20261211
+  loc: line 2
+  quote: BSR1ASLC                             génération pour une performance
+  conf: high
+type: robot
+type_basis:
+  v: Aspirateur robot
+  src: bosch-bsr1aslc-spec-fr-20261211
+  loc: lines 2 and 1
+  quote: BSR1ASLC                             génération pour une performance
+  conf: high
+specs:
+  weight_kg:
+    v: '6.0'
+    src: bosch-bsr1aslc-spec-fr-20261211
+    loc: line 21
+    quote: '                                     Poids net: .................................................................................. 6.0 kg'
+    conf: high
+    unit: kg
+    note: "Net weight."
+  voltage_v:
+    v: 14,4
+    src: bosch-bsr1aslc-spec-fr-20261211
+    loc: line 46
+    quote: '- Voltage : 14,4 V'
+    conf: high
+    unit: V
+  runtime_min:
+    v: '90'
+    src: bosch-bsr1aslc-spec-fr-20261211
+    loc: line 48
+    quote: '- Jusqu''à 90 min d''autonomie'
+    conf: high
+    unit: min
+  bin_capacity:
+    v: 0,8
+    src: bosch-bsr1aslc-spec-fr-20261211
+    loc: line 65
+    quote: '- Capacité du bac : 0,8 l'
+    conf: high
+    unit: l
+  battery:
+    v: Lithium-ion
+    src: bosch-bsr1aslc-spec-fr-20261211
+    loc: line 45
+    quote: '- Batteries Lithium-ion Bosch puissantes et longue durée'
+    conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p8
+- bosch-bsr1aslc-spec-fr-20261211
+status: stub
+family: bosch-bsr1aslc-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: PureAir hygiene filter
+  standard_fit:
+    src: bosch-bsr1aslc-spec-fr-20261211
+    loc: line 61
+    quote: '- Filtre hygiénique PureAir'
+    v: PureAir
+    conf: high

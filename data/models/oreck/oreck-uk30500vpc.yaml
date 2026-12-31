@@ -1,0 +1,119 @@
+kind: model
+tier: A
+id: oreck-uk30500vpc
+brand: oreck
+name: Oreck Discover Upright Vacuum UK30500VPC
+model_number:
+  v: 'UK30500VPC'
+  src: oreck-live-uk30500vpc-20261211
+  loc: line 63
+  quote: 'Model #:UK30500VPC'
+  conf: high
+type: upright
+region: US
+specs: {}
+listed_attributes:
+- label: AllergenBlock
+  value: 'Yes'
+- label: Assembled Unit Depth
+  value: 10.5 In
+- label: Assembled Unit Height
+  value: 47.5 In
+- label: Assembled Unit Width
+  value: 12 In
+- label: Bagless
+  value: 'No'
+- label: Brush Speed
+  value: Two - Speed
+- label: Brushed Edge Cleaning
+  value: 'No'
+- label: Brushroll Window
+  value: 'No'
+- label: Cordless
+  value: 'No'
+- label: Fingertip Controls
+  value: 'Yes'
+- label: Handle
+  value: Fixed
+- label: Handle Material
+  value: Plastic
+- label: Headlight
+  value: 'Yes'
+- label: Lightweight
+  value: 'Yes'
+- label: Net Weight
+  value: Lbs
+- label: Steerable
+  value: 'Yes'
+- label: Unit Weight Assembled
+  value: 7.7 Lbs
+- label: Vac Bag Capacity
+  value: 8 Quarts
+- label: Wand
+  value: 'No'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://oreck.com/products/discover-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UK30500VPC
+sources:
+- oreck-auto-catalogue
+- oreck-auto-uk30500vpc
+- oreck-live-uk30500vpc-20261211
+- oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+status: stub
+family: oreck-uk30500vpc-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA inner bags, six-pack
+  part_number:
+    v: AK1LW6H
+    conf: high
+    src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 220
+    quote: '                                                       HEPA Oder Fighting Inner Bag, 6 Pack                                                 AK1LW6H'
+- kind: bag
+  name: HEPA inner bags, three-pack
+  part_number:
+    v: AK1LW3H
+    conf: high
+    src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 222
+    quote: '                                                       HEPA Oder Fighting Inner Bag, 3 Pack                                                 AK1LW3H'
+maintenance:
+- task: Check the inner bag
+  steps:
+  - Inspect the inner bag at least monthly and replace it when full. Open the fresh bag before fitting it.
+  refs:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 107
+    quote: '                                                                                                                                                          • When inserting a new disposable inner bag,'
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 109
+    quote: '                                                     disposable inner bag.                                                                                  first puff out and open the bag.'
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 110
+    quote: '                                                   • Be sure the disposable inner bag is installed                                                        • When the disposal inner bag is full, replace it.'
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 111
+    quote: '                                                     properly.                                                                                            • Check the disposable inner bag at least once'
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 112
+    quote: '                                                                                                                                                            a month.'
+- task: Remove tangled fibres
+  steps:
+  - At least once a month, clear hair, string and lint from the brush roll.
+  refs:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 201
+    quote: At least once a month, check for and remove                                             4. Brush is worn.                                                      and cleaning may continue.
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 202
+    quote: excess lint, string or hair from the revolving                                          5. Bag tube clogged.                                                2. Replace Disposable Inner Bag (refer to INNER BAG REMOVAL)
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 203
+    quote: brushroll. Patented cleaning grooves on the                                             6. Big pores are clogged with fine dust.                            3. Clear blockage (refer to STUFFING OR BLOCKAGE)

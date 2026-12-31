@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: levoit-lvac-300
+brand: levoit
+name: Levoit LVAC-300
+model_number:
+  v: LVAC-300
+  src: levoit-lvac-300-battery-20261211
+  loc: line 218
+  quote: Specially designed for the Levoit LVAC-300 Cordless Stick Vacuum (LSV-V202PE-BUS). Always use the official Levoit battery to optimize product performance and protect your vacuum.
+  conf: high
+  note: One body line on the manufacturer's site names this model.
+type: stick
+sources:
+- levoit-gap-products-json
+- levoit-lvac-300-battery-20261211
+status: stub
+type_basis:
+  quote: Specially designed for the Levoit LVAC-300 Cordless Stick Vacuum (LSV-V202PE-BUS). Always use the official Levoit battery to optimize product performance and protect your vacuum.
+  src: levoit-lvac-300-battery-20261211
+  loc: line 218
+  v: Cordless Stick Vacuum
+  conf: high
+  note: The same line names the model and the machine form.
+family: levoit-lvac-300-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Battery
+  category: battery
+  part_number:
+    v: HEACVALVNUS0128Y
+    src: levoit-gap-products-json
+    loc: store record 9641072754839
+    quote: HEACVALVNUS0128Y
+    conf: high
+  notes: 'Store title: Levoit LVAC-300 Cordless Vacuum Replacement Battery'
+- name: Charger
+  category: electrical
+  part_number:
+    v: HEACVALVNUS0129Y
+    src: levoit-gap-products-json
+    loc: store record 9620683161751, fit list
+    quote: HEACVALVNUS0129Y
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Levoit LVAC-300 Cordless Vacuum Official Charger'
+consumables:
+- kind: filter
+  name: Vacuum filter set
+  part_number:
+    v: HEACVALVNUS0127Y
+    src: levoit-gap-products-json
+    loc: store record 9641105850519, fit list
+    quote: HEACVALVNUS0127Y
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: Levoit Vacuum Replacement Filter Set (4+2 Pack) for LVAC-300, LVAC-200 MAX & VortexIQ Series
+    src: levoit-gap-products-json
+    loc: store record 9641105850519, fit list
+    quote: Levoit Vacuum Replacement Filter Set (4+2 Pack) for LVAC-300, LVAC-200 MAX & VortexIQ Series
+    conf: high
+    note: The fit list in the product description names this model.

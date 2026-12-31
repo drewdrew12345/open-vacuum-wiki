@@ -1,0 +1,39 @@
+lindhaus:
+  label: Lindhaus
+  needs: 'US sitemap crawler title_require previously dropped RX-only titles; historic/discontinued need ManualsLib + dealer discovery checklist. Coverage 2 (2026-11-06): OEM 2026 USA full-line PDF + live US/FR product pages + Wayback US product CDX/snapshot + PAL''s dealer titles (ManualsLib 403, Manua.ls homepage redirect, Amazon no titles, DirectIndustry robots 403; not bypassed). Coverage 3 (2026-11-18 ET; store folder lindhaus-coverage-3-2026-11-18/ is a UTC stamp): Wayback id_ OEM pages on historic www.lindhaus.it (Letizia / HF6 HEPA / HF6 pro / HF6 plus / LW30pro / LW38pro / HEALTHCARE Pro 320 / Activa 30 pro). Live sitemap + 2026/2025 full-line PDFs had no new names. ManualsLib/manuals.plus/fccid.io/device.report 403; fcc.gov and DirectIndustry robots 403; iFixit Search and Wikipedia API disallowed; Manua.ls homepage redirect; Wikipedia Lindhaus 404; Vacuums R-Us API empty; Amazon existing titles only — not bypassed.'
+  checklist: tools/gap_checklists/lindhaus.yaml
+  covered:
+    Dynamic eco FORCE: lindhaus-dynamic-eco-force-300e / -380e / -450e (one page per width)
+    Healthcare pro eco Force: lindhaus-hpro-12 / lindhaus-hpro-14 (the HPro manual calls the machine "HEALTHCARE pro")
+    Healthcare eco Force: live US slug healthcare-eco-force titles Healthcare pro eco Force; same as lindhaus-hpro-12 / lindhaus-hpro-14
+    Valzer L-ION: lindhaus-valzer-digital + lindhaus-lb3-l-ion-digital-pro (same model 26 11 10; Valzer Digital Pro L-ion / Valzer L-ion Digital Pro aliases)
+    Diamante 300 / Diamante 380: lindhaus-diamante
+    Diamante 300e / Diamante 380e: lindhaus-diamante (page name Diamante (300e/380e))
+    CH pro eco Force: lindhaus-ch-pro-eco-force
+    CH pro eF 38: lindhaus-ch-pro-eco-force (US page slug ch-pro-eco-force-38)
+    LW30 eco FORCE: lindhaus-lw30 (combined US page LW30 - LW38 eco Force)
+    HealthCare Pro 30: lindhaus-hpro-12 / lindhaus-hcpro-12 (30 cm / 12 in Healthcare / HPro)
+    LB4 Electric Superleggera: lindhaus-lb4-electric
+  sources:
+  - kind: pages
+    sitemap: https://lindhaus.com/sitemap_index.xml
+    include: ^https://lindhaus\.com/us/product/[a-z0-9-]+/$
+    exclude: pure-power|neutrolux|textile|depurair|sterilair|actiplus|actistrong
+    title_strip: \s*-\s*Lindhaus\s*$
+    title_require: \d|Valzer|Diamante|Dynamic|Healthcare|Activa|Lavinia|Linda|CH |RX|HF|LS|LW|PB|LB
+    model_strip: ^.*(?:\s\|\s|\s/\s)
+    stop: Superleggera
+  type_map:
+  - re: backpack
+    type: backpack
+  - re: canister
+    type: canister
+  - re: trolley vacuum
+    type: canister
+  - re: upright
+    type: upright
+    subtype: commercial
+  - re: scrubber dryer|scrubber drier
+    type: floor_scrubber
+  - re: carpet cleaner
+    type: carpet_cleaner

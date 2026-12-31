@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: bosch-bbh218ltd
+brand: bosch
+name: Bosch Readyy'y BBH218LTD
+model_number:
+  v: BBH218LTD
+  src: bosch-bbh218ltd-spec-fr-20261211
+  loc: line 32
+  quote: BBH218LTD
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbh218ltd-spec-fr-20261211
+  loc: lines 32 and 5
+  quote: BBH218LTD
+  conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p9
+- bosch-bbh218ltd-spec-fr-20261211
+status: stub
+family: bosch-bbh218ltd-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '18'
+    unit: V
+    conf: high
+    quote: '- Voltage : 18 V'
+    src: bosch-bbh218ltd-spec-fr-20261211
+    loc: line 43
+  runtime_min:
+    v: '40'
+    unit: min
+    conf: high
+    quote: '- Grande autonomie : jusqu''à 40 min'
+    src: bosch-bbh218ltd-spec-fr-20261211
+    loc: line 45
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bbh218ltd-spec-fr-20261211
+    loc: line 52
+  battery:
+    src: bosch-bbh218ltd-spec-fr-20261211
+    loc: line 44
+    quote: '- Batteries Lithium-ion longue durée'
+    v: Lithium-ion
+    conf: high
+  charge_time_h:
+    src: bosch-bbh218ltd-spec-fr-20261211
+    loc: line 55
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bbh218ltd-spec-fr-20261211
+    loc: line 54
+    quote: '- Filtre lavable'
+    v: Filtre lavable
+    conf: high

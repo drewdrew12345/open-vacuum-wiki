@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: shark-hv292
+brand: shark
+name: Shark Rocket Hand Vacuum HV292
+model_number:
+  v: HV292
+  src: shark-id-hv292-20261211
+  loc: line 46
+  quote: 'Model #: HV292'
+  conf: high
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: shark-id-hv292-20261211
+  loc: page title
+  quote: Shark® Rocket® Handheld Vacuum (HV292) | Shark®
+  conf: high
+maintenance:
+- task: Wash the pre-motor filters monthly
+  steps:
+  - Open the filter lid on top and take out the foam and felt filters. Rinse both under the tap until the water stays clear.
+  - Air-dry them completely before refitting. Loose dirt can be tapped off between washes.
+  refs:
+  - src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 131, answer to line 130
+    quote: We recommend washing pre-motor filters every month.
+  - src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 131, answer to line 130
+    quote: To wash, simply remove the filter lid on the top of the hand vacuum, then remove the foam and felt filters underneath.
+  - src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 131, answer to line 130
+    quote: Wash both with tap water until the water runs clear, then air-dry completely and re-insert into your vacuum.
+  - src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 131, answer to line 130
+    quote: You can also tap loose dirt off filters between washes as needed.
+  - src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 133, answer to line 130
+    quote: Make sure all filters are completely dry before placing back into your vacuum.
+- task: Wash the post-motor filter once a year
+  steps:
+  - Take off the exhaust cover at the back and pull the filter out. Rinse it under the tap until the water stays clear, then air-dry it completely.
+  refs:
+  - src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 132, answer to line 130
+    quote: Wash the post-motor filter once a year. Remove the exhaust cover from the back of the hand vacuum, then remove the filter. Wash with tap water until the water runs clear, then air-dry completely and re-insert into your vacuum.
+- task: Empty the dust cup
+  steps:
+  - Empty the cup when debris reaches the max fill line.
+  refs:
+  - src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 152, answer to line 151
+    quote: For optimal performance, empty the dust cup when debris reaches the "max fill" line.
+sources:
+- shark-part-xffv300-20261230
+- shark-wayback-shark-rocket-hand-vacuum-20170710
+- shark-id-hv292-20261211
+status: stub
+family: shark-hv292-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam & Felt Filter Kit
+  part_number:
+    v: XFFV300
+    src: shark-part-xffv300-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XFFV300'
+    conf: high
+specs:
+  cord_length_ft:
+    v: '15'
+    unit: ft
+    src: shark-wayback-shark-rocket-hand-vacuum-20170710
+    loc: line 35
+    quote: 15' Power Cord
+    conf: high

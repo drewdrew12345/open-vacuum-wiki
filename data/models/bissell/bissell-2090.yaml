@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: bissell-2090
+brand: bissell
+name: BISSELL Quicksteamer Multi Surface Upright Carpet Cleaner 2090
+model_number:
+  v: '2090'
+  conf: high
+  quote: Model No. 2090
+  src: bissell-wb-2090-20250522040128
+  loc: line 17
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-2090-20250522040128
+  loc: line 17 and title
+  quote: Model No. 2090
+  conf: high
+subtype: upright_extractor
+sources:
+- bissell-part-2035549-20261230
+- bissell-auto-sitemap
+- bissell-wb-2090-20250522040128
+status: stub
+family: bissell-2090-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: bissell-wb-2090-20250522040128
+    loc: lines 21 and 22, model line 37
+    quote: Power Cord Length 20'
+    conf: high
+  motor_current_a:
+    v: '3'
+    unit: A
+    src: bissell-wb-2090-20250522040128
+    loc: lines 23 and 24, model line 37
+    quote: Power Rating 3 amps
+    conf: high
+  cleaning_width_in:
+    v: '9'
+    unit: in
+    src: bissell-wb-2090-20250522040128
+    loc: lines 45 and 46, model line 37
+    quote: Cleaning Path Width 9"
+    conf: high
+consumables:
+- kind: belt
+  name: Brush belt
+  part_number:
+    v: '2035549'
+    src: bissell-part-2035549-20261230
+    loc: line 24, part data series 2090
+    quote: Model No. 2035549
+    conf: high

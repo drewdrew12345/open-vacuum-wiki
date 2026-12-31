@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: ryobi-p3240
+brand: ryobi
+name: Ryobi P3240
+model_number:
+  v: P3240
+  src: ryobi-p3240-manual-20261213
+  loc: line 11
+  quote: P3240
+  conf: high
+  retrieved: '2026-12-13'
+  note: Model number as printed in the manufacturer's manual.
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: ryobi-p3240-manual-20261213
+  loc: lines 11 and 5
+  quote: P3240
+  conf: high
+  retrieved: '2026-12-13'
+  note: The manual cover names this machine a wet/dry vacuum.
+sources:
+- ryobi-p3240-manual-20261213
+status: stub
+family: ryobi-p3240-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  voltage_v:
+    v: 18
+    unit: V
+    src: ryobi-p3240-manual-20261213
+    loc: line 5
+    quote: 18 VOLT WET/DRY VAC
+    conf: high
+    retrieved: '2026-12-13'
+    note: Voltage printed for this vacuum on the manual cover or the motor row.
+consumables:
+- kind: filter
+  name: Dry use filter
+  part_number:
+    src: ryobi-p3240-manual-20261213
+    loc: line 350
+    quote: '                                                                    part number 312711001 (Model number A32VC05).'
+    v: '312711001'
+    conf: high
+  type_code:
+    src: ryobi-p3240-manual-20261213
+    loc: line 350
+    quote: '                                                                    part number 312711001 (Model number A32VC05).'
+    v: A32VC05
+    conf: high
+maintenance:
+- task: Clean the dry filter
+  steps:
+  - Gently shake dust and loose dirt off the dry filter.
+  refs:
+  - src: ryobi-p3240-manual-20261213
+    loc: line 325
+    quote: 'Dry waste:                                                           Lightly shake any dust or dirt off the filter.'

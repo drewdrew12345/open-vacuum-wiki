@@ -1,0 +1,57 @@
+kind: model
+tier: A
+id: shark-az4002
+brand: shark
+family: shark-az4002-family
+name: Shark POWERDETECT AZ4002
+model_number:
+  v: AZ4002
+  src: shark-az4002-us-support-20261229
+  loc: line 2
+  quote: 'This article contains the Quick Start Guide for the AZ4000 Series Shark® POWERDETECT™ Upright Vacuum. This
+    supports the following models: AZ4000, AZ4002, AZ4000C and AZ4002W.'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-az4002-us-support-20261229
+  loc: line 2
+  quote: 'This article contains the Quick Start Guide for the AZ4000 Series Shark® POWERDETECT™ Upright Vacuum. This
+    supports the following models: AZ4000, AZ4002, AZ4000C and AZ4002W.'
+  conf: high
+  note: Shark lists AZ4002 and AZ4002W separately.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-xhfaz4000-20261230
+- shark-part-xffkaz4000-20261230
+- shark-part-468fp4000-20261230
+- shark-bestbuy-search-shark-vacuum
+- shark-az4002-us-support-20261229
+status: stub
+consumables:
+- kind: filter
+  name: Foam & Felt Filter Kit
+  part_number:
+    v: XFFKAZ4000
+    src: shark-part-xffkaz4000-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: XFFKAZ4000'
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    v: XHFAZ4000
+    src: shark-part-xhfaz4000-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: XHFAZ4000'
+    conf: high
+parts:
+- name: Soft Roller
+  category: brush_roll
+  part_number:
+    v: 468FP4000
+    src: shark-part-468fp4000-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 468FP4000'
+    conf: high

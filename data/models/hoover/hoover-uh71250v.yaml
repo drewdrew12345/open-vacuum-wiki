@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: hoover-uh71250v
+brand: hoover
+name: Hoover WindTunnel 2 Whole House Rewind Upright Vacuum UH71250V
+model_number:
+  v: UH71250V
+  conf: high
+  quote: UH71250V
+  src: hoover-us-uh71250v-20261211
+  loc: line 326
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: hoover-us-uh71250v-20261211
+  loc: line 326 and title
+  quote: UH71250V
+  conf: high
+region: US
+listed_attributes:
+- label: Cyclonic Action
+  value: Multi-Cyclonic
+- label: Surface Type
+  value: Carpet and Rugs
+- label: Wheel Type
+  value: Soft
+- label: Motor Warranty
+  value: 3 Year(s)
+- label: Sound Level
+  value: Normal
+- label: Quick Release Cord
+  value: 'Yes'
+- label: Bagless
+  value: 'Yes'
+- label: Dirt Cup
+  value: Bottom Release
+- label: Storage
+  value: Self-Standing
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/whole-house-rewind
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UH71250V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-uh71250v
+- hoover-us-uh71250v-20261211
+status: stub
+family: hoover-uh71250v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: hoover-auto-uh71250v
+    loc: line 377, model line 329
+    quote: Cord Length25 Ft
+    conf: high
+parts:
+- name: 11-inch crevice tool
+  category: attachment
+  part_number:
+    v: '440013856'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 7323859615895, fit list
+    quote: '440013856'
+    conf: high
+  notes: 'Store title: 11" Crevice Tool for Hoover Bagless Uprights'

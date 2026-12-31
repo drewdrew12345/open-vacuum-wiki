@@ -1,0 +1,71 @@
+kind: model
+tier: B
+id: eureka-nerj15evoultrabkna
+brand: eureka
+name: Eureka J15 Evo Ultra Self-Emptying Robot Vacuum Combo NERJ15EVOULTRABKNA
+model_number:
+  v: NERJ15EVOULTRABKNA
+  src: eureka-auto-catalogue
+  loc: product Eureka J15 Evo Ultra Self-Emptying Robot Vacuum Combo
+  quote: 'sku: NERJ15EVOULTRABKNA'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot
+  src: eureka-auto-catalogue
+  loc: product Eureka J15 Evo Ultra Self-Emptying Robot Vacuum Combo
+  quote: 'title: Eureka J15 Evo Ultra Self-Emptying Robot Vacuum Combo'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  bin_capacity:
+    v: '4'
+    unit: L
+    src: eureka-auto-nerj15evoultrabkna
+    loc: spec table
+    quote: 'Dust Cup Capacity: 4 Liters'
+    conf: low
+    note: 'Doubtful: 4 L is too large for a bin inside a robot. The figure may describe part of the dock.'
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '240'
+    unit: min
+    src: eureka-auto-nerj15evoultrabkna
+    loc: spec table
+    quote: 'Battery Life: 240 minutes'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Robot Vacuum with Self Emptying Station
+- label: Colour
+  value: Black
+- label: Surface Recommendation
+  value: Hard Floors and Carpets
+- label: Power (Voltage Amperage)
+  value: 14.1 Volts
+- label: Power Source
+  value: Battery Powered
+- label: Batteries are Included
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/j15-evo-ultra
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NERJ15EVOULTRABKNA
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nerj15evoultrabkna
+status: partial
+todo:
+- "Dimensions claims withdrawn 2026-11-13 (flagged re-audit 26): Eureka US product page recapture sha256 7f04584d2c86… still prints both spec-table 'Product Dimensions: 13.8\"L x 3.8\"W x 13.8\"H' and listed 'Product Height: 13.8 inches' (width/height labels look swapped). Existing eureka-auto-nerj15evoultrabkna hash not rewritten (DIFF observation). No values stored."

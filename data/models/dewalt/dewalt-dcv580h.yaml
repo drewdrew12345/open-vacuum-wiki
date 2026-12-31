@@ -1,0 +1,330 @@
+kind: model
+tier: A
+id: dewalt-dcv580h
+brand: dewalt
+family: dewalt-dcv580h-family
+name: DeWALT DCV580H
+model_number:
+  v: DCV580H
+  src: dewalt-dcv580h-manual-20261229
+  loc: line 8
+  quote: DCV580H
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: dewalt-dcv580h-manual-20261229
+  loc: lines 8 and 9
+  quote: DCV580H
+  conf: high
+specs:
+  tank_capacity_gal:
+    v: '2'
+    unit: gal
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 9
+    quote: 20V Max* Li-Ion 2 Gallon Cordless Wet/Dry Vacuum
+    conf: high
+  voltage_v:
+    v: '20'
+    unit: V
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 9
+    quote: 20V Max* Li-Ion 2 Gallon Cordless Wet/Dry Vacuum
+    conf: high
+    note: Maximum voltage of the 20V MAX battery pack.
+  battery:
+    v: Li-Ion
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 9
+    quote: 20V Max* Li-Ion 2 Gallon Cordless Wet/Dry Vacuum
+    conf: high
+  power_configuration:
+    v: Cordless
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 9
+    quote: 20V Max* Li-Ion 2 Gallon Cordless Wet/Dry Vacuum
+    conf: high
+  hose_diameter:
+    note: One and a quarter inches.
+    v: 1–1/4
+    unit: in
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 632
+    quote: behind small spaces, to dry a damp floor, to blow grass              The DCV580H includes a 1–1/4" hose, crevice tool (stored
+    conf: high
+consumables:
+- kind: filter
+  name: Wet/dry filter
+  standard_fit:
+    v: wet/dry filter
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 585
+    quote: '                                                               The wet/dry filter 5 included with this vacuum is a long'
+    conf: high
+maintenance:
+- task: Empty the tank
+  steps:
+  - Switch off and remove the battery. Release the latches and lift off the power head.
+  - Empty the tank into a suitable container. Clear out dry debris before picking up liquids.
+  refs:
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 544
+    quote: from wet to dry, or dry to wet pick up. This vacuum is for      1. Turn machine off and remove the battery pack.
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 545
+    quote: household use.                                                  2. Unlatch the tank latches 4 and remove the power head
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 546
+    quote: It is recommended that the tank be emptied of any dry              from the tank.
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 547
+    quote: contents prior to being used for wet pick up to facilitate
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 548
+    quote: '                                                                3. Empty the contents of the tank into a suitable container.'
+- task: Clean the filter
+  steps:
+  - Turn the vacuum off, take out the battery and lift off the power head. Twist the filter to the right to release it.
+  - Tap loose dust into a waste bin. Rinse under running water if needed. Do not brush the filter.
+  - Turn the filter to the left to secure it, then latch the power head back onto the tank.
+  refs:
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 600
+    quote: '    1. Turn the machine off and remove the battery pack.'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 601
+    quote: '    2. Unlatch the tank latches 4 and remove the power head'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 602
+    quote: '       from the tank. Twist the filter 5 to the right to remove it'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 607
+    quote: '       from the power head.'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 622
+    quote: '    3. Clean the filter by shaking off excess dust, tapping into             hazardous. To reduce the risk of injury, only DeWALT'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 623
+    quote: '       a waste receptacle, then rinsing under running water.                 recommended accessories should be used with'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 624
+    quote: '       Depending on the condition of the filter, a water wash is             this product.'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 625
+    quote: '       not always required. Do not use a brush to clean filter.      Recommended accessories for use with your tool'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 626
+    quote: '    4. Reinstall and secure the filter onto the power head by        are available at extra cost from your local dealer or'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 627
+    quote: '       twisting the filter to the left.                              authorized service center. If you need assistance in'
+  - src: dewalt-dcv580h-manual-20261229
+    loc: line 628
+    quote: '    5. Replace power head onto the tank and secure latches.          locating any accessory, please contact DeWALT Industrial'
+inherit_from_family: false
+sources:
+- dewalt-dcv580h-manual-20261229
+- dewalt-dcv580h-20261128
+status: partial
+parts:
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB200
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB201
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB203
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB204
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack with Bluetooth
+  category: battery
+  part_number:
+    v: DCB204BT
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB205
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack with Bluetooth
+  category: battery
+  part_number:
+    v: DCB205BT
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB206
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB208
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB210
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB230
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCB240
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX lithium-ion battery pack
+  category: battery
+  part_number:
+    v: DCBP034
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2313
+    quote: '                      Blocs‑piles      DCB200, DCB201, DCB203, DCB204, DCB204BT**, DCB205, DCB205BT**, DCB206, DCB208, DCB210, DCB230, DCB240, DCBP034'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB103
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB104
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB107
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB112
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB113
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB115
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB118
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB132
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB1102
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB1104
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB1106
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high
+- name: 20V MAX battery charger
+  category: electrical
+  part_number:
+    v: DCB1112
+    src: dewalt-dcv580h-manual-20261229
+    loc: line 2317
+    quote: '                      Chargeurs        DCB103, DCB104, DCB107, DCB112, DCB113, DCB115, DCB118, DCB132, DCB1102, DCB1104, DCB1106, DCB1112'
+    conf: high

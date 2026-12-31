@@ -1,0 +1,31 @@
+kind: model
+tier: A
+id: vacmaster-sca0801
+brand: vacmaster
+name: Vacmaster EasyClean SCA0801
+model_number:
+  v: SCA0801
+  src: vacmaster-sca0801-manual-20261211
+  quote: Model Number                                                                       SCA0801 03
+  conf: high
+  loc: line 457
+type: carpet_cleaner
+subtype: portable_spot
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-sca0801-manual-20261211
+status: stub
+family: vacmaster-sca0801-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - Rinse the dirty water tank with clean water after every use. Let it air-dry before refitting it.
+  refs:
+  - src: vacmaster-sca0801-manual-20261211
+    loc: line 287
+    quote: cleaner functioning properly, rinse out the dirty water tank with clean water after each use and
+  - src: vacmaster-sca0801-manual-20261211
+    loc: line 288
+    quote: leave to air dry before refitting.

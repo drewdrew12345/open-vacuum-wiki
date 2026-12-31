@@ -1,0 +1,129 @@
+kind: model
+tier: A
+id: vacmaster-vbvb611pf
+brand: vacmaster
+name: Vacmaster 6-Gallon* 5 Peak HP† Wet/Dry Vacuum with Detachable Blower
+model_number:
+  v: VBVB611PF
+  src: vacmaster-vbvb611pf-oem-20261210
+  quote: '                VBVB611PF 1101'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '6'
+    src: vacmaster-vbvb611pf-oem-20261210
+    loc: line 10
+    quote: '                   6 Gallon'
+    conf: high
+    unit: 'gal'
+  motor_current_a:
+    v: '11'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 171
+    quote: 'Motor: 11Amp, 120V~60Hz'
+    conf: high
+    unit: A
+  voltage_v:
+    v: '120'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 171
+    quote: 'Motor: 11Amp, 120V~60Hz'
+    conf: high
+    unit: V
+  peak_hp:
+    v: '5'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 172
+    quote: 'Peak HP: 5†'
+    conf: high
+    unit: HP
+    note: Laboratory peak rating. Operating horsepower is lower.
+  airflow_cfm:
+    v: '70'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 174
+    quote: 'CFM: 70‡'
+    conf: high
+    unit: CFM
+    note: Measured at the end of the included hose.
+  water_lift_in:
+    v: '70'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 175
+    quote: 'Water Lift (in): 70‡'
+    conf: high
+    unit: in
+    note: Measured at the end of the included hose.
+  hose_diameter:
+    v: '32'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 177
+    quote: 'Hose Diameter (mm): 32'
+    conf: high
+    unit: mm
+  hose_length_ft:
+    v: '6'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 178
+    quote: 'Hose Length (ft): 6'
+    conf: high
+    unit: ft
+  cord_length_ft:
+    v: '10'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 179
+    quote: 'Power Cord Length (ft): 10'
+    conf: high
+    unit: ft
+  weight_lb:
+    v: '15.9'
+    src: vacmaster-vbvb611pf-us-product-20261229
+    loc: line 180
+    quote: 'Tool Weight (lbs): 15.9'
+    conf: high
+    unit: lb
+    note: Tool weight.
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vbvb611pf-oem-20261210
+- vacmaster-vbvb611pf-us-product-20261229
+status: stub
+family: vacmaster-vbvb611pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '551030114'
+    src: vacmaster-vbvb611pf-oem-20261210
+    loc: line 669
+    quote: ' 5      551030114             Cartridge filter          1'
+    conf: high
+    note: "For the VBVB611PF 1101 version."
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: '551002118'
+    src: vacmaster-vbvb611pf-oem-20261210
+    loc: line 681
+    quote: ' 17     551002118            Foam Wet Filter            1'
+    conf: high
+    note: "For the VBVB611PF 1101 version."
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Outside the living area, gently tap or brush dirt off the cartridge. If the filter is wet, air-dry it for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vbvb611pf-oem-20261210
+    loc: line 582
+    quote: 3. Clean the cartridge filter by gently tapping or brushing dirt off. Cleaning should not be done
+  - src: vacmaster-vbvb611pf-oem-20261210
+    loc: line 583
+    quote: '   indoors in living areas. For optimal performance a new filter is recommended.'
+  - src: vacmaster-vbvb611pf-oem-20261210
+    loc: line 585
+    quote: 5. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

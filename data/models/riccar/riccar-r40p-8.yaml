@@ -1,0 +1,67 @@
+kind: model
+tier: B
+id: riccar-r40p-8
+brand: riccar
+name: Riccar Tandem Air Premium Pet Upright Vacuum R40P.8
+model_number:
+  v: R40P.8
+  src: riccar-auto-r40p-8
+  loc: JSON-LD
+  quote: 'sku: R40P.8'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: riccar-auto-r40p-8
+  loc: spec table
+  quote: 'Vacuum Type: Upright'
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: US
+specs:
+  weight_lb:
+    v: '23'
+    unit: lb
+    src: riccar-auto-r40p-8
+    loc: spec table
+    quote: 'Weight (lb): 23'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: HEPA Media
+    src: riccar-auto-r40p-8
+    loc: spec table
+    quote: 'Filtration: HEPA Media'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Floor Type
+  value: Carpet, Multi-Surface, Bare Floor, Hardwood, Area Rugs
+- label: Headlight
+  value: 'Yes'
+- label: Tools and Attachments
+  value: Crevice Tool, Upholstery Tool, Dusting Brush, Hose, Wand
+- label: Vacuum Type
+  value: Upright
+- label: Warranty
+  value: 5 years
+- label: Wheels
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/tandem-air-premium-pet-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R40P.8
+sources:
+- riccar-auto-r40p-8
+status: stub

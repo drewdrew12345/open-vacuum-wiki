@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: karcher-1-081-538-0
+brand: karcher
+name: Kärcher SE 3 Compact 1.081-538.0
+model_number:
+  v: 1.081-538.0
+  src: karcher-at-10815380-20261211
+  quote: 'Artikelnummer: 1.081-538.0'
+  conf: medium
+  loc: line 58
+type: carpet_cleaner
+sources:
+- karcher-int-10815380
+- karcher-at-10815380-20261211
+- karcher-accessory-28633580-at-20261230
+- karcher-accessory-28633590-at-20261230
+- karcher-accessory-28633700-at-20261230
+- karcher-accessory-28633760-at-20261230
+status: stub
+family: karcher-1-081-538-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '500'
+    unit: W
+    src: karcher-int-10815380
+    loc: line 152, model line 118
+    quote: Rated input power (W)       500
+    conf: high
+  clean_tank_capacity:
+    v: 1.7
+    unit: L
+    src: karcher-int-10815380
+    loc: line 154, model line 118
+    quote: Fresh water container capacity (l)       1,7
+    conf: high
+  dirty_tank_capacity:
+    v: 2.9
+    unit: L
+    src: karcher-int-10815380
+    loc: line 155, model line 118
+    quote: Dirty water container capacity (l)       2,9
+    conf: high
+  cord_length_ft:
+    v: 3.6
+    unit: m
+    src: karcher-int-10815380
+    loc: line 159, model line 118
+    quote: Power cable (m)       3,6
+    conf: high
+  weight_kg:
+    v: 4.3
+    unit: kg
+    src: karcher-int-10815380
+    loc: line 161, model line 118
+    quote: Weight without accessories (kg)       4,3
+    conf: high
+  dimensions:
+    v: 450 x 225 x 260
+    unit: mm
+    src: karcher-int-10815380
+    loc: line 163, model line 118
+    quote: Dimensions (L × W × H) (mm)       450 x 225 x 260
+    conf: high
+parts:
+- name: SE support handle
+  category: other
+  part_number:
+    v: 2.863-358.0
+    src: karcher-accessory-28633580-at-20261230
+    loc: line 55, device list 1.081-538.0
+    quote: 'Artikelnummer: 2.863-358.0'
+    conf: high
+- name: Upholstery extraction nozzle
+  category: upholstery_tool
+  part_number:
+    v: 2.863-359.0
+    src: karcher-accessory-28633590-at-20261230
+    loc: line 55, device list 1.081-538.0
+    quote: 'Artikelnummer: 2.863-359.0'
+    conf: high
+- name: Shoe cleaning attachment
+  category: attachment
+  part_number:
+    v: 2.863-370.0
+    src: karcher-accessory-28633700-at-20261230
+    loc: line 55, device list 1.081-538.0
+    quote: 'Artikelnummer: 2.863-370.0'
+    conf: high
+- name: XXL 2-in-1 extraction nozzle
+  category: attachment
+  part_number:
+    v: 2.863-376.0
+    src: karcher-accessory-28633760-at-20261230
+    loc: line 55, device list 1.081-538.0
+    quote: 'Artikelnummer: 2.863-376.0'
+    conf: high

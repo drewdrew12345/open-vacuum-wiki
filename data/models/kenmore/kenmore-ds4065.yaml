@@ -1,0 +1,73 @@
+kind: model
+id: kenmore-ds4065
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore DS4065
+model_number:
+  v: DS4065
+  src: kenmore-ds4065-manual
+  quote: 'Model/Modelo/Modèle: DS4065'
+  conf: high
+  loc: line 12
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-web-kenmore-csv-go-xl-21-6v-stick-vacuum
+  loc: line 103 and title
+  quote: DS4065
+  conf: high
+region: US/CA
+variants: []
+specs:
+  power_configuration:
+    src: kenmore-ds4065-manual
+    loc: line 9
+    quote: Cordless Stick Vac
+    v: Cordless
+    conf: high
+  charge_time_h:
+    src: kenmore-ds4065-manual
+    loc: line 306
+    quote: '                                                The battery requires approximately 4 hours'
+    v: '4'
+    conf: high
+    unit: h
+    note: Approximate full recharge time.
+consumables:
+- kind: filter
+  name: HEPA Media Filter
+  part_number:
+    src: kenmore-ds4065-manual
+    loc: line 179
+    quote: ' HEPA Media Filter                   561051107 561051107'
+    v: '561051107'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Brush Roll
+  part_number:
+    src: kenmore-ds4065-manual
+    loc: line 181
+    quote: ' Brush Roll                          561059103 561059103'
+    v: '561059103'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-ds4065-manual
+    loc: line 442
+    quote: For best performance, empty dust cup                 If there is hair wrapped or blocked in the
+  - src: kenmore-ds4065-manual
+    loc: line 443
+    quote: after every use or once dust reaches max             dust cup or the suction power is weak,
+inherit_from_family: false
+sources:
+- kenmore-ds4065-manual
+- kenmore-web-kenmore-csv-go-xl-21-6v-stick-vacuum
+status: stub
+todo: []

@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: irobot-i855020
+brand: irobot
+name: iRobot Roomba i8+ Self-Emptying Robot Vacuum I855020
+model_number:
+  v: I855020
+  src: irobot-us-i855020-20261211
+  loc: line 67
+  quote: 'Item # I855020 i855020'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: irobot-us-i855020-20261211
+  loc: line 67 and title
+  quote: 'Item # I855020 i855020'
+  conf: high
+maintenance:
+- task: Rinse the robot bin by hand
+  steps:
+  - Take the filter out first. Rinse the bin by hand in warm water and keep it out of the dishwasher.
+  - Let the bin dry fully before the filter goes back in.
+  refs:
+  - src: irobot-us-i855020-20261211
+    loc: line 143, answer to line 142
+    quote: 'A. No. The washable bin should be rinsed by hand using warm water. Important: Be sure to remove the filter before rinsing the bin. Allow the bin to dry completely before reinstalling the filter.'
+sources:
+- irobot-wayback-i855020-20250123
+- irobot-us-i855020-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: irobot-i855020-family
+specs:
+  weight_lb:
+    v: '7.44'
+    unit: lb
+    src: irobot-wayback-i855020-20250123
+    loc: line 129, model line 71
+    quote: 'Robot Weight: 7.44 lbs.'
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: irobot-wayback-i855020-20250123
+    loc: line 131, model line 71
+    quote: 'Battery Type: Lithium Ion'
+    conf: high

@@ -1,0 +1,90 @@
+kind: model
+tier: A
+id: vacmaster-smf1501
+brand: vacmaster
+name: Vacmaster 2-in-1 Steam Mop
+model_number:
+  v: SMF1501
+  src: vacmaster-smf1501-oem-20261210
+  quote: 'Model: SMF1501'
+  conf: high
+  loc: line 148
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: vacmaster-smf1501-oem-20261210
+  loc: lines 11 and 25
+  quote: '                        SMF1501'
+  conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-smf1501-oem-20261210
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: vacmaster-smf1501-oem-20261210
+    loc: line 149
+    quote: 'Rated Voltage: 120V AC 60Hz'
+    conf: high
+  heat_up_time:
+    v: '25'
+    unit: s
+    src: vacmaster-smf1501-oem-20261210
+    loc: line 152
+    quote: 'Heating Up Time (s): 25s'
+    conf: high
+  water_tank_capacity:
+    v: '400'
+    unit: mL
+    src: vacmaster-smf1501-oem-20261210
+    loc: line 151
+    quote: 'Water Tank Capacity (ml): 400ml'
+    conf: high
+  motor_power_w:
+    v: '1550'
+    unit: W
+    conf: high
+    quote: 'Rated Power: 1550W'
+    src: vacmaster-smf1501-oem-20261210
+    loc: line 150
+status: stub
+family: vacmaster-smf1501-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Textile Pad
+  part_number:
+    src: vacmaster-smf1501-oem-20261210
+    loc: line 247
+    quote: '            Textile Pad                              731003104'
+    v: '731003104'
+    conf: high
+maintenance:
+- task: Empty the water tank
+  steps:
+  - After use, switch off and unplug the mop. Rest it on a surface that tolerates heat and moisture until it has cooled completely.
+  - Open the fill cap, drain the tank and let the inside dry before closing it.
+  refs:
+  - src: vacmaster-smf1501-oem-20261210
+    loc: line 627
+    quote: Follow the two maintenance steps below after every use.
+  - src: vacmaster-smf1501-oem-20261210
+    loc: line 628
+    quote: 1. Turn the cleaner off and unplug from the outlet. Place immediately on a
+  - src: vacmaster-smf1501-oem-20261210
+    loc: line 629
+    quote: '   suitable surface (eg. tiled floor) where the residual heat/moisture in the floor'
+  - src: vacmaster-smf1501-oem-20261210
+    loc: line 630
+    quote: '   nozzle/pad will not affect the surface. Wait until the cleaner has cooled down'
+  - src: vacmaster-smf1501-oem-20261210
+    loc: line 631
+    quote: '   completely.'
+  - src: vacmaster-smf1501-oem-20261210
+    loc: line 632
+    quote: 2. Empty the water tank by opening the fill cap and pouring out the water. Allow
+  - src: vacmaster-smf1501-oem-20261210
+    loc: line 633
+    quote: '   the inside of the water tank to dry out before closing the fill cap.'

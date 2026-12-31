@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: eufy-robovac-11s
+brand: eufy
+family: eufy-robovac-11s
+name: eufy RoboVac 11S (T2108)
+model_number:
+  v: T2108
+  src: eufy-robovac-11s-manual-en
+  quote: '                                                                RoboVac 11S (T2108)'
+  conf: high
+  loc: line 10
+type: robot
+subtype: robot_vacuum
+region: JP
+variants: []
+specs:
+  motor_power_w:
+    v: '25'
+    src: eufy-robovac-11s-manual-en
+    loc: line 630
+    quote: '                Power Consumption                25 W'
+    conf: high
+    unit: W
+  voltage_v:
+    v: '14.4'
+    src: eufy-robovac-11s-manual-en
+    loc: line 629
+    quote: '                Battery Voltage                  DC 14.4 V'
+    conf: high
+    unit: V
+  battery:
+    v: '2600'
+    unit: mAh
+    src: eufy-robovac-11s-manual-en
+    loc: line 633
+    quote: '                                                 Li-ion 2600 mAh'
+    conf: high
+  bin_capacity:
+    v: '0.6'
+    unit: L
+    src: eufy-robovac-11s-manual-en
+    loc: line 634
+    quote: '                Dust Collector Capacity          0.6 L'
+    conf: high
+  runtime_min:
+    v: '100'
+    unit: min
+    src: eufy-robovac-11s-manual-en
+    loc: line 635
+    quote: '                Cleaning Time                    Max. 100 mins'
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: eufy-11s-manual-jp
+    loc: line 146
+    quote: '                       プレフィルター'
+    v: プレフィルター
+    conf: high
+- kind: filter
+  name: High-performance filter
+  standard_fit:
+    src: eufy-11s-manual-jp
+    loc: line 152
+    quote: '                  高性能フィルター'
+    v: 高性能フィルター
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: eufy-11s-manual-jp
+    loc: line 155
+    quote: '                  フォームフィルター            2                      ルを調整する'
+    v: フォームフィルター
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the filters and rolling brush
+  steps:
+  - Clean the filters and rolling brush weekly. Replace the filters every two months and the rolling brush every six to twelve months.
+  refs:
+  - src: eufy-11s-manual-jp
+    loc: line 429
+    quote: '                                                 フィルター         週に1回     2カ月に1回'
+  - src: eufy-11s-manual-jp
+    loc: line 431
+    quote: '                                                 回転ブラシ         週に1回     6~12ヶ月ごと'
+accuracy: sourced
+inherit_from_family: false
+sources:
+- eufy-11s-manual-jp
+- eufy-robovac-11s-manual-en
+status: stub

@@ -1,0 +1,131 @@
+kind: model
+id: bissell-4039
+brand: bissell
+family: bissell-powerclean
+name: BISSELL PowerClean FurGuard Cordless Stick Vacuum 4039
+model_number:
+  v: '4039'
+  src: bissell-pp-4039-20261209
+  quote: Model No. 4039
+  conf: high
+  loc: line 26
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: bissell-pp-4039-20261209
+  loc: page title
+  quote: PowerClean® FurGuard™ Cordless Stick Vacuum 4039 | BISSELL®
+  conf: high
+region: US
+variants: []
+specs:
+  runtime_min:
+    v: '50'
+    unit: min
+    src: bissell-pp-4039
+    loc: lines 60 and 61, model line 66
+    quote: Run Time 50 minutes
+    conf: high
+    note: Up to 50 minutes with a full charge, using the hand vacuum in Eco mode.
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: bissell-pp-4039
+    loc: lines 79 and 80, model line 66
+    quote: Dirty Tank Capacity .4L
+    conf: high
+  weight_lb:
+    v: '7.3'
+    unit: lb
+    src: bissell-pp-4039
+    loc: lines 95 and 96, model line 66
+    quote: Weight 7.3 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    src: bissell-4039-guide
+    loc: line 316
+    quote: Pre-Motor Filter
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-4039-guide
+    loc: line 342
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-4039-guide
+    loc: line 343
+    quote: For optimal performance, replace the filter every 3 months.
+    v: 3 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the pre-motor filter
+  steps:
+  - Rinse in warm water and leave the filter to dry for 24 hours. Put the foam side at the bottom of the basket.
+  refs:
+  - src: bissell-4039-guide
+    loc: line 316
+    quote: Pre-Motor Filter
+  - src: bissell-4039-guide
+    loc: line 327
+    quote: ' 4. Rinse under warm water.   5. Let dry for 24 hours before    6. Place filter back into basket'
+  - src: bissell-4039-guide
+    loc: line 328
+    quote: '                              reinstalling. Note: A wet or      with the foam filter on the'
+  - src: bissell-4039-guide
+    loc: line 329
+    quote: '                              damp filter will affect suction   bottom. Insert the filter basket'
+inherit_from_family: false
+accuracy: sourced
+attachments:
+- name: Advanced Upholstery Tool
+  standard: true
+  part_number:
+    v: '1647014'
+    src: bissell-pp-4039
+    loc: line 101, box line 100, model line 26
+    quote: Advanced Upholstery Tool 1647014
+    conf: high
+  ref:
+    src: bissell-pp-4039
+    loc: line 101, box line 100, model line 26
+    quote: Advanced Upholstery Tool 1647014
+- name: Combination Dusting Brush & Crevice Tool
+  standard: true
+  part_number:
+    v: '1647013'
+    src: bissell-pp-4039
+    loc: line 102, box line 100, model line 26
+    quote: Combination Dusting Brush & Crevice Tool 1647013
+    conf: high
+  ref:
+    src: bissell-pp-4039
+    loc: line 102, box line 100, model line 26
+    quote: Combination Dusting Brush & Crevice Tool 1647013
+- name: Wall Mount with Tool Holder
+  standard: true
+  part_number:
+    v: '1647017'
+    src: bissell-pp-4039
+    loc: line 103, box line 100, model line 26
+    quote: Wall Mount with Tool Holder 1647017
+    conf: high
+  ref:
+    src: bissell-pp-4039
+    loc: line 103, box line 100, model line 26
+    quote: Wall Mount with Tool Holder 1647017
+sources:
+- bissell-pp-4039
+- bissell-4039-guide
+- bissell-pp-4039-20261209
+status: stub
+todo:
+- BISSELL gives two Turbo run times. The guide says up to 12 minutes and the product page says 13 minutes. The guide gives up to 20 minutes in Medium mode. For a full charge, allow up to 3 hours.

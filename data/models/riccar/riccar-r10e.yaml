@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: riccar-r10e
+brand: riccar
+name: Riccar SupraLite Entry Lightweight Vacuum R10E
+model_number:
+  v: R10E
+  src: riccar-live-r10e-20261211
+  loc: line 87
+  quote: The R10E has a large bag that seals when installed and is very easy to change when full.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: upright
+type_basis:
+  v: Upright
+  src: riccar-live-r10e-20261211
+  loc: lines 68 and 105
+  quote: R10E
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '8'
+    unit: lb
+    src: riccar-auto-r10e
+    loc: line 97, model line 67
+    quote: Weight (lb)   8
+    conf: high
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: riccar-auto-r10e
+    loc: line 99, model line 67
+    quote: Cord Length   30 feet
+    conf: high
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Floor Type
+  value: Carpet, Multi-Surface, Bare Floor, Area Rugs
+- label: Headlight
+  value: 'Yes'
+- label: Vacuum Type
+  value: Upright
+- label: Warranty
+  value: 1 Year
+- label: Wheels
+  value: Rubber
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/supralite-entry-lightweight-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R10E
+sources:
+- riccar-auto-r10e
+- riccar-live-r10e-20261211
+- riccar-p4-r10e-manual
+- riccar-p4-b503-2900d
+status: stub
+family: riccar-r10e-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Paper bags
+  part_number:
+    src: riccar-p4-r10e-manual
+    loc: line 419
+    quote: '     • Genuine Paper Vacuum Bags: RSL-6'
+    v: RSL-6
+    conf: high
+- kind: bag
+  name: HEPA media bags
+  part_number:
+    src: riccar-p4-r10e-manual
+    loc: line 420
+    quote: '     • Genuine HEPA Media Vacuum Bags: RFH-6'
+    v: RFH-6
+    conf: high
+- kind: belt
+  name: Drive belts
+  part_number:
+    src: riccar-p4-r10e-manual
+    loc: line 421
+    quote: '     • Genuine Vacuum Belts: ULW-B2'
+    v: ULW-B2
+    conf: high
+maintenance:
+- task: Check the belt
+  steps:
+  - Check the belt regularly and replace it if it is stretched, cracked or slipping excessively.
+  refs:
+  - src: riccar-p4-r10e-manual
+    loc: line 340
+    quote: '     NOTE: To ensure maximum cleaning'
+  - src: riccar-p4-r10e-manual
+    loc: line 341
+    quote: '     efficiency, the belt should be checked'
+  - src: riccar-p4-r10e-manual
+    loc: line 342
+    quote: '     regularly to be sure it is in good condition.'
+  - src: riccar-p4-r10e-manual
+    loc: line 343
+    quote: '     Check to see if the belt is stretched, cracked,'
+  - src: riccar-p4-r10e-manual
+    loc: line 344
+    quote: '     or if excessive slipping is occurring. Replace'
+  - src: riccar-p4-r10e-manual
+    loc: line 345
+    quote: '     if needed.'

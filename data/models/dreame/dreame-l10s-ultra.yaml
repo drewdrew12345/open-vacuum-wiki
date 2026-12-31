@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: dreame-l10s-ultra
+brand: dreame
+family: dreame-l10s-ultra
+name: Dreame L10s Ultra Robot Vacuum
+model_number:
+  v: L10s Ultra
+  src: dreame-us-l10s-ultra-20261118-20261209
+  quote: L10s Ultra is a perfect combination of popular robotic cleaning technologies,
+  conf: high
+  loc: line 672
+type: robot
+type_basis:
+  v: robot
+  src: dreame-us-l10s-ultra-20261118-20261209
+  quote: L10s Ultra is a perfect combination of popular robotic cleaning technologies,
+  conf: high
+  loc: line 672
+region: US
+specs:
+  battery:
+    v: 5,200mAh
+    src: dreame-us-l10s-ultra-20261118-20261209
+    loc: line 765, model line 669
+    quote: Battery Capacity   5,200mAh
+    conf: high
+  suction_pa:
+    v: '5300'
+    unit: Pa
+    src: dreame-us-l10s-ultra-20261118-20261209
+    loc: line 768, model line 669
+    quote: Maximum Suction   5,300Pa
+    conf: high
+  clean_tank_capacity:
+    v: '2.5'
+    unit: L
+    src: dreame-us-l10s-ultra-20261118-20261209
+    loc: line 774, model line 669
+    quote: Clean Water Tank   2.5L
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-us-l10s-ultra-20261118
+- dreame-auto-catalogue
+- dreame-us-l10s-ultra-20261118-20261209
+status: stub
+consumables:
+- kind: bag
+  name: Dust bags
+  part_number:
+    v: '20010100000874'
+    src: dreame-auto-catalogue
+    loc: store record 7105645478093
+    quote: '20010100000874'
+    conf: high
+  replacement_name:
+    v: Dreame L10s Ultra/L20 Ultra Dust Bags (3-pack)
+    src: dreame-auto-catalogue
+    loc: store record 7105645478093
+    quote: Dreame L10s Ultra/L20 Ultra Dust Bags (3-pack)
+    conf: high
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100000898'
+    src: dreame-gap-products-json
+    loc: store record 7277769982157
+    quote: '20010100000898'
+    conf: high
+  replacement_name:
+    v: Dreame L10s Ultra/L10s Pro Gen2/L10s Plus/D10s Plus Gen2 Dust Box Filter
+    src: dreame-gap-products-json
+    loc: store record 7277769982157
+    quote: Dreame L10s Ultra/L10s Pro Gen2/L10s Plus/D10s Plus Gen2 Dust Box Filter
+    conf: high
+parts:
+- name: Roller brush
+  category: brush_roll
+  part_number:
+    v: '20010100000334'
+    src: dreame-gap-products-json
+    loc: store record 7105612382413
+    quote: '20010100000334'
+    conf: high
+  notes: 'Store title: Dreame L10s Ultra Roller Brush'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000332'
+    src: dreame-gap-products-json
+    loc: store record 7105618542797
+    quote: '20010100000332'
+    conf: high
+  notes: 'Store title: Dreame L10s Ultra Side Brush'
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100000909'
+    src: dreame-gap-products-json
+    loc: store record 7105695088845
+    quote: '20010100000909'
+    conf: high
+  notes: 'Store title: Dreame L10s Ultra Robot Vacuum Accessory Cleaning Kit'

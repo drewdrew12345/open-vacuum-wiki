@@ -1,0 +1,69 @@
+kind: model
+id: kenmore-dc5070
+brand: kenmore
+family: kenmore-dc-series
+name: Kenmore DC5070
+model_number:
+  v: DC5070
+  src: kenmore-dc5070-manual
+  quote: 'Model/Modelo/Modèle: DC5070'
+  conf: high
+  loc: line 15
+type: canister
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: '591047105'
+    src: kenmore-dc5070-manual
+    loc: line 201
+    quote: Foam Filter                     591047105    591047105
+    conf: high
+- kind: filter
+  name: Felt filter
+  part_number:
+    v: '591047106'
+    src: kenmore-dc5070-manual
+    loc: line 202
+    quote: Felt Filter                     591047106    591047106
+    conf: high
+- kind: filter
+  name: HEPA media exhaust filter
+  part_number:
+    v: '591047102'
+    src: kenmore-dc5070-manual
+    loc: line 203
+    quote: HEPA Media Exhaust Filter       591047102    591047102
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the foam and felt filters
+  steps:
+  - Every three months, use cold water alone on the foam and felt filters. Squeeze out excess water and let them air-dry for 24 hours before refitting.
+  refs:
+  - src: kenmore-dc5070-manual
+    loc: line 901
+    quote: It is recommended to clean the             3. Wash with cold water only, DO
+  - src: kenmore-dc5070-manual
+    loc: line 902
+    quote: foam and felt filters with cold               NOT use detergent or soap.
+  - src: kenmore-dc5070-manual
+    loc: line 903
+    quote: water every three months.                     Squeeze by hand and allow to
+  - src: kenmore-dc5070-manual
+    loc: line 904
+    quote: '                                              air dry. Allow all filters to dry 24'
+  - src: kenmore-dc5070-manual
+    loc: line 905
+    quote: 'NOTE: When the cleaning of                    hours before putting back into'
+  - src: kenmore-dc5070-manual
+    loc: line 906
+    quote: filters no longer restores vacuum             vacuum cleaner.
+inherit_from_family: false
+sources:
+- kenmore-dc5070-manual
+status: stub

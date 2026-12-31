@@ -1,0 +1,150 @@
+kind: model
+tier: A
+id: bosch-bcrc2w
+brand: bosch
+name: Bosch BCRC2W Saugroboter mit Wischfunktion Spotless Advanced
+model_number:
+  v: BCRC2W
+  conf: high
+  quote: '                                                                            Internationale Bestellbezeichnung: .......................................BCRC2W'
+  src: bosch-de-spec-bcrc2w-20261211
+  loc: line 19
+type: robot
+type_basis:
+  v: Robot
+  src: bosch-de-bcrc2w
+  loc: lines 11 and 112
+  quote: BCRC2W
+  conf: high
+sources:
+- bosch-de-bcrc2w
+- bosch-de-spec-bcrc2w-20261211
+- bosch-bcrc1w-guide-20261230-582
+status: stub
+family: bosch-bcrc2w-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: brush_roll
+  name: Carbon Power Brush
+  part_number:
+    src: bosch-de-spec-bcrc2w-20261211
+    loc: line 27
+    quote: 'BHZRCR          Carbon Power Brush                                          Standardmenge pro Palette: ........................................................... 27'
+    v: BHZRCR
+    conf: high
+    note: "Optional equipment."
+- category: other
+  name: Side brush
+  part_number:
+    src: bosch-de-spec-bcrc2w-20261211
+    loc: line 30
+    quote: 'BHZRSB          Seitenbürste                                                Einzelversandfähig?: ........................................................................Ja'
+    v: BHZRSB
+    conf: high
+    note: "Optional equipment."
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    src: bosch-de-spec-bcrc2w-20261211
+    loc: line 28
+    quote: 'BHZRF12         Filter                                                      Abmessungen der Palette: ..................................... 140 x 80 x 120 cm'
+    v: BHZRF12
+    conf: high
+    note: "Optional equipment."
+- kind: mop_pad
+  name: Mop pads
+  part_number:
+    src: bosch-de-spec-bcrc2w-20261211
+    loc: line 29
+    quote: 'BHZRMP12        Pads für Wischmopp                                          Bruttogewicht Palette: ........................................................ 225.18 kg'
+    v: BHZRMP12
+    conf: high
+    note: "Optional equipment."
+maintenance:
+- task: Empty the robot bin
+  steps:
+  - Lift off the cover and take out the dust container. Pull the release to open it and empty the dirt.
+  - Check that the bin and filter are back in place before the next run.
+  refs:
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1126
+    quote: '     pliance returns to its starting position.     Emptying the dust container'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1127
+    quote: '     If the cleaning robot started from the sta-   1. Remove the cover and remove the dust'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1128
+    quote: '     tion, it automatically returns to the sta-       container.'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1130
+    quote: Charging the appliance                             2. Pull the release button and open the dust
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1131
+    quote: Notes                                                 container.
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1132
+    quote: '   The appliance is charged at the station.        3. Empty the dust container.'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 917
+    quote: '                                           Never operate the appliance without a              Fig. 2'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 918
+    quote: '                                           dust container and filter.                      The area of at least 0,5 m next to the sta-'
+- task: Wipe the robot with a soft cloth
+  steps:
+  - Use a soft cloth alone. Avoid cleaning products, alcohol, abrasive cloths and sharp or metal tools.
+  refs:
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1190
+    quote: 'Requirement: The appliance is receiving                                                 Do not use abrasive cloths or cleaning'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1191
+    quote: signals from the WLAN home network (Wi-                                                 agents.
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1192
+    quote: Fi) at its installation location.                                                       Do not use cleaning agents containing
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1193
+    quote: 1. Scan the following QR code.                                                          alcohol or spirits.
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1194
+    quote: '      Fig. 15                                                                           Only clean the appliance with a soft cloth'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1195
+    quote: '   You can install the Home Connect app                                                 without any cleaning agent.'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1196
+    quote: '   and connect your appliance via the QR                                                Do not use any sharp, pointed or metal'
+  - src: bosch-bcrc1w-guide-20261230-582
+    loc: line 1197
+    quote: '   code.                                                                                objects.'
+specs:
+  dimensions:
+    v: 96x353x351 mm
+    src: bosch-de-bcrc2w
+    loc: lines 90 and 91, model line 40
+    quote: Abmessungen des Gerätes (H x B x T) 96x353x351 mm
+    conf: high
+  suction_pa:
+    v: '11000'
+    unit: Pa
+    src: bosch-de-bcrc2w
+    loc: lines 101 and 102, model line 40
+    quote: Maximaler Saugdruck 11000 Pa
+    conf: high
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: bosch-de-bcrc2w
+    loc: lines 112 and 113, model line 40
+    quote: Staubbehältervolumen Robot 0.4 l
+    conf: high
+  water_tank_capacity:
+    v: '180'
+    unit: ml
+    src: bosch-de-bcrc2w
+    loc: lines 114 and 115, model line 40
+    quote: Wassertankvolumen Robot 180 ml
+    conf: high

@@ -1,0 +1,109 @@
+kind: model
+tier: A
+id: powrflite-pv160-w14-u
+brand: powrflite
+name: Powr-Flite PV160-W14-U
+model_number:
+  v: PV160-W14-U
+  src: powrflite-pv160-w14-u-spec-20261218
+  loc: line 3
+  quote: '           ITEM# PV160-W14-U'
+  conf: high
+  retrieved: '2026-12-18'
+  note: Model number printed on the manufacturer's spec sheet or manual.
+type: upright
+sources:
+- powrflite-pv160-w14-u-spec-20261218
+- powrflite-manua-ls-brand
+status: stub
+family: powrflite-pv160-w14-u-family
+type_basis:
+  v: Upright Vacuum
+  src: powrflite-pv160-w14-u-spec-20261218
+  loc: lines 3 and 2
+  quote: '           ITEM# PV160-W14-U'
+  conf: high
+  retrieved: '2026-12-18'
+  note: The sheet names this machine's type on the line paired with the model number.
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA bags, 25 per carton
+  part_number:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 138
+    quote: '               X1999                    HEPA Bags (25 per carton)'
+    v: X1999
+    conf: high
+- kind: bag
+  name: Reusable cloth bag with clamp
+  part_number:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 139
+    quote: '             CM-CLOTH                  Reusable Cloth Bag w/ Clamp'
+    v: CM-CLOTH
+    conf: high
+- kind: filter
+  name: HEPA post filter
+  part_number:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 140
+    quote: '               90144                         HEPA Post Filter'
+    v: '90144'
+    conf: high
+- kind: filter
+  name: Secondary filter
+  part_number:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 141
+    quote: '                90145                       Secondary Filter                  CARRYING HANDLE       RESET BUTTON'
+    v: '90145'
+    conf: high
+- kind: belt
+  name: Long life serpentine belt
+  standard_fit:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 57
+    quote: '        DRIVE BELT                             Long Life Serpentine Belt'
+    v: Long Life Serpentine Belt
+    conf: high
+specs:
+  airflow_cfm:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 102
+    quote: '        AIRFLOW AT MOTOR                               120 cfm'
+    v: '120'
+    conf: high
+    unit: CFM
+    note: At motor.
+  water_lift_in:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 104
+    quote: '        WATERLIFT AT HOSE                               65 IOW'
+    v: '65'
+    conf: high
+    unit: in
+    note: At hose.
+  sound_dba:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 106
+    quote: '        SOUND LEVEL                                   69.9 d(B)A'
+    v: '69.9'
+    conf: high
+    unit: dB
+  weight_lb:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 130
+    quote: '        PRODUCT OPERATING WEIGHT                       20.9 lbs'
+    v: '20.9'
+    conf: high
+    unit: lb
+    note: Operating weight. With cord the maker lists 24.2 lb.
+  bag_capacity:
+    src: powrflite-pv160-w14-u-spec-20261218
+    loc: line 100
+    quote: '        DUST CAPACITY                                    3.8 qt'
+    v: '3.8'
+    conf: high
+    unit: qt

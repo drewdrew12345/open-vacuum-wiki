@@ -1,0 +1,91 @@
+kind: model
+tier: A
+id: mova-s70-roller
+brand: mova
+name: MOVA S70 Roller
+model_number:
+  v: S70 Roller
+  src: mova-us-s70-roller-20261211
+  quote: The S70 Roller features a 27cm* extra-wide roller with 4.4cm* further extension. The side brush and roller intelligently extend outward through MaxiReach™ Tech, precisely covering wall edges to achieve comprehensive cleaning.
+  conf: high
+  loc: line 319
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: mova-us-s70-roller-20261211
+  loc: page title
+  quote: MOVA S70 Roller Robot Vacuum
+  conf: high
+sources:
+- mova-gap-products-json
+- mova-us-s70-roller-20261211
+status: stub
+family: mova-s70-roller-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '150'
+    unit: ml
+    src: mova-us-s70-roller-20261211
+    loc: lines 349 and 350, model line 254
+    quote: Clean Water Tank 150mL
+    conf: high
+consumables:
+- kind: bag
+  name: Dust collection bag 3.2L
+  part_number:
+    v: '20010100001198'
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: '20010100001198'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: MOVA Dust Collection Bag 3.2L*3
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: MOVA Dust Collection Bag 3.2L*3
+    conf: high
+    note: The fit list in the product description names this model.
+parts:
+- name: Tri-cut detangling roller brush 3.0
+  category: brush_roll
+  part_number:
+    v: '20010100001554'
+    src: mova-gap-products-json
+    loc: store record 9262354858220, fit list
+    quote: '20010100001554'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Mova Replacement Tri-Cut Detangling Roller Brush 3.0 for P10 Pro Ultra/ P50 Ultra/ P50 Pro Ultra/ E40 Ultra/P10 Pro Ultra Gen2'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001370'
+    src: mova-gap-products-json
+    loc: store record 8934906233068, fit list
+    quote: '20010100001370'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: MOVA Side Brush'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100001243'
+    src: mova-gap-products-json
+    loc: store record 8789131722988, fit list
+    quote: '20010100001243'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: MOVA Rubber Brush'
+- name: Tri-cut detangling roller brush 2.0
+  category: brush_roll
+  part_number:
+    v: '20010100001258'
+    src: mova-gap-products-json
+    loc: store record 8710794477804, fit list
+    quote: '20010100001258'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Mova Replacement Tri-Cut Detangling Roller Brush 2.0 for P10 Pro Ultra'

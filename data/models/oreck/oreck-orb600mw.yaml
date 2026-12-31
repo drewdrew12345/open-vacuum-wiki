@@ -1,0 +1,103 @@
+kind: model
+tier: A
+id: oreck-orb600mw
+brand: oreck
+name: Oreck Orbiter Multi-Purpose Floor Machine ORB600MW
+model_number:
+  v: 'ORB600MW'
+  src: oreck-live-orb600mw-20261211
+  loc: line 61
+  quote: 'Model #:ORB600MW'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor Scrubber
+  src: oreck-live-orb600mw-20261211
+  loc: line 61 and title
+  quote: 'Model #:ORB600MW'
+  conf: high
+subtype: compact
+region: US
+specs: {}
+listed_attributes:
+- label: Motor Warranty
+  value: 5 Year(s)
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://oreck.com/products/orbiter-multi-purpose-floor-machine
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - ORB600MW
+sources:
+- oreck-auto-catalogue
+- oreck-auto-orb600mw
+- oreck-live-orb600mw-20261211
+- oreck-p4-550-oreck-user-manual
+status: stub
+family: oreck-orb600mw-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bonnet_pad
+  name: White terrycloth bonnet
+  part_number:
+    src: oreck-p4-550-oreck-user-manual
+    loc: line 625
+    quote: To clean oil, dirt, mold and mildew from smooth concrete,               437053
+    v: '437053'
+    conf: high
+- kind: bonnet_pad
+  name: Lamb’s wool bonnet
+  part_number:
+    src: oreck-p4-550-oreck-user-manual
+    loc: line 636
+    quote: '     or area to clean, completely covering it. Allow five to            Lamb’s Wool Bonnet                        437054'
+    v: '437054'
+    conf: high
+- kind: scrub_pad
+  name: White polishing pad
+  part_number:
+    src: oreck-p4-550-oreck-user-manual
+    loc: line 663
+    quote: the bristles can get into grout lines. When you choose an               White Polish Pad                      437051
+    v: '437051'
+    conf: high
+- kind: scrub_pad
+  name: Blue scrubbing pad
+  part_number:
+    src: oreck-p4-550-oreck-user-manual
+    loc: line 676
+    quote: Blue Scrub Pad                            437057                    Sand Screens
+    v: '437057'
+    conf: high
+- kind: scrub_pad
+  name: Brown stripping pad
+  part_number:
+    src: oreck-p4-550-oreck-user-manual
+    loc: line 683
+    quote: Brown Strip Pad                              437049                 Orbiter® Multi-Floor Machine. Then
+    v: '437049'
+    conf: high
+- kind: scrub_pad
+  name: Beige marble pad
+  part_number:
+    src: oreck-p4-550-oreck-user-manual
+    loc: line 696
+    quote: Beige Marble Pad                          437058
+    v: '437058'
+    conf: high
+maintenance:
+- task: Wash the terrycloth bonnet
+  steps:
+  - After cleaning, rinse the terrycloth bonnet with a hose or machine-wash it in cold water. Let it air-dry.
+  refs:
+  - src: oreck-p4-550-oreck-user-manual
+    loc: line 632
+    quote: '     Greaselock® Absorbent Powder as a dry powder. For                  • When job is complete, clean terrycloth bonnet in'
+  - src: oreck-p4-550-oreck-user-manual
+    loc: line 633
+    quote: '     dry stains, add a little water during mixing or                      washing machine using cold water or hose off and'
+  - src: oreck-p4-550-oreck-user-manual
+    loc: line 634
+    quote: '     scrubbing stage.                                                     allow to air dry.'

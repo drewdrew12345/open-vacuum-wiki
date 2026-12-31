@@ -1,0 +1,85 @@
+kind: model
+tier: A
+id: vacmaster-vhb307wm
+brand: vacmaster
+name: Vacmaster 3.2g Wall Mountable Wet/Dry Vac
+model_number:
+  v: VHB307WM
+  src: vacmaster-vhb307wm-oem-20261210
+  quote: '            VHB307WM'
+  conf: high
+  loc: line 13
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '3.2'
+    src: vacmaster-vhb307wm-oem-20261210
+    loc: line 11
+    quote: '            3.2Gal / 12 L'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vhb307wm-oem-20261210
+    loc: line 342
+    quote: This Wet/Dry Vac has blowing capabilities only when the hose is inserted into the blowing port. To use the
+    v: blowing capabilities
+    conf: high
+    note: See the blower instructions for the required hose position.
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vhb307wm-oem-20261210
+status: stub
+family: vacmaster-vhb307wm-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dust Bag
+  standard_fit:
+    src: vacmaster-vhb307wm-oem-20261210
+    loc: line 190
+    quote: '                      H       Dust Bag ……………........................ 1'
+    v: Dust Bag
+    conf: high
+- kind: filter
+  name: Foam Sleeve Filter
+  standard_fit:
+    src: vacmaster-vhb307wm-oem-20261210
+    loc: line 195
+    quote: '                      M       Foam Sleeve Filter .......................... 1'
+    v: Foam Sleeve Filter
+    conf: high
+- kind: filter
+  name: Reusable Cloth Filter
+  standard_fit:
+    src: vacmaster-vhb307wm-oem-20261210
+    loc: line 196
+    quote: '                      N       Reusable Cloth Filter ....................... 1'
+    v: Reusable Cloth Filter
+    conf: high
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: VFF21
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629220119, fit list
+    quote: VFF21
+    conf: high
+  replacement_name:
+    v: Vacmaster Foam Wet Filter - Small for Wet/Dry Vacuums, VFF21
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629220119, fit list
+    quote: Vacmaster Foam Wet Filter - Small for Wet/Dry Vacuums, VFF21
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vhb307wm-oem-20261210
+    loc: line 425
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vhb307wm-oem-20261210
+    loc: line 426
+    quote: 3. Allow filter to air dry before installing and using again.

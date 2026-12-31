@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: bissell-3706
+brand: bissell
+name: BISSELL Pet Stain Eraser Duo Portable Carpet Cleaner 3706
+model_number:
+  v: '3706'
+  conf: high
+  quote: Model No. 3706
+  src: bissell-wb-3706-20250918162454
+  loc: line 24
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-3706-20250918162454
+  loc: page title
+  quote: Pet Stain Eraser™ Duo 3706 | BISSELL® Portable Carpet Cleaner
+  conf: high
+subtype: portable_spot
+sources:
+- bissell-wb-us-guide-3704-duo-20261106
+- bissell-wb-3706-20250918162454
+status: stub
+family: bissell-3706-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '7.2'
+    unit: V
+    src: bissell-wb-3706-20250918162454
+    loc: lines 29 and 30, model line 41
+    quote: Power Rating 7.2 V
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: bissell-wb-3706-20250918162454
+    loc: lines 33 and 34, model line 41
+    quote: Charge Time 4 Hours
+    conf: high
+  runtime_min:
+    v: '15'
+    unit: min
+    src: bissell-wb-3706-20250918162454
+    loc: lines 35 and 36, model line 41
+    quote: Run Time 15 Minutes
+    conf: high
+  dirty_tank_capacity:
+    v: '8'
+    unit: oz
+    src: bissell-wb-3706-20250918162454
+    loc: lines 47 and 48, model line 41
+    quote: Dirty Tank Capacity 8 oz.
+    conf: high
+  clean_tank_capacity:
+    v: '8'
+    unit: oz
+    src: bissell-wb-3706-20250918162454
+    loc: lines 49 and 50, model line 41
+    quote: Clean Tank Capacity 8 oz.
+    conf: high
+  weight_lb:
+    v: '3.3'
+    unit: lb
+    src: bissell-wb-3706-20250918162454
+    loc: lines 56 and 57, model line 41
+    quote: Weight 3.3 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirt tank filter
+  standard_fit:
+    src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 349
+    quote: 7. Wash filter and cup gently                  8. Let tank and filter                         9. Reinstall dirt tank. Tank will
+    v: filter
+    conf: high
+maintenance:
+- task: Wash the filter and cup
+  steps:
+  - Gently wash the filter and cup by hand in warm water with mild dish detergent. Rinse and let the filter and tank dry fully.
+  refs:
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 349
+    quote: 7. Wash filter and cup gently                  8. Let tank and filter                         9. Reinstall dirt tank. Tank will
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 350
+    quote: by hand in warm water and                      dry completely before                          click into place.
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 351
+    quote: mild dish detergent. Rinse                     reassembling.

@@ -1,0 +1,73 @@
+kind: model
+id: sebo-softcase-ce12
+brand: sebo
+family: sebo-softcase-ce12
+name: SEBO Softcase Ce12
+model_number:
+  v: 94251AM
+  src: sebo-ce12-manual
+  quote: '    #94251AM SOFTCASE CE12 Lightweight - USA'
+  conf: high
+  loc: line 552
+type: upright
+region: US/CA
+variants:
+- label: USA
+  number:
+    v: 94251AM
+    src: sebo-ce12-manual
+    quote: '    #94251AM SOFTCASE CE12 Lightweight - USA'
+    conf: high
+    loc: line 552
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-ce12-manual
+- sebo-ce12-parts
+status: full
+consumables:
+- kind: bag
+  name: Filter bags, eight per pack
+  part_number:
+    src: sebo-ce12-parts
+    loc: line 22
+    quote: '                                                                                                                           20 75175AM Filter bag (8 x 75150)'
+    v: 75175AM
+    conf: high
+- kind: belt
+  name: Toothed belt 333
+  part_number:
+    src: sebo-ce12-parts
+    loc: line 129
+    quote: '                                                                                                                                                                         125 2923         Toothed belt 333 HTD 3M 6'
+    v: '2923'
+    conf: high
+- kind: belt
+  name: Toothed belt 318
+  part_number:
+    src: sebo-ce12-parts
+    loc: line 169
+    quote: '                                                                                                                                                                         151 75098        Toothed belt 318 HTD 3M 6'
+    v: '75098'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-ce12-parts
+    loc: line 156
+    quote: '                      145                                                                                                                                         137    144 5010AM       Brush roller 31 cm'
+    v: 5010AM
+    conf: high
+maintenance:
+- task: Inspect the brush roller
+  steps:
+  - Check the roller regularly and clear away any hair or yarn wound around it.
+  refs:
+  - src: sebo-ce12-manual
+    loc: line 434
+    quote: '                                                  Check the brush roller regularly for coiled yarn or hair and remove'
+  - src: sebo-ce12-manual
+    loc: line 435
+    quote: '                                                  them for optimal brush roller action.'

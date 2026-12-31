@@ -1,0 +1,210 @@
+kind: model
+tier: A
+id: hoover-fh12300
+brand: hoover
+name: Hoover Spotless Mini Spot Cleaner FH12300
+model_number:
+  v: FH12300
+  conf: high
+  quote: FH12300
+  src: hoover-us-fh12300-20261211
+  loc: line 330
+type: carpet_cleaner
+subtype: portable_spot
+region: US
+listed_attributes:
+- label: Direct Path Technology
+  value: 'Yes'
+- label: Accessories Included
+  value: 4 in. All Purpose Cleaning Tool, Max Extraction Tool, 6oz OXY Trial Size Solution
+- label: Removable Solution Tank
+  value: 'Yes'
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Ready to Use Hose
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/spotless-mini
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH12300
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh12300
+- hoover-us-fh12300-20261211
+- hoover-p4-fh12300-spotless-mini-mnl-1
+status: stub
+family: hoover-fh12300-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '4'
+    unit: in
+    src: hoover-auto-fh12300
+    loc: line 389, model line 333
+    quote: Cleaning Path4 In
+    conf: high
+  clean_tank_capacity:
+    v: '16'
+    unit: oz
+    src: hoover-auto-fh12300
+    loc: line 392, model line 333
+    quote: Clean Water Capacity16 Ounces
+    conf: high
+  dirty_tank_capacity:
+    v: '13.5'
+    unit: oz
+    src: hoover-auto-fh12300
+    loc: line 393, model line 333
+    quote: Dirty Water Capacity13.5 Ounces
+    conf: high
+  cord_length_ft:
+    v: '12'
+    unit: ft
+    src: hoover-auto-fh12300
+    loc: line 399, model line 333
+    quote: Cord Length12 Ft
+    conf: high
+  hose_length_ft:
+    v: '4.5'
+    unit: ft
+    src: hoover-auto-fh12300
+    loc: line 400, model line 333
+    quote: Hose Length4.5 Ft
+    conf: high
+maintenance:
+- task: Empty and rinse the recovery tank
+  steps:
+  - Turn the cleaner off and unplug it. Lift the dirty water tank up and away from the machine.
+  - Unhook the latch and take off the lid. Pour out the dirty water and rinse the tank with warm water.
+  - While you are cleaning, empty the tank when it reaches the MAX line or when the sound changes.
+  refs:
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 64
+    quote: • To Reduce the Risk of Fire and Electric Shock               • Turn off all controls before unplugging.                grounding conductor can result in the risk
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 93
+    quote: '                                                                                                          using machine.                                     WARNING:               To reduce the risk of'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 94
+    quote: '                                                                                                                                                              personal injury, unplug before cleaning or'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 95
+    quote: '                                                   grooming a pet.                                                                                            servicing.'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 122
+    quote: '                                                         (“solvent/dry” clean only).                      pulling towards you. Repeat as needed.             Remove Dirty Water Tank by lifting the tank up'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 123
+    quote: '                                                                                                                                                             and away from the machine.'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 127
+    quote: '                                                          hidden area. Gently rub surface with            IMPORTANT:              Empty the Recovery'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 128
+    quote: Lift tank solution port and add warm water                a dampened white cloth. Wait ten                Tank when it reaches the MAX fill line or you
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 129
+    quote: to desired fill line. Then add Hoover Portable            minutes and check for color removal             hear an audible change. Ensure the tank is
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 130
+    quote: Solution and pour to the solution fill line.              or bleed with a white paper towel.              secured before cleaning.
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 140
+    quote: '                                                   underneath area rugs or carpet, place                  even the most stubborn stains.                     Unhook latch and remove lid from tank.'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 157
+    quote: '                                                                                                                                                             Empty excess water from the dirty water tank'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 158
+    quote: '                                                   material (such as a towel) to soak up drips.                                                              and rinse with warm water to clean.'
+- task: Flush the hose
+  steps:
+  - Empty the solution tank and fill it with warm water to the water fill line. Check that both tanks are secure.
+  - Turn the cleaner on and put the hose in the hose rinse port. Hold the trigger for 10 to 15 seconds.
+  - Repeat if dirt is still coming out.
+  refs:
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 204
+    quote: To clean out the hose, empty the Solution Tank     Remove any dirt and debris from the filter grill
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 205
+    quote: and fill with warm water to the Water Fill Line.   located underneath the recovery tank.
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 206
+    quote: Ensure both tanks are secured on the unit
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 207
+    quote: before using Hose Cleaning Port.
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 220
+    quote: Turn unit on and insert hose into hose rinse
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 221
+    quote: port. Hold down the trigger for 10-15 seconds
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 222
+    quote: for water to flush through the hose and clean
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 223
+    quote: any left-behind dirt and debris. *Repeat, as
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 224
+    quote: necessary.
+- task: Clean the filter grill and the brush
+  steps:
+  - Unplug the cleaner and lift out the recovery tank.
+  - Clear dirt and debris from the filter grill underneath it.
+  - Clean the tool brush and rinse it under the tap.
+  refs:
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 173
+    quote: 'WARNING:              To reduce the risk of                                                           your cleaner to protect it from overheating.'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 175
+    quote: personal injury, unplug before cleaning or
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 176
+    quote: servicing.                                                                                            cleaner will stop running.
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 190
+    quote: Clean the brush and rinse under faucet.            Remove recovery tank from the machine by
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 191
+    quote: '                                                   lifting the tank up and away from the machine.'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 204
+    quote: To clean out the hose, empty the Solution Tank     Remove any dirt and debris from the filter grill
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 205
+    quote: and fill with warm water to the Water Fill Line.   located underneath the recovery tank.
+- task: Store it empty, dry and above freezing
+  steps:
+  - Do not leave cleaning solution in the tanks.
+  - Keep the cleaner indoors in a dry place that does not freeze.
+  - Wrap the cord around the cord hooks.
+  refs:
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 6
+    quote: '                                                                                                                        • Store appropriately indoors in a dry place. Do'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 7
+    quote: '                                                                                                                          not expose machine to freezing tempera-'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 8
+    quote: '                                                                                                                          tures.'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 26
+    quote: '                                                                                                                        • Do not store extractor with solution in tanks.      used, it must be held in place by a metal screw.'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 192
+    quote: 'HOW TO CLEAN HOSE                                                                                     STORAGE: Wrap cord around the cord'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 193
+    quote: '                                                                                                      hooks for convenient storage. Attach the'
+  - src: hoover-p4-fh12300-spotless-mini-mnl-1
+    loc: line 194
+    quote: '                                                                                                      plug end to the cord.'

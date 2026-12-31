@@ -1,0 +1,117 @@
+kind: model
+id: kenmore-ds1030
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore DS1030
+model_number:
+  v: DS1030
+  src: kenmore-ds1030-manual
+  quote: 'Model/Modelo/Modèle: DS1030'
+  conf: high
+  loc: line 15
+type: stick
+type_basis:
+  v: Stick Vac
+  src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+  loc: line 105 and title
+  quote: DS1030
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cleaning_width_in:
+    v: '10'
+    unit: in
+    src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+    loc: line 150, model line 123
+    quote: Cleaning Width (in)            10"
+    conf: high
+  voltage_v:
+    v: '24'
+    unit: V
+    src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+    loc: line 165, model line 123
+    quote: Voltage            24V
+    conf: high
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+    loc: line 170, model line 123
+    quote: Charge Time (Hours)            5 Hours
+    conf: high
+  runtime_min:
+    v: '45'
+    unit: min
+    src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+    loc: line 171, model line 123
+    quote: Run Time (Minutes)            45 Minutes
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+    loc: line 164, model line 123
+    quote: Battery Type            Lithium Ion
+    conf: high
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '561050106'
+    src: kenmore-ds1030-manual
+    loc: line 184
+    quote: ' Filter                           561050106    561050106'
+    conf: high
+    note: The US and Canadian columns list the same number.
+parts:
+- name: Brush Roll
+  category: brush_roll
+  part_number:
+    v: '561050104'
+    src: kenmore-ds1030-manual
+    loc: line 189
+    quote: ' Brush Roll                       561050104    561050104'
+    conf: high
+    note: The US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the cup and wash the filters
+  steps:
+  - Empty the dust cup after each use. When the basket and filter need washing, brush off loose dirt and hand-wash both in warm water. Air-dry for 24 hours and check both are completely dry before use.
+  refs:
+  - src: kenmore-ds1030-manual
+    loc: line 464
+    quote: For best performance, empty dust cup
+  - src: kenmore-ds1030-manual
+    loc: line 465
+    quote: after every use. Never operate the vacuum
+  - src: kenmore-ds1030-manual
+    loc: line 487
+    quote: '                         1                           5. After repeated use, it may be necessary'
+  - src: kenmore-ds1030-manual
+    loc: line 488
+    quote: '                                                        to wash the filter basket and filter. First'
+  - src: kenmore-ds1030-manual
+    loc: line 489
+    quote: '                                                        brush loose debris from both basket and'
+  - src: kenmore-ds1030-manual
+    loc: line 490
+    quote: '                                                        filter, then hand wash basket and filter'
+  - src: kenmore-ds1030-manual
+    loc: line 491
+    quote: '                                                        in warm water. After washing, set aside'
+  - src: kenmore-ds1030-manual
+    loc: line 492
+    quote: '               2                                        and allow to air dry for 24 hours.'
+  - src: kenmore-ds1030-manual
+    loc: line 494
+    quote: '                                                     IMPORTANT: The filter basket and'
+  - src: kenmore-ds1030-manual
+    loc: line 495
+    quote: '                                                     filter must be completely dry before reuse.'
+inherit_from_family: false
+sources:
+- kenmore-ds1030-manual
+- kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+status: stub
+todo: []

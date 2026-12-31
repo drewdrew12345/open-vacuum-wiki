@@ -1,0 +1,188 @@
+kind: model
+tier: A
+id: riccar-r65
+brand: riccar
+name: Riccar R65 Cordless Stick Vacuum
+model_number:
+  v: R65
+  src: riccar-live-r65-20261211
+  loc: line 94
+  quote: The R65 comes equipped with two essential indicators that take the guesswork out of cleaning. The Suction Power Indicator ensures that your'e always working at optimal efficiency.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: riccar-live-r65-20261211
+  loc: page title
+  quote: R65 Cordless Stick Vacuum
+  conf: high
+region: US
+specs:
+  battery:
+    v: 25.9V, 2500mAh Li-ion battery
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 32
+    quote: '    Battery Type        DC 25.9V, 2500mAh Li-ion battery'
+  charge_time_h:
+    v: 4–5
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 38
+    quote: '    Charging Time       4–5 hours'
+    unit: h
+  weight_lb:
+    v: '7.1'
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 41
+    quote: '    Weight              7.1 lb / 3.2 kg'
+    unit: lb
+  dust_cup_capacity:
+    v: '0.6'
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 44
+    quote: '    Dust Cup Capacity   2.5 cups / 0.6 L'
+    unit: L
+  motor_power_w:
+    v: '420'
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 49
+    quote: '    Rated Power         420W'
+    unit: W
+  runtime_min:
+    v: '40'
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 46
+    quote: '                        40 minutes on low (1 battery)'
+    unit: min
+    note: Low setting with one battery.
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Floor Type
+  value: Carpet, Hard Floor, Bare Floor, Area Rugs, Stairs
+- label: Headlight
+  value: 'Yes'
+- label: Tools and Attachments
+  value: Crevice Tool, Dusting Brush
+- label: Vacuum Type
+  value: Stick
+- label: Warranty
+  value: Warranty 2 years, Battery 1 year
+- label: Wheels
+  value: Rubber
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/r65-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R65
+sources:
+- riccar-auto-r65
+- riccar-live-r65-20261211
+- riccar-r65-guide-20261230-353
+status: stub
+family: riccar-r65-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Replacement filter set
+  replacement_name:
+    v: HEPA Media Filter Set for R65 Stick Vacuum
+    src: riccar-live-r65-20261211
+    loc: line 119
+    quote: HEPA Media Filter Set for R65 Stick Vacuum
+    conf: high
+- kind: filter
+  name: HEPA media filter set
+  part_number:
+    v: RF65
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 849
+    quote: '     • Genuine HEPA Media Filter Set: RF65'
+parts:
+- name: Lithium-ion battery
+  category: battery
+  part_number:
+    v: C650-0100
+    conf: high
+    src: riccar-r65-guide-20261230-353
+    loc: line 850
+    quote: '     • Li-ion Battery: C650-0100'
+maintenance:
+- task: Clean the filters monthly
+  steps:
+  - Wash the pre-filter and post-filter monthly. Rinse under running water. Keep them out of washing machines, dishwashers and dryers.
+  - Air dry in a ventilated place for at least 24 hours. Refit only when fully dry. Replace after 6 to 12 months.
+  refs:
+  - src: riccar-r65-guide-20261230-353
+    loc: line 605
+    quote: '     •    The pre-filter and post filter should be washed once a month and replaced after'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 606
+    quote: '          6-12 months'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 607
+    quote: '     •    Do not put filters in a dishwasher, washing machine, tumble dryer, oven, or'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 608
+    quote: '          microwave, or place near an open flame.'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 609
+    quote: '     •    Never operate the vacuum without the dust cup or filters properly installed.'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 614
+    quote: '     •    Filters must be completely dry before using the vacuum. Allow filters to dry'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 615
+    quote: '          for at least 24 hours in a dry, ventilated place before reinstalling and using the'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 616
+    quote: '          vacuum.'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 625
+    quote: '     Cleaning the HEPA Media Pre-Filter'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 640
+    quote: '     pre-filter under running'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 641
+    quote: '     water to wash it. Allow'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 642
+    quote: '     it to air-dry completely'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 643
+    quote: '     for 24 hours in a dry,'
+  - src: riccar-r65-guide-20261230-353
+    loc: line 667
+    quote: Gently tap the post filter over the trash
+  - src: riccar-r65-guide-20261230-353
+    loc: line 668
+    quote: can to remove dust and debris.
+  - src: riccar-r65-guide-20261230-353
+    loc: line 671
+    quote: If necessary, run the post filter under
+  - src: riccar-r65-guide-20261230-353
+    loc: line 672
+    quote: running water to wash
+  - src: riccar-r65-guide-20261230-353
+    loc: line 673
+    quote: it. Allow it to air-dry
+  - src: riccar-r65-guide-20261230-353
+    loc: line 674
+    quote: completely for 24 hours
+  - src: riccar-r65-guide-20261230-353
+    loc: line 675
+    quote: in a dry, ventilated place
+  - src: riccar-r65-guide-20261230-353
+    loc: line 676
+    quote: before re-installation.

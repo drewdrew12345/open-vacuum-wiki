@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: karcher-1-439-300-0
+brand: karcher
+name: Kärcher SV 1802 1.439-300.0
+model_number:
+  v: 1.439-300.0
+  src: karcher-pi-14393000-20261211
+  loc: line 38
+  quote: Order no.                                            1.439-300.0
+  conf: high
+type: steam_mop
+type_basis:
+  v: steam cleaner
+  src: karcher-pi-14393000-20261211
+  loc: lines 38 and 3
+  quote: Order no.                                            1.439-300.0
+  conf: high
+family: karcher-1-439-300-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-de-14393000
+- karcher-pi-14393000-20261211
+specs:
+  weight_kg:
+    v: '8.9'
+    unit: kg
+    src: karcher-pi-14393000-20261211
+    loc: line 48
+    quote: Weight without accessories              kg           8.9
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 520 × 340 × 340
+    unit: mm
+    src: karcher-pi-14393000-20261211
+    loc: line 45
+    quote: Dimensions (L x W x H)                  mm           520 × 340 × 340
+    conf: high
+  boiler_capacity:
+    v: '1.2'
+    conf: high
+    unit: l
+    quote: Water capacity boiler                   l            1.2
+    src: karcher-pi-14393000-20261211
+    loc: line 41
+  heat_up_time:
+    v: '10'
+    conf: high
+    unit: min
+    quote: Heat-up time                            min          10
+    src: karcher-pi-14393000-20261211
+    loc: line 46
+status: stub
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    src: karcher-pi-14393000-20261211
+    loc: line 89
+    quote: HEPA filter*                         1 2.860-229.0     1 piece(s)           The HEPA high-performance filter (EN 1822:1998) can be
+    v: 2.860-229.0
+    conf: high

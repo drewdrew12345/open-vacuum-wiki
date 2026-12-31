@@ -1,0 +1,489 @@
+# royal family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: royal
+note: 'Family checklist for Royal Appliance Mfg. Co. metal/dealer vacuums and Royal-branded Europe manuals. Built 2026-11-05 from the Wayback Machine 1999-10-12 royalappliance.com
+  home (product .cfm links for the commercial, household, preferred and Pro-Series lines), the ManualsLib Royal vacuum-cleaner manuals index (product names / title attributes
+  only), and the Wikipedia Dirt Devil article for the historic Royal Prince (Model 157). Coverage 2026-11-09 adds OEM Procision 8000 and a single Procision RY7050 page (royal-procision-ry7050, following royal-procision-ry3050; OEM 7050 without RY held),
+  Smith collection historic 210/258/290/401, ManualsLib 2015 Centrixx TS / MAGNUM MPR 2, Vacuums and More printed Royal parts-diagram names (metal, RY dual-key vs Dirt Devil MRY*,
+  UR/CR/ER/RYC), and AAA Sew Vac East dealer titles for type wording. Hoover-identical FR50152 / UR30090 / UR30095 held. Dirt Devil already lives as brand dirtdevil (do not re-home). Riccar and Simplicity already have their
+  own brands (Tacony home floor care). Sanitaire is Bissell/Electrolux commercial, not Tacony. Manua.ls ''Royal'' is a paper-shredder brand and was not used. Amazon searches
+  returned empty shells; CPSC 403; AFP''s ~775 Royal model numbers were not bulk-copied. Coverage 2 (2026-11-18 ET; store folder royal-coverage-2026-11-18/ is a UTC stamp): Wayback
+  id_ royalvacuums.com OEM Commercial 1030Z / 1038Z product pages (titles Royal Vacuums Model 1030Z / 1038Z) plus Magento Item # CR5158Z (Royal Commercial Metal Upright). Magento
+  C1810010 / L2310 / FR50152 / UR30090 / UR30095 Hoover-identical held; MRY* and CR50005 / ER10000 Dirt Devil identical held; IA M5036/M5037 OCR is Infinity VS8 Turbo Loop
+  (dirtdevil-m5037 / royal-infinity-vs8-loop); Manua.ls /brand/royal remains paper shredders; live royalappliance.com / royalvacuums.com robots.txt HTTP 599 disallow_all — not bypassed.
+  Every new row is Tier C: model number/name as printed, a type only where the cited source
+  clearly names handheld/stick/canister/upright, never a spec. Coverage 3 (2026-11-21 ET; store folder royal-coverage-3-2026-11-21/ is a UTC stamp):
+  Wayback id_ dealer service-manual supplement adds 1030DZ, 2028, 2075RH, 2078, 4000RH, 4008, 501, 502, 5000, and RY8000 (type unknown; the form heading is a different line).
+  The commercial table of contents adds 089000 and aliases SR30010 / SR30015 / SR30017 onto existing LEXON S10 / S15 / S17. CP1000 and HD650 share the RY6500 parts span
+  (HD650 is already dirtdevil-hd650). 400RH, HD690, SR30018, and 4250 stay unconfirmed. tools/add_model.py refuses web.archive.org. Live royalvacuums.com / royalappliance.com robots 599,
+  tacony.com / vacuumland.org / fcc.gov robots 403, Amazon search page 1 prints RY6500 only, and CPSC /Recalls prints no Royal vacuum rows — not bypassed.'
+sources:
+  royal-aaasewvac-royal-vacuums-20261109:
+    kind: retailer_listing
+    era: both
+    url: https://aaasewvaceast.com/product-category/vacuums/royal-vacuums/
+  royal-eam-royal-schematics-20261109:
+    kind: retailer_listing
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-royal
+  royal-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/royal/vacuum-cleaner.html
+  royal-smithcollection-wayback-20261109:
+    kind: encyclopedia
+    era: historic
+    url: https://web.archive.org/web/20211026152523id_/http://smithcollection.altervista.org/royal.html
+  royal-wayback-2060-19991124:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/19991124081917/http://www.royalappliance.com:80/2060.cfm
+  royal-wayback-2160-19991124:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/19991124104940/http://www.royalappliance.com:80/2160.cfm
+  royal-wayback-brands-royal-asp-20020902:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20020902235057id_/http://www.royalappliance.com:80/brands/royal.asp
+  royal-wayback-home-19991012:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/19991012144900/http://www.royalappliance.com:80/
+  royal-wayback-manualslib-vacuum-20150105:
+    kind: manual_library
+    era: historic
+    url: https://web.archive.org/web/20150105023259id_/http://www.manualslib.com/brand/royal/vacuum-cleaner.html
+  royal-wayback-ry6000-19991012:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/19991012144900/http://www.royalappliance.com:80/ry6000.cfm
+  royal-wayback-royalvacuums-1030z-20021026:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20021026171418id_/http://www.royalvacuums.com/Commercial/1030Z.asp
+  royal-wayback-royalvacuums-1038z-20030206:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20030206010429id_/http://www.royalvacuums.com/Commercial/1038Z.asp
+  royal-wayback-royalvacuums-cr5158z-20150328:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20150328203041id_/http://www.royalvacuums.com/royal-commercial-metal-upright-18-inch-zip-bag
+  royal-wikipedia-dirt-devil:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Dirt_Devil
+  royal-wayback-sm-supplement-20130508:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130508124921id_/http://www.royalvacuums.com:80/Dealers/ServiceManuals/displayFile.aspx?id=C2196CD7-D985-4DFE-AC7F-61EF7F1B6C3C
+  royal-wayback-sm-toc-20130508:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130508120457id_/http://www.royalvacuums.com:80/Dealers/ServiceManuals/displayFile.aspx?id=D4D56B63-8BD9-4602-9D07-5026504C5087
+families:
+- family: Royal commercial metal line (1999 royalappliance.com)
+  models:
+  - model: '1010'
+    name: Royal 1010
+    src: royal-wayback-home-19991012
+  - model: '1030'
+    name: Royal 1030
+    src: royal-wayback-home-19991012
+  - model: '1050'
+    name: Royal 1050
+    src: royal-wayback-home-19991012
+  - model: '4150'
+    name: Royal 4150
+    src: royal-wayback-home-19991012
+- family: Royal household metal line (1999 royalappliance.com)
+  models:
+  - model: '2000'
+    name: Royal 2000
+    src: royal-wayback-home-19991012
+  - model: '2025'
+    name: Royal 2025
+    src: royal-wayback-home-19991012
+  - model: '2075'
+    name: Royal 2075
+    src: royal-wayback-home-19991012
+  - model: '4350'
+    name: Royal 4350
+    src: royal-wayback-home-19991012
+  - model: '4700'
+    name: Royal 4700
+    src: royal-wayback-home-19991012
+- family: Royal preferred line (1999 royalappliance.com)
+  models:
+  - model: '3000'
+    name: Royal 3000
+    src: royal-wayback-home-19991012
+  - model: '4000'
+    name: Royal 4000
+    src: royal-wayback-home-19991012
+  - model: '4750'
+    name: Royal 4750
+    src: royal-wayback-home-19991012
+- family: Royal Pro-Series (1999 royalappliance.com)
+  models:
+  - model: RY6000
+    name: Royal RY6000
+    src:
+    - royal-wayback-home-19991012
+    - royal-wayback-ry6000-19991012
+  - model: '2037'
+    name: Royal 2037
+    src: royal-wayback-home-19991012
+  - model: '2060'
+    name: Royal 2060
+    src:
+    - royal-wayback-home-19991012
+    - royal-wayback-2060-19991124
+  - model: '2160'
+    name: Royal 2160
+    src:
+    - royal-wayback-home-19991012
+    - royal-wayback-2160-19991124
+- family: Royal classic / named models (ManualsLib + Wikipedia)
+  models:
+  - model: Prince
+    name: Royal Prince
+    src:
+    - royal-manualslib-vacuum-cleaner
+    - royal-wikipedia-dirt-devil
+  - model: CAN VAC
+    name: Royal CAN VAC
+    src: royal-manualslib-vacuum-cleaner
+  - model: CAN VAC 02003
+    name: Royal CAN VAC 02003
+    src: royal-manualslib-vacuum-cleaner
+  - model: CAN VAC 02003WC
+    name: Royal CAN VAC 02003WC
+    src: royal-manualslib-vacuum-cleaner
+  - model: CAN VAC 03004
+    name: Royal CAN VAC 03004
+    src: royal-manualslib-vacuum-cleaner
+  - model: CAN VAC 03013
+    name: Royal CAN VAC 03013
+    src: royal-manualslib-vacuum-cleaner
+  - model: Dust Devil Deluxe
+    name: Royal Dust Devil Deluxe
+    src: royal-manualslib-vacuum-cleaner
+  - model: Dust Devil Standard
+    name: Royal Dust Devil Standard
+    src: royal-manualslib-vacuum-cleaner
+  - model: Power Pak
+    name: Royal Power Pak
+    src: royal-manualslib-vacuum-cleaner
+  - model: 4250VCT
+    name: Royal 4250VCT
+    src: royal-manualslib-vacuum-cleaner
+  - model: 85L450
+    name: Royal 85L450
+    src: royal-manualslib-vacuum-cleaner
+  - model: Procision RY3050
+    name: Royal Procision RY3050
+    src: royal-manualslib-vacuum-cleaner
+  - model: PROTEGE 7400 SERIES
+    name: Royal PROTEGE 7400 SERIES
+    src: royal-manualslib-vacuum-cleaner
+  - model: STICK VAC PLUS
+    name: Royal STICK VAC PLUS
+    src: royal-manualslib-vacuum-cleaner
+  - model: Gator
+    name: Royal Gator
+    src: royal-manualslib-vacuum-cleaner
+  - model: VERSO wet & dry
+    name: Royal VERSO wet & dry
+    src: royal-manualslib-vacuum-cleaner
+  - model: SR30020
+    name: Royal SR30020
+    src: royal-manualslib-vacuum-cleaner
+  - model: RY6826
+    name: Royal RY6826
+    src: royal-manualslib-vacuum-cleaner
+  - model: Vibe M091020V
+    name: Royal Vibe M091020V
+    src: royal-manualslib-vacuum-cleaner
+  unconfirmed:
+  - MRY7600 / MRY7910 / MRY7940 (ManualsLib lists under Royal; wiki already has Dirt Devil Tier C pages — not re-added under royal)
+  - 'Model 157 (Wikipedia: Royal Prince Model 157 — same machine as Prince page; not a second stub)'
+- family: Royal Europe named cylinders / cordless (ManualsLib; not Dirt Devil-prefixed)
+  models:
+  - model: LEXON S10
+    name: Royal LEXON S10
+    src: royal-manualslib-vacuum-cleaner
+  - model: LEXON S15
+    name: Royal LEXON S15
+    src: royal-manualslib-vacuum-cleaner
+  - model: LEXON S17
+    name: Royal LEXON S17
+    src: royal-manualslib-vacuum-cleaner
+  - model: Lexon S18
+    name: Royal Lexon S18
+    src: royal-manualslib-vacuum-cleaner
+  - model: LEXON S20
+    name: Royal LEXON S20
+    src: royal-manualslib-vacuum-cleaner
+  - model: Infinity Excell
+    name: Royal Infinity Excell
+    src: royal-manualslib-vacuum-cleaner
+  - model: Infinity UP1LIGHT
+    name: Royal Infinity UP1LIGHT
+    src: royal-manualslib-vacuum-cleaner
+  - model: Infinity V8 Series
+    name: Royal Infinity V8 Series
+    src: royal-manualslib-vacuum-cleaner
+  - model: Infinity VS8 Loop
+    name: Royal Infinity VS8 Loop
+    src: royal-manualslib-vacuum-cleaner
+  - model: Centrino Cleancontrol
+    name: Royal Centrino Cleancontrol
+    src: royal-manualslib-vacuum-cleaner
+  - model: Centrino SX3
+    name: Royal Centrino SX3
+    src: royal-manualslib-vacuum-cleaner
+  - model: Centrino X3.1
+    name: Royal Centrino X3.1
+    src: royal-manualslib-vacuum-cleaner
+  - model: Centec
+    name: Royal Centec
+    src: royal-manualslib-vacuum-cleaner
+  - model: Derby
+    name: Royal Derby
+    src: royal-manualslib-vacuum-cleaner
+  - model: Azury
+    name: Royal Azury
+    src: royal-manualslib-vacuum-cleaner
+  - model: Rebel 71
+    name: Royal Rebel 71
+    src: royal-manualslib-vacuum-cleaner
+  - model: Tempo
+    name: Royal Tempo
+    src: royal-manualslib-vacuum-cleaner
+  - model: Tempo M686
+    name: Royal Tempo M686
+    src: royal-manualslib-vacuum-cleaner
+  - model: Handy ultra
+    name: Royal Handy ultra
+    src: royal-manualslib-vacuum-cleaner
+  - model: M2012-2
+    name: Royal M2012-2
+    src: royal-manualslib-vacuum-cleaner
+  - model: M2881-0
+    name: Royal M2881-0
+    src: royal-manualslib-vacuum-cleaner
+  - model: M2881-7
+    name: Royal M2881-7
+    src: royal-manualslib-vacuum-cleaner
+  - model: M3310
+    name: Royal M3310
+    src: royal-manualslib-vacuum-cleaner
+  - model: M5030
+    name: Royal M5030
+    src: royal-manualslib-vacuum-cleaner
+  - model: M686-0
+    name: Royal M686-0
+    src: royal-manualslib-vacuum-cleaner
+  - model: M686-1
+    name: Royal M686-1
+    src: royal-manualslib-vacuum-cleaner
+  - model: M686-8
+    name: Royal M686-8
+    src: royal-manualslib-vacuum-cleaner
+  - model: M686-9
+    name: Royal M686-9
+    src: royal-manualslib-vacuum-cleaner
+  - model: m7020
+    name: Royal m7020
+    src: royal-manualslib-vacuum-cleaner
+  - model: M7021
+    name: Royal M7021
+    src: royal-manualslib-vacuum-cleaner
+  - model: M7021-2
+    name: Royal M7021-2
+    src: royal-manualslib-vacuum-cleaner
+  - model: M7021-5
+    name: Royal M7021-5
+    src: royal-manualslib-vacuum-cleaner
+  - model: M7099
+    name: Royal M7099
+    src: royal-manualslib-vacuum-cleaner
+  - model: M8424
+    name: Royal M8424
+    src: royal-manualslib-vacuum-cleaner
+  unconfirmed:
+  - M5020-0 … M5030-2 / M5028-* / M5029-* ManualsLib SKU-suffixed cylinder pages (variant flood; not listed as separate wiki models)
+  - M2881 / Dirt Devil Centrino Cleancontrol M2881-* (Dirt Devil-prefixed ManualsLib rows — already covered or belong under dirtdevil)
+  - cnister ry3000 (OCR typo on ManualsLib)
+  - metal upright / Vacuum Cleaner (generic ManualsLib rows without a model number)
+- family: Historic Royal (Smith collection Wayback)
+  models:
+  - model: '210'
+    name: Royal 210
+    src: royal-smithcollection-wayback-20261109
+  - model: '258'
+    name: Royal 258
+    src: royal-smithcollection-wayback-20261109
+  - model: '290'
+    name: Royal 290
+    src: royal-smithcollection-wayback-20261109
+  - model: '401'
+    name: Royal 401
+    src: royal-smithcollection-wayback-20261109
+  unconfirmed:
+  - Eatonia / Electro-Hygiene / Health Mor / Regal (Smith groups them under Royal as house brands; not Royal-branded whole machines)
+  - Royal Dirt Devil MVP 088210 (Dirt Devil-branded; wiki already has dirtdevil-m088210)
+- family: Royal Procision 7050 / 8000 (OEM 2002 brands/royal.asp)
+  models:
+  - model: Procision RY7050
+    name: Royal Procision RY7050
+    src: royal-eam-royal-schematics-20261109
+  - model: '8000'
+    name: Royal Procision 8000
+    src: royal-wayback-brands-royal-asp-20020902
+  unconfirmed:
+  - OEM Procision 7050 without RY prefix (held; same machine as royal-procision-ry7050; OEM prints "7050 and 8000")
+- family: ManualsLib 2015 Royal extras (Wayback)
+  models:
+  - model: Centrixx TS
+    name: Royal Centrixx TS
+    src: royal-wayback-manualslib-vacuum-20150105
+  - model: MAGNUM MPR 2
+    name: Royal MAGNUM MPR 2
+    src: royal-wayback-manualslib-vacuum-20150105
+- family: Vacuums and More Royal parts-diagram index (printed names, 2026-11-09)
+  models:
+  - {model: 1018Z, name: Royal 1018Z, src: royal-eam-royal-schematics-20261109}
+  - {model: '1020', name: Royal 1020, src: royal-eam-royal-schematics-20261109}
+  - {model: '1025', name: Royal 1025, src: royal-eam-royal-schematics-20261109}
+  - {model: 1028Z, name: Royal 1028Z, src: royal-eam-royal-schematics-20261109}
+  - {model: '1038', name: Royal 1038, src: royal-eam-royal-schematics-20261109}
+  - {model: '1040', name: Royal 1040, src: royal-eam-royal-schematics-20261109}
+  - {model: 1058Z, name: Royal 1058Z, src: royal-eam-royal-schematics-20261109}
+  - {model: 1059Z, name: Royal 1059Z, src: royal-eam-royal-schematics-20261109}
+  - {model: '2008', name: Royal 2008, src: royal-eam-royal-schematics-20261109}
+  - {model: '3008', name: Royal 3008, src: royal-eam-royal-schematics-20261109}
+  - {model: '4600', name: Royal 4600, src: royal-eam-royal-schematics-20261109}
+  - {model: '4650', name: Royal 4650, src: royal-eam-royal-schematics-20261109}
+  - {model: '9961', name: Royal 9961, src: royal-eam-royal-schematics-20261109}
+  - {model: 89130C, name: Royal 89130C, src: royal-eam-royal-schematics-20261109}
+  - {model: 89135C, name: Royal 89135C, src: royal-eam-royal-schematics-20261109}
+  - {model: '89137', name: Royal 89137, src: royal-eam-royal-schematics-20261109}
+  - {model: '97001', name: Royal 97001, src: royal-eam-royal-schematics-20261109}
+  - {model: CR5128Z, name: Royal CR5128Z, src: [royal-eam-royal-schematics-20261109, royal-aaasewvac-royal-vacuums-20261109]}
+  - {model: CR5130Z, name: Royal CR5130Z, src: [royal-eam-royal-schematics-20261109, royal-aaasewvac-royal-vacuums-20261109]}
+  - {model: CR50075, name: Royal CR50075, src: [royal-eam-royal-schematics-20261109, royal-aaasewvac-royal-vacuums-20261109]}
+  - {model: ER20000, name: Royal ER20000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY1000, name: Royal RY1000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY2000, name: Royal RY2000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY3000, name: Royal RY3000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY4000, name: Royal RY4000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY4001, name: Royal RY4001, src: royal-eam-royal-schematics-20261109}
+  - {model: RY5000, name: Royal RY5000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY5200, name: Royal RY5200, src: royal-eam-royal-schematics-20261109}
+  - {model: RY5300, name: Royal RY5300, src: royal-eam-royal-schematics-20261109}
+  - {model: RY5400, name: Royal RY5400, src: royal-eam-royal-schematics-20261109}
+  - {model: RY5500, name: Royal RY5500, src: royal-eam-royal-schematics-20261109}
+  - {model: RY6100, name: Royal RY6100, src: royal-eam-royal-schematics-20261109}
+  - {model: RY6400, name: Royal RY6400, src: royal-eam-royal-schematics-20261109}
+  - {model: RY6500, name: Royal RY6500, src: royal-eam-royal-schematics-20261109}
+  - {model: RY6900, name: Royal RY6900, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7000, name: Royal RY7000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7200, name: Royal RY7200, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7300, name: Royal RY7300, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7400, name: Royal RY7400, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7500, name: Royal RY7500, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7600, name: Royal RY7600, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7910, name: Royal RY7910, src: royal-eam-royal-schematics-20261109}
+  - {model: RY7940, name: Royal RY7940, src: royal-eam-royal-schematics-20261109}
+  - {model: RY8100, name: Royal RY8100, src: royal-eam-royal-schematics-20261109}
+  - {model: RY8200, name: Royal RY8200, src: royal-eam-royal-schematics-20261109}
+  - {model: RY8300, name: Royal RY8300, src: royal-eam-royal-schematics-20261109}
+  - {model: RY8400, name: Royal RY8400, src: royal-eam-royal-schematics-20261109}
+  - {model: RY8447, name: Royal RY8447, src: royal-eam-royal-schematics-20261109}
+  - {model: RY8500, name: Royal RY8500, src: royal-eam-royal-schematics-20261109}
+  - {model: RY8600, name: Royal RY8600, src: royal-eam-royal-schematics-20261109}
+  - {model: RY9000, name: Royal RY9000, src: royal-eam-royal-schematics-20261109}
+  - {model: RY9100, name: Royal RY9100, src: royal-eam-royal-schematics-20261109}
+  - {model: RY9200, name: Royal RY9200, src: royal-eam-royal-schematics-20261109}
+  - {model: RY9700, name: Royal RY9700, src: royal-eam-royal-schematics-20261109}
+  - {model: RY9750, name: Royal RY9750, src: royal-eam-royal-schematics-20261109}
+  - {model: RYC100, name: Royal RYC100, src: royal-eam-royal-schematics-20261109}
+  - {model: RYC200, name: Royal RYC200, src: royal-eam-royal-schematics-20261109}
+  - {model: RYC250, name: Royal RYC250, src: royal-eam-royal-schematics-20261109}
+  - {model: RYC300, name: Royal RYC300, src: royal-eam-royal-schematics-20261109}
+  - {model: UR30075, name: Royal UR30075, src: royal-eam-royal-schematics-20261109}
+  - {model: UR30080, name: Royal UR30080, src: [royal-eam-royal-schematics-20261109, royal-aaasewvac-royal-vacuums-20261109]}
+  - {model: UR30085, name: Royal UR30085, src: [royal-eam-royal-schematics-20261109, royal-aaasewvac-royal-vacuums-20261109]}
+  - {model: UR32200PC, name: Royal UR32200PC, src: royal-eam-royal-schematics-20261109}
+  - {model: UR38100, name: Royal UR38100, src: royal-eam-royal-schematics-20261109}
+  - {model: UR38200, name: Royal UR38200, src: royal-eam-royal-schematics-20261109}
+  - {model: UR38300, name: Royal UR38300, src: royal-eam-royal-schematics-20261109}
+  unconfirmed:
+  - '090 (short code; VRU image is Dirt Devil-branded)'
+  - 4250 (relation to existing 4250VCT unresolved)
+  - '4000 Residential Classic (same key as existing Royal 4000)'
+  - CR5128 (Z) / CR5130 (Z) headings (same printed SKUs as CR5128Z / CR5130Z)
+  - CP1000 (service-manual contents share pages 16-2 through 16-4 and MODELS TO FIT with RY6500 and HD650; not filed as a separate machine)
+  - SR30018 (table of contents labels MODEL SR30018 - LEXON S15 while the number looks like S18; not aliased)
+  - SR30020 (already present as royal-sr30020 / LEXON S20)
+  - RY3050 (already present as royal-procision-ry3050)
+  - FR50152 (held; same code as hoover-fr50152)
+  - UR30090 (held; same code as hoover-ur30090)
+  - UR30095 (held; same code as hoover-ur30095)
+- family: Royal coverage 2 OEM royalvacuums.com (Wayback 2002–2015; 2026-11-18)
+  models:
+  - {model: 1030Z, name: Royal 1030Z, src: royal-wayback-royalvacuums-1030z-20021026}
+  - {model: 1038Z, name: Royal 1038Z, src: royal-wayback-royalvacuums-1038z-20030206}
+  - {model: CR5158Z, name: Royal CR5158Z, src: royal-wayback-royalvacuums-cr5158z-20150328}
+  unconfirmed:
+  - 'C1810010 Conquest 18 Bagless Upright (Magento Item # C1810010; same code as hoover-guardsman-c1810010)'
+  - 'L2310 GUV ProGrade Garage Utility Vacuum (Magento Item # L2310; same code as hoover-l2310; page also prints Hoover clean)'
+  - Magento MRY6100 / MRY7940 / MRY4001 / MRY6500 / MRY7910 (Dirt Devil MRY prefix; not re-homed)
+  - Magento CR50005 / ER10000 (identical Dirt Devil SKUs; not re-homed)
+  - Magento M090 (short code; same hold as 090)
+  - IA M5036 / M5037 Infinity VS8 Turbo Loop (OCR N° de modelo M5036/M5037; dirtdevil-m5037 and royal-infinity-vs8-loop cover the machine; SKU-suffix flood not second stubs)
+  - IA title Infinity VS8 Eco vs OCR Infinity VS8 Turbo / M5036_M5037 (title/OCR mismatch; not added)
+  - IA Steam & Swing item is a Cuisinart espresso manual (wrong item; not used)
+  - IA Vaporex djvu.txt HTTP 599 (61 B); steam cleaner not added
+  - Commercial/1030Z.asp and 1038Z.asp sister of listed 1018Z/1028Z; existing royal-1030 / royal-1038 not aliased
+  - alt-only Model RY9000 / The Royal Model M7050 (html_to_text does not include alt; filename/GIF pattern; 7050 without RY still held; 2028 is now a supplement MODEL NO. row)
+  - Manua.ls /brand/royal recapture PX1201/CX10/ST80X/CX6/CX8/JS55 paper shredders
+- family: Royal coverage 3 dealer service manuals (Wayback 2013-05-08)
+  models:
+  - {model: 1030DZ, name: Royal 1030DZ, src: royal-wayback-sm-supplement-20130508}
+  - {model: '2028', name: Royal 2028, src: royal-wayback-sm-supplement-20130508}
+  - {model: 2075RH, name: Royal 2075RH, src: royal-wayback-sm-supplement-20130508}
+  - {model: '2078', name: Royal 2078, src: royal-wayback-sm-supplement-20130508}
+  - {model: 4000RH, name: Royal 4000RH, src: royal-wayback-sm-supplement-20130508}
+  - {model: '4008', name: Royal 4008, src: royal-wayback-sm-supplement-20130508}
+  - {model: '501', name: Royal 501, src: royal-wayback-sm-supplement-20130508}
+  - {model: '502', name: Royal 502, src: royal-wayback-sm-supplement-20130508}
+  - {model: '5000', name: Royal 5000, src: royal-wayback-sm-supplement-20130508}
+  - {model: RY8000, name: Royal RY8000, src: royal-wayback-sm-supplement-20130508}
+  - {model: '089000', name: Royal 089000, src: royal-wayback-sm-toc-20130508}
+  unconfirmed:
+  - 400RH (summary line next to 4000 and 4008; the detailed MODEL NO. row is 4000RH, now listed)
+  - HD650 (same sec16 pages 16-2 through 16-4 and MODELS TO FIT as RY6500 and CP1000; identical code already on dirtdevil-hd650)
+  - HD690 (quick-reference bag chart cell with RY6900; no MODEL NO. row)
+  - MRY1000 / MRY2000 (Airopro pages print the M prefix of existing royal-ry1000 / royal-ry2000; not second stubs)
+excluded:
+
+
+- Dirt Devil-prefixed ManualsLib rows under brand Royal (Dirt Devil already lives as data/models/dirtdevil; 694 pages)
+- Manua.ls /brand/royal is paper shredders (wrong Royal company) — not used
+- Manua.ls /brand/tacony has no vacuum product index — not used as a model list
+- Sanitaire (Manua.ls has 45 vacuum manuals) is Eureka/Electrolux then Bissell Commercial — not Tacony; not added under royal
+- Riccar and Simplicity already have their own brand folders (Tacony home floor care) — not re-homed under royal
+- Appliance Factory Parts Royal all-models list (~775 numbers) not bulk-imported (parts-store benchmark; terms forbid bulk copying per scale-plan §3); used only as a research
+  note that a large numeric catalog exists
+- Amazon.com Royal / Carpet Pro searches returned bot/empty shells — not used
+- CPSC search 403; fccid.io Royal Appliance vacuum search not usable as a model list
+- Wikipedia has no Royal Appliance article (404); Dirt Devil article used for Prince/157 history only
+- Identical SKUs already on dirtdevil (CR50005, CR5158, ER10000, M088210) not re-homed. M-prefix dual-key pairs kept (12 classic Royal vs dirtdevil-m*, 20 RY vs dirtdevil-mry*), following RY6000 / MRY6000; M1028Z and M1058Z are Dirt Devil counterparts of kept Royal 1028Z / 1058Z, not held.
+- MRY* AAA Sew Vac titles that already have dirtdevil pages (MRY6100 / MRY8200 / MRY8300) not re-added under royal; MRY6500 held with the MRY prefix
+- 'CR5158 (no Z) remains on dirtdevil-cr5158 and was not re-homed; Coverage 2 adds royal-cr5158z from OEM Magento Item # CR5158Z (18 Inch Zip Bag), Dirt Devil counterpart noted, not moved'
+- 2001 royalvacuums.com 1018/1028/1058/2008/2028/3008 HTML: model tokens are filename/GIF only (TITLE is Royal); identity taken from EAM printed names instead
+- Vacuums R-Us brand=royal API 97 names not bulk-imported (short codes 20/30/40/41/64/73/82 share an RY8500 schematic URL; filename/URL-only)
+- Live royalappliance.com / royalvacuums.com robots Disallow; tacony.com robots 403; Hospitality Net / AFP 403; Amazon 503 — not bypassed

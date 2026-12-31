@@ -1,0 +1,84 @@
+kind: model
+tier: B
+id: numatic-cv900
+brand: numatic
+name: Numatic CV900 / CVD900
+model_number:
+  v: CV900
+  src: numatic-auto-cv900
+  loc: JSON-LD
+  quote: 'title: CV900 / CVD900'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: wet_dry
+subtype: portable
+type_basis:
+  v: Professional Wet and Dry Vacuums
+  src: numatic-auto-cv900
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Professional Wet and Dry Vacuums > CV900'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-cv900
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '25.2'
+    unit: kg
+    src: numatic-auto-cv900
+    loc: spec table
+    quote: 'Weight: 25.2 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 490 mm x 800 mm x 890 mm
+    src: numatic-auto-cv900
+    loc: spec table
+    quote: 'Dimensions: 490 mm x 800 mm x 890 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Wet and Dry Cartridge Filter
+    src: numatic-auto-cv900
+    loc: spec table
+    quote: 'Filter Type: Wet and Dry Cartridge Filter'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 49 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Wet
+  value: 30 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/cv900/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - CV900
+sources:
+- numatic-auto-cv900
+status: partial

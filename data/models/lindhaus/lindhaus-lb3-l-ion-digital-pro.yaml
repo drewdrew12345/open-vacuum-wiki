@@ -1,0 +1,87 @@
+kind: model
+tier: B
+id: lindhaus-lb3-l-ion-digital-pro
+brand: lindhaus
+name: Lindhaus LB3 L-ion Digital pro
+model_number:
+  v: LB3 L-ion Digital pro
+  src: lindhaus-gap-lb3-l-ion
+  loc: og:title
+  quote: 'title: LB3 L-ion Digital pro - Lindhaus'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-03'
+  note: model name as printed in the title of the manufacturer's own page
+type: upright
+subtype: commercial
+type_basis:
+  v: Upright
+  src: lindhaus-gap-lb3-l-ion
+  loc: JSON-LD BreadcrumbList
+  quote: 'breadcrumb: Upright vacuums cleaners'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-03'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  cleaning_width_in:
+    v: '11.4'
+    unit: in
+    src: lindhaus-gap-lb3-l-ion
+    loc: spec table
+    quote: 'Working width-vacuum/brush: 11.4 in'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  voltage_v:
+    v: '36'
+    unit: V
+    src: lindhaus-gap-lb3-l-ion
+    loc: spec table
+    quote: 'Voltage: 36 DC V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+listed_attributes:
+- label: Working capacity
+  value: 5597 ft²/h
+- label: Bag capacity (three-layer microfibre bag)
+  value: 0,80 gal
+- label: Complete set of accessories included
+  value: Standard
+- label: Rotafil high-efficiency suction motor
+  value: 340 W
+- label: Water lift Min. Med. Max. power
+  value: 51.2-60.6-61.4 inH2O
+- label: Air flow Min. Med. Max. power
+  value: 61.4-72-84.7 CFM
+- label: Filtration level HEPA H13 filter at 0.3 μ
+  value: 99,97%
+- label: Battery charger
+  value: 41V DC - 4A V/Hz
+- label: Run-time Min. Med. Max power
+  value: 60-50-40 min
+- label: Battery recharging time
+  value: 90 min
+- label: Battery check with charge level indicator
+  value: Standard
+- label: Electronic overload control
+  value: Standard
+- label: Full bag/temperature
+  value: Auto cut off
+- label: Noise level Min. Med. Max.
+  value: 62-63-65 dB(A)
+- label: Total weight with battery
+  value: 5.7 lbs
+- label: Dimensions WxLxH
+  value: 11.4x7.1x48.4 in
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/lb3-l-ion/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - LB3 L-ion Digital pro
+sources:
+- lindhaus-gap-lb3-l-ion
+status: stub

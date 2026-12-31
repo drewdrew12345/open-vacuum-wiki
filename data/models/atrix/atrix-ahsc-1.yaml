@@ -1,0 +1,160 @@
+kind: model
+tier: A
+id: atrix-ahsc-1
+brand: atrix
+name: Atrix Lil’ Red AHSC-1
+model_number:
+  v: AHSC-1
+  conf: high
+  quote: '        Model: AHSC-1'
+  src: atrix-ahsc-1-manual-20261224
+  loc: line 5
+type: canister
+type_basis:
+  v: Canister Vacuum
+  conf: high
+  note: The manual gives the model on the cover and describes the Lil’ Red as a canister vacuum in the warranty on page 10.
+  quote: '        Model: AHSC-1'
+  src: atrix-ahsc-1-manual-20261224
+  loc: lines 5 and 364
+sources:
+- atrix-ahsc-1-manual-20261224
+status: partial
+family: atrix-ahsc-1-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 120
+    unit: V
+    conf: high
+    quote: '     120V, 60Hz, 10A, 1200W'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 7
+  rated_current_a:
+    v: 10
+    unit: A
+    conf: high
+    quote: '     120V, 60Hz, 10A, 1200W'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 7
+  filtration:
+    v: HEPA Filter Bag
+    conf: high
+    note: Atrix identifies the bag as HEPA. The motor filter is separate.
+    quote: 'NOT PICTURED: HEPA Filter Bag, Oval Dust Brush, Hard Floor Tool'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 143
+consumables:
+- kind: bag
+  name: HEPA filter bags (five-pack)
+  part_number:
+    v: AHLR-2
+    conf: high
+    quote: ' ***Atrix Part # for a 5 pack of replacement HEPA filter bags: AHLR-2***'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 293
+attachments:
+- name: Combination floor brush
+  ref:
+    quote: 1. Floor Brush combo
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 130
+- name: Telescopic wand
+  ref:
+    quote: 2. Telescopic Wand
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 131
+- name: Suction hose
+  ref:
+    quote: 5. Suction Hose
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 134
+- name: Crevice tool/brush
+  ref:
+    quote: 11. Crevice Tool/Brush
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 140
+- name: Furniture nozzle
+  ref:
+    quote: 12. Furniture Nozzle
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 141
+- name: Oval dust brush
+  ref:
+    quote: 'NOT PICTURED: HEPA Filter Bag, Oval Dust Brush, Hard Floor Tool'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 143
+- name: Hard floor tool
+  ref:
+    quote: 'NOT PICTURED: HEPA Filter Bag, Oval Dust Brush, Hard Floor Tool'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 143
+issues:
+- symptom: Suction drops
+  causes:
+  - cause: The HEPA bag may need replacing
+    fix: With the wand off the floor, set suction to MAX and turn the vacuum on. Check the bag indicator. If it turns red, turn the vacuum off, unplug it and replace the bag.
+  notes: Keep the HEPA bag and motor filter installed whenever you run the vacuum.
+  refs:
+  - quote: If the vacuum’s suction is reduced, this may be because the HEPA filter
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 267
+  - quote: bag needs changing. Raise the wand off the floor, set the suction force
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 268
+  - quote: regulation to MAX, switch on vacuum cleaner using the on/off button,
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 269
+  - quote: and keep an eye on the bag change indicator. If it is red, the HEPA filter
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 270
+  - quote: bag must be changed.
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 271
+  - quote: 1. Turn off and unplug cleaner.
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 273
+  - quote: Never operate the vacuum cleaner without the HEPA filter bag
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 259
+  - quote: or motor filter, otherwise the device could be damaged.
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 260
+maintenance:
+- task: Clean the motor filter
+  steps:
+  - Turn the vacuum off and unplug it. Locate the motor filter inside the bag compartment.
+  - Lift the holder out and rinse the filter in warm water. Let the filter dry completely.
+  - Put the dry filter back in its holder and reinstall the holder. Check that the HEPA bag and motor filter are in place before use.
+  refs:
+  - quote: 13. Turn off all controls before unplugging.
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 74
+  - quote: '   1. Do not leave appliance when plugged in. Unplug from outlet'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 32
+  - quote: '      when not in use and before servicing.'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 33
+  - quote: ' 1. The motor filter can be found in the dust bag container. It'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 299
+  - quote: ' 2. Pull the filter holder up out of the vacuum cleaner.'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 302
+  - quote: ' 3. Rinse the filter in warm water, and allow it to dry completely.'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 303
+  - quote: ' 4. Return the filter to the holder, and replace the filter holder in'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 307
+  - quote: '     the vacuum cleaner.'
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 308
+  - quote: Never operate the vacuum cleaner without the HEPA filter bag
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 259
+  - quote: or motor filter, otherwise the device could be damaged.
+    src: atrix-ahsc-1-manual-20261224
+    loc: line 260

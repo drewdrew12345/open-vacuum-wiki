@@ -1,0 +1,291 @@
+kind: model
+tier: A
+id: lindhaus-lw46-hybrid
+brand: lindhaus
+name: Lindhaus LW46 Hybrid
+model_number:
+  v: LW46 Hybrid
+  src: lindhaus-gap-lw46-hybrid-lw46-electric
+  loc: line 140
+  quote: 'LW46 Hybrid knows no obstacles because it adapts to any type of floor: marble, wood, terracotta ceramic, resins, quartz, etc. Pressure adjustment (standard) and a range of bristle rollers or with abrasive discs are available to fearlessly tackle any challenge.'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-03'
+type: floor_scrubber
+type_basis:
+  v: Scrubber dryer
+  src: lindhaus-gap-lw46-hybrid-lw46-electric
+  loc: line 140 and title
+  quote: 'LW46 Hybrid knows no obstacles because it adapts to any type of floor: marble, wood, terracotta ceramic, resins, quartz, etc. Pressure adjustment (standard) and a range of bristle rollers or with abrasive discs are available to fearlessly tackle any challenge.'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-03'
+  derived: Type from the manufacturer title “LW46 Hybrid – Scrubber dryer” paired with the model at line 140.
+specs:
+  cleaning_width_in:
+    v: '20.5'
+    unit: in
+    src: lindhaus-gap-lw46-hybrid-lw46-electric
+    loc: line 109
+    quote: Working width - vacuum     20.5 in
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+    note: Vacuum working width. The brush width is 18.1 inches.
+  motor_power_w:
+    v: '540'
+    unit: W
+    src: lindhaus-gap-lw46-hybrid-lw46-electric
+    loc: line 118
+    quote: Input power     540 W
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+    note: Total input power. The suction motor alone is rated at 360 W.
+  cord_length_ft:
+    v: '49.2'
+    unit: ft
+    src: lindhaus-gap-lw46-hybrid-lw46-electric
+    loc: line 121, model line 95
+    quote: Power cord length     49.2 ft
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  water_lift_in:
+    v: '49.2'
+    unit: in H2O
+    src: lindhaus-gap-lw46-hybrid-lw46-electric
+    loc: line 122
+    quote: Water lift     49.2 inH2O
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  airflow_cfm:
+    v: '74.1'
+    unit: CFM
+    src: lindhaus-gap-lw46-hybrid-lw46-electric
+    loc: line 123, model line 95
+    quote: Air flow     74.1 CFM
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  sound_dba:
+    v: '68'
+    unit: dB(A)
+    src: lindhaus-gap-lw46-hybrid-lw46-electric
+    loc: line 128, model line 95
+    quote: Noise level     68 dB(A)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+listed_attributes:
+- label: Working width - brush
+  value: 18.1 in
+- label: Working capacity
+  value: 16150 ft²/h
+- label: Solution tank capacity
+  value: 2.6 gal
+- label: Recovery tank capacity
+  value: 3.4 gal
+- label: Brush rotation speed
+  value: 1200 rpm
+- label: Base height
+  value: 9 in
+- label: Weight on handle with full tank
+  value: 0 lbs
+- label: Voltage/Frequency
+  value: 24 DC V/Hz
+- label: Rotafil high-efficiency suction motor
+  value: 360 W
+- label: Rotafil top-performance brush motor
+  value: 150 W
+- label: Electronic overload control
+  value: Standard
+- label: Electronic pump control
+  value: Standard
+- label: Water dosing
+  value: Pump
+- label: Protection class
+  value: IPX4
+- label: Total weight
+  value: 133.1 lbs
+- label: Dimensions WxLxH
+  value: 19.9x23.6x47.2 H in
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/lw46-hybrid-lw46-electric/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - LW46 Hybrid
+sources:
+- lindhaus-gap-lw46-hybrid-lw46-electric
+- lindhaus-lw46-hybrid-guide-20261230-654
+status: partial
+consumables:
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    v: Filter motor protection
+    conf: high
+    src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 717
+    quote: LH 31   Filter motor protection       LW 86    Plate block spring              LH 144   Bridge double transm.        LH 198   Clip squeegee (20pcs)
+- kind: filter
+  name: Pump filter
+  standard_fit:
+    v: Pump filter
+    conf: high
+    src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 723
+    quote: LH 37   Gasket tube entrance          LH 91                                    LH 149   Pump filter                  LH 203   Water sensor
+maintenance:
+- task: Empty the recovery tank
+  steps:
+  - Empty the front recovery tank after use. Use the upper and lower handles to tip it and rinse it with clean water each time.
+  refs:
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 505
+    quote: '         B. Empty the recovery front tank        recupero utilizzando l’impugnatura         Tank entfernen.                          récupération en le tenant par les deux           recuperación sujetándolo por las dos'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 506
+    quote: '         by using the top and lower handle       superiore e quella inferiore per           B. Den vorderen Schmutzwassertank        poignées supérieure et inférieure afin           empuñaduras superior e inferior por un'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 507
+    quote: '         to rotate it easily Rinse it with       ruotarlo più agevolmente.                  leeren. Mit Hilfe des oberen und         d’effectuer l’opération plus aisément.           fácil manejo. Enjuagar con agua limpia'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 508
+    quote: '         clean water any time you empty.         Risciacquarlo con acqua pulita ogni        unteren Handgriffs kann er leichter      Le rincer à l’eau propre chaque fois qu’il       cada vez que vacien el depósito.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 509
+    quote: '                                                 volta che viene svuotato.                  abgedreht werden. Nach jeder Leerung     est vidé.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 510
+    quote: '         Never leave the water tank              Non lasciare mai il serbatoio di           mit sauberes Wasser ausspülen.           Ne jamais laisser le réservoir de                Nunca se debe dejar el depósito de'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 511
+    quote: '         with dirty water inside after           recupero con acqua sporca              Den Schmutzwassertank nach der               récupération avec de l’eau sale à                recuperación con agua sucia en el'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 512
+    quote: '         use to avoid the development            dentro dopo l’uso per evitare lo       Benützung niemals mit                        l’intérieur pour éviter le                       interior después de su uso para'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 513
+    quote: '         of bacteria and offensive odour         sviluppo di battery e odori            schmutzigem Wasser stehen lassen             développement de bactéries et de                 evitar el desarrollo de bacterias y'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 514
+    quote: '         inside the tank.                        sgradevoli.                            um die Entwicklung von Bakterien             mauvaises odeurs.                                malos olores.'
+- task: Clean the motor protection filter
+  steps:
+  - Unplug the machine and turn the orange switch to 0. The motor filter sits in the float assembly above the recovery tank.
+  - Wash and rinse the filter and squeeze it out. Let it dry completely. Replace a damaged filter and always fit the filter before running the machine.
+  refs:
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 562
+    quote: '    Always disconnect the plug and            Staccare sempre la spina dalla presa         den netzkabel immer aus der steckdose        Toujours debrancher le cable               Desconecte siempre el cable antes de'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 563
+    quote: '    make sure the main switch orange          di corrente e fare attenzione che            ziehen, wenn die maschine weggeräumt         d’alimentation pour remiser                llevar a cabo-cualquier mantenimiento.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 564
+    quote: '    is in “0” position before any             l’interruttore generale arancio sia in       oder gewartet wird.                          l’appareil ou proceder, sur celui-'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 565
+    quote: '    maintenance.                              posizione “0” prima di qualsiasi                                                          ci, a des travaux d’entretien.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 527
+    quote: '         5. WASHING THE MOTOR                    5. LAVAGGIO DEL FILTRO                     5. AUSWASCHEN DES                        5. LAVAGE DU FILTRE                              5. LAVADO DEL FILTRO'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 528
+    quote: '         PROTECTION FILTERS                      PROTEZIONE MOTORE                          MOTORSCHUTZFILTERS                       PROTECTION MOTEUR                                PROTECCION MOTOR'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 529
+    quote: '         The filter is located in the            Il filtro è posto nel porta                Der Filter befindet sich im              Le filtre est placé dans le porte-               El filtro está en el portafiltro/flotador'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 530
+    quote: '         filter/float system on top of the       filtro/galleggiante sopra il serbatoio     Filter/Schwimmergehäuse oberhalb des     filtre/flotteur sur le réservoir de              encima del depósito de recuperación.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 531
+    quote: '         recovery tank.                          di recupero.                               Schmutzwassertanks.                      récupération.                                    Girar en sentido antihorario y'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 536
+    quote: '         Wash, rinse and squeeze the filter      filtro.                                    und den Filter entfernen.                Le laver et le tordre bien. S’il est abimé,      Lavar y estrujar bien el filtro. Si está'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 537
+    quote: '         to dry it completely. If damaged,       Lavarlo e strizzarlo bene. Se              Auswaschen und gut auswringen. Falls     le remplacer.                                    dañado, sustituirlo.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 538
+    quote: '         replace it.                             danneggiato, sostituirlo.                  beschädigt, ersetzen.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 539
+    quote: '         Never work without the motor            Non lavorare mai senza il filtro           Niemals ohne montierten                  Ne pas travailler sans que le filtre             Nunca se debe trabajar sin el filtro'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 540
+    quote: '         protection filter in place.             protezione motore montato.                 Motorschutzfilter arbeiten.              protecteur moteur soit en place.                 protección motor montado.'
+- task: Service the pump filters
+  steps:
+  - Remove the tank. Take out the plastic filter and light blue sponge filter. Wash both A filters every three uses and replace the B filters when needed. Fit a new filter kit at least twice a year.
+  refs:
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 542
+    quote: '         6. WASHING THE PUMP                     6. LAVAGGIO DEI FILTRI                     6. AUSWASCHEN DER PUMPEN-                5. LAVAGE DES FILTRES                            5.LIMPIEZA DE LOS FILTROS'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 543
+    quote: '         PROTECTION FILTERS                      PROTEZIONE POMPA                           SCHUTZ FILTER                            PROTECTION POMPE                                 PROTECCIÓN BOMBA'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 545
+    quote: '         Remove the water tank.                  Rimuovere il serbatoio.                    Den Tank entfernen.                      Enlever le réservoir.                            Quitar el depósito.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 546
+    quote: '         With a punch, remove the plastic        Con una pinza, sfilare il filtro in        Mit einer Zange den Plastikfilter        A l’aide d’une pince, enlever le filtre en       Por medio de una pinza, quitar el filtro'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 547
+    quote: '         filter and consequently the light       plastica e di conseguenza il filtro in     entfernen und demzufolge den             plastique et ensuite le filtre en éponge         de plástico y luego el filtro esponja'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 548
+    quote: '         blue sponge filter.                     spugna azzurro.                            hellblauen Schwammfilter.                bleu.                                            azul.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 549
+    quote: '         Wash both filters A every 3 times       Lavare bene entrambi i filtri A ogni       Beide Filter A jeweils nach drei         Laver bien les deux filtres A toutes les         Limpiar bien ambos filtros A cada 3'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 550
+    quote: '         you use the machine and replace         tre volte la macchina viene usata e        Anwendungen der Maschine                 trois fois que la machine est utilisée et        veces que utilizan la máquina y'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 551
+    quote: '         the filters B if necessary.             sostituire il filtro B se necessario.      auswaschen und den Filter B falls        remplacer le kit filtre B, si nécessaire.        reemplazar el filtro B si es necesario.'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 556
+    quote: '         Filter kit needs to be replaced at      Il kit filtri deve essere sostituito       Filter öfter verstopfen.                 être remplacé au moins deux fois par an.         reemplazado por lo menos dos veces al'
+  - src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 557
+    quote: '         least twice a Year.                     almeno due volte l’anno.                   Der Filter-Kitt sollte wenigstens                                                         año.'
+family: lindhaus-lw46-hybrid-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: battery
+  name: Optima battery
+  replacement_name:
+    v: Optima battery YT27
+    conf: high
+    src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 692
+    quote: LH 8    Microswitch brush motor       LH 63    Tube inlet squeegee             LH 117   Circuit board                LH 171   Optima battery YT27
+    note: "Diagram reference LH 171."
+- category: brush_roll
+  name: Soft black roller
+  replacement_name:
+    v: Black roller SOFT
+    conf: high
+    src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 687
+    quote: LH 3    Switch pump                   LH 58    Wheel side squeegee (20pcs)     LH 109   Water distribution channel   LH 165   Nut M10 AB (20pcs)           Black roller SOFT (optinal)
+    note: Optional roller for the LW 46 Hybrid.
+- category: brush_roll
+  name: Red roller of intermediate firmness
+  replacement_name:
+    v: Red brush roller INTERMEDIATE
+    conf: high
+    src: lindhaus-lw46-hybrid-guide-20261230-654
+    loc: line 699
+    quote: LH 15   Cord clamp                    LH 70    Hose suction                    LH 124   Bridge lever                 LH 180   Cord block                   Red brush roller INTERMEDIATE (standard)
+    note: The Hybrid guide shows this as the standard roller.

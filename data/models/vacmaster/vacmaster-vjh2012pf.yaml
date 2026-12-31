@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: vacmaster-vjh2012pf
+brand: vacmaster
+name: Vacmaster VJH2012PF
+model_number:
+  v: VJH2012PF
+  src: vacmaster-vjh2012pf-oem-20261211
+  quote: '             VJH2012PF 1101'
+  conf: high
+  loc: line 13
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '20'
+    src: vacmaster-vjh2012pf-oem-20261211
+    loc: line 11
+    quote: '                20 Gallon'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vjh2012pf-oem-20261211
+    loc: line 401
+    quote: This Wet/Dry Vac has blowing capabilities. To use the blower feature follow the instructions listed.
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vjh2012pf-oem-20261211
+status: stub
+family: vacmaster-vjh2012pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vjh2012pf-oem-20261211
+    loc: line 593
+    quote: '   15     551030114       Cartridge Filter                  1'
+    v: '551030114'
+    conf: high
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: vacmaster-vjh2012pf-oem-20261211
+    loc: line 595
+    quote: '   17     551002118       Foam Filter                       1'
+    v: '551002118'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vjh2012pf-oem-20261211
+    loc: line 524
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vjh2012pf-oem-20261211
+    loc: line 525
+    quote: 3. Allow filter to air dry before installing and using again.

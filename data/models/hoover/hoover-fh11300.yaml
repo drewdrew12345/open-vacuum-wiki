@@ -1,0 +1,165 @@
+kind: model
+tier: A
+id: hoover-fh11300
+brand: hoover
+name: Hoover Spotless Portable Carpet & Upholstery Cleaner FH11300
+model_number:
+  v: FH11300
+  conf: high
+  quote: 'Model #:FH11300'
+  src: hoover-ca-fh11300-20261211
+  loc: line 69
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: hoover-ca-fh11300-20261211
+  loc: line 69 and title
+  quote: 'Model #:FH11300'
+  conf: high
+subtype: portable_spot
+region: US
+listed_attributes:
+- label: Spot Sprayer
+  value: 'Yes'
+- label: Accessories Included
+  value: Antimicrobial Rubber Nub Tool,Cleaning Solution
+- label: Motor Warranty
+  value: 2 Year(s)
+- label: Safety Rated
+  value: UL
+- label: Cleaning Solutions Included
+  value: 4oz Expert Clean Gel,8oz Expert Clean
+- label: Removable Solution Tank
+  value: 'Yes'
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Tank System
+  value: Dual Tank System
+- label: Water Level Indicator
+  value: 'Yes'
+- label: Ready to Use Hose
+  value: 'Yes'
+- label: Assembled Unit Depth
+  value: 9.72 In
+- label: Assembled Unit Height
+  value: 15.04 In
+- label: Assembled Unit Width
+  value: 13.94 In
+- label: Lightweight
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/spotless-portable-carpet-upholstery-cleaner
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH11300
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh11300
+- hoover-ca-fh11300-20261211
+- hoover-p4-fh11300-hoover-user-manual
+status: stub
+family: hoover-fh11300-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '51'
+    unit: oz
+    src: hoover-auto-fh11300
+    loc: line 372, model line 332
+    quote: Clean Water Capacity51 Ounces
+    conf: high
+  dirty_tank_capacity:
+    v: '36'
+    unit: oz
+    src: hoover-auto-fh11300
+    loc: line 373, model line 332
+    quote: Dirty Water Capacity36 Ounces
+    conf: high
+  cord_length_ft:
+    v: '14'
+    unit: ft
+    src: hoover-auto-fh11300
+    loc: line 381, model line 332
+    quote: Cord Length14 Ft
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: hoover-auto-fh11300
+    loc: line 382, model line 332
+    quote: Hose Length5 Ft
+    conf: high
+  motor_current_a:
+    v: '3.5'
+    unit: A
+    src: hoover-auto-fh11300
+    loc: line 383, model line 332
+    quote: Motor Amps3.5 Amps
+    conf: high
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - After each use, empty the dirty water tank and rinse it with fresh water through the quick cap.
+  refs:
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 341
+    quote: '                                                    a. EMPTY DIRTY WATER TANK. You can empty and rinse the tank through the'
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 342
+    quote: '                                                       quick cap on the top of the tank or by turning the cap on the bottom counter'
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 347
+    quote: 'Note: During normal use, debris may                 d. Turn unit on and push the open end of the hose into yellow self-clean port on'
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 348
+    quote: accumulate inside of dirty water tank. In              the back of the unit for 5-10 seconds only. DO NOT PRESS TRIGGER. The
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 349
+    quote: order to keep your unit functioning properly,          clean water from the clean water tank will rush through the hose, effectively
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 350
+    quote: rinse out your dirty water tank with fresh             cleaning and removing the odor causing bacteria left in the hose.
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 351
+    quote: water after each use.
+- task: Flush the hose
+  steps:
+  - Empty and refit the dirty water tank. Add warm water to the small mess line in the clean tank and detach the tool from the hose.
+  - Turn the cleaner on. Hold the hose end in the yellow cleaning port for only 5–10 seconds without squeezing the trigger. Repeat as needed, then switch off.
+  refs:
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 340
+    quote: '                                                1   Clean your hose using Hoover exclusive Self-Clean technology:'
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 341
+    quote: '                                                    a. EMPTY DIRTY WATER TANK. You can empty and rinse the tank through the'
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 342
+    quote: '                                                       quick cap on the top of the tank or by turning the cap on the bottom counter'
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 343
+    quote: appliance is not working as it should, has             clockwise. Replace back onto the unit.
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 345
+    quote: or dropped into water, take it to a service         b. Add warm water to the small mess fill line on the clean water tank.
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 346
+    quote: center prior to continuing use.                     c. Remove any cleaning tool/attachment from the hose.
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 347
+    quote: 'Note: During normal use, debris may                 d. Turn unit on and push the open end of the hose into yellow self-clean port on'
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 348
+    quote: accumulate inside of dirty water tank. In              the back of the unit for 5-10 seconds only. DO NOT PRESS TRIGGER. The
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 349
+    quote: order to keep your unit functioning properly,          clean water from the clean water tank will rush through the hose, effectively
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 350
+    quote: rinse out your dirty water tank with fresh             cleaning and removing the odor causing bacteria left in the hose.
+  - src: hoover-p4-fh11300-hoover-user-manual
+    loc: line 352
+    quote: '                                                    e. Repeat process as needed and turn off the unit when hose is fully clean.'

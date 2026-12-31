@@ -1,0 +1,152 @@
+kind: model
+tier: A
+id: bissell-3861p
+brand: bissell
+name: BISSELL SpotClean™ Professional
+model_number:
+  v: 3861P
+  conf: high
+  quote: Model Number 3861P
+  src: bissell-au-3861p-20261211
+  loc: line 102
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-3861p-20261211
+- bissell-3861f-guide-20261230-75
+status: stub
+region: AU
+family: bissell-3861p-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '400'
+    unit: W
+    src: bissell-au-3861p-20261211
+    loc: lines 148 and 149, model line 147
+    quote: Wattage 400w
+    conf: high
+  clean_tank_capacity:
+    v: '950'
+    unit: ml
+    src: bissell-au-3861p-20261211
+    loc: lines 154 and 155, model line 147
+    quote: Clean Tank Capacity 950ml
+    conf: high
+  dirty_tank_capacity:
+    v: '850'
+    unit: ml
+    src: bissell-au-3861p-20261211
+    loc: lines 156 and 157, model line 147
+    quote: Dirty Water Tank Capacity 850ml
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-3861p-20261211
+    loc: lines 152 and 153, model line 147
+    quote: Power Cord Length 4.5m
+    conf: high
+maintenance:
+- task: Empty the dirty tank at MAX
+  steps:
+  - Turn off and unplug. Tilt the tank out and pull up on the lid. Empty and rinse it.
+  - Fit the lid, seat the bottom first and push the top in until it clicks.
+  refs:
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 295
+    quote: 1. Empty tank when water         2. Turn OFF and unplug          3. Remove dirty water tank by
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 296
+    quote: reaches “MAX” line. Do not       machine.                        tilting outward and carry to a
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 297
+    quote: let water level fill above the                                   disposal area. Pull up on dirty
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 298
+    quote: MAX line.                                                        tank lid to remove.
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 308
+    quote: 4. Pour out dirty water and      5. Reinstall tank lid.          6. Insert bottom of tank first
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 309
+    quote: rinse tank.                                                      and push top of tank toward
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 310
+    quote: '                                                                 machine until it clicks into'
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 311
+    quote: '                                                                 place.'
+- task: Rinse tools before storage
+  steps:
+  - Switch off and unplug. Press the release above the grip and slide the tool straight off without twisting.
+  - Rinse tools under running water and leave them to dry.
+  refs:
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 323
+    quote: ' 1. Turn OFF and unplug                      2. To disconnect tools, push                 3. Select models with Self-'
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 324
+    quote: ' machine.                                    down on button above hose                    Cleaning Tough Stain Tool:'
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 325
+    quote: '                                             grip and pull straight off. (Do              Remove tool lens and rinse.'
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 326
+    quote: '                                             NOT twist tool to remove it.)'
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 331
+    quote: ' 4. Rinse tools under clean,                 5. When finished using the product, wrap cord and hose for'
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 332
+    quote: ' running water. Allow tools to               storage. Store indoors in a dry location where product is not'
+  - src: bissell-3861f-guide-20261230-75
+    loc: line 333
+    quote: ' dry.                                        likely to get damaged.'
+parts:
+- name: Dirt tank assembly
+  category: recovery_tank
+  part_number:
+    v: '1641363'
+    src: bissell-au-products-p1
+    loc: store record 8866022949108, fit list
+    quote: '1641363'
+    conf: high
+  notes: 'Store title: SpotClean™ Dirt Tank Assembly'
+- name: Dirt tank gasket
+  category: seal
+  part_number:
+    v: '1641362'
+    src: bissell-au-products-p1
+    loc: store record 8866020393204, fit list
+    quote: '1641362'
+    conf: high
+  notes: 'Store title: SpotClean™ Dirt Tank Gasket, Black'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1641366'
+    src: bissell-au-products-p1
+    loc: store record 8866006106356, fit list
+    quote: '1641366'
+    conf: high
+  notes: 'Store title: SpotClean™ Hose Assembly'
+- name: Clean tank cap
+  category: other
+  part_number:
+    v: '1641367'
+    src: bissell-au-products-p1
+    loc: store record 8866002698484, fit list
+    quote: '1641367'
+    conf: high
+  notes: 'Store title: SpotClean™ Clean Tank Cap'
+- name: Clean tank assembly
+  category: solution_tank
+  part_number:
+    v: '1641365'
+    src: bissell-au-products-p1
+    loc: store record 8866000142580, fit list
+    quote: '1641365'
+    conf: high
+  notes: 'Store title: SpotClean™ Clean Tank Assembly'

@@ -1,0 +1,78 @@
+kind: model
+id: milwaukee-0920-20
+brand: milwaukee
+family: milwaukee-m18-fuel-wet-dry
+name: Milwaukee M18 FUEL 0920-20 wet/dry vacuum
+model_number:
+  v: 0920-20
+  src: milwaukee-0930-manual
+  loc: line 181
+  quote: '                                                                    Cat. No. 0920-20'
+  conf: high
+type: wet_dry
+type_basis:
+  v: WET/DRY VACUUM
+  src: milwaukee-0930-manual
+  loc: line 168
+  quote: '                                                                9 Gallon Wet/Dry Vacuum Tank included with 0920-20 only.'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: cordless_tool
+region: US
+variants: []
+specs:
+  tank_capacity_gal:
+    v: '9'
+    src: milwaukee-0930-manual
+    loc: line 168
+    quote: '                                                                9 Gallon Wet/Dry Vacuum Tank included with 0920-20 only.'
+    conf: high
+    unit: gal
+consumables:
+- kind: bag
+  name: Fleece dust bag
+  part_number:
+    src: milwaukee-0930-manual
+    loc: line 428
+    quote: '                         freely, and the suction does ticles. (Use Cat. No. 49-90-1989 for 0920-20 and'
+    v: 49-90-1989
+    conf: high
+- kind: filter
+  name: Wet pickup foam filter
+  part_number:
+    src: milwaukee-0930-manual
+    loc: line 436
+    quote: the foam filter (Single pack, Cat. No. 49-90-1990).
+    v: 49-90-1990
+    conf: high
+- kind: filter
+  name: High efficiency dry filter
+  standard_fit:
+    src: milwaukee-0930-manual
+    loc: line 326
+    quote: Use the high efficiency filter for dry pickup only. Use 2. To use as a blower, insert the large end of hose
+    v: high efficiency filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the high efficiency filter
+  steps:
+  - After washing the high efficiency filter with water, let it dry for 24 hours before use. Replace a damaged filter or one that reduces suction.
+  refs:
+  - src: milwaukee-0930-manual
+    loc: line 504
+    quote: If cleaning high efficiency filters with water, let filter
+  - src: milwaukee-0930-manual
+    loc: line 505
+    quote: dry 24 hours before using with vacuum. Replace filter         Compatible with 0930-20 Wet/Dry Vacuum
+  - src: milwaukee-0930-manual
+    loc: line 506
+    quote: if damaged or suction decreases (Dry filters single           0922-20       6 Gallon Wet/Dry Vacuum Tank
+inherit_from_family: false
+accuracy: sourced
+sources:
+- milwaukee-0930-manual
+status: stub
+todo:
+- 'Unverified: the cleaning-method claim has no full line that names only this model, so it is not kept.'

@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: bissell-3988
+brand: bissell
+family: bissell-3988-family
+name: "BISSELL CleanView Max Lift Off Vacuum 3988"
+model_number:
+  v: "3988"
+  src: bissell-thd-3988-20261211
+  loc: line 5
+  quote: "MODEL 3988"
+  conf: high
+type: upright
+type_basis:
+  v: "upright vacuum"
+  src: bissell-thd-3988-20261211
+  loc: lines 5 and 3
+  quote: "MODEL 3988"
+  conf: high
+sources:
+- bissell-wayback-cdx-product-urls
+- bissell-thd-3988-20261211
+status: stub
+consumables:
+- kind: filter
+  name: Pre-motor foam filter
+  standard_fit:
+    src: bissell-thd-3988-20261211
+    loc: line 214
+    quote: 1. Press the dirt tank release              2. Lift release latch to access             3. Remove foam filter from lid.
+    v: foam filter
+    conf: high
+- kind: filter
+  name: Pleated filter
+  standard_fit:
+    src: bissell-thd-3988-20261211
+    loc: line 79
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months.'
+    v: pleated filter
+    conf: high
+  interval:
+    src: bissell-thd-3988-20261211
+    loc: line 79
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months.'
+    v: 6 months
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-thd-3988-20261211
+    loc: line 261
+    quote: ' and unscrew six (6) Phillips-     on its end and spinning; it          by looping belt over the gear'
+    v: belt
+    conf: high
+maintenance:
+- task: Care for the foam and pleated filters
+  steps:
+  - Hand-wash the foam filter in warm water and rinse it thoroughly. Allow 24 hours for drying.
+  - Do not wash the pleated filter. Replace it every six months.
+  refs:
+  - src: bissell-thd-3988-20261211
+    loc: line 79
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months.'
+  - src: bissell-thd-3988-20261211
+    loc: line 214
+    quote: 1. Press the dirt tank release              2. Lift release latch to access             3. Remove foam filter from lid.
+  - src: bissell-thd-3988-20261211
+    loc: line 226
+    quote: 4. Hand wash in warm water                  5. Reinstall foam filter and                 6. Place dirt tank back on
+  - src: bissell-thd-3988-20261211
+    loc: line 227
+    quote: and rinse well; mild detergent              close lid.                                   vacuum and press firmly until
+  - src: bissell-thd-3988-20261211
+    loc: line 228
+    quote: may be used if desired. Let dry                                                          it clicks into place.
+  - src: bissell-thd-3988-20261211
+    loc: line 229
+    quote: for 24 hours before reinstalling.

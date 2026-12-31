@@ -1,0 +1,128 @@
+kind: model
+tier: A
+id: karcher-1-628-190-0
+brand: karcher
+name: Kärcher WD 3 P S V-17/4/20 1.628-190.0
+model_number:
+  v: WD 3 P S V-17/4/20
+  src: karcher-pi-16281900-20261127
+  loc: p.1
+  quote: 'Wet and dry vacuum cleaner WD 3 P S V-17/4/20: Equipped with a 17-liter stainless steel container, an integrated power outlet'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet and dry vacuum cleaner
+  src: karcher-pi-16281900-20261127
+  loc: p.1
+  quote: 'Wet and dry vacuum cleaner WD 3 P S V-17/4/20: Equipped with a 17-liter stainless steel container, an integrated power outlet'
+  conf: high
+sources:
+- karcher-int-16281900
+- karcher-pi-16281900-20261127
+status: partial
+specs:
+  motor_power_w:
+    quote: 'Rated input power                   W            1000                               Suction hose type: With curved handle'
+    src: karcher-pi-16281900-20261127
+    loc: p.1
+    v: '1000'
+    conf: high
+    unit: W
+  sealed_pressure:
+    quote: Vacuum                              mbar         max. 230
+    src: karcher-pi-16281900-20261127
+    loc: p.1
+    v: max. 230
+    conf: high
+    unit: mbar
+    note: "Maximum vacuum."
+  airflow_ls:
+    quote: Air flow                            l/s          max. 45
+    src: karcher-pi-16281900-20261127
+    loc: p.1
+    v: max. 45
+    conf: high
+    unit: l/s
+    note: "Maximum airflow."
+  voltage_v:
+    quote: Voltage                             V            220 – 240
+    src: karcher-pi-16281900-20261127
+    loc: p.1
+    v: 220 – 240
+    conf: high
+    unit: V
+  sound_dba:
+    quote: Sound pressure level                dB(A)        74
+    src: karcher-pi-16281900-20261127
+    loc: p.1
+    v: '74'
+    conf: high
+    unit: dB(A)
+  weight_kg:
+    quote: Weight without accessories          kg           5.2
+    src: karcher-pi-16281900-20261127
+    loc: p.1
+    v: '5.2'
+    conf: high
+    unit: kg
+  dimensions:
+    src: karcher-pi-16281900-20261127
+    loc: line 56
+    quote: Dimensions (L × W × H)              mm           353 × 328 × 493
+    v: 353 × 328 × 493
+    conf: high
+    unit: mm
+    note: Length × width × height.
+  tank_capacity_gal:
+    v: '17'
+    unit: L
+    src: karcher-int-16281900
+    loc: line 156, model line 119
+    quote: Container capacity (l)       17
+    conf: high
+  cord_length_ft:
+    v: '4'
+    unit: m
+    src: karcher-int-16281900
+    loc: line 159, model line 119
+    quote: Power cable (m)       4
+    conf: high
+family: karcher-sheet-16281900
+region: INT
+aliases:
+- v: 1.628-190.0
+  src: karcher-pi-16281900-20261127
+  loc: p.1
+  quote: Order no.                                        1.628-190.0
+  conf: high
+consumables:
+- kind: filter
+  name: KFI 3310 cartridge filter
+  part_number:
+    src: karcher-pi-16281900-20261127
+    loc: line 107
+    quote: Cartridge filter KFI 3310                        1 2.863-303.0   Cartridge filter for vacuuming fine and coarse dirt and liquids without having to change the filter.   
+    v: 2.863-303.0
+    conf: high
+- kind: bag
+  name: KFI 357 fleece filter bags
+  part_number:
+    src: karcher-pi-16281900-20261127
+    loc: line 109
+    quote: Fleece filter bags KFI 357                       2 2.863-314.0   The tear-resistant KFI 357 fleece filter bags are suitable for vacuuming dry and damp dirt. Suitable 
+    v: 2.863-314.0
+    conf: high
+maintenance:
+- task: Remove and refit the cartridge filter
+  steps:
+  - Turn the cartridge filter to take it out or fit it again. No separate locking piece is needed.
+  refs:
+  - src: karcher-pi-16281900-20261127
+    loc: line 73
+    quote: Power outlet with automatic on/off                       Cartridge filter                                         Practical cord and accessories storage
+  - src: karcher-pi-16281900-20261127
+    loc: line 78
+    quote: ' is suctioned away directly.                             ■ Simple installation and removal of filter by          ■ The power cable can be safely stored using the'
+  - src: karcher-pi-16281900-20261127
+    loc: line 80
+    quote: ■ The vacuum cleaner is switched on and off               turning without additional locking part.                    integrated cable hooks.

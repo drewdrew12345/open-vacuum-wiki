@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: bissell-2739
+brand: bissell
+name: BISSELL Cleanview Swivel Rewind Pet 2739
+model_number:
+  v: '2739'
+  src: bissell-us-guide-2739-20261211
+  loc: p.1
+  quote: 2739 SERIES
+  conf: high
+type: upright
+sources:
+- bissell-vacuumsrus-api-p6
+- bissell-us-guide-2739-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: 2739 SERIES
+  src: bissell-us-guide-2739-20261211
+  loc: lines 3 and 2
+family: bissell-2739-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Carbon and foam pre-motor filter
+  standard_fit:
+    src: bissell-us-guide-2739-20261211
+    loc: line 327
+    quote: '                                                   Remove Carbon and Foam Flter from lid.'
+    v: carbon and foam
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-us-guide-2739-20261211
+    loc: line 429
+    quote: '                    Broken or worn drive belt       Replace drive belt, see page 9'
+    v: belt
+    conf: high
+maintenance:
+- task: Clean and refit the filter
+  steps:
+  - Wash by hand in warm water and rinse well. Air-dry fully and place the carbon layer above the foam when refitting.
+  refs:
+  - src: bissell-us-guide-2739-20261211
+    loc: line 327
+    quote: '                                                   Remove Carbon and Foam Flter from lid.'
+  - src: bissell-us-guide-2739-20261211
+    loc: line 328
+    quote: '   Press the tank release button and pull          Hand wash in warm water and rinse well;'
+  - src: bissell-us-guide-2739-20261211
+    loc: line 329
+    quote: '   out to remove Dirt Tank.                        mild detergent may be used if desired.'
+  - src: bissell-us-guide-2739-20261211
+    loc: line 340
+    quote: '  Allow filter to air dry completely before                                 press firmly until'
+  - src: bissell-us-guide-2739-20261211
+    loc: line 341
+    quote: '  placing back into the tank lid. The Carbon                                you hear “click”.'
+  - src: bissell-us-guide-2739-20261211
+    loc: line 342
+    quote: '  Filter should be on top of the Foam Filter.'

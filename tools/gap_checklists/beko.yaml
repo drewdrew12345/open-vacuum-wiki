@@ -1,0 +1,921 @@
+brand: beko
+note: 'Family checklist for Beko floor care (EU/UK/TR range; current and historic). Coverage 1 (2026-11-05) from the Manua.ls Beko vacuum manuals indexes (vacuum cleaners pages 1-2, robot vacuums, brooms;
+  product names only), the Manuals.ca Beko vacuum manuals index (product names only), and Beko UK vacuum / cordless category pages (product names and SKUs only).   Coverage 2 (2026-11-06) adds historic TR/UK
+  OEM user manuals from download.beko.com and bekoplc.blob.core.windows.net plus four names from a captured UsersManualGuide
+  VCC34818WD HTML page (product names only; original bytes sha256 2073798a…; live UMG later hashes 52aaf5cc and dropped the related-manuals carousel).
+  VCC34818WD is the page subject; VCC34118WD, VCS 6135 AR, and VRR 83314 VB are related-listing lines under "Other Beko Vacuum Cleaner manuals", not that page''s manual contents.
+  Coverage 3 (2026-11-07) re-reads the download.beko.com UsageManualsBeko directory (robots.txt HTTP 404 = allow-all) and promotes three filename-suffix variants plus BKK 1182 Y only where the OEM PDF body prints the exact model. www.beko.com.tr answered robots.txt HTTP 403 (HostBlocked; SD
+  8161, SD 8041 K, VRR 82314 VB not added). beko.ro and beko.ru robots.txt disallow the crawler (VCO 32803 AF not added). ManualsLib HTTP 403. Wayback CDX 503/empty. Amazon.co.uk empty/503. www.beko.fr
+  category HTML is JS-rendered (only VCO42702AD, already covered). beko.ie lists the same UK SKUs already on the wiki. Steam cleaners BKK 1100 Y / BKK 1104 print Buharlı Temizleyici in the OEM body and stay out of scope. Scanned OEM PDFs with no extractable
+  model text (BKS 1270 EY, 1280, 1292, 9170, 9320, 9322, 9370, 9555 Y, 9660, 1255 T / 1265 T) were not added. Coverage 4 (2026-11-13): Internet Archive item+OCR of hosted ManualsOnline scans promotes BKS 9316 (DjVu OCR prints BKS 9316; the OEM PDF text layer still does not) and BKS 1210 / BKS 1215 / BKS 1220 from one OCR that names all three. Type left unknown (Vacuum Cleaner is not a wiki form-factor). BKS 2420 item title names a vacuum; hosted OCR never prints BKS 2420 (held). BKK 1180 P / 1182 P item titles only; OCR is generic Practical Hand Vacuum Cleaner / rechargeable; distinctness vs existing BKK 1180 Y / BKK 1182 Y unresolved (held). IA title search for remaining scanned BKS 1270/1280/1292/9170/9320/1255/1265 returned numFound 0. www.beko.com.tr still HostBlocked; beko.ro/beko.ru still disallow; ManualsLib still 403 — not bypassed. Every new row is a
+  Tier C page: the model number as printed, a type only where the OEM manual''s own product title names it (Cordless Stick Vacuum Cleaner / Elektrikli Çubuk Süpürge / Şarjlı Dik Süpürge -> stick, including
+  2-in-1 machines with a detachable hand vac; Şarjlı El Süpürgesi / Islak-Kuru El Süpürgesi / Pratik El Süpürgesi -> handheld; Upright Vacuum Cleaner -> upright; Robot Süpürge -> robot; Islak / Kuru Elektrik Süpürgesi -> wet_dry;
+  Halı Yıkama Makinesi -> carpet_cleaner), never a spec. Retailer and manual-library pages never contribute specs.
+  Coverage 5 (2026-11-21): www.beko.co.uk product HTML adds VRT6221 (OEM manual title Cordless Stick Vacuum Cleaner), VRT6221P (page title only; the shared VRT6221 manual does not print P), and VRT7524 (page title Stick Vacuum). OEM manual covers add VRT 7524 P, VRT 94929 VV, VCS 6135 AB (Upright Vacuum Cleaner) and VRT 55521 B (Şarjlı Dik Süpürge). kullanimkilavuzu.com.tr vacuum-manual index lines add BKS 1270 EY, BKS 1292, BKS 9320, BKS 9322, VCC 5424 WI, VCC 6426 O, VCO 42701 AR, VRC 95536 B, VRT 95525 B, SD 5341, SD 8041, SD 8041 K, SD 8161, TSZ 5083 and TSZ 8953 (type unknown; index is not maker wording). Amazon.co.uk search titles add VCS20501B, VRT54618VG and VRT64625VB (type unknown; no specs copied). Amazon search page 2 adds VCO 32803 AF (retailer title; type unknown). Page 3 has no further whole-machine Beko title. VRT95929VI appears only on dust-tank compatibility lines and was not added. Short headings whose Model Codes cell is an existing row were not added (VRT61818V = VRT61818VW, VRT70925VBV on the existing VRT70925VB page, VRS82732V = VRS82732VD, and the same pattern for VRT50121V, VRT61814V, VRT61821V, VRT82821B, VRS82740V, VCO32801A, VCO42701A, VCO62602A, VCS5125A). Bare index lines SD 2141 / SD 2341 / SD 5141, TRB 5986 B and TSZ 2282 were held (no vacuum-series word in the line). SlimClean VRT 55521 was not added separately from OEM VRT 55521 B. www.beko.com.tr and www.beko.com.au robots.txt HTTP 403; www.fcc.gov robots.txt HTTP 403; fersanfiltre.com page HTTP 403; CPSC /Recalls disallowed; beko.de and beko.ro robots.txt HTTP 599; beko.fr sitemapindex HTTP 404. Not bypassed. Live UK product pages render an HTML label/value Features table (promotion candidate; specs not copied).'
+sources:
+  beko-manua-ls-vc-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/beko
+  beko-manua-ls-vc-p2:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/beko?p=2
+  beko-manua-ls-robot:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/beko
+  beko-manua-ls-brooms:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/brooms/beko
+  beko-manuals-ca-vc:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.ca/vacuum-cleaners/beko
+  beko-uk-vacuum-cleaners:
+    kind: maker_document
+    era: current
+    url: https://www.beko.co.uk/appliances/small-appliances/vacuum-cleaners
+  beko-uk-cordless:
+    kind: maker_document
+    era: current
+    url: https://www.beko.co.uk/appliances/small-appliances/cordless-vacuum-cleaners
+  beko-oem-vrx-221-dr:
+    kind: maker_document
+    era: historic
+    url: https://bekoplc.blob.core.windows.net/bekoupload/manuals/01M-VRX221DR-5219-01-UK.pdf
+  beko-oem-vcs-5125-ab:
+    kind: maker_document
+    era: historic
+    url: https://bekoplc.blob.core.windows.net/bekoupload/manuals/VCS5125AR-VCS5125AB.pdf
+  beko-oem-vrs-82724-82732:
+    kind: maker_document
+    era: historic
+    url: https://bekoplc.blob.core.windows.net/bekoupload/manuals/VRS82732V.pdf
+  beko-umg-vcc34818wd:
+    kind: manual_library
+    era: both
+    url: https://usersmanualguide.com/beko/vacuum-cleaner/vcc34818wd/user-manual/1uwli
+  beko-oem-bkk-1180-y:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bkk-1180-y-el-supurgesi-elektrikli-supurge-kullanim-kilavuzu-28695_tr_TR_BKK_1180_Y.pdf
+  beko-oem-bkk-1182-y:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/30220_3_BKK-1182-Y.pdf
+  beko-oem-bkk-1183:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bkk-1183-el-supurgesi-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201512290920106_User-20Manual-20-20Filetur-A.pdf
+  beko-oem-bkk-1194:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bkk-1194-el-supurgesi-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201512151149278_User-20Manual-20-20Filetur-A.pdf
+  beko-oem-bkk-1418:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bkk-1418-sarjli-dik-supurge-elektrikli-supurge-kullanim-kilavuzu-tr_TR_20151215115242_User-20Manual-20-20Filetur-A.pdf
+  beko-oem-bkk-1421:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bkk-1421-sarjli-dik-supurge-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201607261124488_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-1294:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1294-cubuk-supurge-elektrikli-supurge-kullanim-kilavuzu-28828_tr_TR_201407232230107_Kullanma20KC4B1lavuzu-Dosyatur-A.pdf
+  beko-oem-bks-1295-c:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1295-c-cubuk-supurge-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201711101243177_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-1325-1325p:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1325-p-reblle-plus-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201512211026886_User-20Manual-20-20Filetur-A.pdf
+  beko-oem-bks-1325-b:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1325-b-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201807041203268_User-20Manual-20-20File-20-28Long-29tr_TR.pdf
+  beko-oem-bks-1325-c:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1325-c-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201801100925410_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-1330:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1330-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-28717_tr_TR_201407231926897_Kullanma20KC4B1lavuzu-Dosyatur-A.pdf
+  beko-oem-bks-1911-1913:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1913-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_20160111090228_User-20Manual-20-20Filetur-A.pdf
+  beko-oem-bks-1914:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-1914-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201611300800647_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-2125:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/AE/en_US_20160129120225_User%20Manual%20-%20FileengUSA.pdf
+  beko-oem-bks-2240-a:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-2240-a-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201611160814837_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-2240-c-2250-a:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-2250-a-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201602241333551_User-20Manual-20-20Filetur-A.pdf
+  beko-oem-bks-2520:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/17467_3_BKS-2520.pdf
+  beko-oem-bks-2522:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/20181_3_BKS-2522.pdf
+  beko-oem-bks-2524:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/18827_3_BKS-2524.pdf
+  beko-oem-bks-2540-t:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-2540-t-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201608251712356_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-2910-2920:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-2920-perform-ergo-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-30199_tr_TR_201407231438595_Kullanma20KC4B1lavuzu-Dosyatur-A.pdf
+  beko-oem-bks-2935:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-2935-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201609201232781_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-2940:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-2940-perform-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201710251222263_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-3210:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-3210-eco-sphere-toz-torbali-elektrikli-supurge-kullanim-kilavuzu-28711_tr_TR_201407231526446_Kullanma20KC4B1lavuzu-Dosyatur-A.pdf
+  beko-oem-bks-5316:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/23806_3_BKS-5316.pdf
+  beko-oem-bks-5420:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/32593_3_BKS-5420-user-manual.pdf
+  beko-oem-bks-5422:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5422-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-30200_tr_TR_201407231937801_Kullanma20KC4B1lavuzu-Dosyatur-A.pdf
+  beko-oem-bks-5440-a:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5440-a-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201712271313541_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-5534-a:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5534-a-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201605181545900_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-5534-f:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5534-f-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201602011540643_User-20Manual-20-20Filetur-A.pdf
+  beko-oem-bks-5540:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5540-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201610031415835_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-5540-t:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5540-t-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201801040913819_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-5554:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5554-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201801040918175_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-5564:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5564-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201807091624768_User-20Manual-20-20File-20-28Long-29tr_TR.pdf
+  beko-oem-bks-5585:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5585-perfomist-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201712271311654_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-5590:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-5590-performist-4a-toz-torbasiz-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201712271310567_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-7680:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-7680-robot-supurge-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201801040921124_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-9218:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/28597_3_BKS-9218.pdf
+  beko-oem-bks-9325:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-9325-aqualogy-su-filtreli-elektrikli-supurge-kullanim-kilavuzu-tr_TR_20171207135155_User-20Manual-20-20Filetr_TR.pdf
+  beko-oem-bks-9370-i:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/27946_3_BKS-9370-I.pdf
+  beko-oem-bks-9375:
+    kind: maker_document
+    era: historic
+    url: http://download.beko.com/Download.UsageManualsBeko/bks-9375-ekova-hali-yikama-elektrikli-supurge-kullanim-kilavuzu-tr_TR_201712071352100_User-20Manual-20-20Filetr_TR.pdf
+  beko-ia-bks-1215-20261113:
+    kind: archive_snapshot
+    era: historic
+    url: https://archive.org/details/manualsonline-id-3ce625c2-e7bb-497e-8d96-a62a1ad1fc39
+  beko-ia-bks-1215-ocr-20261113:
+    kind: archive_snapshot
+    era: historic
+    url: https://archive.org/download/manualsonline-id-3ce625c2-e7bb-497e-8d96-a62a1ad1fc39/3ce625c2-e7bb-497e-8d96-a62a1ad1fc39_djvu.txt
+  beko-ia-bks-9316-20261113:
+    kind: archive_snapshot
+    era: historic
+    url: https://archive.org/details/manualsonline-id-fbcca759-1efd-40b5-8d43-27b1cec5318c
+  beko-ia-bks-9316-ocr-20261113:
+    kind: archive_snapshot
+    era: historic
+    url: https://archive.org/download/manualsonline-id-fbcca759-1efd-40b5-8d43-27b1cec5318c/fbcca759-1efd-40b5-8d43-27b1cec5318c_djvu.txt
+  beko-gap-handheld-vacuum-vrt7524-black-blue:
+    kind: maker_document
+    era: historic
+    url: https://www.beko.co.uk/appliances/small-appliances/vacuum-cleaners/product/handheld-vacuum-vrt7524-black-blue
+  beko-gap-2in1-cordless-vacuum-cleaner-deluxe-vrt6221p:
+    kind: maker_document
+    era: historic
+    url: https://www.beko.co.uk/appliances/small-appliances/vacuum-cleaners/product/2in1-cordless-vacuum-cleaner-deluxe-vrt6221p
+  beko-oem-vrt6221-20261121:
+    kind: maker_document
+    era: historic
+    url: https://bekoplc.blob.core.windows.net/bekoupload/manuals/VRT6221.pdf
+  beko-oem-vrt7524-20261121:
+    kind: maker_document
+    era: historic
+    url: https://bekoplc.blob.core.windows.net/bekoupload/manuals/VRT7524.pdf
+  beko-oem-vrt94929vv-20261121:
+    kind: maker_document
+    era: historic
+    url: https://bekoplc.blob.core.windows.net/bekoupload/manuals/01M-VRT94929VV_VRT94929VI-0120-01-UK.pdf
+  beko-oem-vcs6135ab-20261121:
+    kind: maker_document
+    era: historic
+    url: https://bekoplc.blob.core.windows.net/bekoupload/manuals/VCS6135AR-AB.pdf
+  beko-oem-vrt55521b-20261121:
+    kind: maker_document
+    era: historic
+    url: https://gsim2hwnpbvwtwmb1dg11z6.blob.core.windows.net/media/documents/8919431200_MDM2_USER_MANUAL_FILE_tr_TR.pdf
+  beko-kul-vc-20261121:
+    kind: manual_library
+    era: both
+    url: https://www.kullanimkilavuzu.com.tr/elektrikli-supurgeler/beko
+  beko-amazon-uk-vc-20261121:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=beko%20vacuum%20cleaner
+  beko-amazon-uk-vc-p2-20261121:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=beko%20vacuum%20cleaner&page=2
+families:
+- family: BKS bagged canisters
+  models:
+  - model: BKS 1226
+    name: Beko BKS 1226
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1230
+    name: Beko BKS 1230
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1320 O
+    name: Beko BKS 1320 O
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1351 K
+    name: Beko BKS 1351 K
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1352
+    name: Beko BKS 1352
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1410
+    name: Beko BKS 1410
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1420
+    name: Beko BKS 1420
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1510
+    name: Beko BKS 1510
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1511
+    name: Beko BKS 1511
+    src: beko-manua-ls-vc-p1
+  - model: BKS 1515
+    name: Beko BKS 1515
+    src: beko-manua-ls-vc-p1
+  - model: BKS 2123
+    name: Beko BKS 2123
+    src: beko-manua-ls-vc-p1
+  - model: BKS 2226
+    name: Beko BKS 2226
+    src: beko-manua-ls-vc-p1
+  - model: BKS 2240
+    name: Beko BKS 2240
+    src: beko-manua-ls-vc-p1
+  - model: BKS 2250
+    name: Beko BKS 2250
+    src: beko-manua-ls-vc-p2
+  - model: BKS 5316 T
+    name: Beko BKS 5316 T
+    src: beko-manua-ls-vc-p1
+  - model: BKS 5423
+    name: Beko BKS 5423
+    src: beko-manua-ls-vc-p1
+  - model: BKS 9118
+    name: Beko BKS 9118
+    src: beko-manua-ls-vc-p1
+  - model: BKS 9220
+    name: Beko BKS 9220
+    src: beko-manua-ls-vc-p1
+  - model: BKS 2125
+    name: Beko BKS 2125
+    src: beko-oem-bks-2125
+  - model: BKS 1325
+    name: Beko BKS 1325
+    src: beko-oem-bks-1325-1325p
+  - model: BKS 1325 B
+    name: Beko BKS 1325 B
+    src: beko-oem-bks-1325-b
+  - model: BKS 1325 C
+    name: Beko BKS 1325 C
+    src: beko-oem-bks-1325-c
+  - model: BKS 1325 P
+    name: Beko BKS 1325 P
+    src: beko-oem-bks-1325-1325p
+  - model: BKS 1330
+    name: Beko BKS 1330
+    src: beko-oem-bks-1330
+  - model: BKS 1911
+    name: Beko BKS 1911
+    src: beko-oem-bks-1911-1913
+  - model: BKS 1912
+    name: Beko BKS 1912
+    src: beko-oem-bks-1911-1913
+  - model: BKS 1913
+    name: Beko BKS 1913
+    src: beko-oem-bks-1911-1913
+  - model: BKS 1914
+    name: Beko BKS 1914
+    src: beko-oem-bks-1914
+  - model: BKS 2240 A
+    name: Beko BKS 2240 A
+    src: beko-oem-bks-2240-a
+  - model: BKS 2240 C
+    name: Beko BKS 2240 C
+    src: beko-oem-bks-2240-c-2250-a
+  - model: BKS 2250 A
+    name: Beko BKS 2250 A
+    src: beko-oem-bks-2240-c-2250-a
+  - model: BKS 2520
+    name: Beko BKS 2520
+    src: beko-oem-bks-2520
+  - model: BKS 2522
+    name: Beko BKS 2522
+    src: beko-oem-bks-2522
+  - model: BKS 2524
+    name: Beko BKS 2524
+    src: beko-oem-bks-2524
+  - model: BKS 2540 T
+    name: Beko BKS 2540 T
+    src: beko-oem-bks-2540-t
+  - model: BKS 2910
+    name: Beko BKS 2910
+    src: beko-oem-bks-2910-2920
+  - model: BKS 2920
+    name: Beko BKS 2920
+    src: beko-oem-bks-2910-2920
+  - model: BKS 2935
+    name: Beko BKS 2935
+    src: beko-oem-bks-2935
+  - model: BKS 2940
+    name: Beko BKS 2940
+    src: beko-oem-bks-2940
+  - model: BKS 3210
+    name: Beko BKS 3210
+    src: beko-oem-bks-3210
+  - model: BKS 5316
+    name: Beko BKS 5316
+    src: beko-oem-bks-5316
+  unconfirmed:
+  - BKS 1280 (OEM PDF fetched 2026-11-07; pdftotext+pymupdf empty / scanned; not promoted. BKS 1270 EY and BKS 1292 added in Coverage 5 from the vacuum-manual index)
+  - BKS 1255 T / BKS 1265 T (AE/17559_1_BKS-1255-T-1265-T-EN.pdf; scanned, no extractable model text)
+- family: BVT
+  models:
+  - model: BVT 65 B
+    name: Beko BVT 65 B
+    src: beko-manua-ls-vc-p1
+- family: PowerClean named
+  models:
+  - model: PC 5500
+    name: Beko PowerClean PC 5500
+    src: beko-manua-ls-vc-p1
+- family: VCC canisters
+  models:
+  - model: VCC 34801 AR
+    name: Beko VCC 34801 AR
+    src: beko-manua-ls-vc-p1
+  - model: VCC 44820 AB
+    name: Beko VCC 44820 AB
+    src: beko-manua-ls-vc-p1
+  - model: VCC 44822 AD
+    name: Beko VCC 44822 AD
+    src: beko-manua-ls-vc-p1
+  - model: VCC 44822 AW
+    name: Beko VCC 44822 AW
+    src: beko-manua-ls-vc-p1
+  - model: VCC 4520 WR
+    name: Beko VCC 4520 WR
+    src: beko-manua-ls-vc-p1
+  - model: VCC 5325 AR
+    name: Beko VCC 5325 AR
+    src: beko-manua-ls-vc-p1
+  - model: VCC 61602 AD
+    name: Beko VCC 61602 AD
+    src: beko-manua-ls-vc-p1
+  - model: VCC 6324 WI
+    name: Beko VCC 6324 WI
+    src: beko-manua-ls-vc-p1
+  - model: VCC 6424 WI
+    name: Beko VCC 6424 WI
+    src: beko-manua-ls-vc-p1
+  - model: VCC 6426 B
+    name: Beko VCC 6426 B
+    src: beko-manua-ls-vc-p1
+  - model: VCC 6480 T
+    name: Beko VCC 6480 T
+    src: beko-manua-ls-vc-p1
+  - model: VCC 70322 WI
+    name: Beko VCC 70322 WI
+    src: beko-manua-ls-vc-p1
+  - model: VCC 7324 WI
+    name: Beko VCC 7324 WI
+    src: beko-manua-ls-vc-p1
+  - model: VCC34802 AB
+    name: Beko VCC34802 AB
+    src: beko-manua-ls-vc-p1
+  - model: VCC34818WD
+    name: Beko VCC34818WD
+    src: beko-umg-vcc34818wd
+    note: page subject of the captured UMG HTML; not OEM
+  - model: VCC34118WD
+    name: Beko VCC34118WD
+    src: beko-umg-vcc34818wd
+    note: related-listing section (not manual contents); exact line "Beko VCC34118WD User manual"
+- family: VCM canisters
+  models:
+  - model: VCM 71602 AD
+    name: Beko VCM 71602 AD
+    src: beko-manua-ls-vc-p1
+  - model: VCM 71605 AP
+    name: Beko VCM 71605 AP
+    src: beko-manua-ls-vc-p1
+  - model: VCM7180
+    name: Beko VCM7180
+    src: beko-manua-ls-vc-p1
+  - model: VCM7180P
+    name: Beko VCM7180P
+    src: beko-manua-ls-vc-p1
+- family: VCO canisters
+  models:
+  - model: VCO 32804 AW
+    name: Beko VCO 32804 AW
+    src: beko-manua-ls-vc-p1
+  - model: VCO 32818 WR
+    name: Beko VCO 32818 WR
+    src: beko-manua-ls-vc-p1
+  - model: VCO 42701 AB
+    name: Beko VCO 42701 AB
+    src: beko-manua-ls-vc-p1
+  - model: VCO 42702 AD
+    name: Beko VCO 42702 AD
+    src: beko-manua-ls-vc-p1
+  - model: VCO 4320 WR
+    name: Beko VCO 4320 WR
+    src: beko-manua-ls-vc-p1
+  - model: VCO 54501 AB
+    name: Beko VCO 54501 AB
+    src: beko-manua-ls-vc-p1
+  - model: VCO 54505 AG
+    name: Beko VCO 54505 AG
+    src: beko-manua-ls-vc-p1
+  - model: VCO 62602 AB
+    name: Beko VCO 62602 AB
+    src: beko-manua-ls-vc-p1
+  - model: VCO 62607 AD
+    name: Beko VCO 62607 AD
+    src: beko-manua-ls-vc-p1
+  - model: VCO 6325 AB
+    name: Beko VCO 6325 AB
+    src: beko-manua-ls-vc-p1
+  - model: VCO 6325 FD
+    name: Beko VCO 6325 FD
+    src: beko-manua-ls-vc-p1
+  - model: VCO32801AR
+    name: Beko VCO32801AR
+    src: beko-manua-ls-vc-p1
+- family: VCS canisters
+  models:
+  - model: VCS 50700 CW
+    name: Beko VCS 50700 CW
+    src: beko-manua-ls-vc-p1
+  - model: VCS5125AR
+    name: Beko VCS5125AR
+    src: beko-manua-ls-vc-p1
+  - model: VCS 5125 AB
+    name: Beko VCS 5125 AB
+    src: beko-oem-vcs-5125-ab
+  - model: VCS 6135 AR
+    name: Beko VCS 6135 AR
+    src: beko-umg-vcc34818wd
+    note: related-listing section (not manual contents); exact line "Beko VCS 6135 AR User manual"
+- family: VCW canisters
+  models:
+  - model: VCW 30915 WR
+    name: Beko VCW 30915 WR
+    src: beko-manua-ls-vc-p1
+  - model: VCW 41314 WI
+    name: Beko VCW 41314 WI
+    src: beko-manua-ls-vc-p1
+  - model: VCW 70340 W
+    name: Beko VCW 70340 W
+    src: beko-manua-ls-vc-p1
+- family: VRR robot vacuums
+  models:
+  - model: VRR 52514 VB
+    name: Beko VRR 52514 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRR 60110 VW
+    name: Beko VRR 60110 VW
+    src: beko-manua-ls-vc-p1
+  - model: VRR 60314 VW
+    name: Beko VRR 60314 VW
+    src: beko-manua-ls-robot
+  - model: VRR 62514 VB
+    name: Beko VRR 62514 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRR 70214 VB
+    name: Beko VRR 70214 VB
+    src: beko-manua-ls-robot
+  - model: VRR 71214 VW
+    name: Beko VRR 71214 VW
+    src: beko-manua-ls-robot
+  - model: VRR 80214 VB
+    name: Beko VRR 80214 VB
+    src: beko-manua-ls-robot
+  - model: VRR 84314 VB
+    name: Beko VRR 84314 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRR 94314 VB
+    name: Beko VRR 94314 VB
+    src: beko-manua-ls-robot
+  - model: VRR 94314 VW
+    name: Beko VRR 94314 VW
+    src: beko-manua-ls-vc-p1
+  - model: VRR61414VB
+    name: Beko VRR61414VB
+    src: beko-manua-ls-vc-p1
+  - model: VRR 83314 VB
+    name: Beko VRR 83314 VB
+    src: beko-umg-vcc34818wd
+    note: related-listing section (not manual contents); exact line "Beko VRR 83314 VB User manual"
+  unconfirmed:
+  - VRR60314 (Beko UK category prints the bare code; same series as Manua.ls VRR 60314 VW wiki row; not added separately)
+- family: VRS cordless brooms / sticks
+  models:
+  - model: VRS82740VF
+    name: Beko VRS82740VF
+    src: beko-manua-ls-brooms
+  - model: VRS 82724 VB
+    name: Beko VRS 82724 VB
+    src: beko-oem-vrs-82724-82732
+  - model: VRS 82732 VD
+    name: Beko VRS 82732 VD
+    src: beko-oem-vrs-82724-82732
+  unconfirmed:
+  - VRS82732V (Beko UK discontinued product heading; Model Codes on the same page print VRS82732VD = VRS 82732 VD wiki row; not added separately)
+- family: VRT cordless sticks
+  models:
+  - model: VRT 50121 VP
+    name: Beko VRT 50121 VP
+    src: beko-manua-ls-vc-p1
+  - model: VRT 50121 VR
+    name: Beko VRT 50121 VR
+    src: beko-manua-ls-vc-p1
+  - model: VRT 51225 VB
+    name: Beko VRT 51225 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT 54621 VG
+    name: Beko VRT 54621 VG
+    src: beko-manua-ls-vc-p1
+  - model: VRT 60221 VD
+    name: Beko VRT 60221 VD
+    src: beko-manua-ls-vc-p1
+  - model: VRT 61225 VW
+    name: Beko VRT 61225 VW
+    src: beko-manua-ls-vc-p1
+  - model: VRT 61814 VB
+    name: Beko VRT 61814 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT 61814 VR
+    name: Beko VRT 61814 VR
+    src: beko-manua-ls-vc-p1
+  - model: VRT 61818 VG
+    name: Beko VRT 61818 VG
+    src: beko-manua-ls-vc-p1
+  - model: VRT 61821 VD
+    name: Beko VRT 61821 VD
+    src: beko-manua-ls-vc-p1
+  - model: VRT 66421 VC
+    name: Beko VRT 66421 VC
+    src: beko-manua-ls-vc-p1
+  - model: VRT 71025 VW
+    name: Beko VRT 71025 VW
+    src: beko-manua-ls-vc-p1
+  - model: VRT 74225 VI
+    name: Beko VRT 74225 VI
+    src: beko-manua-ls-vc-p1
+  - model: VRT 74625 VB
+    name: Beko VRT 74625 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT 76325 VB
+    name: Beko PowerClean 1.0 VRT 76325 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT 82821 BV
+    name: Beko VRT 82821 BV
+    src: beko-manua-ls-vc-p1
+  - model: VRT 82821 DV
+    name: Beko VRT 82821 DV
+    src: beko-manua-ls-vc-p1
+  - model: VRT 84225 VB
+    name: Beko VRT 84225 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT 84225 VI
+    name: Beko VRT 84225 VI
+    src: beko-manua-ls-vc-p1
+  - model: VRT 84625 VB
+    name: Beko VRT 84625 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT 86325 VI
+    name: Beko PowerClean VRT 86325 VI
+    src: beko-manua-ls-vc-p1
+  - model: VRT 94129 VI
+    name: Beko VRT 94129 VI
+    src: beko-manua-ls-vc-p1
+  - model: VRT 94928 VW
+    name: Beko VRT 94928 VW
+    src: beko-manua-ls-vc-p1
+  - model: VRT 95929 VI
+    name: Beko VRT 95929 VI
+    src: beko-manua-ls-brooms
+  - model: VRT 96425 VD
+    name: Beko PowerClean VRT 96425 VD
+    src: beko-manua-ls-vc-p1
+  - model: VRT 97325 VY
+    name: Beko PowerClean Pro 3.0 VRT 97325 VY
+    src: beko-manua-ls-vc-p2
+  - model: VRT50225VB
+    name: Beko VRT50225VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT50418VW
+    name: Beko VRT50418VW
+    src: beko-manua-ls-vc-p1
+  - model: VRT61818VW
+    name: Beko VRT61818VW
+    src: beko-manua-ls-vc-p1
+  - model: VRT65421VC
+    name: Beko VRT65421VC
+    src: beko-manua-ls-vc-p1
+  - model: VRT70925VB
+    name: Beko VRT70925VB
+    src: beko-manua-ls-vc-p1
+  - model: VRT76325VW
+    name: Beko VRT76325VW
+    src: beko-uk-vacuum-cleaners
+  - model: VRT94929VI
+    name: Beko VRT94929VI
+    src: beko-manua-ls-vc-p1
+  unconfirmed:
+  - PowerClean Pro 3.0 VRT 97325 VY (Manua.ls / Manuals.ca marketing title for the same VRT 97325 VY row; not added separately)
+- family: VRW HydroTrio / wet clean
+  models:
+  - model: VRW 80318 VB
+    name: Beko VRW 80318 VB
+    src: beko-manua-ls-vc-p1
+  - model: VRW 90421 VD
+    name: Beko HydroTrio Pro VRW 90421 VD
+    src: beko-manua-ls-vc-p1
+- family: VSC canisters
+  models:
+  - model: VSC 1200 B
+    name: Beko VSC 1200 B
+    src: beko-manua-ls-vc-p1
+- family: BKK handheld and cordless dik
+  models:
+  - model: BKK 1180 Y
+    name: Beko BKK 1180 Y
+    src: beko-oem-bkk-1180-y
+  - model: BKK 1182 Y
+    name: Beko BKK 1182 Y
+    src: beko-oem-bkk-1182-y
+  - model: BKK 1183
+    name: Beko BKK 1183
+    src: beko-oem-bkk-1183
+  - model: BKK 1194
+    name: Beko BKK 1194
+    src: beko-oem-bkk-1194
+  - model: BKK 1418
+    name: Beko BKK 1418
+    src: beko-oem-bkk-1418
+  - model: BKK 1421
+    name: Beko BKK 1421
+    src: beko-oem-bkk-1421
+  unconfirmed:
+  - BKK 1100 Y / BKK 1104 (OEM manuals print product title "Buharlı Temizleyici"; steam cleaners, not vacuum coverage)
+  - 'SD 8161 / SD 8041 K were added in Coverage 5 from the vacuum-manual index. The www.beko.com.tr product pages stay HostBlocked (robots.txt HTTP 403) and were not fetched'
+- family: BKS stick / çubuk
+  models:
+  - model: BKS 1294
+    name: Beko BKS 1294
+    src: beko-oem-bks-1294
+  - model: BKS 1295 C
+    name: Beko BKS 1295 C
+    src: beko-oem-bks-1295-c
+- family: BKS bagless canisters
+  models:
+  - model: BKS 5420
+    name: Beko BKS 5420
+    src: beko-oem-bks-5420
+  - model: BKS 5422
+    name: Beko BKS 5422
+    src: beko-oem-bks-5422
+  - model: BKS 5440 A
+    name: Beko BKS 5440 A
+    src: beko-oem-bks-5440-a
+  - model: BKS 5534 A
+    name: Beko BKS 5534 A
+    src: beko-oem-bks-5534-a
+  - model: BKS 5534 F
+    name: Beko BKS 5534 F
+    src: beko-oem-bks-5534-f
+  - model: BKS 5540
+    name: Beko BKS 5540
+    src: beko-oem-bks-5540
+  - model: BKS 5540 T
+    name: Beko BKS 5540 T
+    src: beko-oem-bks-5540-t
+  - model: BKS 5554
+    name: Beko BKS 5554
+    src: beko-oem-bks-5554
+  - model: BKS 5564
+    name: Beko BKS 5564
+    src: beko-oem-bks-5564
+  - model: BKS 5585
+    name: Beko BKS 5585
+    src: beko-oem-bks-5585
+  - model: BKS 5590
+    name: Beko BKS 5590
+    src: beko-oem-bks-5590
+- family: BKS robot
+  models:
+  - model: BKS 7680
+    name: Beko BKS 7680
+    src: beko-oem-bks-7680
+  unconfirmed:
+  - 'VRR 82314 VB (www.beko.com.tr Robo X 3.1 page HostBlocked: robots.txt HTTP 403)'
+- family: BKS water-filter / wet-dry / carpet washer
+  models:
+  - model: BKS 9218
+    name: Beko BKS 9218
+    src: beko-oem-bks-9218
+  - model: BKS 9325
+    name: Beko BKS 9325
+    src: beko-oem-bks-9325
+  - model: BKS 9370 I
+    name: Beko BKS 9370 I
+    src: beko-oem-bks-9370-i
+  - model: BKS 9375
+    name: Beko BKS 9375
+    src: beko-oem-bks-9375
+  unconfirmed:
+  - BKS 9170 / BKS 9370 / BKS 9555 Y (OEM PDFs fetched 2026-11-07; pdftotext+pymupdf empty / scanned; not promoted. BKS 9320 and BKS 9322 added in Coverage 5 from the vacuum-manual index)
+  - BKS 9660 (BKS 9660.pdf; scanned, no extractable model text)
+- family: Coverage 4 IA OCR historic manuals
+  models:
+  - model: BKS 9316
+    name: Beko BKS 9316
+    src: beko-ia-bks-9316-ocr-20261113
+  - model: BKS 1210
+    name: Beko BKS 1210
+    src: beko-ia-bks-1215-ocr-20261113
+  - model: BKS 1215
+    name: Beko BKS 1215
+    src: beko-ia-bks-1215-ocr-20261113
+  - model: BKS 1220
+    name: Beko BKS 1220
+    src: beko-ia-bks-1215-ocr-20261113
+  unconfirmed:
+  - BKS 2420 (IA item title names a Beko vacuum; hosted OCR never prints BKS 2420; not added)
+  - BKK 1180 P / BKK 1182 P (IA item titles; OCR is generic Practical Hand Vacuum Cleaner / rechargeable; distinctness vs existing BKK 1180 Y / BKK 1182 Y unresolved; not added, not aliased)
+- family: VRX cordless sticks
+  models:
+  - model: VRX 221 DR
+    name: Beko VRX 221 DR
+    src: beko-oem-vrx-221-dr
+- family: Coverage 5 2026-11-21
+  models:
+  - model: VRT6221
+    name: Beko VRT6221
+    src: beko-oem-vrt6221-20261121
+  - model: VRT6221P
+    name: Beko VRT6221P
+    src: beko-gap-2in1-cordless-vacuum-cleaner-deluxe-vrt6221p
+  - model: VRT7524
+    name: Beko VRT7524
+    src: beko-gap-handheld-vacuum-vrt7524-black-blue
+  - model: VRT 7524 P
+    name: Beko VRT 7524 P
+    src: beko-oem-vrt7524-20261121
+  - model: VRT 94929 VV
+    name: Beko VRT 94929 VV
+    src: beko-oem-vrt94929vv-20261121
+  - model: VCS 6135 AB
+    name: Beko VCS 6135 AB
+    src: beko-oem-vcs6135ab-20261121
+  - model: VRT 55521 B
+    name: Beko VRT 55521 B
+    src: beko-oem-vrt55521b-20261121
+  - model: BKS 1270 EY
+    name: Beko BKS 1270 EY
+    src: beko-kul-vc-20261121
+  - model: BKS 1292
+    name: Beko BKS 1292
+    src: beko-kul-vc-20261121
+  - model: BKS 9320
+    name: Beko BKS 9320
+    src: beko-kul-vc-20261121
+  - model: BKS 9322
+    name: Beko BKS 9322
+    src: beko-kul-vc-20261121
+  - model: VCC 5424 WI
+    name: Beko VCC 5424 WI
+    src: beko-kul-vc-20261121
+  - model: VCC 6426 O
+    name: Beko VCC 6426 O
+    src: beko-kul-vc-20261121
+  - model: VCO 42701 AR
+    name: Beko VCO 42701 AR
+    src: beko-kul-vc-20261121
+  - model: VRC 95536 B
+    name: Beko VRC 95536 B
+    src: beko-kul-vc-20261121
+  - model: VRT 95525 B
+    name: Beko SlimClean 3.0 VRT 95525 B
+    src: beko-kul-vc-20261121
+  - model: SD 5341
+    name: Beko HydroTrio SD 5341
+    src: beko-kul-vc-20261121
+  - model: SD 8041
+    name: Beko PowerClean SD 8041
+    src: beko-kul-vc-20261121
+  - model: SD 8041 K
+    name: Beko PowerClean SD 8041 K
+    src: beko-kul-vc-20261121
+  - model: SD 8161
+    name: Beko PowerClean Pro SD 8161
+    src: beko-kul-vc-20261121
+  - model: TSZ 5083
+    name: Beko Performist TSZ 5083
+    src: beko-kul-vc-20261121
+  - model: TSZ 8953
+    name: Beko Performist Maxi Silent TSZ 8953
+    src: beko-kul-vc-20261121
+  - model: VCS20501B
+    name: Beko VCS20501B
+    src: beko-amazon-uk-vc-20261121
+  - model: VRT54618VG
+    name: Beko VRT54618VG
+    src: beko-amazon-uk-vc-20261121
+  - model: VRT64625VB
+    name: Beko VRT64625VB
+    src: beko-amazon-uk-vc-20261121
+  - model: VCO 32803 AF
+    name: Beko VCO 32803 AF
+    src: beko-amazon-uk-vc-p2-20261121
+  unconfirmed:
+  - SD 2141 / SD 2341 / SD 5141 (vacuum-index lines with no series word; not added)
+  - TRB 5986 B / TSZ 2282 (index lines with no vacuum-series word; not added)
+  - SlimClean VRT 55521 (index short form of OEM VRT 55521 B; not added separately)
+  - VRT61818V / VRT61814V / VRT61821V / VRT50121V / VRT82821B / VRS82732V / VRS82740V / VCO32801A / VCO42701A / VCO62602A / VCS5125A (UK headings; Model Codes cell is an existing row)
+  - VRT70925VBV (sole model-code cell on the existing VRT70925VB product page; not a second machine)
+  - VRT95929VI (Amazon dust-tank titles say compatible with VRT94929VI and VRT95929VI; not a whole-machine title, not added)

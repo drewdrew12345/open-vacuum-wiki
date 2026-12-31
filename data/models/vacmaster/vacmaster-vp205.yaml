@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: vacmaster-vp205
+brand: vacmaster
+name: Vacmaster 2.5-Gallon* 2 Peak HP† Wet/Dry Vacuum
+model_number:
+  v: VP205
+  src: vacmaster-vp205-oem-20261210
+  quote: '                   VP205'
+  conf: high
+  loc: line 11
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vp205-oem-20261210
+status: stub
+family: vacmaster-vp205-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cloth Filter
+  standard_fit:
+    src: vacmaster-vp205-oem-20261210
+    loc: line 190
+    quote: '                      E        Cloth Filter……….………… 1'
+    v: Cloth Filter
+    conf: high
+- kind: filter
+  name: Foam Filter
+  standard_fit:
+    src: vacmaster-vp205-oem-20261210
+    loc: line 191
+    quote: '                      F        Foam Filter…………………..1'
+    v: Foam Filter
+    conf: high
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: VFF21
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629220119, fit list
+    quote: VFF21
+    conf: high
+  replacement_name:
+    v: Vacmaster Foam Wet Filter - Small for Wet/Dry Vacuums, VFF21
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629220119, fit list
+    quote: Vacmaster Foam Wet Filter - Small for Wet/Dry Vacuums, VFF21
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vp205-oem-20261210
+    loc: line 402
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vp205-oem-20261210
+    loc: line 403
+    quote: 3. Allow filter to air dry before installing and using again.
+specs:
+  tank_capacity_gal:
+    v: '2.5'
+    unit: gal
+    src: vacmaster-vp205-oem-20261210
+    loc: line 9
+    quote: '                2.5 Gallon'
+    conf: high
+    note: Nominal tank size.

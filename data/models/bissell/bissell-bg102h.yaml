@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: bissell-bg102h
+brand: bissell
+name: BISSELL BG102H
+model_number:
+  v: BG102H
+  src: bissell-comm-bg102h-spec-20261121
+  loc: p.1
+  quote: '      Model:                      BG102H'
+  conf: high
+type: upright
+sources:
+- bissell-comm-bg102h-spec-20261121
+- bissell-comm-bg102h-page-20261121
+- bissell-manua-ls-vc-p2
+- bissell-comm-bg102h-page-20261127
+status: stub
+family: bissell-commercial-upright
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: Bissell Commercial BG102H Upright Vacuum Specification Sheet
+  src: bissell-comm-bg102h-page-20261127
+  loc: line 163
+  v: Upright Vacuum
+  conf: high
+specs:
+  motor_power_w:
+    src: bissell-comm-bg102h-spec-20261121
+    loc: line 23
+    quote: '      Motor:                      870 watt'
+    v: '870'
+    conf: high
+    unit: W
+  cleaning_width_in:
+    src: bissell-comm-bg102h-spec-20261121
+    loc: line 9
+    quote: '     • 16” cleaning path.'
+    v: '16'
+    conf: high
+    unit: in
+  weight_lb:
+    src: bissell-comm-bg102h-spec-20261121
+    loc: line 27
+    quote: '      Weight:                     17 lbs.'
+    v: '17'
+    conf: high
+    unit: lb
+  cord_length_ft:
+    src: bissell-comm-bg102h-spec-20261121
+    loc: line 28
+    quote: '      Power Cord:                 50 feet'
+    v: '50'
+    conf: high
+    unit: ft
+consumables:
+- kind: bag
+  name: Disposable bag
+  standard_fit:
+    src: bissell-comm-bg102h-spec-20261121
+    loc: line 6
+    quote: '     • Top fill High Filtration disposable filter bag.'
+    v: High Filtration disposable filter bag
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    v: BGOR-23
+    src: bissell-comm-bg102h-page-20261127
+    loc: line 186
+    quote: Belt BGOR-23
+    conf: high
+parts:
+- name: 16" Brush Roller Assembly
+  category: brush_roll
+  part_number:
+    v: '2038334'
+    src: bissell-comm-bg102h-page-20261127
+    loc: line 201
+    quote: 16" Brush Roller Assembly 2038334
+    conf: high

@@ -1,0 +1,125 @@
+kind: model
+tier: A
+id: hoover-uh71200v
+brand: hoover
+name: Hoover Elite Rewind Plus Upright Vacuum UH71200V
+model_number:
+  v: UH71200V
+  conf: high
+  quote: 'Model #:UH71200V'
+  src: hoover-ca-uh71200v-20261211
+  loc: line 69
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: hoover-auto-uh71200v
+  loc: line 331 and title
+  quote: UH71200V
+  conf: high
+region: US
+listed_attributes:
+- label: Motor Warranty
+  value: 2 Year(s)
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/elite-rewind-plus-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - UH71200V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-uh71200v
+- hoover-ca-uh71200v-20261211
+- hoover-uh71200-manual
+status: stub
+family: hoover-uh71200v-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Rinsable filter
+  part_number:
+    v: '304087001'
+    conf: high
+    src: hoover-uh71200-manual
+    loc: line 853
+    quote: '                                                                                                         304087001.'
+- kind: filter
+  name: HEPA media filter
+  part_number:
+    v: '440005573'
+    conf: high
+    src: hoover-uh71200-manual
+    loc: line 901
+    quote: '          MADE WITH HEPA MEDIA.                            No. 440005573.'
+- kind: belt
+  name: Drive belt
+  part_number:
+    v: AH20080
+    conf: high
+    src: hoover-uh71200-manual
+    loc: line 1034
+    quote: ' purchasing a new belt for models ask for Belt - HOOVER® part No. AH20080.'
+maintenance:
+- task: Clean the rinsable filter
+  steps:
+  - Under normal use, clean the filters at least every two months. Rinse the washable filter for two minutes or until the water runs clear.
+  - Squeeze out excess water and give it 24 hours to dry completely before refitting it.
+  refs:
+  - src: hoover-uh71200-manual
+    loc: line 817
+    quote: 'FILTERS: When to Clean'
+  - src: hoover-uh71200-manual
+    loc: line 818
+    quote: To maintain optimal performance, filters should be cleaned        4.6                              4.7
+  - src: hoover-uh71200-manual
+    loc: line 819
+    quote: at least every two months under normal use.
+  - src: hoover-uh71200-manual
+    loc: line 826
+    quote: 'Rinsable Filter: How to Clean'
+  - src: hoover-uh71200-manual
+    loc: line 827
+    quote: Remove Dirt Cup as described in Fig. 4.3.                        4.7 Pull tab to remove rinsable filter.
+  - src: hoover-uh71200-manual
+    loc: line 828
+    quote: 4.6 Twist the Dirt Cup handle counterclockwise to open and       Rinse with water for two minutes or until water runs clear.
+  - src: hoover-uh71200-manual
+    loc: line 829
+    quote: remove lid.                                                      Then squeeze out excess water. Allow 24 hours for filter to dry
+  - src: hoover-uh71200-manual
+    loc: line 844
+    quote: ' Allow filter to dry completely before replacing. Dry filter on'
+- task: Keep the HEPA filter dry
+  steps:
+  - Tap dust out over a waste bin. Do not rinse or wash the HEPA media filter.
+  refs:
+  - src: hoover-uh71200-manual
+    loc: line 877
+    quote: 'Filter Made With HEPA Media: How to Clean'
+  - src: hoover-uh71200-manual
+    loc: line 878
+    quote: 4.13 With fingers under filter door lip, pull filter frame (A)
+  - src: hoover-uh71200-manual
+    loc: line 881
+    quote: out and away from vacuum body. Hold filter over a trash
+  - src: hoover-uh71200-manual
+    loc: line 882
+    quote: receptacle and tap out dirt and debris.                                  cleaning or servicing. Do not use vacuum without Dirt Cup
+  - src: hoover-uh71200-manual
+    loc: line 900
+    quote: '      DO NOT RINSE OR WASH THE FILTER                      available at Hoover.com or call 1-800-944-9200. Ask for Hoover® Part'
+  - src: hoover-uh71200-manual
+    loc: line 901
+    quote: '          MADE WITH HEPA MEDIA.                            No. 440005573.'
+parts:
+- name: 11-inch crevice tool
+  category: attachment
+  part_number:
+    v: '440013856'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 7323859615895, fit list
+    quote: '440013856'
+    conf: high
+  notes: 'Store title: 11" Crevice Tool for Hoover Bagless Uprights'

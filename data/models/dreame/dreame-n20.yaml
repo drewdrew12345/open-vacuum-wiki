@@ -1,0 +1,83 @@
+kind: model
+tier: B
+id: dreame-n20
+brand: dreame
+name: Dreame N20
+model_number:
+  v: N20
+  src: dreame-auto-n20
+  loc: og:title
+  quote: 'title: Dreame N20 Steam Portable Carpet Cleaner'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: carpet_cleaner
+subtype: portable_spot
+type_basis:
+  v: Carpet Cleaner
+  src: dreame-auto-n20
+  loc: og:title
+  quote: 'title: Dreame N20 Steam Portable Carpet Cleaner'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  clean_tank_capacity:
+    v: '1.2'
+    unit: L
+    src: dreame-auto-n20
+    loc: spec table
+    quote: 'Clean Water Tank: 1.2L'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '5.5'
+    unit: kg
+    src: dreame-auto-n20
+    loc: spec table
+    quote: 'Weight: 5.5kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 345×233×277mm
+    src: dreame-auto-n20
+    loc: spec table
+    quote: 'Dimensions: 345×233×277mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Suction Power
+  value: 17,000Pa
+- label: Rated Power
+  value: 600W
+- label: Hot Water Cleaning
+  value: Yes (Up to 158℉）
+- label: Steam Cleaning
+  value: Yes (Up to 212℉）
+- label: Operation Modes
+  value: Wash, Hot Wash, Steam Wash, Steam
+- label: Residual Moisture
+  value: ≤5%
+- label: Used Water Tank
+  value: 0.75L
+- label: Detergent Tank
+  value: 0.6L
+- label: Hose Length
+  value: 1.5m
+- label: Cable Cord Length
+  value: 4.6m
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/n20-steam-portable-carpet-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - N20
+sources:
+- dreame-auto-n20
+status: partial

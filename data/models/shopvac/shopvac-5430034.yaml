@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: shopvac-5430034
+brand: shopvac
+name: Shop-Vac Cordless Stick Vac
+model_number:
+  v: '5430034'
+  src: shopvac-5430034-oem-20261210
+  quote: 'Item: #5430034'
+  conf: high
+  loc: line 46
+type: stick
+type_basis:
+  v: Stick Vac
+  src: shopvac-5430034-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5430034'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430034-oem-20261210
+- shopvac-5430034-guide-20261230-235
+status: stub
+family: shopvac-5430034-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '25.9'
+    unit: V
+    src: shopvac-5430034-oem-20261210
+    loc: line 71, model line 46
+    quote: 'Voltage: 25.9V'
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '5430213'
+    src: shopvac-5430034-oem-20261210
+    loc: line 55
+    quote: This vac uses cartridge filter SKU5430213
+    conf: high
+maintenance:
+- task: Wash the filter assembly
+  steps:
+  - Remove the dust cup and lift out the filter case. Separate the sponge and filter, then wash all three pieces.
+  - Dry the parts before putting the sponge and filter back in the case and refitting the cup.
+  refs:
+  - src: shopvac-5430034-guide-20261230-235
+    loc: line 284
+    quote: ' How to maintain the filter'
+  - src: shopvac-5430034-guide-20261230-235
+    loc: line 285
+    quote: 1.Press the release button to remove the dust cup from mainbody.               2.Take out the filter case from dust cup.
+  - src: shopvac-5430034-guide-20261230-235
+    loc: line 290
+    quote: 3.Take out the sponge and filter from the case.                                4.Wash the case, sponge and filter.
+  - src: shopvac-5430034-guide-20261230-235
+    loc: line 295
+    quote: 5.Drying case, sponge and filter.                                              6. Assemble the sponge and filter to the case.
+  - src: shopvac-5430034-guide-20261230-235
+    loc: line 300
+    quote: 7.Put the filter case back to the dust cup                                     8. Assemble the dust cup to the mainbod

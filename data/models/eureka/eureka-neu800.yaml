@@ -1,0 +1,71 @@
+kind: model
+tier: B
+id: eureka-neu800
+brand: eureka
+name: Eureka Omniverse NEU800
+model_number:
+  v: NEU800
+  src: eureka-auto-catalogue
+  loc: product Omniverse NEU800 – Premium Upright Vacuum with All-Floor Power
+  quote: 'sku: NEU800'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-catalogue
+  loc: product Omniverse NEU800 – Premium Upright Vacuum with All-Floor Power
+  quote: 'title: Omniverse NEU800 – Premium Upright Vacuum with All-Floor Power'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+variants:
+- label: Blue
+  number:
+    v: NEU801BL
+    src: eureka-auto-catalogue
+    loc: product Omniverse NEU800 – Premium Upright Vacuum with All-Floor Power
+    quote: 'sku: NEU801BL'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+specs:
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: eureka-auto-neu800
+    loc: spec table
+    quote: 'Power Cord Length: 30 ft'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Dimensions (in) W*D*H
+  value: 47" x 10.1" x 8.7"
+- label: Packaging Dimensions (W*D*H) inches
+  value: 12.22" x 9.43" x 34.4"
+- label: Product Weight (lbs kg)
+  value: 15.34lbs
+- label: Running Amps (A)
+  value: 7 Amps
+- label: Maximum Watts (w)
+  value: 850 Watt
+- label: Dust Cup Capacity (Max Fill)
+  value: 1.2 L
+- label: Warranty
+  value: 2 Years
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/omniverse-neu800
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU800
+  - NEU801BL
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu800
+status: stub

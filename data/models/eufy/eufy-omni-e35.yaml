@@ -1,0 +1,218 @@
+kind: model
+tier: A
+id: eufy-omni-e35
+brand: eufy
+family: eufy-omni-e35
+name: eufy Robot Vacuum Omni E35
+model_number:
+  v: Omni E35
+  src: eufy-e35-support-20261224
+  quote: Anker eufy Robot Vacuum Omni E35 User Guide (T210M)
+  conf: high
+  loc: line 10
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robot Vacuum
+  src: eufy-e35-support-20261224
+  quote: Anker eufy Robot Vacuum Omni E35 User Guide (T210M)
+  conf: high
+  loc: line 10
+aliases:
+- v: E35
+  src: eufy-e35-support-20261224
+  loc: line 10
+  quote: Anker eufy Robot Vacuum Omni E35 User Guide (T210M)
+  conf: high
+- v: T210M
+  conf: high
+  note: "Model code for the Omni E35."
+  quote: Anker eufy Robot Vacuum Omni E35 User Guide (T210M)
+  src: eufy-e35-support-20261224
+  loc: line 10
+specs:
+  suction_levels:
+    v: Quiet, Turbo, and Max
+    conf: high
+    quote: 'The Omni E35 offers three suction levels: Quiet, Turbo, and Max. Higher suction levels provide stronger cleaning performance but consume more power and reduce battery life.'
+    src: eufy-e35-battery-20261226
+    loc: line 13
+    note: Eufy says higher settings consume more power.
+  mopping:
+    v: mechanical arm that extends outward when following walls
+    conf: high
+    note: The arm extends along walls so the mop can reach closer to baseboards.
+    quote: The Omni E35 features a mechanical arm that extends outward when following walls, allowing the mop to reach close to baseboards for more thorough edge cleaning.
+    src: eufy-e35-features-20261224
+    loc: line 13
+  obstacle_avoidance:
+    v: AI-See™ 3.0
+    conf: high
+    quote: AI-See™ 3.0 provides more precise obstacle detection than traditional infrared-based systems, helping the Omni E35 navigate around objects and reduce unwanted collisions.
+    src: eufy-e35-features-20261224
+    loc: line 17
+  mapping:
+    v: LiDAR navigation
+    conf: high
+    quote: LiDAR navigation enables fast and accurate mapping. The Omni E35 supports features such as room division, no-go zones, and zone cleaning for more flexible cleaning control.
+    src: eufy-e35-features-20261224
+    loc: line 23
+  control_method:
+    v: Anker eufy app
+    conf: high
+    note: Select the Omni E35 in the app.
+    quote: Open the Anker eufy app and select the Omni E35.
+    src: eufy-e35-zone-clean-20261224
+    loc: line 13
+  dock:
+    v: base station
+    conf: high
+    note: The robot charges through contacts on the base station.
+    quote: Manually place the Omni E35 on the base station and make sure the charging contacts are properly aligned. Leave the robot on the base station for 15-30 minutes, then try pressing the power button again.
+    src: eufy-e35-power-20261226
+    loc: line 13
+  battery:
+    src: eufy-omni-e35-manual-en
+    loc: line 738
+    quote: '  Battery Capacity                    5200 mAh'
+    v: 5200 mAh
+    conf: high
+  runtime_min:
+    src: eufy-omni-e35-manual-en
+    loc: line 741
+    quote: '  Runtime                             Up to 188 minutes (quiet mode)'
+    v: '188'
+    conf: high
+    unit: min
+    note: Up to this time in quiet mode.
+  charge_time_h:
+    src: eufy-omni-e35-manual-en
+    loc: line 744
+    quote: '  Charging Time                       3.5 hours'
+    v: '3.5'
+    conf: high
+    unit: h
+sources:
+- eufy-omni-e35-manual-en
+- eufy-e35-support-20261224
+- eufy-e35-features-20261224
+- eufy-e35-debris-20261224
+- eufy-e35-zone-clean-20261224
+- eufy-e35-battery-20261226
+- eufy-e35-dock-20261226
+- eufy-e35-power-20261226
+status: partial
+issues:
+- symptom: The robot leaves debris behind
+  causes:
+  - cause: The suction setting is too low
+    fix: In the Anker eufy app, select Turbo or Max for deep cleaning or for carpeted areas.
+  notes: For stubborn spots, use Zone Clean in the app to run two or three passes over the area.
+  refs:
+  - quote: Common causes include a full dust bin, a tangled roller brush or side brush, a clogged filter, or a suction mode that is set too low.
+    src: eufy-e35-debris-20261224
+    loc: line 11
+  - quote: Check the suction setting in the Anker eufy app. Quiet mode is suitable for daily maintenance and routine cleaning, while Turbo or Max mode provides stronger suction for deep cleaning and carpeted areas.
+    src: eufy-e35-debris-20261224
+    loc: line 21
+  - quote: For areas with concentrated or stubborn debris, use the Anker eufy app's Zone Clean feature to have the Omni E35 clean the area repeatedly. Running Zone Clean two or three times can help remove debris that requires additional cleaning.
+    src: eufy-e35-debris-20261224
+    loc: line 23
+- symptom: The battery runs down quickly
+  causes:
+  - cause: Using Turbo or Max throughout the house
+    fix: Use Quiet for routine cleaning. Save Turbo or Max for carpets and heavily soiled areas.
+  refs:
+  - quote: 'The Omni E35 offers three suction levels: Quiet, Turbo, and Max. Higher suction levels provide stronger cleaning performance but consume more power and reduce battery life.'
+    src: eufy-e35-battery-20261226
+    loc: line 13
+  - quote: For daily cleaning, Quiet mode is recommended. For heavily soiled floors or carpets, Turbo or Max mode can be used. If Turbo or Max mode is used continuously for whole-home cleaning, a significant reduction in battery life is normal.
+    src: eufy-e35-battery-20261226
+    loc: line 14
+- symptom: The robot has trouble docking
+  causes:
+  - cause: Dirty charging contacts
+    fix: Unplug the station. Wipe the metal contacts on the station and the underside of the robot with a dry microfiber cloth.
+  - cause: Blocked infrared sensors
+    fix: Check the two receiver windows under the front of the robot. Gently wipe them with a dry cloth.
+  - cause: Too little space around the station
+    fix: Place the station on a hard floor with at least 1.5 m clear in front and 0.5 m on each side.
+  refs:
+  - quote: Docking failure can be caused by various factors and does not necessarily indicate a product issue. In most cases, docking failures are caused by dirty charging contacts, blocked sensors, or an unsuitable docking environment.
+    src: eufy-e35-dock-20261226
+    loc: line 10
+  - quote: Unplug the base station from the power outlet. Use a dry microfiber cloth to wipe the metal charging contacts on both the bottom of the robot and the base station.
+    src: eufy-e35-dock-20261226
+    loc: line 13
+  - quote: Dust, debris, or oxidation on the charging contacts can prevent the Omni E35 from charging properly.
+    src: eufy-e35-dock-20261226
+    loc: line 14
+  - quote: Two IR receiver windows are located underneath the front of the robot. Make sure they are not covered by dust, stickers, or smudges.
+    src: eufy-e35-dock-20261226
+    loc: line 16
+  - quote: Gently wipe the sensor windows with a dry cloth to ensure they are clean and unobstructed.
+    src: eufy-e35-dock-20261226
+    loc: line 17
+  - quote: Keep at least 1.5 m of clear space in front of the base station.
+    src: eufy-e35-dock-20261226
+    loc: line 20
+  - quote: Keep at least 0.5 m of clear space on each side of the base station.
+    src: eufy-e35-dock-20261226
+    loc: line 21
+  - quote: Place the base station on a hard floor, rather than on carpet.
+    src: eufy-e35-dock-20261226
+    loc: line 22
+consumables:
+- kind: filter
+  name: High-Performance Filter
+  standard_fit:
+    src: eufy-omni-e35-manual-en
+    loc: line 554
+    quote: '                    High-Performance Filter       Monthly        Every 3–6 months'
+    v: High-Performance Filter
+    conf: high
+  interval:
+    src: eufy-omni-e35-manual-en
+    loc: line 554
+    quote: '                    High-Performance Filter       Monthly        Every 3–6 months'
+    v: 3–6 months
+    conf: high
+- kind: filter
+  name: Metal Filter
+  standard_fit:
+    src: eufy-omni-e35-manual-en
+    loc: line 557
+    quote: '                    Metal Filter                  Monthly        —'
+    v: Metal Filter
+    conf: high
+- kind: bag
+  name: Omni station dust bag
+  standard_fit:
+    src: eufy-omni-e35-manual-en
+    loc: line 580
+    quote: ' Omni Station       Dust Bag                      —              Every 1–2 months'
+    v: Dust Bag
+    conf: high
+  interval:
+    src: eufy-omni-e35-manual-en
+    loc: line 580
+    quote: ' Omni Station       Dust Bag                      —              Every 1–2 months'
+    v: 1–2 months
+    conf: high
+maintenance:
+- task: Maintain the roller mop and filters
+  steps:
+  - Clean the roller mop and both filters monthly. Replace the mop and the high-performance filter every three to six months.
+  refs:
+  - src: eufy-omni-e35-manual-en
+    loc: line 545
+    quote: '                    Part                          Clean          Replace'
+  - src: eufy-omni-e35-manual-en
+    loc: line 551
+    quote: '                    Roller Mop                    Monthly        Every 3–6 months'
+  - src: eufy-omni-e35-manual-en
+    loc: line 554
+    quote: '                    High-Performance Filter       Monthly        Every 3–6 months'
+  - src: eufy-omni-e35-manual-en
+    loc: line 557
+    quote: '                    Metal Filter                  Monthly        —'

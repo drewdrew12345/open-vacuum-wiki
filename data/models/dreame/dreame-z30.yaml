@@ -1,0 +1,153 @@
+kind: model
+tier: B
+id: dreame-z30
+brand: dreame
+name: Dreame Z30 Cordless Stick Vacuum
+model_number:
+  v: Z30
+  src: dreame-auto-z30
+  loc: line 640
+  quote: Dreame Z30
+  conf: medium
+  note: "Product name. The regulatory model code is unconfirmed."
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: dreame-auto-z30
+  loc: line 640 and title
+  quote: Dreame Z30
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '4.85'
+    unit: lb
+    src: dreame-auto-z30
+    loc: line 830, model line 803
+    quote: Vacuum Body Weight  4.85lbs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Vacuum body only.
+  runtime_min:
+    v: '90'
+    unit: min
+    src: dreame-auto-z30
+    loc: line 835, model line 803
+    quote: Maximum Runtime  90min
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Maximum in Eco mode with the combination tool, measured in Dreame’s lab.
+  battery:
+    v: 8 x 3,000mAh
+    src: dreame-auto-z30
+    loc: line 836, model line 803
+    quote: Battery Capacity  8 x 3,000mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-auto-z30
+    loc: line 837, model line 803
+    quote: Charging Time  4hrs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '0.16'
+    unit: gal
+    src: dreame-auto-z30
+    loc: line 834, model line 803
+    quote: Dust Cup Capacity  0.16 gallons
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Suction Power
+  value: 310AW
+- label: Motor Speed
+  value: 150,000 RPM
+- label: Filtration Efficiency
+  value: 99.99% (0.1µm)
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/z30-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Z30
+sources:
+- dreame-auto-catalogue
+- dreame-auto-z30
+status: partial
+consumables:
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: '20010100001123'
+    src: dreame-gap-products-json
+    loc: store record 14686413652340
+    quote: '20010100001123'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Z20/Z30/Z20 Station Cordless Stick Vacuum Filter Kit
+    src: dreame-gap-products-json
+    loc: store record 14686413652340
+    quote: Dreame Z20/Z30/Z20 Station Cordless Stick Vacuum Filter Kit
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Rotating soft dusting brush kit
+  category: other
+  part_number:
+    v: '20010100001122'
+    src: dreame-gap-products-json
+    loc: store record 14726649905524
+    quote: '20010100001122'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Z20/Z30 Rotating Soft Dusting Brush Kit'
+- name: Multi-surface brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100000664'
+    src: dreame-gap-products-json
+    loc: store record 14726646268276
+    quote: '20010100000664'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: R10 Pro/R20/Z20/Z30/R20 Pure Multi-Surface Brush Roller x 1'
+- name: Soft brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100001182'
+    src: dreame-gap-products-json
+    loc: store record 14692835688820
+    quote: '20010100001182'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Z20/Z30 Soft Brush Roller'
+- name: Z20/Z30 pet deshedding kit
+  category: other
+  part_number:
+    v: '20010100001127'
+    src: dreame-gap-products-json
+    loc: store record 14726649414004, fit list
+    quote: '20010100001127'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Z20/Z30 Pet Deshedding Kit'

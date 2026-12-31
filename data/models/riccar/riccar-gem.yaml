@@ -1,0 +1,55 @@
+kind: model
+id: riccar-gem
+brand: riccar
+family: riccar-gem
+name: Riccar Gem
+model_number:
+  v: Gem
+  src: riccar-gem-manual
+  loc: line 1
+  quote: Gem
+  conf: high
+type: handheld
+type_basis:
+  v: Handheld
+  src: riccar-web-gem-20261107-20261206
+  loc: line 103
+  quote: Secondary Filter for Gem Handheld
+  conf: high
+  note: 'Visible Specifications row on Riccar''s own Gem product page (html_to_text of 2026-11-07 UTC recapture; not a synthesized title:/sku: label). Product Details: used alone or with attachments (hose/tools); no wand. Same page heading Gem Handheld Vacuum with Tools / GEM-R.6. Owner''s manual still never names a category. Immutable riccar-web-gem (sha256 871a2678…) left unused after live bytes differed.'
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Filter set
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: riccar-gem-manual
+    loc: line 262
+    quote: '• Part # HV-FILTERSET'
+    v: HV-FILTERSET
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Replace the dust cup filter
+  steps:
+  - Remove the dust cup filter and install a new one.
+  refs:
+  - src: riccar-gem-manual
+    loc: line 197
+    quote: '    2. Remove the dust cup filter and replace'
+  - src: riccar-gem-manual
+    loc: line 199
+    quote: '       it with a new filter (Fig. 1).'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- riccar-gem-manual
+- riccar-web-gem-20261107
+- riccar-web-gem-20261107-20261206
+status: stub
+todo: []

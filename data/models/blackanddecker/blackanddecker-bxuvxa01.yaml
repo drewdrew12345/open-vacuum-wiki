@@ -1,0 +1,73 @@
+kind: model
+tier: B
+id: blackanddecker-bxuvxa01
+brand: blackanddecker
+name: BLACK+DECKER Multi-Surface Vacuum + Wash Duo BXUVXA01
+model_number:
+  v: BXUVXA01
+  src: blackanddecker-auto-catalogue
+  loc: product Multi-Surface Vacuum + Wash Duo
+  quote: 'sku: BXUVXA01'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: blackanddecker-auto-catalogue
+  loc: product Multi-Surface Vacuum + Wash Duo
+  quote: 'product_type: Stick Vacuum'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: US
+specs:
+  weight_lb:
+    v: '9.9'
+    unit: lb
+    src: blackanddecker-auto-bxuvxa01
+    loc: spec table
+    quote: 'Weight: 9.9 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '20'
+    unit: min
+    src: blackanddecker-auto-bxuvxa01
+    loc: spec table
+    quote: 'Run Time: 20 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Amp Hours
+  value: 2 Ah
+- label: Cordless Vs Corded
+  value: Cordless
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 45.6 IN
+- label: Length
+  value: 11.5 IN
+- label: Width
+  value: 10.2 IN
+- label: Washable Filter
+  value: HEPA Filter
+- label: Best For
+  value: Hard Floors, Hardwoods, Bare Floors
+- label: Warranty
+  value: 1 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bxuvxa01
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BXUVXA01
+sources:
+- blackanddecker-auto-bxuvxa01
+- blackanddecker-auto-catalogue
+status: stub

@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: bissell-3700f
+brand: bissell
+name: BISSELL SpotClean HydroSteam™ AutoMate
+model_number:
+  v: 3700F
+  conf: high
+  quote: Model Number 3700F
+  src: bissell-au-3700f-20261211
+  loc: line 104
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-3700f-20261211
+- bissell-3700f-guide-20261230-74
+status: stub
+region: AU
+family: bissell-3700f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 220-240
+    conf: high
+    src: bissell-3700f-guide-20261230-74
+    loc: line 169
+    quote: FOR OPERATION ON A 220-240 VOLT A.C. 50-60 HZ POWER SUPPLY ONLY.
+    unit: V
+consumables:
+- kind: filter
+  name: Red filter beneath the dirty tank
+  standard_fit:
+    v: Red filter
+    conf: high
+    src: bissell-3700f-guide-20261230-74
+    loc: line 374
+    quote: '                    Red filter under dirty tank may Remove any debris from the red filter.'
+maintenance:
+- task: Empty and rinse the dirty tank
+  steps:
+  - Empty the dirty tank after use or when water reaches MAX. Support the bottom and swing the handle back to release the lid.
+  - Rinse out debris and clear the red filter below the tank. Align the lid and swing the handle forward to lock it before refitting the tank.
+  refs:
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 323
+    quote: 1. Empty dirty water tank          2. Remove dirty water tank       3. Holding dirty tank from
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 324
+    quote: when water reaches “MAX”           and carry to a disposal area.    bottom, unlock and remove lid
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 325
+    quote: line. Do not let water overfill.                                    by rotating handle backward.
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 332
+    quote: 4. Pour out dirty water. Rinse     5. Align lid and rotate handle   6. Place dirty water tank back
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 333
+    quote: out tank to remove any debris.     forward to lock into place.      onto machine.
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 345
+    quote: ' 1. Be sure to empty dirty water    2. Clean hose with                Turn dial to SteamWash™'
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 346
+    quote: ' tank after use (see above).        HydroRinse™ Self-Cleaning         Max Clean Mode. With hose'
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 374
+    quote: '                    Red filter under dirty tank may Remove any debris from the red filter.'
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 375
+    quote: '                    be clogged.'
+- task: Flush the hose and clean the nozzle
+  steps:
+  - Draw clean water from a bowl, then raise and extend the hose until the water clears.
+  - Disconnect power. Release the clear nozzle with its latch and rinse it. Wipe debris off the steam nozzle.
+  refs:
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 353
+    quote: ' Hose Cleaning Alternative:         3. Disconnect power. Lift latch   4. Wrap hose for storage.'
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 354
+    quote: ' Suction clean water from bowl      on clear nozzle to remove.        Store indoors in a secure,'
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 355
+    quote: ' (or bucket). Lift and stretch      Then rinse. Wipe away any         dry location.'
+  - src: bissell-3700f-guide-20261230-74
+    loc: line 356
+    quote: ' hose until all water is cleared.   debris from steam nozzle.'

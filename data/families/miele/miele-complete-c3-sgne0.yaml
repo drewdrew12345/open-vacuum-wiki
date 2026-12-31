@@ -1,0 +1,219 @@
+kind: family
+id: miele-complete-c3-sgne0
+brand: miele
+name: Complete C3 (SGNE0/SGPE0)
+type: canister
+years: null
+summary: Miele Complete C3 (SGNE0/SGPE0). Shared bag, filters, accessories, troubleshooting and maintenance come from the operating instructions; per-model data from Miele US product
+  data sheets.
+models:
+- miele-complete-c3-homecare-powerline-sgpe0
+covered_model_numbers:
+- v: SGNE0, SGPE0
+  src: miele-c3-manual-sgne0
+  loc: p.1
+  quote: SGNE0, SGPE0
+  conf: high
+specs: {}
+consumables:
+- kind: bag
+  name: Original Miele FilterBag
+  type_code:
+    v: G/N
+    src: miele-c3-manual-sgne0
+    loc: p.17
+    quote: Miele filter bags Type G/N and an Origi-
+    conf: high
+  bag_type: miele-gn
+  part_number: null
+  interval: null
+- kind: filter
+  name: Motor protection filter (supplied in every FilterBag pack)
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval:
+    v: with every new pack of FilterBags
+    src: miele-c3-manual-sgne0
+    loc: p.19
+    quote: Whenever you start a new box of Miele
+    conf: high
+    derived: the manual ties this filter to each new FilterBag pack; wording ours
+- kind: filter
+  name: HEPA AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id001
+    v: SF-HA 50
+    src: miele-c3-manual-sgne0
+    loc: p.24
+    quote: (SF-HA 50)
+    conf: medium
+    note: designation on its own line; name 'HEPA AirClean 50 exhaust filter' is on the adjacent line of the accessories list
+  interval:
+    v: about every 50 hours of operation, or about once a year
+    src: miele-c3-manual-sgne0
+    loc: p.19
+    quote: approx. 50 hours of operation, which is
+    conf: high
+    derived: 'manual figure of 50 hours of operation; the same sentence continues on the next line of the column: "equivalent to one year of average use."'
+- kind: filter
+  name: Active AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id002
+    v: SF-AA 50
+    src: miele-c3-manual-sgne0
+    loc: p.24
+    quote: (SF-AA 50)
+    conf: medium
+    note: designation on its own line; name 'Active AirClean 50 exhaust filter' is on the adjacent line of the accessories list
+  interval:
+    v: about every 50 hours of operation, or about once a year
+    src: miele-c3-manual-sgne0
+    loc: p.19
+    quote: approx. 50 hours of operation, which is
+    conf: high
+    derived: 'manual figure of 50 hours of operation; the same sentence continues on the next line of the column: "equivalent to one year of average use."'
+parts:
+- name: Hardfloor floor brush
+  category: floor_tool
+  part_number:
+    v: SBB 235-3
+    src: miele-c3-manual-sgne0
+    loc: p.23
+    quote: Floor brush Hardfloor (SBB 235-3)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Universal brush
+  category: attachment
+  part_number:
+    v: SUB 20
+    src: miele-c3-manual-sgne0
+    loc: p.23
+    quote: Universal brush (SUB 20)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Radiator brush
+  category: attachment
+  part_number:
+    v: SHB 30
+    src: miele-c3-manual-sgne0
+    loc: p.23
+    quote: Radiator brush (SHB 30)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Mattress tool
+  category: attachment
+  part_number:
+    v: SMD 10
+    src: miele-c3-manual-sgne0
+    loc: p.23
+    quote: Mattress tool (SMD 10)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Powerbrush (EB02)
+  category: power_head
+  part_number:
+    v: SEB 217-3
+    src: miele-c3-manual-sgne0
+    loc: p.22
+    quote: Powerbrush SEB 217-3 (EB02)
+    conf: high
+  notes: only for models with an Electrobrush socket
+- name: Powerbrush (EB03)
+  category: power_head
+  part_number:
+    v: SEB 228
+    src: miele-c3-manual-sgne0
+    loc: p.12
+    quote: Powerbrush SEB 228 (EB03)
+    conf: high
+  notes: only for models with an Electrobrush socket
+- name: Powerbrush (EB01)
+  category: power_head
+  part_number:
+    v: SEB 236
+    src: miele-c3-manual-sgne0
+    loc: p.12
+    quote: Powerbrush SEB 236 (EB01)
+    conf: high
+  notes: only for models with an Electrobrush socket
+- name: HEPA AirClean 50 exhaust filter
+  category: filter
+  part_number: *id001
+- name: Active AirClean 50 exhaust filter
+  category: filter
+  part_number: *id002
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: null
+  wand_to_tool: null
+  power_nozzle_connection: null
+  notes: No OEM dimension for Miele hose/wand ends is published in these documents. Miele's tool fittings are widely reported as ~35 mm but that is unverified here - fit is 'unknown'
+    until measured.
+issues:
+- symptom: Vacuum switches itself off (overheating)
+  causes:
+  - cause: Blocked wand/hose or a large object in the airflow
+    fix: Turn off, unplug, clear the blockage.
+  - cause: Full FilterBag or bag pores clogged with fine dust
+    fix: Fit a new FilterBag.
+  - cause: Heavily soiled motor-protection or exhaust filter
+    fix: Replace the filter(s).
+  notes: Let it cool roughly 20-30 minutes before restarting.
+  refs:
+  - src: miele-c3-manual-sgne0
+    loc: p.22
+    quote: A temperature sensor will turn off the
+- symptom: Bag indicator shows 'full' but the bag is nearly empty (or the reverse)
+  causes:
+  - cause: Fine dust (plaster, flour, drywall) blocks the bag pores
+    fix: Change the bag anyway - suction is genuinely reduced.
+  - cause: Lots of hair/lint keeps airflow high, so the indicator under-reads
+    fix: Change the bag by feel/sight when it is bulging.
+  refs:
+  - src: miele-c3-manual-sgne0
+    loc: p.18
+    quote: However, if fine dust, such as drill dust,
+maintenance:
+- task: Change the FilterBag
+  interval: null
+  parts_needed:
+  - GN FilterBag
+  steps:
+  - Press the release buttons on the hose connector and pull the hose out of the suction socket.
+  - Lift the dust-compartment lid release and open the lid; the bag's flap closes itself.
+  - Pull the bag out by the grip on its collar.
+  - Push a new bag, still folded, into the holder as far as it goes and close the lid until it clicks.
+  refs:
+  - src: miele-c3-manual-sgne0
+    loc: p.18
+    quote: How to change the filter bag (see fig.
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - HEPA AirClean 50 exhaust filter
+  - Active AirClean 50 exhaust filter
+  steps:
+  - 'Open the lid. AirClean type: release the filter grille, lift out the old filter and fit the new one.'
+  - 'Active/HEPA (and similar) types: lift the cartridge out, press the new one down into place, then press the TimeStrip indicator to restart it.'
+  - Use only one exhaust filter at a time.
+  refs:
+  - src: miele-c3-manual-sgne0
+    loc: p.3
+    quote: How to replace the AirClean exhaust
+- task: Replace the thread lifters on the floorhead
+  interval: null
+  parts_needed: []
+  steps:
+  - Prise the worn thread lifters out of their slots with a small screwdriver.
+  - Press new ones in.
+  refs:
+  - src: miele-c3-manual-sgne0
+    loc: p.3
+    quote: Replacing the thread catchers
+sources:
+- miele-c3-manual-sgne0
+status: partial

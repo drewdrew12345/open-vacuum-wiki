@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: ecovacs-deebot-t80s-omni
+brand: ecovacs
+family: ecovacs-deebot-t80s-omni
+name: ECOVACS DEEBOT T80S OMNI
+model_number:
+  v: DEEBOT T80S OMNI
+  src: ecovacs-us-deebot-t80s-omni-20261121
+  loc: p.1
+  quote: DEEBOT T80S OMNI Robot Vacuum & Mop (24,800Pa, OZMO ROLLE,TruEdge)
+  conf: high
+  note: marketing name on a body line of the US shop page
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: ecovacs-us-deebot-t80s-omni-20261121
+  loc: page title
+  quote: DEEBOT T80S OMNI Robot Vacuum & Mop (24,800Pa, OZMO ROLLE,TruEdge) - ECOVACS US
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+aliases:
+- v: DEX62
+  src: ecovacs-manual-us-t80s-omni
+  loc: p.32
+  quote: '  Model                                                   DEX62                   guide.'
+  conf: high
+  note: regulatory model code on this line of the US instruction manual; the manual does not print the marketing name
+variants: []
+specs:
+  suction_pa:
+    v: 24,800
+    src: ecovacs-us-deebot-t80s-omni-20261121
+    loc: p.1
+    quote: DEEBOT T80S OMNI Robot Vacuum & Mop (24,800Pa, OZMO ROLLE,TruEdge)
+    conf: high
+    unit: Pa
+    note: suction figure on the same body line as the model name; unit Pa; the parameter table on this page prints 24800
+  water_tank_capacity:
+    v: '110'
+    unit: ml
+    src: ecovacs-us-deebot-t80s-omni-20261121
+    loc: lines 146 and 147, model line 53
+    quote: water tank capacity（ml） 110
+    conf: high
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: ecovacs-us-deebot-t80s-omni-20261121
+    loc: lines 224 and 225, heading line 207, page title
+    quote: charging time(H) 3.5
+    conf: high
+consumables:
+- kind: bag
+  name: Dust bag
+  replacement_name:
+    v: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 88, fits line 89
+    quote: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+parts:
+- category: brush_roll
+  name: Main brush
+  replacement_name:
+    v: Anti-Tangle Main Brush for X11/X9/T80S OMNI/T50 MAX PRO OMNI
+    src: ecovacs-help-us-deebot-t50-max-pro-omni
+    loc: line 106, fits line 107
+    quote: Anti-Tangle Main Brush for X11/X9/T80S OMNI/T50 MAX PRO OMNI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- category: other
+  name: Side brush
+  replacement_name:
+    v: ARClean Anti-Tangle Side Brush for X11 Series/X9/X9S/T80S OMNI/X12
+    src: ecovacs-deebot-t90s-omni-black-heading-20261224
+    loc: line 145, fits line 144
+    quote: ARClean Anti-Tangle Side Brush for X11 Series/X9/X9S/T80S OMNI/X12
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-us-deebot-t80s-omni-20261121
+- ecovacs-manual-us-t80s-omni
+- ecovacs-help-us-deebot-t80s-omni
+status: partial
+todo: []

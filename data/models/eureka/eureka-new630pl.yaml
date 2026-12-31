@@ -1,0 +1,85 @@
+kind: model
+id: eureka-new630pl
+brand: eureka
+family: eureka-new630-series
+name: Eureka RapidWash 630, Cordless Wet Dry Cleaner NEW630PL
+model_number:
+  v: NEW630
+  src: eureka-p4-eureka-rapidwash-630-user-manual-min
+  quote: Product Model           NEW630              Voltage        22.2V
+  conf: high
+  loc: line 539
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '22.2'
+    unit: V
+    src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 539
+    quote: Product Model           NEW630              Voltage        22.2V
+    conf: high
+  motor_power_w:
+    v: '150'
+    unit: W
+    src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 548
+    quote: Power                   150W
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 508
+    quote: '                                           Dirty water tank filter is dirty             Clean the filter and dry thoroughly before'
+    v: Dirty water tank filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the tank filter and brush roller
+  steps:
+  - Remove the filter from the dirty water tank lid. Clean it if dirty and dry it thoroughly before refitting.
+  - After each use, clean and dry the roller and cover. Wipe stains on the floor brush suction surface with a damp cloth. Do not rinse that surface.
+  refs:
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 380
+    quote: 04 Take out the filter from the top cover of the dirty water
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 381
+    quote: '   tank and check whether there is any debris stuck on the'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 508
+    quote: '                                           Dirty water tank filter is dirty             Clean the filter and dry thoroughly before'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 509
+    quote: '                                                                                        installation'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 423
+    quote: '             1. It is recommended that after each use, the                  brush roller'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 424
+    quote: '                brush roller and cover should be cleaned'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 426
+    quote: '                and dried in time;'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 427
+    quote: '             2. If residual stains are found on the suction'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 428
+    quote: '                surface of the floor brush, wipe it with a wet'
+  - src: eureka-p4-eureka-rapidwash-630-user-manual-min
+    loc: line 429
+    quote: '                cloth. Do not rinse it with water.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-p4-eureka-rapidwash-630-user-manual-min
+status: stub
+todo:
+- Built from Eureka's own owner's manual (linked from its product page); only facts printed in the manual are listed.
+- 'Power 150W / Voltage 22.2V withdrawn 2026-11-13 (flagged re-audit 27): MATCH OEM manual sha256 5a720040412864a0ac8f9f3b7e4c6be6ef04186beeb099315fde5486280cd463 p.20 still prints ''Power 150W'' / ''Voltage 22.2V'' on the same spec table as ''Charging rated input 220-240V~ 50-60Hz'' and ''Product Size 270x235x1160mm'' (fetched_at 2026-11-13T14:11:15-05:00). Eureka US product page recapture sha256 1666772ec50bc72eb56a6f37235ae862100044521b7abf4f4b833ee3537ab6e9 (fetched_at 2026-11-13T14:11:09-05:00) Product Specs print ''Product Size 376 * 308 * 708mm'' / ''Weight 6kg'' / ''Battery Spec 4000mAh * 6'' and do not print 150W or 22.2V. US size ≠ MATCH spec-table size. No substitute electrical figures stored. Existing eureka-p4-eureka-rapidwash-630-user-manual-min hash not rewritten (MATCH). No new source ids.'

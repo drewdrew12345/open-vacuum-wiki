@@ -1,0 +1,236 @@
+kind: lineage_set
+id: lineage-hoover
+brand: hoover
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: hoover-bh57400v-series
+  to: handheld-vacuum
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: p.1
+    quote: ONEPWR HAND VACUUM
+  conf: medium
+  basis: 'feature /hand ?vac|hand-held|handheld/: keyword in the page''s own model-specific source (hoover-p4-961152279-r0-onepwr-handvac-mnl); type handheld'
+- from: hoover-ch93619-series
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+    loc: p.6
+    quote: Bag • Cloth Filter Bag • HEPA Media Filter D Lower Wand E
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua); type backpack'
+- from: hoover-fusion-cordless
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: hoover-bh53110-manual
+    loc: p.1
+    quote: 'FUSION CORDLESS VACUUM USER MANUAL IMPORTANT: READ CAREFULLY'
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (hoover-bh53110-manual); type stick'
+- from: hoover-react-upright
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73100-manual
+    loc: p.12
+    quote: filter, rinsable filters and HEPA filters for any obstructions. Clear obstructions
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (hoover-uh73100-manual); type upright'
+- from: hoover-react-upright
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73100-manual
+    loc: p.12
+    quote: hose, dirt cup inlet, cyclonic filter, rinsable filters and HEPA filters
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-uh73100-manual); type upright'
+- from: hoover-react-upright
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73100-manual
+    loc: p.4
+    quote: 'disconnecting the hose or motorized nozzle. WARNING: This product contains chemicals'
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (hoover-uh73100-manual); type upright'
+- from: hoover-uh75100-series
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.1
+    quote: vide-poussière, le filtre cyclonique, le
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro); type upright'
+- from: hoover-uh75150
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh75150-manual
+    loc: p.1
+    quote: vide-poussière, le filtre cyclonique, le
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-uh75150-manual); type upright'
+- from: hoover-uh75200-series
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-uh75200-hp-swivel-xl-pet-manual-engfren-lowres-r
+    loc: p.1
+    quote: vide-poussière, le filtre cyclonique, le
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-p4-uh75200-hp-swivel-xl-pet-manual-engfren-lowres-r); type upright'
+- from: hoover-windtunnel-bagged-uh30600
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh30601-manual
+    loc: p.1
+    quote: and vacuum tubes, and vacuum bags and straps
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (hoover-uh30601-manual); type upright'
+- from: hoover-bh53100
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: hoover-bh53110-manual
+    loc: p.1
+    quote: 'FUSION CORDLESS VACUUM USER MANUAL IMPORTANT: READ CAREFULLY'
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (hoover-bh53110-manual); type stick'
+- from: hoover-bh53110
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: hoover-bh53110-manual
+    loc: p.1
+    quote: 'FUSION CORDLESS VACUUM USER MANUAL IMPORTANT: READ CAREFULLY'
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (hoover-bh53110-manual); type stick'
+- from: hoover-bh53120
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: hoover-bh53110-manual
+    loc: p.1
+    quote: 'FUSION CORDLESS VACUUM USER MANUAL IMPORTANT: READ CAREFULLY'
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (hoover-bh53110-manual); type stick'
+- from: hoover-bh57400v
+  to: handheld-vacuum
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-961152279-r0-onepwr-handvac-mnl
+    loc: p.1
+    quote: ONEPWR HAND VACUUM
+  conf: medium
+  basis: 'feature /hand ?vac|hand-held|handheld/: keyword in the page''s own model-specific source (hoover-p4-961152279-r0-onepwr-handvac-mnl); type handheld'
+- from: hoover-ch93619
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+    loc: p.6
+    quote: Bag • Cloth Filter Bag • HEPA Media Filter D Lower Wand E
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua); type backpack'
+- from: hoover-uh30601
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: hoover-bag-type-y-hepa
+    loc: p.1
+    quote: Type Y HEPA Bag (2-Pack) AH10040
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: hoover-uh30601
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: hoover-bag-type-y-hepa
+    loc: p.1
+    quote: Type Y HEPA Bag (2-Pack) AH10040
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: hoover-uh73100
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73100-manual
+    loc: p.13
+    quote: DO NOT RINSE HEPA FILTERS
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: hoover-uh73100
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73100-manual
+    loc: p.12
+    quote: hose, dirt cup inlet, cyclonic filter, rinsable filters and HEPA filters
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-uh73100-manual); type upright'
+- from: hoover-uh73100
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73100-manual
+    loc: p.4
+    quote: 'disconnecting the hose or motorized nozzle. WARNING: This product contains chemicals'
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (hoover-uh73100-manual); type upright'
+- from: hoover-uh73201
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73201-manual
+    loc: p.13
+    quote: DO NOT RINSE HEPA FILTERS
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: hoover-uh73201
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73201-manual
+    loc: p.12
+    quote: hose, dirt cup inlet, cyclonic filter, rinsable filters and HEPA filters
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-uh73201-manual); type upright'
+- from: hoover-uh73201
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: hoover-uh73201-manual
+    loc: p.4
+    quote: 'disconnecting the hose or motorized nozzle. WARNING: This product contains chemicals'
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (hoover-uh73201-manual); type upright'
+- from: hoover-uh75100v
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.1
+    quote: vide-poussière, le filtre cyclonique, le
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro); type upright'
+- from: hoover-uh75200
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: hoover-p4-uh75200-hp-swivel-xl-pet-manual-engfren-lowres-r
+    loc: p.1
+    quote: vide-poussière, le filtre cyclonique, le
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (hoover-p4-uh75200-hp-swivel-xl-pet-manual-engfren-lowres-r); type upright'

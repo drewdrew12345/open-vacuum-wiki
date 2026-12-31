@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: milwaukee-0960-20
+brand: milwaukee
+name: "Milwaukee 0960-20"
+model_number:
+  v: "0960-20"
+  src: "milwaukee-0960-20-manual-20261218"
+  loc: "line 9"
+  quote: "0960-20"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "Model number as printed in the manufacturer's manual."
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: "milwaukee-0960-20-manual-20261218"
+  loc: "lines 9 and 10"
+  quote: "0960-20"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "The model line and the form line are in this manual."
+sources:
+- milwaukee-0960-20-manual-20261218
+status: stub
+family: milwaukee-0960-20-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 1.6
+    unit: gal
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 67
+    quote: ' common sense. Do not use vacuum when you are pliance accidentally.                                                your capability; contact Milwaukee Tool or a trained         Capacity...........................................1.6 Gal. (6.1 L)'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Tank capacity printed in the specification row.
+  voltage_v:
+    v: 12
+    unit: V
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 379
+    quote: '                                                                                                                                                                                   Volts............................................................12V CD'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Voltage printed on the specification table.
+  airflow_cfm:
+    v: 45
+    unit: CFM
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 65
+    quote: '                                                         cessories, or storing appliance. Such preventive          Do not use this tool if you do not understand these          Max Air Flow................................................45 CFM'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Airflow printed in the specification row.
+  blower:
+    v: true
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 180
+    quote: 3. Tank                      9. Battery bay             2. To use as a blower, insert the large end of hose
+    conf: high
+    retrieved: '2026-12-18'
+    note: The manual tells the owner how to use this vacuum as a blower.
+  battery:
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 63
+    quote: ' hands.                                                 •Disconnect the battery pack from the appliance            using tools. It is not possible to anticipate every          Battery Type..................................................M12™'
+    v: M12
+    conf: high
+  water_lift_in:
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 66
+    quote: •STAY ALERT. Watch what you are doing and use safety measures reduce the risk of starting the ap-                  operating instructions or you feel the work is beyond        Max Suction. ............................................ 42 inH2O
+    v: '42'
+    conf: high
+    unit: in
+    note: Maximum.
+consumables:
+- kind: filter
+  name: Foam filter
+  part_number:
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 70
+    quote: •The operation of a vacuum can result in foreign hair, and anything else that may reduce air flow.                 important information. If unreadable or missing,             Foam Filter........................................... 49-90-2015
+    v: 49-90-2015
+    conf: high
+- kind: filter
+  name: Washable HEPA filter
+  part_number:
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 71
+    quote: ' objects being blown into eyes, which can result •Maintain vacuum. Check for misalignment or                       contact a MILWAUKEE service facility for a free              Washable HEPA Filter......................... 49-90-1900'
+    v: 49-90-1900
+    conf: high
+- kind: bag
+  name: Fleece dust bag
+  part_number:
+    src: milwaukee-0960-20-manual-20261218
+    loc: line 72
+    quote: ' in eye damage. Always wear safety goggles or binding of moving parts, breakage of parts and                       replacement.                                                 Fleece Dust Bag.................................. 49-90-2016'
+    v: 49-90-2016
+    conf: high
+maintenance:
+- task: Clean the filter
+  steps:
+  - Tap the filter clean or rinse it in water. After rinsing, let it dry for 24 hours.
+  refs:
+  - src: milwaukee-0960-20-manual-20261218
+    loc: line 207
+    quote: '                   Plate                              To clean the filter, tap clean, or rinse in water.                                   Compact Quiet Compressor, and M12™ Laser Levels is three (3) years'
+  - src: milwaukee-0960-20-manual-20261218
+    loc: line 208
+    quote: 'The vacuum comes equipped with a hanger and NOTE: If cleaning with water, let filter dry 24 hours'

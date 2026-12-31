@@ -1,0 +1,118 @@
+kind: model
+tier: A
+id: shopvac-9303511
+brand: shopvac
+name: Shop-Vac 2.5 Gallon 2.5 Peak HP Wet/Dry Portable Vacuum
+model_number:
+  v: '9303511'
+  src: shopvac-9303511-oem-20261210
+  quote: 'Item: #9303511'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry
+  src: shopvac-9303511-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #9303511'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-9303511-oem-20261210
+- shopvac-9303511-guide-20261230-303
+status: stub
+family: shopvac-9303511-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '12'
+    unit: ft
+    src: shopvac-9303511-oem-20261210
+    loc: line 58, model line 46
+    quote: 'Cord Length: 12 Feet'
+    conf: high
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: shopvac-9303511-oem-20261210
+    loc: line 78, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 8 Amps'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shopvac-9303511-oem-20261210
+    loc: line 78, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 8 Amps'
+    conf: high
+consumables:
+- kind: filter
+  name: Reusable dry filter
+  standard_fit:
+    v: Reusable Dry Filter
+    conf: high
+    src: shopvac-9303511-guide-20261230-303
+    loc: line 67
+    quote: '   Reusable Dry Filter'
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    v: Foam Sleeve
+    conf: high
+    src: shopvac-9303511-guide-20261230-303
+    loc: line 66
+    quote: '   Foam Sleeve'
+- kind: bag
+  name: Filter bag
+  standard_fit:
+    v: Filter Bag
+    conf: high
+    src: shopvac-9303511-guide-20261230-303
+    loc: line 74
+    quote: '   Filter Bag'
+maintenance:
+- task: Clean the reusable dry filter
+  steps:
+  - Shake off loose dust or rinse the filter by hand. Do not use a washing machine or dryer. Wait until it is completely dry before refitting it.
+  refs:
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 271
+    quote: '     AND CLEANING                                                                        15. To clean the reusable'
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 272
+    quote: '                                                                                        dry filter, remove mounting'
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 276
+    quote: '                                                                                        FIGURE 7. Shake off excess'
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 279
+    quote: '                                                                                        dirt and dust or (depending on'
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 280
+    quote: '                                                                                        the condition of the filter) rinse'
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 281
+    quote: '                                                                FIGURE 7                 with water. DO NOT MACHINE'
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 282
+    quote: 'NOTE: Never use the vacuum for dry pick up without a                                     WASH OR DRY. Allow filters to'
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 283
+    quote: dry use filter installed on the lid cage. Using the vacuum      dry completely before reinstalling.
+- task: After wet pickup
+  steps:
+  - Before storage or dry pickup, clean and dry the inside of the tank and the underside of the lid. Clean the filters and let them dry completely.
+  refs:
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 368
+    quote: 25. Before storing the vacuum cleaner or using for dry         CAN RESULT IN SERIOUS INJURY.
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 369
+    quote: pick up, clean and dry the interior of the tank and the
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 370
+    quote: underside of the tank cover. Clean and allow the filters
+  - src: shopvac-9303511-guide-20261230-303
+    loc: line 371
+    quote: to dry completely.

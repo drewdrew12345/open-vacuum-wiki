@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: bissell-2078c
+brand: bissell
+name: BISSELL Poweredge Lift Off 2078C
+model_number:
+  v: 2078C
+  src: bissell-ca-guide-2078c-20261211
+  loc: p.1
+  quote: MODELS 2078C, 2814C
+  conf: high
+type: steam_mop
+sources:
+- bissell-vacuumsrus-api-p4
+- bissell-ca-guide-2078c-20261211
+status: stub
+type_basis:
+  v: steam mop
+  conf: high
+  quote: MODELS 2078C, 2814C
+  src: bissell-ca-guide-2078c-20261211
+  loc: lines 3 and 172
+family: bissell-2078c-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Mop Pad
+  standard_fit:
+    src: bissell-ca-guide-2078c-20261211
+    loc: line 33
+    quote: 5. Handheld Pod                                          12. Foot with Mop Pad
+    v: Mop Pad
+    conf: high
+maintenance:
+- task: Wash the mop pads
+  steps:
+  - Machine-wash the pads in warm water with liquid detergent. Skip bleach and fabric softener. Air-dry the pads.
+  refs:
+  - src: bissell-ca-guide-2078c-20261211
+    loc: line 303
+    quote: 4. Mop pads can be machine                    5a. Insert foot back into body                5b. If you removed the handle,
+  - src: bissell-ca-guide-2078c-20261211
+    loc: line 304
+    quote: washed in warm water. Use                     of machine until it clicks into               insert handle into body of
+  - src: bissell-ca-guide-2078c-20261211
+    loc: line 305
+    quote: only liquid detergents. Do not                place.                                        machine until it clicks into place.
+  - src: bissell-ca-guide-2078c-20261211
+    loc: line 306
+    quote: use fabric softeners or bleach.
+  - src: bissell-ca-guide-2078c-20261211
+    loc: line 307
+    quote: For best results, air dry.

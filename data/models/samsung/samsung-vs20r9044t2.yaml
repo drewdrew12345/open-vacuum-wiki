@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: samsung-vs20r9044t2
+brand: samsung
+family: samsung-jet-90-multi
+name: Samsung Jet 90 Multi VS20R9044T2
+model_number:
+  v: VS20R9044T2
+  src: samsung-dk-vs20r9044t2-20261121
+  loc: product heading
+  quote: Jet 90 Multi VS20R9044T2/EE 200W støvsuger med skaft
+  conf: high
+  note: Product heading on Samsung's page for this model. The line also names the form.
+aliases:
+- v: VS20R9044T2/EE
+  src: samsung-dk-vs20r9044t2-20261121
+  loc: product sku
+  quote: VS20R9044T2/EE
+  conf: high
+  note: Denmark page prints the EU suffix on this model.
+type: stick
+type_basis:
+  v: støvsuger med skaft
+  src: samsung-dk-vs20r9044t2-20261121
+  loc: product heading
+  quote: Jet 90 Multi VS20R9044T2/EE 200W støvsuger med skaft
+  conf: high
+  note: Samsung Denmark's heading names this model and støvsuger med skaft (vacuum cleaner with a shaft) on one line. A shaft
+    makes this a stick, not a handheld. 200W in the heading is the suction row, not max consumption.
+region: DK
+specs:
+  motor_power_w:
+    v: '550'
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: 550 W
+    conf: high
+    note: Maks. strømforbrug value line. Sugeevne 200 W is a different row. Running Time is printed as three rows (6, 30 and
+      60 min), so no single runtime is stored.
+    unit: W
+  sound_dba:
+    v: '86'
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: 86 dBA
+    conf: high
+    note: Noise level value line. Suction power is a different row and is not stored as motor power.
+    unit: dBA
+  dust_cup_capacity:
+    v: '0.8'
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: 0.8 L
+    conf: high
+    note: Dustbin capacity value line.
+    unit: L
+  battery:
+    v: Li-ion
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: Li-ion
+    conf: high
+    note: Battery type value line.
+  voltage_v:
+    v: '21.9'
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: 21.9 V
+    conf: high
+    note: Battery voltage value line. Charging time is printed in minutes and is not converted into hours.
+    unit: V
+  weight_kg:
+    v: '2.8'
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: 2.8 kg
+    conf: high
+    note: Vægt (netto) value line. Package Weight 10.4 kg is a different row.
+    unit: kg
+  dimensions:
+    v: 250X1136X215 mm
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: 250X1136X215 mm
+    conf: high
+    note: Mål (BxHxD) value line. Dimension (Package) is a different row.
+  filtration:
+    v: Fine Dust Filter
+    src: samsung-dk-vs20r9044t2-20261121
+    loc: Specifications
+    quote: Fine Dust Filter
+    conf: high
+    note: Udstødning value line.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- samsung-dk-vs20r9044t2-20261121
+- samsung-manua-ls-vacuum-p7-20261118
+status: partial

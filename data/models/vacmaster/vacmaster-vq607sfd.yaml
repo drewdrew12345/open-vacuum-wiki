@@ -1,0 +1,84 @@
+kind: model
+tier: A
+id: vacmaster-vq607sfd
+brand: vacmaster
+name: Vacmaster 6g Stainless Wet/Dry Vac
+model_number:
+  v: VQ607SFD
+  src: vacmaster-vq607sfd-oem-20261210
+  quote: '              VQ607SFD'
+  conf: high
+  loc: line 11
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '6'
+    src: vacmaster-vq607sfd-oem-20261210
+    loc: line 9
+    quote: '               6 Gallon'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vq607sfd-oem-20261210
+    loc: line 358
+    quote: This Wet/Dry Vac has blowing capabilities. To use the blower feature follow the instructions listed.
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vq607sfd-oem-20261210
+status: stub
+family: vacmaster-vq607sfd-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vq607sfd-oem-20261210
+    loc: line 194
+    quote: '                      H       Cartridge Filter…………………….……...1'
+    v: Cartridge Filter
+    conf: high
+- kind: filter
+  name: Foam Sleeve Filter
+  standard_fit:
+    src: vacmaster-vq607sfd-oem-20261210
+    loc: line 196
+    quote: '                      J       Foam Sleeve Filter ….……….….…….....1'
+    v: Foam Sleeve Filter
+    conf: high
+- kind: bag
+  name: Collection Bag
+  standard_fit:
+    src: vacmaster-vq607sfd-oem-20261210
+    loc: line 197
+    quote: '                      K       Collection Bag………………..…………...1'
+    v: Collection Bag
+    conf: high
+- kind: bag
+  name: High efficiency dust filter bags 3-pack
+  part_number:
+    v: VHBS
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629383959, fit list
+    quote: VHBS
+    conf: high
+  replacement_name:
+    v: Vacmaster High Efficiency Dust Filter Bags 3-pack for 5-6 Gallon Wet/Dry Vacuums, Compatible with Shop-Vac®, VHBS
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629383959, fit list
+    quote: Vacmaster High Efficiency Dust Filter Bags 3-pack for 5-6 Gallon Wet/Dry Vacuums, Compatible with Shop-Vac®, VHBS
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vq607sfd-oem-20261210
+    loc: line 451
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig.5)
+  - src: vacmaster-vq607sfd-oem-20261210
+    loc: line 452
+    quote: 3. Allow filter to air dry before installing and using again.

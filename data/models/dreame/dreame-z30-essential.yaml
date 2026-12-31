@@ -1,0 +1,83 @@
+kind: model
+tier: B
+id: dreame-z30-essential
+brand: dreame
+name: Dreame Z30 Essential Cordless Stick Vacuum
+model_number:
+  v: Z30 Essential
+  src: dreame-auto-catalogue
+  loc: product Dreame Z30 Essential Cordless Stick Vacuum
+  quote: 'title: Dreame Z30 Essential Cordless Stick Vacuum'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: model name as printed in the product title; the store SKU is an internal code and the regulatory model number is not on the page
+type: stick
+type_basis:
+  v: Cordless
+  src: dreame-auto-catalogue
+  loc: product Dreame Z30 Essential Cordless Stick Vacuum
+  quote: 'title: Dreame Z30 Essential Cordless Stick Vacuum'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  runtime_min:
+    v: '90'
+    unit: min
+    src: dreame-auto-z30-essential
+    loc: spec table
+    quote: 'Maximum Runtime: 90min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 8 x 2,850mAh
+    src: dreame-auto-z30-essential
+    loc: spec table
+    quote: 'Battery Capacity: 8 x 2,850mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-auto-z30-essential
+    loc: spec table
+    quote: 'Charging Time: 4hrs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '2.2'
+    unit: kg
+    src: dreame-auto-z30-essential
+    loc: spec table
+    quote: 'Vacuum Body Weight: 2.2kg / 4.85lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Dreame Z30 Essential Cordless Stick Vacuum
+- label: Suction Power
+  value: 210W
+- label: Motor Speed
+  value: 120,000RPM
+- label: Filtration Efficiency
+  value: 99.99% (≥0.3µm)
+- label: Dust Cup Capacity
+  value: 0.8L
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/z30-essential-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Z30 Essential
+sources:
+- dreame-auto-catalogue
+- dreame-auto-z30-essential
+status: partial

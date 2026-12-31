@@ -1,0 +1,84 @@
+kind: model
+tier: A
+id: hoover-fh55000v
+brand: hoover
+name: Hoover PowerDash Pet Advanced Compact Carpet Cleaner FH55000V
+model_number:
+  v: FH55000V
+  conf: high
+  quote: FH55000V
+  src: hoover-us-fh55000v-20261211
+  loc: line 330
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: hoover-us-fh55000v-20261211
+  loc: line 330 and title
+  quote: FH55000V
+  conf: high
+subtype: upright_extractor
+region: US
+listed_attributes:
+- label: HeatForce
+  value: 'Yes'
+- label: Safety Rated
+  value: UL
+- label: Tank System
+  value: Dual Tank System
+- label: Grip Type
+  value: D-Shaped Handle
+- label: Handle Material
+  value: Plastic
+- label: Storage
+  value: Self-Standing
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/powerdash-pet-advanced-3
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH55000V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh55000v
+- hoover-us-fh55000v-20261211
+- hoover-p4-961152225-r0-pdp-adv-tri-mnl-lo
+status: stub
+family: hoover-fh55000v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: hoover-auto-fh55000v
+    loc: line 379, model line 333
+    quote: Cord Length20 Ft
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: hoover-auto-fh55000v
+    loc: line 380, model line 333
+    quote: Hose Length8 Ft
+    conf: high
+maintenance:
+- task: Empty the dirty water tank
+  steps:
+  - Empty and rinse the tank. Clear debris from its openings and leave it to air-dry. Before refitting the tank, check the filter and clean it as needed.
+  refs:
+  - src: hoover-p4-961152225-r0-pdp-adv-tri-mnl-lo
+    loc: line 164
+    quote: '                                                 Step on the Power Pedal to turn ON.               Empty tank, rinse, and remove all large debris'
+  - src: hoover-p4-961152225-r0-pdp-adv-tri-mnl-lo
+    loc: line 166
+    quote: '     “W” or “W/S”.                               IMPORTANT:           Empty Dirty Water Tank'
+  - src: hoover-p4-961152225-r0-pdp-adv-tri-mnl-lo
+    loc: line 167
+    quote: '                                                                                                   from tank and openings. Allow tank to air dry.    or damage.'
+  - src: hoover-p4-961152225-r0-pdp-adv-tri-mnl-lo
+    loc: line 176
+    quote: '                                                                                                   Prior to replacing tank, check and clean filter   Spray a generous amount of cleaning solution'
+  - src: hoover-p4-961152225-r0-pdp-adv-tri-mnl-lo
+    loc: line 177
+    quote: '                                                                                                   as needed.                                        over the soiled area by pressing the trigger'

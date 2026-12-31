@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: armor-all-aa255
+brand: armor-all
+name: Armor All AA255
+model_number:
+  v: AA255
+  src: armor-all-aa255-manual-20261223
+  loc: line 21
+  quote: "                                                AA255"
+  conf: high
+  retrieved: '2026-12-23'
+  note: Model number as printed on the operator's manual cover.
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: armor-all-aa255-manual-20261223
+  loc: lines 21 and 1
+  quote: "                                                AA255"
+  conf: high
+  retrieved: '2026-12-23'
+  note: The manual cover names this machine a wet/dry vacuum.
+sources:
+- armor-all-aa255-manual-20261223
+status: stub
+family: armor-all-aa255-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+consumables:
+- kind: filter
+  name: Reusable cloth filter
+  part_number:
+    src: armor-all-aa255-manual-20261223
+    loc: line 549
+    quote: '  3       VRC2                   Reusable Cloth Filter                 1'
+    v: VRC2
+    conf: high
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    src: armor-all-aa255-manual-20261223
+    loc: line 555
+    quote: '  9      VFF21                   Foam Wet Filter                       1'
+    v: VFF21
+    conf: high
+specs:
+  tank_capacity_gal:
+    src: armor-all-aa255-manual-20261223
+    loc: line 19
+    quote: '                                          2.5 Gal / 10 L'
+    v: '2.5'
+    conf: high
+    unit: gal
+  blower:
+    src: armor-all-aa255-manual-20261223
+    loc: line 417
+    quote: This Wet/Dry Vac has blowing capabilities only when the hose is inserted into the blower port. To use the blower feature
+    v: blowing capabilities
+    conf: high
+    note: Requires the hose in the blower port.
+maintenance:
+- task: Wash the foam wet filter
+  steps:
+  - Wash with mild soap and water, rinse with clean water and air-dry before reinstalling.
+  refs:
+  - src: armor-all-aa255-manual-20261223
+    loc: line 509
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water. (fig. 5)
+  - src: armor-all-aa255-manual-20261223
+    loc: line 510
+    quote: 3. Allow filter to air dry before installing and using again.

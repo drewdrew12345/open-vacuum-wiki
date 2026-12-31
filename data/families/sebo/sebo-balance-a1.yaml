@@ -1,0 +1,218 @@
+kind: family
+id: sebo-balance-a1
+brand: sebo
+name: SEBO BALANCE A1
+type: stick
+years: null
+summary: SEBO's cordless lithium-ion stick with a cyclone dust container, motor-protection and micro-hygiene filters, a power brush and a charging station. (The manual prints the dust
+  bin volume as '1 gal. (,38 liter)', which do not agree, so no capacity is shown.)
+models:
+- sebo-balance-a1
+covered_model_numbers:
+- v: 95010AM
+  src: sebo-balance-manual
+  loc: p.16
+  quote: '#95010AM BALANCE A1 GRAY'
+  conf: high
+specs:
+  voltage_v:
+    v: 25,9
+    unit: V DC
+    src: sebo-balance-manual
+    loc: p.2
+    quote: Nominal voltage AKKU 25,9 V DC
+    conf: high
+    note: decimal comma as printed
+  weight_lb:
+    v: 5.1
+    unit: lb
+    src: sebo-balance-manual
+    loc: p.2
+    quote: Typical working weight 5.1 lbs. (2,3 kg)
+    conf: high
+  dimensions:
+    v: 16.1 x 3.94 x 8.86 in
+    src: sebo-balance-manual
+    loc: p.2
+    quote: Length 16.1 in. (410 mm) Width 3.94 in. (100 mm) Height 8.86 in. (225 mm)
+    conf: low
+    derived: L x W x H as listed under Suction Unit
+    note: 'Doubtful: the manual lists this size under Suction Unit, so it leaves out the wand and floor head.'
+consumables:
+- kind: filter
+  name: Filter set (motor protection + micro hygiene)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: 8851AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: '8851AM Filter set: 1 motor protection filter,'
+    conf: high
+  interval: null
+- kind: filter
+  name: Filter set (2 motor protection filters)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: 8850AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: '8850AM Filter set: 2 Motor protection filters'
+    conf: high
+  interval: null
+parts:
+- name: Battery
+  category: battery
+  part_number:
+    v: 95020SE
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 95020SE Battery
+    conf: high
+- name: Charger 120V, 60 Hz, AM-plug 2-wire
+  category: electrical
+  part_number:
+    v: 95021AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 95021AM Charger 120V, 60 Hz, AM-plug 2-wire
+    conf: high
+- name: Power brush
+  category: power_head
+  part_number:
+    v: 95030AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 95030AM Power brush
+    conf: high
+- name: Mini power brush
+  category: power_head
+  part_number:
+    v: 95031AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 95031AM Mini power brush
+    conf: high
+- name: Brush roller MicroCare
+  category: brush_roll
+  part_number:
+    v: 8816AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 8816AM Brush roller MicroCare
+    conf: high
+- name: Brush roller MultiCare
+  category: brush_roll
+  part_number:
+    v: 8815AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 8815AM Brush roller MultiCare
+    conf: high
+- name: Dusting brush
+  category: attachment
+  part_number:
+    v: 8833AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 8833AM Dusting brush
+    conf: high
+- name: Station B.A1
+  category: other
+  part_number:
+    v: 8871AM
+    src: sebo-balance-parts
+    loc: p.1
+    quote: 8871AM Station B.A1
+    conf: high
+attachments: []
+fit: null
+issues:
+- symptom: Won't run
+  causes:
+  - cause: Battery not connected correctly
+    fix: Remove the battery and re-attach it.
+  - cause: Battery too hot (motor shut off)
+    fix: Let the machine cool, then restart.
+  refs:
+  - src: sebo-balance-manual
+    loc: p.15
+    quote: 1. Battery not connected correctly.
+  - src: sebo-balance-manual
+    loc: p.15
+    quote: 3. Motor shuts off automatically due
+- symptom: Poor suction
+  causes:
+  - cause: Dust container full or filters clogged with fine dust
+    fix: Empty the dust container and replace the filter set.
+  - cause: Clog in an accessory
+    fix: Clear it (see the manual's Clog Removal section).
+  refs:
+  - src: sebo-balance-manual
+    loc: p.15
+    quote: are clogged with fine dust.
+  - src: sebo-balance-manual
+    loc: p.15
+    quote: 2. Clog in accessory.
+- symptom: Shuts off with an E-code on the display
+  causes:
+  - cause: 'E1: low operating voltage'
+    fix: Recharge the battery.
+  - cause: 'E2: brush roller blocked'
+    fix: Clean the power brush and brush roller.
+  - cause: 'E3: dust container full / filters clogged'
+    fix: Empty the container; replace filters if needed.
+  - cause: 'E4: motor protection filter missing'
+    fix: Refit or replace the motor protection filter.
+  - cause: 'E5-E9: electrical, battery or temperature fault'
+    fix: Contact SEBO service.
+  refs:
+  - src: sebo-balance-manual
+    loc: p.15
+    quote: Display shows E1
+  - src: sebo-balance-manual
+    loc: p.15
+    quote: 1. Brush roller blocked.
+  - src: sebo-balance-manual
+    loc: p.15
+    quote: Display shows E4
+maintenance:
+- task: Empty the dust container
+  interval: null
+  parts_needed: []
+  steps:
+  - Disconnect the battery.
+  - Remove and empty the dust container; clean out the cyclone unit if dusty.
+  - Snap the container back in place.
+  refs:
+  - src: sebo-balance-manual
+    loc: p.11
+    quote: To replace the dust container, line it up and snap it in place.
+- task: Change the filters
+  interval: null
+  parts_needed:
+  - 8851AM
+  steps:
+  - Disconnect the battery and remove the dust container.
+  - Swap the motor protection filter and the micro hygiene filter (open notch to the bottom).
+  - Refit the container.
+  refs:
+  - src: sebo-balance-manual
+    loc: p.12
+    quote: Replace filter with open notch to the bottom.
+- task: Change the brush roller
+  interval: null
+  parts_needed: []
+  steps:
+  - Disconnect the battery and remove the power brush.
+  - Release and lift out the brush roller.
+  - Fit the new roller (MicroCare or MultiCare).
+  refs:
+  - src: sebo-balance-manual
+    loc: p.13
+    quote: Changing the Brush Roller on the Power Brush - Figures
+sources:
+- sebo-balance-manual
+- sebo-balance-parts
+status: partial

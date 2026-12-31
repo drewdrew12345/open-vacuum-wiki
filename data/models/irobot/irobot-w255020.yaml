@@ -1,0 +1,85 @@
+kind: model
+tier: A
+id: irobot-w255020
+brand: irobot
+name: iRobot Roomba Max 715 Vac Robot + AutoEmpty Dock W255020
+model_number:
+  v: 'W255020'
+  src: irobot-live-w255020-20261211
+  loc: line 98
+  quote: 'Item # W255020 w255020'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: irobot-auto-w255020
+  loc: line 96 and title
+  quote: 'Item # W255020 w255020'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '7.496'
+    unit: lb
+    src: irobot-auto-w255020
+    loc: line 214, model line 96
+    quote: 'Robot Weight (lbs): 7.496'
+    conf: high
+  battery:
+    v: 6000 mAH, LFP
+    src: irobot-auto-w255020
+    loc: line 218, model line 96
+    quote: 'Battery Type: 6000 mAH, LFP'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions (in)
+  value: 15.4 (L) x 14.2 (W) x 15.7 (H)
+- label: AutoEmpty Dock Dimensions (in)
+  value: 8.4 (L) x 6.8 (W) x 11.4 (H)
+auto:
+  extractor: extract_b/1:irobot_sfcc
+  page_url: https://www.irobot.com/en_US/roomba-max-715-vac-robot-plus-autoempty-dock/W255020.html
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - W255020
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-w255020-20261211
+    loc: line 243, answer to line 242
+    quote: 'A: Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, clean charging contacts & brushes, and change the filter, debris bag, and brushes every 3-6 months, as needed.'
+- task: Replace the filter, debris bag and brushes
+  steps:
+  - Fit a new filter, debris bag and brushes every three to six months, or as needed.
+  refs:
+  - *id001
+sources:
+- irobot-part-4866448-20261230
+- irobot-part-4861286-20261230
+- irobot-auto-w255020
+- irobot-live-w255020-20261211
+status: stub
+family: irobot-w255020-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 154
+    quote: 'Item # 4861286 4861286'
+    conf: high
+- kind: filter
+  name: Carbon filter, 3 per pack
+  part_number:
+    v: '4866448'
+    src: irobot-part-4866448-20261230
+    loc: line 114, fit name line 145
+    quote: 'Item # 4866448 4866448'
+    conf: high

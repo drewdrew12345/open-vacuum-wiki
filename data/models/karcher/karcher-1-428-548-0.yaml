@@ -1,0 +1,94 @@
+kind: model
+tier: A
+id: karcher-1-428-548-0
+brand: karcher
+name: Kärcher NT 20/1 Me Classic Edition 1.428-548.0
+model_number:
+  v: 1.428-548.0
+  src: karcher-pi-14285480-20261211
+  loc: line 7
+  quote: Order no.                                        1.428-548.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-14285480-20261211
+  loc: lines 7 and 2
+  quote: Order no.                                        1.428-548.0
+  conf: high
+family: karcher-1-428-548-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-fr-14285480
+- karcher-pi-14285480-20261211
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-14285480-20261211
+    loc: line 20
+    quote: 'Voltage                             V            220 – 240                                  Quantity of suction tubes: 2 Piece(s)'
+    conf: high
+  motor_power_w:
+    v: '1500'
+    unit: W
+    src: karcher-pi-14285480-20261211
+    loc: line 26
+    quote: Rated input power                   W            max. 1500                                  Crevice nozzle
+    conf: high
+    note: "Maximum."
+  airflow_ls:
+    v: '59'
+    unit: l/s
+    src: karcher-pi-14285480-20261211
+    loc: line 22
+    quote: 'Air flow                            l/s          59                                         Suction tubes material: Steel'
+    conf: high
+  sound_dba:
+    v: '78'
+    unit: dBA
+    src: karcher-pi-14285480-20261211
+    loc: line 29
+    quote: Sound pressure level                dB(A)        78
+    conf: high
+  weight_kg:
+    v: '7.4'
+    unit: kg
+    src: karcher-pi-14285480-20261211
+    loc: line 31
+    quote: Weight without accessories          kg           7.4
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 375 × 360 × 520
+    unit: mm
+    src: karcher-pi-14285480-20261211
+    loc: line 32
+    quote: Dimensions (L × W × H)              mm           375 × 360 × 520
+    conf: high
+  sealed_pressure:
+    src: karcher-pi-14285480-20261211
+    loc: line 23
+    quote: 'Vacuum                              mbar / kPa 227 / 22.7                                   Quantity of filter bags: 1 Piece(s)'
+    v: '227'
+    conf: high
+    unit: mbar
+status: stub
+consumables:
+- kind: filter
+  name: PES cartridge filter
+  part_number:
+    src: karcher-pi-14285480-20261211
+    loc: line 67
+    quote: Cartridge filter PES, suitable for NT Me Classic   1 2.885-891.0   Moisture-resistant PES cartridge filter for wet and dry vacuum cleaning.                             
+    v: 2.885-891.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags, 10 per pack
+  part_number:
+    src: karcher-pi-14285480-20261211
+    loc: line 90
+    quote: Fleece filter bags, 10 Piece(s), NT 20/1, NT       7 9.755-360.0   Tear-resistant 3-layer fleece filter bags of dust class M, suitable for Kärcher wet and dry vacuum   
+    v: 9.755-360.0
+    conf: high

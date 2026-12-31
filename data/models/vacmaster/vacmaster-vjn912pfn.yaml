@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: vacmaster-vjn912pfn
+brand: vacmaster
+name: Vacmaster Professional® FLT+™ 9-Gallon Wet/Dry Vac
+model_number:
+  v: VJN912PFN
+  src: vacmaster-vjn912pfn-oem-20261210
+  quote: '                                   VJN912PFN 0201'
+  conf: high
+  loc: p.1
+type: wet_dry
+specs:
+  tank_capacity_gal:
+    v: '9'
+    unit: gal
+    src: vacmaster-vjn912pfn-oem-20261210
+    loc: p.1
+    quote: '                          9 Gallon / 9 Galones / 9 Gal (34 L)'
+    conf: high
+    note: "Total tank volume (34 L). Less space is available during use."
+  blower:
+    src: vacmaster-vjn912pfn-oem-20261210
+    loc: line 540
+    quote: This wet/dry vacuum has blowing capabilities. To use the blower feature, follow the instructions
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-cleva-us-vjn912pfn-20261107
+- vacmaster-vjn912pfn-oem-20261210
+status: stub
+family: vacmaster-vjn912pfn-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Flat Filter
+  part_number:
+    src: vacmaster-vjn912pfn-oem-20261210
+    loc: line 710
+    quote: 2.1    551947102     Flat Filter                              1
+    v: '551947102'
+    conf: high
+- kind: bag
+  name: Dust Collection Bag
+  part_number:
+    src: vacmaster-vjn912pfn-oem-20261210
+    loc: line 722
+    quote: 14     551767105     Dust Collection Bag                      1
+    v: '551767105'
+    conf: high
+maintenance:
+- task: Dry the flat filter
+  steps:
+  - If the flat filter is wet, rinse it under running water and air-dry it completely before storage or reinstallation.
+  refs:
+  - src: vacmaster-vjn912pfn-oem-20261210
+    loc: line 640
+    quote: 4. If the filter is wet, rinse the filter under running water and then leave it to dry thoroughly.
+  - src: vacmaster-vjn912pfn-oem-20261210
+    loc: line 641
+    quote: 5. Allow the flat filter to air dry completely before storing or re-installing.

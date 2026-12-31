@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: kenmore-81615
+brand: kenmore
+name: Kenmore POP-N-GO 81615
+model_number:
+  v: '81615'
+  src: kenmore-81615-pdp-20261204
+  loc: line 106
+  quote: '81615'
+  conf: high
+type: canister
+type_basis:
+  v: Canister Vacuum Cleaner
+  src: kenmore-floorcare-81615
+  loc: line 106 and title
+  quote: '81615'
+  conf: high
+sources:
+- kenmore-floorcare-81615
+- kenmore-81615-pdp-20261204
+- kenmore-81615-guide-20261229-1
+status: stub
+family: kenmore-81615-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA dust bags, six-pack
+  part_number:
+    v: '53292'
+    src: kenmore-floorcare-81615
+    loc: line 167
+    quote: The 6-pack HEPA bag part number is 53292 and can be ordered here.
+    conf: high
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    v: '52731'
+    src: kenmore-floorcare-81615
+    loc: line 169
+    quote: To order a replacement part, call 1-844-202-9924. The exhaust filter part number is 52731.
+    conf: high
+- kind: belt
+  name: Drive belt
+  part_number:
+    v: '53013'
+    src: kenmore-floorcare-81615
+    loc: line 171
+    quote: To order a replacement part, call 1-844-202-9924. The belt part number is 53013.
+    conf: high
+- kind: bag
+  name: Dust bags, two-pack
+  part_number:
+    src: kenmore-81615-guide-20261229-1
+    loc: line 199
+    quote: Dust Bag (2-pack)                        20-53291          20-53291
+    v: 20-53291
+    conf: high
+- kind: filter
+  name: Motor safety filter
+  part_number:
+    src: kenmore-81615-guide-20261229-1
+    loc: line 202
+    quote: Motor Safety Filter                 20-81002               20-81002
+    v: 20-81002
+    conf: high
+maintenance:
+- task: Clean the motor safety filter
+  steps:
+  - Turn the cleaner off and unplug it. Check the filter periodically. When dirty, wash it in warm soapy water, rinse and let it dry completely. Keep it out of the dishwasher.
+  refs:
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 762
+    quote: '                      MOTOR SAFETY FILTER CLEANING'
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 766
+    quote: Turn oﬀ and unplug vacuum cleaner from
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 767
+    quote: electrical outlet. Do not operate the
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 773
+    quote: Check motor safety filter occasionally and            3. Wash filter in warm soapy water, rinse,
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 774
+    quote: clean when dirty.                                     then dry. Do not clean in dishwasher or
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 775
+    quote: '                                                      install while damp.'
+- task: Replace the HEPA exhaust filter
+  steps:
+  - Replace the cartridge when dirt covers the entire surface evenly. Do not wash it, as washing damages its ability to trap dust.
+  refs:
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 799
+    quote: EXHAUST FILTER - HEPA MEDIA
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 800
+    quote: The exhaust filter cartridge must be
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 801
+    quote: replaced when dirty. Replace the filter
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 802
+    quote: when the entire surface area is covered
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 803
+    quote: evenly. The filter CANNOT be washed as
+  - src: kenmore-81615-guide-20261229-1
+    loc: line 804
+    quote: it will lose its dust trapping ability.

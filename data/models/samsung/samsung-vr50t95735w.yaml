@@ -1,0 +1,43 @@
+kind: model
+id: samsung-vr50t95735w
+brand: samsung
+family: samsung-jet-bot-ai-plus
+name: Samsung Jet Bot AI+ VR50T95735W/SW
+model_number:
+  v: VR50T95735W
+  src: samsung-vr50t95-datasheet
+  loc: line 2
+  quote: 'Modellcode: VR50T95735W/SW'
+  conf: high
+type: robot
+subtype: robot_vacuum
+region: CH
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: samsung-vr50t95-datasheet
+    loc: line 97
+    quote: '  Filter                                                     Ja (waschbar)'
+    v: Filter
+    conf: high
+- kind: bag
+  name: Clean Station dust bags
+  standard_fit:
+    src: samsung-vr50t95-datasheet
+    loc: line 98
+    quote: '  Lieferumfang                                               Filter, Staubbeutel 2x'
+    v: Staubbeutel
+    conf: high
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- samsung-vr50t95-datasheet
+status: stub
+todo:
+- "The specifications are for Switzerland and the data sheet is in German."

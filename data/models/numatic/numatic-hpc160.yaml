@@ -1,0 +1,74 @@
+kind: model
+tier: B
+id: numatic-hpc160
+brand: numatic
+name: Numatic Henry Petcare HPC160
+model_number:
+  v: HPC160
+  src: numatic-auto-hpc160
+  loc: JSON-LD
+  quote: 'title: Henry Petcare HPC160'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Vacuums
+  src: numatic-auto-hpc160
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > HomeCare > Vacuums > Henry Petcare HPC160'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Vacuums' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-hpc160
+    loc: spec table
+    quote: 'Power Cord: 10m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '7.5'
+    unit: kg
+    src: numatic-auto-hpc160
+    loc: spec table
+    quote: 'Weight (Machine + Kit): 7.5kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "machine plus accessory kit, as labelled 'Weight (Machine + Kit)'"
+  dimensions:
+    v: 320 x 340 x 345mm
+    src: numatic-auto-hpc160
+    loc: spec table
+    quote: 'Dimensions: 320 x 340 x 345mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 6L
+- label: Motor
+  value: 620W
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Cleaning Range
+  value: 26.1m
+- label: Suction
+  value: 2300mm H2O
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/henry-petcare-hpc160/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HPC160
+sources:
+- numatic-auto-hpc160
+status: partial

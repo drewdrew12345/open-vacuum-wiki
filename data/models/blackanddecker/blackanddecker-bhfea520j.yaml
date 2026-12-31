@@ -1,0 +1,156 @@
+kind: model
+tier: A
+family: blackanddecker-bhfea520j-family
+inherit_from_family: false
+id: blackanddecker-bhfea520j
+brand: blackanddecker
+name: BLACK+DECKER POWERSERIES+ Cordless Stick Vacuum BHFEA520J
+model_number:
+  v: BHFEA520J
+  src: blackanddecker-auto-bhfea520j
+  loc: line 279
+  quote: BHFEA520J
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: blackanddecker-auto-bhfea520j
+  loc: line 356
+  quote: (1) BHFEA520J Stick Vacuum. (1) Crevice Tool. (1) Jack Plug Charger. (1) Wall Mount.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bhfea520j
+    loc: lines 311 and 312, model line 288
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.4'
+    unit: lb
+    src: blackanddecker-auto-bhfea520j
+    loc: lines 329 and 330, model line 288
+    quote: 'Weight: 8.4 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '44'
+    unit: min
+    src: blackanddecker-auto-bhfea520j
+    loc: lines 345 and 346, model line 288
+    quote: 'Run Time: 44 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '600'
+    unit: ml
+    src: blackanddecker-auto-bhfea520j
+    loc: lines 349 and 350, model line 288
+    quote: 'Dustbin Capacity: 600 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '20'
+    unit: V
+    src: blackanddecker-auto-bhfea520j
+    loc: lines 333 and 334, model line 288
+    quote: 'Voltage: 20 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Initial maximum without a load. Nominal battery voltage is 18 V.
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: BHFEAF1
+    src: blackanddecker-auto-bhfea520j
+    loc: line 348
+    quote: BHFEAF1
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Battery Qty
+  value: '1'
+- label: Battery Amp Hours
+  value: 2 Ah
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911743693
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 11.4 IN
+- label: Length
+  value: 28.5 IN
+- label: Width
+  value: 8.6 IN
+- label: Watt Hours
+  value: '40'
+- label: Crevice Tools
+  value: 'Yes'
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Anti-tangle Bar
+  value: 'Yes'
+- label: Converts To Handheld
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bhfea520j
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BHFEA520J
+maintenance:
+- task: Clean the filters
+  steps:
+  - Remove the foam filter. Shake or gently brush the dust off both filters.
+  - Wash them in warm, soapy water. Let both dry completely before refitting them.
+  refs:
+  - src: blackanddecker-bhfea520j-manual-20261230
+    loc: line 592
+    quote: of the charge left on the battery.                                     u Remove the foam filter (6a) from the filter housing as
+  - src: blackanddecker-bhfea520j-manual-20261230
+    loc: line 595
+    quote: based on product components, temperature and end-user                  u Shake or lightly brush any loose dust off of the foam
+  - src: blackanddecker-bhfea520j-manual-20261230
+    loc: line 597
+    quote: application.                                                             filter (6a) and filter (6).
+  - src: blackanddecker-bhfea520j-manual-20261230
+    loc: line 600
+    quote: Use                                                                    u Wash the filters with warm soapy water.
+  - src: blackanddecker-bhfea520j-manual-20261230
+    loc: line 602
+    quote: This vacuum cleaner can be used in one of two ways.                    u Ensure the filters are completely dry before refitting the
+  - src: blackanddecker-bhfea520j-manual-20261230
+    loc: line 604
+    quote: ' u With the extension tube (8) and the floor head (9) as.                filters into the filter housing.'
+  - src: blackanddecker-bhfea520j-manual-20261230
+    loc: line 605
+    quote: ' u With the crevice tool (11) and the vacuum.                          u Refit the clean and dry foam filter (6a) into the filter'
+sources:
+- blackanddecker-bhfea520j-manual-20261230
+- blackanddecker-auto-bhfea520j
+- blackanddecker-auto-catalogue
+status: partial

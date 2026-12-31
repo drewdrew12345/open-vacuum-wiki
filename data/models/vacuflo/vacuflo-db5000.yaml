@@ -1,0 +1,70 @@
+kind: model
+id: vacuflo-db5000
+brand: vacuflo
+family: vacuflo-power-units-8773
+name: VACUFLO DB5000 central vacuum power unit
+model_number:
+  v: DB5000
+  src: vacuflo-pu-manual
+  loc: line 56
+  quote: '    DB5000           N/A                       77500'
+  conf: high
+type: central
+subtype: power_unit
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Disposable bag (DB5000/7000/8000/9000)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: vacuflo-pu-manual
+    loc: line 267
+    quote: '  DB7000, DB8000 & DB9000. Use disposable bag 9637 in model DB3000 and 9520'
+    v: '9520'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Remove the used bag
+  steps:
+  - Switch the power unit off and remove the canister.
+  - Rotate the cardboard header and pull the bag down from the adapter. Seal it with the adhesive flap before disposal.
+  refs:
+  - src: vacuflo-pu-manual
+    loc: line 375
+    quote: '           For Disposable Bag Models: DB3000, DB5000, DB7000, DB8000 &'
+  - src: vacuflo-pu-manual
+    loc: line 376
+    quote: '           DB9000'
+  - src: vacuflo-pu-manual
+    loc: line 380
+    quote: '           Make sure the power unit is OFF.'
+  - src: vacuflo-pu-manual
+    loc: line 381
+    quote: 1. Unlatch and remove the dirt canister. Latches are located on opposite sides
+  - src: vacuflo-pu-manual
+    loc: line 382
+    quote: '   of the power unit. (Fig. 1)'
+  - src: vacuflo-pu-manual
+    loc: line 383
+    quote: 2. Remove the used bag by rotating the cardboard header and pulling down
+  - src: vacuflo-pu-manual
+    loc: line 384
+    quote: '   from the plastic bag adapter. (Fig. 2)'
+  - src: vacuflo-pu-manual
+    loc: line 385
+    quote: 3. Pull off reorder information and seal the bag opening with adhesive flap.
+  - src: vacuflo-pu-manual
+    loc: line 386
+    quote: '   Discard used bag. (Fig. 3)'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vacuflo-pu-manual
+status: stub
+todo:
+- Operating manual has no performance table (air watts/CFM/lift); specs left null.

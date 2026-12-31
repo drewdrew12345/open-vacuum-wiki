@@ -1,0 +1,72 @@
+kind: model
+tier: B
+id: eureka-ner-e10s-bk
+brand: eureka
+name: Eureka Bagless Robot Vacuum, NER E10s NER E10s BK
+model_number:
+  v: NER E10s BK
+  src: eureka-auto-catalogue
+  loc: product Eureka Bagless Robot Vacuum, NER E10s
+  quote: 'sku: NER E10s BK'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: eureka-auto-catalogue
+  loc: product Eureka Bagless Robot Vacuum, NER E10s
+  quote: 'title: Eureka Bagless Robot Vacuum, NER E10s'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  dimensions:
+    v: 13.8"L x 13.8"W x 3.9"H
+    src: eureka-auto-ner-e10s-bk
+    loc: spec table
+    quote: 'Product Dimensions: 13.8"L x 13.8"W x 3.9"H'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Sponge, HEPA
+    src: eureka-auto-ner-e10s-bk
+    loc: spec table
+    quote: 'Filter Type: Sponge, HEPA'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '180'
+    unit: min
+    src: eureka-auto-ner-e10s-bk
+    loc: spec table
+    quote: 'Runtime: 180 minutes'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Color
+  value: Black
+- label: Form Factor
+  value: Robotic
+- label: Warranty
+  value: 2 Years
+- label: Capacity
+  value: 2 Liters
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/e10s
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NER E10s BK
+sources:
+- eureka-auto-catalogue
+- eureka-auto-ner-e10s-bk
+status: partial
+todo:
+- "Weight claim withdrawn 2026-11-13 (flagged re-audit 26): Eureka US product page recapture sha256 ada7ed558ddacbac… still prints spec-table 'Product Weight 23.6 pounds' next to robot 'Product Dimensions 13.8\"L x 13.8\"W x 3.9\"H'. MATCH OEM manual 564f33a7… prints no machine-weight figure. Same-SKU Shopify JSON weight 7983 g ≠ 23.6 lb (not stored). Existing eureka-auto-ner-e10s-bk hash not rewritten (DIFF observation). No value stored."

@@ -1,0 +1,47 @@
+kind: model
+id: dyson-v11
+brand: dyson
+family: dyson-v11
+name: Dyson V11 cordless
+model_number:
+  v: V11
+  src: dyson-v11-manual
+  loc: line 13
+  quote: '                                                          Top view of the Dyson V11 machine,'
+  conf: high
+type: stick
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: dyson-v11-manual
+    loc: line 619
+    quote: Wash your filter at least once a month to maintain optimum suction power.
+    v: filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash and dry the filter
+  steps:
+  - Wash the filter at least once a month. Let it dry for at least 24 hours in a warm, well-ventilated place.
+  refs:
+  - src: dyson-v11-manual
+    loc: line 619
+    quote: Wash your filter at least once a month to maintain optimum suction power.
+  - src: dyson-v11-manual
+    loc: line 671
+    quote: Place the filter on its end and leave to dry for at least 24 hours in a well
+  - src: dyson-v11-manual
+    loc: line 672
+    quote: ventilated, warm place.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dyson-v11-manual
+status: stub
+todo:
+- '''V11'' is Dyson''s series name; the dyson.com manual does not print a regulatory SV number in its text, so none is recorded. The manual is pictorial and prints no specification table.'

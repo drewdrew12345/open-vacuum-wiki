@@ -1,0 +1,141 @@
+kind: model
+id: tennant-t300
+brand: tennant
+family: tennant-t300
+name: Tennant T300 walk-behind scrubber
+model_number:
+  v: T300
+  src: tennant-t300-manual
+  loc: line 1
+  quote: '                                                           T300'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor Scrubber
+  src: tennant-t300-manual
+  loc: lines 1 and 2
+  quote: '                                                           T300'
+  conf: high
+subtype: walk_behind
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '24'
+    unit: V
+    src: tennant-t300-manual
+    loc: line 2728
+    quote: ' Machine voltage                                                                                     24 VDC'
+    conf: high
+  water_lift_in:
+    v: '42'
+    unit: in
+    src: tennant-t300-manual
+    loc: line 2725
+    quote: ' Water lift                                                                                     42 in / 1067 mm'
+    conf: high
+  solution_tank:
+    v: 11 gal
+    unit: gal
+    src: tennant-t300-manual
+    loc: line 2769
+    quote: ' Solution tank capacity                                                                        11 gal / 42 L'
+    conf: high
+  recovery_tank:
+    v: 14 gal
+    unit: gal
+    src: tennant-t300-manual
+    loc: line 2768
+    quote: ' Recovery tank capacity                                                                        14 gal / 53 L'
+    conf: high
+  squeegee_width:
+    v: 30.4 in
+    unit: in
+    src: tennant-t300-manual
+    loc: line 2701
+    quote: ' Squeegee width                                                                                 30.4 in / 772 mm'
+    conf: high
+consumables:
+- kind: scrub_pad
+  name: White polishing pad
+  replacement_name:
+    src: tennant-t300-manual
+    loc: line 642
+    quote: '                                                           Polishing pad (White) −'
+    v: Polishing pad (White)
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Red buffing pad
+  replacement_name:
+    src: tennant-t300-manual
+    loc: line 644
+    quote: '                                                           Buffing pad (Red) − Used for light duty scrubbing'
+    v: Buffing pad (Red)
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Blue scrubbing pad
+  replacement_name:
+    src: tennant-t300-manual
+    loc: line 646
+    quote: '                                                           Scrubbing pad (Blue) − Used for medium to'
+    v: Scrubbing pad (Blue)
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Brown stripping pad
+  replacement_name:
+    src: tennant-t300-manual
+    loc: line 649
+    quote: '                                                           Stripping pad (Brown) − Used for stripping of floor'
+    v: Stripping pad (Brown)
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Black heavy duty stripping pad
+  replacement_name:
+    src: tennant-t300-manual
+    loc: line 652
+    quote: 3. Reconnect the battery cable connection after            Heavy duty stripping pad (Black) − Used for
+    v: Heavy duty stripping pad (Black)
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: scrub_pad
+  name: Maroon surface preparation pad
+  replacement_name:
+    src: tennant-t300-manual
+    loc: line 656
+    quote: HOW THE MACHINE WORKS                                      Surface preparation pad (Maroon) − Used for very
+    v: Surface preparation pad (Maroon)
+    conf: high
+    note: For pad drivers, not cylindrical brush heads.
+- kind: filter
+  name: Solution tank filter
+  standard_fit:
+    src: tennant-t300-manual
+    loc: line 1567
+    quote: '                                                      4. Remove the solution tank filter and clean screen'
+    v: solution tank filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the recovery tank
+  steps:
+  - Drain and clean the recovery tank daily and between solution tank refills.
+  refs:
+  - src: tennant-t300-manual
+    loc: line 1506
+    quote: '  Breaker      Rating           Circuit protected        Drain and clean the recovery tank daily and between'
+  - src: tennant-t300-manual
+    loc: line 1507
+    quote: '    CB1         4A       Key switch, control board       solution tank refills.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tennant-t300-manual
+- tennant-t300-spec
+status: partial
+todo:
+- "The cleaning method for this model is unconfirmed."

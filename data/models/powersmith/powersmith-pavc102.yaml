@@ -1,0 +1,97 @@
+kind: model
+tier: A
+id: powersmith-pavc102
+brand: powersmith
+name: PowerSmith PAVC102
+model_number:
+  v: PAVC102
+  src: powersmith-pavc102-om-20261223
+  loc: line 160
+  quote: '  Model #:-------------------------------- PAVC102'
+  conf: high
+  retrieved: '2026-12-23'
+type: ash_vacuum
+type_basis:
+  v: ASH VACUUM
+  src: powersmith-pavc102-om-20261223
+  loc: line 1
+  quote: ASH VACUUM                                                                  PAVC102
+  conf: high
+sources:
+- powersmith-pavc102-om-20261223
+status: stub
+family: powersmith-pavc102-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 120
+    src: powersmith-pavc102-om-20261223
+    loc: line 161
+    quote: '  Rated Voltage:-------------------------- 120V AC, 60Hz'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: V
+  motor_current_a:
+    v: 10
+    src: powersmith-pavc102-om-20261223
+    loc: line 162
+    quote: '  Rated Input Power:--------------------- 10 Amp'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: A
+  dust_cup_capacity:
+    v: 4 Gallons
+    src: powersmith-pavc102-om-20261223
+    loc: line 163
+    note: Ash capacity of the canister, not the size of a dust bag.
+    quote: '  Canister Ash Capacity:----------------- 4 Gallons'
+    conf: high
+    retrieved: '2026-12-23'
+  cord_length_ft:
+    v: 16
+    src: powersmith-pavc102-om-20261223
+    loc: line 164
+    quote: '  Power Cord Length:-------------------- 16 Foot'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: ft
+  sound_dba:
+    v: 79
+    src: powersmith-pavc102-om-20261223
+    loc: line 165
+    quote: '  Noise Level:---------------------------- 79 dB'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: dB
+  weight_lb:
+    v: 12.4
+    src: powersmith-pavc102-om-20261223
+    loc: line 166
+    quote: '  Net Weight:----------------------------- 12.4 lbs.'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: lb
+consumables:
+- kind: filter
+  name: Ash vacuum filter
+  part_number:
+    v: PAAC301
+    src: powersmith-pavc102-om-20261223
+    loc: line 483
+    quote: Ash Vacuum Filter PAAC301.
+    conf: high
+maintenance:
+- task: Hand-wash the ash filter
+  steps:
+  - If needed, hand-wash the filter in cool water with mild detergent. Gently squeeze out excess water and let it air-dry fully before use. Do not use a washer or dryer.
+  refs:
+  - src: powersmith-pavc102-om-20261223
+    loc: line 425
+    quote: "  3.\t\tNOTE: If necessary, the filter may be hand washed with cool water & mild detergent, then gently"
+  - src: powersmith-pavc102-om-20261223
+    loc: line 426
+    quote: '      hand wring to remove excess water and set aside to air dry. Be sure the filter is dry before use.'
+  - src: powersmith-pavc102-om-20261223
+    loc: line 427
+    quote: "  \t\tDO NOT machine wash/dry the filter!"

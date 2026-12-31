@@ -1,0 +1,74 @@
+kind: model
+tier: B
+id: dirtdevil-bd45000
+brand: dirtdevil
+name: Dirt Devil BD45000
+model_number:
+  v: BD45000
+  src: dirtdevil-manuals-index-20261211
+  loc: line 90
+  quote: 'Broom Vac BD45000'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+type: stick
+type_basis:
+  v: 'Broom Vac'
+  src: dirtdevil-manuals-index-20261211
+  loc: line 90
+  quote: 'Broom Vac BD45000'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+auto:
+  extractor: manuals-index/1
+  page_url: https://dirtdevil.com/pages/instructional-manuals
+  retrieved: '2026-12-11'
+  confidence: high
+sources:
+- dirtdevil-auto-parts
+- dirtdevil-manuals-index-20261211
+- dirtdevil-auto-catalogue
+status: stub
+consumables:
+- kind: filter
+  name: Wbd fette filter
+  part_number:
+    v: AD40500
+    src: dirtdevil-auto-catalogue
+    loc: store record 7764821082278, fit list
+    quote: AD40500
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: WBD FETTE FILTER
+    src: dirtdevil-auto-catalogue
+    loc: store record 7764821082278, fit list
+    quote: WBD FETTE FILTER
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Dirt cup with filter
+  category: other
+  part_number:
+    v: '440016214'
+    src: dirtdevil-auto-catalogue
+    loc: store record 7764826914982, fit list
+    quote: '440016214'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: BROOM VAC DIRT CUP W/ FILTER ASSY'
+- name: Charger
+  category: electrical
+  part_number:
+    v: BD00100
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748011360422, fit list
+    quote: BD00100
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Hand Vac Charger'

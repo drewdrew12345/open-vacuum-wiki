@@ -1,0 +1,87 @@
+kind: model
+tier: A
+id: vacmaster-vsd1001
+brand: vacmaster
+name: Vacmaster 10.8V 2-in-1 Cordless Stick Vacuum
+model_number:
+  v: VSD1001
+  src: vacmaster-vsd1001-oem-20261210
+  quote: '                   MODEL NO. VSD1001'
+  conf: high
+  loc: line 7
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: vacmaster-vsd1001-us-product-20261229
+  loc: page title
+  quote: Vacmaster 10.8V 2-in-1 Cordless Stick Vacuum, VSD1001
+  conf: high
+specs:
+  voltage_v:
+    v: '10.8'
+    unit: V
+    src: vacmaster-vsd1001-oem-20261210
+    loc: line 193
+    quote: 'Voltage: 10.8VDC'
+    conf: high
+    note: Rated voltage of the stick. The charger input is a different figure.
+  battery:
+    v: 10.8V lithium-ion
+    src: vacmaster-vsd1001-us-product-20261229
+    loc: line 154
+    quote: 'Cordless Freedom: 10.8V lithium-ion battery provides 24 minutes of runtime* on carpets, hard floors and above floor cleaning'
+    conf: high
+  runtime_min:
+    v: '24'
+    src: vacmaster-vsd1001-us-product-20261229
+    loc: line 154
+    quote: 'Cordless Freedom: 10.8V lithium-ion battery provides 24 minutes of runtime* on carpets, hard floors and above floor cleaning'
+    conf: high
+    unit: min
+    note: "Low mode."
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vsd1001-oem-20261210
+- vacmaster-vsd1001-us-product-20261229
+status: stub
+family: vacmaster-vsd1001-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '561122105'
+    src: vacmaster-vsd1001-oem-20261210
+    loc: line 240
+    quote: '         Filter                   561122105'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roll
+  part_number:
+    v: '561042113'
+    src: vacmaster-vsd1001-oem-20261210
+    loc: line 244
+    quote: '      Brushroll                   561042113'
+    conf: high
+maintenance:
+- task: Clean the basket and filter
+  steps:
+  - Remove debris from the filter and basket. If they need washing, wash by hand in lukewarm water and leave them to air-dry for 24 hours.
+  refs:
+  - src: vacmaster-vsd1001-oem-20261210
+    loc: line 439
+    quote: 4. Remove the filter from the filter basket. Clean the accumulated debris from the
+  - src: vacmaster-vsd1001-oem-20261210
+    loc: line 440
+    quote: '   filter basket and the filters.'
+  - src: vacmaster-vsd1001-oem-20261210
+    loc: line 441
+    quote: 5. After repeated use, it may be necessary to wash the filter basket and filter,
+  - src: vacmaster-vsd1001-oem-20261210
+    loc: line 442
+    quote: '   Hand wash in lukewarm water. After washing, set aside and allow to air dry for'
+  - src: vacmaster-vsd1001-oem-20261210
+    loc: line 443
+    quote: '   24 hours.'

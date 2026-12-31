@@ -1,0 +1,81 @@
+kind: model
+tier: A
+id: sanitaire-sl4410a
+brand: sanitaire
+name: Sanitaire PROFESSIONAL Bagless Upright with Tools SL4410A
+model_number:
+  v: SL4410A
+  src: sanitaire-ug-sl4410a-20261211
+  loc: line 3
+  quote: Series SL4410A
+  conf: high
+  note: Model number as printed on this line of the OEM document.
+type: upright
+type_basis:
+  v: upright
+  src: sanitaire-ug-sl4410a-20261211
+  loc: lines 3 and 2
+  quote: Series SL4410A
+  conf: high
+  note: The model line and the form line are on this model's own sheet.
+specs:
+  filter_types:
+    v: Inner and Outer Circular Filters
+    src: sanitaire-ug-sl4410a-20261211
+    loc: line 304
+    quote: '  8. Inner and Outer Circular Filters'
+    conf: high
+  filtration:
+    v: Post Motor Filter
+    src: sanitaire-ug-sl4410a-20261211
+    loc: line 314
+    quote: ' 11. Post Motor Filter                              7'
+    conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-manua-ls-brand
+- sanitaire-ug-sl4410a-20261211
+status: stub
+family: sanitaire-sl4410a-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Style B belts, two-pack
+  part_number:
+    v: '2923'
+    src: sanitaire-ug-sl4410a-20261211
+    loc: line 1325
+    quote: '                         Banda style B (2 bandas)                                  2923'
+    conf: high
+    note: The trilingual table on page 23 gives the English name on line 1324.
+- kind: filter
+  name: Dust cup filter 7
+  part_number:
+    v: '2985'
+    src: sanitaire-ug-sl4410a-20261211
+    loc: line 1332
+    quote: '                         Filtro 7 de polvo del portafiltro                         2985'
+    conf: high
+    note: The trilingual table on page 23 gives the English name on line 1331.
+maintenance:
+- task: Clean the pre-motor filter
+  steps:
+  - Switch off and unplug the vacuum. Take the round filter out from below the filter cup and clear loose debris. Rinse in warm water and air-dry completely before refitting.
+  refs:
+  - src: sanitaire-ug-sl4410a-20261211
+    loc: line 805
+    quote: • Turn power OFF. Unplug vacuum cord from electrical outlet.
+  - src: sanitaire-ug-sl4410a-20261211
+    loc: line 806
+    quote: Fig. 1 The pre motor filter is located underneath the filter cup                       Pre-motor filter
+  - src: sanitaire-ug-sl4410a-20261211
+    loc: line 809
+    quote: Fig. 2 Remove the small round filter and any debris on top of
+  - src: sanitaire-ug-sl4410a-20261211
+    loc: line 810
+    quote: '       it. Rinse under warm water; air dry completely before'
+  - src: sanitaire-ug-sl4410a-20261211
+    loc: line 811
+    quote: '       replacing.'

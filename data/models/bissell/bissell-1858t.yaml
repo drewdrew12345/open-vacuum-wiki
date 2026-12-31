@@ -1,0 +1,143 @@
+kind: model
+tier: A
+id: bissell-1858t
+brand: bissell
+name: BISSELL ProHeat 2X Revolution Deluxe | 1858T
+model_number:
+  v: 1858T
+  conf: high
+  quote: Model Number 1858T
+  src: bissell-au-1858t-20261211
+  loc: line 95
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-1858t-20261211
+- bissell-1858t-guide-20261230-30
+- bissell-au-products-p2
+- bissell-au-products-p3
+specs:
+  motor_power_w:
+    v: '800'
+    unit: W
+    src: bissell-au-1858t-20261211
+    loc: line 97
+    quote: 'Wattage 800w'
+    conf: high
+status: stub
+region: AU
+family: bissell-1858t-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Large pump belt
+  part_number:
+    v: '1606418'
+    src: bissell-au-products-p3
+    loc: store record 1707838603316, fit list
+    quote: '1606418'
+    conf: high
+  replacement_name:
+    v: Large Pump Belt for ProHeat 2X Revolution
+    src: bissell-au-products-p3
+    loc: store record 1707838603316, fit list
+    quote: Large Pump Belt for ProHeat 2X Revolution
+    conf: high
+- kind: belt
+  name: Small brush belt
+  part_number:
+    v: '1606419'
+    src: bissell-au-products-p3
+    loc: store record 1707843485748, fit list
+    quote: '1606419'
+    conf: high
+  replacement_name:
+    v: Small Brush Belt, Cogged
+    src: bissell-au-products-p3
+    loc: store record 1707843485748, fit list
+    quote: Small Brush Belt, Cogged
+    conf: high
+maintenance:
+- task: Flush the machine after cleaning
+  steps:
+  - Rinse and refill the clean tank with warm tap water and secure the cap. Make passes on carpet with the trigger pressed for 15 seconds.
+  - Release the trigger and recover the rinse water. Empty and dry both tanks before storage.
+  refs:
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 555
+    quote: '      Cleaning Machine After Use'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 564
+    quote: '     Rinse the Clean Water Tank           To flush and rinse machine turn it ON and press the Spray'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 565
+    quote: '     with warm tap water. Fill the        Trigger for 15 seconds while making forward and backward'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 566
+    quote: '     tank with warm tap water,            passes on carpet. Release the trigger and suck up water.'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 567
+    quote: '     twist the cap on and return          Empty both tanks and let dry before storing. Wipe the'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 568
+    quote: '     the tank to the machine.             machine’s exterior with a soft cloth.'
+- task: Clean the rollers and filter
+  steps:
+  - With the machine off and unplugged, lay it on its back or side and comb debris out of the brushes. Wipe dirt from the red filter underneath the dirty tank.
+  refs:
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 523
+    quote: '                     to pour.                            Clean the red filter'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 524
+    quote: '                                                         below the Dirty'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 525
+    quote: '                     When closing the                    Water Tank by wiping'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 526
+    quote: '                     rubber tab, make                    off any remaining dirt'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 527
+    quote: '                     sure all edges are                  or debris.'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 572
+    quote: '      Cleaning the Brush Rolls'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 576
+    quote: '                                                                               Use comb to brush'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 577
+    quote: '     Turn OFF and unplug the              Lay the machine down on              debris from the'
+  - src: bissell-1858t-guide-20261230-30
+    loc: line 578
+    quote: '     machine.                             its back or side.                    Brush Rolls.'
+parts:
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1606420'
+    src: bissell-au-products-p1
+    loc: store record 3807530876980, fit list
+    quote: '1606420'
+    conf: high
+  notes: 'Store title: Hose Assembly for ProHeat 2X Revolution, 8ft'
+- name: Dirt tank cap
+  category: other
+  part_number:
+    v: '1606413'
+    src: bissell-au-products-p2
+    loc: store record 8159965675764, fit list
+    quote: '1606413'
+    conf: high
+  notes: 'Store title: Dirt Tank Cap for ProHeat 2x Revolution'
+- name: Hose assembly, 10 ft
+  category: hose
+  part_number:
+    v: '1612906'
+    src: bissell-au-products-p3
+    loc: store record 4497432248372, fit list
+    quote: '1612906'
+    conf: high
+  notes: 'Store title: Revolution Hose Assembly, 10ft'

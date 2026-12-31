@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: mova-m10
+brand: mova
+name: MOVA M10
+model_number:
+  v: M10
+  src: mova-us-m10-20261211
+  quote: M10 features a low water tank design that stabilizes its center of gravity, making it lightweight at just 0.9kg* while handling and turning home cleaning into a breeze.
+  conf: high
+  loc: line 319
+type: wet_clean
+subtype: wet_dry_hard_floor
+specs:
+  weight_kg:
+    v: "just 0.9"
+    unit: "kg"
+    src: "mova-us-m10-20261211"
+    loc: "line 319"
+    quote: "M10 features a low water tank design that stabilizes its center of gravity, making it lightweight at just 0.9kg* while handling and turning home cleaning into a breeze."
+    conf: low
+    note: 'Doubtful: the sentence describes how light the machine feels while handling and turning, not what the whole machine weighs. Weight as printed in this sentence.'
+sources:
+- mova-gap-products-json
+- mova-us-m10-20261211
+status: stub
+family: mova-m10-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '20010100001476'
+    src: mova-gap-products-json
+    loc: store record 9054473715948
+    quote: '20010100001476'
+    conf: high
+  replacement_name:
+    v: MOVA Filter for M10/ K20Turbo
+    src: mova-gap-products-json
+    loc: store record 9054473715948
+    quote: MOVA Filter for M10/ K20Turbo
+    conf: high
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100001471'
+    src: mova-gap-products-json
+    loc: store record 8992972636396
+    quote: '20010100001471'
+    conf: high
+  notes: 'Store title: MOVA Brush Roller for M10 / X4 Pro'

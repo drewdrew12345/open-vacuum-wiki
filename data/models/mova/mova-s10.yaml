@@ -1,0 +1,103 @@
+"kind": "model"
+"tier": "A"
+"id": "mova-s10"
+"brand": "mova"
+"name": "MOVA S10"
+"model_number":
+  "v": "S10"
+  "src": "mova-s10-manual-20261218"
+  "loc": "line 1"
+  "quote": "                                S10"
+  "conf": "high"
+  "retrieved": "2026-12-18"
+"type": "robot"
+"type_basis":
+  "v": "Robot"
+  "src": "mova-s10-manual-20261218"
+  "loc": "lines 1 and 2"
+  "quote": "                                S10"
+  "conf": "high"
+  "retrieved": "2026-12-18"
+  "note": "Robot vacuum and mop."
+"sources":
+- "mova-s10-manual-20261218"
+- "mova-gap-products-json"
+"status": "partial"
+"family": "mova-s10-family"
+"inherit_from_family": false
+"accuracy": "sourced"
+"specs":
+  "charge_time_h":
+    "v": 6
+    "src": "mova-s10-manual-20261218"
+    "loc": "line 683"
+    "quote": "       Charging Time              Approx. 6 hours                                  Rated Input    100-240 V    50/60 Hz 0.5 A"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Approximate charging time for the robot. The 100–240 V, 50/60 Hz rating applies to the dock input."
+    "unit": "h"
+  "voltage_v":
+    "v": 14.4
+    "src": "mova-s10-manual-20261218"
+    "loc": "line 686"
+    "quote": "       Rated Voltage              14.4 V                                           Rated Output   19.8 V      1A"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Robot voltage. The dock supplies 19.8 V."
+    "unit": "V"
+  "motor_power_w":
+    "v": 75
+    "src": "mova-s10-manual-20261218"
+    "loc": "line 689"
+    "quote": "       Rated Power                75 W"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Robot rated power."
+    "unit": "W"
+"consumables":
+- "kind": "filter"
+  "name": "Dust box filter"
+  "part_number":
+    "v": "20010100001199"
+    "src": "mova-gap-products-json"
+    "loc": "store record 9137666162924"
+    "quote": "20010100001199"
+    "conf": "high"
+  "replacement_name":
+    "v": "MOVA Dust Box Filter for S10/S20Ultra/E30Pro/E30ProPlus Robot Vacuum"
+    "src": "mova-gap-products-json"
+    "loc": "store record 9137666162924"
+    "quote": "MOVA Dust Box Filter for S10/S20Ultra/E30Pro/E30ProPlus Robot Vacuum"
+    "conf": "high"
+- "kind": "mop_pad"
+  "name": "Mop pad"
+  "standard_fit":
+    "src": "mova-s10-manual-20261218"
+    "loc": "line 453"
+    "quote": " Mop pad                     After each use          Every 1 to 3 months            Robot's charging contacts"
+    "v": "Mop pad"
+    "conf": "high"
+  "interval":
+    "src": "mova-s10-manual-20261218"
+    "loc": "line 453"
+    "quote": " Mop pad                     After each use          Every 1 to 3 months            Robot's charging contacts"
+    "v": "Every 1 to 3 months"
+    "conf": "high"
+"maintenance":
+- "task": "Maintain the mop pad"
+  "steps":
+  - "Clean the mop pad after every use and replace it every one to three months."
+  "refs":
+  - "src": "mova-s10-manual-20261218"
+    "loc": "line 453"
+    "quote": " Mop pad                     After each use          Every 1 to 3 months            Robot's charging contacts"
+parts:
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100001243'
+    src: mova-gap-products-json
+    loc: store record 8789131722988, fit list
+    quote: '20010100001243'
+    conf: high
+  notes: 'Store title: MOVA Rubber Brush'

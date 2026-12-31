@@ -1,0 +1,65 @@
+kind: model
+id: oreck-bb880
+brand: oreck
+family: oreck-xl-compact-canister
+name: Oreck XL Compact Canister BB880
+model_number:
+  v: BB880-AD
+  src: oreck-bb880-manual
+  loc: line 646
+  quote: '    et BB880-AD**'
+  conf: high
+type: canister
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Treated filter bags, 12-pack (with 1 micro filter)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: oreck-bb880-manual
+    loc: line 166
+    quote: (12 pk. with 1 Micro Filter)    Part No. PKBB12DW
+    v: PKBB12DW
+    conf: high
+- kind: filter
+  name: Micro filter
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: oreck-bb880-manual
+    loc: line 167
+    quote: Replacement Micro Filter                 Part No. 72005-01
+    v: 72005-01
+    conf: high
+- kind: bag
+  name: White bag gasket
+  part_number:
+    v: 72017-02
+    src: oreck-bb880-manual
+    loc: line 168
+    quote: Replacement White Bag Gasket             Part No. 72017-02
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the filter bag
+  steps:
+  - Change the disposable filter bag regularly, even before it is completely full.
+  refs:
+  - src: oreck-bb880-manual
+    loc: line 121
+    quote: • For best results, change disposable filter bag regularly,       The Oreck limited warranty is valid only if you retain proof
+  - src: oreck-bb880-manual
+    loc: line 122
+    quote: '  even if it is not completely full. An extremely dirty           of purchase from Oreck or an Oreck Authorized Retail'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- oreck-bb880-manual
+status: stub
+todo: []

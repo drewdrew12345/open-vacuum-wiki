@@ -1,0 +1,177 @@
+kind: model
+id: kenmore-10701
+brand: kenmore
+family: kenmore-1-series
+name: Kenmore 10701
+model_number:
+  v: '10701'
+  src: kenmore-10701-manual
+  loc: p.1
+  quote: '10701'
+  conf: high
+aliases:
+- v: '125.10701610'
+  src: kenmore-10701-manual
+  loc: p.1
+  quote: 'Model/Modelo/Modèle: 125.10701610'
+  conf: high
+  note: 'full label number printed on the manual cover'
+type: canister
+type_basis:
+  v: 'Canister Vacuum Cleaner'
+  src: kenmore-10701-manual
+  loc: p.1
+  quote: 'Canister Vacuum Cleaner'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: US/CA
+variants: []
+specs:
+  motor_current_a:
+    v: '11'
+    unit: A
+    src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: Number of Amps 11
+    conf: high
+  cord_length_ft:
+    v: '16'
+    unit: ft
+    src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: Cord Length (ft.) 16
+    conf: high
+  weight_lb:
+    v: '9.5'
+    unit: lb
+    src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: Item Weight (lbs.) 9.5
+    conf: high
+  cleaning_width_in:
+    v: '11'
+    unit: in
+    src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: Cleaning Width (in.) 11
+    conf: high
+  filtration:
+    v: HEPA
+    src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: Filter Type HEPA
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust Filter
+  type_code: null
+  bag_type: null
+  part_number:
+    v: KC38KDRDZ000
+    src: kenmore-10701-manual
+    loc: p.5
+    quote: Exhaust Filter KC38KDRDZ000
+    conf: high
+  interval: null
+- kind: filter
+  name: Secondary Filter
+  type_code: null
+  bag_type: null
+  part_number:
+    v: KC37KDRDZ000
+    src: kenmore-10701-manual
+    loc: p.5
+    quote: Secondary Filter KC37KDRDZ000
+    conf: high
+  interval: null
+- kind: filter
+  name: Dust Bin Filter
+  type_code: null
+  bag_type: null
+  part_number:
+    v: KC30KDRDZ000
+    src: kenmore-10701-manual
+    loc: p.5
+    quote: Dust Bin Filter KC30KDRDZ000
+    conf: high
+  interval: null
+parts: []
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Unplugged or loose plug
+    fix: Plug in firmly and switch on.
+  - cause: Tripped breaker / blown fuse
+    fix: Reset the breaker or replace the fuse.
+  refs:
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Unplugged at wall outlet.
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Tripped circuit breaker/blown
+- symptom: Poor pick-up / weak suction
+  causes:
+  - cause: Clog in hose, wand or inlet
+    fix: Clear the airflow path (see Removing Clogs).
+  - cause: Dirty filters
+    fix: Clean or replace the filters.
+  - cause: Split hose
+    fix: Replace the hose.
+  refs:
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Clogged airflow passages.
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Dirty filters.
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Hole in hose.
+- symptom: Starts, then shuts off
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.18).
+  refs:
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Tripped thermal protector
+- symptom: Cord won't rewind
+  causes:
+  - cause: Cord jammed
+    fix: Pull the cord out and rewind again.
+  - cause: Dirty cord
+    fix: Wipe the cord clean.
+  refs:
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Cord jammed.
+  - src: kenmore-10701-manual
+    loc: p.18
+    quote: Dirty power cord.
+maintenance:
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - KC38KDRDZ000
+  steps:
+  - The manual's “Replacing exhaust filter” section (p.16) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: kenmore-10701-manual
+    loc: p.16
+    quote: REPLACING EXHAUST FILTER
+- task: Remove clogs
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Removing clogs” section (p.9) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: kenmore-10701-manual
+    loc: p.9
+    quote: REMOVING CLOGS
+inherit_from_family: false
+sources:
+- kenmore-10701-manual
+- kenmore-web-bagless-canister-vacuum
+status: full
+todo: []

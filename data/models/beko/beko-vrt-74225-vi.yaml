@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: beko-vrt-74225-vi
+brand: beko
+name: Beko VRT 74225 VI
+model_number:
+  v: VRT 74225 VI
+  src: beko-oem-vrt-74225-vi-20261211
+  quote: '           VRT 74225 VI'
+  conf: high
+  loc: line 7
+type: stick
+type_basis:
+  v: Cordless Stick Vacuum Cleaner
+  src: beko-oem-vrt-74225-vi-20261211
+  quote: '           VRT 74225 VI'
+  conf: high
+  loc: lines 7 and 1
+sources:
+- beko-manua-ls-vc-p1
+- beko-uk-cordless
+- beko-oem-vrt-74225-vi-20261211
+status: stub
+family: beko-vrt-74225-vi-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: 4-6
+    conf: high
+    unit: h
+    note: Stated charge-time range.
+    quote: ' Charging time                                      4-6 hours'
+    src: beko-oem-vrt-74225-vi-20261211
+    loc: line 259
+  runtime_min:
+    src: beko-oem-vrt-74225-vi-20261211
+    loc: line 262
+    quote: ' Runtime at min. power                              45 mins'
+    v: '45'
+    conf: high
+    unit: min
+    note: Minimum power setting.
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: beko-oem-vrt-74225-vi-20261211
+    loc: line 492
+    quote: Remove the dust on the pre-filter         To insert the plastic filter, firstly    Attach pre-filter to the plastic filter
+    v: pre-filter
+    conf: high
+- kind: filter
+  name: Plastic filter
+  standard_fit:
+    src: beko-oem-vrt-74225-vi-20261211
+    loc: line 492
+    quote: Remove the dust on the pre-filter         To insert the plastic filter, firstly    Attach pre-filter to the plastic filter
+    v: plastic filter
+    conf: high
+maintenance:
+- task: Dry-clean the filters
+  steps:
+  - Do not wash the filters. Tap the pre-filter and plastic filter on a hard surface to clear dust.
+  refs:
+  - src: beko-oem-vrt-74225-vi-20261211
+    loc: line 451
+    quote: ' A           WARNING: Do not wash the filters.'
+  - src: beko-oem-vrt-74225-vi-20261211
+    loc: line 492
+    quote: Remove the dust on the pre-filter         To insert the plastic filter, firstly    Attach pre-filter to the plastic filter
+  - src: beko-oem-vrt-74225-vi-20261211
+    loc: line 493
+    quote: and the plastic filter by tapping it      place the plastic filter (1), then       back.
+  - src: beko-oem-vrt-74225-vi-20261211
+    loc: line 494
+    quote: on a hard surface such as a waste         rotate it clockwise to lock it (2).

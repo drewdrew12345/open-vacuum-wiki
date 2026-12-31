@@ -1,0 +1,499 @@
+# Gtech family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: gtech
+note: Gtech (Grey Technology, UK) family checklist. Current UK product pages print a 'Model XXX' code (one page per machine). Historic and regional names come from archived Gtech menus and product pages on the Wayback Machine, Gtech's own Pro K9 operating manual (Wayback PDF), Gtech Global, the Manua.ls and manuals.co.uk and SC-Journal Gtech manuals indexes, HT Maddocks parts listings, Wikipedia Grey Technology, and Amazon.co.uk search titles (discovery only). Coverage 2026-11-07 adds two OEM support identities from Wayback id_ copies of support.gtech.co.uk (AR21, ATF035) and identifies existing ATF024 as Power Floor MK1. Pro ATF301 is deferred unconfirmed versus existing canonical Pro ATF305 (OEM support home in this lane has no ATF305 row; physical/configuration/market/generation relation unresolved). Coverage 2026-11-09 adds four historic sweeper identities from complete Wayback id_ copies of Gtech's own SW21/SW25/SW27 operating manuals and SW10/SW15 belt-replacement instructions. Coverage 2026-11-18 adds Orca WD02 (Manua.ls product/manual page; distinct from listed WD01) and CY 01 (SC-Journal 2026-11-18 recapture prints Gtech CY 01 as a vacuum-cleaner row; OEM cylinder PDF body still lacks the code). Wayback id_ of the AirRAM 3 Plus page prints Model AR51, aliased onto existing gtech-airram-3-ar51 (not a second canonical). Coverage 2 (2026-11-18 ET; store folder gtech-coverage-2-2026-11-18/ is a UTC stamp) aliases HyLite SCV101 onto existing gtech-hylite-scv100 from the complete Wayback OEM 3536 PDF (cover line SCV100/SCV101; prior 1MB truncated capture unused; not a second page) and adds AR45 from the complete Wayback OEM AR45 PDF (Model Number AR45; InDesign AirRAM Comm slug not used as identity). Existing HV04 gains OEM handheld type from the Wayback HV04 Germguard manual. Live www.gtech.co.uk HTTP 403 HostBlocked after robots.txt 200 (not bypassed). Live support.gtech.co.uk robots 522 disallow_all. www.gtech.com.au CDX is a different historic Gtech (car electronics, not Grey Technology vacuums); cordless* CDX empty; live AU not fetched this run. fccid.io HTTP 403; www.fcc.gov not retried. US gtechhome.com AirRAM 3 Dual Edge-Clean prints Model AR50 (held vs existing MK2 AR50 / UK AR51). Filename-only ATF059/ATF060/AR44 and InDesign-only SV01 left unconfirmed. Amazon UK ATF059 search is a third-party battery title listing ATF027/ATF029/ATF040/ATF041 (not added). Tier C pages carry only the model code or name and, where a cited page words it, the machine type. No specs were taken from retailer, manuals-library, encyclopedia, or these OEM manuals. Coverage 3 (2026-11-18 ET; store folder gtech-coverage-3-2026-11-18/ is a UTC stamp) Wayback id_ of greytechnology.co.uk GSW09.php adds GSW09 Patio and Garden Sweeper as a new Tier C stub (OEM type sweeper). Existing CY01 gains OEM canister type from cy01.php (Cylinder Vacuum cleaner; the cylinder PDF body still lacks the code). Existing HV01 gains OEM handheld type from hv01.php. Existing AR51 keeps the Voice Alert alias and stays type unknown because the Vacuum Type line does not name AR51 or AirRAM 3 (separate html_to_text lines; not stitched). CCD001 is a cordless combi drill (excluded). SV01 PDF still InDesign-only. 5011/5012 System PDFs 1MB-truncated (unused). airram-mk3.html heading AirRAM MK3 / Model cell WD01 leftover / manual link AR50 held vs existing MK2 AR50. ATF301 still unresolved vs ATF305.
+sources:
+  gtech-amazon-uk-search-gtech-multi-handheld:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=gtech+multi+handheld
+  gtech-global-dirt-monster:
+    kind: maker_document
+    era: current
+    url: https://www.gtechglobal.co.uk/dirt-monster-commercial-cordless-vacuum
+  gtech-htmaddocks-gtech:
+    kind: retailer_listing
+    era: historic
+    url: https://www.htmaddocks.co.uk/Appliance-Type/Mobile-Phone,Vacuum-Cleaner/Brand-Manufacturer/Gtech
+  gtech-manua-ls-vc:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/gtech
+  gtech-manuals-co-uk-power-floor-atf038:
+    kind: manual_library
+    era: historic
+    url: https://www.manuals.co.uk/gtech/power-floor-atf038/manual
+  gtech-sc-journal-vc:
+    kind: manual_library
+    era: both
+    url: https://sc-journal.com/gtech-docs/vacuum-cleaner/
+  gtech-wayback-floorcare-2019:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20190101000000/https://www.gtech.co.uk/cordless-vacuum-cleaners.html
+  gtech-wayback-penguin-spot-cleaner-2025:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20250320172153/https://www.gtech.co.uk/cordless-vacuum-cleaners/cordless-wet-and-dry-vacuums/penguin-spot-cleaner.html
+  gtech-wayback-pro-k9-atf303-manual:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20231111055416id_/https://www.gtech.co.uk/media/productfileupload/3/2/3237_gtech_pro_k9_manual_without_hose_aw_1.pdf
+  gtech-web-airfox-platinum:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/sticks/airfox-platinum.html
+  gtech-web-airram-2-core:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-2-core.html
+  gtech-web-airram-3:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-3.html
+  gtech-web-airram-3-limited-edition-pink-vacuum:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-3-limited-edition-pink-vacuum.html
+  gtech-web-airram-mk2:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-mk2.html
+  gtech-web-airram-mk2-k9:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-mk2-k9.html
+  gtech-web-airram-platinum:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-platinum.html
+  gtech-web-hylite-2:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/hylite-2.html
+  gtech-web-koala-spot-cleaner:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/cordless-wet-and-dry-vacuums/koala-spot-cleaner.html
+  gtech-web-multi-mk2:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/handhelds/multi-mk2.html
+  gtech-web-multi-mk2-k9:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/handhelds/multi-mk2-k9.html
+  gtech-web-multi-platinum:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/handhelds/multi-platinum.html
+  gtech-web-orca-hard-floor-cleaner:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/cordless-wet-and-dry-vacuums/orca-hard-floor-cleaner.html
+  gtech-web-pro2:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/sticks/pro2.html
+  gtech-web-pro2-k9:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/sticks/pro2-k9.html
+  gtech-web-prolite:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/bundles/prolite.html
+  gtech-web-sw02-advanced-power-sweeper:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/floor-sweepers/sw02-advanced-power-sweeper.html
+  gtech-web-sw22-lithium-power-sweeper:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/floor-sweepers/sw22-lithium-power-sweeper.html
+  gtech-web-white-spot-cleaner:
+    kind: maker_document
+    era: current
+    url: https://www.gtech.co.uk/cordless-vacuum-cleaners/cordless-wet-and-dry-vacuums/white-spot-cleaner.html
+  gtech-wayback-airram-manual-2014:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/2id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/a/i/airram_manual_uk_2014.pdf
+  gtech-wayback-airram-k9-manual:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/2id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/a/i/airram_k9_uk_manual.pdf
+  gtech-wayback-multi-mk2-manual-2015:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/2id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/m/u/multi_2015_manual.pdf
+  gtech-wayback-multi-mk2-plus-2019:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20191206233740id_/https://www.gtech.co.uk/cordless-vacuum-cleaners/handhelds/multi-mk2-plus.html
+  gtech-wayback-hylite-2-prolite-bundle-2024:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20241106084517id_/https://www.gtech.co.uk/cordless-vacuum-cleaners/bundles/hylite-2-prolite-body.html
+  gtech-wp-grey-technology:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Grey_Technology
+  gtech-wayback-support-home-20240331:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20240331120000id_/https://support.gtech.co.uk/
+  gtech-wayback-support-airram-mk2-k9-ar21:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20240413134959id_/https://support.gtech.co.uk/airram-k9-old-612.html
+  gtech-wayback-support-pro-atf301:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20240413130359id_/https://support.gtech.co.uk/pro-653.html
+  gtech-wayback-support-power-floor-k9-atf035:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20240413131630id_/https://support.gtech.co.uk/power-floor-k9-old.html
+  gtech-wayback-support-power-floor-atf024:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20240413135034id_/https://support.gtech.co.uk/power-floor-old.html
+  gtech-wayback-sw21-manual:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20160129045213id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/s/w/sw21_manual_s.pdf
+  gtech-wayback-sw25-manual:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20160129045142id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/s/w/sw25_manual_s.pdf
+  gtech-wayback-sw27-manual:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20160129045022id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/s/w/sw27_manual_s.pdf
+  gtech-wayback-sw10-sw15-belt:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20160129045347id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/s/w/sw10_15_belt_replacement_v3.pdf
+  gtech-manua-ls-orca-wd02:
+    kind: manual_library
+    era: current
+    url: https://www.manua.ls/gtech/orca-wd02/manual
+  gtech-sc-journal-vc-20261118:
+    kind: manual_library
+    era: both
+    url: https://sc-journal.com/gtech-docs/vacuum-cleaner/
+  gtech-wayback-airram-3-plus-20260730:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20260730184708id_/https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-3-plus.html
+  gtech-wayback-hylite-3536-manual-20231111:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20231111050328id_/https://www.gtech.co.uk/media/productfileupload/3/5/3536_hylite_manual_aw3_3.pdf
+  gtech-wayback-ar45-manual-20260812:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20260812110713id_/https://www.gtech.co.uk/media/productfileupload/5/0/5060060224346_mnl_mp-compressed.pdf
+  gtech-wayback-hv04-manual-20160129:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20160129040700id_/http://www.gtech.co.uk/media/mconnect_uploadfiles/h/v/hv04_manual_s.pdf
+  gtech-wayback-greytechnology-gsw09-20060409:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20060409013652id_/http://www.greytechnology.co.uk/GSW09.php
+  gtech-wayback-greytechnology-cy01-20070205:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20070205020340id_/http://www.greytechnology.co.uk/cy01.php
+  gtech-wayback-greytechnology-hv01-20081006:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20081006154249id_/http://www.greytechnology.co.uk/hv01.php
+  gtech-wayback-airram-3-red-voice-20250405:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20250405022344id_/https://www.gtech.co.uk/cordless-vacuum-cleaners/uprights/airram-3-red-voice-alert.html
+families:
+- family: AirRAM cordless uprights
+  models:
+  - model: AR29
+    name: Gtech AirRAM 2 AR29
+    src: gtech-web-airram-mk2
+  - model: AR30
+    name: Gtech AirRAM 2 K9 AR30
+    src: gtech-web-airram-mk2-k9
+  - model: AR46
+    name: Gtech AirRAM Platinum AR46
+    src: gtech-web-airram-platinum
+  - model: AR51
+    name: Gtech AirRAM 3 AR51
+    src: gtech-web-airram-3
+  - model: AR52
+    name: Gtech AirRAM 3 Limited Edition Pink AR52
+    src: gtech-web-airram-3-limited-edition-pink-vacuum
+  - model: AR47
+    name: Gtech AirRAM 2 Core AR47
+    src: gtech-web-airram-2-core
+  - model: AR50
+    name: Gtech AirRam MK2 AR50
+    src: gtech-manua-ls-vc
+  - model: AR43
+    name: Gtech AirRam Platinum AR43
+    src: gtech-manua-ls-vc
+  - model: AR20
+    name: Gtech AirRam MK2 AR20
+    src: gtech-manua-ls-vc
+  - model: AR34
+    name: Gtech AirRam AR34
+    src: gtech-sc-journal-vc
+  - model: AR01
+    name: Gtech AirRam AR01
+    src: gtech-htmaddocks-gtech
+  - model: AR02
+    name: Gtech AirRam AR02
+    src: gtech-htmaddocks-gtech
+  - model: AR03
+    name: Gtech AirRam AR03
+    src: gtech-htmaddocks-gtech
+  - model: AR05
+    name: Gtech AirRam AR05
+    src: gtech-htmaddocks-gtech
+  - model: DM001
+    name: Gtech AirRam DM001
+    src: gtech-htmaddocks-gtech
+  - model: AR21
+    name: Gtech AirRam MK2 K9 AR21
+    src: gtech-wayback-support-airram-mk2-k9-ar21
+  - model: AR45
+    name: Gtech AR45
+    src: gtech-wayback-ar45-manual-20260812
+  - model: System
+    name: Gtech System
+    src: gtech-wayback-floorcare-2019
+  - model: System K9
+    name: Gtech System K9
+    src: gtech-wayback-floorcare-2019
+  unconfirmed:
+  - AirRAM Graphite MK1 Wayback support page prints AR02 (existing gtech-airram-ar02; not a second canonical)
+  - AirRAM K9 MK1 Graphite Wayback support page prints AR09 (existing gtech-airram-k9-ar09; not a second canonical)
+  - manuals.plus titles the AR45 manual AirRAM Commercial / AR451; product page HTTP 403 this run, not bypassed; InDesign slug AirRAM_Comm and AR451 not used as identity
+  - AirRAM 3 Plus Dual Edge-Clean Cordless Vacuum – with Voice Assist (2026-11-18 Wayback OEM Plus page prints Model AR51; aliased onto existing gtech-airram-3-ar51, not added as a second canonical)
+  - AirRAM 3 Dual Edge-Clean Cordless Vacuum - Voice Alert (2026-11-18 Wayback OEM Voice Alert page prints Model AR51 and Vacuum Type Upright Vacuum; aliased onto existing gtech-airram-3-ar51 (Voice Alert only; type stays unknown because the Vacuum Type line does not name AR51), not added as a second canonical)
+  - gtechhome.com AirRAM 3 Dual Edge-Clean Cordless Vacuum prints Model AR50 (US OEM page; existing gtech-airram-mk2-ar50 is Manua.ls 'Gtech AirRam MK2 AR50'; UK AirRAM 3 is AR51; distinctness unresolved, not aliased and not added as a second AR50)
+  - airram-mk3.html (2024-05-20 Wayback) heading AirRAM MK3 Edge-Clean Cordless Vacuum; spec-table Model cell prints WD01 (Orca leftover); manual link names AirRAM MK3 AR50; held vs existing MK2 AR50 / UK AR51, not added as a second canonical
+  - AirRam and AirRam K9 (2014 product page and 2016/2019 Gtech menus name the series without a model code; the 2021 AirRam K9 PDF prints only AR Series; coded AR20/AR29/AR30/AR50/AR01–AR05 pages may be the same machines; not added separately)
+  - manuals.co.uk 'Gtech AirRAM MK2 K9' title without a code (AR21 and AR30 are both AirRam MK2 K9 on Gtech support; not added as a third nameless page)
+- family: Multi cordless handhelds
+  models:
+  - model: ATF037
+    name: Gtech Multi K9 ATF037
+    src: gtech-web-multi-mk2-k9
+  - model: ATF036
+    name: Gtech Multi ATF036
+    src: gtech-web-multi-mk2
+  - model: ATF061
+    name: Gtech Multi Platinum ATF061
+    src: gtech-web-multi-platinum
+  - model: ATF001
+    name: Gtech Multi ATF001
+    src: gtech-amazon-uk-search-gtech-multi-handheld
+  - model: ATF004
+    name: Gtech Multi ATF004
+    src: gtech-sc-journal-vc
+  - model: ATF011
+    name: Gtech Multi K9 ATF011
+    src: gtech-sc-journal-vc
+  unconfirmed:
+  - Multi MK2 ATF03 (Manua.ls title; probably the Multi ATF036 with a truncated code; not added)
+  - 'ATF059 / ATF060 (complete Wayback OEM PDFs 4603_multi_atf059_manual_aw.pdf and 4604_multi_k9_atf060_manual_aw.pdf print MK2 / ATF Series / Gtech Multi and Gtech Multi K9; ATF059 and ATF060 do not occur in the PDF body; 4603 contains leftover ATF036 bytes; Amazon ATF059 search-query echo and ATF060 HTTP 503 from the prior lane stand; not added)'
+- family: Pro cordless bagged sticks
+  models:
+  - model: ATF307
+    name: Gtech Pro 2 ATF307
+    src: gtech-web-pro2
+  - model: ATF308
+    name: Gtech Pro 2 K9 ATF308
+    src: gtech-web-pro2-k9
+  - model: ATF305
+    name: Gtech Pro ATF305
+    src: gtech-manua-ls-vc
+  - model: ATF309
+    name: Gtech Pro 2 K9 ATF309
+    src: gtech-manua-ls-vc
+  - model: ATF303
+    name: Gtech Pro K9 ATF303
+    src: gtech-wayback-pro-k9-atf303-manual
+  unconfirmed:
+  - Pro 2 K9 ATF309 vs ATF308 (Manua.ls prints ATF309, Gtech's own page prints ATF308; both pages kept, may be regional variants)
+  - 'Pro ATF301 (archived OEM support home and dedicated support page print Pro ATF301; this lane complete Wayback OEM Pro manual 1761_gtech_pro_manual_pdf_2.pdf prints Model number ATF305, matching the existing canonical Pro ATF305 page; 2019 Wayback pro.html JSON productModelCode ATF301 is inside a skipped script tag so it is not in the html_to_text extract; physical/configuration/market/generation relation of ATF301 vs ATF305 still unresolved; not added as a second canonical)'
+- family: AirFOX sticks
+  models:
+  - model: AF01
+    name: Gtech AirFOX Platinum AF01
+    src: gtech-web-airfox-platinum
+- family: ProLite
+  models:
+  - model: MM001
+    name: Gtech ProLite MM001
+    src: gtech-web-prolite
+- family: Spot cleaners
+  models:
+  - model: SC02
+    name: Gtech Koala Spot Cleaner SC02
+    src: gtech-web-koala-spot-cleaner
+  - model: SC03
+    name: Gtech Spot Cleaner (White) SC03
+    src: gtech-web-white-spot-cleaner
+  - model: SC01
+    name: Gtech Penguin Spot Cleaner SC01
+    src: gtech-wayback-penguin-spot-cleaner-2025
+- family: Power sweepers
+  models:
+  - model: SW02
+    name: Gtech SW02
+    src: gtech-web-sw02-advanced-power-sweeper
+  - model: SW22
+    name: Gtech SW22
+    src: gtech-web-sw22-lithium-power-sweeper
+  - model: SW20
+    name: Gtech SW20 Premium
+    src: gtech-wayback-floorcare-2019
+  - model: SW01
+    name: Gtech SW01
+    src: gtech-wp-grey-technology
+  - model: SW04
+    name: Gtech SW04
+    src: gtech-htmaddocks-gtech
+  - model: SW05
+    name: Gtech SW05
+    src: gtech-sc-journal-vc
+  - model: SW08
+    name: Gtech SW08
+    src: gtech-htmaddocks-gtech
+  - model: SW10
+    name: Gtech SW10
+    src: gtech-htmaddocks-gtech
+  - model: SW11
+    name: Gtech SW11
+    src: gtech-htmaddocks-gtech
+  - model: SW17
+    name: Gtech SW17
+    src: gtech-htmaddocks-gtech
+  - model: SW18
+    name: Gtech SW18
+    src: gtech-htmaddocks-gtech
+  - model: SW19
+    name: Gtech SW19
+    src: gtech-htmaddocks-gtech
+  - model: SW15
+    name: Gtech SW15
+    src: gtech-wayback-sw10-sw15-belt
+  - model: SW21
+    name: Gtech SW21
+    src: gtech-wayback-sw21-manual
+  - model: SW25
+    name: Gtech SW25
+    src: gtech-wayback-sw25-manual
+  - model: SW27
+    name: Gtech SW27
+    src: gtech-wayback-sw27-manual
+  - model: GSW09
+    name: Gtech GSW09
+    src: gtech-wayback-greytechnology-gsw09-20060409
+  unconfirmed:
+  - SW26 (Magento catalog image filename sw26.jpg only; no fetched OEM manual or product body printed SW26; not added)
+- family: HyLite
+  models:
+  - model: SCV301
+    name: Gtech HyLite 2 SCV301
+    src: gtech-web-hylite-2
+  - model: SCV100
+    name: Gtech HyLite SCV100
+    src:
+    - gtech-manua-ls-vc
+    - gtech-wayback-hylite-3536-manual-20231111
+  - model: SCV300
+    name: Gtech HyLite2 SCV300
+    src: gtech-sc-journal-vc
+  unconfirmed:
+  - SCV101 (HyLite OEM 3536 cover prints SCV100/SCV101; aliased onto existing gtech-hylite-scv100, not added as a second canonical)
+  - HyLite2 SCV300 vs HyLite 2 SCV301 (SC-Journal prints SCV300, Gtech's own page prints SCV301; both pages kept, may be regional variants)
+- family: Hard-floor cleaners
+  models:
+  - model: WD01
+    name: Gtech Orca WD01
+    src: gtech-web-orca-hard-floor-cleaner
+  - model: WD02
+    name: Gtech Orca WD02
+    src: gtech-manua-ls-orca-wd02
+- family: Power Floor sticks
+  models:
+  - model: ATF038
+    name: Gtech Power Floor ATF038
+    src: gtech-manuals-co-uk-power-floor-atf038
+  - model: ATF039
+    name: Gtech Power Floor K9 ATF039
+    src: gtech-sc-journal-vc
+  - model: ATF035
+    name: Gtech Power Floor MK1 K9 ATF035
+    src: gtech-wayback-support-power-floor-k9-atf035
+  unconfirmed:
+  - ATF049 MULTI POWER FLOOR (Manua.ls /atf049 redirected to the brand index this run; ManualsLib CDX empty; not added)
+- family: Commercial
+  models:
+  - model: Dirt Monster
+    name: Gtech Dirt Monster
+    src: gtech-global-dirt-monster
+- family: Codes from manuals indexes
+  models:
+  - model: ATF024
+    name: Gtech Power Floor MK1 ATF024
+    src: gtech-wayback-support-power-floor-atf024
+  - model: CV04
+    name: Gtech CV04
+    src: gtech-sc-journal-vc
+  - model: HV01
+    name: Gtech HV01
+    src: gtech-sc-journal-vc
+  - model: HV04
+    name: Gtech HV04
+    src: gtech-sc-journal-vc
+  - model: CY 01
+    name: Gtech CY 01
+    src: gtech-sc-journal-vc-20261118
+  unconfirmed:
+  - 'AR44 (complete Wayback OEM PDF 4993_airram_k9_ar44_manual_aw.pdf prints Model number AR Series; AR44 does not occur in the PDF body; not added)'
+  - SV01 (complete Wayback OEM PDF sv01_manual_s.pdf still prints only InDesign slugs SV01-UK-manual-D.indd; not added)
+  - CCD001 (Manua.ls not-categorized index and product/manual page print Cordless Combi Drill / Model number CCD001; power tool, not a vacuum; excluded)
+  - '5011 System AR43+ATF059 and 5012 System K9 AR44+ATF060 manuals: Wayback id_ copies truncated at 1MB; unused. Filename-only ATF059/ATF060/AR44 still unconfirmed.'
+  - CM01 (complete Wayback OEM PDF is CM01 Cordless Cylinder Mower, not a vacuum; excluded)
+  - 'ATF059 / ATF060 (OEM PDF bodies still print ATF Series only; 2026-11-18 Google-indexed live category accessory note naming Multi 2 ATF059 was not in this lane''s Wayback id_ snapshots of cordless-vacuum-cleaners.html / floorcare-accessories.html; Amazon UK ATF059 search is query-echo plus a third-party battery title; not added)'
+  - 'ATF027 / ATF029 / ATF040 / ATF041 (Amazon.uk third-party battery listing Compatible For Gtech Power Floor ... Multi MK2; no OEM page in this lane; not added)'
+- family: Archived maker manuals and pages (Wayback Machine, coverage 5)
+  models:
+  - model: AR01
+    name: Gtech AirRam AR01
+    src: gtech-wayback-airram-manual-2014
+  - model: AR02
+    name: Gtech AirRam AR02
+    src: gtech-wayback-airram-manual-2014
+  - model: AR03
+    name: Gtech AirRam AR03
+    src: gtech-wayback-airram-manual-2014
+  - model: AR09
+    name: Gtech AirRam K9 AR09
+    src: gtech-wayback-airram-k9-manual
+  - model: ATF006
+    name: Gtech Multi Mk.2 ATF006
+    src: gtech-wayback-multi-mk2-manual-2015
+  - model: Multi MK2 Plus
+    name: Gtech Multi MK2 Plus
+    src: gtech-wayback-multi-mk2-plus-2019
+  - model: SCV300
+    name: Gtech HyLite 2 SCV300
+    src: gtech-wayback-hylite-2-prolite-bundle-2024
+  unconfirmed:
+  - 'ATF038 Power Floor, ATF039 Power Floor K9, ATF303 Pro K9 (archived maker manual covers print these codes; the name-only pages Power Floor / Power Floor K9 / Pro K9 already exist and are probably the same machines, so not added separately)'
+  - 'Penguin Spot Cleaner (archived page prints Model SC01, already gtech-sc01); ProLite Body (Model MM001, already gtech-prolite-mm001); HyLite Green / Grey (Model SCV100, already gtech-hylite-scv100)'
+

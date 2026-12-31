@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: bissell-2069h
+brand: bissell
+name: BISSELL TurboClean Pet
+model_number:
+  v: 2069H
+  conf: high
+  quote: Model Number 2069H
+  src: bissell-au-2069h-20261211
+  loc: line 98
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-2069h-20261211
+- bissell-2069h-guide-20261230-35
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-2069h-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Tank vent foam filter
+  standard_fit:
+    v: Foam Filter
+    conf: high
+    src: bissell-2069h-guide-20261230-35
+    loc: line 142
+    quote: '    11 Vent Cover (Foam Filter)'
+- kind: belt
+  name: Brush belt
+  part_number:
+    v: '1609870'
+    src: bissell-au-products-p2
+    loc: store record 8365752647924, fit list
+    quote: '1609870'
+    conf: high
+  replacement_name:
+    v: Brush Belt for TurboClean Pet
+    src: bissell-au-products-p2
+    loc: store record 8365752647924, fit list
+    quote: Brush Belt for TurboClean Pet
+    conf: high
+maintenance:
+- task: Wash the dirty tank and vent filter
+  steps:
+  - Unplug and rinse out the tank. Lift the vent and foam filter off the top, rinse them and secure the tank back onto the base.
+  refs:
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 451
+    quote: ' 1. Unplug the machine.'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 453
+    quote: ' 2. Rinse Dirty Water Tank thoroughly.'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 460
+    quote: ' 3. Remove tank vent & foam filter (located'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 461
+    quote: ' on top of the Dirty Water Tank) and rinse.'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 471
+    quote: ' 7. Replace the Dirty Water Tank to the base'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 472
+    quote: ' of the machine and secure with latches.'
+- task: Clean the nozzle after each use
+  steps:
+  - Unlatch the window and rinse under running water. Refit it securely. Clear lint and hair from the red base gasket without removing it.
+  refs:
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 462
+    quote: ' 4. Clean nozzle window by lifting latch and'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 463
+    quote: ' removing from machine. Rinse under running'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 464
+    quote: ' water.'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 465
+    quote: ' 5. When finished, replace nozzle and'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 466
+    quote: ' secure with latch.'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 467
+    quote: ' NOTE: For best results, it is recommended that    3.                                 4.'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 468
+    quote: ' the nozzle is cleaned after each use.'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 469
+    quote: ' 6. Remove lint and hair from red gasket in base'
+  - src: bissell-2069h-guide-20261230-35
+    loc: line 470
+    quote: ' of machine. (Do not remove gasket.)'

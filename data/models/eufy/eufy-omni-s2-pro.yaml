@@ -1,0 +1,226 @@
+kind: model
+tier: A
+id: eufy-omni-s2-pro
+brand: eufy
+family: eufy-omni-s2-pro
+name: eufy Robot Vacuum Omni S2 Pro
+model_number:
+  v: Omni S2 Pro
+  src: eufy-omni-s2-pro-manual-en
+  loc: line 1
+  quote: 1. About Your Omni S2 Pro
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robot Vacuum
+  src: eufy-omni-s2-pro-manual-en
+  loc: lines 1 and 41
+  quote: 1. About Your Omni S2 Pro
+  conf: high
+aliases:
+- v: S2 Pro
+  src: eufy-omni-s2-pro-manual-en
+  loc: line 372
+  quote: 3.   Tap the [+] icon > Add Device > Clean > Robot Vacuum-S Series > S2 Pro.
+  conf: high
+- v: T210T
+  src: eufy-omni-s2-pro-manual-en
+  loc: line 948
+  quote: 44. The charging station is only intended for use with this unit T210T. Do not use the charging station
+  conf: high
+specs:
+  battery:
+    v: 4600 mAh
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 739
+    quote: '                                  Battery                     Li-ion 4600 mAh DC 21.6 V'
+    conf: high
+  runtime_min:
+    v: '144'
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 745
+    quote: '                                                              Quiet Suction: 144 min'
+    conf: high
+    unit: min
+    note: "Vacuum only, with quiet suction."
+  charge_time_h:
+    v: 4h
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 750
+    quote: '                                  Charging Time               4h'
+    conf: high
+sources:
+- eufy-omni-s2-pro-manual-en
+status: partial
+consumables:
+- kind: filter
+  name: Dust bin filter
+  standard_fit:
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 553
+    quote: '                 High-Performance Filter        Every 180 hours               Every 360 hours'
+    v: High-Performance Filter
+    conf: high
+  interval:
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 553
+    quote: '                 High-Performance Filter        Every 180 hours               Every 360 hours'
+    v: 360 hours
+    conf: high
+- kind: bag
+  name: Base station dust bag
+  standard_fit:
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 575
+    quote: '                 Dust Bag                       -                             Replace as needed'
+    v: Dust Bag
+    conf: high
+  interval:
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 575
+    quote: '                 Dust Bag                       -                             Replace as needed'
+    v: as needed
+    conf: high
+parts:
+- category: battery
+  name: Replacement battery
+  part_number:
+    src: eufy-omni-s2-pro-manual-en
+    loc: line 933
+    quote: '39. Do not use non-rechargeable batteries. Replace only with the battery model: T291T-1A.'
+    v: T291T-1A
+    conf: high
+maintenance:
+- task: Clean the bin and filter
+  steps:
+  - Switch off the robot and unplug its adapter. Lift off the magnetic cover, take out the bin, twist it open and empty it.
+  - Every 180 hours, separate the two filter sections. Rinse them and the bin without a brush, hot water or detergent. Let everything air-dry fully before reassembly. Replace the filter every 360 hours.
+  refs:
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 532
+    quote: Before cleaning and maintaining, power off the device and unplug the power adapter. Any other
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 541
+    quote: '  Module         Components                     Cleaning Frequency            Replacement Frequency'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 553
+    quote: '                 High-Performance Filter        Every 180 hours               Every 360 hours'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 590
+    quote: ❶ Remove the magnetic cover and take out the dust bin.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 591
+    quote: ❷ Rotate to open the dust bin.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 592
+    quote: ❸ Empty the dust bin.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 593
+    quote: ❹ Separate the metal and high-performance parts of the filter, and rinse them together with the dust
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 594
+    quote: '  bin. Air-dry completely before next use.'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 595
+    quote: ❺ Reinstall the filter.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 596
+    quote: ❻ Place the dust bin and the magnetic cover back into the RoboVac.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 616
+    quote: '      • Do not use the filter if it is not completely dry, otherwise it may affect the cleaning performance.'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 617
+    quote: '      • Do not use a brush, hot water, or any detergent to clean the filter.'
+- task: Wash the rolling brushes
+  steps:
+  - With the robot off and the adapter unplugged, release the guard. Push each brush inward at one end, lift and twist it free.
+  - Every 60 hours, rinse both brushes and the guard under running water. Let them air-dry fully, snap the brushes back in and refit the guard. Replace the brushes every 360 hours.
+  refs:
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 532
+    quote: Before cleaning and maintaining, power off the device and unplug the power adapter. Any other
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 541
+    quote: '  Module         Components                     Cleaning Frequency            Replacement Frequency'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 550
+    quote: '                 Rolling Brushes                Every 60 hours                Every 360 hours'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 637
+    quote: ❶ Push the release tabs to unlock the brush guard.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 638
+    quote: ❷ Push the side of one rolling brush inward and gently flip it up.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 639
+    quote: ❸ Gently twist and pull out the rolling brush.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 640
+    quote: ❹ Push the side of the other rolling brush inward and gently flip it up.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 641
+    quote: ❺ Gently twist and pull out the other rolling brush.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 642
+    quote: ❻ Rinse both rolling brushes and brush guard with running water. Air-dry the rolling brushes and brush
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 643
+    quote: '  guard completely before next use.'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 644
+    quote: ❼ Reinstall one side of the rolling brush and snap it into place.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 645
+    quote: ❽ Reinstall the other side of the rolling brush and snap it into place.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 646
+    quote: ❾ Press down to snap the brush guard into place.
+- task: Replace the station bag
+  steps:
+  - When the bag needs changing, switch the unit off and unplug the adapter. Lift out the clean water tank and open the bag compartment. Swap the bags, seat the new one fully, close the compartment and put the tank back.
+  refs:
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 532
+    quote: Before cleaning and maintaining, power off the device and unplug the power adapter. Any other
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 575
+    quote: '                 Dust Bag                       -                             Replace as needed'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 693
+    quote: ❶ Remove the clean water tank.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 694
+    quote: ❷ Open the cover of the dust bag container and take out the dust bag.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 695
+    quote: ❸ Install a new dust bag. Ensure the dust bag is fully inserted, then close the cover.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 696
+    quote: ❹ Place the clean water tank back.
+- task: Change the roller mop
+  steps:
+  - Every 180 hours, switch off and unplug the adapter. Remove the magnetic cover and dirty water reservoir. Turn the robot over, press the red release and remove the mop. Clear the scraper and roller chamber, then press the new mop in until it clicks.
+  refs:
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 532
+    quote: Before cleaning and maintaining, power off the device and unplug the power adapter. Any other
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 541
+    quote: '  Module         Components                     Cleaning Frequency            Replacement Frequency'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 547
+    quote: '                 Roller Mop                     -                             Every 180 hours'
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 620
+    quote: ❶ Remove the magnetic cover and take out the dirty water reservoir.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 621
+    quote: ❷ Flip the RoboVac over, then push the red button at the side of the roller mop to release it.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 622
+    quote: ❸ Remove the roller mop, and clean the debris from the roller chamber and the scraper.
+  - src: eufy-omni-s2-pro-manual-en
+    loc: line 623
+    quote: ❹ Press down the replacement roller mop until you hear a "click".

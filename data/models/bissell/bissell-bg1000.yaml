@@ -1,0 +1,168 @@
+kind: model
+tier: A
+id: bissell-bg1000
+brand: bissell
+name: BISSELL BigGreen Commercial BG1000
+model_number:
+  v: BG1000
+  src: bissell-comm-bg1000-spec-20261121
+  loc: p.1
+  quote: '                                      Model:                  BG1000'
+  conf: high
+type: upright
+sources:
+- bissell-comm-bg1000-spec-20261121
+- bissell-comm-bg1000-page-20261121
+- bissell-manua-ls-vc-p1
+- bissell-comm-bg1000-page-20261127
+- bissell-bg1000-guide-20261230-93
+status: stub
+family: bissell-commercial-upright
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: Bissell Commercial BG1000 Upright Vacuum Specification Sheet
+  src: bissell-comm-bg1000-page-20261127
+  loc: line 160
+  v: Upright Vacuum
+  conf: high
+specs:
+  cleaning_width_in:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 7
+    quote: '                        • 15-inch cleaning path – efficient, wide-path clean'
+    v: '15'
+    conf: high
+    unit: in
+  airflow_cfm:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 26
+    quote: '                                      CFM:                    95'
+    v: '95'
+    conf: high
+    unit: CFM
+  water_lift_in:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 27
+    quote: '                                      Water Lift:             115 inches'
+    v: '115'
+    conf: high
+    unit: in
+  weight_lb:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 29
+    quote: '                                      Weight:                 19 lbs.'
+    v: '19'
+    conf: high
+    unit: lb
+  cord_length_ft:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 30
+    quote: '                                      Power Cord:             50 feet'
+    v: '50'
+    conf: high
+    unit: ft
+  bag_capacity:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 31
+    quote: '                                      Dust Bag Capacity:      4.75 Quarts'
+    v: '4.75'
+    conf: high
+    unit: qt
+  sound_dba:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 32
+    quote: '                                      Sound:                  67 Db(A)'
+    v: '67'
+    conf: high
+    unit: dB
+consumables:
+- kind: belt
+  name: Brush drive belt
+  standard_fit:
+    src: bissell-comm-bg1000-spec-20261121
+    loc: line 34
+    quote: '                                      Brush Drive:       Non-slip belt with overload protection'
+    v: Non-slip belt with overload protection
+    conf: high
+- kind: filter
+  name: Motor intake filter
+  standard_fit:
+    v: Motor Intake Filter
+    conf: high
+    src: bissell-bg1000-guide-20261230-93
+    loc: line 370
+    quote: '                                                                                                                Motor Intake Filter'
+- kind: bag
+  name: Disposable bag
+  standard_fit:
+    v: disposable bag
+    conf: high
+    src: bissell-bg1000-guide-20261230-93
+    loc: line 381
+    quote: '                                                                                            4. Insert new disposable bag hole over black'
+maintenance:
+- task: Change a full disposable bag
+  steps:
+  - Switch off and unplug. Press the black button to the left of the gray handle. Discard the full bag without reusing it.
+  - Fit the new bag opening over the black tube, tuck the bag into the canister and snap the cover shut.
+  refs:
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 504
+    quote: '      4.                2030061                          Assemblage de rallonge                                                                 1. Dispose current disposable bag and replace with new                                Disposable bag is full     1.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 389
+    quote: '                                                                                            1. Make sure that vacuum is unplugged and'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 390
+    quote: '                                                                                               in the OFF position.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 387
+    quote: '    VOS FILTRES PROPRES POUR ASSURER UN                                                     2. Push black button left of grey carry handle'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 388
+    quote: '    FONCTIONNEMENT OPTIMAL.                                                                    to open bag cover.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 384
+    quote: '       languettes se logent en place.                                                        3. Remove used filter bag from vacuum and'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 385
+    quote: '                                                                                                discard. DO NOT re-use bag.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 381
+    quote: '                                                                                            4. Insert new disposable bag hole over black'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 382
+    quote: '    3. Insérez un NOUVEAU filtre. Appuyez                                                      dirt tube opening.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 379
+    quote: '    2. Retirez l''excédent de mousse de la zone du                                                                5. Tuck bag into canister.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 378
+    quote: '       couvercle et retirez-le de l''appareil.                                                        6. Close cover and snap into place.'
+- task: Replace the motor intake filter
+  steps:
+  - Switch off and unplug. Remove the bag and lift the intake filter from the housing.
+  - Replace the filter, put the bag back and snap the cover closed.
+  refs:
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 370
+    quote: '                                                                                                                Motor Intake Filter'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 367
+    quote: '       et en mode d''arrêt (OFF).                                                              1. Make sure vacuum is unplugged and in'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 368
+    quote: '    2. Retirez le sac filtrant, soulevez le filtre                                               the OFF position.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 365
+    quote: '    Filtre d''admission du moteur                                                               2. Remove filter bag, lift motor intake filter'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 366
+    quote: '    1. Assurez-vous que l''aspirateur est débranché                                                from the bag housing.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 364
+    quote: '                                                                                                    3. Replace filter and put in bag filter.'
+  - src: bissell-bg1000-guide-20261230-93
+    loc: line 362
+    quote: '         inutilement l''aspirateur au cas où le sac                                               4. Close cover by snapping into place.'

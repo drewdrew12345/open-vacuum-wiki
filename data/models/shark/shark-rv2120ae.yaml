@@ -1,0 +1,67 @@
+kind: model
+tier: A
+id: shark-rv2120ae
+brand: shark
+name: Shark Navigator Robot Vacuum RV2120AE
+model_number:
+  v: RV2120AE
+  src: shark-wayback-rv2120ae-20261021
+  loc: line 295
+  quote: 'Model: RV2120AE'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-browser-page-rv2120ae-20261105
+  loc: line 306 and title
+  quote: 'Model: RV2120AE'
+  conf: high
+family: shark-rv2120ae-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-browser-page-rv2120ae-20261105
+- shark-wayback-rv2120ae-20261021
+specs:
+  weight_lb:
+    v: '13.23'
+    unit: lb
+    src: shark-wayback-rv2120ae-20261021
+    loc: line 320
+    quote: 'Weight:  13.23 lbs'
+    conf: low
+    note: 'Doubtful: most robots weigh 6 to 11 lb on their own. The figure probably includes the dock.'
+  bin_capacity:
+    v: '0.2'
+    unit: qt
+    src: shark-wayback-rv2120ae-20261021
+    loc: line 327
+    quote: 'Dust Cup Capacity:  0.2 qt'
+    conf: high
+  dimensions:
+    v: 17.91 in L x 12.6 in W x 14.49 in H
+    src: shark-wayback-rv2120ae-20261021
+    loc: line 326
+    quote: 'Product Dimensions:  17.91 in L x 12.6 in W x 14.49 in H'
+    conf: low
+    note: 'Doubtful: 14.49 in tall. A robot is about 4 in tall, so the figure probably includes the dock or is for the box.'
+status: stub
+consumables:
+- kind: filter
+  name: Self-empty base post-motor filter
+  part_number:
+    v: XPMFRV2300
+    src: shark-browser-page-rv2120ae-20261105
+    loc: line 317
+    quote: 'Model: XPMFRV2300'
+    conf: high
+    note: For the RV2120AE self-empty base.
+- kind: filter
+  name: Self-empty base pre-motor filter kit
+  part_number:
+    v: XMFRV2500S
+    src: shark-browser-page-rv2120ae-20261105
+    loc: line 321
+    quote: 'Model: XMFRV2500S'
+    conf: high
+    note: For the RV2120AE self-empty base.

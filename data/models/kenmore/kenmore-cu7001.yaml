@@ -1,0 +1,93 @@
+kind: model
+id: kenmore-cu7001
+brand: kenmore
+family: kenmore-cu-series
+name: Kenmore Elite CU7001
+model_number:
+  v: CU7001
+  src: kenmore-cu7001-manual
+  quote: 'Model/Modelo/Modèle: CU7001'
+  conf: high
+  loc: line 16
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-cu7001-manual
+  loc: lines 16 and 10
+  quote: 'Model/Modelo/Modèle: CU7001'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  power_configuration:
+    src: kenmore-cu7001-manual
+    loc: line 10
+    quote: Cordless Upright Vacuum with
+    v: Cordless
+    conf: high
+  charge_time_h:
+    src: kenmore-cu7001-manual
+    loc: line 505
+    quote: '   that the charging pins on the           take up to 4-5 hours to charge'
+    v: 4-5
+    conf: high
+    unit: h
+    note: Allow up to this time for a fully discharged battery.
+  battery:
+    src: kenmore-cu7001-manual
+    loc: line 147
+    quote: • For use only with LB1024 battery       cup could cause permanent
+    v: LB1024
+    conf: high
+    note: Battery model specified by the guide. The order number is listed separately.
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-cu7001-manual
+    loc: line 279
+    quote: Foam Filter         561116101     561116101
+    v: '561116101'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-cu7001-manual
+    loc: line 280
+    quote: Felt Filter         561116102    561116102
+    v: '561116102'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA media exhaust filter
+  part_number:
+    src: kenmore-cu7001-manual
+    loc: line 282
+    quote: '                    561116103    561116103'
+    v: '561116103'
+    conf: high
+    note: "The US and Canadian versions use the same filter."
+parts:
+- category: battery
+  name: Battery Pack
+  part_number:
+    src: kenmore-cu7001-manual
+    loc: line 289
+    quote: Battery Pack        561116109    561116109       replacement part,
+    v: '561116109'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-cu7001-manual
+    loc: line 972
+    quote: empty dust cup after every use.
+inherit_from_family: false
+sources:
+- kenmore-cu7001-manual
+status: stub

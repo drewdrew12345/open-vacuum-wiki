@@ -1,0 +1,74 @@
+kind: model
+tier: B
+id: eureka-nec451bl
+brand: eureka
+name: Eureka ReactiSense NEC451BL
+model_number:
+  v: NEC451BL
+  src: eureka-auto-catalogue
+  loc: store record 9763499409698
+  quote: NEC451BL
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: eureka-auto-catalogue
+  loc: store record 9763499409698
+  quote: Eureka ReactiSense NEC451BL – Cordless Stick Vacuum with LED & Sensor Tech
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 2500mAh*7
+    src: eureka-auto-nec451bl
+    loc: lines 210 and 211, model line 149
+    quote: Battery Capacity 2500mAh*7
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '25.9'
+    unit: V
+    src: eureka-auto-nec451bl
+    loc: lines 202 and 203, model line 149
+    quote: Voltage 25.9V
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Motor Power
+  value: 350W
+- label: Vacuum
+  value: 25.8kPa
+- label: Suction Power (W)
+  value: 120AW (Max Mode)
+- label: Running Time (min)
+  value: 15/30/60min
+- label: Charging Time (H)
+  value: 3-5h
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-reactisense-nec451bl
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEC451BL
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nec451bl
+status: stub
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    v: HEPA Filter
+    conf: high
+    src: eureka-auto-nec451bl
+    loc: line 162
+    quote: HEPA Filter and Anti-allergenic
+    method: spec_table
+    retrieved: '2026-11-02'

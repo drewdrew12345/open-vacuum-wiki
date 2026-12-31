@@ -1,0 +1,130 @@
+kind: model
+tier: B
+id: numatic-hpc200
+brand: numatic
+name: Numatic Henry Petcare HPC200
+model_number:
+  v: HPC200
+  src: numatic-auto-hpc200
+  loc: page title
+  quote: Henry Petcare HPC200
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Hi-Line
+  src: numatic-auto-hpc200
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > HomeCare > Hi-Line > Henry PetCare'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Hi-Line' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-hpc200
+    loc: line 145, heading line 144, page title
+    quote: Power Cord      10 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '8'
+    unit: kg
+    src: numatic-auto-hpc200
+    loc: line 146, heading line 144, page title
+    quote: Weight      8 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 340 mm x 360 mm x 370 mm
+    src: numatic-auto-hpc200
+    loc: line 148, heading line 144, page title
+    quote: Dimensions      340 mm x 360 mm x 370 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: MicroFresh
+    src: numatic-auto-hpc200
+    loc: line 149, heading line 144, page title
+    quote: Filter Type      MicroFresh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.4 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Capacity
+  value: 9 L
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/henry-petcare-hpc200/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HPC200
+sources:
+- numatic-auto-hpc200
+status: partial
+consumables:
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-hpc200
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-hpc200
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1CH
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-hpc200
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  part_number:
+    v: '604015'
+    quote: '604015'
+    src: numatic-auto-hpc200
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: NVM-1CH HepaFlo Filter Bags
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-hpc200
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'

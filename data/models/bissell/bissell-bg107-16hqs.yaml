@@ -1,0 +1,90 @@
+kind: model
+tier: A
+id: bissell-bg107-16hqs
+brand: bissell
+name: Bissell Commercial BG107-16HQS Upright Vacuum
+model_number:
+  v: BG107-16HQS
+  src: bissell-comm-bg107-16hqs-spec-20261121
+  loc: p.1
+  quote: '      Model:                       BG107-16HQS'
+  conf: high
+type: upright
+region: US
+sources:
+- bissell-comm-bg107-16hqs-spec-20261121
+- bissell-comm-bg107-16hqs-page-20261121
+- bissell-comm-col-upright
+- bissell-comm-bg107-16hqs-page-20261127
+status: stub
+family: bissell-commercial-upright
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: Bissell Commercial BG107-16HQS Upright Vacuum Specification Sheet
+  src: bissell-comm-bg107-16hqs-page-20261127
+  loc: line 166
+  v: Upright Vacuum
+  conf: high
+specs:
+  sound_dba:
+    src: bissell-comm-bg107-16hqs-spec-20261121
+    loc: line 23
+    quote: '      Sound Pressure :             68dBA'
+    v: '68'
+    conf: high
+    unit: dB
+  motor_current_a:
+    src: bissell-comm-bg107-16hqs-spec-20261121
+    loc: line 24
+    quote: '      Motor:                       5.5 amps'
+    v: '5.5'
+    conf: high
+    unit: A
+  cleaning_width_in:
+    src: bissell-comm-bg107-16hqs-spec-20261121
+    loc: line 11
+    quote: '     • 16” cleaning path.'
+    v: '16'
+    conf: high
+    unit: in
+  weight_lb:
+    src: bissell-comm-bg107-16hqs-spec-20261121
+    loc: line 28
+    quote: '      Weight:                      14.5 lbs.'
+    v: '14.5'
+    conf: high
+    unit: lb
+  cord_length_ft:
+    src: bissell-comm-bg107-16hqs-spec-20261121
+    loc: line 29
+    quote: '      Power Cord:                  50 feet'
+    v: '50'
+    conf: high
+    unit: ft
+consumables:
+- kind: bag
+  name: Disposable bag
+  standard_fit:
+    src: bissell-comm-bg107-16hqs-spec-20261121
+    loc: line 8
+    quote: '     • Top fill High Filtration disposable filter bag.'
+    v: High Filtration disposable filter bag
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    v: BGOR-23
+    src: bissell-comm-bg107-16hqs-page-20261127
+    loc: line 189
+    quote: Belt BGOR-23
+    conf: high
+parts:
+- name: 16" Brush Roller Assembly
+  category: brush_roll
+  part_number:
+    v: '2038334'
+    src: bissell-comm-bg107-16hqs-page-20261127
+    loc: line 203
+    quote: 16" Brush Roller Assembly 2038334
+    conf: high

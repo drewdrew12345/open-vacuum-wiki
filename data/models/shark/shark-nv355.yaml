@@ -1,0 +1,102 @@
+kind: model
+id: shark-nv355
+brand: shark
+family: shark-nv355-series
+name: Shark NV355
+model_number:
+  v: NV355
+  src: shark-p4-nv355-series
+  loc: line 131
+  quote: '  NV355'
+  conf: high
+aliases:
+- v: NV356E
+  src: shark-p4-nv355-series
+  loc: line 956
+  quote: '  NV355.NV356E.NV356K.NV357.110714.3'
+  conf: high
+  note: "A related model covered by the same guide."
+- v: NV356K
+  src: shark-p4-nv355-series
+  loc: line 956
+  quote: '  NV355.NV356E.NV356K.NV357.110714.3'
+  conf: high
+  note: "A related model covered by the same guide."
+- v: NV357
+  src: shark-p4-nv355-series
+  loc: line 956
+  quote: '  NV355.NV356E.NV356K.NV357.110714.3'
+  conf: high
+  note: "A related model covered by the same guide."
+type: upright
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-p4-nv355-series
+    loc: line 138
+    quote: '  Voltage:   120V., 60Hz'
+    conf: high
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: shark-p4-nv355-series
+    loc: line 139
+    quote: '  Watts:     1200W'
+    conf: high
+  motor_current_a:
+    v: '10'
+    unit: A
+    src: shark-p4-nv355-series
+    loc: line 140
+    quote: '  Amps:      10A'
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor filter set
+  part_number:
+    src: shark-p4-nv355-series
+    loc: line 802
+    quote: "                                                          1    Pre-Motor Filter Set\t\t                      XFF350"
+    v: XFF350
+    conf: high
+- kind: filter
+  name: HEPA filter
+  part_number:
+    src: shark-p4-nv355-series
+    loc: line 804
+    quote: "                                                          2    HEPA Filter\t\t                               XHF350"
+    v: XHF350
+    conf: high
+- kind: mop_pad
+  name: Dust-Away Microfiber Pad
+  part_number:
+    v: P200W
+    src: shark-part-p200w-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: P200W'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the filters
+  steps:
+  - Under normal use, rinse the foam and felt filters every three months and let them air-dry. Clean the HEPA filter every two years or as needed.
+  refs:
+  - src: shark-p4-nv355-series
+    loc: line 601
+    quote: '  2 Pre-Motor Foam Filter                       Rinse and air dry every 3 months under normal use.'
+  - src: shark-p4-nv355-series
+    loc: line 602
+    quote: '  3 Pre-Motor Felt Filter                       Rinse and air dry every 3 months under normal use.'
+  - src: shark-p4-nv355-series
+    loc: line 603
+    quote: '  4 Post-Motor HEPA Filter                       Clean once every 2 years or as needed.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-p200w-20261230
+- shark-p4-nv355-series
+status: partial

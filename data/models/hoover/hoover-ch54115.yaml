@@ -1,0 +1,121 @@
+kind: model
+tier: A
+id: hoover-ch54115
+brand: hoover
+name: Hoover Commercial HushTone 15+ with Intellibelt CH54115
+model_number:
+  v: CH54115
+  conf: high
+  quote: CH54115
+  src: hoover-us-ch54115-20261211
+  loc: line 324
+type: upright
+subtype: commercial
+region: US
+listed_attributes:
+- label: Sealed Allergen System
+  value: HEPA
+- label: Multi-Floor On/Off
+  value: 'Yes'
+- label: Scatter Guard
+  value: 'Yes'
+- label: Motor Warranty
+  value: 2 Year(s)
+- label: Safety Rated
+  value: UL
+- label: Vac Bag Capacity
+  value: 4.5 Quarts
+- label: Grip Type
+  value: Comfort Grip Handle
+- label: Handle
+  value: Fixed
+- label: Handle Material
+  value: Plastic
+- label: Onboard Tools
+  value: All Tools On Board
+- label: Ready to Use Hose
+  value: 'Yes'
+- label: Wand
+  value: 'Yes'
+- label: Wand Type
+  value: Plastic
+- label: Performance Check Indicator
+  value: 'Yes'
+- label: Full Indicator
+  value: 'Yes'
+- label: Sound Level
+  value: Quiet
+- label: Hose Length
+  value: 8 Ft
+- label: Hose Type
+  value: Stretch
+- label: Height Adjustment
+  value: 4 Level
+- label: Color
+  value: Gray
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/commercial-hushtone%E2%84%A2-15-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - CH54115
+sources:
+- hoover-auto-catalogue
+- hoover-auto-ch54115
+- hoover-us-ch54115-20261211
+status: stub
+family: hoover-ch54115-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '15'
+    unit: in
+    src: hoover-auto-ch54115
+    loc: line 353, model line 327
+    quote: Cleaning Path15 In
+    conf: high
+consumables:
+- kind: filter
+  name: Inlet filter
+  part_number:
+    v: '440007774'
+    src: hoover-auto-catalogue
+    loc: store record 8025405259927
+    quote: '440007774'
+    conf: high
+  replacement_name:
+    v: Inlet Filter - Fits CH54013, CH54015, CH54113, CH54115
+    src: hoover-auto-catalogue
+    loc: store record 8025405259927
+    quote: Inlet Filter - Fits CH54013, CH54015, CH54113, CH54115
+    conf: high
+- kind: filter
+  name: HEPA exhaust filter
+  part_number:
+    v: '440007773'
+    src: hoover-auto-catalogue
+    loc: store record 8025403195543
+    quote: '440007773'
+    conf: high
+  replacement_name:
+    v: HEPA Exhaust Filter- Fits CH54013, CH54015, CH54113, CH54115, CH95413
+    src: hoover-auto-catalogue
+    loc: store record 8025403195543
+    quote: HEPA Exhaust Filter- Fits CH54013, CH54015, CH54113, CH54115, CH95413
+    conf: high
+- kind: bag
+  name: Allergen filtration bags 10PK
+  part_number:
+    v: AH10243
+    src: hoover-auto-catalogue
+    loc: store record 8025394020503, fit list
+    quote: AH10243
+    conf: high
+  replacement_name:
+    v: Allergen Filtration Bags 10PK - Fits CH54013, CH54015, CH54113, CH54115
+    src: hoover-auto-catalogue
+    loc: store record 8025394020503, fit list
+    quote: Allergen Filtration Bags 10PK - Fits CH54013, CH54015, CH54113, CH54115
+    conf: high

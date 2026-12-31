@@ -1,0 +1,114 @@
+kind: model
+tier: A
+id: riccar-r21
+brand: riccar
+name: Riccar Spirit Upright Vacuum R21
+model_number:
+  v: R21
+  src: riccar-auto-r21
+  loc: line 67
+  quote: R21
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: riccar-auto-r21
+  loc: line 67 and title
+  quote: R21
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs: {}
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Brushroll
+  value: Metal
+- label: Headlight
+  value: 'No'
+- label: Tools and Attachments
+  value: Crevice Tool, Upholstery Tool, Hose, Wand
+- label: Vacuum Type
+  value: Upright
+- label: Warranty
+  value: 2 Years
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/spirit-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - R21
+sources:
+- riccar-auto-r21
+- riccar-r21-guide-20261230-347
+status: stub
+consumables:
+- kind: bag
+  name: HEPA media vacuum bags
+  part_number:
+    v: RAH-6
+    conf: high
+    src: riccar-r21-guide-20261230-347
+    loc: line 706
+    quote: '    •      Genuine HEPA Media Vacuum Bags: RAH-6'
+- kind: filter
+  name: Filter set
+  part_number:
+    v: RVPF
+    conf: high
+    src: riccar-r21-guide-20261230-347
+    loc: line 707
+    quote: '    •      Genuine Filter Set: RVPF'
+maintenance:
+- task: Replace the bag and filters
+  steps:
+  - Change the disposable bag monthly or when it reaches two-thirds full.
+  - Replace the filters yearly or after 12 bags, whichever comes first. For households with high sensitivity to airborne allergens, change them after six bags. Do not wash the post-filter.
+  refs:
+  - src: riccar-r21-guide-20261230-347
+    loc: line 712
+    quote: '    •      Change the vacuum bag once a month or when the bag is 2/3 full.'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 482
+    quote: '         Replace the filters once a year'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 483
+    quote: '         or after using 12 vacuum bags,'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 484
+    quote: '         whichever comes first. If someone'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 485
+    quote: '         in your household is highly'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 486
+    quote: '         sensitive to airborne allergens,'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 487
+    quote: '         change the filters after every six'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 488
+    quote: '         vacuum bags.'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 512
+    quote: '         NOTE: Post filters cannot be washed.'
+- task: Check the agitator belt
+  steps:
+  - Check the belt regularly. Replace it if it stretches, cracks or slips excessively.
+  refs:
+  - src: riccar-r21-guide-20261230-347
+    loc: line 571
+    quote: '         NOTE: To ensure maximum cleaning efficiency, the condition of the belt'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 572
+    quote: '         should be checked regularly. If belt is stretched, cracked or if excessive'
+  - src: riccar-r21-guide-20261230-347
+    loc: line 573
+    quote: '         slipping is occurring, replace the belt.'
+family: riccar-r21-family
+inherit_from_family: false
+accuracy: sourced

@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: vacmaster-vbva1010pf
+brand: vacmaster
+name: Vacmaster 10-Gallon* 4 Peak HP† Wet/Dry Vacuum With Detachable Blower
+model_number:
+  v: VBVA1010PF
+  src: vacmaster-vbva1010pf-oem-20261210
+  quote: '               VBVA1010PF'
+  conf: high
+  loc: line 12
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 124
+  quote: VBVA1010PF | 10g Wet/Dry Vac w/Detachable Blower
+  conf: high
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vbva1010pf-oem-20261210
+status: stub
+family: vacmaster-vbva1010pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vbva1010pf-oem-20261210
+    loc: line 698
+    quote: ' 16    VFF51              Foam Wet Filter                     1'
+    v: VFF51
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vbva1010pf-oem-20261210
+    loc: line 699
+    quote: ' 17    VCFS               Cartridge Filter                    1'
+    v: VCFS
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vbva1010pf-oem-20261210
+    loc: line 637
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vbva1010pf-oem-20261210
+    loc: line 638
+    quote: 3. Allow the filter to air dry for 24 hours before installing onto the filter cage.
+specs:
+  tank_capacity_gal:
+    v: '10'
+    unit: gal
+    src: vacmaster-vbva1010pf-oem-20261210
+    loc: line 10
+    quote: '                10 Gallon'
+    conf: high
+    note: Nominal tank size.
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: vacmaster-vbva1010pf-oem-20261210
+    loc: line 696
+    quote: ' 14    V2H7               2-1/2" x 7'' Hose                    1'
+    conf: high
+    note: V2H7 hose in the parts list.

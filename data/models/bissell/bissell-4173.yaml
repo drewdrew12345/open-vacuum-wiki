@@ -1,0 +1,95 @@
+kind: model
+id: bissell-4173
+brand: bissell
+family: bissell-powerclean
+name: BISSELL PowerClean Cordless Stick Vacuum 4173
+model_number:
+  v: '4173'
+  src: bissell-pp-4173-20261209
+  quote: Model No. 4173
+  conf: high
+  loc: line 26
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: bissell-pp-4173-20261209
+  loc: page title
+  quote: PowerClean® Cordless 4173 | BISSELL® Stick Vacuum
+  conf: high
+region: US
+variants: []
+specs:
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: bissell-pp-4173
+    loc: lines 52 and 53, model line 60
+    quote: Charge Time 3 Hours
+    conf: high
+    note: "The figures differ. BISSELL’s specifications say 3 hours. The guide says up to 2 hours on the wall mount or with the charger plugged into the hand vacuum."
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: bissell-pp-4173
+    loc: lines 73 and 74, model line 60
+    quote: Dirty Tank Capacity .4L
+    conf: high
+  weight_lb:
+    v: '7.1'
+    unit: lb
+    src: bissell-pp-4173
+    loc: lines 87 and 88, model line 60
+    quote: Weight 7.1 lbs
+    conf: high
+    note: "The figures differ. BISSELL’s detailed specifications give 7.1 lb. A separate summary on the product page says 7.3 lb."
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    src: bissell-4173-guide
+    loc: line 313
+    quote: Pre-Motor Filter
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-4173-guide
+    loc: line 339
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-4173-guide
+    loc: line 340
+    quote: For optimal performance, replace the filter every 3 months.
+    v: 3 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the pre-motor filter
+  steps:
+  - Rinse in warm water and leave the filter to dry for 24 hours. Put the foam side at the bottom of the basket.
+  refs:
+  - src: bissell-4173-guide
+    loc: line 313
+    quote: Pre-Motor Filter
+  - src: bissell-4173-guide
+    loc: line 324
+    quote: ' 4. Rinse under warm water.   5. Let dry for 24 hours before    6. Place filter back into basket'
+  - src: bissell-4173-guide
+    loc: line 325
+    quote: '                              reinstalling. Note: A wet or      with the foam filter on the'
+  - src: bissell-4173-guide
+    loc: line 326
+    quote: '                              damp filter will affect suction   bottom. Insert the filter basket'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-pp-4173
+- bissell-4173-guide
+- bissell-pp-4173-20261209
+status: stub
+todo:
+- The maximum run time is unclear. BISSELL describes up to 40 minutes in handheld Eco mode, but its specifications say more than 40 minutes and the guide gives up to 50 minutes in Eco mode.

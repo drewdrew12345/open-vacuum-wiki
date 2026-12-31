@@ -1,0 +1,175 @@
+kind: model
+id: miele-triflex-hx3-aqua
+brand: miele
+family: miele-triflex-hx3
+name: Miele Triflex HX3 Aqua
+model_number:
+  v: SWDL0
+  src: miele-fs-12878500
+  loc: line 13
+  quote: '                                                               Product type                                              SWDL0'
+  conf: high
+type: stick
+type_basis:
+  v: Cordless stick vacuum cleaner
+  src: miele-fs-12878500
+  loc: lines 13 and 2
+  quote: '                                                               Product type                                              SWDL0'
+  conf: high
+region: US
+variants:
+- label: Obsidian Black
+  number:
+    v: '12878500'
+    src: miele-fs-12878500
+    loc: line 8
+    quote: '                                                               Manufacturer material number                              12878500'
+    conf: high
+  color:
+    v: Obsidian Black
+    src: miele-fs-12878500
+    loc: line 15
+    quote: '                                                               Color                                                     Obsidian Black'
+    conf: high
+  ean:
+    v: '4002516922582'
+    src: miele-fs-12878500
+    loc: line 9
+    quote: '                                                               EAN number                                                4002516922582'
+    conf: high
+specs:
+  sound_dba:
+    v: '74.0'
+    unit: dB
+    src: miele-fs-12878500
+    loc: line 41
+    quote: '  power adjustment                                             Volume in dB                                              74.0'
+    conf: high
+  weight_lb:
+    v: '8'
+    unit: lb
+    src: miele-fs-12878500
+    loc: line 45
+    quote: '• Display: shows time left and                                 Weight in lbs (kg)                                        8 (3.6)'
+    conf: high
+  dust_cup_capacity:
+    v: '0.5'
+    unit: L
+    src: miele-fs-12878500
+    loc: line 35
+    quote: '                                                               Dustbag volume in cu. ft. (l)                             0.02 (0.5)'
+    conf: high
+  width_in:
+    v: 10 1/4
+    unit: in
+    src: miele-fs-12878500
+    loc: line 42
+    quote: '• BrilliantLight: particularly bright                          Width in inches (mm)                                      10 1/4 (260)'
+    conf: high
+    note: "Machine width."
+  battery:
+    v: '2500'
+    unit: mAh
+    src: miele-fs-12878500
+    loc: line 40
+    quote: '• FloorDetect: flooring detection and                          Nominal battery capacity in mAh                           2500'
+    conf: high
+  voltage_v:
+    v: 25,2
+    unit: V
+    src: miele-fs-12878500
+    loc: line 46
+    quote: '  important data for stress-free                               Volt                                                      25,2'
+    conf: high
+  runtime_min:
+    v: '70'
+    unit: min
+    src: miele-fs-12878500
+    loc: line 47
+    quote: '  vacuuming                                                    LOW level running time PowerUnit solo                     70'
+    conf: high
+    note: "Low power, PowerUnit alone without the electrobrush."
+  charge_time_h:
+    v: '240'
+    unit: min
+    src: miele-fs-12878500
+    loc: line 51
+    quote: '  manufactured in Germany by Miele                             Recharging time in min.                                   240'
+    conf: high
+  filtration:
+    v: HEPA lifetime filter
+    src: miele-fs-12878500
+    loc: line 33
+    quote: '                                                               Exhaust filter                                            HEPA lifetime filter'
+    conf: high
+consumables: []
+parts:
+- name: MultiFloor XXL electrobrush with BrilliantLight
+  category: power_head
+  part_number:
+    v: SEB 435
+    src: miele-fs-12878500
+    loc: line 62
+    quote: '      Patent: DE 10 2016 105 475 B4                            MultiFloor XXL SEB 435 electrobrush with BrilliantLight   •'
+    conf: high
+  notes: "Supplied as standard."
+attachments:
+- name: HX-DB dust brush
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 56
+    quote: '                                                               HX-DB dust brush                                          •'
+- name: XL HX-UN upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 57
+    quote: '    measured according to IEC 62885-4:2024                     XL HX-UN upholstery nozzle                                •'
+- name: HX-CN crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 59
+    quote: '     Valid for power level MIN without connected MultiFloor    HX-CN crevice nozzle                                      •'
+- name: Wall Mount
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 66
+    quote: '                                                               Wall Mount                                                •'
+- name: Power supply unit
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 67
+    quote: '                                                               Power supply unit                                         •'
+- name: AquaTwister
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 68
+    quote: '                                                               AquaTwister                                               •'
+- name: AquaPad (2)
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 69
+    quote: '                                                               AquaPad                                                   2'
+- name: Miele FloorClean floor cleaner, 500 mL
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 70
+    quote: '                                                               Miele FloorClean – floor cleaner (mL)                     500'
+- name: Storage tray
+  standard: true
+  ref:
+    src: miele-fs-12878500
+    loc: line 71
+    quote: '                                                               Storage tray                                              •'
+inherit_from_family: true
+sources:
+- miele-fs-12878500
+- miele-oi-12958310
+status: full

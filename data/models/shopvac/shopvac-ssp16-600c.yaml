@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-ssp16-600c
+brand: shopvac
+family: shopvac-ssp16-600c-family
+name: Shop-Vac SSP16-600C
+model_number:
+  v: SSP16-600C
+  src: shopvac-ssp16-600c-parts-20261211
+  loc: line 54
+  quote: 'Model Number: SSP16-600C'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Pump Utility Vacuum
+  src: shopvac-ssp16-600c-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: SSP16-600C'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-parts-list-json-p1
+- shopvac-ssp16-600c-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-ssp16-600c-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 14 Gallon* 6.0 Peak HP** Wet/Dry Pump Utility Vacuum'
+    v: '14'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-ssp16-600c-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 14 Gallon* 6.0 Peak HP** Wet/Dry Pump Utility Vacuum'
+    v: '6.0'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

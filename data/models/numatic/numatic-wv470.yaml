@@ -1,0 +1,115 @@
+kind: model
+tier: B
+id: numatic-wv470
+brand: numatic
+name: Numatic WV470
+model_number:
+  v: WV470
+  src: numatic-auto-wv470
+  loc: line 128
+  quote: WV470
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: wet_dry
+subtype: portable
+type_basis:
+  v: Wet or Dry
+  src: numatic-auto-wv470
+  loc: lines 130 and 136
+  quote: The best-selling WV470 provides a larger alternative to the 370-380 series, with twice the capacity but to the same high performance standard be it wet or dry.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+  note: "Use the dry filter for dry pickup and the safety float valve for wet pickup."
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-wv470
+    loc: line 146, model line 128
+    quote: Power Cord      10 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '9.6'
+    unit: kg
+    src: numatic-auto-wv470
+    loc: line 147, model line 128
+    quote: Weight      9.6 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 350 mm x 430 mm x 710 mm
+    src: numatic-auto-wv470
+    loc: line 150, model line 128
+    quote: Dimensions      350 mm x 430 mm x 710 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-wv470
+    loc: line 151, model line 128
+    quote: Filter Type      Tritex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 49 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Dry
+  value: 27 L
+- label: Capacity Wet
+  value: 20 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/wv470/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - WV470
+sources:
+- numatic-auto-wv470
+status: partial
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  part_number:
+    conf: high
+    loc: accessory card 255
+    method: data_layer
+    note: "Available accessory."
+    quote: '604016'
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv470
+    v: '604016'
+  replacement_name:
+    conf: high
+    loc: accessory card 255
+    method: data_layer
+    note: "Available accessory."
+    quote: NVM-2BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv470
+    v: NVM-2BH HepaFlo Filter Bags
+  type_code:
+    conf: high
+    loc: accessory card 255
+    method: data_layer
+    note: "Available accessory."
+    quote: NVM-2BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv470
+    v: NVM-2BH

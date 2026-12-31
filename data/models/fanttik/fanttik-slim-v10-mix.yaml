@@ -1,0 +1,130 @@
+kind: model
+tier: A
+id: fanttik-slim-v10-mix
+brand: fanttik
+name: Fanttik Slim V10 Mix
+model_number:
+  v: "Slim V10 Mix"
+  src: fanttik-slim-v10-mix-manual-20261223
+  loc: line 1
+  quote: "Slim V10 Mix                Cordless Handheld Vacuum Cleaner"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "Model name as printed on the user manual cover."
+type: handheld
+type_basis:
+  v: "handheld"
+  src: fanttik-slim-v10-mix-manual-20261223
+  loc: line 1
+  quote: "Slim V10 Mix                Cordless Handheld Vacuum Cleaner"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "The manual cover names this machine a cordless handheld vacuum cleaner."
+sources:
+- fanttik-slim-v10-mix-manual-20261223
+status: stub
+family: fanttik-slim-v10-mix-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  voltage_v:
+    v: 11.1
+    unit: V
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 356
+    quote: "Model          Slim V10 Mix               Rated voltage       11.1V"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Rated voltage printed in the specifications table."
+  dust_cup_capacity:
+    v: 120
+    unit: mL
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 364
+    quote: "Rated power    100W                       Dust cup capacity   120mL"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Dust cup capacity printed in the specifications table."
+  dimensions:
+    v: 223*169*55mm
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 358
+    quote: Size           223*169*55mm               Noise               75dB
+    conf: high
+  weight_kg:
+    v: '0.515'
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 360
+    quote: Weight         515g                       Runtime
+    conf: high
+    unit: kg
+    derived: 515 g divided by 1,000.
+  battery:
+    v: 2000mAh
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 362
+    quote: Battery capacity 2000mAh                  Charging voltage    5V DC
+    conf: high
+  motor_power_w:
+    v: '100'
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 364
+    quote: Rated power    100W                       Dust cup capacity   120mL
+    conf: high
+    unit: W
+    note: Rated power of the vacuum.
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 41
+    quote: '                                 Pre-filter   HEPA filter'
+    v: Pre-filter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 41
+    quote: '                                 Pre-filter   HEPA filter'
+    v: HEPA filter
+    conf: high
+maintenance:
+- task: Rinse the filter assembly
+  steps:
+  - Turn off the vacuum and unplug it from the outlet. Slide the dust cup lock up and press the release to empty it. Twist the cup in the marked direction, pull it off and take out the filter assembly.
+  - Turn the pre-filter counterclockwise and pull out the HEPA filter. Use the cleaning brush on both filters.
+  - Rinse both filters and the cup with clean water. Keep the vacuum body and charging port dry. Wait until all three parts are completely dry before reassembly.
+  refs:
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 102
+    quote: 17. Unplug from outlet when not in use and before servicing.
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 252
+    quote: Long press the Button to turn on the device, and long press again to turn off .
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 270
+    quote: 1.Push the dust cup lock upward,and            2.Rotate the dust cup along           3.Pull out the filter system
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 271
+    quote: press the dust cup release button to           the direction shown on the            from the button of the dust
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 272
+    quote: empty the dirt inside.                         unit and pull it out.                 cup.
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 277
+    quote: 4.Rotate the Pre-filter anticlockwise and      5.Wash the dust cup,Pre-filter     6.Wait for the filter system and
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 278
+    quote: pull out the HEPA filter .                     and HEPA filter with clean         dust cup to dry completely
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 279
+    quote: Clean HEPA filter and Pre-filter with          water.                             before putting them back .
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 280
+    quote: cleaning brush.
+  - src: fanttik-slim-v10-mix-manual-20261223
+    loc: line 281
+    quote: Do not wash the unit or get the charging port wet. The filter element is recommended to be replaced every 3 months.

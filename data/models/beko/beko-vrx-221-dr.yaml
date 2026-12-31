@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: beko-vrx-221-dr
+brand: beko
+name: Beko VRX 221 DR
+model_number:
+  v: VRX 221 DR
+  src: beko-oem-vrx-221-dr
+  quote: VRX 221 DR
+  conf: medium
+  loc: p.1
+type: stick
+type_basis:
+  v: Cordless Stick
+  src: beko-oem-vrx-221-dr
+  loc: lines 8 and 1
+  quote: VRX 221 DR
+  conf: medium
+  note: The other cited line on the same single-model document names the machine class.
+family: beko-vrx-221-dr-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: 3-4
+    unit: h
+    src: beko-oem-vrx-221-dr
+    loc: p.7
+    quote: '9. Charging dock                                        Charging time                    : 3-4 hours'
+    conf: high
+    note: Charging-dock time printed in the English specification block.
+  runtime_min:
+    src: beko-oem-vrx-221-dr
+    loc: line 161
+    quote: '                                                        power up to                      : 40 min.'
+    v: '40'
+    conf: high
+    unit: min
+    note: Up to 40 minutes at minimum power.
+  motor_power_w:
+    src: beko-oem-vrx-221-dr
+    loc: line 149
+    quote: 4. Electrical turbo brush                               100W
+    v: '100'
+    conf: high
+    unit: W
+    note: Rated input power.
+sources:
+- beko-oem-vrx-221-dr
+status: stub
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: beko-oem-vrx-221-dr
+    loc: line 346
+    quote: 4.2 Hepa filter
+    v: Hepa filter
+    conf: high
+maintenance:
+- task: Maintain the HEPA filter
+  steps:
+  - Clean the HEPA filter regularly and replace it after three to six months, depending on use.
+  refs:
+  - src: beko-oem-vrx-221-dr
+    loc: line 346
+    quote: 4.2 Hepa filter
+  - src: beko-oem-vrx-221-dr
+    loc: line 347
+    quote: •• In order to ensure the performance of the
+  - src: beko-oem-vrx-221-dr
+    loc: line 348
+    quote: '   product, we recommend you clean regularly,'
+  - src: beko-oem-vrx-221-dr
+    loc: line 349
+    quote: '   and replace it after 3-6 months. (Depending on'
+  - src: beko-oem-vrx-221-dr
+    loc: line 350
+    quote: '   usage)'
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    v: ZB1852
+    conf: high
+    src: beko-oem-vrx-221-dr
+    loc: line 268
+    quote: •• Only use with ZB1852 battery.

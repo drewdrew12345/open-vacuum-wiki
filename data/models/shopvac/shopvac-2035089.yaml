@@ -1,0 +1,40 @@
+kind: model
+tier: A
+id: shopvac-2035089
+brand: shopvac
+name: Shop-Vac 5 Gallon 2.5 Peak HP Wet/Dry Vac
+model_number:
+  v: '2035089'
+  src: shopvac-2035089-oem-20261210
+  quote: 'Item: #2035089'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-2035089-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #2035089'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-2035089-oem-20261210
+status: stub
+family: shopvac-2035089-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '7'
+    unit: ft
+    src: shopvac-2035089-oem-20261210
+    loc: line 56, model line 46
+    quote: 'Cord Length: 7 Feet'
+    conf: high
+  airflow_cfm:
+    v: '60'
+    unit: CFM
+    src: shopvac-2035089-oem-20261210
+    loc: line 72, model line 46
+    quote: 'Airflow: 60 CFM'
+    conf: high

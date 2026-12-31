@@ -1,0 +1,126 @@
+kind: model
+id: miele-complete-c3-homecare-powerline-sgpe0
+brand: miele
+family: miele-complete-c3-sgne0
+name: Miele Complete C3 HomeCare+ PowerLine - SGPE0
+model_number:
+  v: SGPE0
+  src: miele-fs-10014750-20261209
+  quote: '                                                                                            PowerLine – SGPE0'
+  conf: high
+  loc: line 8
+type: canister
+type_basis:
+  v: canister vacuum cleaners
+  src: miele-fs-10014750-20261209
+  loc: lines 8 and 2
+  quote: '                                                                                            PowerLine – SGPE0'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  motor_power_w:
+    v: '1200'
+    src: miele-fs-10014750-20261209
+    loc: line 49
+    quote: '                                         Power                                              1200'
+    conf: high
+  weight_lb:
+    v: '23'
+    src: miele-fs-10014750-20261209
+    loc: line 53
+    quote: '                                         Weight in lbs (kg)                                 23 (10.3)'
+    conf: high
+    unit: lb
+  weight_kg:
+    v: '10.3'
+    src: miele-fs-10014750-20261209
+    loc: line 53
+    quote: '                                         Weight in lbs (kg)                                 23 (10.3)'
+    conf: high
+    unit: kg
+  cord_length_ft:
+    v: '24'
+    src: miele-fs-10014750-20261209
+    loc: line 33
+    quote: '                                         Cord length in ft (m)                              24 (7.5)'
+    conf: high
+    unit: ft
+  bag_capacity:
+    v: '4.8'
+    src: miele-fs-10014750-20261209
+    loc: line 38
+    quote: '                                         FilterBag™ volume in qt (US) (l)                   4.8 (4.5) qt (US) (l)'
+    conf: high
+    unit: qt (US)
+  filtration:
+    v: HEPA AirClean filter
+    src: miele-fs-10014750-20261209
+    loc: line 40
+    quote: '                                         Exhaust filter                                     HEPA AirClean filter'
+    conf: high
+  operating_radius_ft:
+    src: miele-fs-10014750
+    loc: line 39
+    quote: '                                         Operating radius in ft (m)                         36 (11)'
+    v: '36'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean GN dust bag
+  standard_fit:
+    src: miele-fs-10014750
+    loc: line 42
+    quote: '                                         FilterBag type                                     HyClean GN'
+    v: HyClean GN
+    conf: high
+  type_code:
+    v: GN
+    conf: high
+    src: miele-fs-10014750
+    loc: line 42
+    quote: '                                         FilterBag type                                     HyClean GN'
+- kind: filter
+  name: HEPA AirClean filter
+  standard_fit:
+    src: miele-fs-10014750
+    loc: line 45
+    quote: '                                         Exhaust filter                                     HEPA AirClean filter'
+    v: HEPA AirClean filter
+    conf: high
+  part_number:
+    v: SF-HA 50
+    conf: high
+    src: miele-c3-manual-sgne0
+    loc: line 895
+    quote: (SF-HA 50)
+    note: "HEPA AirClean 50 exhaust filter."
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: miele-fs-10014750
+    loc: line 47
+    quote: '                                         Motor protection filter                            •'
+    v: Motor protection filter
+    conf: high
+parts: []
+inherit_from_family: true
+sources:
+- miele-fs-10014750
+- miele-c3-manual-sgne0
+- miele-fs-10014750-20261209
+status: partial
+maintenance:
+- task: Check the bag indicator
+  steps:
+  - Replace the bag when the red marker fills the airflow display.
+  refs:
+  - src: miele-c3-manual-sgne0
+    loc: line 610
+    quote: Change the filter bag when the colored       If the bag is bulging with pet fur, hair,
+  - src: miele-c3-manual-sgne0
+    loc: line 611
+    quote: marker in the airflow indicator              carpet fluff, etc. the indicator may not
+  - src: miele-c3-manual-sgne0
+    loc: line 612
+    quote: completely fills the display in red.         register "full". This is because the air

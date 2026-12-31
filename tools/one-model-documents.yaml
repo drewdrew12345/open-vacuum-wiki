@@ -1,0 +1,399 @@
+# Maker PDFs about one machine that tools/verify_quotes.py cannot recognise as such, because another model of the brand is
+# mentioned in passing (an accessory line that says what else it fits) or the name on the cover is a picture.
+# For the page and source named here, a spec line does not have to repeat the model code, and a two-line type_basis may be
+# used. Every other rule still applies, and a line that names another model is still refused.
+# Before listing one, search the whole document for other models of the brand and read every mention. `why` says what was found.
+checked:
+- id: dreame-d9
+  source: dreame-manual-d9-20261218
+  why: D9 on the cover and language index (2, 32–45). The two headings at 412 and codes at 414 separate robot RLS5-WH0 from dock RCS0. RLS5-WH0-EN-A01 is the print identifier at 29. The translations repeat the pair (840–846, 1225, 1648, 2029–2030, 2452, 2834, 3237, 3605), including the spaced RLS5 - WH0 in the declaration at 909. No other vacuum.
+- id: roborock-f25-bx
+  source: roborock-f25-bx-fcc-20261223
+  why: The only vacuum is WD5M1A, identified at 147, 356–358 and 1879. MDS16LRR is its dock at 149 and 368. The translations repeat this distinction at 611–613, 880–893, 1091–1093, 1359–1371 and 1574–1575. The battery rating comes from the vacuum column.
+- id: roborock-s8
+  source: roborock-s8-manual
+  why: Robot S80ULT at 70 and 372–374. CDZ12RR and CDZ20RR are chargers, AED06LRR and AED07LRR are auto-empty docks (38, 71–72, 390). C10 at 370 labels the charging contact care step, not another vacuum.
+- id: tineco-pwrhero-xl
+  source: tineco-p4-pwrhero-xl-zl2018a-01
+  why: PWRHERO XL is the only vacuum on the cover at 1 and the product rows at 401, 978 and 1574. The same name occurs at 133, 685 and 1285. No other machine code occurs in the manual.
+- id: ultenic-d6s
+  source: ultenic-d6s-manual-20261218
+  why: D6S is on the cover at 2, in the setup at 154 and 345 and in the technical tables at 614 and 1511. The translation at 1021 and 1228 repeats the same code. No other robot model appears.
+- id: xiaomi-robot-vacuum-s10
+  source: xiaomi-s10-manual
+  why: Xiaomi S10 across the language list (1 onward), robot model B106GL at 507. BLJ24W200120P-V is the adapter at 89 and 511 and CDZB106GL is the dock at 536. The same identifiers recur throughout the translations (including 1129–1158 and 1755–1785). The miap string at 252–256 is a Wi-Fi network identifier. No other robot model.
+- id: sebo-duo
+  source: sebo-duo-manual
+  why: DUO Brush Machine 9401AM alone at 421 and 423, with one technical table at 31–38. The numbers from 424 on are the illustrated parts list. 3005ER is a roller (221–222, 391–392). CD1402AM, 0472AM and 0478AM at 238–241 are cleaning supplies and accessories, not machines.
+- id: bissell-bgss1481
+  source: bissell-comm-bgss1481-spec-20261121
+  why: This single-page Little Green Pro Commercial Spot Cleaner sheet has just one item number, BGSS1481 at 27. Its specs follow at 28–36. The long number at 37 is a UPC and 41–43 are the manufacturer contact details.
+- id: vacmaster-vbv1210
+  source: vacmaster-vbv1210-oem-20261210
+  why: The only vacuum named in the manual is VBV1210. Its cover gives the tank capacity at 11 and the model at 13. The cover labels VR01BZ.20.60.01 as a part number at 24. Z87.1 and CSAZ94.3 are eye protection standards at 345–346.
+- id: vacmaster-vbv1412p
+  source: vacmaster-vbv1412p-oem-20261210
+  why: The only vacuum named in the manual is VBV1412P. Its cover gives the tank capacity at 13 and the model at 14. VR09BZ.20.00.01 is a part number at 24. Z87.1 and CSAZ94.3 at 358–359 are eye protection standards.
+- id: vacmaster-vbva1010pf
+  source: vacmaster-vbva1010pf-oem-20261210
+  why: The only vacuum named in the manual is VBVA1010PF. Its cover gives the tank capacity at 10 and the model at 12. V2CT, V2CC, V2UN, V2H7, V2EW and VFF51 at 692–698 are tools, hose, wands and a filter in the parts list.
+- id: vacmaster-vf409
+  source: vacmaster-vf409-oem-20261210
+  why: The only vacuum named in the manual is VF409. Its cover gives the tank capacity at 10 and the model at 12. V1EW, V1MSFN, V1CT, V1RB, V1UB and VFF51 at 547–554 are the wand, nozzles, brushes and filter.
+- id: vacmaster-vf410p
+  source: vacmaster-vf410p-oem-20261210
+  why: The only vacuum named in the manual is VF410P. Its cover gives the tank capacity at 9 and the model at 11. Z87.1 and CSAZ94.3 at 339–340 are safety standards. The extension cord chart at 164 does not list any other machines.
+- id: vacmaster-vjc1210pf
+  source: vacmaster-vjc1210pf-oem-20261210
+  why: The only vacuum named in the manual is VJC1210PF. Its cover gives the tank capacity at 10 and the model at 12. VJC1BZ.20.60.01 at 24 is a part number. Z87.1 and CSAZ94.3 at 350–351 are eye protection standards.
+- id: vacmaster-vk811ph
+  source: vacmaster-vk811ph-oem-20261210
+  why: The only vacuum named in the manual is VK811PH. Its cover gives the tank capacity at 10 and the model at 12. IEST-RP-CC001 at 271 is a filter standard. VKHF002, VKEF001, V5H10, V5CT, V5FBS, V5RB and VKFF001 at 604–626 identify filters, hose and tools.
+- id: vacmaster-voc1210pf
+  source: vacmaster-voc1210pf-oem-20261210
+  why: The only vacuum named in the manual is VOC1210PF. Its cover gives the tank capacity at 10 and the model at 12. V2H7, V2EW, V2FBS, V2UN, V2CT and VFF51 at 546–553 are the hose, wands, nozzles, tool and filter.
+- id: vacmaster-voc507s
+  source: vacmaster-voc507s-oem-20261210
+  why: The only vacuum named in the manual is VOC507S. Its cover gives the tank capacity at 10 and the model at 12. No 1001 suffix in this manual. V1H6, V1EW, V1FBS, V1UB, VFF51 and VRC51 are hose, wands, nozzles and filters at 562–567.
+- id: vacmaster-voc809pf
+  source: vacmaster-voc809pf-oem-20261210
+  why: The only vacuum named in the manual is VOC809PF. Its cover gives the tank capacity at 13 and the model at 15. All three languages share the same product code on the cover. VFF51 is the foam filter in the parts tables at 672, 1382 and 2132.
+- id: vacmaster-vp205
+  source: vacmaster-vp205-oem-20261210
+  why: The only vacuum named in the manual is VP205. Its cover gives the tank capacity at 9 and the model at 11. VH05BZ.20.60.01 at 23 is a part number. Z87.1 and CSAZ94.3 at 321–322 are eye protection standards.
+- id: hoover-ch53010
+  source: hoover-ch53010-sheet-20261230
+  why: I checked the single-page Hoover Commercial sheet, including its image and entire text. CH53010 on line 1 is the only model code. Lines 2–4 call this the Task Vac Commercial bagless lightweight upright. Lines 10–21 describe the same machine. Lines 23 and 25 concern the package, and 27 is the UPC.
+- id: prolux-iforce
+  source: prolux-iforce-guide-20261230-554
+  why: Lines 1 and 3 identify iFORCE explicitly. The introduction at 14–20 names it again. The ratings at 54–61 describe the same machine. StairPro and XL-Floor on 72 and 81 are accessories. No other vacuum name or model code in the full guide.
+- id: vacmaster-ca0701uk
+  source: vacmaster-ca0701uk-guide-20261230-307
+  why: Only CA0701UK at lines 602, 708. The next six lines give the motor voltage, power input and clean capacity. No other machine identifier.
+- id: vacmaster-ca0712uk
+  source: vacmaster-ca0712uk-guide-20261230-308
+  why: Only CA0712UK at lines 537, 628. The next six lines give the motor voltage, power input and clean capacity. No other machine identifier.
+- id: vacmaster-cc0201ehuk
+  source: vacmaster-cc0201ehuk-guide-20261230-309
+  why: Only CC0201EHUK at lines 697, 766, 902. The voltage at 699 follows the model row. The six digits at 774 are a postcode.
+- id: vacmaster-scb0501-01
+  source: vacmaster-scb0501-01-guide-20261230-312
+  why: Only SCB0501-01 at lines 481, 582. The 01 suffix is separated by a space in both places. The table gives motor voltage and clean capacity. No second machine.
+- id: vacmaster-scc1201h-01
+  source: vacmaster-scc1201h-01-guide-20261230-313
+  why: Only SCC1201H-01 at lines 515, 616. The 01 suffix is separated by a space in both places. The table gives motor voltage and clean capacity. No second machine.
+- id: vacmaster-scm0501-01
+  source: vacmaster-scm0501-01-guide-20261230-314
+  why: Only SCM0501-01 at lines 597, 626. The 01 suffix is separated by a space in both places. The table gives motor voltage and clean capacity. No second machine.
+- id: vacmaster-ha2203uk
+  source: vacmaster-ha2203uk-guide-20261230-311
+  why: Only HA2203UK at lines 1, 641, 773. The battery and tank ratings follow at 643–653. GQ24-270100-AB at 149 and 667 is the charger.
+- id: vacmaster-uc0902ehuk
+  source: vacmaster-uc0902ehuk-guide-20261230-316
+  why: Only UC0902EHUK at lines 642, 844. Line 644 gives the mains range, with no other vacuum identifier.
+- id: vacmaster-vdk1138swc-110
+  source: vacmaster-vdk1138swc-110-guide-20261230-317
+  why: Only VDK1138SWC-110 at lines 2, 575, 655. The motor is 110 V at 576. The other six-digit numbers in the page 14 table identify filters and bags.
+- id: vacmaster-vjh1245pf-01l
+  source: vacmaster-vjh1245pf-01l-guide-20261230-322
+  why: Only VJH1245PF-01L at lines 2, 511, 543. The 01L suffix uses a space. Lines 513 and 523 give motor voltage and sound pressure.
+- id: vacmaster-vq1030siwdc-110
+  source: vacmaster-vq1030siwdc-110-guide-20261230-328
+  why: Only VQ1030SIWDC-110 at lines 2, 562, 606. H13 at 238 is filter grade. Line 564 gives the motor voltage. The tool outlet has a separate rating.
+- id: vacmaster-voc1218pf-01
+  source: vacmaster-voc1218pf-01-guide-20261230-327
+  why: Only VOC1218PF-01 at lines 2. The cover gives the full suffix. Lines 422 and 484 repeat the base code VOC1218PF without a different suffix. No other model in the document.
+- id: vacmaster-vsj02
+  source: vacmaster-vsj02-guide-20261230-331
+  why: Only VSJ02 at lines 11, 14, 18, 126, 708, 1330. Technical data at 126–129 applies to VSJ02. The long numbers at 191 and 193 are replacement filters. The digits at 18 form a postcode.
+- id: miele-dynamic-u1-homecare
+  source: miele-fs-10015390-20261118
+  why: The entire two-page sheet identifies only Dynamic U1 HomeCare, body code SHJE0 (1, 7–8, 13–14, 62). Material 10015390 and EAN 4002515536674 repeat at 9–10 and 65. 41HJE031USA at 5 and 66 is the old material number. The other codes on 52–55 and 67 are accessories.
+- id: prolux-tritan
+  source: prolux-tritan-manual-20261230
+  why: The cover and introduction (1, 9, 11) name the Prolux Tritan. The diagram at 128 also says Tritan. The manual contains a single specifications block and no other vacuum model. Fig1 through Fig9 are illustrations.
+- id: roborock-f25-ultra
+  source: roborock-f25-ultra-fcc-20261223
+  why: The regulatory statement identifies WD6Y3A as the vacuum (line 154) and MDS27LRR as the dock charger (156). All language sections repeat the same pair. The vacuum ratings follow the WD6Y3A model line at 429 before the dock section. No other cleaner is listed.
+- id: roborock-f25-gt
+  source: roborock-f25-gt-fcc-20261223
+  why: The regulatory statement identifies WD5M7B as the vacuum (line 150) and MDS18LRR as the dock charger (152). All language sections repeat the same pair. The vacuum ratings follow the WD5M7B model line at 359 before the dock section. No other cleaner is listed.
+- id: roborock-f25-ace-pro
+  source: roborock-f25-ace-pro-fcc-20261223
+  why: The regulatory statement identifies WD5M14A as the vacuum (line 141) and MDS29LRR as the dock charger (143). All language sections repeat the same pair. The vacuum ratings follow the WD5M14A model line at 405 before the dock section. No other cleaner is listed.
+- id: prolux-xforce
+  source: prolux-xforce-resi-manual-20261218
+  why: The cover logo, introduction at lines 3–7 and Model Xforce at 194 all refer to one residential Prolux XForce backpack. There is one specifications table at 192–218 and no second machine in the manual.
+- id: miele-classic-c1-pure-suction-homecare-powerline-sbcn0
+  source: miele-fs-11262170-20261209
+  why: One product, material 11262170, type SBCN0. Classic C1 Pure Suction HomeCare PowerLine wraps across 7–9. Classic C1 at 14 is its product line, SBD 365-3 the floorhead. No other vacuum is named.
+- id: miele-scout-rx3-home-vision-hd
+  source: miele-scout-rx3-spec
+  why: One Scout RX3 Home Vision HD, material 11830070, type SPQL0. Lines 7–8 wrap the model name. Scout RX3 at 13 names the product line and Scout at 22 is the app. The second page repeats the full name.
+- id: karcher-1-023-200-0
+  source: karcher-pi-10232000-20261211
+  why: Product sheet headed CV 30/2 BP, with one order number, 1.023-200.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-023-206-0
+  source: karcher-pi-10232060-20261211
+  why: Product sheet headed CV 30/2 BP ADV, with one order number, 1.023-206.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-211-0
+  source: karcher-pi-11482110-20261211
+  why: Product sheet headed NT 30/1 TACT TE L, with one order number, 1.148-211.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-221-0
+  source: karcher-pi-11482210-20261211
+  why: Product sheet headed NT 30/1 AP L, with one order number, 1.148-221.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-231-0
+  source: karcher-pi-11482310-20261211
+  why: Product sheet headed NT 30/1 AP TE L, with one order number, 1.148-231.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-235-0
+  source: karcher-pi-11482350-20261211
+  why: Product sheet headed NT 30/1 TACT TE M ACD, with one order number, 1.148-235.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-237-0
+  source: karcher-pi-11482370-20261211
+  why: Product sheet headed NT 30/1 TACT TE H ACD, with one order number, 1.148-237.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-281-0
+  source: karcher-pi-11482810-20261211
+  why: Product sheet headed NT 30/1 TACT TE ADV L, with one order number, 1.148-281.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-311-0
+  source: karcher-pi-11483110-20261211
+  why: Product sheet headed NT 40/1 TACT TE L, with one order number, 1.148-311.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-321-0
+  source: karcher-pi-11483210-20261211
+  why: Product sheet headed NT 40/1 AP L, with one order number, 1.148-321.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-411-0
+  source: karcher-pi-11484110-20261211
+  why: Product sheet headed NT 50/1 TACT TE L, with one order number, 1.148-411.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-435-0
+  source: karcher-pi-11484350-20261211
+  why: Product sheet headed NT 50/1 TACT TE M ACD, with one order number, 1.148-435.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-148-437-0
+  source: karcher-pi-11484370-20261211
+  why: Product sheet headed NT 50/1 TACT TE H ACD, with one order number, 1.148-437.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-428-530-0
+  source: karcher-pi-14285300-20261211
+  why: Product sheet headed NT 38/1 ME CLASSIC, with one order number, 1.428-530.0. Other models appear only in accessory lines that say what else a part fits.
+- id: karcher-1-667-237-0
+  source: karcher-pi-16672370-20261211
+  why: Product sheet headed NT 55/2 TACT² ME I, with one order number, 1.667-237.0. Other models appear only in accessory lines that say what else a part fits.
+- id: tineco-pwrhero-11
+  source: tineco-p4-zb2016-01-pwrhero-11
+  why: Only PWRHERO 11 is named. The cover inserts TM, and the English product row at 333 and its Spanish and French counterparts at 780 and 1313 agree. C and E numbers are figure labels, with a serial example at 195.
+- id: tineco-go-pet-cyclone
+  source: tineco-p4-zb2452-go-pet-cyclone
+  why: Only GO PET CYCLONE is identified on the cover and in the product tables at 188, 542 and 911. All YLS0261A and ZB2342 references are the charger and two batteries, including translated repeats.
+- id: tineco-go-purecyclone
+  source: tineco-p4-zb2446-go-purecyclone
+  why: Only GO PURECYCLONE is identified on the cover and in the product tables at 184, 531 and 886. All YLS0261A and ZB2342 references are the charger and two batteries, including translated repeats.
+- id: tineco-go-slim
+  source: tineco-p4-zb2446-go-slim
+  why: Only GO SLIM is identified on the cover and in the product tables at 184, 532 and 888. All YLS0261A and ZB2342 references are the charger and two batteries, including translated repeats.
+- id: tineco-pure-one-air-pet
+  source: tineco-p4-pure-one-air-pet
+  why: The cover and product tables at 154, 880 and 1626 identify only PURE ONE AIR PET. KL-WA180100-V is the supply unit. The E000 string is a serial example.
+- id: tineco-pure-one-air-pro
+  source: tineco-p4-pure-one-air-pro-series
+  why: The cover and product tables at 208, 1110 and 2034 identify only PURE ONE AIR PRO. KL-WA180100-V is the supply unit. ICES and RSS references are standards. The E000 string is a serial example.
+- id: tineco-pure-one-x
+  source: tineco-p4-pure-one-x-pet
+  why: The cover and product tables at 207, 1161 and 2140 identify only PURE ONE X. ICES and RSS references are standards. The E000 string is a serial example.
+- id: miele-triflex-hx1-facelift
+  source: miele-triflex-hx1-spec
+  why: Triflex HX1 Facelift, material 11842180, type SMUL1. Triflex HX1 is the product line. The Complete C3 (SGEF3) with STB 305-3 is only a comparison footnote at 31–33. The right-hand ratings column is for the HX1.
+- id: miele-triflex-hx3-aqua
+  source: miele-fs-12878500
+  why: Only Triflex HX3 Aqua, material 12878500, type SWDL0. The shorter Triflex HX3 is the product line at 12. The single ratings column gives 70 minutes with the PowerUnit alone. B4 is a patent suffix and SEB 435 is the electrobrush.
+- id: miele-triflex-hx3-plus-aqua
+  source: miele-fs-12878520
+  why: Only Triflex HX3 Plus Aqua, material 12878520, type SWDL0. The shorter Triflex HX3 at 12 names the product line. The 2 x 70 figure is for the two batteries in this package. B4 is a patent suffix and SEB 435 is the electrobrush.
+- id: bissell-bg1000
+  source: bissell-comm-bg1000-spec-20261121
+  why: One-page BISSELL Commercial sheet. BG1000 is the only machine code, at line 25. The heading is descriptive. The full sheet has one specifications block and no second machine.
+- id: bissell-bg101h
+  source: bissell-comm-bg101h-spec-20261121
+  why: One-page BISSELL Commercial sheet. BG101H is the only machine code, at line 22. The heading is descriptive. The full sheet has one specifications block and no second machine.
+- id: bissell-bg102h
+  source: bissell-comm-bg102h-spec-20261121
+  why: One-page BISSELL Commercial sheet. BG102H is the only machine code, at line 22. The heading is descriptive. The full sheet has one specifications block and no second machine.
+- id: bissell-bg107-16hqs
+  source: bissell-comm-bg107-16hqs-spec-20261121
+  why: One-page BISSELL Commercial sheet. BG107-16HQS is the only machine code, at line 22. The heading is descriptive. The full sheet has one specifications block and no second machine.
+- id: bissell-bgc3000b
+  source: bissell-comm-bgc3000b-spec-20261121
+  why: One-page BISSELL Commercial sheet. BGC3000B is the only machine code, at line 16. Lines 21–25 give box and unit measurements with and without the battery, all for this canister.
+- id: bissell-bgu1937t
+  source: bissell-comm-bgu1937t-spec-20261121
+  why: One-page BISSELL Commercial sheet. BGU1937T is the only machine code, at line 29. The heading is descriptive. The full sheet has one specifications block and no second machine.
+- id: eufy-omni-s2-pro
+  source: eufy-omni-s2-pro-manual-en
+  why: Omni S2 Pro is the only robot throughout. The app calls it S2 Pro at 372. T210T occurs in the charging warning at 931, explicitly identifies the unit at 948 and is the product in the declarations at 1017 and 1025. T291T-1A is the battery, WD17 a postcode and A11 a standard.
+- id: eufy-robovac-x8-hybrid
+  source: eufy-robovac-x8-hybrid-manual-us
+  why: Only RoboVac X8 Hybrid on the cover at 8 and in app setup at 675 and 1681. T2261 appears by V01 on the cover and in declarations at 158, 185, 369, 1334 and 1347. GSC codes are regional adapters. S2 at 1144 and 2177 is a wheel error.
+- id: miele-guard-m1-parquet-xl
+  source: miele-fs-12704680
+  why: The sheet names only Guard M1 Parquet XL at 1 and 7. Material 12704680 at 8 and product type SVTE0 at 14 identify that variant. Line 12 is the product line. SBD 365-3 and SBB 400-3 are the floorhead and brush.
+- id: miele-guard-l1-cat-and-dog
+  source: miele-fs-12704570
+  why: The sheet names only Guard L1 Cat & Dog at 1 and 7. Material 12704570 at 8 and product type SUZE0 at 14 identify that variant. Line 12 is the product line. SBD 365-3 and STB 305-3 are the floorhead and turbobrush.
+- id: miele-guard-l1-allergy
+  source: miele-fs-13115840
+  why: The sheet names only Guard L1 Allergy at 1 and 7. Material 13115840 at 8 and product type SUZE0 at 13 identify that variant. Line 12 is the product line. SBD 365-3 is the floorhead.
+- id: miele-guard-m1-cat-and-dog
+  source: miele-fs-12704670
+  why: The sheet names only Guard M1 Cat & Dog at 1 and 7. Material 12704670 at 8 and product type SVZE0 at 14 identify that variant. Line 12 is the product line. SBD 365-3 and STB 305-3 are the floorhead and turbobrush.
+- id: miele-guard-l1-allfloor
+  source: miele-fs-12704590
+  why: The sheet names only Guard L1 AllFloor at 1 and 7. Material 12704590 at 8 and product type SUSE0 at 14 identify that variant. Line 12 is the product line. SBD 365-3 is the floorhead.
+- id: miele-guard-m1-allfloor
+  source: miele-guard-m1-allfloor-sheet-20261230
+  why: Miele names only Guard M1 AllFloor at 1 and 7. The CDN code at 5, material 13138420 at 8 and product type SVWE0 at 13 describe this one canister. Line 12 is the product line. SBB AllFloor at 53 is a floorbrush.
+- id: miele-guard-s1-electro
+  source: miele-guard-s1-electro-sheet-20261230
+  why: Miele names only Guard S1 Electro at 1 and 7. The CDN code at 5, material 12752440 at 8 and product type STRE0 at 13 describe this one canister. Line 12 is the product line. 217-3 at 50 is the electrobrush.
+- id: dewalt-dcv580h
+  source: dewalt-dcv580h-manual-20261229
+  why: The cover at 8, hose descriptions at 632, 1380 and 2139, rating at 2255 and publication line at 2359 all say DCV580H. No other vacuum appears in the three languages. DWV9000 is the dust extraction adaptor, DC9096 and DCB codes are batteries or chargers and NA130652 is the document number.
+- id: armor-all-aa12v2-0903
+  source: armor-all-aa12v2-0903-manual-20261230
+  why: Only the full AA12V2 0903 is identified at 23. The English, Spanish and French instructions cover the same 12 V car vacuum. No other machine code appears.
+- id: dewalt-dxv06pl
+  source: dewalt-dxv06pl-manual-20261230
+  why: The cover separates item 6800001 at 15 from model DXV06PL at 16. The same pair recurs at 234, 772 and 1352. DXVC and DXVA numbers are parts in the three illustrated lists, SJTW18AWG is the cord and Z87, Z94 and S12 are standards.
+- id: armor-all-vo408s-0901
+  source: armor-all-vo408s-0901-manual-20261230
+  why: Only VO408S 0901 on the cover at 21. The three languages cover the same four-gallon machine. Z87 and CSA Z94 in the safety text are eyewear standards.
+- id: workshop-ws0255va
+  source: workshop-ws0255va-manual-20261224
+  why: WS0255VA is the sole machine on the cover at 10 and repeats in the footers. SP7102 is the publication number. WS01025F is the replacement filter bag at 200 and 664 and in the translations. Z87 and Z94 are safety standards.
+- id: tineco-floor-one-switch-i5-stretch-breeze
+  source: tineco-floor-one-switch-i5-stretch-breeze-manual-20261229
+  why: Only FLOOR ONE SWITCH i5 STRETCH BREEZE on the cover at 1 and in all three appliance tables at 254, 1151 and 2089. The FCC declarations at 217, 1109 and 2047 omit SWITCH. They are not product tables or a second set of instructions. The detachable hand vacuum shares the SwitchPro motor. YLJX2I-T260100 is the charger and C-40 occurs in temperature ranges.
+- id: dewalt-dxv06g
+  source: dewalt-dxv06g-manual-20261230
+  why: DXV06G on the cover and in the specification tables (203, 827 and 1488). The DXVA and DXVC codes label attachments, bags and filters (72–85). SJTW18AWG describes the cord and VY03A013534 identifies the publication. No other vacuum model in any language.
+- id: dewalt-dxv06p
+  source: dewalt-dxv06p-manual-20261230
+  why: DXV06P appears on the cover and again at lines 89 and 553. DW18504-6A is a print file identifier. The DXVA and DXVC numbers are hose, wand, accessory, bag and filter codes in the parts list (72–98). SJTW18AWG describes the cord. No other vacuum model appears.
+- id: amazon-basics-vsc02a861na
+  source: amazon-basics-vsc02a861na-manual-20261224
+  why: The cover gives one product (1–4). The English, French and Spanish tables repeat VSC02A861NA at 457, 943 and 1450. The only other product identifiers in the file are B0D6QS74FM on the cover and the HEPA spare B0D6QKN12X at 350, 410, 836, 898, 1323 and 1383. The RFC and print version at 1486–1488 are not models.
+- id: vorwerk-vr7
+  source: vorwerk-vr7-guide-20261230-676
+  why: VR7 at 6, 12 and 188 is the only robot. Searched all 3047 lines. The only other Vorwerk vacuum named, VK7 at 336 and 1900–1901, is mentioned solely for optional charging on the RB7 station with PC7 charger and ST7 rod (329–338, 1896–1917). The reader is directed to its separate instructions. Robot data at 2905–2945 are labelled VR7 at 2906 and 2921. CB7 and RB7 ratings start at 2952 and 2985. S030BB is a charger and FP200 appears on the station lid.
+- id: bissell-4720k
+  source: bissell-4720k-guide-20261230-88
+  why: Cover 1–6 shows SpotClean Auto 4720K. FL on 6 is the adjacent circular badge. No other machine code in the full guide. Select models at 205–207 qualifies a storage bracket, 3179 at 526 is a postcode and 161-8405 at 548 identifies the guide. The power requirement is at 70–72.
+- id: bissell-bg697b
+  source: bissell-comm-bg697b-spec-20261121
+  why: 'Only Model # BG697B at 58 heads the specifications at 59–68. No other machine code on the sheet. The 38,000 at 5 is coverage in square feet, 811827020252 at 69 is the UPC and 12 and 71 carry the phone number.'
+- id: armor-all-aa155
+  source: armor-all-aa155-guide-20261230-4
+  why: Cover lines 18–20 give 1.5 Gal and AA155. No second vacuum code in any language. Line 686 refers to shelf height in metres.
+- id: narwal-s30-pro
+  source: narwal-s30-pro-guide-20261230-15
+  why: Line 1 names S30 Pro and 10 lists YJSC008 alone. Freo at 419 is the app and A2901 is an address. The vacuum table at 357–364 precedes the separate base and adapter. The French rating at 700 avoids a control character in the English line.
+- id: narwal-s30
+  source: narwal-s30-guide-20261230-21
+  why: Line 1 names S30 and 10 lists YJSC009 alone. Freo at 417 is the app and A2901 is an address. The vacuum table at 359–366 precedes the separate base and adapter. The French rating at 692 avoids a control character in the English line.
+- id: roborock-f25-alt
+  source: roborock-f25-alt-guide-20261230-20
+  why: Line 1 names F25 ALT. The cleaner at 137 is WD5M4A, repeated at 345, and MDS14LRR at 139 is the dock. No second vacuum in the other languages. Lines 347–349 give the cleaner rating.
+- id: roborock-f25-lt
+  source: roborock-f25-lt-guide-20261230-198
+  why: Line 1 names F25 LT. The cleaner at 148 is WD5M3A, repeated at 353, and MDS16LRR at 150 is the dock. No second vacuum in the other languages. Lines 355–357 give the cleaner rating.
+- id: narwal-freo-x-plus
+  source: narwal-freo-x-plus-guide-20261230-211
+  why: Freo X Plus is named at 7, with only YJCC018 at 12. Freo Advise at 413–417 is software. The robot is the left column at 450–458. PDF page 15 identifies 490 and 493 as robot battery ratings.
+- id: dreame-l20-ultra
+  source: dreame-l20-ultra-guide-20261230-215
+  why: Only L20 Ultra at 3, 286, 917 and 1584. RLX41CE-US-A00 at 26 identifies this US edition. The robot is RLX41CE at 635–640, 1271 and 1883. RCXE2 is the base station, also identified at 75.
+- id: dreame-t16-pro-triforce
+  source: dreame-t16-pro-triforce-guide-20261230-217
+  why: Line 1 names T16 Pro TriForce. HHR32E at 521 and 561 is the only machine. HFF7 at 109 is cleaner. HCBBT at 165 and 535 is the charging base. Line 524 gives the vacuum voltage.
+- id: dewalt-dxv09p-qta
+  source: dewalt-dxv09p-qta-manual-20261231
+  why: The cover (8–9) and the English, French and Spanish sections (78, 226, 664, 854, 1271, 1499) name only DXV09P-QTA. All DXVA and DXVC codes belong to tools, bags or the filter on the illustrated lists (95–110, 681–699, 1288–1310). SJTW18AWG describes the cord at 232, 864 and 1507. Z87.1 and Z94.3 are eyewear standards.
+- id: dewalt-dxv16p-qta
+  source: dewalt-dxv16p-qta-manual-20261231
+  why: The cover (8) and specification table (232) identify DXV16P-QTA. The only shorter DXV16P-QT at 71 is tiny lettering on the illustrated booklet, item 20 on PDF page 3. There is no second machine or table. DXVA and DXVC at 88–103 label the supplied tools and filters. SJTW18AWG is cord marking.
+- id: dewalt-dxv06pl-qt
+  source: dewalt-dxv06pl-qt-manual-20261231
+  why: The cover (8) and English, Spanish and French tables (222, 785, 1399) identify DXV06PL-QT. DXV05P-QT at 73, 601 and 1195 is tiny text on the drawing of the enclosed booklet, item 17 on PDF pages 3, 12 and 22. No separate instructions or specifications for it. DXVA and DXVC codes at 90–105 are supplies and tools. SJTW18AWG is cord marking.
+- id: craftsman-cmxevbe17595
+  source: craftsman-cmxevbe17595-sheet-20261231
+  why: The model appears below the machine on the first panel at 27 and again with the contents on the second panel at 80. Both panels say 16 gallon wet/dry vac (15, 34). The CMXZVBE numbers at 69–73 are filter and bag choices in the chart, not other vacuums. No other machine code appears.
+- id: sebo-dart
+  source: sebo-dart-manual
+  why: I checked the US DART guide. The bag housing and power head diagrams both identify only the Arctic White 9855AM (764, 766 and 845, 847). Technical details at 53–60 separate the vacuum and power head columns. The other AM codes are spare parts including bags and filters (558, 573, 781, 791) and the brush roller (853). No second vacuum model in the text.
+- id: atrix-ergo-pro
+  source: atrix-ergo-pro-manual-20261218
+  why: ERGO PRO BACKPACK VACUUM (1) names only Model VACBPAI (5), immediately above its US and Canada ratings (7). The word Series at 69 heads the parts diagram. The longer VACBPAI codes and BP numbers at 74–91 are lids, tools, hose, wand, bags and filter parts. BP99 at 197 is cord relief. No other machine is identified.
+- id: bosch-bbs711w
+  source: bosch-bbs711w-spec-it-20261211
+  why: Bosch Italy names BBS711W at 2 and 70. BHZU2IN1N, BHZUB1830, BHZUB1840, BHZUB1850 and BHZUC1844 are optional accessories at 30–36. BCS611AM (59, 88) and BCS611AM/01 (82) are comparison machines. BBS1114 at 85 is a motor comparison. The sheet gives specifications for BBS711W alone.
+- id: dirtdevil-sd40190
+  source: dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+  why: The SD40190 manual names only that model in the operating instructions (20) and the Mexican service panel (130) immediately before its electrical ratings (131). Other long numbers in the panel are contact and address details. No second model in the other languages.
+- id: electrolux-ultimate-500-pet
+  source: electrolux-ultimate500-pet-spec-20261223
+  why: The Ultimate500 Pet sheet names just one product, EHVS55P5AD, in denim blue (1–4). The single specification block at 10–39 is for it. Other numbers give measurements, a version date and company addresses, not other machines.
+- id: karcher-1-394-200-0
+  source: karcher-pi-13942000-en-20261211
+  why: The BV 5/1 sheet identifies order 1.394-200.0 at 19 and 35 around the single technical table. The BV 5/1 Bp, BVL, T, NT, BDP and BDS models occur only as other fits for filters, tubes, hoses, bags and adapters at 63–76, 130–137 and 152–162, under the accessory headings at 44 and 102. Weight is omitted because 3 and 30 disagree.
+- id: tineco-go-flex
+  source: tineco-p4-zb1758m-go-flex
+  why: GO FLEX alone on the cover (1), in the instructions (136, 878, 1630) and on all three product rows (173, 917, 1669). The 2-in-1 item at 239 is a dusting brush. No other vacuum model.
+- id: tineco-go-mini
+  source: tineco-p4-zb2228c-01-go-mini
+  why: GO MINI is the sole product on the cover (1) and all three specification tables (158, 631, 1146). The only other model number, YLJXA-T144040, identifies the charger at 149, 623 and 1142.
+- id: tineco-go-mini-pet
+  source: tineco-p4-zb2228d-01-go-mini-pet
+  why: GO MINI PET is the sole product on the cover (1) and all three specification tables (163, 682, 1242). YLJXA-T144040 is the charger at 154, 674 and 1238. There is no separate GO MINI machine in the guide.
+- id: rugdoctor-pet-trudeep
+  source: rugdoctor-pet-trudeep-guide-20261230-341
+  why: The only model number is TDC-1 on the three covers (7, 771, 1612). The product introductions at 50, 808 and 1650 identify it as the Pet TruDeep Cleaner. The shorter TruDeep name is on the cover and in the instructions, including 298 and 405. Both filling procedures give the same capacity (383, 558).
+- id: dreame-d10-plus
+  source: dreame-d10-plus-manual
+  why: D10 Plus at 5, with the manual identifier RLS3D-NA-A01 at 19. The three tables at 497, 1021 and 1518 identify one robot, RLS3D. RCS7 is its auto-empty base (62, 494–497, 589, 1092). The app setup and cleaning modes at 280, 297, 760 and 1301 refer to the same D10 Plus.
+- id: tineco-go-h2o-hammerhead-smart
+  source: tineco-cl2411f-go-h2o-hammerhead-smart-20261114
+  why: The generic GO H2O HammerHead Series heading at 1 is followed by only one named appliance. The US manual for HammerHead Smart identifies GO H2O HammerHead Smart in all three product rows (276, 1194, 2148) and declarations (207, 1120, 2073). YLS0261A-T300060 at 296 is its charger. No second machine is named.
+- id: snowjoe-ashj201
+  source: snowjoe-ashj201-manual-20261224
+  why: The only vacuum is ASHJ201 on the cover (9) and service pages (563, 577). The longer SJ-ASHJ201-880E-MR7 on line 9 is a document number. ASHJ201PRFLT and ASHJ201FTR at 636 and 644 are replacement filters. One technical table at 298–302.
+- id: eufy-clean-l60
+  source: eufy-clean-l60-manual-en
+  why: The guide identifies L60 on line 1 and ties it to T2267 at 586. The only reference to L60 SES is a help link for mapping at 317. It is not a second specification block. The robot battery and dust box are at 614–620. No other robot code occurs.
+- id: eufy-clean-l60-hybrid
+  source: eufy-clean-l60-hybrid-manual-en
+  why: The guide identifies L60 Hybrid on line 1 and ties it to T2268 at 639. The only reference to L60 SES is a help link for mapping at 356. It is not a second specification block. The robot battery and dust box are at 676–682. No other robot code occurs.
+- id: eufy-clean-l60-ses
+  source: eufy-clean-l60-ses-manual-en
+  why: L60 SES (T2277) on lines 1, 6, 27 and 219. The shorter L60 on line 670 is also T2277. The links at 365 and 455 refer to the same SES. The robot rows end at 734, before the base station rows. No other robot code appears.
+- id: eufy-robovac-r500
+  source: eufy-robovac-r500-manual
+  why: The cover (2) and package list (111) name RoboVac R500. The English greeting (45) alone thanks the buyer of an 11S. Every specifications table identifies T2112 (608, 1283, 1944, 2603, 3258, 3922), the R500 code on the cover. The other greetings name R500 (695, 1362, 2025, 2680, 3342). There is no separate 11S table.
+- id: narwal-freo-z-ultra
+  source: narwal-manual-freo-z-ultra-20261218
+  why: The cover at 8–14 identifies Freo Z Ultra, YJCC017. The specifications at 364–380 separate the robot in the first column from its base in the second. The battery section at 407–416 is for the robot. A2901 on line 425 is a room number in an address. No other robot appears.
+- id: tennant-t7
+  source: tennant-t7-manual
+  why: T7 on the cover (1), in the machine description (57) and throughout the page footers. The four columns at 2349–2367 are disk and cylindrical head options of the same T7. Only the height and tank figures common to all four are used. ec-H2O is the scrubbing system (437–439), CB1/CB2 are breakers (1054–1055), DP1–8 are switch positions (1480), and E01/E02 are charger faults (1572–1574). No second machine code appears.
+- id: ilife-v9
+  source: ilife-v9-manual-20261218
+  why: ILIFE-V9 on line 1, ILIFE V9 on line 20. The only product table is at 417–438. X2 at 203 is a count of supplied items and R03 on line 401 identifies the AAA cells for the remote. No other vacuum appears.
+- id: ilife-a9
+  source: ilife-a9-manual-20261218
+  why: The only robot is A9 on lines 1 and 6, repeated on the Wi-Fi screen (573). Robot-B4A6 on line 627 is the device label during setup. The code 2AO2M-A581 is in the FCC declaration (1037–1040). The ratings at 1091–1106 list no other model.
+- id: dreame-f9
+  source: dreame-manual-f9-20261218
+  why: F9 is the only vacuum on the cover and in the language index (1, 9–23). The headings at 585 and models at 588 separate the RVS5-WH0 vacuum from the RCS0 charging dock. The same pair recurs in translation (1208, 1819, 2435, 3049, 3682, 4250, 4813–4824). RCS0 is also identified as the supply unit at 59 and RVS5-WH0 in the declaration at 73.
+- id: roborock-s6
+  source: roborock-s6-manual-20261218
+  why: The cover (1), introduction (128, 146), ratings (740) and declaration (938) identify only the S6 robot. CDZ08RR and CDZ09RR are the two possible charging docks (79, 737–740, 996). Their 42 W rating is in the right column at 744, separate from the robot rating at 752.
+- id: roborock-s4
+  source: roborock-s4-manual-20261218
+  why: S4 is the sole vacuum on the cover and index (1–24), in the introduction (156) and in the declarations (825, 1774, 2725, 3654, 4601, 4743). CDZ10RR is its charging dock (102, 881, 1824, 2779, 3704, 4650). The robot ratings at 598–611 precede the dock section at 617.
+- id: dewalt-dcv581h
+  source: dewalt-dcv581h-manual
+  why: The three-language cover (8–13), tool lists (703, 1521, 2398), specifications (2524) and imprint (2596) identify only DCV581H. DWV9000 is the hose adaptor (677, 712, 1534, 2406). The other codes are chargers and batteries (433–497, 745–749, 1256–1295, 1577–1582, 2130–2168, 2492–2497 and 2550–2566). Only the cover is used for dual-power operation.

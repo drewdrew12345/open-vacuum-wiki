@@ -1,0 +1,195 @@
+brand: ultenic
+note: 'Family checklist for Ultenic floor-care robots, cordless stick/handheld vacuums and wet/dry floor
+  cleaners (global range via www.ultenic.com; current and historic). Built 2026-11-05 from the Wayback
+  Machine CDX index of Ultenic''s own archived www.ultenic.com/products/ URLs (model code in the URL path
+  only), the Manua.ls Ultenic manuals indexes (brand, vacuum cleaners, robot vacuum cleaners, brooms;
+  product names only), the Manuals.ca Ultenic brand manuals index (product names only), and live www.ultenic.com
+  collection/product HTML titles (not products.json). Official products.json was not used (task constraint
+  / prior robots.txt disallow). Amazon.com search pages returned no usable Ultenic listing titles (soft-blocked).
+  Wikipedia has no Ultenic model article. FCC search answered Access Denied. Pool robots (Pooleco), air
+  fryers (K10/K20), humidifiers (H8) and the P30 pet-grooming kit are excluded. Coverage 2 (2026-11-13):
+  live www.ultenic.com robots.txt now Allows /products.json (prior coverage had treated it as Disallow).
+  Re-read of products.json plus the live U19 product page adds Ultenic U19 Endurance Pro Cordless Vacuum
+  (h1 plus Cordless Stick Vacuum with GreenEye Technology / swivel wand; stays stick, not handheld).
+  Pooleco 10 series pool robots, K10 air-fryer accessories, U20 Mopper HEPA/wand/body/battery/roll-brush
+  parts, MC1 accessory/tank SKUs, and T10 Lite accessories-only remain excluded or unconfirmed. Amazon
+  titles and FCC were not re-tried this pass. Coverage 3 (2026-11-18 ET; store folder ultenic-coverage-3-2026-11-18/
+  is a UTC stamp): live ultenic.fr D10 Robot Aspirateur Laveur PDP plus Wayback id_ FR T10 Lite and DE TS1
+  OEM PDPs added as Tier C stubs (html_to_text body headings; live FR T10 Lite/TS1 homepage-redirect or 404,
+  DE T10 Lite 1MB truncated unused). Pooleco 10/10s/S1 pool robots, K10/K20 air fryers, H8 humidifier, P30
+  pet kit, D6 accessory-set-only, U10 Ultra Vesla, and P10=Pooleco10 accessories remain excluded or unconfirmed.
+  manuals.plus / ManualsLib HTTP 403, fcc.gov robots 403, eu.ultenic.com / support.ultenic.com robots 599 —
+  not bypassed. Every new row is a Tier C page: the model number or name as printed, a type only where
+  Ultenic''s own product-page wording names it (robot / stick / wet dry), never a spec. Coverage 4
+  (2026-11-21 ET; store folder ultenic-coverage-4-2026-11-21/ is a UTC stamp): live ultenic.fr product
+  page adds Ultenic T20 Pro Series Wi-Fi 5G as a Tier C stub (type unknown: the only line naming the
+  model and the form is the product h1). numéro de modèle Ultenic T20 Pro Wi-Fi 5G is an alias on that
+  page, not a second page and not existing T20 Pro. Catalog SKU 8801380602 on FR/DE/IT/ES products.json is
+  distinct from T20 Pro 8801340332. ES handle ultenic-u18-pro titles existing U18 PowerPro. Wayback U20
+  Flex IT/ES headings are Ultenic U20. Wayback U10 Ultra Vesla heading is U10 Ultra. Wayback AC-1 FR
+  heading is AC1. Wayback refurbished TS heading is TS1. T20 Pro+ is not in the OEM catalogs. Amazon
+  listing titles and fccid.io (2ARZX-D10 is existing D10 under Shenzhen Proscenic; other hits are ULT
+  networking gear) added no new whole-machine number. fcc.gov robots 403 and several regional hosts
+  robots 599 were not bypassed.'
+sources:
+  ultenic-wayback-cdx-product-urls:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/cdx/search/cdx?url=www.ultenic.com/products&matchType=prefix&collapse=urlkey&fl=original&filter=statuscode:200&limit=5000
+  ultenic-manua-ls-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/ultenic
+  ultenic-manua-ls-vc:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/ultenic
+  ultenic-manua-ls-robot:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/ultenic
+  ultenic-manua-ls-brooms:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/brooms/ultenic
+  ultenic-manuals-ca-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.ca/ultenic
+  ultenic-official-store-titles:
+    kind: maker_document
+    era: current
+    url: https://www.ultenic.com/collections/all
+  ultenic-u19-endurance-pro-20261113:
+    kind: maker_document
+    era: current
+    url: https://www.ultenic.com/products/ultenic-u19-endurance-pro-cordless-vacuum
+  ultenic-d10-fr-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.ultenic.fr/products/ultenic-d10-robot-aspirateur-laveur
+  ultenic-t10-lite-wayback-fr-20240918-20261118:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20240918040526id_/https://www.ultenic.fr/products/ultenic-t10-lite-robot-aspirateur-laveur
+  ultenic-ts1-wayback-de-20230922-20261118:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230922084107id_/https://ultenic.de/products/ultenic-ts1-staubsauger-waschroboter-mit-automatischer-entleerungsstation
+  ultenic-t20-pro-series-wifi-5g-fr-20261121:
+    kind: maker_document
+    era: current
+    url: https://ultenic.fr/products/ultenic-t20-pro-series-wi-fi-5g-robot-aspirateur-laveur
+families:
+- family: D Series robots
+  models:
+  - model: D5
+    name: Ultenic D5
+    src: ultenic-wayback-cdx-product-urls
+  - model: D5s
+    name: Ultenic D5s
+    src: ultenic-wayback-cdx-product-urls
+  - model: D5s Pro
+    name: Ultenic D5s Pro
+    src: ultenic-manuals-ca-brand
+  - model: D6S
+    name: Ultenic D6S
+    src: ultenic-manua-ls-robot
+  - model: D7
+    name: Ultenic D7
+    src: ultenic-wayback-cdx-product-urls
+  - model: D10
+    name: Ultenic D10
+    src: ultenic-d10-fr-20261118
+  unconfirmed:
+  - D6 (only a D6/D6s accessory-set SKU; no machine product page)
+- family: T Series robots
+  models:
+  - model: T10
+    name: Ultenic T10
+    src: ultenic-manua-ls-brand
+  - model: T10 Elite
+    name: Ultenic T10 Elite
+    src: ultenic-manua-ls-brand
+  - model: T10 Pro
+    name: Ultenic T10 Pro
+    src: ultenic-manua-ls-brand
+  - model: T20 Pro
+    name: Ultenic T20 Pro
+    src: ultenic-official-store-titles
+  - model: T10 Lite
+    name: Ultenic T10 Lite
+    src: ultenic-t10-lite-wayback-fr-20240918-20261118
+  - model: T20 Pro Series Wi-Fi 5G
+    name: Ultenic T20 Pro Series Wi-Fi 5G
+    src: ultenic-t20-pro-series-wifi-5g-fr-20261121
+  unconfirmed:
+  - T20 Pro+ (not in the 2026-11-21 OEM US/FR/DE/IT/ES/UK products.json catalogs; not added)
+- family: Other robots
+  models:
+  - model: MC1
+    name: Ultenic MC1
+    src: ultenic-manua-ls-brand
+  - model: MX50
+    name: Ultenic MX50
+    src: ultenic-official-store-titles
+  - model: TS1
+    name: Ultenic TS1
+    src: ultenic-ts1-wayback-de-20230922-20261118
+- family: U Series cordless
+  models:
+  - model: U10
+    name: Ultenic U10
+    src: ultenic-manua-ls-vc
+  - model: U10 Pro
+    name: Ultenic U10 Pro
+    src: ultenic-manua-ls-brooms
+  - model: U10 Ultra
+    name: Ultenic U10 Ultra
+    src: ultenic-manua-ls-vc
+  - model: U11
+    name: Ultenic U11
+    src: ultenic-manua-ls-vc
+  - model: U11 Pro
+    name: Ultenic U11 Pro
+    src: ultenic-manua-ls-vc
+  - model: U12 Vesla
+    name: Ultenic U12 Vesla
+    src: ultenic-manua-ls-vc
+  - model: U15
+    name: Ultenic U15
+    src: ultenic-official-store-titles
+  - model: U16 Flex
+    name: Ultenic U16 Flex
+    src: ultenic-official-store-titles
+  - model: U18 PowerPro
+    name: Ultenic U18 PowerPro
+    src: ultenic-official-store-titles
+  - model: U19 Endurance Pro
+    name: Ultenic U19 Endurance Pro Cordless Vacuum
+    src: ultenic-u19-endurance-pro-20261113
+  - model: U20
+    name: Ultenic U20
+    src: ultenic-official-store-titles
+  - model: U20 Mopper
+    name: Ultenic U20 Mopper
+    src: ultenic-official-store-titles
+  - model: FS1
+    name: Ultenic FS1
+    src: ultenic-wayback-cdx-product-urls
+  unconfirmed:
+  - P10 (www.ultenic.com/collections/p10-accessories title is now Pooleco10 Accessories; pool, not floor-care)
+  - U10 Ultra Vesla (2024-06-18 Wayback heading is Ultenic U10 Ultra Cordless Vacuum Cleaner and the model-number line is U10 Ultra; not a separate page)
+  - U18 Pro (ES handle ultenic-u18-pro-aspiradora-sin-cable titles Ultenic U18 PowerPro; Amazon accessory titles say U18 Pro; unresolved alias of U18 PowerPro, not a second page)
+  - U20 Flex (2025 Wayback IT/ES handles contain u20-flex; the headings are Ultenic U20, the existing machine)
+- family: AC1 wet dry
+  models:
+  - model: AC1
+    name: Ultenic AC1
+    src: ultenic-manua-ls-vc
+  - model: AC1 Elite
+    name: Ultenic AC1 Elite
+    src: ultenic-official-store-titles
+  - model: AC1 TriFlex
+    name: Ultenic AC1 TriFlex
+    src: ultenic-official-store-titles

@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: samsung-vs20t7532t1
+brand: samsung
+family: samsung-jet-75-pet
+name: Samsung Jet 75 Pet VS20T7532T1
+model_number:
+  v: VS20T7532T1
+  src: samsung-fr-vs20t7532t1-20261121
+  loc: product heading
+  quote: Aspirateur balai Jet 75 Pet Samsung - VS20T7532T1
+  conf: high
+  note: Product heading on Samsung's page for this model. The line also names the form.
+aliases:
+- v: VS20T7532T1/EF
+  src: samsung-fr-vs20t7532t1-20261121
+  loc: product sku
+  quote: VS20T7532T1/EF
+  conf: high
+  note: France suffix printed on the product ratings line.
+type: stick
+type_basis:
+  v: Aspirateur balai
+  src: samsung-fr-vs20t7532t1-20261121
+  loc: product heading
+  quote: Aspirateur balai Jet 75 Pet Samsung - VS20T7532T1
+  conf: high
+  note: Samsung France's heading names this model and Aspirateur balai on one line. A balai is a stick, not a handheld. The
+    spec block also has a separate Type de produit line reading Aspirateur balai.
+region: FR
+specs:
+  motor_power_w:
+    v: '550'
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: 550 W
+    conf: high
+    note: Puissance de consommation maximale value line. Puissance d'aspiration 200 W is a different row. Autonomie is printed
+      as three rows (6, 30 and 60 min), so no single runtime is stored.
+    unit: W
+  sound_dba:
+    v: '86'
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: 86 dBA
+    conf: high
+    note: Noise level value line. Suction power is a different row and is not stored as motor power.
+    unit: dBA
+  dust_cup_capacity:
+    v: '0.8'
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: 0.8 L
+    conf: high
+    note: Dustbin capacity value line.
+    unit: L
+  battery:
+    v: Li-ion
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: Li-ion
+    conf: high
+    note: Type de batterie value line.
+  voltage_v:
+    v: '21.9'
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: 21.9 V
+    conf: high
+    note: Battery voltage value line. Charging time is printed in minutes and is not converted into hours.
+    unit: V
+  weight_kg:
+    v: '2.8'
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: 2.8 kg
+    conf: high
+    note: Poids net value line. Poids emballé 6.5 kg is a different row.
+    unit: kg
+  dimensions:
+    v: 250X1130X215 mm
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: 250X1130X215 mm
+    conf: high
+    note: Dimensions du produit value line. The row does not name the axes. Dimension (emballé) is a different row.
+  filtration:
+    v: Filtre poussière fine
+    src: samsung-fr-vs20t7532t1-20261121
+    loc: Specifications
+    quote: Filtre poussière fine
+    conf: high
+    note: Filtration value line.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- samsung-fr-vs20t7532t1-20261121
+- samsung-manua-ls-vacuum-cleaners
+status: partial

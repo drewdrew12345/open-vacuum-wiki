@@ -1,0 +1,148 @@
+kind: model
+id: tineco-floor-one-switch-s6-stretch
+brand: tineco
+family: tineco-floor-one-switch-s6-stretch-series
+name: Tineco Floor One Switch S6 Stretch
+model_number:
+  v: FLOOR ONE SWITCH S6 STRETCH
+  src: tineco-p4-floor-one-switch-s6-stretch
+  loc: line 1
+  quote: ' FLOOR ONE SWITCH S6 STRETCH'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Smart Cordless Floor Washer
+  src: tineco-p4-floor-one-switch-s6-stretch
+  loc: lines 1 and 2
+  quote: ' FLOOR ONE SWITCH S6 STRETCH'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 4000mAh
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 291
+    quote: '   Voltage                         21.6V    4000mAh Li-ion'
+    conf: high
+  motor_power_w:
+    v: '180'
+    unit: W
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 293
+    quote: '   Rated Power                     180W'
+    conf: high
+  clean_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 301
+    quote: '   CWT Capacity                    ~0.8L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.72'
+    unit: L
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 303
+    quote: '   DWT Capacity                    ~0.72L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 291
+    quote: '   Voltage                         21.6V    4000mAh Li-ion'
+    v: '21.6'
+    conf: high
+    unit: V
+  charge_time_h:
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 297
+    quote: '   Charging Time                   4.5±0.5h'
+    v: 4.5±0.5
+    conf: high
+    unit: h
+  runtime_min:
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 295
+    quote: '   Running Time                    Floor Washer: 25~40 mins/Vacuum Cleaner: 25~65 mins'
+    v: 'Floor Washer: 25~40 mins/Vacuum Cleaner: 25~65 mins'
+    conf: high
+    unit: min
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 467
+    quote: '                                 Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 468
+    quote: '                                 Dry filter and filter net can block large particles and debris,'
+    v: filter net
+    conf: high
+- kind: filter
+  name: Vacuum mesh filter
+  standard_fit:
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 1079
+    quote: Mesh Filter
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Vacuum HEPA filter
+  standard_fit:
+    src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 1097
+    quote: HEPA Filter
+    v: HEPA Filter
+    conf: high
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: 9FWBR220000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8681480454306, fit list
+    quote: 9FWBR220000
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Tineco FLOOR ONE S7 Pro/Floor One i6 Stretch/ SWITCH S6 STRETCH/S7 Flashdry/S6 Stretch Lite/Stretch S6/switch S7 Replacement Brush Roller'
+issues: []
+maintenance:
+- task: Care for the dry filter and roller
+  steps:
+  - After each use, clean and dry the dirty water tank, filters, brush roller and cover.
+  - Lift the dry filter out by the recesses at its sides. Rinse under running water and let it dry completely before fitting it to the tank lid.
+  - Replace the brush roller every eight months.
+  refs:
+  - src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 951
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, filters, brush roller,
+  - src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 952
+    quote: '       brush roller cover completely after each use.'
+  - src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 989
+    quote: '                                     Grasp recessed area on each side of the dry filter and pull'
+  - src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 990
+    quote: '                                     upward. Rinse under running water and must be completely'
+  - src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 992
+    quote: '                                     dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-floor-one-switch-s6-stretch
+    loc: line 1062
+    quote: '     • To maintain optimal performance, replace the brush roller every 8 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-floor-one-switch-s6-stretch
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

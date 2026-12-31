@@ -1,0 +1,108 @@
+kind: model
+id: host-liberator
+brand: host
+family: host-liberator
+name: HOST Liberator dry extraction carpet cleaning machine
+model_number:
+  v: Liberator
+  src: host-liberator-manual
+  loc: line 203
+  quote: '    USING THE LIBERATOR'
+  conf: high
+type: carpet_cleaner
+subtype: power_brush
+use_surface:
+- carpet
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Burnt orange primary filter
+  replacement_name:
+    src: host-liberator-manual
+    loc: line 451
+    quote: so they can only be replaced in the correct order. The lower primary filter is burnt orange. The
+    v: primary filter
+    conf: high
+- kind: filter
+  name: Black secondary filter
+  replacement_name:
+    src: host-liberator-manual
+    loc: line 452
+    quote: upper secondary filter is black.
+    v: secondary filter
+    conf: high
+- kind: filter
+  name: Three-piece fine particle filter
+  replacement_name:
+    src: host-liberator-manual
+    loc: line 458
+    quote: USE EITHER THE 3-PIECE FINE PARTICLE FILTER OR THE HEPA-TYPE FILTER. HEPA-type filters
+    v: 3-PIECE FINE PARTICLE FILTER
+    conf: high
+    note: Use either the three-piece fine particle filter or the HEPA-type filter.
+- kind: filter
+  name: Optional HEPA-type filter
+  replacement_name:
+    src: host-liberator-manual
+    loc: line 458
+    quote: USE EITHER THE 3-PIECE FINE PARTICLE FILTER OR THE HEPA-TYPE FILTER. HEPA-type filters
+    v: HEPA-TYPE FILTER
+    conf: high
+    note: Use either the three-piece fine particle filter or the HEPA-type filter.
+parts: []
+issues:
+- symptom: Liberator does not run
+  causes:
+  - cause: Not plugged in
+    fix: Plug the cord into the wall outlet.
+  - cause: Cord not locked at the back of the machine
+    fix: Twist the pigtail lock cord on the back of the machine.
+  - cause: Switches on but still will not run
+    fix: Return it to the manufacturer or an authorized repair centre (contact your HOST distributor).
+  refs:
+  - src: host-liberator-manual
+    loc: line 606
+    quote: ' Liberator does not run.                         Liberator is not plugged into wall plug.         Plug Liberator cord into wall plug.'
+maintenance:
+- task: Break in new brushes
+  interval: null
+  parts_needed: []
+  steps:
+  - Run the Liberator on a hard surface for three minutes before first use.
+  refs:
+  - src: host-liberator-manual
+    loc: line 205
+    quote: '    first time. To break in brushes, run the Liberator on hard surface for three minutes.'
+- task: Replace the drive belt
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug; remove the Velcro skirt and the gear-case cover (6 screws).
+  - Remove the large-pulley flange (2 screws); cut off the old belt.
+  - Fit the new belt on the small pulley first, then work it onto the large pulley by turning the brushes by hand.
+  - Refit flange, cover and skirt.
+  refs:
+  - src: host-liberator-manual
+    loc: line 476
+    quote: 1. Disconnect Liberator from power.                   5. Cut damaged belt with scissors and
+- task: Clean the motor vents and motor filter
+  interval: null
+  parts_needed: []
+  steps:
+  - Vacuum the vents on the lower back often.
+  - Remove the cover plates and rinse or vacuum the foam filter; let it dry fully before refitting.
+  refs:
+  - src: host-liberator-manual
+    loc: line 504
+    quote: '     kept free of any buildup. Failure to keep the filter clean could cause the Liberator'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- host-liberator-manual
+status: partial
+todo:
+- The manual gives no wattage, weight, brush width or hopper capacity, and no part numbers.
+- The manual says 'Do not use as a wet vacuum' and 'Do not use the Liberator to clean stairs'.
+- 'Unverified: the cleaning-method claim has no full line that names only this model, so it is not kept.'

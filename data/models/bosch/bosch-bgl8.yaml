@@ -1,0 +1,65 @@
+kind: model
+id: bosch-bgl8
+brand: bosch
+family: bosch-serie8-bgl8
+name: Bosch Serie 8 BGL8 bagged canister
+model_number:
+  v: BGL 8
+  src: bosch-bgl8-manual
+  loc: line 21
+  quote: '    BGL 8...'
+  conf: high
+type: canister
+region: EU
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Dust bag pack with micro-hygiene filter
+  part_number:
+    src: bosch-bgl8-manual
+    loc: line 335
+    quote: ' A                         A Dust bag BBZ41GXXLP'
+    v: BBZ41GXXLP
+    conf: high
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: bosch-bgl8-manual
+    loc: line 804
+    quote: "                              \x87 Clean the motor protection ﬁlter"
+    v: motor protection ﬁlter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the motor protection filter
+  steps:
+  - Tap out loose dirt.
+  - If the filter is very dirty, rinse it and let it dry for at least 24 hours.
+  refs:
+  - src: bosch-bgl8-manual
+    loc: line 804
+    quote: "                              \x87 Clean the motor protection ﬁlter"
+  - src: bosch-bgl8-manual
+    loc: line 805
+    quote: '                                by tapping out the dirt.'
+  - src: bosch-bgl8-manual
+    loc: line 806
+    quote: "                              \x87 If it is very dirty, the motor pro-"
+  - src: bosch-bgl8-manual
+    loc: line 808
+    quote: '                                tection ﬁlter should be rinsed.'
+  - src: bosch-bgl8-manual
+    loc: line 810
+    quote: '                                The ﬁlter must then be left to dry'
+  - src: bosch-bgl8-manual
+    loc: line 811
+    quote: '                                for at least 24 hours.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bosch-bgl8-manual
+status: stub
+todo:
+- "The guide covers the BGL 8 series. Check the full model code on your vacuum before ordering parts."

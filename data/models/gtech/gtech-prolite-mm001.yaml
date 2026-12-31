@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: gtech-prolite-mm001
+brand: gtech
+name: Gtech ProLite MM001
+model_number:
+  v: MM001
+  conf: high
+  quote: ProLite MM001 Manual
+  src: gtech-web-prolite-mm001-20261211
+  loc: line 274
+type: handheld
+type_basis:
+  v: Handheld Vacuum Cleaner
+  src: gtech-web-prolite-mm001-20261211
+  loc: line 274 and title
+  quote: ProLite MM001 Manual
+  conf: high
+sources:
+- gtech-web-prolite
+- gtech-web-prolite-mm001-20261211
+status: stub
+family: gtech-prolite-mm001-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: gtech-web-prolite
+    loc: line 276, model line 274
+    quote: Battery Voltage     14.4V
+    conf: high
+  charge_time_h:
+    v: '2'
+    unit: h
+    src: gtech-web-prolite
+    loc: line 279, model line 274
+    quote: Charging Time     2 Hours
+    conf: high
+  weight_kg:
+    v: '0.97'
+    unit: kg
+    src: gtech-web-prolite
+    loc: line 281, model line 274
+    quote: Weight     0.97kg
+    conf: high
+  battery:
+    v: Rechargeable Li-ion battery
+    src: gtech-web-prolite
+    loc: line 277, model line 274
+    quote: Battery Type     Rechargeable Li-ion battery
+    conf: high
+consumables:
+- kind: bag
+  name: Triple-filtered bags
+  standard_fit:
+    src: gtech-web-prolite-mm001-20261211
+    loc: line 174
+    quote: 'Triple-Filtered Dust Bags: Hygienic contained disposal'
+    v: Triple-Filtered Dust Bags
+    conf: high

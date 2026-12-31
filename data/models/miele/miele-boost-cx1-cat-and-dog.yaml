@@ -1,0 +1,149 @@
+kind: model
+id: miele-boost-cx1-cat-and-dog
+brand: miele
+family: miele-boost-cx1
+name: Miele Boost CX1 Cat & Dog
+model_number:
+  v: SNCE0
+  src: miele-fs-11735550-20261206
+  loc: line 13
+  quote: '                                          Product type                                      SNCE0'
+  conf: high
+type: canister
+type_basis:
+  v: canister vacuum cleaners
+  src: miele-fs-11735550-20261206
+  loc: lines 13 and 2
+  quote: '                                          Product type                                      SNCE0'
+  conf: high
+region: US
+variants:
+- label: Obsidian Black
+  number:
+    v: '11735550'
+    src: miele-fs-11735550-20261206
+    loc: line 8
+    quote: '                                          Manufacturer material number                      11735550'
+    conf: high
+  ean:
+    v: '4002516420019'
+    src: miele-fs-11735550-20261206
+    loc: line 4
+    quote: '                                         EAN: 4002516420019 / Material number: 11735550 /'
+    conf: high
+specs:
+  width_in:
+    v: 15 3/4
+    unit: in
+    conf: high
+    quote: '                                          Width in inches (mm)                              15 3/4 (400)'
+    src: miele-fs-11735550-20261206
+    loc: line 43
+  motor_power_w:
+    v: '1200'
+    src: miele-fs-11735550-20261206
+    loc: line 41
+    quote: '                                          Power                                             1200'
+    conf: high
+  weight_lb:
+    v: '18'
+    src: miele-fs-11735550-20261206
+    loc: line 46
+    quote: '                                          Weight in lbs (kg)                                18 (7.8)'
+    conf: high
+    unit: lb
+  weight_kg:
+    v: '7.8'
+    src: miele-fs-11735550-20261206
+    loc: line 46
+    quote: '                                          Weight in lbs (kg)                                18 (7.8)'
+    conf: high
+    unit: kg
+  cord_length_ft:
+    v: '21'
+    src: miele-fs-11735550-20261206
+    loc: line 31
+    quote: '                                          Cord length in ft (m)                             21 (6.5)'
+    conf: high
+    unit: ft
+  operating_radius_ft:
+    v: '32'
+    src: miele-fs-11735550-20261206
+    loc: line 29
+    quote: '                                          Operating radius in ft (m)                        32 (10)'
+    conf: high
+    unit: ft
+  dust_cup_capacity:
+    v: '0.04'
+    src: miele-fs-11735550-20261206
+    loc: line 37
+    quote: '                                          Dustbag volume in cu. ft. (l)                     0.04 (1.0)'
+    conf: high
+    unit: cu. ft.
+  filtration:
+    v: HEPA AirClean filter
+    src: miele-fs-11735550-20261206
+    loc: line 35
+    quote: '                                          Exhaust filter                                    HEPA AirClean filter'
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    v: HEPA AirClean filter
+    src: miele-fs-11735550-20261206
+    loc: line 35
+    quote: '                                          Exhaust filter                                    HEPA AirClean filter'
+    conf: high
+parts: []
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    quote: '                                          Upholstery nozzle                                 •'
+    src: miele-fs-11735550-20261206
+    loc: line 48
+- name: Crevice nozzle
+  standard: true
+  ref:
+    quote: '                                          Crevice nozzle                                    •'
+    src: miele-fs-11735550-20261206
+    loc: line 49
+- name: Dust brush
+  standard: true
+  ref:
+    quote: '                                          Dust brush                                        •'
+    src: miele-fs-11735550-20261206
+    loc: line 50
+- name: Floorhead (US material 11735550)
+  standard: true
+  part_number:
+    v: SBD 365-3
+    conf: high
+    quote: '                                          Floorhead SBD 365-3                               •'
+    src: miele-fs-11735550-20261206
+    loc: line 51
+  ref:
+    quote: '                                          Manufacturer material number                      11735550'
+    src: miele-fs-11735550-20261206
+    loc: line 8
+- name: Turbobrush (US material 11735550)
+  standard: true
+  part_number:
+    v: STB 305-3
+    conf: high
+    quote: '                                          Turbobrush STB 305-3                              •'
+    src: miele-fs-11735550-20261206
+    loc: line 53
+  ref:
+    quote: '                                          Manufacturer material number                      11735550'
+    src: miele-fs-11735550-20261206
+    loc: line 8
+inherit_from_family: true
+sources:
+- miele-fs-11735550
+- miele-oi-11882410
+- miele-fs-11735550-20261206
+status: partial
+todo:
+- Miele’s figures in pounds and kilograms do not agree exactly. The weight shown is the one Miele gives in pounds.

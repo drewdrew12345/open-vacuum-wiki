@@ -1,0 +1,24 @@
+kind: lineage_set
+id: lineage-narwal
+brand: narwal
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: narwal-freo
+  to: narwal
+  rel: brand_of
+  evidence:
+  - src: narwal-freo-manual
+    loc: p.1
+    quote: User’s Manual Narwal FREO Robot Vacuum and Mop Model
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: narwal-freo
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: narwal-freo-manual
+    loc: p.1
+    quote: 'User’s Manual Narwal FREO Robot Vacuum and Mop Model: YJCC012'
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (narwal-freo-manual); type robot'

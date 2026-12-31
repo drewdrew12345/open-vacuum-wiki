@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: atrix-ahc-1
+brand: atrix
+name: Atrix AHC-1
+model_number:
+  v: "AHC-1"
+  src: atrix-ahc-1-pdp-20261218
+  loc: line 86
+  quote: "The Atrix Turbo RED Canister Vacuum AHC-1 is the perfect HEPA vacuum for your home or office. This HEPA vacuum features three levels of filtration, an easy pull HEPA canister, variable speed motor, and 20’ auto retractable cord."
+  conf: high
+  retrieved: '2026-12-18'
+  note: "Model number as printed in the visible short description."
+type: canister
+type_basis:
+  v: "Canister"
+  src: atrix-ahc-1-pdp-20261218
+  loc: line 86
+  quote: "The Atrix Turbo RED Canister Vacuum AHC-1 is the perfect HEPA vacuum for your home or office. This HEPA vacuum features three levels of filtration, an easy pull HEPA canister, variable speed motor, and 20’ auto retractable cord."
+  conf: high
+  retrieved: '2026-12-18'
+  note: "The visible short description names this machine a canister vacuum."
+specs:
+  filtration:
+    v: HEPA
+    src: atrix-ahc-1-pdp-20261218
+    loc: line 86
+    quote: The Atrix Turbo RED Canister Vacuum AHC-1 is the perfect HEPA vacuum for your home or office. This HEPA vacuum features three levels of filtration, an easy pull HEPA canister, variable speed motor, and 20’ auto retractable cord.
+    conf: high
+    note: Atrix describes three levels of filtration.
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: atrix-ahc-1-pdp-20261218
+    loc: line 86
+    quote: The Atrix Turbo RED Canister Vacuum AHC-1 is the perfect HEPA vacuum for your home or office. This HEPA vacuum features three levels of filtration, an easy pull HEPA canister, variable speed motor, and 20’ auto retractable cord.
+    conf: high
+    note: Retracts automatically.
+maintenance:
+- task: Clean the motor filter
+  steps:
+  - Check the motor filter in the bag compartment if suction drops. Clean it at least twice a year when dirty.
+  - Lift out the holder and open it. Rinse the filter with warm water, then let it dry fully without a hair dryer before refitting it.
+  refs:
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 315
+    quote: ' 1. The motor filter can be found in the'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 316
+    quote: '     dust bag container. It protects the'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 317
+    quote: '     motor from dust and should be'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 318
+    quote: '     cleaned at least twice a year when it'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 319
+    quote: '     is dirty, or if suction force is'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 320
+    quote: '     reduced.'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 327
+    quote: ' 2.    Pull the filter holder up out of the vacuum cleaner.'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 328
+    quote: ' 3. Open the filter holder, and remove the filter. Rinse the filter in'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 329
+    quote: '       warm water, and allow it to dry completely. Do not use a hair'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 330
+    quote: '       dryer or similar to dry the filter.'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 331
+    quote: ' 4. Return the filter to the holder, and replace the filter holder in'
+  - src: atrix-ahc-1-manual-20261230
+    loc: line 332
+    quote: '       the vacuum cleaner.'
+sources:
+- atrix-ahc-1-manual-20261230
+- atrix-ahc-1-pdp-20261218
+status: stub
+family: atrix-ahc-1-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA bags, two-pack
+  part_number:
+    v: AHC-2
+    src: atrix-ahc-1-pdp-20261218
+    loc: line 106
+    quote: AHC-2- HEPA Bag (2 bags)
+    conf: high
+- kind: filter
+  name: HEPA motor exhaust filter
+  part_number:
+    v: AHC-21
+    src: atrix-ahc-1-pdp-20261218
+    loc: line 107
+    quote: AHC-21- HEPA Exhaust Motor Filter
+    conf: high
+- kind: filter
+  name: Internal pre-motor filter
+  part_number:
+    v: AHC-8
+    src: atrix-ahc-1-pdp-20261218
+    loc: line 109
+    quote: AHC-8- Internal Premotor Filter
+    conf: high

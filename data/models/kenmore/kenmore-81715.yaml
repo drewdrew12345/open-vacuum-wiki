@@ -1,0 +1,78 @@
+kind: model
+id: kenmore-81715
+brand: kenmore
+family: kenmore-8-series
+name: Kenmore Elite 81715
+model_number:
+  v: '81715'
+  src: kenmore-81715-manual
+  loc: line 15
+  quote: 'Model/Modelo/Modèle: 81715'
+  conf: high
+type: canister
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Dust Bag (2-pack)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-81715-manual
+    loc: line 212
+    quote: Dust Bag (2-pack)               20-53291     20-53291
+    v: 20-53291
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: bag
+  name: Dust Bag (6-pack)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-81715-manual
+    loc: line 213
+    quote: Dust Bag (6-pack)               20-53292     20-53292
+    v: 20-53292
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-81715-manual
+    loc: line 214
+    quote: HEPA Media Exhaust Filter       20-53296     20-53296
+    v: 20-53296
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Motor Safety Filter
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: kenmore-81715-manual
+    loc: line 215
+    quote: Motor Safety Filter             20-81002     20-81002
+    v: 20-81002
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-81715-manual
+    loc: line 965
+    quote: '                                             NEVER REUSE A DUST BAG.'
+inherit_from_family: false
+sources:
+- kenmore-81715-manual
+status: stub

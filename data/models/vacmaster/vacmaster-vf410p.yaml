@@ -1,0 +1,100 @@
+kind: model
+tier: A
+id: vacmaster-vf410p
+brand: vacmaster
+name: Vacmaster 4g Jobsite Wet/Dry Vac
+model_number:
+  v: VF410P
+  src: vacmaster-vf410p-oem-20261210
+  quote: '                VF410P'
+  conf: high
+  loc: line 11
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 131
+  quote: VF410P | 4g Jobsite Wet/Dry Vac
+  conf: high
+subtype: portable
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vf410p-oem-20261210
+- vacmaster-cleva-us-vacmaster-collection
+status: stub
+family: vacmaster-vf410p-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vf410p-oem-20261210
+    loc: line 186
+    quote: '                      E     Cartridge Filter………………………...             1'
+    v: Cartridge Filter
+    conf: high
+- kind: bag
+  name: Dust Bag
+  standard_fit:
+    src: vacmaster-vf410p-oem-20261210
+    loc: line 188
+    quote: '                      G     Dust Bag ……..…………………….…                  1'
+    v: Dust Bag
+    conf: high
+- kind: filter
+  name: Foam Sleeve Filter
+  standard_fit:
+    src: vacmaster-vf410p-oem-20261210
+    loc: line 189
+    quote: '                      H     Foam Sleeve Filter ……..…………....          1'
+    v: Foam Sleeve Filter
+    conf: high
+- kind: bag
+  name: Dust filter bags 3-pack
+  part_number:
+    v: VFDB
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629154583, fit list
+    quote: VFDB
+    conf: high
+  replacement_name:
+    v: Vacmaster Dust Filter Bags 3-pack for 4 Gallon Wet/Dry Vacuum, VFDB
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629154583, fit list
+    quote: Vacmaster Dust Filter Bags 3-pack for 4 Gallon Wet/Dry Vacuum, VFDB
+    conf: high
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: VFF21
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629220119, fit list
+    quote: VFF21
+    conf: high
+  replacement_name:
+    v: Vacmaster Foam Wet Filter - Small for Wet/Dry Vacuums, VFF21
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629220119, fit list
+    quote: Vacmaster Foam Wet Filter - Small for Wet/Dry Vacuums, VFF21
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vf410p-oem-20261210
+    loc: line 417
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vf410p-oem-20261210
+    loc: line 418
+    quote: 3. Allow filter to air dry before installing and using again.
+specs:
+  tank_capacity_gal:
+    v: '4'
+    unit: gal
+    src: vacmaster-vf410p-oem-20261210
+    loc: line 9
+    quote: '        4 Gallon / 15.14 Liter'
+    conf: high
+    note: Nominal tank size.

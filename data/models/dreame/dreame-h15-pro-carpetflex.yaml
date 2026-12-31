@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: dreame-h15-pro-carpetflex
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H15 Pro CarpetFlex Wet Dry Vacuum
+model_number:
+  v: H15 Pro CarpetFlex
+  src: dreame-us-h15-pro-carpetflex-20261210
+  loc: p.1
+  quote: Experience whole-home deep cleaning with Dreame H15 Pro CarpetFlex—a wet dry vacuum that glides smoothly across tile, hardwood, vinyl, and carpet. It effortlessly tackles daily dust, stubborn spills, and even pet hair—delivering optimal cleaning results in a single pass.
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: wet dry
+  src: dreame-us-h15-pro-carpetflex-20261210
+  loc: p.1
+  quote: Experience whole-home deep cleaning with Dreame H15 Pro CarpetFlex—a wet dry vacuum that glides smoothly across tile, hardwood, vinyl, and carpet. It effortlessly tackles daily dust, stubborn spills, and even pet hair—delivering optimal cleaning results in a single pass.
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: 23,000
+    unit: Pa
+    src: dreame-us-h15-pro-carpetflex-20261121
+    loc: line 693
+    quote: With 23,000Pa* of suction power, H15 Pro CarpetFlex easily tackles everyday messes and stubborn dirt lodged deep in the carpet fibers.
+    conf: high
+    note: Measured by GTT Surface Cleaning & Air Treatment Laboratory.
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Rinse and replace the filter
+  steps:
+  - Rinse a dirty filter with clean water. Let it dry completely before reuse.
+  - Replace the filter every 3 to 6 months.
+  refs:
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 324
+    quote: '     Press and hold the voice prompt button and the self-cleaning button for 3 seconds to restore   • If the filter is dirty, rinse it with clean water and dry it completely before use.'
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 325
+    quote: '     factory settings.                                                                              • Replacing the filter every 3 to 6 months is recommended.'
+- task: Maintain the brush roller
+  steps:
+  - Pull the roller out by its handle. Clear debris with the cleaning brush, rinse the roller and let it dry completely.
+  - Replace the brush roller every 3 to 6 months.
+  refs:
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 335
+    quote: '      Remove the used water tank, gently wipe the tube and the dirt sensor with a wet cloth   1. Pull the handle to remove the roller brush.   2. Use the provided cleaning brush to clean'
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 336
+    quote: '      before use.                                                                                                                              the roller brush, then rinse the roller brush'
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 337
+    quote: '                                                                                                                                               with clean water and dry it completely.'
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 342
+    quote: '                                                                                              3. Replacing the roller brush every 3 to 6       4. Use a coin to turn the locking knobs on'
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 343
+    quote: '                                                                                              months is recommended.                           the roller brush cover to remove the cover.'
+- task: Clean the suction inlet
+  steps:
+  - Wipe the inlet. Do not rinse the brush assembly.
+  refs:
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 348
+    quote: '                                                                                              5. Wipe the suction inlet with a dry cloth       6. Re-install the roller brush until you hear'
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 349
+    quote: '                                                                                              or wet tissue. Do not rinse the brush            a click. Re-lock the roller brush cover.'
+  - src: dreame-h15-pro-carpetflex-manual-20261230
+    loc: line 350
+    quote: '                                                                                              assembly with water.'
+sources:
+- dreame-h15-pro-carpetflex-manual-20261230
+- dreame-us-h15-pro-carpetflex-20261121
+- dreame-auto-catalogue
+- dreame-auto-h15-pro-carpetflex
+- dreame-browser-h15-pro-carpetflex-wet-dry-vacuum-20261105
+- dreame-us-h15-pro-carpetflex-20261210
+- amazon-replacement-dreame-h15-pro-carpetflex-kit-20261229
+status: stub
+consumables:
+- kind: filter
+  name: Filters in the H15 Pro CarpetFlex kit
+  replacement_name:
+    v: Accessory Cleaning Kit
+    src: amazon-replacement-dreame-h15-pro-carpetflex-kit-20261229
+    loc: line 629
+    quote: This Accessory Cleaning Kit (Carpet Brush*1, Hard Floor Bursh*1, Filter*2) is perfectly compatible with Dreame H15 Pro CarpetFlex Wet Dry Vacuum—keep your device clean and efficient!
+    conf: high
+    note: The kit includes two filters.
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100002358'
+    src: dreame-auto-catalogue
+    loc: store record 14971674100084
+    quote: '20010100002358'
+    conf: high
+  notes: 'Store title: Dreame Accessory Cleaning Kit for H15 Pro CarpetFlex'

@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: vacmaster-voc508s
+brand: vacmaster
+name: Vacmaster VOC508S Household Wet/Dry Vacuum
+model_number:
+  v: VOC508S
+  src: vacmaster-voc508s-oem-20261210
+  quote: '                 VOC508S 1101'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '5'
+    src: vacmaster-voc508s-oem-20261210
+    loc: line 10
+    quote: '                   5 Gallon'
+    conf: high
+    unit: 'gal'
+sources:
+- vacmaster-cleva-collection-p12-20261204
+- vacmaster-voc508s-oem-20261210
+status: stub
+family: vacmaster-voc508s-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: '551002118'
+    src: vacmaster-voc508s-oem-20261210
+    loc: line 693
+    quote: ' 16      551002118      Foam Wet Filter                     1.0'
+    conf: high
+    note: For version VOC508S 1101.
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '551030114'
+    src: vacmaster-voc508s-oem-20261210
+    loc: line 694
+    quote: ' 17      551030114      Cartridge Filter                    1.0'
+    conf: high
+    note: For version VOC508S 1101.
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Outside the living area, gently tap or brush dirt off the cartridge. If the filter is wet, air-dry it for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-voc508s-oem-20261210
+    loc: line 591
+    quote: 3. Clean the cartridge filter by gently tapping or brushing dirt off. Cleaning should not be done
+  - src: vacmaster-voc508s-oem-20261210
+    loc: line 592
+    quote: '   indoors in living areas. For optimal performance a new filter is recommended.'
+  - src: vacmaster-voc508s-oem-20261210
+    loc: line 594
+    quote: 5. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

@@ -1,0 +1,68 @@
+kind: model
+tier: A
+id: bosch-bch3p210
+brand: bosch
+name: Bosch BCH3P210 Serie 4 Akku-Staubsauger Flexxo 21.6V Silber
+model_number:
+  v: BCH3P210
+  src: bosch-bch3p210-spec-it-20261211
+  loc: line 55
+  quote: BCH3P210
+  conf: high
+type: stick
+type_basis:
+  v: scopa elettrica
+  src: bosch-bch3p210-spec-it-20261211
+  loc: lines 55 and 9
+  quote: BCH3P210
+  conf: high
+sources:
+- bosch-de-bch3p210
+- bosch-bch3p210-spec-it-20261211
+status: stub
+family: bosch-bch3p210-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  sound_dba:
+    v: '82'
+    unit: dB
+    conf: high
+    quote: '                                                                                   Rumorosità: .............................................................. 82 dB(A) re 1pW'
+    src: bosch-bch3p210-spec-it-20261211
+    loc: line 31
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '50'
+    unit: min
+    conf: high
+    quote: '                                                                                   Tempo massimo di utilizzo: ...................................................... 50 min'
+    src: bosch-bch3p210-spec-it-20261211
+    loc: line 33
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacità contenitore polvere: 0.4 l'
+    src: bosch-bch3p210-spec-it-20261211
+    loc: line 78
+  battery:
+    src: bosch-bch3p210-spec-it-20261211
+    loc: line 19
+    quote: '                                                                                   Tipo di batteria: ......................................................................... Li-Ion'
+    v: Li-Ion
+    conf: high
+  charge_time_h:
+    src: bosch-bch3p210-spec-it-20261211
+    loc: line 79
+    quote: '- Tempo di ricarica: 4-5 ore'
+    v: 4-5
+    conf: high
+    unit: h
+  voltage_v:
+    src: bosch-bch3p210-spec-it-20261211
+    loc: line 54
+    quote: 21.6V, Argento
+    v: '21.6'
+    conf: high
+    unit: V

@@ -1,0 +1,2278 @@
+# Vax family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: vax
+note: >-
+  Vax (UK) family checklist. Coverage 1 (2026-11-04) used Vax UK category pages (upright, cordless, carpet; product pages skipped because robots.txt
+  sets Crawl-delay 30), archived Vax pages on the Wayback Machine (2018), Manua.ls Vax vacuum manuals index pages 1-4, Amazon.co.uk search titles (discovery only), and Wikipedia
+  'Vax (brand)'. Coverage 2 (2026-11-06) adds manuals.co.uk vacuum-cleaner index pages 1-6 and Wayback copies of Vax UK cylinder/upright/cordless/handheld (2016) and carpet-washer (2018)
+  category pages. Coverage 3 (2026-11-07) adds Vax Australia OEM Magento catalog: live vax.com.au seo_sitemap category pages 1-4 (robots Allow /*?p=, Crawl-delay 30 honoured; not a production-root GET)
+  and Wayback id_ 2013 bagless-cylinder / uprights category pages. Types are unknown unless the cited page itself names upright/cylinder/handheld/handstick/carpet cleaner/wet & dry. No specs from non-OEM pages. Skipped with note: ManualsLib HTTP 403,
+  Amazon.co.uk search HTTP 503, manymanuals/guidessimo/espares/device.report HTTP 403, Argos already blocked, live vax.co.uk/cylinder 404. Steam, window-vac, pressure-washer and Pure Air
+  names excluded. Colour-suffix series titles without a full SKU (e.g. W87-DV) and refurbished RB suffixes of an already-listed SKU were not added. No Vax robot vacuums were found. AU VX codes that may be the same machine as an already-listed UK letter code, colour-W suffixes of a listed AU SKU, and carpet/steam/floor-cleaner names were not added. Coverage 4 (2026-11-13): Internet Archive item pages plus hosted DjVu OCR for historic U91-PF, U88-VU-RA, U89-VU-RA, U89-AS, V-118SP, V-118, K-010, K-011, VZL-101, H89-12V-B-A. Held: V-008 SP / V-082 / V-060 IA titles vs DEC VAX computer OCR (title/OCR mismatch); VZL-6013A OCR prints VZL-401 AA Magnum; VCU-03 OCR is Tesco VCU10P; VCC-03 OCR prints VCC-08; VC-1002 model line garbled; VSTGM1200 steam cleaner; U86-PM OCR is U86-FN-Pe Flair Easy-Store carpet washer; Rapide VX30 / V-095 carpet washers (model numbers not printed cleanly); U87-VU truncated in the U88-VU-RA OCR; VCZR1600 remains the coverage-3 Zen-family hold. Coverage 5 (2026-11-18): Internet Archive item pages plus hosted DjVu OCR for V-041, V-042, V-008T, V-008, V-008SP, V-128, V-116B. Live vax.co.uk category recapture (Crawl-delay 30) found no new SKUs; Manua.ls vacuum index p.5–p.6 recapture found only Window Vac VRS1WV (excluded). Held: V-046 / V-002 / V-006B title/OCR computer mismatches; V-076 title vs robotic-cleaner OCR; V-037 / V-122 FloorMate hard-floor vac-mop; V-020(U) series vs existing V-020PU/TC; U87-ZM-P title vs U87-ZM series PF/F/R accessory lines; C88-VC-P-S / V2000S vs existing C88-VC; V-040 OCR HTTP 599; coverage-4 DEC-OCR identifiers for V-008 SP / V-082 / V-060 remain held (this run's manualsbase-id-462492 vacuum OCR is a different identifier). Discovery only; no specs taken. Coverage 6 (2026-11-20): live Vax UK out-of-stock product pages (Crawl-delay 30), library.vax.co.uk user-guide PDFs, and Internet Archive DjVu OCR for codes absent from the checklist. Held URL-only VRS14W/VRS15W, Gator 12V without a printed code, VRS11/VRS12 series vs VRS12A, manuals-index DryVax and WashV mashups, IA title/OCR mismatches, AU HTTP 500 pages, partmaster/espares HTTP 403, and robots-disallowed Blade 5 paths.
+sources:
+  vax-amazon-uk-search-vax-carpet-cleaner:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=vax+carpet+cleaner
+  vax-amazon-uk-search-vax-cordless-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=vax+cordless+vacuum
+  vax-amazon-uk-search-vax-spotwash:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=vax+spotwash
+  vax-amazon-uk-search-vax-upright-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=vax+upright+vacuum
+  vax-amazon-uk-search-vax-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.co.uk/s?k=vax+vacuum
+  vax-manua-ls-vc-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/vax
+  vax-manua-ls-vc-p2:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/vax?p=2
+  vax-manua-ls-vc-p3:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/vax?p=3
+  vax-manua-ls-vc-p4:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/vax?p=4
+  vax-wayback-vacuums-2018:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20180101000000/https://www.vax.co.uk/vacuum-cleaners
+  vax-web-cat-carpet:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/carpet-cleaners-and-washers
+  vax-web-cat-cordless:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vacuum-cleaners/cordless-vacuum-cleaners
+  vax-web-cat-upright:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vacuum-cleaners/upright-vacuum-cleaners
+  vax-wp-vax-brand:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Vax_(brand)
+  vax-manuals-co-uk-vc-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/vax
+  vax-manuals-co-uk-vc-p2:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/vax?p=2
+  vax-manuals-co-uk-vc-p3:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/vax?p=3
+  vax-manuals-co-uk-vc-p4:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/vax?p=4
+  vax-manuals-co-uk-vc-p5:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/vax?p=5
+  vax-manuals-co-uk-vc-p6:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/vax?p=6
+  vax-wayback-carpet-2018:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20180110124247/https://www.vax.co.uk/carpet-cleaners-and-washers
+  vax-wayback-cordless-2016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20151231133328/https://www.vax.co.uk/vacuum-cleaners/cordless-vacuum-cleaners
+  vax-wayback-cylinder-2016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20151229162241/https://www.vax.co.uk/vacuum-cleaners/cylinder-vacuum-cleaners
+  vax-wayback-handheld-2016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20151226183431/https://www.vax.co.uk/vacuum-cleaners/handheld-vacuum-cleaners
+  vax-wayback-upright-2016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20160106145814/https://www.vax.co.uk/vacuum-cleaners/upright-vacuum-cleaners
+  vax-au-seo-sitemap-cat-p1:
+    kind: maker_document
+    era: current
+    url: https://www.vax.com.au/catalog/seo_sitemap/category/
+  vax-au-seo-sitemap-cat-p2:
+    kind: maker_document
+    era: current
+    url: https://www.vax.com.au/catalog/seo_sitemap/category/?p=2
+  vax-au-seo-sitemap-cat-p3:
+    kind: maker_document
+    era: current
+    url: https://www.vax.com.au/catalog/seo_sitemap/category/?p=3
+  vax-au-wayback-2013-bagless-cylinder:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130812232657id_/http://www.vax.com.au/products/bagless-cylinder/
+  vax-au-wayback-2013-uprights:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130812233500id_/http://www.vax.com.au/products/uprights/
+  vax-ia-u91-pf-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-744995
+  vax-ia-u91-pf-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-744995/744995_djvu.txt
+  vax-ia-u88-vu-ra-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-1098686
+  vax-ia-u88-vu-ra-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-1098686/1098686_djvu.txt
+  vax-ia-u89-as-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7443853
+  vax-ia-u89-as-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7443853/7443853_djvu.txt
+  vax-ia-v-118sp-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-1049842
+  vax-ia-v-118sp-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-1049842/1049842_djvu.txt
+  vax-ia-v-118-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-1066559
+  vax-ia-v-118-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-1066559/1066559_djvu.txt
+  vax-ia-k-011-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-722518
+  vax-ia-k-011-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-722518/722518_djvu.txt
+  vax-ia-vzl-101-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7411486
+  vax-ia-vzl-101-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7411486/7411486_djvu.txt
+  vax-ia-h89-12v-b-a-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7444493
+  vax-ia-h89-12v-b-a-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7444493/7444493_djvu.txt
+  vax-ia-v-041-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsbase-id-462487
+  vax-ia-v-041-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsbase-id-462487/462487_djvu.txt
+  vax-ia-v-042-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsbase-id-462488
+  vax-ia-v-042-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsbase-id-462488/462488_djvu.txt
+  vax-ia-v-008t-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsbase-id-462491
+  vax-ia-v-008t-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsbase-id-462491/462491_djvu.txt
+  vax-ia-v-008-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsbase-id-462492
+  vax-ia-v-008-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsbase-id-462492/462492_djvu.txt
+  vax-ia-v-128-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7450582
+  vax-ia-v-128-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7450582/7450582_djvu.txt
+  vax-ia-v-116b-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7437881
+  vax-ia-v-116b-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7437881/7437881_djvu.txt
+  vax-uk-u88-t1-s-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/u88-t1-s-power-upright-vacuum-cleaner
+  vax-uk-u88-t4-p-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/u88-t4-p-upright-vacuum-cleaner
+  vax-uk-u87-t3-p-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/u87-t3-p
+  vax-uk-c88-vc-b-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vax-c88-vc-b-cylinder-vacuum-cleaner
+  vax-uk-c87-vc-b-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vax-c87-vc-b-cylinder-vacuum-cleaner-3651
+  vax-uk-c86-vc-t-b-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/c86-vc-tb-v2000-cylinder-vacuum-cleaner
+  vax-uk-vcc-08a-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vcc-08a-vacuum-cleaner
+  vax-uk-vct-01-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vct-01-vacuum-cleaner
+  vax-uk-vct-02-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vct-02-vacuum-cleaner
+  vax-uk-vct-03-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vct-03-110v-vacuum-cleaner
+  vax-uk-clbn-egtk-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vax-onepwr-edge-dual-pet-car-cordless-upright-vacuum-cleaner
+  vax-uk-vcc-02-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/vcc-02
+  vax-uk-6121t-20261120:
+    kind: maker_document
+    era: current
+    url: https://www.vax.co.uk/6121t-multifunction-carpet-cleaner-and-washer
+  vax-lib-u88-t2-b-20261120:
+    kind: maker_document
+    era: historic
+    url: https://library.vax.co.uk/resource/890/u88-t2-b-user-guide/user-guide
+  vax-lib-slimvac-vrs703-20261120:
+    kind: maker_document
+    era: historic
+    url: https://library.vax.co.uk/resource/1344/slimvac-user-guide-/user-guide
+  vax-lib-clsv-b4pc-20261120:
+    kind: maker_document
+    era: historic
+    url: https://library.vax.co.uk/resource/1670/blade-4-classic/user-guide
+  vax-lib-clsv-hpka-20261120:
+    kind: maker_document
+    era: historic
+    url: https://library.vax.co.uk/resource/1655/clsv-hp/user-guide
+  vax-ia-vzl-6011-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7448634
+  vax-ia-vzl-6011-ocr-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7448634/7448634_djvu.txt
+  vax-ia-v-008sc-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7437651
+  vax-ia-v-008sc-ocr-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7437651/7437651_djvu.txt
+  vax-ia-vrs9c-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-852327
+  vax-ia-vrs9c-ocr-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-852327/852327_djvu.txt
+  vax-ia-c88-t1-bp-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-1020352
+  vax-ia-c88-t1-bp-ocr-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-1020352/1020352_djvu.txt
+  vax-ia-u90-cx-p-a-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-916296
+  vax-ia-u90-cx-p-a-ocr-20261120:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-916296/916296_djvu.txt
+  vax-uk-support-handvac-pro-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/handheld-cleaner/handvac-pro
+  vax-uk-support-washvax-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/carpet-and-hard-floor-cleaners/all-carpet-cleaners/canister/washvax
+  vax-uk-support-spotwash-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/carpet-and-hard-floor-cleaners/spot-and-area-washers/corded-spot-area-washer/spotwash
+  vax-uk-support-multi-function-range-3-in-1-multifunction-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/carpet-and-hard-floor-cleaners/all-carpet-cleaners/canister/multi-function-range/3-in-1-multifunction
+  vax-uk-support-air-cylinder-range-air-stretch-cylinder-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/air-cylinder-range/air-stretch-cylinder-series
+  vax-uk-support-power-cylinder-range-power-5-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-5
+  vax-uk-support-power-cylinder-range-power-6-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-6
+  vax-uk-support-power-cylinder-range-power-7-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-7
+  vax-uk-support-power-cylinder-range-power-8-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-8
+  vax-uk-support-power-cylinder-range-power-compact-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-compact
+  vax-uk-support-power-cylinder-range-power-midi-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-midi
+  vax-uk-support-power-cylinder-range-power-other-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-other
+  vax-uk-support-power-cylinder-range-power-stretch-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/cylinder-vacuum-cleaners/power-cylinder-range/power-stretch
+  vax-uk-support-air-upright-range2-air-lift-steerable-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/air-upright-range2/air-lift-steerable-series
+  vax-uk-support-air-upright-range2-air-pet-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/air-upright-range2/air-pet-series
+  vax-uk-support-air-upright-range2-air-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/air-upright-range2/air-series
+  vax-uk-support-air-upright-range2-air3-steerable-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/air-upright-range2/air3-steerable-series
+  vax-uk-support-liftout-range-liftout-multi-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/liftout-range/liftout-multi
+  vax-uk-support-liftout-range-liftout-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/liftout-range/liftout-series
+  vax-uk-support-power-upright-range-power-1-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/power-upright-range/power-1-series
+  vax-uk-support-power-upright-range-power-2-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/power-upright-range/power-2-series
+  vax-uk-support-power-upright-range-power-4-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/power-upright-range/power-4-series
+  vax-uk-support-power-upright-range-power-nano-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/corded-vacuum-cleaners/upright-vacuum-cleaners/power-upright-range/power-nano-series
+  vax-uk-support-gator-10-8v-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/handheld-cleaner/gator/10-8v
+  vax-uk-support-gator-12v-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/handheld-cleaner/gator/12v
+  vax-uk-support-blade-blade-24v-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/stick-vac/blade/blade-24v
+  vax-uk-support-cordless-vacuum-onepwr-blade-3-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/stick-vac/cordless-vacuum-onepwr/blade-3
+  vax-uk-support-cordless-vacuum-onepwr-homepro-detect-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/stick-vac/cordless-vacuum-onepwr/homepro-detect-series
+  vax-uk-support-cordless-vacuum-onepwr-pace-series-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/stick-vac/cordless-vacuum-onepwr/pace-series
+  vax-uk-support-slim-vac-slim-vac-22v-20261120:
+    kind: maker_document
+    era: current
+    url: https://support.vax.co.uk/vacuum-cleaners/cordless/stick-vac/slim-vac/slim-vac-22v
+families:
+- family: Historic multifunction wet & dry (numbered models)
+  models:
+  - model: 111 Orange Tub
+    name: Vax 111 Orange Tub
+    src: vax-wp-vax-brand
+  - model: '121'
+    name: Vax 121
+    src: vax-manua-ls-vc-p1
+  - model: 4100E
+    name: Vax 4100E
+    src: vax-manua-ls-vc-p1
+  - model: '6121'
+    name: Vax 6121
+    src: vax-manua-ls-vc-p1
+  - model: '6130'
+    name: Vax 6130
+    src: vax-manua-ls-vc-p1
+  - model: '6131'
+    name: Vax 6131
+    src: vax-manua-ls-vc-p1
+  - model: 6131BLS
+    name: Vax 6131BLS
+    src: vax-manua-ls-vc-p1
+  - model: 6131T
+    name: Vax 6131T
+    src: vax-manua-ls-vc-p1
+  - model: 6140 E
+    name: Vax 6140 E
+    src: vax-manua-ls-vc-p1
+  - model: 6150 SX
+    name: Vax 6150 SX
+    src: vax-manua-ls-vc-p1
+  - model: '6151'
+    name: Vax 6151
+    src: vax-manua-ls-vc-p1
+  - model: 6151 SX
+    name: Vax 6151 SX
+    src: vax-manua-ls-vc-p1
+  - model: '66000'
+    name: Vax Pet Carpet 66000
+    src: vax-manua-ls-vc-p3
+  - model: '7131'
+    name: Vax 7131
+    src: vax-manua-ls-vc-p1
+  - model: '7151'
+    name: Vax 7151
+    src: vax-manua-ls-vc-p1
+  - model: '8131'
+    name: Vax 8131
+    src: vax-manua-ls-vc-p2
+- family: Air uprights and cylinders
+  models:
+  - model: Air3
+    name: Vax Air3
+    src: vax-manua-ls-vc-p1
+  - model: Air3 Agile
+    name: Vax Air3 Agile
+    src: vax-manua-ls-vc-p1
+  - model: Air3 Max
+    name: Vax Air3 Max
+    src: vax-manua-ls-vc-p1
+  - model: Air3 Max Pet
+    name: Vax Air3 Max Pet
+    src: vax-manua-ls-vc-p2
+  - model: Air3 Pet
+    name: Vax Air3 Pet
+    src: vax-manua-ls-vc-p1
+  - model: Air3 Reach
+    name: Vax Air3 Reach
+    src: vax-manua-ls-vc-p4
+  - model: Air Force Pet
+    name: Vax Air Force Pet
+    src: vax-manua-ls-vc-p1
+  - model: Air Revolve
+    name: Vax Air Revolve
+    src: vax-manua-ls-vc-p2
+  - model: Air Total Home
+    name: Vax Air Total Home
+    src: vax-manua-ls-vc-p1
+  - model: Air U87-MAe
+    name: Vax Air U87-MAe
+    src: vax-manua-ls-vc-p2
+  - model: Air U90-MAe
+    name: Vax Air U90-MAe
+    src: vax-manua-ls-vc-p2
+  - model: C89-MA
+    name: Vax Air C89-MA
+    src: vax-manua-ls-vc-p3
+  - model: CCQSAV1P1
+    name: Vax Air CCQSAV1P1
+    src: vax-manua-ls-vc-p1
+  - model: CCQSAV1T1
+    name: Vax Air CCQSAV1T1
+    src: vax-manua-ls-vc-p4
+  - model: H85-AC21-B
+    name: Vax Air Cordless Switch H85-AC21-B
+    src: vax-manua-ls-vc-p2
+  - model: H85-ACH-BA
+    name: Vax Air Cordless H85-ACH-BA
+    src: vax-manua-ls-vc-p4
+  - model: VAMC
+    name: Vax Air Mini VAMC
+    src: vax-manua-ls-vc-p4
+  - model: VAU1200
+    name: Vax Air VAU1200
+    src: vax-manua-ls-vc-p3
+  - model: VCAP1500
+    name: Vax Air Pet VCAP1500
+    src: vax-manua-ls-vc-p3
+  - model: VCAPH1500
+    name: Vax Air Powerhead VCAPH1500
+    src: vax-manua-ls-vc-p3
+  - model: VX55
+    name: Vax Air Reach VX55
+    src: vax-manua-ls-vc-p3
+- family: Air Lift uprights
+  models:
+  - model: Air Lift 2 Pet
+    name: Vax Air Lift 2 Pet
+    src: vax-web-cat-upright
+  - model: Air Lift Steerable Pet Max
+    name: Vax Air Lift Steerable Pet Max
+    src: vax-web-cat-upright
+  - model: CDUP-ADXS
+    name: Vax Air Lift Drive CDUP-ADXS
+    src: vax-manua-ls-vc-p2
+  - model: CDUP-PLXP
+    name: Vax Air Lift 2 CDUP-PLXP
+    src: vax-manua-ls-vc-p1
+  - model: CDUP-PLXS
+    name: Vax Air Lift 2 CDUP-PLXS
+    src: vax-manua-ls-vc-p4
+  - model: U84-AL-Pe
+    name: Vax Air Lift Steerable Pet U84-AL-Pe
+    src: vax-manua-ls-vc-p1
+  - model: UCPMSHV1
+    name: Vax Air Lift Pet Max UCPMSHV1
+    src: vax-amazon-uk-search-vax-vacuum
+- family: Air Stretch
+  models:
+  - model: Air Stretch Ultimate
+    name: Vax Air Stretch Ultimate
+    src: vax-manua-ls-vc-p1
+  - model: CCQSASV1P1
+    name: Vax Air Stretch Pet CCQSASV1P1
+    src: vax-manua-ls-vc-p1
+  - model: U85-AS-Be
+    name: Vax Air Stretch U85-AS-Be
+    src: vax-manua-ls-vc-p1
+  - model: U85-AS-Pme
+    name: Vax Air Stretch U85-AS-Pme
+    src: vax-manua-ls-vc-p1
+  - model: UCUEGEV1
+    name: Vax Air Stretch UCUEGEV1
+    src: vax-manua-ls-vc-p3
+- family: Power uprights and cylinders
+  models:
+  - model: AWU01
+    name: Vax Power Nano AWU01
+    src: vax-manua-ls-vc-p2
+  - model: AWU02
+    name: Vax Power Nano AWU02
+    src: vax-manua-ls-vc-p2
+  - model: C85-P5-Be
+    name: Vax Power 5 C85-P5-Be
+    src: vax-manua-ls-vc-p2
+  - model: C88-CX-H
+    name: Vax Power Midi VX C88-CX-H
+    src: vax-manua-ls-vc-p2
+  - model: C88-P5-P
+    name: Vax Power 5 C88-P5-P
+    src: vax-manua-ls-vc-p3
+  - model: C89-P6-B
+    name: Vax Power 6 C89-P6-B
+    src: vax-manua-ls-vc-p3
+  - model: C89-P6N-P
+    name: Vax Power 6 C89-P6N-P
+    src: vax-manua-ls-vc-p1
+  - model: C89-P7N-T
+    name: Vax Power 7 C89-P7N-T
+    src: vax-manua-ls-vc-p1
+  - model: CCMBPCV1P1
+    name: Vax Power CCMBPCV1P1
+    src: vax-manua-ls-vc-p2
+  - model: CCMBPCV1T1
+    name: Vax Power CCMBPCV1T1
+    src: vax-manua-ls-vc-p1
+  - model: CCMBPDV1P1
+    name: Vax Power CCMBPDV1P1
+    src: vax-manua-ls-vc-p3
+  - model: CCMBPV1P1
+    name: Vax Power CCMBPV1P1
+    src: vax-manua-ls-vc-p2
+  - model: CCMBPV1T1
+    name: Vax Power CCMBPV1T1
+    src: vax-manua-ls-vc-p1
+  - model: Power 5 Pet
+    name: Vax Power 5 Pet
+    src: vax-manua-ls-vc-p1
+  - model: Power 6 Pet
+    name: Vax Power 6 Pet
+    src: vax-manua-ls-vc-p2
+  - model: Power 6 Total Home
+    name: Vax Power 6 Total Home
+    src: vax-manua-ls-vc-p1
+  - model: Power Pet
+    name: Vax Power Pet
+    src: vax-manua-ls-vc-p1
+  - model: Power Revive Complete
+    name: Vax Power Revive Complete
+    src: vax-manua-ls-vc-p2
+  - model: U84-M1-Re
+    name: Vax Power U84-M1-Re
+    src: vax-manua-ls-vc-p1
+  - model: U85-WN-BE
+    name: Vax PowerCompact U85-WN-BE
+    src: vax-manua-ls-vc-p3
+  - model: U88-P1-B
+    name: Vax Power 1 U88-P1-B
+    src: vax-manua-ls-vc-p1
+  - model: U88-P3-P
+    name: Vax Power 3 U88-P3-P
+    src: vax-manua-ls-vc-p2
+  - model: U88-P8-T
+    name: Vax Power 8 U88-P8-T
+    src: vax-manua-ls-vc-p3
+  - model: U90-P2-P
+    name: Vax Power 2 U90-P2-P
+    src: vax-manua-ls-vc-p1
+  - model: U90-P4-P
+    name: Vax Power 4 U90-P4-P
+    src: vax-manua-ls-vc-p4
+  - model: U91-P1
+    name: Vax Power 1 U91-P1
+    src: vax-manua-ls-vc-p3
+  - model: U91-P3
+    name: Vax Power 3 U91-P3
+    src: vax-manua-ls-vc-p1
+  - model: U91-P4-AN
+    name: Vax Power 4 U91-P4-AN
+    src: vax-manua-ls-vc-p1
+  - model: VX71
+    name: Vax Power 6 VX71
+    src: vax-manua-ls-vc-p3
+  - model: VX77
+    name: Vax Power Advance VX77
+    src: vax-manua-ls-vc-p1
+- family: Blade cordless sticks
+  models:
+  - model: Blade 24V Pro
+    name: Vax Blade 24V Pro
+    src: vax-wayback-vacuums-2018
+  - model: Blade 3
+    name: Vax Blade 3
+    src: vax-manua-ls-vc-p1
+  - model: Blade 32V
+    name: Vax Blade 32V
+    src: vax-wayback-vacuums-2018
+  - model: CLSV-B4CA
+    name: Vax Blade 4 Classic Plus CLSV-B4CA
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CLSV-B4CS
+    name: Vax Blade 4 Classic CLSV-B4CS
+    src: vax-amazon-uk-search-vax-cordless-vacuum
+  - model: CLSV-B4KP
+    name: Vax Blade 4 Pet CLSV-B4KP
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CLSV-B5
+    name: Vax Blade 5 CLSV-B5
+    src: vax-manua-ls-vc-p2
+  - model: TBT3V1B1
+    name: Vax Blade Cordless TBT3V1B1
+    src: vax-manua-ls-vc-p2
+  - model: TBT3V1H1
+    name: Vax Blade Cordless TBT3V1H1
+    src: vax-manua-ls-vc-p1
+  - model: TBT3V1T2
+    name: Vax Blade Cordless TBT3V1T2
+    src: vax-manua-ls-vc-p3
+  - model: VBB2ASV1
+    name: Vax Blade 2 VBB2ASV1
+    src: vax-manua-ls-vc-p3
+  - model: VBT3ASV1
+    name: Vax Blade 2 Max VBT3ASV1
+    src: vax-manua-ls-vc-p2
+  - model: VX60
+    name: Vax Blade VX60
+    src: vax-manua-ls-vc-p2
+  - model: VX66
+    name: Vax Blade Pet VX66
+    src: vax-manua-ls-vc-p2
+  - model: VX80
+    name: Vax Blade 2 VX80
+    src: vax-manua-ls-vc-p1
+- family: Dynamo cordless
+  models:
+  - model: C85-D2-Be
+    name: Vax Dynamo Strike C85-D2-Be
+    src: vax-manua-ls-vc-p3
+  - model: Dynamo Power Total Home
+    name: Vax Dynamo Power Total Home
+    src: vax-manua-ls-vc-p3
+  - model: VX41
+    name: Vax Dynamo VX41
+    src: vax-manua-ls-vc-p1
+- family: Zen cylinders
+  models:
+  - model: C87-MZ-P
+    name: Vax Zen Pet C87-MZ-P
+    src: vax-manua-ls-vc-p2
+  unconfirmed:
+  - Zen (Manua.ls title without a model code; probably one of C87-MZ-P; not added)
+- family: Other Vax vacuums (code only)
+  models:
+  - model: C87-T2
+    name: Vax C87-T2
+    src: vax-manua-ls-vc-p2
+  - model: C87-VC-T-A
+    name: Vax C87-VC-T-A
+    src: vax-manua-ls-vc-p3
+  - model: C88-AM-B
+    name: Vax C88-AM-B
+    src: vax-manua-ls-vc-p3
+  - model: C88-AM-P
+    name: Vax C88-AM-P
+    src: vax-manua-ls-vc-p3
+  - model: C88-M8-B
+    name: Vax C88-M8-B
+    src: vax-manua-ls-vc-p3
+  - model: C88-P5-B
+    name: Vax C88-P5-B
+    src: vax-manua-ls-vc-p3
+  - model: C88-VC
+    name: Vax C88-VC
+    src: vax-manua-ls-vc-p3
+  - model: C90-PM
+    name: Vax C90-PM
+    src: vax-manua-ls-vc-p1
+  - model: C90-VC
+    name: Vax C90-VC
+    src: vax-manua-ls-vc-p2
+  - model: CLSV-HP
+    name: Vax CLSV-HP
+    src: vax-manua-ls-vc-p3
+  - model: CVRAV013
+    name: Vax PickUp Pet CVRAV013
+    src: vax-manua-ls-vc-p1
+  - model: Energise Vibe
+    name: Vax Energise Vibe
+    src: vax-manua-ls-vc-p1
+  - model: TBTSV1B1
+    name: Vax Arrow TBTSV1B1
+    src: vax-manua-ls-vc-p4
+  - model: TBTTV1P2
+    name: Vax TBTTV1P2
+    src: vax-manua-ls-vc-p2
+  - model: U86-AB-Pe
+    name: Vax Action 802 U86-AB-Pe
+    src: vax-manua-ls-vc-p4
+  - model: U86-AN-Pe
+    name: Vax Action 602 U86-AN-Pe
+    src: vax-manua-ls-vc-p1
+  - model: U86-IN-Pe
+    name: Vax Impact 502 U86-IN-Pe
+    src: vax-manua-ls-vc-p3
+  - model: U86-PF-P
+    name: Vax U86-PF-P
+    src: vax-manua-ls-vc-p2
+  - model: U88-W1-B
+    name: Vax U88-W1-B
+    src: vax-manua-ls-vc-p1
+  - model: U89-MA-L
+    name: Vax U89-MA-L
+    src: vax-manua-ls-vc-p2
+  - model: U89-MA-T
+    name: Vax U89-MA-T
+    src: vax-manua-ls-vc-p2
+  - model: VBGS1800
+    name: Vax Silentium VBGS1800
+    src: vax-manua-ls-vc-p1
+  unconfirmed:
+  - Window Vac VRS1WV / H87-WV-B, Pure Air 300, steam cleaners and pressure washers (Manua.ls; not vacuum cleaners or not floorcare; excluded)
+- family: Rapide / Rapid Power carpet washers
+  models:
+  - model: CCW-201
+    name: Vax Rapide Spruce CCW-201
+    src: vax-manua-ls-vc-p2
+  - model: CCW-301
+    name: Vax Rapide CCW-301
+    src: vax-manua-ls-vc-p4
+  - model: CDCW-RPXLR
+    name: Vax Rapid Power 2 CDCW-RPXLR
+    src: vax-manua-ls-vc-p2
+  - model: CDCW-RPXR
+    name: Vax Rapid Power CDCW-RPXR
+    src: vax-manua-ls-vc-p1
+  - model: CWGRV011
+    name: Vax Rapid Power CWGRV011
+    src: vax-manua-ls-vc-p1
+  - model: CWGRV021
+    name: Vax Rapid Power CWGRV021
+    src: vax-manua-ls-vc-p1
+  - model: ECGLV1B1
+    name: Vax Rapid Power ECGLV1B1
+    src: vax-manua-ls-vc-p1
+  - model: Rapid CWGRV011RB
+    name: Vax Rapid CWGRV011RB
+    src: vax-manua-ls-vc-p3
+  - model: V-024
+    name: Vax Rapide Classic V-024
+    src: vax-manua-ls-vc-p3
+  - model: V-025
+    name: Vax Rapide V-025
+    src: vax-manua-ls-vc-p1
+  - model: V-025RC
+    name: Vax Rapide V-025RC
+    src: vax-manua-ls-vc-p3
+  - model: V-026
+    name: Vax Rapide Deluxe Pre Treatment V-026
+    src: vax-manua-ls-vc-p1
+  - model: V-026RD
+    name: Vax Rapide V-026RD
+    src: vax-manua-ls-vc-p2
+  - model: V-026U
+    name: Vax Rapide Deluxe Pre Treatment V-026U
+    src: vax-manua-ls-vc-p2
+  - model: V-027
+    name: Vax Rapide XL V-027
+    src: vax-manua-ls-vc-p3
+  - model: V-028CC
+    name: Vax Rapide Match V-028CC
+    src: vax-manua-ls-vc-p3
+  - model: V-028M
+    name: Vax Rapide V-028M
+    src: vax-manua-ls-vc-p4
+  - model: V-123
+    name: Vax Agility V-123
+    src: vax-manua-ls-vc-p2
+  - model: V-124
+    name: Vax Dual V V-124
+    src: vax-manua-ls-vc-p1
+  - model: V-124A
+    name: Vax Dual V V-124A
+    src: vax-manua-ls-vc-p1
+  - model: V-126
+    name: Vax Integra V-126
+    src: vax-manua-ls-vc-p1
+  - model: VRS1011
+    name: Vax Cadence VRS1011
+    src: vax-manua-ls-vc-p3
+  - model: VRS17W
+    name: Vax VRS17W
+    src: vax-manua-ls-vc-p2
+  - model: VRS20W
+    name: Vax VRS20W
+    src: vax-manua-ls-vc-p3
+  - model: W86-DP-R
+    name: Vax W86-DP-R
+    src: vax-manua-ls-vc-p1
+  - model: W87-DV-B
+    name: Vax Dual V Advance W87-DV-B
+    src: vax-manua-ls-vc-p2
+  - model: W87-DV-T
+    name: Vax Dual V W87-DV-T
+    src: vax-manua-ls-vc-p4
+  - model: W87-RC-C
+    name: Vax W87-RC-C
+    src: vax-manua-ls-vc-p3
+  - model: W87-RH-P
+    name: Vax W87-RH-P
+    src: vax-manua-ls-vc-p1
+  - model: W89-RU-A
+    name: Vax Rapide 2 W89-RU-A
+    src: vax-manua-ls-vc-p1
+  - model: W89-RU-VX
+    name: Vax Rapide 2 W89-RU-VX
+    src: vax-manua-ls-vc-p4
+  - model: W90-RU-P
+    name: Vax Rapide 2 W90-RU-P
+    src: vax-manua-ls-vc-p1
+  unconfirmed:
+  - Dual V Advance W87-DV (Manua.ls; code without the colour suffix of W87-DV-B; not added)
+- family: SpotWash spot cleaners
+  models:
+  - model: CDCW-CSXA
+    name: Vax SpotWash CDCW-CSXA
+    src: vax-manua-ls-vc-p1
+  - model: CDCW-CSXS
+    name: Vax SpotWash CDCW-CSXS
+    src: vax-manua-ls-vc-p1
+  - model: CDSW-MCXS
+    name: Vax SpotWash Mini CDSW-MCXS
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+  - model: CDSW-MCXT
+    name: Vax SpotWash Mini Duo CDSW-MCXT
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+  - model: CDSW-MPDP
+    name: Vax SpotWash Home & Pet CDSW-MPDP
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+  - model: CDSW-MPXA
+    name: Vax SpotWash Home CDSW-MPXA
+    src: vax-manua-ls-vc-p1
+  - model: CDSW-MPXP
+    name: Vax SpotWash Home Duo CDSW-MPXP
+    src: vax-manua-ls-vc-p1
+  - model: CDSW-MSXP
+    name: Vax SpotWash Max Pet-Design CDSW-MSXP
+    src: vax-amazon-uk-search-vax-spotwash
+  - model: CLSW-MPKP
+    name: Vax SpotWash Home CLSW-MPKP
+    src: vax-amazon-uk-search-vax-spotwash
+- family: Dual Power carpet washers
+  models:
+  - model: CDCW-DPXA
+    name: Vax Dual Power CDCW-DPXA
+    src: vax-manua-ls-vc-p1
+  - model: ECR2V1P
+    name: Vax Dual Power ECR2V1P
+    src: vax-manua-ls-vc-p1
+  - model: VRS802
+    name: Vax Dual Power VRS802
+    src: vax-manua-ls-vc-p3
+  - model: W86-DP-B
+    name: Vax Dual Power W86-DP-B
+    src: vax-manua-ls-vc-p1
+- family: MAXClean carpet washers
+  models:
+  - model: CDCW-MCAP
+    name: Vax MAXClean StainShot Pet CDCW-MCAP
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+  - model: MAXClean Home
+    name: Vax MAXClean Home
+    src: vax-web-cat-carpet
+  - model: MAXClean Pet
+    name: Vax MAXClean Pet
+    src: vax-web-cat-carpet
+  - model: MAXClean Stainshot Pet-Design
+    name: Vax MAXClean Stainshot Pet-Design
+    src: vax-web-cat-carpet
+- family: Platinum carpet washers
+  models:
+  - model: CDCW-PMXP
+    name: Vax Platinum Powermax Pet-Design CDCW-PMXP
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+  - model: CDCW-SWXP
+    name: Vax Platinum SmartWash Pet-Design CDCW-SWXP
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+  - model: CDCW-SWXS
+    name: Vax Platinum SmartWash CDCW-SWXS
+    src: vax-amazon-uk-search-vax-upright-vacuum
+  - model: ECB1SPV1
+    name: Vax Platinum Powermax ECB1SPV1
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+  - model: Platinum SmartWash Classic
+    name: Vax Platinum SmartWash Classic
+    src: vax-web-cat-carpet
+  - model: Platinum SmartWash XL Advanced
+    name: Vax Platinum SmartWash XL Advanced
+    src: vax-web-cat-carpet
+- family: LiftOut uprights
+  models:
+  - model: CDUP-LOPA
+    name: Vax LiftOut Multi Pet-Design CDUP-LOPA
+    src: vax-amazon-uk-search-vax-upright-vacuum
+  - model: CDUP-LORP
+    name: Vax LiftOut Reach Pet-Design CDUP-LORP
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CDUP-LOXP
+    name: Vax LiftOut Pet CDUP-LOXP
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CDUP-LOXR
+    name: Vax LiftOut Reach Pet CDUP-LOXR
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: LiftOut
+    name: Vax LiftOut
+    src: vax-web-cat-upright
+  unconfirmed:
+  - LiftOut Multi Pet (Vax category page wording; probably the LiftOut Multi Pet-Design CDUP-LOPA; not added)
+- family: ONEPWR cordless
+  models:
+  - model: CLSV-B4BS
+    name: Vax ONEPWR Blade 4 CLSV-B4BS
+    src: vax-manua-ls-vc-p1
+  - model: CLSV-B4DP
+    name: Vax ONEPWR Blade 4 Pet CLSV-B4DP
+    src: vax-manua-ls-vc-p3
+  - model: CLSV-B4KPRB
+    name: Vax ONEPWR Blade 4 Pet CLSV-B4KPRB
+    src: vax-manua-ls-vc-p4
+  - model: CLSV-B4KS
+    name: Vax ONEPWR Blade 4 CLSV-B4KS
+    src: vax-manua-ls-vc-p1
+  - model: CLSV-LXKS
+    name: Vax ONEPWR Evolve CLSV-LXKS
+    src: vax-manua-ls-vc-p3
+  - model: CLSV-VPKA
+    name: Vax ONEPWR Pace CLSV-VPKA
+    src: vax-manua-ls-vc-p3
+  - model: ONEPWR Compact
+    name: Vax ONEPWR Compact
+    src: vax-web-cat-carpet
+  unconfirmed:
+  - ONEPWR Blade 3 CLSV-B4BS (Manua.ls prints the Blade 4 code CLSV-B4BS under a Blade 3 title; the CLSV-B4BS page uses the Blade 4 title)
+- family: HomePro cordless sticks
+  models:
+  - model: CLSV-HPKC
+    name: Vax HomePro Pet & Car CLSV-HPKC
+    src: vax-amazon-uk-search-vax-cordless-vacuum
+  - model: CLSV-HPKP
+    name: Vax HomePro Pet CLSV-HPKP
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CLSV-HPKS
+    name: Vax HomePro CLSV-HPKS
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CLSV-HPPC
+    name: Vax HomePro Pet-Design CLSV-HPPC
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CLSV-HPTC
+    name: Vax HomePro Detect Pet-Design CLSV-HPTC
+    src: vax-amazon-uk-search-vax-cordless-vacuum
+  - model: HomePro Detect Pet
+    name: Vax HomePro Detect Pet
+    src: vax-web-cat-cordless
+  - model: HomePro Detect Pet Dual
+    name: Vax HomePro Detect Pet Dual
+    src: vax-web-cat-cordless
+  - model: HomePro Plus
+    name: Vax HomePro Plus
+    src: vax-web-cat-cordless
+- family: Pace cordless sticks
+  models:
+  - model: CLSV-PAKA
+    name: Vax Pace Plus CLSV-PAKA
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: CLSV-PAKS
+    name: Vax Pace CLSV-PAKS
+    src: vax-amazon-uk-search-vax-cordless-vacuum
+- family: Compact Power carpet washers
+  models:
+  - model: CWCPV011
+    name: Vax Compact Power CWCPV011
+    src: vax-amazon-uk-search-vax-carpet-cleaner
+- family: Gator handhelds
+  models:
+  - model: H85-GA-B10
+    name: Vax Gator H85-GA-B10
+    src: vax-manua-ls-vc-p1
+  - model: H85-GA-P18
+    name: Vax Gator H85-GA-P18
+    src: vax-manua-ls-vc-p3
+  - model: H86-GA-P
+    name: Vax Gator H86-GA-P
+    src: vax-manua-ls-vc-p3
+  - model: H87-G12
+    name: Vax Gator H87-G12
+    src: vax-manua-ls-vc-p3
+  - model: H90-GA-B
+    name: Vax Gator H90-GA-B
+    src: vax-manua-ls-vc-p4
+  - model: HandVac Pro
+    name: Vax HandVac Pro
+    src: vax-amazon-uk-search-vax-vacuum
+  - model: VGH108V
+    name: Vax Gator 10.8V VGH108V
+    src: vax-manua-ls-vc-p2
+  - model: VX18
+    name: Vax Gator 12V VX18
+    src: vax-manua-ls-vc-p1
+  - model: VX35
+    name: Vax Gator Pet 18V VX35
+    src: vax-manua-ls-vc-p3
+- family: Mach / Mach Air uprights
+  models:
+  - model: Mach Zen
+    name: Vax Mach Zen
+    src: vax-wp-vax-brand
+  - model: U90-MA
+    name: Vax Mach Air U90-MA
+    src: vax-manua-ls-vc-p4
+  - model: UCA1GEV1
+    name: Vax MachAir UCA1GEV1
+    src: vax-manua-ls-vc-p1
+  - model: UCA2GEV1
+    name: Vax Mach Air UCA2GEV1
+    src: vax-manua-ls-vc-p1
+  - model: UCA3GEV1
+    name: Vax Mach Air UCA3GEV1
+    src: vax-manua-ls-vc-p2
+  - model: VCZP1600
+    name: Vax Mach Zen Pet VCZP1600
+    src: vax-manua-ls-vc-p2
+- family: SpinScrub carpet washers
+  models:
+  - model: SpinScrub Power
+    name: Vax SpinScrub Power
+    src: vax-web-cat-carpet
+  - model: SpinScrub Power Plus
+    name: Vax SpinScrub Power Plus
+    src: vax-web-cat-carpet
+  - model: VX5
+    name: Vax Spinscrub Pet VX5
+    src: vax-manua-ls-vc-p1
+- family: SlimVac cordless
+  models:
+  - model: TBTTV1B1
+    name: Vax SlimVac TBTTV1B1
+    src: vax-manua-ls-vc-p2
+  - model: TBTTV1P3
+    name: Vax Cordless SlimVac TBTTV1P3
+    src: vax-manua-ls-vc-p3
+  - model: VX50
+    name: Vax SlimVac VX50
+    src: vax-manua-ls-vc-p2
+  - model: VX51
+    name: Vax Cordless SlimVac VX51
+    src: vax-manua-ls-vc-p2
+- family: Other historic Vax vacuums
+  models:
+  - model: VCC-05
+    name: Vax Workman Commercial VCC-05
+    src: vax-manua-ls-vc-p1
+  - model: VCC-07
+    name: Vax Workman Commercial VCC-07
+    src: vax-manua-ls-vc-p4
+  - model: VEC-03
+    name: Vax Essentials VEC-03
+    src: vax-manua-ls-vc-p1
+  - model: VEC-101
+    name: Vax Essentials VEC-101
+    src: vax-manua-ls-vc-p3
+  - model: VEC-41
+    name: Vax Essentials VEC-41
+    src: vax-manua-ls-vc-p2
+  - model: VX39
+    name: Vax Pet Pro VX39
+    src: vax-manua-ls-vc-p4
+  - model: VX40
+    name: Vax VX40
+    src: vax-manua-ls-vc-p1
+  - model: VX53
+    name: Vax VX53
+    src: vax-manua-ls-vc-p3
+  - model: VX58
+    name: Vax VX58
+    src: vax-manua-ls-vc-p3
+  - model: VX63
+    name: Vax VX63
+    src: vax-manua-ls-vc-p3
+  - model: VX67
+    name: Vax VII VX67
+    src: vax-manua-ls-vc-p2
+  - model: VX74
+    name: Vax Pet Pro VX74
+    src: vax-manua-ls-vc-p1
+  - model: VX8
+    name: Vax White VX8
+    src: vax-manua-ls-vc-p2
+  - model: VX83
+    name: Vax Quick Flip Pro VX83
+    src: vax-manua-ls-vc-p1
+  - model: VX96
+    name: Vax Advance VX96
+    src: vax-manua-ls-vc-p1
+  - model: VXCB-01
+    name: Vax VXCB-01
+    src: vax-manua-ls-vc-p3
+  - model: VZL-118
+    name: Vax Force 3 VZL-118
+    src: vax-manua-ls-vc-p1
+- family: PowerMax / VRS wet & dry
+  models:
+  - model: VRS18W
+    name: Vax PowerMax VRS18W
+    src: vax-manua-ls-vc-p2
+  - model: VRS19W
+    name: Vax Powermax VRS19W
+    src: vax-manua-ls-vc-p4
+  - model: VRS28WV
+    name: Vax Powermax Spray & Vac VRS28WV
+    src: vax-manua-ls-vc-p2
+  - model: VRS6W
+    name: Vax Powermax VRS6W
+    src: vax-manua-ls-vc-p1
+- family: Reach uprights
+  models:
+  - model: VX92
+    name: Vax Reach VX92
+    src: vax-manua-ls-vc-p1
+  - model: VX93
+    name: Vax Reach VX93
+    src: vax-manua-ls-vc-p1
+  - model: VX94
+    name: Vax Reach Max VX94
+    src: vax-manua-ls-vc-p1
+  - model: VX95
+    name: Vax Reach Ultra VX95
+    src: vax-manua-ls-vc-p1
+- family: Coverage 2 additional SKUs (manuals.co.uk + 2016/2018 Wayback category pages)
+  models:
+  - model: 6121C
+    name: Vax 6121C
+    src: vax-manuals-co-uk-vc-p4
+  - model: 6130S
+    name: Vax 6130S
+    src: vax-manuals-co-uk-vc-p6
+  - model: 6130SX
+    name: Vax 6130SX
+    src: vax-manuals-co-uk-vc-p5
+  - model: '6140'
+    name: Vax 6140
+    src: vax-manuals-co-uk-vc-p2
+  - model: '6141'
+    name: Vax 6141
+    src: vax-manuals-co-uk-vc-p2
+  - model: '6155'
+    name: Vax 6155
+    src: vax-manuals-co-uk-vc-p5
+  - model: '9131'
+    name: Vax 9131
+    src: vax-manuals-co-uk-vc-p2
+  - model: U86-AN-Be
+    name: Vax Action 602 U86-AN-Be
+    src: vax-manuals-co-uk-vc-p2
+  - model: U86-IN2-Pe
+    name: Vax Action 602 U86-IN2-Pe
+    src: vax-manuals-co-uk-vc-p5
+  - model: U86-A2-Re
+    name: Vax Action 604 U86-A2-Re
+    src: vax-manuals-co-uk-vc-p6
+  - model: U86-IA-Be
+    name: Vax Action 604 U86-IA-Be
+    src: vax-manuals-co-uk-vc-p4
+  - model: CCQSASV1T1
+    name: Vax Air CCQSASV1T1
+    src: vax-manuals-co-uk-vc-p3
+  - model: C88-AM-Be
+    name: Vax Air Compact C88-AM-Be
+    src: vax-wayback-cylinder-2016
+  - model: C88-AM-Pe
+    name: Vax Air Compact Pet C88-AM-Pe
+    src: vax-wayback-cylinder-2016
+  - model: H85-ACH-BD
+    name: Vax Air Cordless Handheld H85-ACH-BD
+    src: vax-wayback-handheld-2016
+  - model: U85-ACLG-BA
+    name: Vax Air Cordless Lift Solo U85-ACLG-BA
+    src: vax-wayback-upright-2016
+  - model: U85-ACLG-B
+    name: Vax Air Cordless Lift U85-ACLG-B
+    src: vax-wayback-cordless-2016
+  - model: U86-AL-BA
+    name: Vax Air Cordless Solo U86-AL-BA
+    src: vax-wayback-cordless-2016
+  - model: H85-AC21-BB
+    name: Vax Air Cordless Switch Extra H85-AC21-BB
+    src: vax-wayback-cordless-2016
+  - model: U86-AL-B
+    name: Vax Air Cordless U86-AL-B
+    src: vax-wayback-cordless-2016
+  - model: Air Force Total Home
+    name: Vax Air Force Total Home
+    src: vax-manuals-co-uk-vc-p2
+  - model: CDUP-ADXA
+    name: Vax Air Lift Drive CDUP-ADXA
+    src: vax-manuals-co-uk-vc-p1
+  - model: U84-AL-Ue
+    name: Vax Air Lift Steerable U84-AL-Ue
+    src: vax-manuals-co-uk-vc-p4
+  - model: UCSUSHV1
+    name: Vax Air Lift UCSUSHV1
+    src: vax-manuals-co-uk-vc-p5
+  - model: U90-MA-Re
+    name: Vax Air Reach U90-MA-Re
+    src: vax-wayback-upright-2016
+  - model: U88-AM-Be
+    name: Vax Air Steerable U88-AM-Be
+    src: vax-wayback-upright-2016
+  - model: U85-AC-Re
+    name: Vax Air Steerable Ultra Lite Reach U85-AC-Re
+    src: vax-wayback-upright-2016
+  - model: U86-AC-Be
+    name: Vax Air Steerable Ultra Lite U86-AC-Be
+    src: vax-wayback-upright-2016
+  - model: Air Stretch Pet Max
+    name: Vax Air Stretch Pet Max
+    src: vax-manuals-co-uk-vc-p1
+  - model: U85-AS-Pe
+    name: Vax Air Stretch Pet U85-AS-Pe
+    src: vax-wayback-upright-2016
+  - model: U85-AS-Te
+    name: Vax Air Stretch U85-AS-Te
+    src: vax-manuals-co-uk-vc-p5
+  - model: U85-AS-UE
+    name: Vax Air Stretch U85-AS-UE
+    src: vax-manuals-co-uk-vc-p4
+  - model: UCCEGEV1
+    name: Vax Air Stretch UCCEGEV1
+    src: vax-manuals-co-uk-vc-p4
+  - model: U89-MAe
+    name: Vax Air U89-MAe
+    src: vax-manuals-co-uk-vc-p5
+  - model: U87-AA-Be
+    name: Vax Air3 Agile U87-AA-Be
+    src: vax-manuals-co-uk-vc-p2
+  - model: U86-AC-B
+    name: Vax Air3 Compact U86-AC-B
+    src: vax-manuals-co-uk-vc-p3
+  - model: Air3 Total Home
+    name: Vax Air3 Total Home
+    src: vax-manuals-co-uk-vc-p5
+  - model: U88-AM-B
+    name: Vax Air3 U88-AM-B
+    src: vax-manuals-co-uk-vc-p4
+  - model: U88-AM-P
+    name: Vax Air3 U88-AM-P
+    src: vax-manuals-co-uk-vc-p3
+  - model: U88-AM-R
+    name: Vax Air3 U88-AM-R
+    src: vax-manuals-co-uk-vc-p5
+  - model: U88-AM-T
+    name: Vax Air3 U88-AM-T
+    src: vax-manuals-co-uk-vc-p4
+  - model: V-125A
+    name: Vax All Terrain V-125A
+    src: vax-wayback-carpet-2018
+  - model: VAC-02
+    name: Vax Astrata VAC-02
+    src: vax-manuals-co-uk-vc-p4
+  - model: VX82
+    name: Vax Blade 2 Max VX82
+    src: vax-manuals-co-uk-vc-p2
+  - model: VBB2ASV1RA
+    name: Vax Blade 2 VBB2ASV1RA
+    src: vax-manuals-co-uk-vc-p4
+  - model: TBT3V1B2
+    name: Vax Blade Cordless TBT3V1B2
+    src: vax-manuals-co-uk-vc-p3
+  - model: TBT3V1F1
+    name: Vax Blade Cordless TBT3V1F1
+    src: vax-manuals-co-uk-vc-p2
+  - model: TBT3V1P1
+    name: Vax Blade Cordless TBT3V1P1
+    src: vax-manuals-co-uk-vc-p1
+  - model: TBT3V1P2
+    name: Vax Blade Cordless TBT3V1P2
+    src: vax-manuals-co-uk-vc-p2
+  - model: TBT3V1T1
+    name: Vax Blade Cordless TBT3V1T1
+    src: vax-manuals-co-uk-vc-p1
+  - model: C86-VC-B
+    name: Vax C86-VC-B
+    src: vax-manuals-co-uk-vc-p4
+  - model: C88-W2-B
+    name: Vax C88-W2-B
+    src: vax-manuals-co-uk-vc-p4
+  - model: C90-CX2
+    name: Vax C90-CX2
+    src: vax-manuals-co-uk-vc-p2
+  - model: C90-EB-B-C
+    name: Vax C90-EB-B-C
+    src: vax-manuals-co-uk-vc-p3
+  - model: C91-P2
+    name: Vax C91-P2
+    src: vax-manuals-co-uk-vc-p2
+  - model: V-094
+    name: Vax Cadence V-094
+    src: vax-manuals-co-uk-vc-p5
+  - model: C90-CX
+    name: Vax Centrix C90-CX
+    src: vax-manuals-co-uk-vc-p4
+  - model: TBTTV1D1
+    name: Vax Cordless SlimVac TBTTV1D1
+    src: vax-manuals-co-uk-vc-p3
+  - model: TBTTV1F1
+    name: Vax Cordless SlimVac TBTTV1F1
+    src: vax-manuals-co-uk-vc-p2
+  - model: TBTTV1T1
+    name: Vax Cordless SlimVac TBTTV1T1
+    src: vax-manuals-co-uk-vc-p3
+  - model: W85-PL-T
+    name: Vax Dual Power Pro Advance W85-PL-T
+    src: vax-wayback-carpet-2018
+  - model: VX65
+    name: Vax Dual Power Pro VX65
+    src: vax-manuals-co-uk-vc-p1
+  - model: W86-DP-T
+    name: Vax Dual Power Total Home W86-DP-T
+    src: vax-wayback-carpet-2018
+  - model: W86-DP-P
+    name: Vax Dual Power W86-DP-P
+    src: vax-manuals-co-uk-vc-p1
+  - model: W87-DV-R
+    name: Vax Dual V W87-DV-R
+    src: vax-manuals-co-uk-vc-p4
+  - model: C85-Z1-Be
+    name: Vax Dynamo Power C85-Z1-Be
+    src: vax-wayback-cylinder-2016
+  - model: C85-Z2-Pe
+    name: Vax Dynamo Power Pet C85-Z2-Pe
+    src: vax-wayback-cylinder-2016
+  - model: U85-DP-Pe
+    name: Vax Dynamo Power Pet U85-DP-Pe
+    src: vax-wayback-upright-2016
+  - model: C85-Z2-Re
+    name: Vax Dynamo Power Reach C85-Z2-Re
+    src: vax-wayback-cylinder-2016
+  - model: C85-ZH-Te
+    name: Vax Dynamo Power Total Home C85-ZH-Te
+    src: vax-wayback-cylinder-2016
+  - model: H85-DP-B21
+    name: Vax DynamoPower Cordless H85-DP-B21
+    src: vax-manuals-co-uk-vc-p5
+  - model: H85-DP-B25
+    name: Vax DynamoPower Cordless H85-DP-B25
+    src: vax-manuals-co-uk-vc-p4
+  - model: U86-E1-Be
+    name: Vax Energise Tempo U86-E1-Be
+    src: vax-wayback-upright-2016
+  - model: C85-E2-Pe
+    name: Vax Energise Vibe C85-E2-Pe
+    src: vax-manuals-co-uk-vc-p3
+  - model: C86-E2-Be
+    name: Vax Energise Vibe C86-E2-Be
+    src: vax-wayback-cylinder-2016
+  - model: C86-E2e
+    name: Vax Energise Vibe C86-E2e
+    src: vax-manuals-co-uk-vc-p1
+  - model: C86-E2-Pe
+    name: Vax Energise Vibe Pet C86-E2-Pe
+    src: vax-wayback-cylinder-2016
+  - model: VEC-01
+    name: Vax Essentials VEC-01
+    src: vax-manuals-co-uk-vc-p3
+  - model: VEC-102
+    name: Vax Essentials VEC-102
+    src: vax-manuals-co-uk-vc-p2
+  - model: VEC-105
+    name: Vax Essentials VEC-105
+    src: vax-manuals-co-uk-vc-p2
+  - model: V-091SP
+    name: Vax Force 10 V-091SP
+    src: vax-manuals-co-uk-vc-p4
+  - model: V-112
+    name: Vax G3 V-112
+    src: vax-manuals-co-uk-vc-p3
+  - model: H86-GA-B
+    name: Vax Gator 10.8V H86-GA-B
+    src: vax-wayback-handheld-2016
+  - model: H86-GA-C
+    name: Vax Gator 12 Car H86-GA-C
+    src: vax-wayback-handheld-2016
+  - model: H87-GM15
+    name: Vax Gator 15.6 Powerhead H87-GM15
+    src: vax-wayback-handheld-2016
+  - model: H85-GA-B15
+    name: Vax Gator 15.6V H85-GA-B15
+    src: vax-wayback-handheld-2016
+  - model: VGHV156
+    name: Vax Gator 15.6V VGHV156
+    src: vax-manuals-co-uk-vc-p5
+  - model: VGHV18
+    name: Vax Gator 18V VGHV18
+    src: vax-manuals-co-uk-vc-p5
+  - model: VRS702
+    name: Vax Gator VRS702
+    src: vax-manuals-co-uk-vc-p2
+  - model: H88-12V-B-C
+    name: Vax H88-12V-B-C
+    src: vax-wayback-handheld-2016
+  - model: U85-TN-Be
+    name: Vax Impact 502 U85-TN-Be
+    src: vax-manuals-co-uk-vc-p5
+  - model: U85-TN-Pe
+    name: Vax Impact 502 U85-TN-Pe
+    src: vax-manuals-co-uk-vc-p3
+  - model: U86-IA-Pe
+    name: Vax Impact 504 U86-IA-Pe
+    src: vax-manuals-co-uk-vc-p6
+  - model: U86-IA-Re
+    name: Vax Impact 504 U86-IA-Re
+    src: vax-manuals-co-uk-vc-p2
+  - model: U85-I3-Pe
+    name: Vax Impact Plus U85-I3-Pe
+    src: vax-manuals-co-uk-vc-p3
+  - model: H85-LF-B14
+    name: Vax LiFE 2-in-1 H85-LF-B14
+    src: vax-manuals-co-uk-vc-p2
+  - model: U85-LF-B
+    name: Vax LiFE Cordless U85-LF-B
+    src: vax-wayback-cordless-2016
+  - model: U89-MA-PF
+    name: Vax Mach Air U89-MA-PF
+    src: vax-manuals-co-uk-vc-p3
+  - model: U91-MA-B
+    name: Vax Mach Air U91-MA-B
+    src: vax-manuals-co-uk-vc-p1
+  - model: VMP8PU
+    name: Vax Mach Power 8 Pet VMP8PU
+    src: vax-manuals-co-uk-vc-p5
+  - model: C85-MZ-Pe
+    name: Vax Mach Zen Pet C85-MZ-Pe
+    src: vax-wayback-cylinder-2016
+  - model: CLSV-B3KS
+    name: Vax ONEPWR Blade 3 CLSV-B3KS
+    src: vax-manuals-co-uk-vc-p1
+  - model: CLSV-B5DC
+    name: Vax ONEPWR Blade 5 CLSV-B5DC
+    src: vax-manuals-co-uk-vc-p1
+  - model: CLSV-B5KP
+    name: Vax ONEPWR Blade 5 CLSV-B5KP
+    src: vax-manuals-co-uk-vc-p4
+  - model: CLUP-EGKS
+    name: "Vax ONEPWR Edge Dual Pet & Car CLUP-EGKS"
+    src: vax-manuals-co-uk-vc-p1
+  - model: CLSV-LXBS
+    name: Vax ONEPWR Evolve CLSV-LXBS
+    src: vax-manuals-co-uk-vc-p3
+  - model: CLHH-HVBS
+    name: Vax ONEPWR Hand Vac CLHH-HVBS
+    src: vax-manuals-co-uk-vc-p4
+  - model: CLSV-VPKS
+    name: Vax ONEPWR Pace CLSV-VPKS
+    src: vax-manuals-co-uk-vc-p1
+  - model: U89-P1-B
+    name: Vax Power 1 U89-P1-B
+    src: vax-manuals-co-uk-vc-p4
+  - model: U90-P1-P
+    name: Vax Power 1 U90-P1-P
+    src: vax-manuals-co-uk-vc-p2
+  - model: U91-P1P
+    name: Vax Power 1 U91-P1P
+    src: vax-manuals-co-uk-vc-p3
+  - model: C89-PM2-B
+    name: Vax Power 2 C89-PM2-B
+    src: vax-manuals-co-uk-vc-p5
+  - model: U91-P2
+    name: Vax Power 2 U91-P2
+    src: vax-manuals-co-uk-vc-p4
+  - model: U91-P2-AN
+    name: Vax Power 2 U91-P2-AN
+    src: vax-manuals-co-uk-vc-p5
+  - model: AWC01
+    name: Vax Power 3 AWC01
+    src: vax-manuals-co-uk-vc-p2
+  - model: AWC02
+    name: Vax Power 3 AWC02
+    src: vax-manuals-co-uk-vc-p1
+  - model: U88-P3-B
+    name: Vax Power 3 U88-P3-B
+    src: vax-manuals-co-uk-vc-p4
+  - model: U91-P3P
+    name: Vax Power 3 U91-P3P
+    src: vax-manuals-co-uk-vc-p3
+  - model: C85-P4-Be
+    name: Vax Power 4 C85-P4-Be
+    src: vax-manuals-co-uk-vc-p4
+  - model: C85-P4-Pe
+    name: Vax Power 4 C85-P4-Pe
+    src: vax-manuals-co-uk-vc-p1
+  - model: U90-P4-B
+    name: Vax Power 4 U90-P4-B
+    src: vax-manuals-co-uk-vc-p2
+  - model: U90-P4-C
+    name: Vax Power 4 U90-P4-C
+    src: vax-manuals-co-uk-vc-p4
+  - model: C85-P5-Pe
+    name: Vax Power 5 C85-P5-Pe
+    src: vax-manuals-co-uk-vc-p4
+  - model: C90-P5-E-S
+    name: Vax Power 5 C90-P5-E-S
+    src: vax-manuals-co-uk-vc-p4
+  - model: VX28
+    name: Vax Power 5 Pet VX28
+    src: vax-manuals-co-uk-vc-p3
+  - model: C89-P6N-T
+    name: Vax Power 6 C89-P6N-T
+    src: vax-manuals-co-uk-vc-p5
+  - model: U89-P8-B
+    name: Vax Power 8 U89-P8-B
+    src: vax-manuals-co-uk-vc-p4
+  - model: U89-P8-P
+    name: Vax Power 8 U89-P8-P
+    src: vax-manuals-co-uk-vc-p6
+  - model: CCMBPNV1C1
+    name: Vax Power CCMBPNV1C1
+    src: vax-manuals-co-uk-vc-p2
+  - model: CCMBPNV1T1
+    name: Vax Power CCMBPNV1T1
+    src: vax-manuals-co-uk-vc-p2
+  - model: U84-M1-Pe
+    name: Vax Power Pet U84-M1-Pe
+    src: vax-wayback-upright-2016
+  - model: U84-M1-Be
+    name: Vax Power U84-M1-Be
+    src: vax-manuals-co-uk-vc-p5
+  - model: VCWRS700
+    name: Vax Rapid Spring VCWRS700
+    src: vax-manuals-co-uk-vc-p4
+  - model: CCW-501
+    name: Vax Rapide CCW-501
+    src: vax-manuals-co-uk-vc-p3
+  - model: V-026CC
+    name: Vax Rapide Match V-026CC
+    src: vax-manuals-co-uk-vc-p5
+  - model: V-027CC
+    name: Vax Rapide Match V-027CC
+    src: vax-manuals-co-uk-vc-p2
+  - model: V-028PT
+    name: Vax Rapide PowerJet Pro PT V-028PT
+    src: vax-manuals-co-uk-vc-p5
+  - model: VCWRU
+    name: Vax Rapide Ultimate VCWRU
+    src: vax-manuals-co-uk-vc-p4
+  - model: W89-RU-B
+    name: Vax Rapide Ultra W89-RU-B
+    src: vax-manuals-co-uk-vc-p3
+  - model: W90-RU-B
+    name: Vax Rapide Ultra W90-RU-B
+    src: vax-wayback-carpet-2018
+  - model: V-028
+    name: Vax Rapide V-028
+    src: vax-manuals-co-uk-vc-p1
+  - model: V-028AN
+    name: Vax Rapide V-028AN
+    src: vax-manuals-co-uk-vc-p3
+  - model: V-028PET
+    name: Vax Rapide V-028PET
+    src: vax-manuals-co-uk-vc-p3
+  - model: V-028PU
+    name: Vax Rapide V-028PU
+    src: vax-manuals-co-uk-vc-p6
+  - model: W87-RU-PQ
+    name: Vax Rapide W87-RU-PQ
+    src: vax-manuals-co-uk-vc-p6
+  - model: CCW-701
+    name: Vax Rapide XL CCW-701
+    src: vax-manuals-co-uk-vc-p2
+  - model: CCW-703
+    name: Vax Rapide XL CCW-703
+    src: vax-manuals-co-uk-vc-p2
+  - model: V-027X
+    name: Vax Rapide XL V-027X
+    src: vax-manuals-co-uk-vc-p3
+  - model: V-027Y
+    name: Vax Rapide XL V-027Y
+    src: vax-manuals-co-uk-vc-p6
+  - model: ECJ1PAV1
+    name: Vax RapidPower Advance ECJ1PAV1
+    src: vax-wayback-carpet-2018
+  - model: TBTTV1P1
+    name: Vax SlimVac TBTTV1P1
+    src: vax-manuals-co-uk-vc-p6
+  - model: CLCW-MSKS
+    name: Vax SpotlessGo CLCW-MSKS
+    src: vax-manuals-co-uk-vc-p3
+  - model: U88-W1-P
+    name: Vax U88-W1-P
+    src: vax-manuals-co-uk-vc-p2
+  - model: V-020TC
+    name: Vax V-020TC
+    src: vax-manuals-co-uk-vc-p1
+  - model: VX62
+    name: Vax Verso VX62
+    src: vax-manuals-co-uk-vc-p5
+  - model: VRS12A
+    name: Vax VRS12A
+    src: vax-manuals-co-uk-vc-p3
+  - model: VRS25R
+    name: Vax VRS25R
+    src: vax-manuals-co-uk-vc-p3
+  - model: W90-RS-B
+    name: Vax W90-RS-B
+    src: vax-manuals-co-uk-vc-p1
+  - model: V-020PU
+    name: Vax Wash V-020PU
+    src: vax-manuals-co-uk-vc-p5
+  - model: VX49
+    name: "Vax Wet & Dry VX49"
+    src: vax-manuals-co-uk-vc-p2
+  unconfirmed:
+  - Dual V Advance W87-DV / Air mini C88-AM (index titles without the colour suffix of an already-listed SKU; not added)
+  - Air 3 U88-AM / Air 3 Agile U87-AA / Mach Air U91-MA (series titles without the colour suffix of a SKU added in this batch)
+  - CLSV-VPKARB / CDSW-MPXARB (refurbished RB suffixes of Pace CLSV-VPKA and SpotWash Home CDSW-MPXA; not added)
+  - Window Vac H87-WV-B (also listed as Powermax Spray & Vac on other index pages; window-vac, excluded) / Window Vac VRS1WV / Floor2Floor / Pure Air / steam and pressure washers (not floor vacuums; excluded)
+  - Air Cordless Lift Solo and Energise Vibe Pet without a code (same machines as U85-ACLG-BA and C86-E2-Pe)
+- family: Coverage 3 Australia OEM catalog (vax.com.au)
+  models:
+  - model: VST144VL
+    name: Vax Atractivo Cordless Handstick Latte VST144VL
+    src: vax-au-seo-sitemap-cat-p1
+  - model: VX64
+    name: Vax Black Edition Barrel VX64
+    src: vax-au-seo-sitemap-cat-p2
+  - model: VX68
+    name: Vax Black Edition Upright VX68
+    src: vax-au-seo-sitemap-cat-p2
+  - model: VACWDB21BK
+    name: Vax Garage Mate 30L Wet & Dry VACWDB21BK
+    src: vax-au-seo-sitemap-cat-p2
+  - model: VHV22I2
+    name: Vax Grab & Go Handheld VHV22I2
+    src: vax-au-seo-sitemap-cat-p2
+  - model: VMCB1400
+    name: Vax Mach Cylinder Base VMCB1400
+    src: vax-au-wayback-2013-bagless-cylinder
+  - model: VMUB1900
+    name: Vax Mach Upright VMUB1900
+    src: vax-au-wayback-2013-uprights
+  - model: VX6
+    name: Vax Performance Floors & All Upright VX6
+    src: vax-au-seo-sitemap-cat-p2
+  - model: VX38
+    name: Vax Pet Barrel VX38
+    src: vax-au-seo-sitemap-cat-p2
+  unconfirmed:
+  - VX7 Air Cordless Upright / VX27 Air Cordless Switch / VX31 Air Cordless Lift (may be AU codes for already-listed U86-AL-B / H85-AC21-B / U85-ACLG-B; not added)
+  - VX42 Dynamo Power Handstick vs already-listed VX41 Dynamo and H85-DP-B21/B25 DynamoPower Cordless (catalog name swap unresolved; not added)
+  - VX32SK Air Cordless Handheld vs already-listed H85-ACH-BD Air Cordless Handheld (unresolved rebadge; not added)
+  - VX53P purple vs already-listed VX53 SlimVac Total Home; VMCB1400W/VMAT1400W colour-W suffixes of Mach 1 Base/Barrel; VX71B vs VX71 Power 6; VX75 vs VX38 Pet Barrel (not added)
+  - VUAM1200A Air 3 Agile / VX10 Air 3 Compact / VX29 Air Revolve / VARU1200 Air Reach purple vs already-listed Air3 Agile, Air3 Compact, Air Revolve, VX55 Air Reach (unresolved AU recodes; not added)
+  - VSV21D2 Reach Plus (Wayback user-guide filename shared with VX92-95 Reach family) / VSV25H SlimVac vs VX50 / VSV25I SlimVac Pet vs VX51 (unresolved recodes; not added)
+  - VCP6B2000 Power 6 Barrel vs VX71 Power 6; VCP7P2400/VX72 Power 7 Pet vs already-listed Power 7 C89-P7N-T; VACUV25K Mach Air vs U90-MA/UCA Mach Air; VX54 Dynamo Power Total Home vs name-only Dynamo Power Total Home; VX56 Compact vs ONEPWR Compact; VCHVVP Centrix 3 Barrel & Bonus Handheld bundle; VX78 Quick Flip Black vs VX85 (not added)
+  - FloorMate VX34SK hard-floor cleaner, steam cleaners, carpet washers, window vacs, Workhorse sweeper VX9 (not whole dry/wet vacuums as entered here)
+  - 2013 SilverStripe category pages print only the first product SKU in visible text; other SKUs in img title/src only were not used as identity
+  - VCZR1600 Zen Reach Barrel (sitemap p4) vs existing Zen family (unresolved; not added)
+  - "VST144VPPL Atractivo Purple is an explicit colour listing of the same Atractivo Cordless Handstick name as kept VST144VL Latte; colour SKU is not a second machine (not aliased onto VST144VL; not added)"
+  - "VSV21W SlimVac Pro / VSV21X SlimVac Pro Plus / VSV21Y SlimVac Pro Pet / VSV21Z SlimVac Pro Max are AU sitemap letter-suffix listings (vax-au-seo-sitemap-cat-p1/p3) versus existing SlimVac VX50, Cordless SlimVac VX51, VX53; family/recode unresolved; not added; not aliased; neither duplicate nor distinct-machine asserted"
+  - "VX47 FlipOut Handheld / VX48 FlipOut Pet / VX84 Flip Out Cordless are AU sitemap listings (vax-au-seo-sitemap-cat-p2) versus existing Quick Flip Pro VX83; family/recode unresolved; not added; not aliased; neither duplicate nor distinct-machine asserted"
+  - "VX81 Blade 2 Pet is an AU sitemap listing (vax-au-seo-sitemap-cat-p2: Vax Blade 2 Pet Cordless Handstick Vacuum Cleaner - VX81) versus existing Blade 2 VX80, Blade 2 Max VX82/VBT3ASV1, Blade Pet VX66, Blade VX60, Blade 2 VBB2ASV1; family/recode unresolved; not added; not aliased; neither duplicate nor distinct-machine asserted"
+  - "VX52 SlimVac Pet Plus is an AU sitemap listing (vax-au-seo-sitemap-cat-p3) versus existing SlimVac VX50, Cordless SlimVac VX51, VX53, TBTTV1B1, TBTTV1P3; Plus-trim/recode unresolved; not added; not aliased; neither duplicate nor distinct-machine asserted"
+  - "VX85 Quick Flip is an AU sitemap listing (vax-au-seo-sitemap-cat-p3) versus existing Quick Flip Pro VX83; Pro vs non-Pro hardware/recode unresolved; not added; not aliased; neither duplicate nor distinct-machine asserted"
+  - "VHV22I2 Grab & Go is a Vax SKU; Dirt Devil Grab & Go+ BD30100V is a different brand/SKU (TTI sibling naming, not a Vax identity merge)"
+  - "VX37 Magnesium Upright is an AU sitemap listing (vax-au-seo-sitemap-cat-p2: Vax Magnesium Upright vacuum Cleaner - VX37) versus existing Oreck Magnesium (oreck-magnesium / oreck-manua-ls-vacuum-cleaners); captured bodies do not resolve a possible crossbrand family/rebadge relationship; not added; not aliased; neither duplicate nor shared-hardware/equivalence/distinct-machine asserted"
+- family: Coverage-4 additions (IA historic manuals)
+  unconfirmed:
+  - 'V-008 SP / V-082 / V-060 (IA titles name Vax vacuums; hosted OCR is DEC VAX/OpenVMS computer documentation; title/OCR mismatch; not added)'
+  - 'VZL-6013A (IA title Vax VZL-6013A; OCR prints VZL-401 AA Magnum; title/OCR mismatch; not added)'
+  - 'VCU-03 (IA title Vax VCU-03; OCR is Tesco VCU10P; title/OCR mismatch; not added)'
+  - 'VCC-03 (IA title Vax VCC-03; OCR prints VCC-08; title/OCR mismatch; not added)'
+  - 'VC-1002 (IA title Vax VC-1002; OCR model-number line garbled, not cited as identity)'
+  - 'VSTGM1200 (OCR Steam Cleaner / steam grime master; not a vacuum)'
+  - 'U86-PM (IA title Vax U86-PM Series; OCR is U86-FN-Pe Flair Easy-Store carpet washer; title/OCR mismatch; not added)'
+  - 'Rapide VX30 / V-095 Rapide XL (carpet washers; model numbers not printed cleanly in OCR; coverage-3 carpet-washer hold)'
+  - 'U87-VU (truncated in the U88-VU-RA OCR as U87-VU-; not added)'
+  models:
+  - model: U91-PF
+    name: Vax U91-PF
+    src:
+    - vax-ia-u91-pf-20261113
+    - vax-ia-u91-pf-ocr-20261113
+  - model: U88-VU-RA
+    name: Vax U88-VU-RA
+    src:
+    - vax-ia-u88-vu-ra-20261113
+    - vax-ia-u88-vu-ra-ocr-20261113
+  - model: U89-VU-RA
+    name: Vax U89-VU-RA
+    src:
+    - vax-ia-u88-vu-ra-20261113
+    - vax-ia-u88-vu-ra-ocr-20261113
+  - model: U89-AS
+    name: Vax U89-AS
+    src:
+    - vax-ia-u89-as-20261113
+    - vax-ia-u89-as-ocr-20261113
+  - model: V-118SP
+    name: Vax V-118SP
+    src:
+    - vax-ia-v-118sp-20261113
+    - vax-ia-v-118sp-ocr-20261113
+  - model: V-118
+    name: Vax V-118
+    src:
+    - vax-ia-v-118-20261113
+    - vax-ia-v-118-ocr-20261113
+  - model: K-011
+    name: Vax K-011
+    src:
+    - vax-ia-k-011-20261113
+    - vax-ia-k-011-ocr-20261113
+  - model: K-010
+    name: Vax K-010
+    src:
+    - vax-ia-k-011-20261113
+    - vax-ia-k-011-ocr-20261113
+  - model: VZL-101
+    name: Vax VZL-101
+    src:
+    - vax-ia-vzl-101-20261113
+    - vax-ia-vzl-101-ocr-20261113
+  - model: H89-12V-B-A
+    name: Vax H89-12V-B-A
+    src:
+    - vax-ia-h89-12v-b-a-20261113
+    - vax-ia-h89-12v-b-a-ocr-20261113
+- family: Coverage-5 additions (IA historic manuals)
+  unconfirmed:
+  - 'V-046 / V-002 / V-006B (IA titles name Vax vacuums; hosted OCR is computer documentation; title/OCR mismatch; not added)'
+  - 'V-076 (IA title Vax V-076 User guide; hosted OCR is a robotic cleaner without V-076; title/OCR mismatch; not added)'
+  - 'V-037 Easy Guide / V-122 Floormate Freedom (hard-floor vac-mop / FloorMate; out of whole-machine vacuum/carpet-washer scope like coverage-3 FloorMate VX34SK; not added)'
+  - 'V-020(U) / V-O20 Series (OCR carpet-washer series line vs existing V-020PU / V-020TC; not added as a third machine)'
+  - 'U87-ZM-P (IA title; OCR prints U87-ZM series and accessory-only U87-ZM-PF / U87-ZM-F / U87-ZM-R; no Vax model number line for U87-ZM-P; not added)'
+  - 'C88-VC-P-S / V2000S (OCR header vs existing C88-VC; suffix/series unresolved; not added; not aliased)'
+  - 'V-040 (OCR download HTTP 599 this run; not added)'
+  - 'coverage-4 DEC-OCR identifiers for V-008 SP / V-082 / V-060 remain held; this run added V-008 / V-008SP from a different identifier (manualsbase-id-462492) whose OCR is a bagless upright'
+  models:
+  - model: V-041
+    name: Vax V-041
+    src:
+    - vax-ia-v-041-20261118
+    - vax-ia-v-041-ocr-20261118
+  - model: V-042
+    name: Vax V-042
+    src:
+    - vax-ia-v-042-20261118
+    - vax-ia-v-042-ocr-20261118
+  - model: V-008T
+    name: Vax V-008T
+    src:
+    - vax-ia-v-008t-20261118
+    - vax-ia-v-008t-ocr-20261118
+  - model: V-008
+    name: Vax V-008
+    src:
+    - vax-ia-v-008-20261118
+    - vax-ia-v-008-ocr-20261118
+  - model: V-008SP
+    name: Vax V-008SP
+    src:
+    - vax-ia-v-008-20261118
+    - vax-ia-v-008-ocr-20261118
+  - model: V-128
+    name: Vax V-128
+    src:
+    - vax-ia-v-128-20261118
+    - vax-ia-v-128-ocr-20261118
+  - model: V-116B
+    name: Vax V-116B
+    src:
+    - vax-ia-v-116b-20261118
+    - vax-ia-v-116b-ocr-20261118
+
+
+- family: Coverage-6 additions (live UK pages, Vax library PDFs, IA OCR)
+  unconfirmed:
+  - 'VRS14W / VRS15W (live vax.co.uk carpet-washer URLs; html_to_text body does not print the model code; not added)'
+  - 'Gator 12V product page prints no model code; H85-GA-B12 was added from the support row and was not aliased to existing VX18 or H87-G12'
+  - 'VRS11 / VRS12 series (library user guide names the series only; existing page is VRS12A; not added)'
+  - 'DryVax V100T and WashV-020U/TP/AL (manuals.co.uk index titles; mashed or series lines vs existing V-020PU / V-020TC; not added)'
+  - 'V-043 (IA title; hosted OCR is V-031B Infinity / Handheld Vac; title/OCR mismatch; not added)'
+  - 'VEC-21 (IA title; hosted OCR is VEC-01 and VEC-02; title/OCR mismatch; not added)'
+  - 'U88-T1 IA item manualzilla-id-7424161 (title U88-T1; OCR is U88-P3 Series; mismatch; U88-T1-S added from the live product page instead)'
+  - 'VRS5W (IA title; OCR prints VRSSW; not added)'
+  - '6135 (IA item page only; no OCR text fetched; not added)'
+  - 'AU VS74 slug, VX74, VX40, VX100, VACSC21E, VSV21X, VSV21Y (vax.com.au product responses were HTTP 500; not added; VSV21X/Y already held as rebadge questions)'
+  - 'www.partmaster.co.uk and www.espares.co.uk (HTTP 403; hosts left blocked; not retried)'
+  - 'Blade 5 product paths /vax-blade-5-dual-pet-car-cordless-vacuum-cleaner and /vax-blade-5-pet-cordless-vacuum-cleaner are robots-disallowed; not fetched'
+  - 'U88-T2 series is the family name inside the U88-T2-B guide, not a second machine'
+  - 'BV battery codes and charger YLS0121A inside the Blade and SlimVac guides are not vacuums'
+  - 'CLHH-HVBSRB (support line is Vax ONEPWR HandVac Cordless Handheld - Refurbished; refurbished RB suffix, not added)'
+  - 'H87-WV-B / H86-WV-B / H86-WV-Q (support lines are window vacuums / window cleaners; window vacs stay out of this lane, same as VRS1WV)'
+  - 'U90-MA-R (support row Vax Air Reach Upright Vacuum Cleaner; existing page is U90-MA-Re with the same Air Reach upright name; not added as a second machine)'
+  - 'Refurbished support rows were not added (Blade 2 VBB2ASV1RB / VBT3ASV1RA / VBT3ASV1RB, Blade 3 CLSV-B3KPRB / CLSV-B3KSRB, Blade 4 CLSV-B4KSRB / CLSV-B4KCRB, Pace CLSV-VPKARB)'
+  - 'U88-MA-S is a Vax Service Unit row, not added; UCPESHV1 row does not say vacuum'
+  models:
+  - model: U88-T1-S
+    name: Vax U88-T1-S
+    src:
+    - vax-uk-u88-t1-s-20261120
+  - model: U88-T4-P
+    name: Vax U88-T4-P
+    src:
+    - vax-uk-u88-t4-p-20261120
+  - model: U87-T3-P
+    name: Vax U87-T3-P
+    src:
+    - vax-uk-u87-t3-p-20261120
+  - model: C88-VC-B
+    name: Vax C88-VC-B
+    src:
+    - vax-uk-c88-vc-b-20261120
+  - model: C87-VC-B
+    name: Vax C87-VC-B
+    src:
+    - vax-uk-c87-vc-b-20261120
+  - model: C86-VC-T-B
+    name: Vax C86-VC-T-B V2000
+    src:
+    - vax-uk-c86-vc-t-b-20261120
+  - model: VCC-08A
+    name: Vax VCC-08A
+    src:
+    - vax-uk-vcc-08a-20261120
+  - model: VCT-01
+    name: Vax VCT-01
+    src:
+    - vax-uk-vct-01-20261120
+  - model: VCT-02
+    name: Vax VCT-02
+    src:
+    - vax-uk-vct-02-20261120
+  - model: VCT-03
+    name: Vax VCT-03 110V
+    src:
+    - vax-uk-vct-03-20261120
+  - model: CLBN-EGTK
+    name: Vax ONEPWR Edge Dual Pet & Car
+    src:
+    - vax-uk-clbn-egtk-20261120
+  - model: VCC-02
+    name: Vax VCC-02
+    src:
+    - vax-uk-vcc-02-20261120
+  - model: 6121T
+    name: Vax 6121T
+    src:
+    - vax-uk-6121t-20261120
+  - model: U88-T2-B
+    name: Vax U88-T2-B
+    src:
+    - vax-lib-u88-t2-b-20261120
+  - model: VRS703
+    name: Vax SlimVac VRS703
+    src:
+    - vax-lib-slimvac-vrs703-20261120
+  - model: CLSV-B4PC
+    name: Vax Blade 4 Classic Pet & Car
+    src:
+    - vax-lib-clsv-b4pc-20261120
+  - model: CLSV-HPKA
+    name: Vax HomePro CLSV-HPKA
+    src:
+    - vax-lib-clsv-hpka-20261120
+  - model: VZL-6011
+    name: Vax VZL-6011
+    src:
+    - vax-ia-vzl-6011-20261120
+    - vax-ia-vzl-6011-ocr-20261120
+  - model: V-008SC
+    name: Vax V-008SC
+    src:
+    - vax-ia-v-008sc-20261120
+    - vax-ia-v-008sc-ocr-20261120
+  - model: VRS9C
+    name: Vax Powermax VRS9C
+    src:
+    - vax-ia-vrs9c-20261120
+    - vax-ia-vrs9c-ocr-20261120
+  - model: C88-T1-BP
+    name: Vax C88-T1-BP
+    src:
+    - vax-ia-c88-t1-bp-20261120
+    - vax-ia-c88-t1-bp-ocr-20261120
+  - model: U90-CX-P-A
+    name: Vax U90-CX-P-A
+    src:
+    - vax-ia-u90-cx-p-a-20261120
+    - vax-ia-u90-cx-p-a-ocr-20261120
+  - model: CLHH-PHKA
+    name: Vax HandVac Pro CLHH-PHKA
+    src:
+    - vax-uk-support-handvac-pro-20261120
+  - model: CLHH-PHKS
+    name: Vax HandVac Pro CLHH-PHKS
+    src:
+    - vax-uk-support-handvac-pro-20261120
+  - model: V-020
+    name: Vax WashVax V-020
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020AL
+    name: Vax WashVax V-020AL
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020U
+    name: Vax WashVax V-020U
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020T
+    name: Vax WashVax V-020T
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020TP
+    name: Vax WashVax V-020TP
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020ALO
+    name: Vax Wash Vax Multifunction V-020ALO
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020TA
+    name: Vax Washvax Multifunction V-020TA
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020TF
+    name: Vax Wash Vax Total Floors V-020TF
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: V-020P
+    name: Vax Wash Pet V-020P
+    src:
+    - vax-uk-support-washvax-20261120
+  - model: CDCW-CSXD
+    name: Vax SpotWash CDCW-CSXD
+    src:
+    - vax-uk-support-spotwash-20261120
+  - model: 6151T
+    name: Vax 6151T Multifunction Carpet Cleaner
+    src:
+    - vax-uk-support-multi-function-range-3-in-1-multifunction-20261120
+  - model: 6130TB
+    name: Vax 6130TB Multifunction Carpet Cleaner
+    src:
+    - vax-uk-support-multi-function-range-3-in-1-multifunction-20261120
+  - model: 8131M
+    name: Vax 8131M Multifunction Carpet Cleaner
+    src:
+    - vax-uk-support-multi-function-range-3-in-1-multifunction-20261120
+  - model: 6131TO
+    name: Vax 3-in-1 Multivax Scent of Summer Multifunction Carpet Cleaner
+    src:
+    - vax-uk-support-multi-function-range-3-in-1-multifunction-20261120
+  - model: 6140T
+    name: Vax Pet Vax Turbo Multifunction Carpet Cleaner
+    src:
+    - vax-uk-support-multi-function-range-3-in-1-multifunction-20261120
+  - model: 6151TA
+    name: Vax 6151TA Multifunction Carpet Cleaner
+    src:
+    - vax-uk-support-multi-function-range-3-in-1-multifunction-20261120
+  - model: CCQSAV1C1
+    name: Vax Air Complete Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-air-cylinder-range-air-stretch-cylinder-series-20261120
+  - model: CCQSASV1C1
+    name: Vax Air Stretch Complete Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-air-cylinder-range-air-stretch-cylinder-series-20261120
+  - model: C87-P5-T
+    name: Vax Power 5 Total Home Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-5-20261120
+  - model: C89-P6N-R
+    name: Vax Power 6 Reach Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-6-20261120
+  - model: C88-P6-T
+    name: Vax Power 6 Total Home Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-6-20261120
+  - model: C89-P7-B
+    name: Vax Power 7 Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-7-20261120
+  - model: C89-P7N-P
+    name: Vax Power 7 Pet Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-7-20261120
+  - model: C89-P7N-B
+    name: Vax Power 7 Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-7-20261120
+  - model: C84-TJ-BE
+    name: Vax Power 8 Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-8-20261120
+  - model: C84-TJ-PE
+    name: Vax Power 8 Pet Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-8-20261120
+  - model: CCMBPCV1C1
+    name: Vax Power Compact Complete Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-compact-20261120
+  - model: C90-PM-O
+    name: Vax Power Midi Scent of Summer Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-midi-20261120
+  - model: C90-PMV-B
+    name: Vax Power Midi VX Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-midi-20261120
+  - model: C90-PM-B
+    name: Vax Power Midi Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-midi-20261120
+  - model: C89-PM2-P
+    name: Vax Power Midi 2 Pet Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-midi-20261120
+  - model: CCMBPV1C1
+    name: Vax Power Complete Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-other-20261120
+  - model: CCMBPDV1C1
+    name: Vax Power Dynamo Complete Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-other-20261120
+  - model: CCMBPNV1P1
+    name: Vax Power Nano Pet Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-other-20261120
+  - model: CCMBPDV1T1
+    name: Vax Power Stretch Total Home Cylinder Vacuum Cleaner
+    src:
+    - vax-uk-support-power-cylinder-range-power-stretch-20261120
+  - model: UCUESHV1
+    name: Vax Air Lift Steerable Pet Pro Vacuum Cleaner
+    src:
+    - vax-uk-support-air-upright-range2-air-lift-steerable-series-20261120
+  - model: UCW1GEV1
+    name: Vax Air Pet Max Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-air-upright-range2-air-pet-series-20261120
+  - model: UCW2GEV1
+    name: Vax Air Pet Ultimate Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-air-upright-range2-air-pet-series-20261120
+  - model: U91-MA-P
+    name: Vax Air Pet Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-air-upright-range2-air-series-20261120
+  - model: U87-MA-P
+    name: Vax Air Pet Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-air-upright-range2-air-series-20261120
+  - model: U87-AM-C
+    name: Vax Air3 Complete Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-air-upright-range2-air3-steerable-series-20261120
+  - model: VRS30UG
+    name: Vax VRS30UG Air3 Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-air-upright-range2-air3-steerable-series-20261120
+  - model: CDUP-LOPP
+    name: VAX LiftOut Multi Pet Corded Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-liftout-range-liftout-multi-20261120
+  - model: CDUP-LOXS
+    name: VAX LiftOut Corded Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-liftout-range-liftout-series-20261120
+  - model: U90-P1-O
+    name: Vax Power 1 Scent of Summer Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-power-upright-range-power-1-series-20261120
+  - model: U91-P2P
+    name: Vax Power 2 Pet Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-power-upright-range-power-2-series-20261120
+  - model: U89-P2-VX
+    name: Vax Power VX 2 Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-power-upright-range-power-2-series-20261120
+  - model: U88-P2-VX
+    name: Vax Power 2 VX Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-power-upright-range-power-2-series-20261120
+  - model: U91-P4
+    name: Vax Power 4 Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-power-upright-range-power-4-series-20261120
+  - model: UCNBAWP1
+    name: Vax Power Nano Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-power-upright-range-power-nano-series-20261120
+  - model: UCNBAWH1
+    name: Vax Power Nano Total Home Upright Vacuum Cleaner
+    src:
+    - vax-uk-support-power-upright-range-power-nano-series-20261120
+  - model: HCGRV1B1
+    name: Vax HCGRV1B1 Gator 10.8V Handheld Vacuum Cleaner
+    src:
+    - vax-uk-support-gator-10-8v-20261120
+  - model: H85-GA-B12
+    name: Vax Gator 12V Handheld Vacuum Cleaner
+    src:
+    - vax-uk-support-gator-12v-20261120
+  - model: TBT3V1R2
+    name: Vax Blade 24V Reach Cordless Vacuum Cleaner
+    src:
+    - vax-uk-support-blade-blade-24v-20261120
+  - model: CLSV-B3KP
+    name: Vax ONEPWR Blade 3 Pet Cordless Vacuum Cleaner
+    src:
+    - vax-uk-support-cordless-vacuum-onepwr-blade-3-20261120
+  - model: CLSV-B3DP
+    name: Vax ONEPWR Blade 3 Pet Dual Battery Cordless Vacuum Cleaner
+    src:
+    - vax-uk-support-cordless-vacuum-onepwr-blade-3-20261120
+  - model: CLSV-HPTP
+    name: VAX HomePro Detect Pet Cordless Vacuum Cleaner
+    src:
+    - vax-uk-support-cordless-vacuum-onepwr-homepro-detect-series-20261120
+  - model: CLSV-HPDP
+    name: VAX HomePro Detect Pet-Design Dual Cordless Vacuum Cleaner
+    src:
+    - vax-uk-support-cordless-vacuum-onepwr-homepro-detect-series-20261120
+  - model: CLSV-VPKD
+    name: VAX ONEPWR Pace Cordless Vacuum Cleaner
+    src:
+    - vax-uk-support-cordless-vacuum-onepwr-pace-series-20261120
+  - model: TBTTV1R1
+    name: Vax Cordless SlimVac Reach Vacuum Cleaner
+    src:
+    - vax-uk-support-slim-vac-slim-vac-22v-20261120

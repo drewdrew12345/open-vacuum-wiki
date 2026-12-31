@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: vacmaster-vje1412sw
+brand: vacmaster
+name: Vacmaster Professional Beast Series™ 14-Gallon* 6.5 Peak HP† Wet/Dry Vacuum
+model_number:
+  v: VJE1412SW
+  src: vacmaster-vje1412sw-oem-20261210
+  quote: '                                   VJE1412SW 0202'
+  conf: high
+  loc: line 15
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 144
+  quote: VJE1412SW 0201 | 14g Stainless Wet/Dry Vac | Beast
+  conf: high
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vje1412sw-oem-20261210
+status: stub
+family: vacmaster-vje1412sw-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '14'
+    unit: gal
+    conf: high
+    quote: '                            14 Gallon / 14 Galones / 53 L'
+    src: vacmaster-vje1412sw-oem-20261210
+    loc: line 13
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '551254103'
+    src: vacmaster-vje1412sw-oem-20261210
+    loc: line 758
+    quote: '    4           551254103          Cartridge Filter                                        1'
+    conf: high
+    note: "For the VJE1412SW 0202 version."
+- kind: bag
+  name: Dust collection bag
+  part_number:
+    v: '551641102'
+    src: vacmaster-vje1412sw-oem-20261210
+    loc: line 780
+    quote: '   26           551641102          Dust Collection Bag                                     1'
+    conf: high
+    note: "For the VJE1412SW 0202 version."
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: '551002118'
+    src: vacmaster-vje1412sw-oem-20261210
+    loc: line 781
+    quote: '   27           551002118          Foam Wet Filter                                         1'
+    conf: high
+    note: "For the VJE1412SW 0202 version."
+maintenance:
+- task: Empty the tank before storage
+  steps:
+  - Unplug the vacuum. Empty the collection tank and clean it inside and out. Dry both surfaces before storage.
+  refs:
+  - src: vacmaster-vje1412sw-oem-20261210
+    loc: line 533
+    quote: off and remove plug from power supply. Empty the collection tank, clean, and dry the inside and
+  - src: vacmaster-vje1412sw-oem-20261210
+    loc: line 534
+    quote: outside before storage.

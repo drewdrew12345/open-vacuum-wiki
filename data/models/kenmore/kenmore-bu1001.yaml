@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: kenmore-bu1001
+brand: kenmore
+name: Kenmore BU1001
+model_number:
+  v: BU1001
+  src: kenmore-bu1001-oem-20261210
+  loc: line 130
+  quote: BU1001
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-bu1001-oem-20261210
+  loc: line 114 and title
+  quote: BU1001
+  conf: high
+sources:
+- kenmore-bu1001-use-care-20261229
+- kenmore-floorcare-bu1001-20261118
+- kenmore-bu1001-oem-20261210
+status: stub
+family: kenmore-bu1001-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Drive belt
+  part_number:
+    v: '571040108'
+    src: kenmore-bu1001-oem-20261210
+    loc: line 153
+    quote: The belt should be replaced every six (6) months. The part number is 571040108.
+    conf: high
+specs:
+  bag_capacity:
+    v: '14'
+    unit: L
+    src: kenmore-bu1001-use-care-20261229
+    loc: line 447
+    quote: 'Dust Bag Capacity: 14L                   Be sure the dust bag is installed'
+    conf: high
+    note: Page 12, left column under Dust Bag.
+maintenance:
+- task: Check the bag and belt
+  steps:
+  - Replace the dust bag when full. Change the drive belt every six months.
+  refs:
+  - src: kenmore-bu1001-use-care-20261229
+    loc: line 415
+    quote: 1. REPLACE the dust bag when it
+  - src: kenmore-bu1001-use-care-20261229
+    loc: line 416
+    quote: '   is full.                                       WARNING'
+  - src: kenmore-bu1001-use-care-20261229
+    loc: line 426
+    quote: '                                         5. REPLACE the belt every 6'
+  - src: kenmore-bu1001-use-care-20261229
+    loc: line 427
+    quote: 3. If at any time the vacuum                months.

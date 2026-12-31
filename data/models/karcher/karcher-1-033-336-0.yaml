@@ -1,0 +1,152 @@
+kind: model
+tier: A
+id: karcher-1-033-336-0
+brand: karcher
+name: Kärcher CV 38/2 Adv 1.033-336.0
+model_number:
+  v: 1.033-336.0
+  src: karcher-de-10333360-20261211
+  quote: 'Bestellnummer: 1.033-336.0'
+  conf: medium
+  loc: line 49
+type: upright
+sources:
+- karcher-accessory-69043050-de-20261230
+- karcher-int-10333360
+- karcher-de-10333360-20261211
+- karcher-accessory-28892860-de-20261230
+- karcher-accessory-28893610-de-20261230
+- karcher-accessory-47624870-de-20261230
+- karcher-accessory-63919340-de-20261230
+- karcher-accessory-69042940-de-20261230
+- karcher-accessory-69059983-at-20261230
+- karcher-accessory-69062400-de-20261230
+- karcher-accessory-69066440-de-20261230
+status: stub
+family: karcher-1-033-336-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_ls:
+    v: '40'
+    unit: l/s
+    src: karcher-de-10333360-20261211
+    loc: line 58, model line 49
+    quote: Luftmenge (l/s)     40
+    conf: high
+  motor_power_w:
+    v: '850'
+    unit: W
+    src: karcher-de-10333360-20261211
+    loc: line 59, model line 49
+    quote: Nennleistungsaufnahme (W)     850
+    conf: high
+  sound_dba:
+    v: '65'
+    unit: dB(A)
+    src: karcher-de-10333360-20261211
+    loc: line 63, model line 49
+    quote: Schalldruckpegel (dB(A))     65
+    conf: high
+  weight_kg:
+    v: '8.8'
+    unit: kg
+    src: karcher-de-10333360-20261211
+    loc: line 66, model line 49
+    quote: Gewicht ohne Zubehör (kg)     8.8
+    conf: high
+  dust_cup_capacity:
+    v: 5.5
+    unit: L
+    src: karcher-int-10333360
+    loc: line 152, model line 119
+    quote: Container capacity (l)       5,5
+    conf: high
+  cord_length_ft:
+    v: '12'
+    unit: m
+    src: karcher-int-10333360
+    loc: line 154, model line 119
+    quote: Cable length (m)       12
+    conf: high
+  dimensions:
+    v: 370 x 390 x 1215
+    unit: mm
+    src: karcher-int-10333360
+    loc: line 160, model line 119
+    quote: Dimensions (L × W × H) (mm)       370 x 390 x 1215
+    conf: high
+consumables:
+- kind: bag
+  name: Fleece filter bags, 10 per pack
+  part_number:
+    v: 6.904-305.0
+    src: karcher-accessory-69043050-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 6.904-305.0'
+    conf: high
+- kind: filter
+  name: HEPA 13 filter
+  part_number:
+    v: 2.889-286.0
+    src: karcher-accessory-28892860-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 2.889-286.0'
+    conf: high
+- kind: bag
+  name: Paper filter bags, 10 per pack
+  part_number:
+    v: 6.904-294.0
+    src: karcher-accessory-69042940-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 6.904-294.0'
+    conf: high
+parts:
+- name: Hard floor and carpet nozzle, DN 35
+  category: floor_tool
+  part_number:
+    v: 2.889-361.0
+    src: karcher-accessory-28893610-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 2.889-361.0'
+    conf: high
+- name: Antistatic black roller brush, 356 mm
+  category: brush_roll
+  part_number:
+    v: 4.762-487.0
+    src: karcher-accessory-47624870-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 4.762-487.0'
+    conf: high
+- name: Stretch hose, DN 32, 0.47 m
+  category: hose
+  part_number:
+    v: 6.391-934.0
+    src: karcher-accessory-63919340-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 6.391-934.0'
+    conf: high
+- name: Upholstery nozzle, DN 35
+  category: upholstery_tool
+  part_number:
+    v: 6.905-998.3
+    src: karcher-accessory-69059983-at-20261230
+    loc: line 47, device list 1.033-336.0
+    quote: 'Artikelnummer: 6.905-998.3'
+    conf: high
+- name: Crevice tool, DN 35, 250 mm
+  category: attachment
+  part_number:
+    v: 6.906-240.0
+    src: karcher-accessory-69062400-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 6.906-240.0'
+    conf: high
+- name: Hard red roller brush
+  category: brush_roll
+  part_number:
+    v: 6.906-644.0
+    src: karcher-accessory-69066440-de-20261230
+    loc: line 48, device list 1.033-336.0
+    quote: 'Bestellnummer: 6.906-644.0'
+    conf: high

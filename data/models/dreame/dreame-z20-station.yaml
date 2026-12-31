@@ -1,0 +1,174 @@
+kind: model
+tier: B
+id: dreame-z20-station
+brand: dreame
+name: Dreame Z20 Station Cordless Stick Vacuum
+model_number:
+  v: Z20 Station
+  src: dreame-gap-products-json
+  loc: store record 14621527867764
+  quote: Dreame Z20 Station Cordless Stick Vacuum
+  conf: medium
+  note: "Product name. The regulatory model code is unconfirmed."
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Cordless
+  src: dreame-gap-products-json
+  loc: store record 14621527867764
+  quote: Dreame Z20 Station Cordless Stick Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  runtime_min:
+    v: '90'
+    unit: min
+    src: dreame-auto-z20-station
+    loc: line 785, model line 782
+    quote: Maximum Runtime90min
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Maximum in Eco mode with the combination tool, measured in Dreame’s lab.
+  battery:
+    v: 8 x 2,850mAh
+    src: dreame-auto-z20-station
+    loc: line 787, model line 782
+    quote: Battery Capacity8 x 2,850mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-auto-z20-station
+    loc: line 789, model line 782
+    quote: Charging Time4hrs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '4.85'
+    unit: lb
+    src: dreame-auto-z20-station
+    loc: line 791, model line 782
+    quote: Vacuum Body Weight4.85lbs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Vacuum body only.
+  dust_cup_capacity:
+    v: '0.16'
+    unit: gal
+    src: dreame-auto-z20-station
+    loc: line 790, model line 782
+    quote: Dust Cup Capacity0.16 gallons
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Z20 Station
+- label: Dust Bag Capacity
+  value: 0.79 gallons
+- label: Suction Power
+  value: 250AW
+- label: Motor Speed
+  value: 140,000RPM
+- label: Filtration Efficiency
+  value: 99.99% (≥0.3µm)
+- label: Dust-Removal Hub Weight
+  value: 5kg
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/z20-station-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Z20 Station
+sources:
+- dreame-gap-products-json
+- dreame-auto-catalogue
+- dreame-auto-z20-station
+status: partial
+consumables:
+- kind: bag
+  name: Dust bags
+  part_number:
+    v: '20010100001351'
+    src: dreame-gap-products-json
+    loc: store record 14726651740532
+    quote: '20010100001351'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Z20 Station Dust Bags (6-pack)
+    src: dreame-gap-products-json
+    loc: store record 14726651740532
+    quote: Dreame Z20 Station Dust Bags (6-pack)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: filter
+  name: Z20 station air outlet filter
+  part_number:
+    v: '20010100001352'
+    src: dreame-gap-products-json
+    loc: store record 14726651347316, fit list
+    quote: '20010100001352'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Z20 Station Air Outlet Filter
+    src: dreame-gap-products-json
+    loc: store record 14726651347316, fit list
+    quote: Dreame Z20 Station Air Outlet Filter
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: '20010100001123'
+    src: dreame-gap-products-json
+    loc: store record 14686413652340
+    quote: '20010100001123'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Z20/Z30/Z20 Station Cordless Stick Vacuum Filter Kit
+    src: dreame-gap-products-json
+    loc: store record 14686413652340
+    quote: Dreame Z20/Z30/Z20 Station Cordless Stick Vacuum Filter Kit
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Battery pack
+  category: battery
+  part_number:
+    v: '20010100001126'
+    src: dreame-gap-products-json
+    loc: store record 14856405320052
+    quote: '20010100001126'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Z20/Z20 Station Battery Pack'
+- name: Z20 station illumination omni-brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100001124'
+    src: dreame-gap-products-json
+    loc: store record 14713579766132, fit list
+    quote: '20010100001124'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Z20 Station Illumination Omni-Brush Roller'

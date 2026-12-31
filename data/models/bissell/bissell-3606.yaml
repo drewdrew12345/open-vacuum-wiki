@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: bissell-3606
+brand: bissell
+name: BISSELL Little Green HydroSteam Portable Carpet and Upholstery Cleaner 3606
+model_number:
+  v: '3606'
+  src: bissell-wb-us-guide-3606-hydrosteam-20261106
+  loc: line 3
+  quote: 3532, 3618, 3605, 3606 SERIES
+  conf: medium
+type: carpet_cleaner
+subtype: portable_spot
+type_basis:
+  v: portable carpet cleaner
+  src: bissell-wb-us-guide-3606-hydrosteam-20261106
+  loc: lines 3 and 211
+  quote: 3532, 3618, 3605, 3606 SERIES
+  conf: high
+sources:
+- bissell-wb-us-guide-3606-hydrosteam-20261106
+status: stub
+family: bissell-3606-family
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Red filter under the dirty tank
+  standard_fit:
+    v: Red filter
+    src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 314
+    quote: '                    Red filter under dirty tank may Remove any debris from the red filter.'
+    conf: high
+maintenance:
+- task: Empty the dirty water tank
+  steps:
+  - Empty the tank at MAX and again after use. Swing the handle back to free the lid.
+  - Pour out the water, rinse away debris and lock the lid by moving the handle forward.
+  refs:
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 261
+    quote: 1. Empty dirty water tank           2. Remove dirty water tank         3. Holding dirty tank from
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 262
+    quote: when water reaches “MAX”            and carry to a disposal area.      bottom, unlock and remove lid
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 263
+    quote: line. Do not let water overfill.                                       by rotating handle backward.
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 268
+    quote: 4. Pour out dirty water. Rinse      5. Align lid and rotate handle     6. Place dirty water tank back
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 269
+    quote: out tank to remove any debris.      forward to lock into place.        onto machine.
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 277
+    quote: ' 1. Be sure to empty dirty water    2. Clean hose with                 Turn dial to SteamWash™'
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 278
+    quote: ' tank after use (see above).        HydroRinse™ Self-Cleaning          Max Clean Mode. With hose'
+- task: Flush the hose with HydroRinse
+  steps:
+  - Click the cleaning tool onto the hose grip and select SteamWash Max Clean.
+  - With the machine on, hold the hose upright and squeeze the HydroRinse trigger for 30 seconds.
+  refs:
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 277
+    quote: ' 1. Be sure to empty dirty water    2. Clean hose with                 Turn dial to SteamWash™'
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 278
+    quote: ' tank after use (see above).        HydroRinse™ Self-Cleaning          Max Clean Mode. With hose'
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 279
+    quote: '                                    Hose Tool: Attach tool to end      upright and machine ON, press'
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 280
+    quote: '                                    of hose grip until it clicks.      HydroRinse trigger 30 seconds.'

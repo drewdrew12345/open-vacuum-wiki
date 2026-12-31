@@ -1,0 +1,51 @@
+kind: model
+id: vacuflo-fc530
+brand: vacuflo
+family: vacuflo-fc530-fc620
+name: VACUFLO FC530 central vacuum power unit (discontinued)
+model_number:
+  v: FC530
+  src: vacuflo-fc530-manual
+  loc: line 333
+  quote: '                                     All permanently installed components of the VACUFLO Filtered Cyclonic FC530/'
+  conf: high
+type: central
+subtype: power_unit
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Pleated filter
+  part_number:
+    src: vacuflo-fc530-manual
+    loc: line 232
+    quote: '       8106-01) and engage filter latch             • Do not place objects on top of the      • Check the Power unit reset button'
+    v: 8106-01
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Replace the filter cartridge
+  steps:
+  - Replace the filter cartridge once a year.
+  refs:
+  - src: vacuflo-fc530-manual
+    loc: line 192
+    quote: '                                              1/2 - 2/3 full. The filter cartridge      2) Remove the dirt canister.'
+  - src: vacuflo-fc530-manual
+    loc: line 194
+    quote: '                                              should be replaced once a year.           3) Dispose of canister contents in'
+  - src: vacuflo-fc530-manual
+    loc: line 231
+    quote: '    4) Insert new pleated filter (p/n'
+  - src: vacuflo-fc530-manual
+    loc: line 232
+    quote: '       8106-01) and engage filter latch             • Do not place objects on top of the      • Check the Power unit reset button'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vacuflo-fc530-manual
+status: stub
+todo:
+- Discontinued; no performance figures in the manual.

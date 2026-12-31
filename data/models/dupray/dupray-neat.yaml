@@ -1,0 +1,64 @@
+kind: model
+id: dupray-neat
+brand: dupray
+family: dupray-neat
+name: Dupray NEAT steam cleaner
+model_number:
+  v: NEAT
+  src: dupray-neat-product-20261206
+  loc: line 282
+  quote: Since its launch in 2018, Neat™ has redefined what a truly deep clean feels like. Praised for its simplicity and powerful performance, this steam cleaner delivers results so addictive, you won’t be able to put it away.
+  conf: high
+type: steam_mop
+subtype: steam_cleaner
+type_basis:
+  v: Steam Cleaner
+  src: dupray-neat-product-20261206
+  loc: line 282
+  quote: Since its launch in 2018, Neat™ has redefined what a truly deep clean feels like. Praised for its simplicity and powerful performance, this steam cleaner delivers results so addictive, you won’t be able to put it away.
+  conf: high
+  note: machine type as printed in the product name on the cited product page
+region: US/CA
+years:
+  v: '2018'
+  src: dupray-neat-product-20261206
+  loc: line 82
+  quote: Since its launch in 2018, Neat™ has redefined what a truly deep clean feels like. Praised for its simplicity and powerful performance, this steam cleaner delivers results so addictive, you won’t be able to put it away.
+  conf: high
+  note: Launch year as stated on the maker's product page.
+variants: []
+specs: {}
+consumables:
+- kind: mop_pad
+  name: Microfiber floor pads
+  standard_fit:
+    src: dupray-neat-manual
+    loc: line 215
+    quote: '    13. Microfiber pads (3)         19. Microfiber cloth'
+    v: Microfiber pads
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Drain and store
+  interval: null
+  parts_needed: []
+  steps:
+  - With the unit on, lock the trigger and let it steam until nothing is left.
+  - Remove the boiler cap when storing for a long time.
+  refs:
+  - src: dupray-neat-manual
+    loc: line 476
+    quote: '     Remove the boiler cap when storing Neat™ for extended periods of time.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dupray-neat-product
+- dupray-neat-manual
+- dupray-neat-product-20261206
+status: stub
+todo:
+- 'No part numbers: neither the manual nor the product page prints them.'
+- Dupray also lists steam pressure '50 psi / 3.5 bar'; the wiki has no pressure field yet.
+- Other Dupray models (Neat Plus, One, Tosca, Hill Injection) not added yet.
+- 'Unverified: the cleaning-method claim has no full line that names only this model, so it is not kept.'

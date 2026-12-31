@@ -1,0 +1,52 @@
+kind: model
+tier: C
+id: proscenic-f20-a
+brand: proscenic
+name: Proscenic F20 A
+model_number:
+  v: F20 A
+  src: proscenic-gap-products-json
+  loc: store record 8094624940217
+  quote: Proscenic F20A Replacement HEPA Filter
+  conf: medium
+  note: The manufacturer's store sells this part for exactly this model.
+  method: shopify_json
+type: unknown
+sources:
+- proscenic-user-manual-page-20261105
+- proscenic-gap-products-json
+status: stub
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    v: '6035001031'
+    src: proscenic-gap-products-json
+    loc: store record 8094624940217
+    quote: '6035001031'
+    conf: high
+  replacement_name:
+    v: Proscenic F20A Replacement HEPA Filter
+    src: proscenic-gap-products-json
+    loc: store record 8094624940217
+    quote: Proscenic F20A Replacement HEPA Filter
+    conf: high
+parts:
+- name: Battery
+  category: battery
+  part_number:
+    v: '8735041001'
+    src: proscenic-gap-products-json
+    loc: store record 8094622810297
+    quote: '8735041001'
+    conf: high
+  notes: 'Store title: Proscenic F20A - Battery'
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    v: '8735040601'
+    src: proscenic-gap-products-json
+    loc: store record 8094611865785
+    quote: '8735040601'
+    conf: high
+  notes: 'Store title: Proscenic F20A Clean Water Tank'

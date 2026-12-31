@@ -1,0 +1,103 @@
+kind: model
+tier: A
+id: narwal-freo-x10-pro
+brand: narwal
+name: Narwal Freo X10 Pro Robot Vacuum & Mop
+model_number:
+  v: Freo X10 Pro
+  src: narwal-live-freo-x10-pro-20261211
+  loc: line 160
+  quote: Relieve the hassle of hair tangles with the Narwal Freo X10 Pro. Its dynamic side brush and zero-tangling roller brush work together to lift hair effectively and prevent it from getting stuck, delivering truly hands-free cleaning.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: narwal-live-freo-x10-pro-20261211
+  loc: page title
+  quote: Narwal Freo X10 Pro Robot Vacuum with Tangle-Free Brushes – Narwal Robotics
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+specs:
+  battery:
+    v: 5000mAh battery
+    src: narwal-auto-freo-x10-pro
+    loc: lines 191 and 192, model line 97
+    quote: Battery 5000mAh battery
+    conf: high
+listed_attributes:
+- label: Weight
+  value: 3700±100g
+- label: Color
+  value: White
+- label: Maximum Output Power
+  value: 72W
+- label: Weight
+  value: 8400±100g
+- label: Maximum Output Power
+  value: 45W
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.narwal.com/products/freo-x10-pro-robot-vacuum-mop
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Freo X10 Pro
+maintenance:
+- task: Clear the brushes
+  steps:
+  - Take the side brush off and pull the hair from both ends. Cut hair off the roller with scissors.
+  - Check the bristles before refitting and replace a brush that is worn or damaged.
+  refs:
+  - src: narwal-auto-freo-x10-pro
+    loc: line 257, answer to line 255
+    quote: Remove the side brush and clear any hair from both ends.
+  - src: narwal-auto-freo-x10-pro
+    loc: line 258, answer to line 255
+    quote: Use scissors to cut and remove tangled hair from the roller brush.
+  - src: narwal-auto-freo-x10-pro
+    loc: line 259, answer to line 255
+    quote: Inspect the bristles; replace if they are worn or damaged before reinstalling.
+sources:
+- narwal-auto-catalogue
+- narwal-auto-freo-x10-pro
+- narwal-live-freo-x10-pro-20261211
+status: stub
+family: narwal-freo-x10-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Multifunctional dock replaceable filter
+  replacement_name:
+    v: Multifunctional Dock Replaceable Filter for Freo X10 Pro
+    src: narwal-auto-catalogue
+    loc: store record 10367831900341
+    quote: Multifunctional Dock Replaceable Filter for Freo X10 Pro
+    conf: high
+- kind: filter
+  name: Dust bin filter
+  replacement_name:
+    v: Dust Bin Filter for Flow/Freo Z Ultra/Freo X Ultra/ Freo X Plus/Freo Pro/Freo Z10/Freo Z10 Ultra/Freo X10 Pro (2 pcs)
+    src: narwal-auto-catalogue
+    loc: store record 7680524222645
+    quote: Dust Bin Filter for Flow/Freo Z Ultra/Freo X Ultra/ Freo X Plus/Freo Pro/Freo Z10/Freo Z10 Ultra/Freo X10 Pro (2 pcs)
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  replacement_name:
+    v: Narwal Mop Pad for  Freo Z Ultra/Freo X Ultra/Freo Pro/Freo/Freo Z10/Freo Z10 Ultra/Freo X10 Pro
+    src: narwal-auto-catalogue
+    loc: store record 7680518488245
+    quote: Narwal Mop Pad for  Freo Z Ultra/Freo X Ultra/Freo Pro/Freo/Freo Z10/Freo Z10 Ultra/Freo X10 Pro
+    conf: high
+parts:
+- name: Anti-tangle side brush
+  category: other
+  replacement_name:
+    v: Anti-Tangle Side Brush for Freo X10 Pro
+    src: narwal-auto-catalogue
+    loc: store record 10368811499701
+    quote: Anti-Tangle Side Brush for Freo X10 Pro
+    conf: high

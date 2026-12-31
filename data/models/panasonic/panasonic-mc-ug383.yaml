@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: panasonic-mc-ug383
+brand: panasonic
+name: Panasonic MC-UG383
+model_number:
+  v: MC-UG383
+  src: panasonic-mc-ug383-manual-20261218
+  loc: line 6
+  quote: Model No. / N° de modèle / N° de modelo   MC-UG383
+  conf: high
+  retrieved: '2026-12-18'
+  note: Model number as printed on the Panasonic owner's manual.
+type: upright
+type_basis:
+  v: upright
+  src: panasonic-mc-ug383-manual-20261218
+  loc: lines 6 and 732
+  quote: Model No. / N° de modèle / N° de modelo   MC-UG383
+  conf: high
+  retrieved: '2026-12-18'
+  note: The manual calls this machine a Panasonic upright vacuum.
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- panasonic-mc-ug383-manual-20261218
+- panasonic-manualslib-vacuum-cleaner
+status: stub
+family: panasonic-mc-ug383-family
+consumables:
+- kind: bag
+  name: Type U3 Standard dust bag
+  type_code:
+    src: panasonic-mc-ug383-manual-20261218
+    loc: line 1049
+    quote: Always operate vacuum cleaner with genuine Panasonic Type U3 Standard or U6
+    v: U3
+    conf: high
+- kind: bag
+  name: Type U6 Electrostatic dust bag
+  type_code:
+    src: panasonic-mc-ug383-manual-20261218
+    loc: line 1049
+    quote: Always operate vacuum cleaner with genuine Panasonic Type U3 Standard or U6
+    v: U6
+    conf: high
+- kind: filter
+  name: Secondary foam filter
+  standard_fit:
+    src: panasonic-mc-ug383-manual-20261218
+    loc: line 1031
+    quote: '                                           ➢ Secondary foam filter protects motor.'
+    v: Secondary foam filter
+    conf: high
+specs:
+  voltage_v:
+    src: panasonic-mc-ug383-manual-20261218
+    loc: line 589
+    quote: 120V AC(60Hz)              Yes                    7.6 m (25 Ft.)       Yes
+    v: '120'
+    conf: high
+    unit: V
+  cord_length_ft:
+    src: panasonic-mc-ug383-manual-20261218
+    loc: line 589
+    quote: 120V AC(60Hz)              Yes                    7.6 m (25 Ft.)       Yes
+    v: '25'
+    conf: high
+    unit: ft
+maintenance:
+- task: Check the secondary foam filter
+  steps:
+  - Inspect the filter at each bag change. If it is dirty, rinse it in water and wait until it dries before sliding it back.
+  refs:
+  - src: panasonic-mc-ug383-manual-20261218
+    loc: line 1030
+    quote: '                    Cleaning Secondary Foam Filter'
+  - src: panasonic-mc-ug383-manual-20261218
+    loc: line 1033
+    quote: '                                           ➢ Check filter when installing a new'
+  - src: panasonic-mc-ug383-manual-20261218
+    loc: line 1034
+    quote: '                                             dust bag.'
+  - src: panasonic-mc-ug383-manual-20261218
+    loc: line 1036
+    quote: '                                           ➢ If dirty, pull filter from bottom of dust'
+  - src: panasonic-mc-ug383-manual-20261218
+    loc: line 1037
+    quote: '                                             compartment and clean by rinsing in'
+  - src: panasonic-mc-ug383-manual-20261218
+    loc: line 1038
+    quote: '                                             water.'
+  - src: panasonic-mc-ug383-manual-20261218
+    loc: line 1040
+    quote: '                                           ➢ When dry, slide filter back into place.'

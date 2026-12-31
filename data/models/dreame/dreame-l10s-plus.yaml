@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: dreame-l10s-plus
+brand: dreame
+family: dreame-l10s-plus
+name: Dreame L10s Plus Robot Vacuum
+model_number:
+  v: 'L10s Plus'
+  src: dreame-l10s-plus-pdp-20261211
+  loc: 'line 682'
+  quote: 'L10s Plus automatically empties itself into a large 4L E12 Dust Bag using its DualBoost 2.0 system, making maintenance easy.'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-l10s-plus-pdp-20261211
+  loc: page title
+  quote: Dreame L10s Plus Robot Vacuum | 7000Pa Suction & Auto Empty | Dreame US
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-l10s-plus-pdp-20261211
+- dreame-auto-catalogue
+status: stub
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100000898'
+    src: dreame-gap-products-json
+    loc: store record 7277769982157
+    quote: '20010100000898'
+    conf: high
+  replacement_name:
+    v: Dreame L10s Ultra/L10s Pro Gen2/L10s Plus/D10s Plus Gen2 Dust Box Filter
+    src: dreame-gap-products-json
+    loc: store record 7277769982157
+    quote: Dreame L10s Ultra/L10s Pro Gen2/L10s Plus/D10s Plus Gen2 Dust Box Filter
+    conf: high
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001048'
+    src: dreame-gap-products-json
+    loc: store record 14623185240436
+    quote: '20010100001048'
+    conf: high
+  notes: 'Store title: Dreame L10s Plus Robot Vacuum Accessory Cleaning Kit'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: '20010100000717'
+    conf: high
+  replacement_name:
+    v: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE
+    conf: high
+specs:
+  mopping:
+    v: Intelligent Mop Lifting
+    src: dreame-l10s-plus-pdp-20261211
+    loc: line 692
+    quote: Level up your cleaning game with our Intelligent Mop Lifting feature. Watch as L10s Plus raises its mop by 7mm*, ensuring carpets stay dry while thoroughly cleaning hard surfaces.
+    conf: high
+    note: The pads lift up to 7 mm above the floor.
+  dock:
+    v: DualBoost 2.0 system
+    src: dreame-l10s-plus-pdp-20261211
+    loc: line 682
+    quote: L10s Plus automatically empties itself into a large 4L E12 Dust Bag using its DualBoost 2.0 system, making maintenance easy.
+    conf: high
+    note: The robot empties automatically into a 4 L E12 dust bag.
+  obstacle_avoidance:
+    v: 3DAdapt Obstacle Avoidance System
+    src: dreame-l10s-plus-pdp-20261211
+    loc: line 697
+    quote: L10s Plus' 3DAdapt Obstacle Avoidance System avoids potential hazards, such as shoes, and cleans around objects, reducing the risk of encountering obstacles.
+    conf: high
+    note: The robot can steer around objects such as shoes.

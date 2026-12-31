@@ -1,0 +1,81 @@
+kind: model
+tier: A
+id: bissell-2891
+brand: bissell
+name: BISSELL Little Green Pet Pro Portable Carpet Cleaner 2891
+model_number:
+  v: '2891'
+  conf: high
+  quote: Model No. 2891
+  src: bissell-wb-2891-20240926080858
+  loc: line 16
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-2891-20240926080858
+  loc: page title
+  quote: Little Green® Pet Pro Portable Carpet Cleaner 2891 | BISSELL®
+  conf: high
+subtype: portable_spot
+sources:
+- bissell-auto-sitemap
+- bissell-wb-2891-20240926080858
+- bissell-3624-guide
+status: stub
+family: bissell-2891-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_current_a:
+    v: '5.7'
+    unit: A
+    src: bissell-wb-2891-20240926080858
+    loc: lines 46 and 47, model line 40
+    quote: Power Rating 5.7 Amps
+    conf: high
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: bissell-wb-2891-20240926080858
+    loc: lines 48 and 49, model line 40
+    quote: Power Cord Length 20'
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: bissell-wb-2891-20240926080858
+    loc: lines 50 and 51, model line 40
+    quote: Hose Length 5'
+    conf: high
+consumables:
+- kind: filter
+  name: Red filter
+  standard_fit:
+    src: bissell-3624-guide
+    loc: line 233
+    quote: remove any debris.                          lock back into place.                       debris from the red filter.
+    v: red filter
+    conf: high
+maintenance:
+- task: Clean the dirty water tank
+  steps:
+  - Empty the tank at the FULL line. Rinse out any debris, then refit the lid and lock it with the handle. Clear the red filter before putting the tank back.
+  refs:
+  - src: bissell-3624-guide
+    loc: line 224
+    quote: 1. When the Dirty Water Tank                2. Remove Dirty Water Tank                  3. Unlock by rotating the
+  - src: bissell-3624-guide
+    loc: line 225
+    quote: reaches the “FULL” line it is               and carry to disposal area.                 handle up and over the back of
+  - src: bissell-3624-guide
+    loc: line 226
+    quote: time to empty.                                                                          the tank.
+  - src: bissell-3624-guide
+    loc: line 231
+    quote: 4. Remove lid and pour out                  5. Replace the tank lid and                 6. Before placing tank back
+  - src: bissell-3624-guide
+    loc: line 232
+    quote: dirty water. Rinse out tank to              rotate the handle forward to                into the machine, remove any
+  - src: bissell-3624-guide
+    loc: line 233
+    quote: remove any debris.                          lock back into place.                       debris from the red filter.

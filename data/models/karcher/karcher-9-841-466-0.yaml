@@ -1,0 +1,134 @@
+kind: model
+tier: A
+id: karcher-9-841-466-0
+brand: karcher
+name: Kärcher BD 70/75 W Bp Classic + Wet 9.841-466.0
+model_number:
+  v: '9.841-466.0'
+  src: karcher-live-9-841-466-0-20261211
+  loc: line 45
+  quote: 'Order number: 9.841-466.0'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor scrubber
+  src: karcher-live-9-841-466-0-20261211
+  loc: line 45 and title
+  quote: 'Order number: 9.841-466.0'
+  conf: high
+region: US
+specs:
+  sound_dba:
+    v: '63'
+    unit: dB(A)
+    src: karcher-auto-9-841-466-0
+    loc: line 59, model line 45
+    quote: Sound pressure level (dB(A))     63
+    conf: high
+  dimensions:
+    v: 57 x 30 x 42
+    unit: in
+    src: karcher-auto-9-841-466-0
+    loc: line 60, model line 45
+    quote: Dimensions (L x W x H) (in)     57 x 30 x 42
+    conf: high
+listed_attributes:
+- label: Drive type
+  value: Battery
+- label: Vacuum working width ( in )
+  value: '41'
+- label: Fresh/wastewater tank ( gal )
+  value: 19.8 / 19.8
+- label: Battery ( V / Ah )
+  value: 6 / 185
+- label: Battery runtime ( h )
+  value: '4'
+- label: Voltage (power supply for battery charger) ( V )
+  value: 110 - 240
+- label: Frequency (power supply for battery charger) ( Hz )
+  value: 50 - 60
+- label: Brush speed ( rpm )
+  value: '180'
+- label: Brush contact pressure ( lb )
+  value: 66 - 150
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/bd-70-75-w-bp-classic-wet-p98414660
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 9.841-466.0
+  - BD 70/75 W Bp Classic + Wet
+sources:
+- karcher-accessory-49050120-us-20261230
+- karcher-accessory-40371450-us-20261230
+- karcher-auto-9-841-466-0
+- karcher-live-9-841-466-0-20261211
+- karcher-accessory-26441400-us-20261230
+- karcher-accessory-26441680-us-20261230
+- karcher-accessory-44440150-us-20261230
+- karcher-accessory-97530880-us-20261230
+- karcher-accessory-98049320-us-20261230
+status: stub
+family: karcher-9-841-466-0-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: squeegee_blade
+  name: Squeegee blades
+  part_number:
+    v: 4.037-145.0
+    src: karcher-accessory-40371450-us-20261230
+    loc: line 43, device list 9.841-466.0
+    quote: 'Order number: 4.037-145.0'
+    conf: high
+parts:
+- name: Disc brush
+  category: other
+  part_number:
+    v: 4.905-012.0
+    src: karcher-accessory-49050120-us-20261230
+    loc: line 43, device list 9.841-466.0
+    quote: 'Order number: 4.905-012.0'
+    conf: high
+- name: Revolving signal light kit
+  category: electrical
+  part_number:
+    v: 2.644-140.0
+    src: karcher-accessory-26441400-us-20261230
+    loc: line 43, device list 9.841-466.0
+    quote: 'Order number: 2.644-140.0'
+    conf: high
+- name: Deflector roller kit
+  category: other
+  part_number:
+    v: 2.644-168.0
+    src: karcher-accessory-26441680-us-20261230
+    loc: line 43, device list 9.841-466.0
+    quote: 'Order number: 2.644-168.0'
+    conf: high
+- name: Suction hose for removing water from corners or containers
+  category: attachment
+  part_number:
+    v: 4.444-015.0
+    src: karcher-accessory-44440150-us-20261230
+    loc: line 43, device list 9.841-466.0
+    quote: 'Order number: 4.444-015.0'
+    conf: high
+- name: Squeegee storage holder
+  category: other
+  part_number:
+    v: 9.753-088.0
+    src: karcher-accessory-97530880-us-20261230
+    loc: line 43, device list 9.841-466.0
+    quote: 'Order number: 9.753-088.0'
+    conf: high
+  notes: Attaches to the Home Base rail for squeegee storage.
+- name: Splash guard
+  category: other
+  part_number:
+    v: 9.804-932.0
+    src: karcher-accessory-98049320-us-20261230
+    loc: line 43, device list 9.841-466.0
+    quote: 'Order number: 9.804-932.0'
+    conf: high

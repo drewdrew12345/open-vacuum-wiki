@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: bissell-2089
+brand: bissell
+name: BISSELL PowerForce PowerBrush Carpet Cleaner 2089
+model_number:
+  v: '2089'
+  conf: high
+  quote: Model No. 2089
+  src: bissell-wb-2089-20251012135707
+  loc: line 24
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-2089-20251012135707
+  loc: line 24 and title
+  quote: Model No. 2089
+  conf: high
+sources:
+- bissell-part-1613175-20261231
+- bissell-part-1613177-20261230
+- bissell-part-2035549-20261230
+- bissell-wayback-cdx-product-urls
+- bissell-wb-2089-20251012135707
+status: stub
+family: bissell-2089-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: bissell-wb-2089-20251012135707
+    loc: lines 29 and 30, model line 45
+    quote: Power Cord Length 20'
+    conf: high
+  motor_current_a:
+    v: '3.4'
+    unit: A
+    src: bissell-wb-2089-20251012135707
+    loc: lines 31 and 32, model line 45
+    quote: Power Rating 3.4 amps
+    conf: high
+  cleaning_width_in:
+    v: '9.5'
+    unit: in
+    src: bissell-wb-2089-20251012135707
+    loc: lines 51 and 52, model line 45
+    quote: Cleaning Path Width 9.5"
+    conf: high
+  weight_lb:
+    v: '11.04'
+    unit: lb
+    src: bissell-wb-2089-20251012135707
+    loc: lines 62 and 63, model line 45
+    quote: Weight 11.04 lbs
+    conf: high
+consumables:
+- kind: belt
+  name: Brush belt
+  part_number:
+    v: '2035549'
+    src: bissell-part-2035549-20261230
+    loc: line 24, part data series 2089
+    quote: Model No. 2035549
+    conf: high
+- kind: filter
+  name: Dirty water tank foam filter
+  part_number:
+    v: '1613175'
+    src: bissell-part-1613175-20261231
+    loc: line 24, part data series 2089
+    quote: Model No. 1613175
+    conf: high
+parts:
+- name: Orange brush roll
+  category: brush_roll
+  part_number:
+    v: '1613177'
+    src: bissell-part-1613177-20261230
+    loc: line 24, part data series 2089
+    quote: Model No. 1613177
+    conf: high

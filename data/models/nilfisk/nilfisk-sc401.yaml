@@ -1,0 +1,133 @@
+kind: model
+id: nilfisk-sc401
+brand: nilfisk
+family: nilfisk-sc401
+name: Nilfisk SC401 walk-behind scrubber dryer
+model_number:
+  v: SC401
+  src: nilfisk-sc401-ifu
+  loc: line 624
+  quote: '                                                                                                 SC401                             SC401'
+  conf: high
+type: floor_scrubber
+subtype: walk_behind
+region: AU/EU
+variants: []
+specs:
+  motor_power_w:
+    v: '280'
+    unit: W
+    src: nilfisk-sc401-ifu
+    loc: line 651
+    quote: ' Motorleistung Ansauganlage                                                                                       280 W'
+    conf: high
+    note: "Vacuum motor power."
+  brush_motor_w:
+    v: '450'
+    unit: W
+    src: nilfisk-sc401-ifu
+    loc: line 3441
+    quote: ' Brush motor power                                                                                               450 W'
+    conf: high
+  voltage_v:
+    v: '24'
+    unit: V
+    src: nilfisk-sc401-ifu
+    loc: line 659
+    quote: ' Anlagenspannung                                                                                                    24V'
+    conf: high
+  sound_dba:
+    v: '65'
+    unit: dB(A)
+    src: nilfisk-sc401-ifu
+    loc: line 3432
+    quote: ' Sound pressure level at workstation (ISO 11201, ISO 4871, EN 60335-2-72) (LpA)                                65 ± 3 dB(A)'
+    conf: high
+    note: "Sound pressure at the operator’s position, ±3 dB(A)."
+  cleaning_path:
+    v: '430'
+    unit: mm
+    src: nilfisk-sc401-ifu
+    loc: line 633
+    quote: ' Arbeitsbreite                                                                                                    430 mm'
+    conf: high
+  solution_tank:
+    v: '30'
+    unit: L
+    src: nilfisk-sc401-ifu
+    loc: line 3417
+    quote: ' Solution tank capacity                                                                                          30 litres'
+    conf: high
+  recovery_tank:
+    v: '30'
+    unit: L
+    src: nilfisk-sc401-ifu
+    loc: line 628
+    quote: ' Kapazität Schmutzwassertank                                                                                      30 Liter'
+    conf: high
+  brush_rpm:
+    src: nilfisk-sc401-ifu
+    loc: line 3442
+    quote: ' Brush motor speed                                                                                               140 rpm'
+    v: '140'
+    conf: high
+    unit: rpm
+consumables:
+- kind: filter
+  name: Solution filter strainer
+  standard_fit:
+    src: nilfisk-sc401-ifu
+    loc: line 4139
+    quote: '     remove the filter strainer (F). Wash and rinse them, then'
+    v: filter strainer
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the solution filter
+  steps:
+  - Park on a level floor, switch off and remove the key if fitted. Close the solution tank valve.
+  - Remove the cover, gasket and strainer. Wash and rinse them, refit them carefully and reopen the valve.
+  refs:
+  - src: nilfisk-sc401-ifu
+    loc: line 4130
+    quote: SOLUTION FILTER CLEANING
+  - src: nilfisk-sc401-ifu
+    loc: line 4131
+    quote: 1.   Drive the machine on a level floor.
+  - src: nilfisk-sc401-ifu
+    loc: line 4132
+    quote: 2.   Ensure that the machine is off and the ignition key (41) has
+  - src: nilfisk-sc401-ifu
+    loc: line 4133
+    quote: '     been removed (if equipped).'
+  - src: nilfisk-sc401-ifu
+    loc: line 4134
+    quote: 3.   Close the detergent solution tank valve (A, Fig. 9). The
+  - src: nilfisk-sc401-ifu
+    loc: line 4135
+    quote: '     valve is closed when it is in position (B) and it is open when'
+  - src: nilfisk-sc401-ifu
+    loc: line 4136
+    quote: '                                                                      A'
+  - src: nilfisk-sc401-ifu
+    loc: line 4137
+    quote: '     it is in position (C).'
+  - src: nilfisk-sc401-ifu
+    loc: line 4138
+    quote: 4.   Remove the transparent cover (D) and the gasket (E), then
+  - src: nilfisk-sc401-ifu
+    loc: line 4139
+    quote: '     remove the filter strainer (F). Wash and rinse them, then'
+  - src: nilfisk-sc401-ifu
+    loc: line 4140
+    quote: '     refit them carefully onto the filter support (G).'
+  - src: nilfisk-sc401-ifu
+    loc: line 4141
+    quote: 5.   Open the valve (A).
+inherit_from_family: false
+accuracy: sourced
+sources:
+- nilfisk-sc401-ifu
+status: partial
+todo: []

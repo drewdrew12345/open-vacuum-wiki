@@ -1,0 +1,77 @@
+kind: model
+tier: B
+id: blackanddecker-bdrv1
+brand: blackanddecker
+name: BLACK+DECKER Roboseries Robot Vacuum with Mapping Technology BDRV1
+model_number:
+  v: BDRV1
+  src: blackanddecker-auto-bdrv1
+  loc: line 280
+  quote: BDRV1
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: blackanddecker-auto-bdrv1
+  loc: line 280 and title
+  quote: BDRV1
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '4.0'
+    unit: lb
+    src: blackanddecker-auto-bdrv1
+    loc: lines 304 and 305, model line 280
+    quote: 'Weight: 4.0 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '120'
+    unit: min
+    src: blackanddecker-auto-bdrv1
+    loc: lines 310 and 311, model line 280
+    quote: 'Run Time: 120 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  bin_capacity:
+    v: '560'
+    unit: ml
+    src: blackanddecker-auto-bdrv1
+    loc: line 293
+    quote: 560ML Dustbin Capacity
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: '850038846817'
+- label: Height
+  value: 3.0 IN
+- label: Length
+  value: 8.0 IN
+- label: Width
+  value: 8.0 IN
+- label: Best For
+  value: Dirt / Debris
+- label: Warranty
+  value: 1 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bdrv1
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BDRV1
+sources:
+- blackanddecker-auto-bdrv1
+- blackanddecker-auto-catalogue
+status: partial

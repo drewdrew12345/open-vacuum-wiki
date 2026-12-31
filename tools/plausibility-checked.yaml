@@ -1,0 +1,38 @@
+# Unusual spec values that a person or agent confirmed make sense. Read by tools/plausibility.py.
+# Each entry covers one page, field, rule and exact value. Remove an entry when its value is corrected.
+checked:
+- id: powersmith-pavc102
+  field: dust_cup_capacity
+  rule: range
+  v: 4 Gallons
+  why: An ash vacuum. The manual gives this as the ash capacity of its canister, which is a drum rather than a dust cup.
+- id: giraffe-tools-grandstorm-retractable
+  field: hose_length_ft
+  rule: range
+  v: 30
+  why: A wall-mounted wet/dry vacuum with a retractable hose reel. Long hoses are normal for that design.
+- id: bissell-18p03
+  field: hose_length_ft
+  rule: range
+  v: '32'
+  why: A wall-mounted garage vacuum. BISSELL's page also describes its 32-foot hose in the product text.
+- id: proteam-gofit-3
+  field: consumables[0].kind
+  rule: kind
+  v: Intercept Micro Filter
+  why: ProTeam's name for its disposable vacuum bag. Its catalog sells 107666 in packs of ten with an open collar.
+- id: shopvac-5430524
+  field: charge_time_h
+  rule: label
+  v: '2.5'
+  why: Shop-Vac line 55 says the 7.2 V battery charges in 2.5 hours. The same sentence gives 14 minutes of runtime.
+- id: shopvac-5430742
+  field: charge_time_h
+  rule: label
+  v: '2.5'
+  why: Shop-Vac line 56 gives a 2.5-hour charge for the 8 V hand vac and 19 minutes of runtime in the same sentence.
+- id: shopvac-5430525
+  field: charge_time_h
+  rule: label
+  v: '2.5'
+  why: Shop-Vac line 55 states that the 7.2 V battery charges in 2.5 hours and runs for 14 minutes.

@@ -1,0 +1,234 @@
+kind: model
+tier: A
+id: roborock-f25-ace-pro
+brand: roborock
+family: roborock-f25-ace-pro-family
+name: Roborock F25 ACE Pro
+model_number:
+  v: WD5M14A
+  src: roborock-f25-ace-pro-fcc-20261223
+  loc: line 141
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD5M14A'
+  conf: high
+  note: "Regulatory model number."
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry
+  src: roborock-f25-ace-pro-fcc-20261223
+  loc: line 141
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD5M14A'
+  conf: high
+region: US
+listed_attributes:
+- label: Product Size (Wet & Dry Vacuum Cleaner)
+  value: 10.43 × 9.84 × 43.31 in
+- label: Product Size (Vacuum Cleaner with Dock)
+  value: 12.44 × 13.90 × 45.87 in
+- label: Package Size
+  value: 12.87 × 12.17 × 28.98 in
+- label: Box Size
+  value: 13.23 × 12.32 × 29.33 in
+- label: Gross Weight
+  value: 21.16 lb
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-f25-ace-pro
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 ACE Pro
+specs:
+  voltage_v:
+    v: '21.6'
+    conf: high
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 407
+    quote: • Do not rinse the charging dock directly with water.                         21.6 V   12 A
+    unit: V
+  rated_current_a:
+    v: '12'
+    conf: high
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 407
+    quote: • Do not rinse the charging dock directly with water.                         21.6 V   12 A
+    unit: A
+  battery:
+    v: '4000'
+    conf: high
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 410
+    quote: '  dock, wipe it with a soft, dry cloth and do not overturn                    21.6 V/4000 mAh (TYP)'
+    unit: mAh
+    note: Typical capacity.
+sources:
+- roborock-auto-catalogue
+- roborock-auto-f25-ace-pro
+- roborock-f25-ace-pro-fcc-20261223
+status: partial
+inherit_from_family: false
+accuracy: sourced
+issues:
+- symptom: Won’t start and the LED screen stays dark
+  causes:
+  - cause: Low battery
+    fix: Charge the vacuum on its specified dock before trying again.
+  notes: The US WD5M14A uses the MDS29LRR charging dock. Charge indoors on a dry surface. The battery charging range is 4°C to 40°C. Handle the power cord and plug only with dry hands.
+  refs:
+  - quote: The LED screen does not light up
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 448
+  - quote: and the vacuum cleaner cannot      • Low battery level. Charge it before use.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 449
+  - quote: start.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 450
+  - quote: '                                                               Dock Charger Model: MDS29LRR'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 143
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 56
+  - quote: '  when used with another battery pack.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 57
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 37
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 46
+  - quote: '  Battery pack charging temperature                                                          4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 114
+- symptom: Cannot connect to Wi-Fi
+  causes:
+  - cause: Weak signal
+    fix: Move the vacuum to a spot with a stronger signal.
+  - cause: Wi-Fi is disabled
+    fix: Reset Wi-Fi on the vacuum and try again.
+  - cause: Connection error
+    fix: Reset Wi-Fi on the vacuum, install the latest version of the app and try again.
+  notes: The vacuum supports only 2.4 GHz Wi-Fi. If the connection fails unexpectedly, the router settings may be at fault. Contact Roborock support for help.
+  refs:
+  - quote: Unable to connect to WiFi.         • Abnormal WiFi connection. Reset the WiFi, download the latest app version, and try again.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 464
+  - quote: '                                   • Poor WiFi signal. Make sure that the vacuum cleaner is placed in an area with good WiFi signal.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 463
+  - quote: '                                   • WiFi is disabled. Reset the WiFi and try again.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 462
+  - quote: '                                   • Unable to connect to WiFi unexpectedly. There may be an error with your router settings. Contact'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 465
+  - quote: '                                     Roborock customer service for help with troubleshooting.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 466
+  - quote: • Only 2.4 GHz WiFi is supported.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 287
+maintenance:
+- task: Replace the roller
+  interval:
+    v: 3 months
+    conf: high
+    quote: '                                                          * Roller: Clean as needed and replace every 3 months.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 380
+  steps:
+  - Clean the roller as needed between replacements.
+  refs:
+  - quote: '                                                          * Roller: Clean as needed and replace every 3 months.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 380
+- task: If the vacuum smells unpleasant during use
+  steps:
+  - "Turn off the vacuum and unplug the charging dock before cleaning."
+  - Clean the roller, the dirty water tank and the filter.
+  refs:
+  - src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 49
+    quote: • Brush may start unexpectedly. To reduce the risk of injury from moving parts, keep the power off before cleaning or servicing.
+  - src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 356
+    quote: • Before cleaning or maintaining the product, make sure     before reinstalling it.                                    • Use the maintenance brush carefully to avoid injury.
+  - src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 357
+    quote: '  the vacuum cleaner is powered off or stopped and the    • Do not touch the filter surface with hands, brushes, or    • When you detach the roller cap, do not pull it by its'
+  - src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 358
+    quote: '  charging dock is unplugged.                               sharp objects to avoid damaging it.                          handle.'
+  - src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 451
+    quote: Unpleasant smell during use.       • Clean the roller, dirty tank, and filter.
+- task: Leave holiday mode
+  steps:
+  - In holiday mode the LED screen dims, and cleaning and Wi-Fi remote control stop. Take the vacuum off the dock and hold the Power button for 10 seconds.
+  - Turn off all controls. With dry hands, grasp the plug to unplug the dock, then plug it back in.
+  refs:
+  - quote: In holiday mode the device will switch to Low Power mode to minimize power consumption. This includes dimming of the LED screen, and the
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 502
+  - quote: stopping of all non-charging related functions including cleaning, remote control over WiFi, and more.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 503
+  - quote: 'To deactivate holiday mode, you need two steps:'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 507
+  - quote: 1. Remove the wet and dry vacuum cleaner from the charging dock and press and hold the Power button for 10 seconds.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 508
+  - quote: 2. Unplug the power cord and reconnect.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 509
+  - quote: • Turn off all controls before unplugging.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 80
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 45
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 46
+- task: Plan battery charging for long storage
+  steps:
+  - For the US WD5M14A, use only the MDS29LRR dock. Charge indoors on a dry surface at 4°C to 40°C. Handle the cord and plug with dry hands.
+  - "Before a long break, charge the cleaner fully and switch it off. Store it in a cool, dry place."
+  - Set a reminder to recharge at least once every three months while the cleaner is in storage. This helps prevent deep discharge.
+  refs:
+  - quote: • If left unused for a long period, please store the cleaner in a cool and dry place afer having it fully charged and switched oﬀ, charge it at
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 109
+  - quote: '  least every three months to avoid the battery being over discharged.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 110
+  - quote: '                                                               Dock Charger Model: MDS29LRR'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 143
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 56
+  - quote: '  when used with another battery pack.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 57
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 37
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 46
+  - quote: '  Battery pack charging temperature                                                          4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 114
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  interval:
+    v: Clean or replace as needed
+    conf: high
+    quote: '* Filter: Clean or replace as needed.'
+    src: roborock-f25-ace-pro-fcc-20261223
+    loc: line 391

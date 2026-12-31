@@ -1,0 +1,74 @@
+kind: model
+id: shark-recall-nv650w
+brand: shark
+family: shark-nv650-series
+name: Shark Rotator Powered Lift-Away NV650W
+model_number:
+  v: NV650
+  src: shark-p4-nv650-750-series
+  loc: p.1
+  quote: NV650/750 Series
+  conf: high
+type: upright
+type_basis:
+  v: 'Upright Vacuum'
+  src: shark-p4-nv650-750-series
+  loc: p.1
+  quote: 'Upright Vacuum'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '1150'
+    unit: W
+    src: shark-p4-nv650-750-series
+    loc: p.8
+    quote: 'Watts: 1150W'
+    conf: high
+consumables: []
+parts: []
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.4).
+  refs:
+  - src: shark-p4-nv650-750-series
+    loc: p.4
+    quote: overheating. Turn off the vacuum, unplug it,
+- symptom: Brushroll doesn't turn
+  causes:
+  - cause: Brushroll jammed, stopped or not engaged
+    fix: Clear hair and debris from the brushroll.
+  refs:
+  - src: shark-p4-nv650-750-series
+    loc: p.7
+    quote: Brushroll does not spin.
+maintenance:
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Emptying the dust cup” section (p.5) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-p4-nv650-750-series
+    loc: p.5
+    quote: EMPTYING THE DUST CUP
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Replacing the filter” section (p.6) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-p4-nv650-750-series
+    loc: p.6
+    quote: REPLACING THE FILTER
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-p4-nv650-750-series
+status: partial
+todo:
+- Built from Shark's own owner's manual (linked from its product page); only facts printed in the manual are listed.

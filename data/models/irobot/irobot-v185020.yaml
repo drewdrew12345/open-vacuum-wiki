@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: irobot-v185020
+brand: irobot
+family: irobot-v185020
+name: iRobot Roomba Plus 678 Combo robot + AutoWash dock V185020
+model_number:
+  v: V185020
+  src: irobot-us-v185020-20261120-20261209
+  quote: 'Item # V185020 v185020'
+  conf: high
+  loc: line 99
+type: robot
+type_basis:
+  v: robot
+  src: irobot-us-v185020-20261120-20261209
+  loc: line 99 and title
+  quote: 'Item # V185020 v185020'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '10.692'
+    unit: lb
+    src: irobot-us-v185020-20261120
+    loc: line 235, model line 115
+    quote: 'Robot Weight (lbs): 10.692'
+    conf: high
+  dimensions:
+    v: 13.9 (L) x 13.9 (W) x 3.9 (H)
+    unit: in
+    src: irobot-us-v185020-20261120
+    loc: line 236, model line 115
+    quote: 'Robot Dimensions (in): 13.9 (L) x 13.9 (W) x 3.9 (H)'
+    conf: high
+  battery:
+    v: 6000 mAH, LFP
+    src: irobot-us-v185020-20261120
+    loc: line 239, model line 115
+    quote: 'Battery Type: 6000 mAH, LFP'
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-us-v185020-20261120-20261209
+    loc: line 247, answer to line 246
+    quote: 'Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contacts & brushes, and change the filter, brushes, and mop roller every 3-6 months.'
+- task: Replace the filter, brushes and mop roller
+  steps:
+  - Fit a new filter, brushes and mop roller every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4861293-20261230
+- irobot-us-v185020-20261120
+- irobot-wayback-v185020-20260903
+- irobot-us-v185020-20261120-20261209
+status: stub
+consumables:
+- kind: filter
+  name: Filter, 3 per pack
+  part_number:
+    v: '4861293'
+    src: irobot-part-4861293-20261230
+    loc: line 95, fit name line 127
+    quote: 'Item # 4861293 4861293'
+    conf: high

@@ -1,0 +1,59 @@
+kind: model
+tier: A
+id: bissell-1739
+brand: bissell
+name: BISSELL PowerForce Bagged Vacuum Cleaner 1739
+model_number:
+  v: '1739'
+  src: bissell-us-guide-1739-20261211
+  loc: p.1
+  quote: 1739 SERIES
+  conf: high
+type: upright
+sources:
+- bissell-wayback-cdx-product-urls
+- bissell-us-guide-1739-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: 1739 SERIES
+  src: bissell-us-guide-1739-20261211
+  loc: lines 5 and 8
+family: bissell-1739-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-1739-20261211
+    loc: line 354
+    quote: '     Cleaning the Pre-Motor Filter'
+    v: Pre-Motor Filter
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-us-guide-1739-20261211
+    loc: line 449
+    quote: '                     Rotating power brush drive belt       Replace drive belt'
+    v: belt
+    conf: high
+maintenance:
+- task: Clean the pre-motor filter
+  steps:
+  - Use warm water to clean the pre-motor filter and wait until it dries completely before refitting.
+  refs:
+  - src: bissell-us-guide-1739-20261211
+    loc: line 368
+    quote: '                        Remove the pre-motor                                  Once it’s clean and'
+  - src: bissell-us-guide-1739-20261211
+    loc: line 369
+    quote: '                        filter. Clean it with                                 dry, put it back into'
+  - src: bissell-us-guide-1739-20261211
+    loc: line 370
+    quote: '                        warm water. Allow it to                               the unit.'
+  - src: bissell-us-guide-1739-20261211
+    loc: line 371
+    quote: '                        dry completely.'

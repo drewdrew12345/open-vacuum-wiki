@@ -1,0 +1,97 @@
+kind: model
+tier: A
+id: ecovacs-deebot-x12-omnicyclone
+brand: ecovacs
+family: ecovacs-deebot-x12-omnicyclone
+name: ECOVACS DEEBOT X12 OmniCyclone
+model_number:
+  v: DEEBOT X12 OmniCyclone
+  src: ecovacs-us-deebot-x12-omnicyclone-20261121
+  loc: p.1
+  quote: DEEBOT X12 OmniCyclone Bagless Robot Vacuum & Mop (22,000Pa Blast Suction, FocusJet, OZMO Roller Mop)
+  conf: high
+  note: marketing name on a body line of the US shop page
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Bagless Robot Vacuum & Mop
+  src: ecovacs-us-deebot-x12-omnicyclone-20261121
+  loc: page title
+  quote: DEEBOT X12 OmniCyclone Bagless Robot Vacuum & Mop (22,000Pa Blast Suction, FocusJet, OZMO Roller Mop) - ECOVACS US
+  conf: high
+  note: the page's own title names this robot and this form
+region: US
+aliases:
+- v: DEX35
+  src: ecovacs-manual-us-x12-omnicyclone
+  loc: line 1061
+  quote: '  Model                                                                                                       DEX35'
+  conf: high
+  note: regulatory model code on this line of the US instruction manual; the manual does not print the marketing name
+variants: []
+specs:
+  suction_pa:
+    v: 22,000
+    src: ecovacs-us-deebot-x12-omnicyclone-20261121
+    loc: p.1
+    quote: DEEBOT X12 OmniCyclone Bagless Robot Vacuum & Mop (22,000Pa Blast Suction, FocusJet, OZMO Roller Mop)
+    conf: high
+    unit: Pa
+    note: suction figure on the same body line as this model; unit Pa; the parameter table prints 22000 and marks it a claimed value
+  mopping:
+    v: OZMO Roller Mop
+    src: ecovacs-us-deebot-x12-omnicyclone-20261121
+    loc: p.1
+    quote: DEEBOT X12 OmniCyclone Bagless Robot Vacuum & Mop (22,000Pa Blast Suction, FocusJet, OZMO Roller Mop)
+    conf: high
+    note: mop wording on the same body line; a sentence that says DEEBOT X12 without OmniCyclone is a different name and is not used
+consumables:
+- kind: filter
+  name: Filter
+  replacement_name:
+    v: Antibacterial Filter for T90 /X9S/X12
+    src: ecovacs-help-us-deebot-t90-omni
+    loc: line 55, fits line 56
+    quote: Antibacterial Filter for T90 /X9S/X12
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- kind: mop_pad
+  name: Roller mop
+  replacement_name:
+    v: Antibacterial* Roller Mop for T90/X9S/X12
+    src: ecovacs-help-us-deebot-t90-omni
+    loc: line 47, fits line 48
+    quote: Antibacterial* Roller Mop for T90/X9S/X12
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+parts:
+- category: brush_roll
+  name: Main brush
+  replacement_name:
+    v: Anti-Tangle Main Brush for T90/X9S/X12
+    src: ecovacs-help-us-deebot-t90-omni
+    loc: line 51, fits line 52
+    quote: Anti-Tangle Main Brush for T90/X9S/X12
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- category: other
+  name: Side brush
+  replacement_name:
+    v: ARClean Anti-Tangle Side Brush for X11 Series/X9/X9S/T80S OMNI/X12
+    src: ecovacs-help-us-deebot-t80s-omni
+    loc: line 128, fits line 129
+    quote: ARClean Anti-Tangle Side Brush for X11 Series/X9/X9S/T80S OMNI/X12
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-us-deebot-x12-omnicyclone-20261121
+- ecovacs-manual-us-x12-omnicyclone
+- ecovacs-help-us-deebot-x12-omnicyclone
+- ecovacs-help-us-deebot-t90-omni
+- ecovacs-help-us-deebot-t80s-omni
+status: partial
+todo: []

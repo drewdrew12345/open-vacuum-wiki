@@ -1,0 +1,156 @@
+kind: model
+id: miele-guard-l1-allfloor
+brand: miele
+family: miele-guard-l1
+name: Miele Guard L1 AllFloor
+model_number:
+  v: SUSE0
+  src: miele-fs-12704590
+  loc: line 14
+  quote: '                                                               Product type                                      SUSE0'
+  conf: high
+aliases:
+- v: Guard L1 AllFloor
+  src: miele-fs-12704590
+  loc: line 7
+  quote: '                                                               Model number                                      Guard L1 AllFloor'
+  conf: high
+  note: Miele’s model name for this product type and material number.
+type: canister
+type_basis:
+  v: 'canister vacuum cleaner'
+  src: miele-fs-12704590
+  loc: lines 14 and 11
+  quote: '                                                               Product type                                      SUSE0'
+  conf: high
+region: US/CA
+variants:
+- label: Obsidian Black
+  number:
+    v: '12704590'
+    src: miele-fs-12704590
+    loc: line 8
+    quote: '                                                               Manufacturer material number                      12704590'
+    conf: high
+  color:
+    v: Obsidian Black
+    src: miele-fs-12704590
+    loc: line 16
+    quote: '                                                               Color                                             Obsidian Black'
+    conf: high
+  ean:
+    v: '4002516855972'
+    src: miele-fs-12704590
+    loc: line 9
+    quote: '                                                               EAN number                                        4002516855972'
+    conf: high
+specs:
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: miele-fs-12704590
+    loc: line 48
+    quote: '    vacuum cleaner series, Miele tested models and core        Power                                             1200'
+    conf: high
+  sound_dba:
+    v: '75.0'
+    unit: dB
+    src: miele-fs-12704590
+    loc: line 50
+    quote: '    (= 37.5 hours p.a.). More:                                 Volume in dB                                      75.0'
+    conf: high
+  weight_lb:
+    v: '15'
+    unit: lb
+    src: miele-fs-12704590
+    loc: line 55
+    quote: '                                                               Weight in lbs (kg)                                15 (6.6)'
+    conf: high
+  cord_length_ft:
+    v: '24'
+    unit: ft
+    src: miele-fs-12704590
+    loc: line 30
+    quote: '  floors – without the need to switch                          Cord length in ft (m)                             24 (7.5)'
+    conf: high
+  operating_radius_ft:
+    v: '36'
+    unit: ft
+    src: miele-fs-12704590
+    loc: line 29
+    quote: '• AllFloor floorhead: one brush for all                        Operating radius in ft (m)                        36 (11)'
+    conf: high
+  bag_capacity:
+    v: '3.7'
+    unit: qt
+    src: miele-fs-12704590
+    loc: line 33
+    quote: '• AirClean Plus: more than 99.99%**                            FilterBag™ volume in qt (US) (l)                  3.7 (3.5) qt (US) (l)'
+    conf: high
+  width_in:
+    v: 19 5/8
+    unit: in
+    src: miele-fs-12704590
+    loc: line 51
+    quote: 'mieleusa.com/20years                                           Width in inches (mm)                              19 5/8 (500)'
+    conf: high
+    note: "Machine width."
+  height_in:
+    v: 9 3/8
+    unit: in
+    src: miele-fs-12704590
+    loc: line 53
+    quote: '     In accordance with IEC 62885-2:2021                       Height in inches (mm)                             9 3/8 (239)'
+    conf: high
+  depth_in:
+    v: 11 3/8
+    unit: in
+    src: miele-fs-12704590
+    loc: line 54
+    quote: '                                                               Depth in inches (mm)                              11 3/8 (288)'
+    conf: high
+  suction_control:
+    v: +/- footswitches
+    src: miele-fs-12704590
+    loc: line 18
+    quote: '                                                               Electronic suction power setting                  +/- footswitches'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean Pure TU
+  type_code:
+    v: TU
+    src: miele-fs-12704590
+    loc: line 32
+    quote: '  ergonomic Comfort handle                                     FilterBag type                                    HyClean Pure TU'
+    conf: high
+  bag_type: miele-tu
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: AirClean Plus filter
+    src: miele-fs-12704590
+    loc: line 36
+    quote: '• Quiet and gentle: DynamicDrive                               Exhaust filter                                    AirClean Plus filter'
+    conf: high
+parts:
+- name: Floorhead
+  category: floor_tool
+  part_number:
+    v: SBD 365-3
+    src: miele-fs-12704590
+    loc: line 60
+    quote: '                                                               Floorhead SBD 365-3                               •'
+    conf: high
+  notes: "Supplied as standard."
+inherit_from_family: true
+sources:
+- miele-fs-12704590
+- miele-guard-l1-manual
+status: full

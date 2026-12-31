@@ -1,0 +1,62 @@
+kind: model
+tier: B
+id: roborock-q5-duoroller-plus
+brand: roborock
+name: Roborock Q5 DuoRoller+
+model_number:
+  v: Q5 DuoRoller+
+  src: roborock-auto-q5-duoroller-plus
+  loc: og:title
+  quote: Roborock Q5 DuoRoller+ Robot Vacuum Cleaner with Auto-Empty Dock
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-auto-q5-duoroller-plus
+  loc: og:title
+  quote: Roborock Q5 DuoRoller+ Robot Vacuum Cleaner with Auto-Empty Dock
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+region: US
+specs:
+  weight_lb:
+    v: '16'
+    src: roborock-auto-q5-duoroller-plus
+    loc: spec table
+    quote: 'Robot Weight: </span>16 lbs.'
+    conf: low
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+    note: 'Doubtful: most robots weigh 6 to 11 lb on their own. The figure probably includes the dock.'
+  battery:
+    v: 5200mAh Lithium Ion
+    src: roborock-auto-q5-duoroller-plus
+    loc: spec table
+    quote: 'Battery Type: </span>5200mAh Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail box Dimensions
+  value: 19.2*15*14.5 inches
+- label: Box Weight
+  value: 25 lbs.
+- label: Robot Dimensions
+  value: Robot:13.9*13.8*3.8 inches Dock:12*17.3*16.7 inches
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-q5-duoroller-plus
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Q5 DuoRoller+
+sources:
+- roborock-auto-q5-duoroller-plus
+- roborock-auto-catalogue
+status: stub

@@ -1,0 +1,157 @@
+kind: model
+tier: A
+id: roborock-f25-alt
+brand: roborock
+name: Roborock F25 ALT
+model_number:
+  v: F25 ALT
+  src: roborock-auto-catalogue
+  loc: store record 7832317657206
+  quote: Roborock F25 ALT Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry
+  src: roborock-auto-catalogue
+  loc: store record 7832317657206
+  quote: Roborock F25 ALT Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '13.67'
+    src: roborock-auto-f25-alt
+    loc: line 394, heading line 391, store record 7832317657206
+    quote: 'Robot Weight: 13.67 lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+  dimensions:
+    v: 10.31*9.53*43.31 inches
+    src: roborock-auto-f25-alt
+    loc: line 395, heading line 391, store record 7832317657206
+    quote: 'Robot Dimensions: 10.31*9.53*43.31 inches'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 4000mAh
+    src: roborock-auto-f25-alt
+    loc: line 396, heading line 391, store record 7832317657206
+    quote: 'Battery Type: 4000mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '21.6'
+    conf: high
+    src: roborock-f25-alt-guide-20261230-20
+    loc: line 348
+    quote: '                                                                             21.6 V   11 A'
+    unit: V
+  rated_current_a:
+    v: '11'
+    conf: high
+    src: roborock-f25-alt-guide-20261230-20
+    loc: line 348
+    quote: '                                                                             21.6 V   11 A'
+    unit: A
+listed_attributes:
+- label: Retail box Dimensions
+  value: 13.23*12.20*28.78 inches
+- label: Box Weight
+  value: 18.3 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-f25-alt-wet-and-dry-vacuum-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 ALT
+sources:
+- roborock-auto-f25-alt
+- roborock-auto-catalogue
+- roborock-f25-alt-guide-20261230-20
+status: partial
+family: roborock-f25-alt-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: roborock-f25-alt-guide-20261230-20
+    loc: line 335
+    quote: Filter               1 month             6-12 months           soft, dry cloth. Before cleaning, remove the                    pull the roller cap out of the roller by
+  interval:
+    v: 6-12 months
+    conf: high
+    src: roborock-f25-alt-guide-20261230-20
+    loc: line 335
+    quote: Filter               1 month             6-12 months           soft, dry cloth. Before cleaning, remove the                    pull the roller cap out of the roller by
+  part_number:
+    v: RR-LW2-F25-M02
+    src: roborock-auto-catalogue
+    loc: store record 7721468723318
+    quote: RR-LW2-F25-M02
+    conf: high
+  replacement_name:
+    v: Roborock Washable Filter Replacement for F25, F25LT, F25RT, F25ACE, F25ALT, F25 ACE Combo, F25 Combo
+    src: roborock-auto-catalogue
+    loc: store record 7721468723318
+    quote: Roborock Washable Filter Replacement for F25, F25LT, F25RT, F25ACE, F25ALT, F25 ACE Combo, F25 Combo
+    conf: high
+maintenance:
+- task: Service the dirty tank filter
+  steps:
+  - Clean the filter monthly. If heavily soiled, rinse it with cold water and shake out excess water. Let it dry for at least 24 hours before refitting it.
+  - Replace the filter every 6–12 months.
+  refs:
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 329
+    quote: '                     Maintenance Replacement'
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 331
+    quote: '                     Frequency   Frequency'
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 335
+    quote: Filter               1 month             6-12 months           soft, dry cloth. Before cleaning, remove the                    pull the roller cap out of the roller by
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 299
+    quote: When self-cleaning is completed, drying will                                                                                   debris on the filter. If the filter is very
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 301
+    quote: start automatically. During charging, press                                        As needed         N/A                       dirty, rinse it with cold water and
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 303
+    quote: and hold the     button for 2 seconds to                                                                                       shake off the remaining water.
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 310
+    quote: '                                                                                                                          • Allow at least 24 hours for the filter to dry thoroughly'
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 312
+    quote: '                                                                                                                            before reinstalling it.'
+- task: Maintain the roller and clean water tank
+  steps:
+  - Clean the roller and the clean water tank every 2–4 weeks. Replace the roller every 6–12 months.
+  refs:
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 329
+    quote: '                     Maintenance Replacement'
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 331
+    quote: '                     Frequency   Frequency'
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 333
+    quote: Roller               2-4 weeks           6-12 months
+  - src: roborock-f25-alt-guide-20261230-20
+    loc: line 304
+    quote: switch the drying mode. Press and hold the                     Clean tank          2-4 weeks         N/A

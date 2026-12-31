@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: irobot-i755020
+brand: irobot
+name: iRobot Roomba i7+ Self-Emptying Robot Vacuum I755020
+model_number:
+  v: I755020
+  src: irobot-wb-i755020-20220805193741
+  quote: 'Item # I755020 i755020'
+  conf: medium
+  loc: line 67
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: irobot-wb-i755020-20220805193741
+  loc: line 67 and title
+  quote: 'Item # I755020 i755020'
+  conf: high
+maintenance:
+- task: Rinse the robot bin by hand
+  steps:
+  - Take the filter out first. Rinse the bin by hand in warm water and keep it out of the dishwasher.
+  - Let the bin dry fully before the filter goes back in.
+  refs:
+  - src: irobot-wb-i755020-20220805193741
+    loc: line 153, answer to line 152
+    quote: 'A: No. The washable bin should be rinsed by hand using warm water. Important: Be sure to remove the filter before rinsing the bin. Allow bin to dry completely before reinstalling the filter.'
+- task: Replace the dock's dirt bag when it is full
+  steps:
+  - The bag holds about 30 bins of debris, which some homes fill in a month. Fit a new bag when the iRobot app reports it full.
+  refs:
+  - src: irobot-wb-i755020-20220805193741
+    loc: line 149, answer to line 148
+    quote: Clean Base™ is designed to hold 30 robot bins of dirt and debris.
+  - src: irobot-wb-i755020-20220805193741
+    loc: line 149, answer to line 148
+    quote: For some households, this might be one month, for others it could be longer.
+  - src: irobot-wb-i755020-20220805193741
+    loc: line 149, answer to line 148
+    quote: Once the bag is full, you will be notified via the iRobot HOME App and you can simply remove it and replace it with a new one.
+sources:
+- irobot-wayback-i755020-20220628
+- irobot-wb-i755020-20220805193741
+status: stub
+family: irobot-i755020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '7.44'
+    unit: lb
+    src: irobot-wayback-i755020-20220628
+    loc: line 131, model line 77
+    quote: 'Robot Weight: 7.44 lbs.'
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: irobot-wayback-i755020-20220628
+    loc: line 133, model line 77
+    quote: 'Battery Type: Lithium Ion'
+    conf: high

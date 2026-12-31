@@ -1,0 +1,107 @@
+kind: model
+tier: A
+id: kenmore-ds2000
+brand: kenmore
+name: Kenmore DS2000
+model_number:
+  v: DS2000
+  src: kenmore-ds2000-oem-20261210
+  loc: line 132
+  quote: DS2000
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-ds2000-oem-20261210
+  loc: line 114 and title
+  quote: DS2000
+  conf: high
+sources:
+- kenmore-floorcare-ds2000
+- kenmore-ds2000-oem-20261210
+- kenmore-ds2000-guide-20261230-360
+status: stub
+family: kenmore-ds2000-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA media filter
+  part_number:
+    v: '561126104'
+    conf: high
+    src: kenmore-ds2000-guide-20261230-360
+    loc: line 234
+    quote: '   HEPA Media Filter      561126104         561126104'
+parts:
+- name: Motorized nozzle
+  category: power_head
+  part_number:
+    v: '561126106'
+    conf: high
+    src: kenmore-ds2000-guide-20261230-360
+    loc: line 236
+    quote: '   Motorized Nozzle       561126106         561126106'
+maintenance:
+- task: Empty the cup and clean the filter
+  steps:
+  - Switch off. Empty the cup after each use or when dust reaches MAX. Brush debris from the filter and basket with a soft dry brush.
+  - Rinse the basket. If necessary, hand wash the HEPA filter in clean water. Allow 24 hours for air drying and reinstall only when fully dry.
+  refs:
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 477
+    quote: '             HEPA MEDIA FILTER'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 478
+    quote: For best performance, empty dust            a soft, dry brush, clean any
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 479
+    quote: cup after every use or once dust            accumulated debris from the
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 480
+    quote: reaches MAX fill line.                      filter and the filter basket.
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 481
+    quote: Never operate the vacuum cleaner            Rinse the filter basket with
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 482
+    quote: without the dust cup and filter in          water and allow to air dry
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 483
+    quote: place.                                      completely for 24 hours.
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 485
+    quote: 1. Ensure the vacuum is turned
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 486
+    quote: '   off.'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 487
+    quote: 2. Press the dust cup release
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 488
+    quote: '   buttons and remove the dust'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 489
+    quote: '   cup from the main body.'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 494
+    quote: '                    1                   5. Wash the HEPA media filter'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 495
+    quote: '                                           if necessary. Hand wash in'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 496
+    quote: '                                           clean water. Allow to air dry'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 497
+    quote: '                                           completely for 24 hours.'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 498
+    quote: '                          2             IMPORTANT: The filter and'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 499
+    quote: '             1                          other parts must be completely'
+  - src: kenmore-ds2000-guide-20261230-360
+    loc: line 500
+    quote: '                                        dry before reuse.'

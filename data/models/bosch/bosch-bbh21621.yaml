@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: bosch-bbh21621
+brand: bosch
+name: Bosch BBH21621
+model_number:
+  v: BBH21621
+  src: bosch-bbh21621-spec-fr-20261211
+  loc: line 36
+  quote: BBH21621
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbh21621-spec-fr-20261211
+  loc: lines 36 and 5
+  quote: BBH21621
+  conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p5
+- bosch-bbh21621-spec-fr-20261211
+status: stub
+family: bosch-bbh21621-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '32'
+    unit: min
+    conf: high
+    quote: '- Jusqu''à 32 min d''autonomie'
+    src: bosch-bbh21621-spec-fr-20261211
+    loc: line 69
+  dust_cup_capacity:
+    v: '0.3'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.3 l'
+    src: bosch-bbh21621-spec-fr-20261211
+    loc: line 72
+  battery:
+    src: bosch-bbh21621-spec-fr-20261211
+    loc: line 7
+    quote: '                                           ●   Batterie Ni-Mh remplaçable : puissante et ﬁable pour une'
+    v: Ni-Mh
+    conf: high
+  voltage_v:
+    src: bosch-bbh21621-spec-fr-20261211
+    loc: line 34
+    quote: Aspirateur rechargeable, Readyy'y 16.8V,
+    v: '16.8'
+    conf: high
+    unit: V
+  weight_kg:
+    src: bosch-bbh21621-spec-fr-20261211
+    loc: line 73
+    quote: '- Poids 3 kg'
+    v: '3'
+    conf: high
+    unit: kg
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bbh21621-spec-fr-20261211
+    loc: line 55
+    quote: '- Filtre lavable'
+    v: Filtre lavable
+    conf: high

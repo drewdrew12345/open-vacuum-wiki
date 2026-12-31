@@ -1,0 +1,118 @@
+kind: model
+tier: B
+id: lg-lrv590s
+brand: lg
+name: LG Hom-Bot Robot Vacuum Cleaner LRV590S
+model_number:
+  v: LRV590S
+  src: lg-auto-lrv590s
+  loc: line 283
+  quote: LrV590S
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: lg-auto-lrv590s
+  loc: line 283 and title
+  quote: LrV590S
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: DC 16.8V
+    src: lg-auto-lrv590s
+    loc: 'product data, POWER CONSUMPTION: Battery'
+    quote: DC 16.8V
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+    note: "LiPB battery."
+  sound_dba:
+    v: '50'
+    unit: dB
+    src: lg-auto-lrv590s
+    loc: 'product data, FEATURES: Noise Level'
+    quote: 50 dB
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+  filtration:
+    v: HEPA Filter
+    src: lg-auto-lrv590s
+    loc: 'product data, FEATURES: Filter Type'
+    quote: HEPA Filter
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: lg-auto-lrv590s
+    loc: 'product data, FEATURES: Dust Bin Capacity'
+    quote: 0.4L
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Design Type
+  value: Robot
+- label: Hom-Bot
+  value: 18 Watts
+- label: Home Station
+  value: 23 Watts
+- label: Carton (WxDxH)
+  value: 17 3/4" x 20 3/4" x 6 1/8"
+- label: 'Weight: Product / Shipping'
+  value: 7 lbs / 12.7 lbs
+- label: Home Station (WxH)
+  value: 8" x 4 9/10"
+- label: Product (DxH)
+  value: 14 1/10" x 3 1/2"
+- label: Floor Type
+  value: Bare Floor/Tile/Carpet
+- label: Navigation Method
+  value: Magellan Mapping
+- label: Mapping Algorithm
+  value: OFS (Optical Flow Sensor)
+- label: Cleaning Modes
+  value: 3 Modes (Cell by Cell/Spot/Manual)
+- label: Scheduled Cleaning
+  value: Yes (up to 2,6,12 hours)
+- label: Sensors
+  value: Vision, Optical Flow, Ultrasonic, Infrared, Gyro, Accelerometer
+- label: Stair Recognition
+  value: 'Yes'
+- label: Easy-to-Empty Dust Bin
+  value: 'Yes'
+- label: Voice Alert
+  value: 'Yes'
+- label: Auto Docking and Recharging
+  value: 'Yes'
+- label: Auto Power Saving
+  value: 'Yes'
+- label: Approximate Running Time
+  value: 90 Min.
+- label: Approximate Charging Time
+  value: 3 Hr.
+- label: Cleaning Path Width (Without / With Side Brushes)
+  value: 7 2/5" / 14 3/5"
+- label: Edge Cleaning
+  value: Side Brush
+- label: Remote Control
+  value: 'Yes'
+- label: Limited Warranty
+  value: 'Body : 2 year, Battery : 6 months'
+auto:
+  extractor: extract_b/1:lg_json
+  page_url: https://www.lg.com/us/vacuum-cleaners/lg-LrV590S-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - LRV590S
+sources:
+- lg-auto-lrv590s
+status: partial

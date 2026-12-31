@@ -1,0 +1,122 @@
+kind: family
+id: miele-dynamic-u1
+brand: miele
+name: Dynamic U1 (SH*)
+type: upright
+years: null
+summary: Miele Dynamic U1 (SH*). Shared bag, filters, accessories, troubleshooting and maintenance come from the operating instructions; per-model data from Miele US product data sheets.
+models:
+- miele-dynamic-u1-freshair-shce0
+covered_model_numbers: []
+specs: {}
+consumables:
+- kind: filter
+  name: Motor protection filter (supplied in every FilterBag pack)
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval:
+    v: with every new pack of FilterBags
+    src: miele-dynamic-u1-manual
+    loc: p.19
+    quote: Replace this filter every time you start a
+    conf: high
+    derived: the manual ties this filter to each new FilterBag pack; wording ours
+- kind: filter
+  name: HEPA AirClean 30 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id001
+    v: SF-HA 30
+    src: miele-dynamic-u1-manual
+    loc: p.25
+    quote: (SF-HA 30)
+    conf: medium
+    note: designation on its own line; name 'HEPA AirClean 30 exhaust filter' is on the adjacent line of the accessories list
+  interval: null
+- kind: filter
+  name: Active AirClean 30 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id002
+    v: SF-AA 30
+    src: miele-dynamic-u1-manual
+    loc: p.25
+    quote: (SF-AA 30)
+    conf: medium
+    note: designation on its own line; name 'Active AirClean 30 exhaust filter' is on the adjacent line of the accessories list
+  interval: null
+parts:
+- name: Parquet floor brush (natural bristle)
+  category: floor_tool
+  part_number:
+    v: SBB Parquet-3
+    src: miele-dynamic-u1-manual
+    loc: p.24
+    quote: Floor brush Parquet (SBB Parquet-3)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Hardfloor floor brush
+  category: floor_tool
+  part_number:
+    v: SBB 235-3
+    src: miele-dynamic-u1-manual
+    loc: p.24
+    quote: Floor brush Hardfloor (SBB 235-3)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: HEPA AirClean 30 exhaust filter
+  category: filter
+  part_number: *id001
+- name: Active AirClean 30 exhaust filter
+  category: filter
+  part_number: *id002
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: null
+  wand_to_tool: null
+  power_nozzle_connection: null
+  notes: No OEM dimension for Miele hose/wand ends is published in these documents. Miele's tool fittings are widely reported as ~35 mm but that is unverified here - fit is 'unknown'
+    until measured.
+issues:
+- symptom: Bag indicator shows 'full' but the bag is nearly empty (or the reverse)
+  causes:
+  - cause: Fine dust (plaster, flour, drywall) blocks the bag pores
+    fix: Change the bag anyway - suction is genuinely reduced.
+  - cause: Lots of hair/lint keeps airflow high, so the indicator under-reads
+    fix: Change the bag by feel/sight when it is bulging.
+  refs:
+  - src: miele-dynamic-u1-manual
+    loc: p.19
+    quote: to vacuum up fine dust, such as plaster,
+maintenance:
+- task: Change the FilterBag
+  interval: null
+  parts_needed:
+  - FilterBag
+  steps:
+  - Press the release buttons on the hose connector and pull the hose out of the suction socket.
+  - Lift the dust-compartment lid release and open the lid; the bag's flap closes itself.
+  - Pull the bag out by the grip on its collar.
+  - Push a new bag, still folded, into the holder as far as it goes and close the lid until it clicks.
+  refs:
+  - src: miele-dynamic-u1-manual
+    loc: p.4
+    quote: Replacing the FilterBag
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - HEPA AirClean 30 exhaust filter
+  - Active AirClean 30 exhaust filter
+  steps:
+  - 'Open the lid. AirClean type: release the filter grille, lift out the old filter and fit the new one.'
+  - 'Active/HEPA (and similar) types: lift the cartridge out, press the new one down into place, then press the TimeStrip indicator to restart it.'
+  - Use only one exhaust filter at a time.
+  refs:
+  - src: miele-dynamic-u1-manual
+    loc: p.4
+    quote: Replacing the AirClean exhaust filter
+sources:
+- miele-dynamic-u1-manual
+status: partial

@@ -1,0 +1,102 @@
+kind: model
+tier: A
+id: prolux-terravac
+brand: prolux
+name: "Prolux TerraVac"
+model_number:
+  v: "TERRAVAC"
+  src: prolux-terravac-pdp-20261213
+  loc: line 103
+  quote: "PROLUX TERRAVAC - Lightweight 5 speed canister vacuum with great suction, power nozzle and on board tools, stored inside the canister itself. Includes 2 bags!"
+  conf: high
+  note: "One body line on the manufacturer's page names this model."
+type: canister
+type_basis:
+  v: "canister vacuum"
+  src: prolux-terravac-pdp-20261213
+  loc: line 103
+  quote: "PROLUX TERRAVAC - Lightweight 5 speed canister vacuum with great suction, power nozzle and on board tools, stored inside the canister itself. Includes 2 bags!"
+  conf: high
+  note: "The same line names the model and the machine form."
+sources:
+- prolux-terravac-pdp-20261213
+- prolux-terravac-guide-20261230-560
+status: stub
+family: prolux-terravac-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    v: Motor protection filter
+    conf: high
+    src: prolux-terravac-guide-20261230-560
+    loc: line 416
+    quote: -Motor protection filter (Fig. 20/1) Prevents larger particles
+- kind: filter
+  name: H12 HEPA exhaust filter
+  standard_fit:
+    v: H12 HEPA exhaust filter
+    conf: high
+    src: prolux-terravac-guide-20261230-560
+    loc: line 420
+    quote: -H12 HEPA exhaust filter (Fig. 20/2) removes microscopic
+maintenance:
+- task: Check the bag and motor protection filter
+  steps:
+  - Change the bag when the indicator turns red or suction drops.
+  - Tap light dust from the motor filter over a bin. Do not wash it. Fit a new one when opening a new box of bags or if the vacuum overheats or the bypass valve opens.
+  refs:
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 374
+    quote: Change the dust filter bag at the latest when the electronic dust filter bag change indicator shows "red" or
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 375
+    quote: the suction power has decreased.
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 416
+    quote: -Motor protection filter (Fig. 20/1) Prevents larger particles
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 417
+    quote: from destroying the motor in case the dust filter bag is defective.
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 418
+    quote: Change as needed or if vacuum overheats or bypass valve opens.
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 429
+    quote: 'ATTENTION: These filters are not washable. The exhaust'
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 432
+    quote: 'NOTE: If the motor protection filter is only slightly dirty, it'
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 433
+    quote: can help to beat out the dust over a dustbin. However, we
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 434
+    quote: recommend changing the motor protection filter each time
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 435
+    quote: you open a new box of dust bags.
+- task: Service the H12 exhaust filter
+  steps:
+  - Clean the exhaust filter at least every six months and replace it yearly. Do not wash it or reuse a spent filter. Remove damaged filters immediately.
+  refs:
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 420
+    quote: -H12 HEPA exhaust filter (Fig. 20/2) removes microscopic
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 421
+    quote: particles from the exhaust air. Clean at least every 6 months.
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 422
+    quote: Replace once a year.                                                                                 Fig. 20
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 427
+    quote: Damaged filters must be removed immediately.
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 429
+    quote: 'ATTENTION: These filters are not washable. The exhaust'
+  - src: prolux-terravac-guide-20261230-560
+    loc: line 430
+    quote: filter may not be re-used. Never run the vacuum without a

@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: bosch-bch86hyg1
+brand: bosch
+name: Bosch BCH86HYG1 Serie 6 Akku-Staubsauger Athlet ProHygienic 28Vmax Weiß
+model_number:
+  v: BCH86HYG1
+  src: bosch-bch86hyg1-spec-it-20261211
+  loc: line 3
+  quote: BCH86HYG1                                                                          triplo filtraggio. Nessun compromesso
+  conf: high
+type: stick
+type_basis:
+  v: scopa elettrica
+  src: bosch-bch86hyg1-spec-it-20261211
+  loc: lines 3 and 1
+  quote: BCH86HYG1                                                                          triplo filtraggio. Nessun compromesso
+  conf: high
+specs:
+  battery:
+    v: Li-Ion
+    src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 21
+    quote: '                                                                                   Tipo di batteria: ......................................................................... Li-Ion'
+    conf: high
+    note: Battery chemistry in the technical data.
+  sound_dba:
+    v: '81'
+    src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 33
+    quote: '                                                                                   Rumorosità: .............................................................. 81 dB(A) re 1pW'
+    conf: high
+    unit: dB(A)
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '60'
+    src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 35
+    quote: '                                                                                   Tempo massimo di utilizzo: ...................................................... 60 min'
+    conf: high
+    unit: min
+    note: "Maximum run time."
+  dust_cup_capacity:
+    v: '0.9'
+    src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 93
+    quote: '- Capacità contenitore polvere: 0.9 l'
+    conf: high
+    unit: l
+  voltage_v:
+    src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 2
+    quote: ProHygienic 28Vmax, Bianco                                                         elettrica cordless ad alte prestazioni con
+    v: '28'
+    conf: high
+    unit: V
+    note: "Maximum voltage."
+  charge_time_h:
+    src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 92
+    quote: '- 6 ore (100% di carica della batteria)'
+    v: '6'
+    conf: high
+    unit: h
+    note: Full charge.
+  weight_kg:
+    v: '3.3'
+    unit: kg
+    src: bosch-de-bch86hyg1
+    loc: lines 22 and 23, model line 18
+    quote: Gew. betriebsbereit gemessen 3.3 kg
+    conf: high
+  dimensions:
+    v: 1160x285x185 mm
+    src: bosch-de-bch86hyg1
+    loc: lines 47 and 48, model line 18
+    quote: Abmessungen des Gerätes (H x B x T) 1160x285x185 mm
+    conf: high
+sources:
+- bosch-de-bch86hyg1
+- bosch-bch86hyg1-spec-it-20261211
+status: stub
+family: bosch-bch86hyg1-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: ProHygienic filter
+  standard_fit:
+    src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 5
+    quote: '                                                                                   • Filtro ProHygienic: triplo fltraggio per un''aria in uscita più pulita'
+    v: ProHygienic
+    conf: high
+maintenance:
+- task: Check the filter indicator
+  steps:
+  - Clean the filter when the indicator light calls for it.
+  refs:
+  - src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 77
+    quote: '- Pulizia del filtro: l''indicatore LED segnala quando è necessario'
+  - src: bosch-bch86hyg1-spec-it-20261211
+    loc: line 78
+    quote: '  pulire il filtro'

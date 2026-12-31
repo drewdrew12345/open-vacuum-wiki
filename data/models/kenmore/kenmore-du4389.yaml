@@ -1,0 +1,67 @@
+kind: model
+id: kenmore-du4389
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU4389
+model_number:
+  v: DU4389
+  src: kenmore-du4389-manual
+  quote: 'Model/Modelo: DU4389'
+  conf: high
+  loc: line 13
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du4389-manual
+  loc: lines 13 and 7
+  quote: 'Model/Modelo: DU4389'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  dust_cup_capacity:
+    src: kenmore-du4389-manual
+    loc: line 221
+    quote: '                  3L)              Button'
+    v: '3'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: "Foam Filter (US)"
+  part_number:
+    src: kenmore-du4389-manual
+    loc: line 176
+    quote: ' Foam Filter                       561055105'
+    v: '561055105'
+    conf: high
+- kind: filter
+  name: "Felt Filter (US)"
+  part_number:
+    src: kenmore-du4389-manual
+    loc: line 177
+    quote: ' Felt Filter                       561055106'
+    v: '561055106'
+    conf: high
+- kind: filter
+  name: "HEPA Media Exhaust Filter (US)"
+  part_number:
+    src: kenmore-du4389-manual
+    loc: line 178
+    quote: ' HEPA Media Exhaust Filter         571022102'
+    v: '571022102'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-du4389-manual
+    loc: line 753
+    quote: empty dust cup after every use.                                  Port
+inherit_from_family: false
+sources:
+- kenmore-du4389-manual
+status: stub

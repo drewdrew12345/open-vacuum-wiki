@@ -1,0 +1,86 @@
+kind: model
+id: kenmore-ds1020
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore DS1020
+model_number:
+  v: DS1020
+  src: kenmore-ds1020-manual
+  quote: 'Model/Modelo/Modèle: DS1020'
+  conf: high
+  loc: line 15
+type: stick
+type_basis:
+  v: Aspirateur Balai
+  src: kenmore-ds1020-manual
+  loc: lines 15 and 12
+  quote: 'Model/Modelo/Modèle: DS1020'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  voltage_v:
+    v: '16'
+    unit: V
+    src: kenmore-ds1020-manual
+    loc: line 8
+    quote: StratusTM 16V 2-in-1 Cordless Stick
+    conf: high
+  filter_types:
+    v: Non-woven Filter
+    src: kenmore-ds1020-manual
+    loc: line 182
+    quote: ' Non-woven Filter                  561108106    561108106'
+    conf: high
+  charge_time_h:
+    v: '5.5'
+    src: kenmore-ds1020-manual
+    loc: line 321
+    quote: '   5.5 hours to charge completely if fully'
+    conf: high
+    unit: h
+    note: "Allow up to 5.5 hours to recharge a fully discharged battery."
+consumables:
+- kind: filter
+  name: Non-woven filter
+  part_number:
+    v: '561108106'
+    src: kenmore-ds1020-manual
+    loc: line 182
+    quote: ' Non-woven Filter                  561108106    561108106'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the filter and basket
+  steps:
+  - Brush loose debris off the basket and filter. Hand-wash both in warm water, rinse with clean water and air-dry for 24 hours. Do not scrub the nonwoven filter.
+  refs:
+  - src: kenmore-ds1020-manual
+    loc: line 480
+    quote: '    to wash the filter basket and filter. First'
+  - src: kenmore-ds1020-manual
+    loc: line 481
+    quote: '    brush loose debris from both basket and'
+  - src: kenmore-ds1020-manual
+    loc: line 482
+    quote: '    filter, then hand wash basket and filter in'
+  - src: kenmore-ds1020-manual
+    loc: line 483
+    quote: '    warm water and rinse with clean water.'
+  - src: kenmore-ds1020-manual
+    loc: line 484
+    quote: '    After washing, set aside and allow to air'
+  - src: kenmore-ds1020-manual
+    loc: line 485
+    quote: '    dry for 24 hours.'
+  - src: kenmore-ds1020-manual
+    loc: line 486
+    quote: 'NOTE: Do not scrub the non-woven'
+  - src: kenmore-ds1020-manual
+    loc: line 487
+    quote: filter.
+inherit_from_family: false
+sources:
+- kenmore-ds1020-manual
+status: stub

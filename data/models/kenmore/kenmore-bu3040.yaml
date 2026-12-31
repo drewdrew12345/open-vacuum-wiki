@@ -1,0 +1,91 @@
+kind: model
+id: kenmore-bu3040
+brand: kenmore
+family: kenmore-bu-series
+name: Kenmore BU3040
+model_number:
+  v: BU3040
+  src: kenmore-bu3040-manual
+  quote: 'Model/Modelo/Modèle: BU3040'
+  conf: high
+  loc: line 11
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-bu3040-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: BU3040'
+  conf: high
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-bu3040-manual
+    loc: line 149
+    quote: ' Foam Filter                                561060125         561060125'
+    v: '561060125'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: kenmore-bu3040-manual
+    loc: line 150
+    quote: ' HEPA Media Exhaust Filter                  561055118         561055118'
+    v: '561055118'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: bag
+  name: Dust Bag (6-pack) (US)
+  part_number:
+    src: kenmore-bu3040-manual
+    loc: line 153
+    quote: ' Dust Bag (6-pack)                            IB600             63296'
+    v: IB600
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack) (Canada)
+  part_number:
+    src: kenmore-bu3040-manual
+    loc: line 153
+    quote: ' Dust Bag (6-pack)                            IB600             63296'
+    v: '63296'
+    conf: high
+- kind: filter
+  name: HEPA exhaust and foam filter kit
+  part_number:
+    src: kenmore-bu3040-manual
+    loc: line 156
+    quote: ' Filter Kit (HEPA Exhaust + Foam Filter)    561060184         561060184'
+    v: '561060184'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use warm soapy water on the foam filter. Rinse, squeeze out the excess water and air-dry for 24 hours.
+  refs:
+  - src: kenmore-bu3040-manual
+    loc: line 745
+    quote: '                               FOAM FILTER CLEANING'
+  - src: kenmore-bu3040-manual
+    loc: line 746
+    quote: 3. Wash the filter in warm soapy water,
+  - src: kenmore-bu3040-manual
+    loc: line 747
+    quote: '   rinse and dry thoroughly by squeezing'
+  - src: kenmore-bu3040-manual
+    loc: line 748
+    quote: '   the excess water out of the filter and'
+  - src: kenmore-bu3040-manual
+    loc: line 749
+    quote: '   allowing to air dry for 24 hours.'
+inherit_from_family: false
+sources:
+- kenmore-bu3040-manual
+status: stub

@@ -1,0 +1,271 @@
+# Per-brand crawl config for Tier B (auto-extracted from the manufacturer's own product pages).
+# hosts: manufacturer-owned hosts; tools/validate.py only accepts Tier B sources whose URL is on one of these.
+# extractor: name of the page extractor in tools/extract_b.py
+# status: active | blocked (record why) | tier_c_only | intake (no bulk extractor; rows added one by one with tools/add_model.py)
+shark:
+  name: Shark
+  hosts: [www.sharkninja.com, sharkninja.com]
+  sitemaps: [https://www.sharkninja.com/sitemap_0-product.xml]
+  include: 'sharkninja\.com/(shark-|freestyle|[a-z-]*vacuum)[^/]*(vacuum|vac-|vacmop|mop|carpet|steam|robot|stainstriker|hydrovac|aquareach|messmaster|wandvac|upholstery|sweeper|freestyle)[^/]*/[A-WYZ][A-Z]{0,3}\d{3,4}[A-Z0-9]*\.html$'
+  exclude: '/[^/]*(refill|-pads?-|-pads?/|pods?-|-pods?/|solution|formula|bottle|-2l|-\d-pack|replacement|pocket|mop-head|cleaner-refill)[^/]*/'
+  sku: '^(AZ|IZ|HZ|LA|NV|RV|RVA|ZU|WV|CH|HV|IX|IP|IY|EX|PX|S|WD|ZS|BU|SV|IA|BH|WW|LX|LU|TV|VS|VX|SD|EW)\d{3,4}[A-Z0-9]*$'   # page id = SKU; either this or `include` admits a URL
+  extractor: sfcc_shark
+  status: active
+  demote_to_c: "Tier B QA 2026-11-02: first pass found 1 bad claim in 44 (2.3%, a 'Cord Length: 0 in' placeholder stored as a spec; over the 2% rule), and the pages cannot be re-checked against the live site because www.sharkninja.com returns HTTP 403 to the crawler."
+dyson:
+  name: Dyson
+  hosts: [www.dyson.com]
+  sitemaps: [https://www.dyson.com/sitemapindex.xml]
+  extractor: none
+  status: blocked
+  blocked_note: "www.dyson.com answers our identified crawler with a Cloudflare 'Sorry, you have been blocked' page (2026-11-02); robots.txt also disallows /products/. Not retried with another UA. 2026-11-02: the maintainer allowed browsing the public support pages in a normal browser at human pace; DC40/41/50/65 manuals and support-page titles were read that way (authoring/dyson_classics.py). The crawler stays off."
+hoover:
+  name: Hoover
+  hosts: [hoover.com, www.hoover.com, www.hoover-home.com, hoover.ca, www.hoover.ca]
+  shopify: https://hoover.com
+  extractor: shopify_tti
+  status: active
+dirtdevil:
+  name: Dirt Devil
+  hosts: [dirtdevil.com, www.dirtdevil.com]
+  shopify: https://dirtdevil.com
+  extractor: shopify_tti
+  status: active
+oreck:
+  name: Oreck
+  hosts: [oreck.com, www.oreck.com]
+  shopify: https://oreck.com
+  extractor: shopify_tti
+  status: active
+  note: 'Shopify; 8 Tier B pages'
+eureka:
+  name: Eureka
+  hosts: [us.eureka.com, eureka.com, www.eureka.com, eurekavacuums.com, www.eurekavacuums.com]
+  shopify: https://us.eureka.com
+  machine_sku: '^(NE[A-Z]|3670)'
+  extractor: shopify_tti
+  status: active
+  note: "www.eureka.com redirects US visitors to the us.eureka.com Shopify store; robots.txt there carries shopping-agent instructions (ignored)."
+electrolux:
+  name: Electrolux
+  hosts: [www.electrolux.com, www.electroluxappliances.com, electroluxappliances.com]
+  extractor: generic
+  status: unreachable
+  note: "robots.txt timed out on 2026-11-02 (twice, ~45 s apart); treated as disallow-all, no pages fetched."
+riccar:
+  name: Riccar
+  hosts: [riccar.com, www.riccar.com]
+  sitemaps: [https://www.riccar.com/media/sitemap_rv.xml]
+  include: '(riccar-spirit-plus$|lightweight-vacuum|upright-vacuum|canister-vacuum|stick-vacuum|smart-mop|/c32-a$|/c626-5004b$|the-clean-air-r25-series)'
+  exclude: '(/vacuum-cleaners/|adapter|cloth-bag|bundle|bags|filter|battery|charger|nozzle|-tool|brush|wand|accessory|solution|hose|belt|plate|sponge)'
+  extractor: riccar_magento
+  status: active
+  note: "robots.txt Crawl-delay 10 honoured."
+blackanddecker:
+  name: BLACK+DECKER
+  hosts: [www.blackanddecker.com, blackanddecker.com]
+  shopify: https://www.blackanddecker.com
+  extractor: shopify_tti
+  status: active
+  note: 'Shopify; 65 Tier B pages'
+samsung:
+  name: Samsung
+  hosts: [www.samsung.com]
+  sitemaps: [https://www.samsung.com/us/da-sitemap.xml]
+  include: 'samsung\.com/us/vacuum-cleaners/(stick|robot|canister|upright|handheld)/[^/]+-sku-[a-z0-9-]+/$'
+  extractor: jsonld_only
+  status: active
+  note: "US product pages load specs client-side; the HTML only carries JSON-LD identity, so Samsung yields known model numbers (Tier C)."
+lg:
+  name: LG
+  hosts: [www.lg.com]
+  sitemaps: [https://www.lg.com/us/sitemap.xml]
+  include: 'lg\.com/us/vacuum-cleaners/lg-[A-Za-z0-9]+(-[a-z-]+)?$'
+  exclude: 'refurbished'
+  extractor: lg_json
+  status: active
+bissell:
+  name: BISSELL
+  hosts: [www.bissell.com, bissell.com]
+  status: tier_c_only
+miele:
+  name: Miele
+  hosts: [www.mieleusa.com, mieleusa.com, www.miele.com]
+  status: tier_c_only
+roborock:
+  name: Roborock
+  hosts: [us.roborock.com, global.roborock.com]   # global.roborock.com: older/international model pages (tools/gap_sources.yaml)
+  shopify: https://us.roborock.com
+  machine_product_types: [Robot Vacuums]
+  model_from_title: '^Roborock (.+?)(?=\s+(?:Robot Vacuum|Cordless|Wet|with)\b|\s+[-–]\s|$)'
+  title_types:
+  - ['carpet cleaner', 'spot cleaner']
+  - ['wet (?:and |& |)dry|wet-dry', 'hard floor cleaners']
+  - ['robot', 'robotic vacuum']
+  - ['steam cleaner', 'steam cleaner']
+  - ['cordless|stick', 'stick vacuum']
+  extractor: shopify_tti
+  status: active
+  note: 'Shopify spec tables; loyalty "Shopping: Obtaining Points" row skipped (QA pass 3)'
+eufy:
+  name: eufy
+  hosts: [us.eufy.com]
+  sitemaps: ['https://us.eufy.com/sitemap_products_1.xml?from=6129512808634&to=10405450776762']
+  include: 'us\.eufy\.com/products/t2[0-9a-z]{6,7}(-[a-z0-9-]+)?$'
+  extractor: eufy_jsonld
+  status: active
+  note: 'robots.txt re-checked 2026-11-03: /products.json disallowed, product pages allowed. The US store lists only three robot vacuums (2026-11-02); pages carry the product name but no model number or spec table, so they are Tier C (model name as printed).'
+narwal:
+  name: Narwal
+  hosts: [us.narwal.com]
+  shopify: https://us.narwal.com
+  machine_product_types: [Robot Vacuum Cleaner, Vacuum Mop]
+  model_from_title: '^Narwal (.+?)(?=\s+(?:Robot Vacuum|Wet Dry|Cordless)\b|$)'
+  title_types:
+  - ['carpet cleaner', 'spot cleaner']
+  - ['wet (?:and |& |)dry|wet-dry', 'hard floor cleaners']
+  - ['robot', 'robotic vacuum']
+  - ['steam cleaner', 'steam cleaner']
+  - ['cordless|stick', 'stick vacuum']
+  extractor: shopify_tti
+  status: active
+  note: 'Shopify; p2 bold-600 label layout; robot row first, dock values noted (QA pass 3)'
+dreame:
+  name: Dreame
+  hosts: [www.dreametech.com]
+  shopify: https://www.dreametech.com
+  machine_product_types: [Robot Vacuums, Cordless Stick Vacuums, Wet and Dry Vacuums]
+  model_from_title: '^Dreame (.+?)(?=\s+(?:Robot Vacuum|Cordless|Wet Dry|Wet and Dry|Steam Cleaner|Steam Portable|Robotic)\b|$)'
+  title_types:
+  - ['carpet cleaner', 'spot cleaner']
+  - ['wet (?:and |& |)dry|wet-dry', 'hard floor cleaners']
+  - ['robot', 'robotic vacuum']
+  - ['steam cleaner', 'steam cleaner']
+  - ['cordless|stick', 'stick vacuum']
+  extractor: shopify_tti
+  status: active
+  note: 'Shopify; <small>Specifications</small> / common-spec-content layouts (QA pass 3)'
+tineco:
+  name: Tineco
+  hosts: [us.tineco.com]
+  sitemaps: [https://us.tineco.com/sitemap.xml]
+  include: 'us\.tineco\.com/(products/[A-Za-z0-9-]+\.html|all-floor-washers/[a-z0-9-]+/)$'
+  exclude: 'complete|toasty|moda|pwrhero-11|parts-and-accessories'
+  extractor: tineco_jsonld
+  status: active
+  note: 'robots.txt re-checked 2026-11-03 (200, product pages allowed). Not Shopify. Product pages carry the JSON-LD product name and a breadcrumb but no model number or spec table, so new models are Tier C (model name as printed). "Complete" listings are accessory bundles of a listed machine; PowerHero 11 Snap is covered by the Tier A PWRHERO 11 series page.'
+rainbow:
+  name: Rainbow
+  hosts: [www.rainbowsystem.com, rainbowsystem.com]
+  shopify: https://www.rainbowsystem.com
+  name_match: true
+  extractor: shopify_tti
+  status: active
+  note: 'Shopify; one machine listing (Tier C) plus 2 part listings'
+numatic:
+  region: UK/EU  # numatic.com is Numatic International's UK site; its spec tables list 230V AC 50/60Hz (fixes1)
+  name: Numatic
+  hosts: [numatic.com]
+  sitemaps: [https://numatic.com/product-sitemap.xml]
+  include: '/products/(henry-|hetty-|james-|charles-|george-|tradeline-|nrv|nvq|avq|nqs|ppr|psp|ppt|pph|prp|epr|hz\d|hzd|hzc\d|nvdq|wv\d|wvd|cv\d|cvd|mes|nes|med|ned|ntt|ntd|crq|rsv|rsav|rsb|wbv|nbv)'
+  exclude: '(kit|filter|bags?|battery|spraymop|charger|tool|wand|hose|bracket|pods|-2/?$|replacement)'
+  extractor: numatic_woo
+  status: active
+  note: "WooCommerce product pages with a spec (attribute) table; robots.txt Crawl-delay 10 honoured. UK manufacturer site (metric units; cord length converted to ft and marked derived)."
+irobot:
+  name: iRobot
+  hosts: [www.irobot.com]
+  listing_pages: [https://www.irobot.com/en_US/us/robot-vacuums, https://www.irobot.com/en_US/us/products, https://www.irobot.com/en_US/us/robot-mops, https://www.irobot.com/en_US/us/handheld-vacuums]
+  listing_href: '(/en_US/[a-z0-9-]+/[A-Z][0-9]{6}\.html)'
+  include: '/en_US/(roomba|braava)[a-z0-9-]*/[A-Z][0-9]{6}\.html$'
+  exclude: '(home-base|cleaning-head|drip-tray|replacement|filter|brush|bag)'
+  extractor: irobot_sfcc
+  status: active
+  note: "The product sitemap lists accessories only, so machines come from the US category pages. Specs come from the product page's Specifications list; the model number is the JSON-LD sku, which is iRobot's retail model code (for example J955020)."
+karcher:
+  name: Kärcher
+  hosts: [www.karcher.com]
+  sitemaps: [https://www.karcher.com/us/en/sitemap-1.xml]
+  include: '/us/en/(home-and-garden|commercial)/products/(wd-|se-|fc-|puzzi|nt-|t-\d|cv-|bv-|rcv|vc-|ds-|br-|bd-|ad-|wv-)[a-z0-9-]*-p\d+$'
+  exclude: '(filter|bags?|brush|hose|nozzle|kit|-set-|tool|wand|battery|charger|detergent|cleaner-\d|\d+ml|rm\d|accessor|squeegee|pad|tank-|adapter|spare|replacement|mop-?cloth|rollers?-|suction-lip|blades|bundle|t-racer|deck-and)'
+  extractor: karcher_table
+  status: active
+  note: "US site (karcher.com/us/en). Server-rendered 'Technical data' table; JSON-LD Product gives name, category and the order number (sku, e.g. 1.628-311.0), used as the model number. robots.txt: the only 'Disallow: /' is for AhrefsBot; the * group allows product pages."
+bosch:
+  name: Bosch
+  hosts: [www.bosch-home.com]
+  sitemaps: [https://www.bosch-home.com/us/sitemap.xml]
+  include: '/us/en/product/vacuum-cleaners/cordless-vacuum-cleaners/.*/B[A-Z0-9]+UC$'
+  extractor: bosch_jsonld
+  status: active
+  note: "US site; spec data is the JSON-LD Product additionalProperty list, which the page also prints as its spec table. Model number = JSON-LD mpn (e.g. BBS104SBUC). Only 6 floor-care machines in the US sitemap (Unlimited cordless sticks)."
+kirby:
+  name: Kirby
+  hosts: [kirby.com]
+  status: skipped
+  note: "Shopify store reachable and robots.txt allows it, but products.json lists 4 machines (Avalir Platinum, plus the C530/V530/C550 Signature-series line) next to about 100 consumables, and no spec tables. Not worth a Tier B extractor; the existing Tier A Avalir page stays."
+vorwerk:
+  name: Vorwerk
+  hosts: [www.vorwerk.com]
+  status: skipped
+  note: "robots.txt allows crawling, but there is no US storefront (Kobold is sold by direct sale in Europe); not pursued for a US-focused wiki."
+ecovacs:
+  name: Ecovacs
+  hosts: [www.ecovacs.com]
+  status: skipped
+  note: "US pages are client-rendered (category HTML has no product links) and /us/sitemap.xml returned 'Cannot GET' earlier; no server-rendered spec data to extract."
+lindhaus:
+  name: Lindhaus
+  hosts: [lindhaus.com]
+  extractor: none
+  status: intake
+  note: 'lindhaus.com/us/product/ pages (WordPress, label/value feature table); rows added with tools/add_model.py, listed by tools/gap_report.py'
+yeedi:
+  name: yeedi
+  hosts: [www.yeedi.com]
+  extractor: none
+  status: intake
+  note: 'public Shopify products.json listed by tools/gap_report.py; rows added with tools/add_model.py'
+lefant:
+  name: Lefant
+  hosts: [lefant.com]
+  extractor: none
+  status: intake
+  note: 'public Shopify products.json listed by tools/gap_report.py; rows added with tools/add_model.py'
+proscenic:
+  name: Proscenic
+  hosts: [proscenic.com]
+  extractor: none
+  status: intake
+  note: 'public Shopify products.json listed by tools/gap_report.py; rows added with tools/add_model.py'
+levoit:
+  name: Levoit
+  hosts: [levoit.com]
+  extractor: none
+  status: intake
+  note: 'public Shopify products.json listed by tools/gap_report.py; rows added with tools/add_model.py'
+mova:
+  name: MOVA
+  hosts: [us.mova.tech]
+  extractor: none
+  status: intake
+  note: 'public Shopify products.json listed by tools/gap_report.py; rows added with tools/add_model.py'
+beko:
+  name: Beko
+  hosts: [www.beko.co.uk]
+  extractor: none
+  status: intake
+  note: 'Coverage 5 (2026-11-21): www.beko.co.uk product pages are server-rendered HTML with a label/value Features table. Rows added one by one with tools/add_model.py. No bulk Tier B extractor; specs are not copied into Tier C stubs.'
+kenmore:
+  name: Kenmore
+  hosts: [kenmorefloorcare.com, www.kenmorefloorcare.com, web.archive.org]
+  extractor: none
+  status: tier_c_only
+  note: 'Coverage 8: current kenmorefloorcare.com listings were already filed. Historic model numbers are added one by one with tools/add_model.py from a Wayback copy of the ManualsLib vacuum index. Tier C only; manual-library rows are not promoted to specs.'
+wyze:
+  name: Wyze
+  hosts: [wyze.com, www.wyze.com, support.wyze.com]
+  shopify: https://wyze.com
+  extractor: none
+  status: intake
+  note: 'Shopify products.json and product pages are crawler-readable (marketing names in titles; SKUs on variants). support.wyze.com HTML answered 403 this run; Help Center JSON API was readable. No bulk spec-table extractor; rows are hand-edited from cached maker pages.'

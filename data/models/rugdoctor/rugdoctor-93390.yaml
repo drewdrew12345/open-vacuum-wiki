@@ -1,0 +1,111 @@
+kind: model
+tier: A
+id: rugdoctor-93390
+brand: rugdoctor
+name: Rug Doctor 93390
+model_number:
+  v: '93390'
+  conf: high
+  note: Rug Doctor prints the number under Model Number on the manual cover.
+  quote: '  93390'
+  src: rugdoctor-93390-user-manual-20261224
+  loc: line 7
+type: carpet_cleaner
+sources:
+- rugdoctor-93390-user-manual-20261224
+status: partial
+subtype: portable_spot
+type_basis:
+  v: Portable Spot Cleaning Machine
+  conf: high
+  note: The manual identifies model 93390 on the cover. The warranty on page 14 describes the machine as a portable spot cleaner.
+  quote: '  93390'
+  src: rugdoctor-93390-user-manual-20261224
+  loc: lines 7 and 603
+family: rugdoctor-93390-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: 1/2
+    unit: gal
+    conf: high
+    quote: '                                                                                   (la taille du réservoir est de 1,9 litres (1/2 gallon).'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 1865
+    note: Rug Doctor lists 1.9 L (1/2 gallon) for the clean water tank in step 4 on page 40 of the manual.
+  voltage_v:
+    v: 120
+    unit: V
+    conf: high
+    note: Nominal supply voltage specified for the circuit.
+    quote: '      installed by a qualified electrician. Machine is for use on a nominal 120 volt'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 107
+  rated_current_a:
+    v: 10
+    unit: A
+    conf: high
+    note: Rug Doctor rates the complete spot cleaner at 10 amps.
+    quote: '  › Machine rated at 10 amps. DO NOT overload circuit.'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 80
+  hose_type:
+    v: flexible hose
+    conf: high
+    quote: '    › DO NOT run over cord. Keep Machine, cord, and flexible hose away from heated surfaces.'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 52
+  power_plug:
+    v: grounding plug
+    conf: high
+    quote: '      grounding conductor and grounding plug. The plug must be inserted into an'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 116
+    note: Rug Doctor describes the plug in its instructions for the 120 V model.
+  assembly:
+    v: no assembly required
+    conf: high
+    quote: '    It’s simple to use with no assembly required – just a'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 137
+maintenance:
+- task: Inspect the flexible hose for wear
+  steps:
+  - Switch all controls off and unplug the cleaner with dry hands. Grip the plug to disconnect it.
+  - Periodically check the hose for scuffs, cracks, splits, cuts and punctures.
+  - If the hose is damaged, stop using the cleaner. Do not try to repair the hose.
+  refs:
+  - quote: '    › Turn off (the “O” position on Machine) all controls before unplugging.'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 58
+  - quote: '    › DO NOT handle the plug or use with wet or sweaty hands.'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 53
+  - quote: '      Machine). Unplug from outlet when not in use and before cleaning or servicing. Do not'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 36
+  - quote: '      unplug by pulling on the cord. Unplug by pulling on the plug.'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 37
+  - quote: '  › This Machine contains electric wires. DO NOT use or repair a damaged Machine, cord,'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 76
+  - quote: '    plug, or flexible hose. DO NOT use when Machine, flexible hose, or cord are cut or'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 77
+  - quote: '    punctured. Avoid picking up sharp objects. Flexible hose should be examined periodically'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 78
+  - quote: '    for visible deterioration, such as abrasions, cracks, and splits.'
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 79
+consumables:
+- kind: filter
+  name: Waste water tank filter screen
+  standard_fit:
+    src: rugdoctor-93390-user-manual-20261224
+    loc: line 591
+    quote: '                           › Filter screen inside Waste Water Tank     › Clean off debris on filter screen inside Waste'
+    v: Filter screen
+    conf: high

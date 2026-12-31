@@ -1,0 +1,143 @@
+kind: model
+tier: A
+id: bissell-1190g
+brand: bissell
+name: BISSELL CleanView Lift-Off
+model_number:
+  v: 1190G
+  conf: high
+  quote: Model Number 1190G
+  src: bissell-au-1190g-20261211
+  loc: line 103
+type: carpet_cleaner
+sources:
+- bissell-au-products-p3
+- bissell-au-1190g-20261211
+- bissell-1190g-guide-20261230-28
+- bissell-au-products-p2
+specs:
+  motor_power_w:
+    v: '1000'
+    unit: W
+    src: bissell-au-1190g-20261211
+    loc: line 105
+    quote: 'Wattage 1000w'
+    conf: high
+  water_tank_capacity:
+    v: '2.8'
+    unit: L
+    src: bissell-au-1190g-20261211
+    loc: line 104
+    quote: 'Water Tank Capacity 2.8L'
+    conf: high
+  clean_tank_capacity:
+    v: '2.8'
+    unit: L
+    src: bissell-au-1190g-20261211
+    loc: lines 151 and 152, model line 103
+    quote: Water Tank Capacity 2.8L
+    conf: high
+  cord_length_ft:
+    v: '6.7'
+    unit: m
+    src: bissell-au-1190g-20261211
+    loc: lines 147 and 148, model line 103
+    quote: Power Cord Length 6.7m
+    conf: high
+status: stub
+region: AU
+family: bissell-1190g-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Small brush belt (non-cord side)
+  part_number:
+    v: '2036688'
+    src: bissell-au-1190g-20261211
+    loc: line 520
+    quote: '2036688'
+    conf: high
+- kind: belt
+  name: Large brush belt (cord side)
+  part_number:
+    v: '2036804'
+    src: bissell-au-1190g-20261211
+    loc: line 528
+    quote: '2036804'
+    conf: high
+parts:
+- name: Brush roll assembly
+  category: brush_roll
+  part_number:
+    v: '2038256'
+    src: bissell-au-1190g-20261211
+    loc: line 536
+    quote: '2038256'
+    conf: high
+- name: Dirt tank gaskets
+  category: seal
+  part_number:
+    v: '2037918'
+    src: bissell-au-products-p2
+    loc: store record 8171149230324, fit list
+    quote: '2037918'
+    conf: high
+  notes: 'Store title: Dirt Tank Gaskets for SpotClean Turbo & CleanView Lift-Off'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1636056'
+    src: bissell-au-products-p2
+    loc: store record 7010943238293, fit list
+    quote: '1636056'
+    conf: high
+  notes: 'Store title: Hose Assembly for SpotClean Turbo'
+- name: Dirty tank assembly
+  category: recovery_tank
+  part_number:
+    v: '2038253'
+    src: bissell-au-products-p3
+    loc: store record 5760100532373, fit list
+    quote: '2038253'
+    conf: high
+  notes: 'Store title: Dirty Tank Assembly for Lift-Off Deep Cleaners'
+maintenance:
+- task: Clean the machine before its next use
+  steps:
+  - Switch off, remove the portable cleaner and empty, rinse and dry both tanks.
+  - Remove the three nozzle screws and rinse both nozzle sections. Hook the lower section into the base, then the upper section into the lower one. Secure all three screws.
+  refs:
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 299
+    quote: ' 1. Turn the machine OFF and                 2. Remove portable spot &                    3. Remove the nozzle'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 300
+    quote: ' wrap up the Power Cable.                    stain cleaner from the base of               assembly by unscrewing 3'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 301
+    quote: ' Make sure the Dirty Water                   the machine.                                 screws and lifting away the'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 302
+    quote: ' Tank and the Formula & Water                                                             upper and lower nozzle.'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 303
+    quote: ' Tank are emptied, rinsed and'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 304
+    quote: ' dried before the next use.'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 309
+    quote: ' 4. Rinse upper and lower                    5. Place lower nozzle back                   6. Place upper nozzle onto the'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 310
+    quote: ' nozzles under clean water.                  onto the machine by hooking                  lower nozzle by hooking the'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 311
+    quote: '                                             the tabs into the holes on the               tabs into the holes on the front'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 312
+    quote: '                                             bottom sides of the front of                 of the lower nozzle. Secure'
+  - src: bissell-1190g-guide-20261230-28
+    loc: line 313
+    quote: '                                             the machine.                                 with 3 screws.'

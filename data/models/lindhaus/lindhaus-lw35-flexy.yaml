@@ -1,0 +1,182 @@
+kind: model
+tier: A
+id: lindhaus-lw35-flexy
+brand: lindhaus
+name: Lindhaus LW35 Flexy
+model_number:
+  v: LW35 Flexy
+  src: lindhaus-live-lw35-flexy-20261211
+  loc: line 107
+  quote: The LW35 Flexy represents the evolution of compact professional cleaning by Lindhaus. Thanks to the “Flexy” joint, the body frame rotates freely 90° on both sides, allowing easy access even under tables, chairs and low furniture.
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: autolaveuse
+  src: lindhaus-lw35-flexy-guide-20261230-649
+  loc: line 438
+  quote: '                               The Lindhaus LW35 Flexy                  La lavasciuga pavimenti Lindhaus                                                     L''autolaveuse Lindhaus LW35 Flexy             La fregadora secadora Lindhaus LW35'
+  conf: high
+subtype: compact
+specs:
+  voltage_v:
+    v: 36
+    unit: V
+    src: lindhaus-live-lw35-flexy-20261211
+    loc: line 152
+    quote: Powered by a 36V lithium battery, the LW35 Flexy provides up to 45 minutes of runtime, ensuring flexibility and freedom of movement.
+    conf: high
+  runtime_min:
+    v: 45
+    unit: min
+    src: lindhaus-live-lw35-flexy-20261211
+    loc: line 152
+    quote: Powered by a 36V lithium battery, the LW35 Flexy provides up to 45 minutes of runtime, ensuring flexibility and freedom of movement.
+    conf: high
+    note: Up to 45 minutes on a full charge.
+listed_attributes:
+- label: Working width - brush
+  value: 13.2 in
+- label: Working capacity
+  value: 6458 ft²/h
+- label: Solution tank capacity
+  value: 0.7 gal
+- label: Recovery tank capacity
+  value: 0.7 gal
+- label: Working time per tank
+  value: 18 min
+- label: Brush rotation speed
+  value: 1400 rpm
+- label: Base height
+  value: 5.9 in
+- label: Weight on handle with full tank
+  value: 2 lbs
+- label: Power supply voltage
+  value: 36 DC V
+- label: Rotafil high-efficiency suction motor
+  value: 300 W
+- label: Battery charger
+  value: 120/60 V/Hz
+- label: Battery L-ion
+  value: 36/6 V/Ah
+- label: Battery recharging time
+  value: 90 min
+- label: Electronic overload control
+  value: Standard
+- label: Electronic pump control
+  value: Standard
+- label: Water dosing
+  value: Pump
+- label: Protection class
+  value: IPX4
+- label: Total weight with battery
+  value: 22 lbs
+- label: Dimensions WxLxH
+  value: 15.3x16.9x45.3 h in
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/lw35-flexy/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - LW35 Flexy
+sources:
+- lindhaus-gap-lw35-flexy
+- lindhaus-live-lw35-flexy-20261211
+- lindhaus-lw35-flexy-guide-20261230-649
+status: stub
+family: lindhaus-lw35-flexy-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Sponge motor filter
+  standard_fit:
+    v: sponge motor protection filter
+    conf: high
+    src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 641
+    quote: The sponge motor protection filter      Il filtro in spugna protegge il motore     Der Schwammfilter schützt den             Le filtre éponge protège le moteur              El filtro esponja protege el motor
+- kind: filter
+  name: Water filters
+  standard_fit:
+    v: WATER FILTERS
+    conf: high
+    src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 667
+    quote: '       WATER FILTERS                         SOSTITUZIONE FILTRI                            AUSTAUSCH DER                           REMPLACEMENT DES                                REEMPLAZO DE LOS'
+- kind: filter
+  name: H11 filter for the L-ion version
+  replacement_name:
+    v: HEPA FILTER H11
+    conf: high
+    src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 847
+    quote: 42       HOLED DISTRIBUTION CHANNEL RIGHT   107   HEPA FILTER H11
+    note: The LW35 Flexy L-ion guide lists this filter at position 107.
+maintenance:
+- task: Wash and dry the motor filter each evening
+  steps:
+  - Wash the sponge filter in the evening, squeeze out the water and leave it to dry overnight. Never run the machine with a wet filter.
+  refs:
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 641
+    quote: The sponge motor protection filter      Il filtro in spugna protegge il motore     Der Schwammfilter schützt den             Le filtre éponge protège le moteur              El filtro esponja protege el motor
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 653
+    quote: We recommend washing it every           strizzarlo e lasciarlo asciugare           waschen, auszuwringen und trocknen        sécher pour qu'il soit prêt à être utilisé le   noches, escurrirlo y dejarlo secar para
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 654
+    quote: evening, wringing it out and            affinché sia pronto per il giorno          zu lassen, damit er für den nächsten      lendemain.                                      que esté listo para usar al día siguiente.
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 655
+    quote: leaving it to dry so that it is ready   dopo.                                      Tag bereit ist.
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 656
+    quote: for the next day.
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 658
+    quote: NEVER USE THE MACHINE                   NON USARE MAI LA                           BENUTZEN SIE DIE MASCHINE                 N'UTILISEZ JAMAIS L'APPAREIL                    NUNCA UTILICE LA MÁQUINA
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 659
+    quote: WITH A WET FILTER                       MACCHINA CON UN FILTRO                     NIEMALS MIT EINEM NASSEN                  AVEC UN FILTRE MOUILLÉ.                         CON EL FILTRO MOJADO.
+- task: Clean the two water filters
+  steps:
+  - Remove the tank and use pliers to take out the plastic filter and blue sponge filter. Wash both thoroughly after every three uses and replace the pair every three months.
+  refs:
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 667
+    quote: '       WATER FILTERS                         SOSTITUZIONE FILTRI                            AUSTAUSCH DER                           REMPLACEMENT DES                                REEMPLAZO DE LOS'
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 670
+    quote: Remove the tank.                        Rimuovere il serbatoio.                    Entfernen Sie den Tank.                   Enlevez le réservoir.                           Retire el depósito.
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 671
+    quote: With pliers remove the plastic          Con una pinza, sfilare il filtro in        Entfernen Sie mit einer Zange den         À l'aide d'une pince, retirez le filtre en      Con una pinza, retire el filtro de
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 672
+    quote: filter and also the blue sponge         plastica ed il filtro in spugna azzurro.   Kunststofffilter und den blauen           plastique et le filtre en mousse bleu.          plástico y el filtro esponja azul.
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 673
+    quote: filter.                                 Lavare bene entrambi i filtri A ogni       Schwammfilter.                            Lavez soigneusement les deux filtres            Limpie bien ambos filtros cada tres
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 674
+    quote: Wash both filters A thoroughly          tre volte la macchina viene usata e        Waschen Sie beide A Filter jeweils        toutes les trois utilisations et remplacez-     usos y sustitúyalos cada tres meses.
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 675
+    quote: every three times the machine is        sostituire i 2 filtri ogni 3 mesi.         nach drei Anwendungen der Maschine        les tous les trois mois.
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 676
+    quote: used and replace the 2 filters every                                               gründlich und tauschen Sie die 2 Filter
+  - src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 677
+    quote: 3 months.                                                                          alle 3 Monate aus.
+parts:
+- category: battery
+  name: Battery for the L-ion version
+  replacement_name:
+    v: Lindhaus Li-ion 36V – 6Ah
+    conf: high
+    src: lindhaus-lw35-flexy-guide-20261230-649
+    loc: line 875
+    quote: '- Battery          Lindhaus Li-ion 36V – 6Ah               - Batteria           Lindhaus Li-ion 36V – 6Ah                 - Akku:             Lindhaus Li-ion 36V – 6Ah - Batterie:      Lindhaus Li-ion 36V – 6Ah                                - Batería:           Lindhaus Li-ion 36V – 6Ah'
+    note: The L-ion parts list shows the 36 V, 6 Ah battery at position 43.

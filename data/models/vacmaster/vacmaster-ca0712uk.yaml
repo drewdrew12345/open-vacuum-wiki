@@ -1,0 +1,130 @@
+kind: model
+tier: A
+id: vacmaster-ca0712uk
+brand: vacmaster
+name: Vacmaster EasyClean UCT | Upright Carpet Cleaner
+model_number:
+  v: CA0712UK
+  src: vacmaster-ca0712uk-oem-20261210
+  quote: CA0712UK
+  conf: high
+  loc: line 233
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: vacmaster-ca0712uk-oem-20261210
+  loc: line 163 and title
+  quote: CA0712UK
+  conf: high
+subtype: upright_extractor
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p1
+- vacmaster-ca0712uk-oem-20261210
+- vacmaster-ca0712uk-guide-20261230-308
+status: stub
+family: vacmaster-ca0712uk-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '8'
+    unit: m
+    src: vacmaster-ca0712uk-oem-20261210
+    loc: lines 246 and 247, model line 233
+    quote: Cord Length 8m
+    conf: high
+  weight_kg:
+    v: '6.98'
+    unit: kg
+    src: vacmaster-ca0712uk-oem-20261210
+    loc: lines 252 and 253, model line 233
+    quote: Weight 6.98 kg
+    conf: high
+  voltage_v:
+    v: 220-240
+    conf: high
+    src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 539
+    quote: '     Motor                                                                     220-240V ~ 50-60Hz'
+    unit: V
+  clean_tank_capacity:
+    v: 3.2L
+    conf: high
+    src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 543
+    quote: '     Clean Capacity                                                                             3.2L'
+consumables:
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    v: Foam Filter
+    conf: high
+    src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 413
+    quote: '     4. Cleaning Foam Filter'
+maintenance:
+- task: After each use
+  steps:
+  - Rinse the dirty water tank with clean water after each use and leave it to air-dry. Clear debris from the filter grill before refitting the tank.
+  refs:
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 348
+    quote: '     cleaner functioning properly, rinse the dirty water tank with clean water after each use.'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 352
+    quote: '     3) Empty the tank into a sink or toilet. Rinse the tank thoroughly with clean water. Allow the tank'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 353
+    quote: '        to air dry.'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 355
+    quote: '     5) Before replacing the dirty water tank back into the unit, remove any debris from the filter grill'
+- task: Wash the foam filter
+  steps:
+  - Every three months, hand-wash the foam filter in cold water without soap or detergent. Avoid the dishwasher.
+  - Squeeze out the water and let the filter air-dry completely before putting it back.
+  refs:
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 413
+    quote: '     4. Cleaning Foam Filter'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 414
+    quote: '           WARNING: Clean filter every 3 months. Foam filters may appear dirty after use - this is'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 418
+    quote: '     3) Wash with cold water only, DO NOT use detergent or soap. Squeeze by hand and allow to air'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 419
+    quote: '        dry before reinstalling.'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 425
+    quote: DO NOT wash in the dishwasher.
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 426
+    quote: DO NOT install foam filter if damp.
+- task: Clear the brush rolls
+  steps:
+  - Switch off and unplug the cleaner. Periodically clear tangled fibres, string and hair from the rollers. Rinse the nozzle cover and let it dry.
+  refs:
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 397
+    quote: '     To maintain efficient cleaning, the brushrolls must be kept free of carpet fibre, string, or hair'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 398
+    quote: '     build-up. If the brushrolls are wrapped with hair or debris, follow below steps to check and clean'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 399
+    quote: '     brushrolls. Cleaning the brushrolls periodically is recommended for best performance.'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 400
+    quote: '     1) Turn off and unplug carpet cleaner.'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 404
+    quote: '        floor nozzle cover (Fig. 23). Clean until free of pet hair or debris. Rinse the nozzle cover and'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 405
+    quote: '        allow it to dry.'
+  - src: vacmaster-ca0712uk-guide-20261230-308
+    loc: line 406
+    quote: '     4) Remove any build-up entangled around the brushrolls (Fig. 24).'

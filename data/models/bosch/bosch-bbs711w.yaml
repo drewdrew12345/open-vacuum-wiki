@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: bosch-bbs711w
+brand: bosch
+name: Bosch BBS711W
+model_number:
+  v: BBS711W
+  src: bosch-bbs711w-spec-it-20261211
+  loc: line 2
+  quote: 'BBS711W                                                                            flessibilità: la nostra scopa elettrica'
+  conf: high
+type: stick
+type_basis:
+  v: scopa elettrica
+  src: bosch-bbs711w-spec-it-20261211
+  loc: line 2
+  quote: 'BBS711W                                                                            flessibilità: la nostra scopa elettrica'
+  conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p4
+- bosch-bbs711w-spec-it-20261211
+status: stub
+family: bosch-bbs711w-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: battery
+  name: 18 V 3 Ah battery
+  part_number:
+    src: bosch-bbs711w-spec-it-20261211
+    loc: line 33
+    quote: 'BHZUB1830        Batteria PowerForALL 18V 3Ah Nero                                 Numero batterie: ...............................................................................1'
+    v: BHZUB1830
+    conf: high
+    note: "Optional equipment."
+- category: battery
+  name: 18 V 4 Ah battery
+  part_number:
+    src: bosch-bbs711w-spec-it-20261211
+    loc: line 34
+    quote: BHZUB1840        Batteria PowerForALL 18V 4Ah Nero
+    v: BHZUB1840
+    conf: high
+    note: "Optional equipment."
+- category: battery
+  name: 18 V 5 Ah battery
+  part_number:
+    src: bosch-bbs711w-spec-it-20261211
+    loc: line 35
+    quote: BHZUB1850        Batterie intercambiabili 18V 5.0Ah
+    v: BHZUB1850
+    conf: high
+    note: "Optional equipment."
+specs:
+  weight_kg:
+    v: 2,9
+    unit: kg
+    src: bosch-bbs711w-spec-it-20261211
+    loc: line 72
+    quote: '                                                                            - Peso (pronta all''uso con tubo e spazzola per pavimenti): 2,9 kg'
+    conf: high
+    note: Ready to use with the tube and floor brush, 2.9 kg in the Italian guide.
+  sound_dba:
+    v: '82'
+    unit: dB(A)
+    src: bosch-bbs711w-spec-it-20261211
+    loc: line 30
+    quote: 'Accessori opzionali                                                                Rumorosità: .............................................................. 82 dB(A) re 1pW'
+    conf: high
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '40'
+    unit: min
+    src: bosch-bbs711w-spec-it-20261211
+    loc: line 93
+    quote: '- - fino a 40 minuti in modalità Eco senza accessori motorizzati;'
+    conf: high
+    note: Up to 40 minutes in Eco mode with a 3.0 Ah battery and no motorized accessories, according to Bosch Italy.

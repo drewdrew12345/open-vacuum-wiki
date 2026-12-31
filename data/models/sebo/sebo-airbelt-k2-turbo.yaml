@@ -1,0 +1,87 @@
+kind: model
+id: sebo-airbelt-k2-turbo
+brand: sebo
+family: sebo-airbelt-k
+name: SEBO AIRBELT K2 Turbo
+model_number:
+  v: 9678AM
+  src: sebo-k-manual
+  quote: ' #9678AM AIRBELT K2 Turbo - Black Cherry (USA)'
+  conf: high
+  loc: line 883
+type: canister
+region: US/CA
+variants:
+- label: Black Cherry (USA)
+  number:
+    v: 9678AM
+    src: sebo-k-manual
+    quote: ' #9678AM AIRBELT K2 Turbo - Black Cherry (USA)'
+    conf: high
+    loc: line 883
+  color: null
+  ean: null
+- label: Onyx (Black) (Canada)
+  number:
+    v: 9695FC
+    src: sebo-k-manual
+    quote: ' #9695FC AIRBELT K2 Turbo - Onyx (Black) (Canada)                                #9678AM K2 Turbo Black Cherry (dark red/gray black)'
+    conf: high
+    loc: line 885
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-k-manual
+- sebo-k-parts
+status: full
+consumables:
+- kind: filter
+  name: Pre-motor microfilter and exhaust filter set
+  part_number:
+    v: 6696AM
+    src: sebo-k-manual
+    loc: line 893
+    quote: '                                                                                   6 6696AM     Pre-motor microfilter & exhaust'
+    conf: high
+- kind: bag
+  name: AeraPure filter bag
+  part_number:
+    v: 6629AM
+    src: sebo-k-manual
+    loc: line 897
+    quote: '                                                                                   9 6629AM     AeraPure™ filter bag'
+    conf: high
+- kind: bag
+  name: K service box with eight AeraPure bags and both filters
+  part_number:
+    src: sebo-k-manual
+    loc: line 737
+    quote: 'a Pre-motor Microfilter Part #6695AM'
+    v: 6695AM
+    conf: high
+maintenance:
+- task: Change the filters
+  steps:
+  - Change the pre-motor microfilter after 10 to 20 bags. Change the exhaust filter on roughly the same schedule, or sooner if heavily soiled or clogged.
+  refs:
+  - src: sebo-k-manual
+    loc: line 714
+    quote: The exhaust filter (51) needs to be changed when it becomes extremely dirty                49
+  - src: sebo-k-manual
+    loc: line 715
+    quote: or clogged with dust, or after approximately 10 to 20 filter bags have been
+  - src: sebo-k-manual
+    loc: line 716
+    quote: used. To change the exhaust filter, set the canister flat on the floor as shown
+  - src: sebo-k-manual
+    loc: line 725
+    quote: 'After 10 to 20 bags have been used, change the pre-motor microfilter (52).             K Filter Set:'
+specs:
+  sound_dba:
+    v: '63'
+    unit: dBA
+    src: sebo-k-manual
+    loc: line 54
+    quote: '        Sound level             63 dBA                    Technical details may be subject to change.'
+    conf: high

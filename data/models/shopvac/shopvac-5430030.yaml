@@ -1,0 +1,59 @@
+kind: model
+tier: A
+id: shopvac-5430030
+brand: shopvac
+name: Shop-Vac 6 Gallon Cordless Wet/Dry Vac
+model_number:
+  v: '5430030'
+  src: shopvac-5430030-oem-20261210
+  quote: 'Item: #5430030'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-5430030-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5430030'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430030-oem-20261210
+- shopvac-5430030-guide-20261230-233
+status: stub
+family: shopvac-5430030-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Switch back to dry pickup
+  steps:
+  - Before vacuuming dry material again, clean and dry the inside of the tank and the underside of its lid.
+  refs:
+  - src: shopvac-5430030-guide-20261230-233
+    loc: line 522
+    quote: '                                         cleaner or using for dry pick up,'
+  - src: shopvac-5430030-guide-20261230-233
+    loc: line 524
+    quote: '                                         clean and dry the interior of the'
+  - src: shopvac-5430030-guide-20261230-233
+    loc: line 525
+    quote: '                                         tank and the underside of the tank'
+  - src: shopvac-5430030-guide-20261230-233
+    loc: line 526
+    quote: '                                         cover. Clean and allow the filters to'
+specs:
+  tank_capacity_gal:
+    v: '6'
+    unit: gal
+    src: shopvac-5430030-oem-20261210
+    loc: line 52
+    quote: 'This 6 Gallon cordless Shop-Vac comes with a 7'' x 1 1/2" lock-on hose, nozzle, (2) extension wands, cartridge filter, collection bag foam sleeve, (2) 2.0Ah lithium battery, and a dual port fast charger. Battery runtime: 16-18 minutes.'
+    conf: high
+  battery:
+    v: '2.0'
+    unit: Ah
+    src: shopvac-5430030-oem-20261210
+    loc: line 65
+    quote: (2) 2.0Ah Lithium Battery and Charger
+    conf: high
+    note: Each of the two included lithium batteries.

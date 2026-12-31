@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: bissell-perfectsweep-turbo-2880
+brand: bissell
+name: BISSELL PerfectSweep Turbo rechargeable sweeper (2880 series)
+model_number:
+  v: "2880"
+  src: bissell-2880-ug-20261218
+  loc: line 8
+  quote: "                2880 SERIES"
+  conf: high
+  retrieved: '2026-12-18'
+type: sweeper
+type_basis:
+  v: sweeper
+  src: bissell-2880-ug-20261218
+  loc: lines 8 and 82
+  quote: "                2880 SERIES"
+  conf: high
+  retrieved: '2026-12-18'
+sources:
+- bissell-2880-ug-20261218
+status: stub
+family: bissell-sweepers
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  battery:
+    src: bissell-2880-ug-20261218
+    loc: line 64
+    quote: '     This product contains rechargeable nickel cadmium batteries. Do not incinerate'
+    v: nickel cadmium
+    conf: high
+  runtime_min:
+    src: bissell-2880-ug-20261218
+    loc: line 205
+    quote: '   charged, the battery will provide up to 60 minutes of'
+    v: '60'
+    conf: high
+    unit: min
+    note: Up to 60 minutes.
+  charge_time_h:
+    src: bissell-2880-ug-20261218
+    loc: line 192
+    quote: '   charge for at least 12 hours to renew the battery. The                        1-800-237-7691'
+    v: '12'
+    conf: high
+    unit: h
+    note: At least 12 hours after the first charge.
+maintenance:
+- task: Empty the dirt cup
+  steps:
+  - Empty the dirt cup after every use.
+  refs:
+  - src: bissell-2880-ug-20261218
+    loc: line 227
+    quote: '   NOTE: For best performance, the dirt cup should be'
+  - src: bissell-2880-ug-20261218
+    loc: line 228
+    quote: '   emptied after each use'

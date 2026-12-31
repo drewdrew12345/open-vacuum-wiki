@@ -1,0 +1,139 @@
+kind: model
+id: samsung-vs20c9547tb
+brand: samsung
+family: samsung-jet-95
+name: Samsung Jet 95 Pro Extra VS20C9547TB
+model_number:
+  v: VS20C9547TB
+  src: samsung-uk-support-vs20c9547tb
+  loc: p.1
+  quote: VS20C9547TB
+  conf: high
+aliases:
+- v: VS20C9547TB/EU
+  src: samsung-uk-support-vs20c9547tb
+  loc: p.1
+  quote: VS20C9547TB/EU
+  conf: high
+  note: UK/EU suffix printed on Samsung UK's own support page for this machine
+- v: VS20C95****
+  src: samsung-vs20c95-manual
+  loc: p.1
+  quote: VS20C95**** Series
+  conf: high
+  note: series code printed in the manufacturer's EU English user manual
+- v: VS20C9544TB
+  src: samsung-levant-vs20c9547tb
+  loc: p.1
+  quote: 'VS20C9547TB_EU\x22,\x22OriginalProductName\x22:\x22Jet 95 Complete Stick Vacuum \u002D VS20C9544TB'
+  conf: high
+  note: 'review-widget OriginalProductName on Samsung''s own Levant page for VS20C9547TB/EU. Truth-audit 2026-11-18: MATCH Wayback (sha256 e97067afb4a9…) has 0 VS20C9544TB; identity unresolved (flagged).'
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: samsung-levant-vs20c9547tb
+  loc: p.1
+  quote: 'Discover Jet95  Stick Vacuum in Blue featuring 210W HexaJet Motor and Jet Cyclone for advanced, effortless cleaning performance at Samsung Jordan. \n","sku":"VS20C9547TB/EU'
+  conf: high
+  note: JSON-LD Product description and sku on Samsung's own Levant product page
+region: UK
+variants: []
+specs:
+  motor_power_w:
+    v: '580'
+    unit: W
+    src: samsung-vs20c95-manual
+    loc: p.34
+    quote: 'Based on a handy vacuum cleaner: 580 W'
+    conf: high
+    note: handy-mode figure as printed
+  battery:
+    v: Li-ion 25.2 V, 2200 mAh, 7 cell
+    src: samsung-vs20c95-manual
+    loc: p.34
+    quote: Li-ion 25.2 V, 2200 mAh, 7 cell
+    conf: high
+  weight_kg:
+    v: '2.71'
+    unit: kg
+    src: samsung-vs20c95-manual
+    loc: p.34
+    quote: 2.71 kg (Jet Dual Brush)
+    conf: high
+    note: Jet Dual Brush as printed; Slim LED Brush is listed separately
+  dimensions:
+    v: Width 250 mm x Depth 202 mm x Height 930 mm
+    src: samsung-vs20c95-manual
+    loc: p.34
+    quote: Width 250 mm x Depth 202 mm x Height 930 mm
+    conf: high
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: samsung-vs20c95-manual
+    loc: p.34
+    quote: 3.5 hours
+    conf: high
+  runtime_min:
+    v: '60'
+    unit: min
+    src: samsung-vs20c95-manual
+    loc: p.34
+    quote: 'MIN: Approx. 60 min.'
+    conf: high
+    note: MIN mode with Combination Tool / Extension Crevice Tool, as printed
+consumables: []
+parts:
+- name: Battery (VS20C95 series)
+  category: battery
+  part_number:
+    v: VCA-SBTD95
+    src: samsung-vs20c95-manual
+    loc: p.10
+    quote: name (VCA-SBTD95) and the genuine
+    conf: high
+- name: Disposable wet pad
+  category: other
+  part_number:
+    v: VCA-SPA95
+    src: samsung-vs20c95-manual
+    loc: p.29
+    quote: model name (VCA-SPA95).
+    conf: high
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: samsung-vs20c95-manual
+    loc: p.32
+    quote: Check the battery level and charge the battery.
+- symptom: Poor pick-up / low suction
+  causes:
+  - cause: Dirty filter
+    fix: Clean or replace the filter.
+  refs:
+  - src: samsung-vs20c95-manual
+    loc: p.33
+    quote: Check whether the filter is dirty. If it is, clean the filter.
+maintenance:
+- task: Wash the Fine Dust Filter
+  steps:
+  - Twist the Fine Dust Filter off and tap dust out of it.
+  - Rinse it in running water about once a month.
+  - Dry it in the shade for more than 24 hours before refitting.
+  refs:
+  - src: samsung-vs20c95-manual
+    loc: p.22
+    quote: Wash the filter with running water once a month to maintain the best performance of the filter.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- samsung-vs20c95-manual
+- samsung-uk-support-vs20c9547tb
+- samsung-levant-vs20c9547tb
+- samsung-wayback-levant-vs20c9547tb-20251025
+- samsung-manualslib-wayback-20250719
+status: partial
+todo: []

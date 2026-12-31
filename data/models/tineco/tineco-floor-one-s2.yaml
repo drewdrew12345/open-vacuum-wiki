@@ -1,0 +1,161 @@
+kind: model
+id: tineco-floor-one-s2
+brand: tineco
+family: tineco-floor-one-s2-series
+name: Tineco Floor One S2 series
+model_number:
+  v: FLOOR ONE S2
+  src: tineco-p4-cl2011e-s2
+  loc: line 1
+  quote: '    FLOOR ONE S2 SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: hard floor cleaner
+  src: tineco-p4-cl2011e-s2
+  loc: lines 1 and 164
+  quote: '    FLOOR ONE S2 SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 4000mAh
+    src: tineco-p4-cl2011e-s2
+    loc: line 246
+    quote: '        Voltage                                      21.6V     4000mAh Lion'
+    conf: high
+  motor_power_w:
+    v: '190'
+    unit: W
+    src: tineco-p4-cl2011e-s2
+    loc: line 248
+    quote: '        Rated Power                                  190 W'
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: tineco-p4-cl2011e-s2
+    loc: line 250
+    quote: '        Running Time                                 ≥35 mins'
+    conf: high
+    note: "At least 35 minutes."
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: tineco-p4-cl2011e-s2
+    loc: line 252
+    quote: '        Charging Time                                ~5 hrs'
+    conf: high
+    note: Approximate charging time.
+  clean_tank_capacity:
+    v: '0.6'
+    unit: L
+    src: tineco-p4-cl2011e-s2
+    loc: line 256
+    quote: '        CWT Capacity                                 0.6L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.5'
+    unit: L
+    src: tineco-p4-cl2011e-s2
+    loc: line 258
+    quote: '        DWT Capacity                                 0.5L'
+    conf: high
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    v: Dry Filter
+    conf: high
+    src: tineco-p4-cl2011e-s2
+    loc: line 633
+    quote: Dry Filter
+- kind: floor_detergent
+  name: Floor cleaning solution
+  standard_fit:
+    v: Deodorizing & Cleaning Solution
+    conf: high
+    src: tineco-p4-cl2011e-s2
+    loc: line 316
+    quote: '  F. Clean Water Tank Handle                   P. Deodorizing & Cleaning Solution'
+    note: Named in the appliance guide. No order number is given.
+parts:
+- name: Power adapter
+  category: electrical
+  replacement_name:
+    v: KL-WA260080-A3
+    src: tineco-p4-cl2011e-s2
+    loc: line 262
+    quote: '     Only use the Tineco provided adaptor: KL-WA260080-A3 or YLS0241A-T260080.'
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+- name: Power adapter
+  category: electrical
+  replacement_name:
+    v: YLS0241A-T260080
+    src: tineco-p4-cl2011e-s2
+    loc: line 262
+    quote: '     Only use the Tineco provided adaptor: KL-WA260080-A3 or YLS0241A-T260080.'
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+issues:
+- symptom: Appliance does not turn on
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Let the appliance cool down before restarting it.
+  refs:
+  - src: tineco-p4-cl2011e-s2
+    loc: line 729
+    quote: '                                          Auto protection for overheating    Restart after cooling down'
+  - src: tineco-p4-cl2011e-s2
+    loc: line 730
+    quote: '      The appliance does not turn on'
+maintenance:
+- task: Clean the tank, filters and brush roller
+  steps:
+  - After each use, clean and fully dry the dirty water tank, float, filters, roller and cover. Rinse the float and lid filter if blocked. Let the filter dry completely before refitting.
+  - Lift out the roller by its tab, clear tangled hair and rinse it. Let it dry fully on the tray before reinstalling. Replace the roller every six months.
+  refs:
+  - src: tineco-p4-cl2011e-s2
+    loc: line 576
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, floater, filters, brush
+  - src: tineco-p4-cl2011e-s2
+    loc: line 577
+    quote: '       roller, brush roller cover completely after each use.'
+  - src: tineco-p4-cl2011e-s2
+    loc: line 628
+    quote: If the filter and the floater have been blocked, rinse with water.
+  - src: tineco-p4-cl2011e-s2
+    loc: line 629
+    quote: Remove the filter from the tank lid, remove the floater, and rinse both parts with water.
+  - src: tineco-p4-cl2011e-s2
+    loc: line 638
+    quote: Grasp recessed area on each side of the filter and pull upward. Rinse under running water and must be
+  - src: tineco-p4-cl2011e-s2
+    loc: line 639
+    quote: completely dry before recombining with the lid of the DWT.
+  - src: tineco-p4-cl2011e-s2
+    loc: line 702
+    quote: Remove the brush roller by grabbing the brush     Remove the hair and debris wrapped around the
+  - src: tineco-p4-cl2011e-s2
+    loc: line 703
+    quote: roller tab and pulling upward.                    roller and rinse with water (brush roller tab can be
+  - src: tineco-p4-cl2011e-s2
+    loc: line 704
+    quote: '                                                  removed). Replace the brush roller back onto the'
+  - src: tineco-p4-cl2011e-s2
+    loc: line 705
+    quote: '                                                  storage tray, and allow it to dry completely before'
+  - src: tineco-p4-cl2011e-s2
+    loc: line 706
+    quote: '                                                  reinstalling.'
+  - src: tineco-p4-cl2011e-s2
+    loc: line 719
+    quote: To maintain high performance, replace the brush roller every 6 months.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2011e-s2
+status: partial

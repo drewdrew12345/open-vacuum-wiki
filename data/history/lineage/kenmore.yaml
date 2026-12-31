@@ -1,0 +1,4239 @@
+kind: lineage_set
+id: lineage-kenmore
+brand: kenmore
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: kenmore-116-canisters
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0806013-manual
+    loc: p.2
+    quote: Kenmore Vacuum Cleaner Warranty ... 2
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-canisters
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.1
+    quote: uso de este producto. Sears,Roebuckand Co., HoffmanEstates,IL 60179 U.S.A. www.seam.com Printed
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-10701
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-10701-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-10701
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-10701-manual
+    loc: p.4
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-10701
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-10701
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: Column New Column Features Cyclonic Action Technology & 360° Hose Swivel
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-web-bagless-canister-vacuum); type canister'
+- from: kenmore-10701
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-bagless-canister-vacuum
+    loc: p.1
+    quote: 'Home Kenmore Compact Bagless Canister Vacuum Kenmore $119.99 MSRP: You'
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-bagless-canister-vacuum); type canister'
+- from: kenmore-10701
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-10701-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Canister Vacuum Cleaner Aspiradora con contenedor Aspirateur-traîneau
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-10701-manual); type canister'
+- from: kenmore-116-20112
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0806013-manual
+    loc: p.2
+    quote: Kenmore Vacuum Cleaner Warranty ... 2
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-20112
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0806013-manual
+    loc: p.2
+    quote: This warranty excludes vacuum bags, belts, light bulbs, and filters
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (kenmore-l0806013-manual); type canister'
+- from: kenmore-116-20112
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0806013-manual
+    loc: p.2
+    quote: Canister
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-l0806013-manual); type canister'
+- from: kenmore-116-21212
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0806013-manual
+    loc: p.2
+    quote: Kenmore Vacuum Cleaner Warranty ... 2
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-21212
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0806013-manual
+    loc: p.2
+    quote: This warranty excludes vacuum bags, belts, light bulbs, and filters
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (kenmore-l0806013-manual); type canister'
+- from: kenmore-116-21212
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0806013-manual
+    loc: p.2
+    quote: Canister
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-l0806013-manual); type canister'
+- from: kenmore-116-23912
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.2
+    quote: Kenmore Vacuum Cleaner Warranty
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-23912
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.1
+    quote: uso de este producto. Sears,Roebuckand Co., HoffmanEstates,IL 60179 U.S.A. www.seam.com Printed
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-116-23912
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.5
+    quote: Dust Bag 20-50557
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-116-23912
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.2
+    quote: Canister Care
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-l0311026-manual); type canister'
+- from: kenmore-116-23913
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.2
+    quote: Kenmore Vacuum Cleaner Warranty
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-23913
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.1
+    quote: uso de este producto. Sears,Roebuckand Co., HoffmanEstates,IL 60179 U.S.A. www.seam.com Printed
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-116-23913
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.5
+    quote: Dust Bag 20-50557
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-116-23913
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0311026-manual
+    loc: p.2
+    quote: Canister Care
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-l0311026-manual); type canister'
+- from: kenmore-116-27515
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0705325-manual
+    loc: p.2
+    quote: KenmoreVacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-27515
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0705325-manual
+    loc: p.6
+    quote: Dust Bag Q 20-50557
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-116-27515
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0705325-manual
+    loc: p.2
+    quote: Canister Care
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-l0705325-manual); type canister'
+- from: kenmore-116-39110
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0906210
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-39110
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0906210
+    loc: p.18
+    quote: The HEPA exhaust filter must be replaced
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-l0906210); type upright'
+- from: kenmore-116-39110
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0906210
+    loc: p.5
+    quote: Dust Bag O 20-50690
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-116-39115
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-l0906210
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-116-39115
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0906210
+    loc: p.18
+    quote: The HEPA exhaust filter must be replaced
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-l0906210); type upright'
+- from: kenmore-116-39115
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-l0906210
+    loc: p.5
+    quote: Dust Bag O 20-50690
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-21814
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-21814-manual
+    loc: p.1
+    quote: 'de Uso y Cuidado Kenmore Elite ® Vacuum Cleaner Aspiradora Model/Modelo: 125.21814610'
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-21814
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-21814-manual
+    loc: p.3
+    quote: installation not performed by Sears authorized service agents, or to repair
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-21814
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-21814-manual
+    loc: p.1
+    quote: 1-877-531-7321 8:00am-5:00pm EST, M-F Transform SR Brands Management LLC Hoffman Estates
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-21814
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-pet-friendly-crossover-canister-vacuum
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-21814
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-21814-manual
+    loc: p.5
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-21814
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-21814-manual
+    loc: p.2
+    quote: 16-17 Canister Care
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-21814-manual); type canister'
+- from: kenmore-31510
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-v13-manual
+    loc: p.1
+    quote: 1-877-531-7321 8:00am-5:00pm EST, M-F Kenmore and the Kenmore logo are registered
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-31510
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-v13-manual
+    loc: p.5
+    quote: 'for warranty service to: Cleva North America, Inc., 1-877-531-7321 This warranty'
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-31510
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-v13-manual
+    loc: p.5
+    quote: 'is purchased at a Sears, Kmart or Sears Hometown retailer: KENMORE'
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-31510
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-v13-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-31510
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: kenmore-v13-manual
+    loc: p.1
+    quote: 'de Uso y Cuidado Robot Vacuum Cleaner Aspiradora robótica Model/Modelo: 31510'
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (kenmore-v13-manual); type robot'
+- from: kenmore-81215
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-81215-manual
+    loc: p.5
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-81215
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-81215-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-81215
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-81215-manual
+    loc: p.79
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-81215
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81215-manual
+    loc: p.7
+    quote: HEPA Media Exhaust Filter 591040103
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81215
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81215-manual
+    loc: p.7
+    quote: Motorized Nozzle 591056101
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in a verified claim on this page; type canister'
+- from: kenmore-81215
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81215-manual
+    loc: p.7
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81215
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81215-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Canister Vacuum Cleaner with Hair ® Eliminator Nozzle
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-81215-manual); type canister'
+- from: kenmore-81414
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-81414-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-81414
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-81414
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81414
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81414-manual
+    loc: p.6
+    quote: Dust Bag (2-pack) 53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81414
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81414-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Canister Vacuum Cleaner Aspiradora con contenedor Aspirateur-traîneau
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-81414-manual); type canister'
+- from: kenmore-81415
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-81415-manual
+    loc: p.5
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-81415
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-81415-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-81415
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-81415-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-81415
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81415-manual
+    loc: p.7
+    quote: HEPA Media Exhaust Filter 591040103
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81415
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81415-manual
+    loc: p.7
+    quote: Motorized Nozzle 591057101
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in a verified claim on this page; type canister'
+- from: kenmore-81415
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81415-manual
+    loc: p.7
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81415
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81415-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Canister Vacuum Cleaner with Hair ® Eliminator Nozzle
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-81415-manual); type canister'
+- from: kenmore-81714
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-81714-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Kenmore Elite Canister Vacuum Cleaner Aspiradora con
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-81714
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-81714-manual
+    loc: p.4
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-81714
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81714-manual
+    loc: p.19
+    quote: EXHAUST FILTER - HEPA MEDIA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-81714-manual); type canister'
+- from: kenmore-81714
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81714-manual
+    loc: p.5
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81714
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81714-manual
+    loc: p.1
+    quote: et d'utilisation Kenmore Elite Canister Vacuum Cleaner Aspiradora con contenedor Aspirateur-traîneau
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-81714-manual); type canister'
+- from: kenmore-81715
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-81715-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-81715
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-81715-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-81715
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-81715-manual
+    loc: p.84
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-81715
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81715-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 20-53296
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81715
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81715-manual
+    loc: p.6
+    quote: Motorized Nozzle 591055101
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in a verified claim on this page; type canister'
+- from: kenmore-81715
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81715-manual
+    loc: p.6
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-81715
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-81715-manual
+    loc: p.1
+    quote: d'entretien et d'utilisation Elite Canister Vacuum Cleaner with Hair Eliminator® Nozzle
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-81715-manual); type canister'
+- from: kenmore-bc3005
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc3005-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bc3005
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bc3005-manual
+    loc: p.3
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bc3005
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-400-series-bagged-canister-vacuum-cleaner
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc3005
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc3005-manual
+    loc: p.6
+    quote: Dust Bag (2-pack) 53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc3005
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc3005-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Canister Vacuum Cleaner Aspiradora con tanque Aspirateur-traîneau
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-bc3005-manual); type canister'
+- from: kenmore-bc4026
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4026-manual
+    loc: p.1
+    quote: de Uso y Cuidado Kenmore ® Canister Vacuum Cleaner Aspiradora con tanque
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bc4026
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bc4026-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bc4026
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4026-manual
+    loc: p.3
+    quote: installation not performed by Sears authorized service agents, or to repair
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-bc4026
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4026-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-bc4026
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-pet-friendly-bagged-canister-vacuum
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4026
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4026-manual
+    loc: p.5
+    quote: Dust Bag (2-pack) 53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4026
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4026-manual
+    loc: p.1
+    quote: Uso y Cuidado Kenmore ® Canister Vacuum Cleaner Aspiradora con tanque Model/Modelo
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-bc4026-manual); type canister'
+- from: kenmore-bc4027
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4027-manual
+    loc: p.1
+    quote: de Uso y Cuidado Kenmore ® Canister Vacuum Cleaner Aspiradora con tanque
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bc4027
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bc4027-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bc4027
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4027-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Sears Brands, LLC and are used under
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-bc4027
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-pet-friendly-bagged-canister-with-ultra-plush-system
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4027
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4027-manual
+    loc: p.5
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4027
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4027-manual
+    loc: p.1
+    quote: Uso y Cuidado Kenmore ® Canister Vacuum Cleaner Aspiradora con tanque Model/Modelo
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-bc4027-manual); type canister'
+- from: kenmore-bc4030
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4030-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bc4030
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bc4030-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bc4030
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4030-manual
+    loc: p.26
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-bc4030
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4030-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 20-52731
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4030
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4030-manual
+    loc: p.2
+    quote: Brush, Dusting Brush, 1 Motorized Nozzle with Hair Pet PowerMate™, and
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-bc4030-manual); type canister'
+- from: kenmore-bc4030
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4030-manual
+    loc: p.6
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4030
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4030-manual
+    loc: p.1
+    quote: Pet Friendly POP-N-GO® Bagged Canister Vacuum Cleaner with Hair Eliminator® Brushroll
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-bc4030-manual); type canister'
+- from: kenmore-bc4031
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4031-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bc4031
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bc4031-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bc4031
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4031-manual
+    loc: p.56
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-bc4031
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4031-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 20-52731
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4031
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4031-manual
+    loc: p.2
+    quote: Vacuum Cleaner (with 1 Motorized Nozzle with Hair Floor Brush, Dusting
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-bc4031-manual); type canister'
+- from: kenmore-bc4031
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4031-manual
+    loc: p.6
+    quote: Dust Bag (2-pack) 20-53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4031
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4031-manual
+    loc: p.1
+    quote: Pet Friendly POP-N-GO® Bagged Canister Vacuum Cleaner with Hair Eliminator® Brushroll
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-bc4031-manual); type canister'
+- from: kenmore-bc4040
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc4040-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bc4040
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bc4040-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bc4040
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4040-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 591040103
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4040
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4040-manual
+    loc: p.6
+    quote: Dust Bag (2-pack) 53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc4040
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc4040-manual
+    loc: p.1
+    quote: d'entretien et d'utilisation Bagged Canister Vacuum Cleaner Aspiradora con contenedor con
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-bc4040-manual); type canister'
+- from: kenmore-bc7005
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc7005-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Kenmore Elite Vacuum Cleaner Aspiradora Aspirateur-traîneau Model/Modelo/Modèle
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bc7005
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bc7005-manual
+    loc: p.3
+    quote: 'for warranty service to: Cleva North America, Inc., 1-877-531-7321 (US)'
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bc7005
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc7005-manual
+    loc: p.50
+    quote: debe ser realizado por SEARS u otro agente de servicio calificado
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-bc7005
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-bc7005-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-bc7005
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-elite-crossover-bagged-canister-vacuum-bc7005
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc7005
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc7005-manual
+    loc: p.5
+    quote: Dust Bag (2-pack) 53291
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-bc7005
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bc7005-manual
+    loc: p.2
+    quote: 16-17 Canister Care
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-bc7005-manual); type canister'
+- from: kenmore-bu1005
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu1005-manual
+    loc: p.1
+    quote: 'de Uso y Cuidado Kenmore ® Vacuum Cleaner Aspiradora Model/Modelo: BU1005 Vacuum'
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bu1005
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bu1005-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bu1005
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu1005-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Sears Brands, LLC and are used under
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-bu1005
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-pet-friendly-bagged-upright-vacuum
+    loc: p.1
+    quote: Filter Type AllergenSeal™, HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu1005
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu1005-manual
+    loc: p.4
+    quote: or cleaning out the agitator area
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (kenmore-bu1005-manual); type upright'
+- from: kenmore-bu1005
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu1005-manual
+    loc: p.15
+    quote: DUST BAG STYLE O
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu1018
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu1018-manual
+    loc: p.1
+    quote: 'de Uso y Cuidado Kenmore Elite ® Vacuum Cleaner Aspiradora Model/Modelo: BU1018'
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bu1018
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bu1018-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bu1018
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu1018-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Sears Brands, LLC and are used under
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-bu1018
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu1018-manual
+    loc: p.18
+    quote: HEPA MEDIA EXHAUST FILTER
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-bu1018-manual); type upright'
+- from: kenmore-bu1018
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu1018-manual
+    loc: p.4
+    quote: or cleaning out the agitator area
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (kenmore-bu1018-manual); type upright'
+- from: kenmore-bu1018
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu1018-manual
+    loc: p.16
+    quote: DUST BAG STYLE O
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu3040
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu3040-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bu3040
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bu3040-manual
+    loc: p.5
+    quote: 'for warranty service to: Cleva North America, Inc., 1-877-531-7321 (US)'
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bu3040
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu3040-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu3040
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu3040-manual
+    loc: p.24
+    quote: 1-877-531-7321 (US) / 1-844-608-3081 motorized nozzle. (CA) for assistance. Position exhaust
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-bu3040-manual); type upright'
+- from: kenmore-bu3040
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu3040-manual
+    loc: p.3
+    quote: or cleaning out the brushroll
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (kenmore-bu3040-manual); type upright'
+- from: kenmore-bu3040
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu3040-manual
+    loc: p.6
+    quote: Dust Bag (6-pack) IB600
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4017
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu4017-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bu4017
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bu4017-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bu4017
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu4017-manual
+    loc: p.85
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-bu4017
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4017-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4017
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4017-manual
+    loc: p.6
+    quote: Motorized Nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-bu4017-manual); type upright'
+- from: kenmore-bu4017
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4017-manual
+    loc: p.3
+    quote: the brushroll area. Failure to do
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (kenmore-bu4017-manual); type upright'
+- from: kenmore-bu4017
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4017-manual
+    loc: p.6
+    quote: Dust Bag (6-pack) IB600
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4018
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu4018-manual
+    loc: p.1
+    quote: 8:00am-5:00pm EST, M-F www.kenmore.com Kenmore and the Kenmore logo are registered
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bu4018
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bu4018-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bu4018
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu4018-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-bu4018
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4018-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4018
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4018-manual
+    loc: p.25
+    quote: motorized nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-bu4018-manual); type upright'
+- from: kenmore-bu4018
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4018-manual
+    loc: p.3
+    quote: or cleaning out the brushroll
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (kenmore-bu4018-manual); type upright'
+- from: kenmore-bu4018
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4018-manual
+    loc: p.6
+    quote: Dust Bag (6-pack) IB600
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4019
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu4019-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bu4019
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-bu4019-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-bu4019
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu4019-manual
+    loc: p.56
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-bu4019
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4019-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4019
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4019-manual
+    loc: p.6
+    quote: Motorized Nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-bu4019-manual); type upright'
+- from: kenmore-bu4019
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4019-manual
+    loc: p.3
+    quote: the brushroll area. Failure to do
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (kenmore-bu4019-manual); type upright'
+- from: kenmore-bu4019
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4019-manual
+    loc: p.6
+    quote: Dust Bag (6-pack) IB600
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4050
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-bu4050-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-bu4050
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4050-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-bu4050
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4050-manual
+    loc: p.7
+    quote: Motorized Nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-bu4050-manual); type upright'
+- from: kenmore-bu4050
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4050-manual
+    loc: p.1
+    quote: Vacuum with Hair Eliminator™ Brushroll Aspiradora Con Bolsa Con Hair Eliminator™
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (kenmore-bu4050-manual); type upright'
+- from: kenmore-bu4050
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-bu4050-manual
+    loc: p.6
+    quote: Dust Bag (6-pack) IB600
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: kenmore-cs2011
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-cs2011-manual
+    loc: p.5
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-cs2011
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-cs2011-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-cs2011
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-cs2011-manual
+    loc: p.71
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-cs2011
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cs2011-manual
+    loc: p.4
+    quote: the motorized nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-cs2011-manual); type stick'
+- from: kenmore-cs2016
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-cs2016-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-cs2016
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-cs2016-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-cs2016
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-cs2016-manual
+    loc: p.48
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-cs2016
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cs2016-manual
+    loc: p.6
+    quote: Motorized Nozzle 571044101
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in a verified claim on this page; type stick'
+- from: kenmore-cu5001
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-cu5001-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-cu5001
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-cu5001-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-cu5001
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-cu5001-manual
+    loc: p.98
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-cu5001
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cu5001-manual
+    loc: p.8
+    quote: HEPA Media Exhaust
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-cu5001-manual); type upright'
+- from: kenmore-cu5001
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cu5001-manual
+    loc: p.2
+    quote: 1 3-in-1 Combination Tool Motorized Nozzle) 1 Charging Base 1 Handle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-cu5001-manual); type upright'
+- from: kenmore-cu7001
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-cu7001-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-cu7001
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-cu7001-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-cu7001
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-cu7001-manual
+    loc: p.103
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-cu7001
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cu7001-manual
+    loc: p.8
+    quote: HEPA Media Exhaust
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-cu7001-manual); type upright'
+- from: kenmore-cu7001
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cu7001-manual
+    loc: p.2
+    quote: with 1 Battery Pack Motorized Nozzle) 1 Charging Base 1 Handle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-cu7001-manual); type upright'
+- from: kenmore-cu7004
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-cu7004-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-cu7004
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-cu7004-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-cu7004
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-cu7004-manual
+    loc: p.103
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-cu7004
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cu7004-manual
+    loc: p.8
+    quote: HEPA Media Exhaust
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-cu7004-manual); type upright'
+- from: kenmore-cu7004
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-cu7004-manual
+    loc: p.2
+    quote: with 1 Upholstery Tool Motorized Nozzle) 1 Battery Pack 1 Handle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-cu7004-manual); type upright'
+- from: kenmore-dc2021
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-dc2021-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-dc2021
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-dc2021-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-dc2021
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-dc2021-manual
+    loc: p.52
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-dc2021
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc2021-manual
+    loc: p.17
+    quote: HEPA media exhaust filter
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-dc2021-manual); type canister'
+- from: kenmore-dc2021
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc2021-manual
+    loc: p.23
+    quote: aligned. Reassemble the multi- cyclonic separation unit to the 8. Reinstall
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-dc2021-manual); type canister'
+- from: kenmore-dc2021
+  to: multi-cyclone
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc2021-manual
+    loc: p.22
+    quote: 3. Remove the multi-cyclonic separation unit separation unit from the
+  conf: medium
+  basis: 'feature /multi[- ]?cyclon|\bcyclones\b/: keyword in the page''s own model-specific source (kenmore-dc2021-manual); type canister'
+- from: kenmore-dc5070
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-dc5070-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-dc5070
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-dc5070-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-dc5070
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-dc5070-manual
+    loc: p.79
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-dc5070
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc5070-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 591047102
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-dc5070
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc5070-manual
+    loc: p.2
+    quote: Care Guide 1 Motorized Nozzle with Hair Eliminator® -2
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-dc5070-manual); type canister'
+- from: kenmore-dc5070
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc5070-manual
+    loc: p.2
+    quote: New Vacuum Cleaner. ................................................... 2 Packing List.....................................................................................................
+      2 Important Safety Instructions...................................................................3-4
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (kenmore-dc5070-manual); type canister'
+- from: kenmore-dc5071
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-dc5071-manual
+    loc: p.5
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-dc5071
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-dc5071-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-dc5071
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-dc5071-manual
+    loc: p.91
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-dc5071
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc5071-manual
+    loc: p.7
+    quote: HEPA Media Exhaust Filter 591047102
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-dc5071
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-dc5071-manual
+    loc: p.5
+    quote: 1 Pet HandiMate® 1 Motorized Nozzle with Hair 1 Use
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-dc5071-manual); type canister'
+- from: kenmore-ds1020
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1020-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds1020
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds1020-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds1020
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1020-manual
+    loc: p.1
+    quote: d'utilisation StratusTM 16V 2-in-1 Cordless Stick Vacuum Aspiradora Vertical Inalámbrica StratusTM
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (kenmore-ds1020-manual); type stick'
+- from: kenmore-ds1020
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1020-manual
+    loc: p.2
+    quote: Cleaner 1 Manual 1 Motorized Nozzle -2
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds1020-manual); type stick'
+- from: kenmore-ds1030
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1030-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds1030
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds1030-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds1030
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+    loc: p.1
+    quote: stick vacuum features a bagless, self-standing design with 45 minutes* of
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac); type stick'
+- from: kenmore-ds1030
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-stratus-24v-2-in-1-cordless-stick-vac
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds1030
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1030-manual
+    loc: p.2
+    quote: 1 Crevice Tool 1 Motorized Nozzle 2 Filters (x1 Pre-installed) 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds1030-manual); type stick'
+- from: kenmore-ds1035
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1035-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds1035
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds1035-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds1035
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1035-manual
+    loc: p.58
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-ds1035
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1035-manual
+    loc: p.1
+    quote: d'utilisation StratusTM 24V 2-in-1 Cordless Stick Vac Aspiradora Vertical Inalámbrica StratusTM
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (kenmore-ds1035-manual); type stick'
+- from: kenmore-ds1035
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1035-manual
+    loc: p.2
+    quote: 1 Crevice Tool 1 Motorized Nozzle 1 Filter (Pre-installed) 1 Vacuum
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds1035-manual); type stick'
+- from: kenmore-ds1036
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1036-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds1036
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds1036-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds1036
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1036-manual
+    loc: p.40
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-ds1036
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1036-manual
+    loc: p.1
+    quote: Cuidado StratusTM 24V 2-in-1 Cordless Stick Vac Aspiradora Vertical Inalámbrica StratusTM
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (kenmore-ds1036-manual); type stick'
+- from: kenmore-ds1036
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1036-manual
+    loc: p.2
+    quote: Filter Basket (Pre-installed) 1 Motorized Nozzle 1 Charging Adapter 1 Vacuum
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds1036-manual); type stick'
+- from: kenmore-ds1050
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1050-manual
+    loc: p.6
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds1050
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds1050-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds1050
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds1050-manual
+    loc: p.57
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-ds1050
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1050-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Cordless Stick Vacuum Aspiradora de Mano sin
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (kenmore-ds1050-manual); type stick'
+- from: kenmore-ds1050
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds1050-manual
+    loc: p.6
+    quote: 1 Charging Adapter 1 Motorized Nozzle 1 Use & Care Guide
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds1050-manual); type stick'
+- from: kenmore-ds4020
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4020-manual
+    loc: p.1
+    quote: de Uso y Cuidado Kenmore ® CSV|Go™ Cordless Stick Vac Aspiradora inalámbrica
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds4020
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds4020-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds4020
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4020-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-ds4020
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4020-manual
+    loc: p.6
+    quote: HEPA Filter 561051107
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds4020
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-csv-go
+    loc: p.1
+    quote: 'less than 3 pounds BAGLESS w/HEPA FILTRATION: HEPA filter adds an'
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-csv-go); type stick'
+- from: kenmore-ds4020
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-csv-go
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds4020
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4020-manual
+    loc: p.2
+    quote: Wall Mountable Bracket 1 Motorized Nozzle 2 Screws 1 Wand 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds4020-manual); type stick'
+- from: kenmore-ds4030
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4030-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds4030
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds4030-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds4030
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4030-manual
+    loc: p.3
+    quote: without dust cup and HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-ds4030-manual); type stick'
+- from: kenmore-ds4030
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-csv-go-xl-21-6v-cordless-stick-vacuum-with-easyreach
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds4030
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4030-manual
+    loc: p.2
+    quote: Wall Mountable Bracket 1 Motorized Nozzle 2 Screws 1 Wand 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds4030-manual); type stick'
+- from: kenmore-ds4065
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4065-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds4065
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds4065-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds4065
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4065-manual
+    loc: p.3
+    quote: without dust cup and HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-ds4065-manual); type stick'
+- from: kenmore-ds4065
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-csv-go-xl-21-6v-stick-vacuum
+    loc: p.1
+    quote: 'less than 3 pounds. BAGLESS w/ HEPA FILTRATION: HEPA filter adds'
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-kenmore-csv-go-xl-21-6v-stick-vacuum); type stick'
+- from: kenmore-ds4065
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-csv-go-xl-21-6v-stick-vacuum
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds4065
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4065-manual
+    loc: p.2
+    quote: Wall Mountable Bracket 1 Motorized Nozzle 2 Screws 1 Wand 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds4065-manual); type stick'
+- from: kenmore-ds4090
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4090-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds4090
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds4090-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds4090
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4090-manual
+    loc: p.3
+    quote: without dust cup and HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-ds4090-manual); type stick'
+- from: kenmore-ds4090
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum
+    loc: p.1
+    quote: with a powerful 21.6V brushless motor, this ‘go anywhere’ vacuum is
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum);
+    type stick'
+- from: kenmore-ds4090
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds4090
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4090-manual
+    loc: p.2
+    quote: Wall Mountable Bracket 1 Motorized Nozzle 2 Screws 1 Wand 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds4090-manual); type stick'
+- from: kenmore-ds4095
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4095-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds4095
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds4095-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds4095
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4095-manual
+    loc: p.3
+    quote: without dust cup and HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-ds4095-manual); type stick'
+- from: kenmore-ds4095
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum-4095
+    loc: p.1
+    quote: with a powerful 21.6V brushless motor that delivers 2X suction*, this
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum-4095);
+    type stick'
+- from: kenmore-ds4095
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum-4095
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds4095
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4095-manual
+    loc: p.2
+    quote: Wall Mountable Bracket 1 Motorized Nozzle 2 Screws 1 Wand 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds4095-manual); type stick'
+- from: kenmore-ds4120
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4120-manual
+    loc: p.6
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds4120
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds4120-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds4120
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds4120-manual
+    loc: p.66
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-ds4120
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4120-manual
+    loc: p.3
+    quote: and HEPA media filter in place
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-ds4120-manual); type stick'
+- from: kenmore-ds4120
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4120-manual
+    loc: p.1
+    quote: d'entretien et d'utilisation CSV|Max Cordless Stick Vacuum with EasyReach™ Wand Aspiradora
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (kenmore-ds4120-manual); type stick'
+- from: kenmore-ds4120
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds4120-manual
+    loc: p.6
+    quote: Wall Mountable Bracket 1 Motorized Nozzle 2 Screws 1 Wand 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds4120-manual); type stick'
+- from: kenmore-ds5020
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds5020-manual
+    loc: p.6
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds5020
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds5020-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds5020
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds5020-manual
+    loc: p.74
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-ds5020
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds5020-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Cordless Stick Vacuum Aspiradora inalámbrica de vara
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (kenmore-ds5020-manual); type stick'
+- from: kenmore-ds5020
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds5020-manual
+    loc: p.6
+    quote: 2 Expansion Tubes) 1 Motorized Nozzle 1 Charging Adapter 1 2-in-1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds5020-manual); type stick'
+- from: kenmore-ds6025
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds6025-manual
+    loc: p.1
+    quote: de Uso y Cuidado Kenmore Elite ® SSV|Quick Clean™ Cylonic Multi-Vac Multiaspiradora
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds6025
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds6025-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds6025
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds6025-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Sears Brands, LLC and are used under
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-ds6025
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds6025
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds6025-manual
+    loc: p.10
+    quote: Kenmore Elite SSV QuickClean Cyclonic Multi-Vac. 1. Insert the wand into
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-ds6025-manual); type stick'
+- from: kenmore-ds6025
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+    loc: p.1
+    quote: battery indicator Easy-Empty Design Bagless vac is easy to empty and
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac); type stick'
+- from: kenmore-ds6025
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds6025
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds6025-manual
+    loc: p.2
+    quote: PowerMate™ 1 Bare Floor Motorized Nozzle 1 Wall Mountable Charging Dock
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-ds6025-manual); type stick'
+- from: kenmore-ds6028
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds6028-manual
+    loc: p.1
+    quote: de Uso y Cuidado Kenmore Elite ® SSV|Complete™ Cyclonic Multi-Vac Multiaspiradora ciclónica
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-ds6028
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-ds6028-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-ds6028
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-ds6028-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Sears Brands, LLC and are used under
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-ds6028
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-ssv-complete-cyclonic-multi-vac
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-ds6028
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-ds6028-manual
+    loc: p.1
+    quote: 'Cuidado Kenmore Elite ® SSV|Complete™ Cyclonic Multi-Vac Multiaspiradora ciclónica Model/Modelo: DS6028 Vacuum'
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-ds6028-manual); type stick'
+- from: kenmore-ds6028
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-ssv-complete-cyclonic-multi-vac
+    loc: p.1
+    quote: battery indicator Easy-Empty Design Bagless vac is easy to empty and
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-kenmore-ssv-complete-cyclonic-multi-vac); type stick'
+- from: kenmore-ds6028
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-ssv-complete-cyclonic-multi-vac
+    loc: p.1
+    quote: Battery Type Lithium Ion
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in a verified claim on this page; type stick'
+- from: kenmore-du1040
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1040-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du1040
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du1040-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du1040
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1040-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du1040
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du1040-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Vacuum Cleaner Aspiradora Sin Bolsa Aspirateur
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du1040-manual); type upright'
+- from: kenmore-du1093
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1093-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du1093
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du1093-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du1093
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1093-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du1093
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du1093-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du1093-manual); type upright'
+- from: kenmore-du1096
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1096-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du1096
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du1096-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du1096
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1096-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du1096
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du1096-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du1096-manual); type upright'
+- from: kenmore-du1099
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1099-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du1099
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du1099-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du1099
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1099-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du1099
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-featherlite-bagless-upright-vacuum-with-hair-elimina
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du1099
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du1099-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du1099-manual); type upright'
+- from: kenmore-du1265
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1265-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du1265
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du1265-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du1265
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1265-manual
+    loc: p.56
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du1265
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du1265-manual
+    loc: p.1
+    quote: de Uso y Cuidado Bagless Upright Vacuum with Hair Eliminator® Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du1265-manual); type upright'
+- from: kenmore-du1275
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1275-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du1275
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du1275-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du1275
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1275-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du1275
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du1275-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator® Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du1275-manual); type upright'
+- from: kenmore-du1292
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1292-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du1292
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du1292-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du1292
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du1292-manual
+    loc: p.87
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du1292
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du1292-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator® Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du1292-manual); type upright'
+- from: kenmore-du2012
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du2012-manual
+    loc: p.1
+    quote: 8:00am-5:00pm EST, M-F www.kenmore.com Kenmore and the Kenmore logo are registered
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du2012
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du2012-manual
+    loc: p.5
+    quote: 'for warranty service to: Cleva North America, Inc., 1-877-531-7321 This warranty'
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du2012
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-du2012-manual
+    loc: p.5
+    quote: 'is purchased at a Sears, Kmart or Sears Hometown retailer: KENMORE'
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-du2012
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du2012-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du2012
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-allergenseal-bagless-upright-vacuum
+    loc: p.1
+    quote: Filter Type AllergenSeal TM, HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du2012
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-allergenseal-bagless-upright-vacuum
+    loc: p.1
+    quote: Bagless Yes Other Features Cyclonic Action Technology, 2-Motor System, XL Dust
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-web-allergenseal-bagless-upright-vacuum); type upright'
+- from: kenmore-du2012
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2012-manual
+    loc: p.1
+    quote: de Uso y Cuidado Bagless Upright Vacuum Cleaner Aspiradora vertical sin
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du2012-manual); type upright'
+- from: kenmore-du2012
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2012-manual
+    loc: p.20
+    quote: debris from the motorized nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du2012-manual); type upright'
+- from: kenmore-du2015
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du2015-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du2015
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du2015-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du2015
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du2015-manual
+    loc: p.76
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du2015
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2015-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du2015
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2015-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum Cleaner Aspiradora vertical sin
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du2015-manual); type upright'
+- from: kenmore-du2015
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2015-manual
+    loc: p.20
+    quote: debris from the motorized nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du2015-manual); type upright'
+- from: kenmore-du2055
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du2055-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du2055
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du2055-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du2055
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-allergenseal-bagless-upright-vacuum-with-hair-elimin
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du2055
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-allergenseal-bagless-upright-vacuum-with-hair-elimin
+    loc: p.1
+    quote: Features XL Dust Cup, Cyclonic Action Technology, 2-Motor System New Column
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-web-kenmore-allergenseal-bagless-upright-vacuum-with-hair-elimin); type upright'
+- from: kenmore-du2055
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2055-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du2055-manual); type upright'
+- from: kenmore-du2055
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2055-manual
+    loc: p.16
+    quote: The motorized nozzle is equipped with
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du2055-manual); type upright'
+- from: kenmore-du2109
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du2109-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du2109
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du2109-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du2109
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2109-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du2109
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2109-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du2109-manual); type upright'
+- from: kenmore-du2109
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du2109-manual
+    loc: p.16
+    quote: The motorized nozzle is equipped with
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du2109-manual); type upright'
+- from: kenmore-du3017
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du3017-manual
+    loc: p.1
+    quote: de Uso y Cuidado Kenmore ® CROSSOVER TM Vacuum Cleaner Aspiradora Model/Modelo
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du3017
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du3017-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du3017
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-du3017-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Sears Brands, LLC and are used under
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-du3017
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-pet-friendly-crossover-max-upright-vacuum
+    loc: p.1
+    quote: Filter Type AllergenSeal TM, HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du3017
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-pet-friendly-crossover-max-upright-vacuum
+    loc: p.1
+    quote: powerful 2-motor system and cyclonic action with dirt compression technology for
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-web-kenmore-pet-friendly-crossover-max-upright-vacuum); type upright'
+- from: kenmore-du3017
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-pet-friendly-crossover-max-upright-vacuum
+    loc: p.1
+    quote: Home Kenmore CrossOver Bagless Upright Vacuum with Lift-Up Kenmore $269.99
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-kenmore-pet-friendly-crossover-max-upright-vacuum); type upright'
+- from: kenmore-du3018
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du3018-manual
+    loc: p.1
+    quote: de Uso y Cuidado Kenmore ® CROSSOVER MAX TM Vacuum Cleaner Aspiradora
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du3018
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du3018-manual
+    loc: p.1
+    quote: used under license by Cleva North America, Inc. All Rights Reserved
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du3018
+  to: sears
+  rel: brand_of
+  evidence:
+  - src: kenmore-du3018-manual
+    loc: p.1
+    quote: KCD IP, LLC and/or Sears Brands, LLC and are used under
+  conf: high
+  basis: Sears named in the OEM manual
+- from: kenmore-du3018
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-pet-friendly-crossover-max-upright-vacuum
+    loc: p.1
+    quote: Filter Type AllergenSeal, HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du3018
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-pet-friendly-crossover-max-upright-vacuum
+    loc: p.1
+    quote: powerful 2-motor system and cyclonic action with dirt compression technology for
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-web-pet-friendly-crossover-max-upright-vacuum); type upright'
+- from: kenmore-du3018
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-pet-friendly-crossover-max-upright-vacuum
+    loc: p.1
+    quote: Home Kenmore CrossOver Max Bagless Upright Vacuum with Lift-Up You save
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-web-pet-friendly-crossover-max-upright-vacuum); type upright'
+- from: kenmore-du4080
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4080-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du4080
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du4080-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du4080
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4080-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 571022102
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du4080
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-featherlite-lift-up-bagless-upright-vacuum
+    loc: p.1
+    quote: Bagless Yes Other Features Cyclonic Action Technology, 2-Motor System, 9ft of
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-web-kenmore-featherlite-lift-up-bagless-upright-vacuum); type upright'
+- from: kenmore-du4080
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4080-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Vacuum with Aspiradora Sin Bolsa Con
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du4080-manual); type upright'
+- from: kenmore-du4080
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4080-manual
+    loc: p.2
+    quote: 1 3-in-1 Combination Tool Motorized Nozzle) 1 Upholstery Tool 1 Handle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du4080-manual); type upright'
+- from: kenmore-du4098
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4098-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du4098
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du4098-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du4098
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4098-manual
+    loc: p.88
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du4098
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4098-manual
+    loc: p.6
+    quote: HEPA Media Exhaust
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (kenmore-du4098-manual); type upright'
+- from: kenmore-du4098
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4098-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du4098-manual); type upright'
+- from: kenmore-du4098
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4098-manual
+    loc: p.2
+    quote: Cleaner (with 1 Wand Motorized Nozzle) 1 3-in-1 Combination Tool 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du4098-manual); type upright'
+- from: kenmore-du4099
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4099-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du4099
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du4099-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du4099
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4099-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du4099
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-featherlite-lift-up-bagless-upright-vacuum-with-hair
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du4099
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4099-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du4099-manual); type upright'
+- from: kenmore-du4099
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4099-manual
+    loc: p.2
+    quote: Cleaner (with 1 Wand Motorized Nozzle) 1 3-in-1 Combination Tool 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du4099-manual); type upright'
+- from: kenmore-du4389
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4389-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du4389
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du4389-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du4389
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4389-manual
+    loc: p.56
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du4389
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4389-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 571022102
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du4389
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4389-manual
+    loc: p.1
+    quote: de Uso y Cuidado Bagless Lift-up® Upright Vacuum with Hair Eliminator
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du4389-manual); type upright'
+- from: kenmore-du4389
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4389-manual
+    loc: p.2
+    quote: Cleaner (with 1 Wand Motorized Nozzle) 1 3-in-1 Combination Tool 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du4389-manual); type upright'
+- from: kenmore-du4396
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4396-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du4396
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du4396-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du4396
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4396-manual
+    loc: p.89
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du4396
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4396-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 571022102
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du4396
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4396-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Lift-up® Upright Vacuum with Hair Eliminator
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du4396-manual); type upright'
+- from: kenmore-du4396
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4396-manual
+    loc: p.2
+    quote: 1 3-in-1 Combination Tool Motorized Nozzle) 1 Upholstery Tool 1 Handle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du4396-manual); type upright'
+- from: kenmore-du4399
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4399-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du4399
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du4399-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du4399
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-du4399-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-du4399
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4399-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 571022102
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du4399
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4399-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Bagless Upright Vacuum with Hair Eliminator® Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du4399-manual); type upright'
+- from: kenmore-du4399
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du4399-manual
+    loc: p.2
+    quote: 1 3-in-1 Combination Tool Motorized Nozzle) 1 Upholstery Tool 1 Handle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du4399-manual); type upright'
+- from: kenmore-du5080
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du5080-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du5080
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du5080-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du5080
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du5080-manual
+    loc: p.6
+    quote: HEPA Media Exhaust Filter 561055118
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du5080
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du5080-manual
+    loc: p.1
+    quote: d'entretien et d'utilisation Lift-Up™ Bagless Upright Vacuum Cleaner Aspiradora vertical sin
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du5080-manual); type upright'
+- from: kenmore-du5080
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du5080-manual
+    loc: p.2
+    quote: Handle 1 Wand 1 Motorized Nozzle 1 3-in-1 Combination Tool 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du5080-manual); type upright'
+- from: kenmore-du5092
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-du5092-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-du5092
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-du5092-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-du5092
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-allergenseal-lift-up-bagless-upright-vacuum-with-hai
+    loc: p.1
+    quote: Filter Type HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: kenmore-du5092
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-web-kenmore-allergenseal-lift-up-bagless-upright-vacuum-with-hai
+    loc: p.1
+    quote: Features XL Dust Cup, Cyclonic Action Technology, 2-Motor System New Column
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (kenmore-web-kenmore-allergenseal-lift-up-bagless-upright-vacuum-with-hai); type upright'
+- from: kenmore-du5092
+  to: bagless-separation
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du5092-manual
+    loc: p.1
+    quote: d'entretien et d'utilisation Lift-Up™ Bagless Upright Vacuum with Hair Eliminator™ Brushroll
+  conf: medium
+  basis: 'feature /\bbagless\b/: keyword in the page''s own model-specific source (kenmore-du5092-manual); type upright'
+- from: kenmore-du5092
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-du5092-manual
+    loc: p.2
+    quote: Handle 1 Wand 1 Motorized Nozzle 1 3-in-1 Combination Tool 1
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-du5092-manual); type upright'
+- from: kenmore-hf5010
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-hf5010-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore hard floor wet/dry vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-hf5010
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-hf5010-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-hv3005
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-hv3005-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-hv3005
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-hv3005-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-hv3005
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-hv3005-manual
+    loc: p.51
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-hv3005
+  to: handheld-vacuum
+  rel: design_lineage
+  evidence:
+  - src: kenmore-hv3005-manual
+    loc: p.1
+    quote: et d'utilisation 11.1V Cordless Hand Vacuum with Charging Base Aspiradora de
+  conf: medium
+  basis: 'feature /hand ?vac|hand-held|handheld/: keyword in the page''s own model-specific source (kenmore-hv3005-manual); type handheld'
+- from: kenmore-hv3006
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-hv3006-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-hv3006
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-hv3006-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-hv3006
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-hv3006-manual
+    loc: p.34
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-hv3006
+  to: handheld-vacuum
+  rel: design_lineage
+  evidence:
+  - src: kenmore-hv3006-manual
+    loc: p.1
+    quote: y Cuidado 11.1V Cordless Hand Vacuum with Charging Base Aspiradora de
+  conf: medium
+  basis: 'feature /hand ?vac|hand-held|handheld/: keyword in the page''s own model-specific source (kenmore-hv3006-manual); type handheld'
+- from: kenmore-kw1046
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1046-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore spot cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw1046
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw1046-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw1046
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1046-manual
+    loc: p.64
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw1047
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1047-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore spot cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw1047
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw1047-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw1047
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1047-manual
+    loc: p.68
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw1048
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1048-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore spot cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw1048
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw1048-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw1048
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1048-manual
+    loc: p.44
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw1049
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1049-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore spot cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw1049
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw1049-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw1049
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1049-manual
+    loc: p.63
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw1050-01
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1050-01-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore spot cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw1050-01
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw1050-01-manual
+    loc: p.5
+    quote: Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw1050-01
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1050-01-manual
+    loc: p.60
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw1050
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1050-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore spot cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw1050
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw1050-manual
+    loc: p.5
+    quote: Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw1050
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1050-manual
+    loc: p.60
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw1090
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1090-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore spot cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw1090
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw1090-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw1090
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw1090-manual
+    loc: p.72
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw2001
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw2001-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore carpet cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw2001
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw2001-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw3010
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw3010-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw3010
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw3010-manual
+    loc: p.4
+    quote: Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw3010
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-kw3010-manual
+    loc: p.4
+    quote: HEPA Filter 551590102
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type canister'
+- from: kenmore-kw3010
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: kenmore-kw3010-manual
+    loc: p.5
+    quote: Powerhead
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (kenmore-kw3010-manual); type canister'
+- from: kenmore-kw3010
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: kenmore-kw3010-manual
+    loc: p.4
+    quote: Dust Bag 551590111
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: kenmore-kw3010
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: kenmore-kw3010-manual
+    loc: p.1
+    quote: et d'utilisation Household Dry Canister Vacuum Cleaner Aspiradora con depósito de
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (kenmore-kw3010-manual); type canister'
+- from: kenmore-kw3030
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw3030-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw3030
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw3030-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw3050
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw3050-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw3050
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw3050-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw4010
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw4010-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore carpet cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw4010
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw4010-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw4010
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw4010-manual
+    loc: p.80
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-kw4012
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw4012-manual
+    loc: p.4
+    quote: Use only Kenmore cleaning
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw4012
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw4012-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-kw4070
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-kw4070-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore carpet cleaner
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-kw4070
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-kw4070-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-mc2010
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-mc2010-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-mc2010
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-mc2010-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-mc2010
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-mc2010-manual
+    loc: p.48
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-mc2010
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-mc2010-manual
+    loc: p.7
+    quote: HEPA Filter 771001103
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type handheld'
+- from: kenmore-mc2010
+  to: handheld-vacuum
+  rel: design_lineage
+  evidence:
+  - src: kenmore-mc2010-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Handheld Mattress Vacuum Cleaner Aspiradora de mano
+  conf: medium
+  basis: 'feature /hand ?vac|hand-held|handheld/: keyword in the page''s own model-specific source (kenmore-mc2010-manual); type handheld'
+- from: kenmore-mc2020
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-mc2020-manual
+    loc: p.6
+    quote: It will help you assemble and operate your new Kenmore vacuum
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-mc2020
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-mc2020-manual
+    loc: p.7
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-mc2020
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-mc2020-manual
+    loc: p.51
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-mc2020
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: kenmore-mc2020-manual
+    loc: p.8
+    quote: HEPA Filter 771001103
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type handheld'
+- from: kenmore-mc2020
+  to: handheld-vacuum
+  rel: design_lineage
+  evidence:
+  - src: kenmore-mc2020-manual
+    loc: p.1
+    quote: Manuel d'entretien et d'utilisation Handheld Mattress Vacuum Cleaner Aspiradora de mano
+  conf: medium
+  basis: 'feature /hand ?vac|hand-held|handheld/: keyword in the page''s own model-specific source (kenmore-mc2020-manual); type handheld'
+- from: kenmore-sm2060
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-sm2060-manual
+    loc: p.3
+    quote: It will help you assemble and operate your new Kenmore steam mop
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-sm2060
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-sm2060-manual
+    loc: p.6
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-sm2060
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-sm2060-manual
+    loc: p.52
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-sm2061
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-sm2061-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore steam mop
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-sm2061
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-sm2061-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-sm2061
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-sm2061-manual
+    loc: p.32
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual
+- from: kenmore-sm2070
+  to: kenmore
+  rel: brand_of
+  evidence:
+  - src: kenmore-sm2070-manual
+    loc: p.2
+    quote: It will help you assemble and operate your new Kenmore steam mop
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: kenmore-sm2070
+  to: cleva-na
+  rel: licensed_by
+  evidence:
+  - src: kenmore-sm2070-manual
+    loc: p.5
+    quote: from state to state. Cleva North America, Inc., Greenville SC 29607
+  conf: high
+  basis: licensee named in the OEM manual
+- from: kenmore-sm2070
+  to: transformco
+  rel: brand_of
+  evidence:
+  - src: kenmore-sm2070-manual
+    loc: p.52
+    quote: are registered trademarks of Transform SR Brands LLC and are used
+  conf: high
+  basis: trademark owner (Transform SR Brands) named in the OEM manual

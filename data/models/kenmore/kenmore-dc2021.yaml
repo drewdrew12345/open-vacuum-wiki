@@ -1,0 +1,52 @@
+kind: model
+id: kenmore-dc2021
+brand: kenmore
+family: kenmore-dc-series
+name: Kenmore DC2021
+model_number:
+  v: DC2021
+  src: kenmore-dc2021-manual
+  quote: 'Model/Modelo: DC2021'
+  conf: high
+  loc: line 11
+type: canister
+type_basis:
+  v: CANISTER VACUUM CLEANER
+  src: kenmore-dc2021-manual
+  loc: lines 11 and 57
+  quote: 'Model/Modelo: DC2021'
+  conf: high
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: "Pre-Motor Filter (US)"
+  part_number:
+    src: kenmore-dc2021-manual
+    loc: line 203
+    quote: ' Pre-Motor Filter               591052105'
+    v: '591052105'
+    conf: high
+- kind: filter
+  name: "Exhaust Filter (US)"
+  part_number:
+    src: kenmore-dc2021-manual
+    loc: line 204
+    quote: ' Exhaust Filter                 591052108'
+    v: '591052108'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-dc2021-manual
+    loc: line 665
+    quote: empty dust cup after every use.              be located in the suction port.
+inherit_from_family: false
+sources:
+- kenmore-dc2021-manual
+status: stub

@@ -1,0 +1,117 @@
+kind: model
+id: kenmore-du1275
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU1275
+model_number:
+  v: DU1275
+  src: kenmore-du1275-manual
+  quote: 'Model/Modelo/Modèle: DU1275'
+  conf: high
+  loc: line 15
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du1275-us-product-20261229
+  loc: line 110 and title
+  quote: DU1275
+  conf: high
+region: US/CA
+variants: []
+specs:
+  filter_types:
+    v: Foam Filter
+    src: kenmore-du1275-manual
+    loc: line 155
+    quote: ' Foam Filter                    561055105         561055105'
+    conf: high
+    note: The parts list also includes a felt filter.
+  cord_length_ft:
+    v: '26'
+    src: kenmore-du1275-us-product-20261229
+    loc: line 159
+    quote: Cord Length (ft.)            26'
+    conf: high
+    unit: ft
+  hose_length_ft:
+    v: '6'
+    src: kenmore-du1275-us-product-20261229
+    loc: line 160
+    quote: Hose Length (ft.)            6'
+    conf: high
+    unit: ft
+  cleaning_width_in:
+    v: '10'
+    src: kenmore-du1275-us-product-20261229
+    loc: line 166
+    quote: Cleaning Width (in.)            10"
+    conf: high
+    unit: in
+  motor_current_a:
+    v: '8'
+    src: kenmore-du1275-us-product-20261229
+    loc: line 177
+    quote: Number of Amps            8
+    conf: high
+    unit: A
+consumables:
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: '561055105'
+    src: kenmore-du1275-manual
+    loc: line 155
+    quote: ' Foam Filter                    561055105         561055105'
+    conf: high
+- kind: filter
+  name: Felt filter
+  part_number:
+    v: '561055106'
+    src: kenmore-du1275-manual
+    loc: line 156
+    quote: ' Felt Filter                    561055106         561055106'
+    conf: high
+- kind: belt
+  name: Drive belt
+  part_number:
+    v: '571025101'
+    src: kenmore-du1275-manual
+    loc: line 157
+    quote: ' Belt                           571025101         571025101'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the foam and felt filters
+  steps:
+  - Wash the filters monthly in cold water alone. Squeeze them by hand, then let them air-dry for 24 hours before refitting. Do not use soap or a dishwasher.
+  refs:
+  - src: kenmore-du1275-manual
+    loc: line 713
+    quote: It is recommended to clean the foam and
+  - src: kenmore-du1275-manual
+    loc: line 714
+    quote: felt ﬁlters with cold water every month.
+  - src: kenmore-du1275-manual
+    loc: line 734
+    quote: 3. Wash with cold water only. DO NOT             4. Replace foam and felt filters into the
+  - src: kenmore-du1275-manual
+    loc: line 735
+    quote: '   use detergent or soap. Squeeze by hand           vacuum cleaner.'
+  - src: kenmore-du1275-manual
+    loc: line 736
+    quote: '   and allow to air dry. Allow all filters to'
+  - src: kenmore-du1275-manual
+    loc: line 737
+    quote: '   dry 24 hours before putting back into'
+  - src: kenmore-du1275-manual
+    loc: line 738
+    quote: '   vacuum cleaner.'
+  - src: kenmore-du1275-manual
+    loc: line 742
+    quote: DO NOT wash in the dishwasher.
+inherit_from_family: false
+sources:
+- kenmore-du1275-manual
+- kenmore-du1275-us-product-20261229
+status: stub

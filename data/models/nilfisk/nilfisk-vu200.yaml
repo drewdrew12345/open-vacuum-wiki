@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: nilfisk-vu200
+brand: nilfisk
+name: Nilfisk VU200
+model_number:
+  v: VU200
+  src: nilfisk-vu200-page-20261128
+  loc: line 24
+  quote: Say hi to the VU200, our new cordless stick vacuum that lets you clean comfortably and quickly without interrupting your workflow. This tool does not mess around; it goes straight to business. Spot it, got it!
+  conf: high
+type: stick
+type_basis:
+  v: cordless stick vacuum
+  src: nilfisk-vu200-page-20261128
+  loc: line 24
+  quote: Say hi to the VU200, our new cordless stick vacuum that lets you clean comfortably and quickly without interrupting your workflow. This tool does not mess around; it goes straight to business. Spot it, got it!
+  conf: high
+family: nilfisk-vu200-family
+inherit_from_family: false
+accuracy: sourced
+aliases:
+- v: '128390174'
+  src: nilfisk-vu200-page-20261128
+  loc: line 20
+  quote: 'Product number: 128390174'
+  conf: high
+  note: "Nilfisk product number."
+specs:
+  voltage_v:
+    v: 29.6
+    src: nilfisk-vu200-page-20261128
+    loc: line 84
+    quote: Battery voltage (V)29,6V
+    conf: high
+    unit: V
+    note: "Battery voltage. The power supply accepts 100–240 V."
+  motor_power_w:
+    v: 550
+    src: nilfisk-vu200-page-20261128
+    loc: line 88
+    quote: Max power (W)550W
+    conf: high
+    unit: W
+    note: "Maximum power."
+  battery:
+    v: Li-ion
+    src: nilfisk-vu200-page-20261128
+    loc: line 91
+    quote: Battery typeLi-ion
+    conf: high
+  charge_time_h:
+    v: 1hr 50min
+    src: nilfisk-vu200-page-20261128
+    loc: line 92
+    quote: Charging time (HRS)1hr 50min
+    conf: high
+  dust_cup_capacity:
+    v: 0.8
+    src: nilfisk-vu200-page-20261128
+    loc: line 95
+    quote: Container capacity ( L )0,8 (0,26 gal)
+    conf: "low"
+    unit: L
+    note: "Doubtful: Nilfisk gives both 0.8 L and 0.26 gal. The two capacities differ."
+sources:
+- nilfisk-us-vu200-20261110
+- nilfisk-vu200-page-20261128
+status: partial
+parts:
+- category: brush_roll
+  name: VU200 carpet roller
+  part_number:
+    v: '128389497'
+    conf: high
+    src: nilfisk-vu200-page-20261128
+    loc: line 63
+    quote: 'Product number: 128389497'
+- category: brush_roll
+  name: VU200 hard floor roller
+  part_number:
+    v: '128389496'
+    conf: high
+    src: nilfisk-vu200-page-20261128
+    loc: line 75
+    quote: 'Product number: 128389496'

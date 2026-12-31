@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: vacmaster-vk811ph
+brand: vacmaster
+name: Vacmaster Professional 8-Gallon* HEPA Certified Wet/Dry Vacuum
+model_number:
+  v: VK811PH
+  src: vacmaster-vk811ph-oem-20261210
+  quote: '                 VK811PH'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vk811ph-oem-20261210
+status: stub
+family: vacmaster-vk811ph-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA Cartridge Filter
+  part_number:
+    src: vacmaster-vk811ph-oem-20261210
+    loc: line 604
+    quote: '  4    VKHF002            HEPA Cartridge Filter                      1'
+    v: VKHF002
+    conf: high
+- kind: filter
+  name: Microfiber Pre-Filter
+  part_number:
+    src: vacmaster-vk811ph-oem-20261210
+    loc: line 607
+    quote: '  7    551022109          Microfiber Pre-Filter                      1'
+    v: '551022109'
+    conf: high
+- kind: filter
+  name: HEPA Material Exhaust Filter
+  part_number:
+    src: vacmaster-vk811ph-oem-20261210
+    loc: line 615
+    quote: ' 15    VKEF001            HEPA Material Exhaust Filter               1'
+    v: VKEF001
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vk811ph-oem-20261210
+    loc: line 626
+    quote: ' 26    VKFF001            Foam Wet Filter                            1'
+    v: VKFF001
+    conf: high
+- kind: bag
+  name: Sealable Tear-Resistant Collection Bag
+  part_number:
+    src: vacmaster-vk811ph-oem-20261210
+    loc: line 627
+    quote: ' 27    551017128          Sealable Tear-Resistant Collection Bag     1'
+    v: '551017128'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vk811ph-oem-20261210
+    loc: line 536
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vk811ph-oem-20261210
+    loc: line 537
+    quote: 3. Allow filter to air dry before installing and using again.
+parts:
+- name: HEPA carpet nozzle with brushroll
+  category: floor_tool
+  part_number:
+    v: '551327115'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371631448343, fit list
+    quote: '551327115'
+    conf: high
+  notes: Vacmaster lists this nozzle only for the VK811PH. Other 1-7/8 inch hose systems are incompatible.
+specs:
+  tank_capacity_gal:
+    v: '8'
+    unit: gal
+    src: vacmaster-vk811ph-oem-20261210
+    loc: line 10
+    quote: '                 8 Gallon'
+    conf: high
+    note: Nominal tank size.

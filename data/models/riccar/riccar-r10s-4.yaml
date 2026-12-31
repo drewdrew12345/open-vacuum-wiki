@@ -1,0 +1,76 @@
+kind: model
+tier: B
+id: riccar-r10s-4
+brand: riccar
+name: Riccar SupraLite Standard Lightweight Vacuum R10S.4
+model_number:
+  v: R10S.4
+  src: riccar-auto-r10s-4
+  loc: JSON-LD
+  quote: 'sku: R10S.4'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: riccar-auto-r10s-4
+  loc: spec table
+  quote: 'Vacuum Type: Upright'
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: US
+specs:
+  weight_lb:
+    v: '9'
+    unit: lb
+    src: riccar-auto-r10s-4
+    loc: spec table
+    quote: 'Weight (lb): 9'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '35'
+    unit: ft
+    src: riccar-auto-r10s-4
+    loc: spec table
+    quote: 'Cord Length: 35 feet'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: HEPA Media
+    src: riccar-auto-r10s-4
+    loc: spec table
+    quote: 'Filtration: HEPA Media'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'Yes'
+- label: Brushroll
+  value: Metal
+- label: Floor Type
+  value: Carpet, Multi-Surface, Bare Floor, Hardwood, Area Rugs
+- label: Headlight
+  value: 'Yes'
+- label: Vacuum Type
+  value: Upright
+- label: Warranty
+  value: 3 Years
+- label: Wheels
+  value: Rubber
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/supralite-standard-lightweight-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R10S.4
+sources:
+- riccar-auto-r10s-4
+status: partial

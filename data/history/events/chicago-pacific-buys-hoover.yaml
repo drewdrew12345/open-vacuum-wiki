@@ -1,0 +1,44 @@
+kind: history_event
+id: chicago-pacific-buys-hoover
+date:
+  start: '1985'
+  end: null
+  precision: year
+date_status: disputed
+date_claims:
+- v: '1985'
+  src: wp-hoover
+  loc: p.1
+  quote: In 1985, Hoover was purchased by the Chicago Pacific Corporation
+  conf: medium
+- v: '1986'
+  src: wp-hoover
+  loc: p.1
+  quote: In 1986, the Hoover family sold the company to the Chicago Pacific Corporation
+  conf: medium
+type: company
+subtype: acquisition
+title: Hoover sold to Chicago Pacific Corporation
+description: The Hoover family sells the company to Chicago Pacific. The only source retrieved gives two different years in the same article.
+manufacturers:
+- hoover
+- chicago-pacific
+claims: []
+disputes:
+- point: Year Chicago Pacific bought Hoover
+  claims:
+  - v: '1985'
+    src: wp-hoover
+    loc: p.1
+    quote: In 1985, Hoover was purchased by the Chicago Pacific Corporation
+    conf: medium
+  - v: '1986'
+    src: wp-hoover
+    loc: p.1
+    quote: In 1986, the Hoover family sold the company to the Chicago Pacific Corporation
+    conf: medium
+  note: Both readings come from one encyclopedia article (pointer only); no primary source retrieved.
+notes:
+- POINTER-ONLY event.
+sources:
+- wp-hoover

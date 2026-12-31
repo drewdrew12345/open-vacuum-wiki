@@ -1,0 +1,162 @@
+kind: model
+tier: B
+id: dreame-d10-plus-gen-2
+brand: dreame
+name: Dreame D10 Plus Gen 2 Robot Vacuum
+model_number:
+  v: D10 Plus Gen 2
+  src: dreame-auto-d10-plus-gen-2
+  loc: line 684
+  quote: Unleash your full cleaning power with 6,000Pa* Vormax™ suction. D10 Plus Gen 2's high-performance motor offers 4 suction levels, swiftly tackling dirt and pet hair.
+  conf: medium
+  note: "Product name. The regulatory model code is unconfirmed."
+  method: spec_table
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-d10-plus-gen-2
+  loc: line 684 and title
+  quote: Unleash your full cleaning power with 6,000Pa* Vormax™ suction. D10 Plus Gen 2's high-performance motor offers 4 suction levels, swiftly tackling dirt and pet hair.
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 350 x 350 x 96.3mm
+    src: dreame-auto-d10-plus-gen-2
+    loc: line 755, model line 642
+    quote: Robot Vacuum Dimensions 350 x 350 x 96.3mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '3.23'
+    unit: kg
+    src: dreame-auto-d10-plus-gen-2
+    loc: line 757, model line 642
+    quote: Robot Vacuum Weight  3.23kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '6000'
+    unit: Pa
+    src: dreame-auto-d10-plus-gen-2
+    loc: line 759, model line 642
+    quote: Maximum Suction  6,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-d10-plus-gen-2
+    loc: line 760, model line 642
+    quote: Battery Capacity  5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Base Station Dimensions
+  value: 298 x 406 x 427mm
+- label: Base Station Weight
+  value: 3.75kg
+- label: Main Brush Type
+  value: Rubber Brush (Floating)
+- label: Mops Type
+  value: Detachable Mop Pad
+- label: Water Tank Storage
+  value: 150ml
+- label: Dust Bag
+  value: 4L
+- label: Dust Box Storage
+  value: 400ml
+- label: Auto Mop Removal
+  value: ×
+- label: Mop Lifting
+  value: ×
+- label: LED Illumination
+  value: ×
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/d10-plus-gen2-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - D10 Plus Gen 2
+sources:
+- dreame-auto-catalogue
+- dreame-auto-d10-plus-gen-2
+status: partial
+consumables:
+- kind: mop_pad
+  name: Mop pads
+  part_number:
+    v: '20010100000885'
+    src: dreame-auto-catalogue
+    loc: store record 8903461404877
+    quote: '20010100000885'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame D10 Plus Gen2 Mop Pads (2-pack)
+    src: dreame-auto-catalogue
+    loc: store record 8903461404877
+    quote: Dreame D10 Plus Gen2 Mop Pads (2-pack)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: bag
+  name: 4L dust bag
+  part_number:
+    v: '20010100001018'
+    src: dreame-gap-products-json
+    loc: store record 14733910114676
+    quote: '20010100001018'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame 4L Dust Bag (D10 Plus Gen 2/D20 Air Plus)
+    src: dreame-gap-products-json
+    loc: store record 14733910114676
+    quote: Dreame 4L Dust Bag (D10 Plus Gen 2/D20 Air Plus)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001038'
+    src: dreame-gap-products-json
+    loc: store record 14733910278516
+    quote: '20010100001038'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame D10 Plus Gen 2 Accessory Cleaning Kit'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000884'
+    src: dreame-gap-products-json
+    loc: store record 14733909000564
+    quote: '20010100000884'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame D10 Plus Gen2 Side Brush'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Rubber Brush'

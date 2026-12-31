@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: eufy-robovac-r500
+brand: eufy
+family: eufy-robovac-r500
+name: eufy RoboVac R500
+model_number:
+  v: RoboVac R500
+  src: eufy-robovac-r500-manual
+  quote: '                            RoboVac R500 (T2112)'
+  conf: high
+  loc: line 2
+type: robot
+subtype: robot_vacuum
+aliases:
+- v: T2112
+  src: eufy-robovac-r500-manual
+  quote: '                            RoboVac R500 (T2112)'
+  conf: high
+  loc: line 2
+specs:
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: eufy-robovac-r500-manual
+    loc: line 610
+    quote: '                                                                                                                      Battery Voltage                  DC 14.4 V'
+    conf: high
+    note: Battery voltage.
+  battery:
+    v: '2600'
+    unit: mAh
+    src: eufy-robovac-r500-manual
+    loc: line 616
+    quote: '                                                                                                                                                       Li-ion 2600 mAh'
+    conf: high
+    note: Lithium-ion battery.
+  motor_power_w:
+    v: '25'
+    unit: W
+    src: eufy-robovac-r500-manual
+    loc: line 612
+    quote: '                                                                                                                      Power Consumption                25 W'
+    conf: high
+    note: Power consumption of the robot.
+  bin_capacity:
+    v: '0.6'
+    unit: L
+    src: eufy-robovac-r500-manual
+    loc: line 617
+    quote: '                                                                                                                      Dust Collector Capacity          0.6 L'
+    conf: high
+  runtime_min:
+    v: '100'
+    unit: min
+    src: eufy-robovac-r500-manual
+    loc: line 619
+    quote: '                                                                                                                      Cleaning Time                    Max. 100 mins'
+    conf: high
+    note: Maximum cleaning time. No mode specified.
+  charge_time_h:
+    v: 300 - 360
+    unit: min
+    src: eufy-robovac-r500-manual
+    loc: line 620
+    quote: '                    • RoboVac is stuck and one of the                                                                 Charging Time                    300 - 360 mins'
+    conf: high
+sources:
+- eufy-robovac-r500-manual
+status: stub
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: eufy-robovac-r500-manual
+    loc: line 155
+    quote: '                                                   Pre-filter'
+    v: Pre-filter
+    conf: high
+- kind: filter
+  name: High-performance filter
+  standard_fit:
+    src: eufy-robovac-r500-manual
+    loc: line 161
+    quote: '                                                High-performance filter'
+    v: High-performance filter
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: eufy-robovac-r500-manual
+    loc: line 163
+    quote: '                                                Foam filter                          2                                         Cleaning mode'
+    v: Foam filter
+    conf: high
+maintenance:
+- task: Maintain the filters and rolling brush
+  steps:
+  - Clean the filters and the rolling brush each week. Replace the filters every two months and the rolling brush every six to twelve months.
+  refs:
+  - src: eufy-robovac-r500-manual
+    loc: line 478
+    quote: '     Filters                Once every week           Every 2 months'
+  - src: eufy-robovac-r500-manual
+    loc: line 479
+    quote: '     Rolling Brush          Once every week           Every 6-12 months                                   Put the filters and pre-filter back together in the dust collector.'

@@ -1,0 +1,70 @@
+kind: model
+id: sebo-et-2
+brand: sebo
+family: sebo-et-power-heads
+name: SEBO ET-2 Power Head
+model_number:
+  v: 9259AM
+  src: sebo-et-parts
+  quote: '                                    #9259AM ET-2 White Power Head'
+  conf: high
+  loc: line 243
+type: power_head
+type_basis:
+  v: Power Head
+  src: sebo-et-manual
+  quote: '                                    #9259AM ET-2 White Power Head'
+  conf: high
+  loc: line 656
+region: US/CA
+variants:
+- label: White
+  number:
+    v: 9259AM
+    src: sebo-et-parts
+    quote: '                                    #9259AM ET-2 White Power Head'
+    conf: high
+    loc: line 243
+  color: null
+  ean: null
+specs: {}
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-et-parts
+    loc: line 253
+    quote: '                                     104 2838AM     Brush roller, cpl.'
+    v: 2838AM
+    conf: high
+inherit_from_family: true
+sources:
+- sebo-et-manual
+- sebo-et-parts
+status: partial
+consumables:
+- kind: belt
+  name: Belt 333 3M HTD
+  part_number:
+    src: sebo-et-parts
+    loc: line 252
+    quote: '                                     103 2923       Belt 333 3M HTDII-6'
+    v: '2923'
+    conf: high
+maintenance:
+- task: Clean the brush roller
+  steps:
+  - Disconnect the power head. Turn the roller by hand and pull out trapped hair and fibers.
+  refs:
+  - src: sebo-et-manual
+    loc: line 305
+    quote: Disconnect power head from power source before attempting to                                      19
+  - src: sebo-et-manual
+    loc: line 306
+    quote: clean the brush.
+  - src: sebo-et-manual
+    loc: line 307
+    quote: The brush should be cleaned regularly. Fibers and hair can be pulled
+  - src: sebo-et-manual
+    loc: line 309
+    quote: out of the brush while manually rotating the roller, or the roller can

@@ -1,0 +1,56 @@
+kind: model
+id: kenmore-kw1048
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW1048
+model_number:
+  v: KW1048
+  src: kenmore-kw1048-manual
+  quote: 'Model/Modelo: KW1048'
+  conf: high
+  loc: line 12
+type: carpet_cleaner
+subtype: portable_spot
+region: US/CA
+variants: []
+specs: {}
+consumables: []
+parts:
+- name: Dirty water tank (US)
+  category: recovery_tank
+  part_number:
+    src: kenmore-kw1048-manual
+    loc: line 233
+    quote: ' Dirty Water Tank     671034103'
+    v: '671034103'
+    conf: high
+- name: Clean water tank (US)
+  category: solution_tank
+  part_number:
+    src: kenmore-kw1048-manual
+    loc: line 234
+    quote: ' Clean Water Tank     671034104'
+    v: '671034104'
+    conf: high
+issues: []
+maintenance:
+- task: Clean the tough stain nozzle
+  steps:
+  - Clean the tough stain nozzle with water after each use.
+  refs:
+  - src: kenmore-kw1048-manual
+    loc: line 615
+    quote: It is recommended to clean the             2. Pull up the cover release tab on
+  - src: kenmore-kw1048-manual
+    loc: line 616
+    quote: tough stain nozzle with water                 the nozzle to remove the cover.
+  - src: kenmore-kw1048-manual
+    loc: line 617
+    quote: after each use.
+inherit_from_family: false
+sources:
+- kenmore-kw1048-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

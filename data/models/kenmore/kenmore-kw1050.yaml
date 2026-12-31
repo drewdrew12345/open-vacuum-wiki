@@ -1,0 +1,53 @@
+kind: model
+id: kenmore-kw1050
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW1050
+model_number:
+  v: KW1050
+  src: kenmore-kw1050-manual
+  quote: 'Model/Modelo/Modèle: KW1050'
+  conf: high
+  loc: line 16
+type: carpet_cleaner
+subtype: portable_spot
+region: US/CA
+variants: []
+specs: {}
+consumables: []
+parts:
+- name: Dirty water tank
+  category: recovery_tank
+  part_number:
+    src: kenmore-kw1050-manual
+    loc: line 208
+    quote: Dirty Water Tank          671014101      671014101
+    v: '671014101'
+    conf: high
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    src: kenmore-kw1050-manual
+    loc: line 209
+    quote: Clean Water Tank         671014102       671014102
+    v: '671014102'
+    conf: high
+issues: []
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - Rinse the dirty water tank with clean water after every use.
+  refs:
+  - src: kenmore-kw1050-manual
+    loc: line 535
+    quote: rinse out the dirty water tank with
+  - src: kenmore-kw1050-manual
+    loc: line 536
+    quote: clean water after each use.
+inherit_from_family: false
+sources:
+- kenmore-kw1050-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

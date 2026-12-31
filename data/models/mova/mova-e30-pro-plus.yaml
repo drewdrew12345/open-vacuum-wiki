@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: mova-e30-pro-plus
+brand: mova
+name: MOVA E30 Pro Plus
+model_number:
+  v: E30 Pro Plus
+  src: mova-us-e30-pro-plus-20261211
+  quote: E30 Pro Plus quickly scans and understands your home, while LDS Laser Navigation delivers precise path planning - ensuring smarter, more efficient cleaning.
+  conf: high
+  loc: line 322
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: mova-us-e30-pro-plus-20261211
+  loc: page title
+  quote: MOVA E30 Pro Plus Robot Vacuum | MOVA US
+  conf: high
+specs:
+  suction_pa:
+    v: "19,000"
+    unit: "Pa"
+    src: "mova-us-e30-pro-plus-20261211"
+    loc: "line 272"
+    quote: "Monster 19,000Pa Suction: Experience the most powerful suction in its class. The E30 Pro Plus pulls deep-seated dust and heavy debris from carpets and floor gaps with ease."
+    conf: "high"
+sources:
+- mova-gap-products-json
+- mova-us-e30-pro-plus-20261211
+status: stub
+family: mova-e30-pro-plus-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Mop pad
+  part_number:
+    v: '20010100001832'
+    src: mova-gap-products-json
+    loc: store record 9137721442540
+    quote: '20010100001832'
+    conf: high
+  replacement_name:
+    v: MOVA Mop Pad for E30Pro/E30ProPlus
+    src: mova-gap-products-json
+    loc: store record 9137721442540
+    quote: MOVA Mop Pad for E30Pro/E30ProPlus
+    conf: high
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001199'
+    src: mova-gap-products-json
+    loc: store record 9137666162924
+    quote: '20010100001199'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Box Filter for S10/S20Ultra/E30Pro/E30ProPlus Robot Vacuum
+    src: mova-gap-products-json
+    loc: store record 9137666162924
+    quote: MOVA Dust Box Filter for S10/S20Ultra/E30Pro/E30ProPlus Robot Vacuum
+    conf: high
+- kind: bag
+  name: 5L dust bag
+  part_number:
+    v: '20010100001830'
+    src: mova-gap-products-json
+    loc: store record 9135058419948
+    quote: '20010100001830'
+    conf: high
+  replacement_name:
+    v: MOVA 5L Dust Bag for E30 Pro Plus
+    src: mova-gap-products-json
+    loc: store record 9135058419948
+    quote: MOVA 5L Dust Bag for E30 Pro Plus
+    conf: high
+parts:
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001370'
+    src: mova-gap-products-json
+    loc: store record 8934906233068, fit list
+    quote: '20010100001370'
+    conf: high
+  notes: 'Store title: MOVA Side Brush'

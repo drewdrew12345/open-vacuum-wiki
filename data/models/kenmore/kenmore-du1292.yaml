@@ -1,0 +1,79 @@
+kind: model
+id: kenmore-du1292
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU1292
+model_number:
+  v: DU1292
+  src: kenmore-du1292-manual
+  quote: 'Model/Modelo/Modèle: DU1292'
+  conf: high
+  loc: line 16
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du1292-manual
+  loc: lines 16 and 8
+  quote: 'Model/Modelo/Modèle: DU1292'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  dust_cup_capacity:
+    src: kenmore-du1292-manual
+    loc: line 225
+    quote: Hook           3L)
+    v: '3'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-du1292-manual
+    loc: line 175
+    quote: Foam Filter              561055105    561055105
+    v: '561055105'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-du1292-manual
+    loc: line 176
+    quote: Felt Filter              561055106    561055106
+    v: '561055106'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: belt
+  name: Belt
+  part_number:
+    src: kenmore-du1292-manual
+    loc: line 177
+    quote: Belt                     571025101    571025101
+    v: '571025101'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: kenmore-du1292-manual
+    loc: line 178
+    quote: Brushroll                571027101    571027101
+    v: '571027101'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-du1292-manual
+    loc: line 748
+    quote: empty dust cup after every use.
+inherit_from_family: false
+sources:
+- kenmore-du1292-manual
+status: stub

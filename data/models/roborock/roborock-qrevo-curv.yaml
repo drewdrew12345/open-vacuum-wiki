@@ -1,0 +1,51 @@
+kind: model
+tier: A
+id: roborock-qrevo-curv
+brand: roborock
+name: Roborock Qrevo Curv
+model_number:
+  v: Qrevo Curv
+  src: roborock-live-qrevo-curv-20261211
+  loc: line 426
+  quote: Fitted with brushless motors and an optimized hardware design, Roborock Qrevo Curv significantly reduces noise while cleaning. Mopping noise levels as low as 55dB* ensure a remarkably quiet cleaning experience so your pets stay relaxed and unbothered.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: roborock-live-qrevo-curv-20261211
+  loc: page title
+  quote: Roborock Qrevo Curv Robot Vacuum with Multifunctional Dock 3.0 | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: '18500'
+    unit: Pa
+    src: roborock-live-qrevo-curv-20261211
+    loc: line 371
+    quote: 'Industry-leading 18,500 Pa HyperForce® suction paired with DuoDivide" bristle brush ensures thatRoborock Qrevo Curv tackles tough cleaning challenges such as carpets and hard floor gapsremoving even the smallest particles.'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions
+  value: 19.96 x 21.73 x 21.02 inches
+- label: Gross weight
+  value: 38.21 lbs
+- label: Robot Weight
+  value: '8.6 lbs Dock Station: 19.58 lbs'
+- label: Robot Dimensions
+  value: '13.9 x 13.7 x 4.1 inches Dock Station Dimensions : 17.7 x 17.7 x 17.7 inches'
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-qrevo-curv
+  retrieved: '2026-11-18'
+  confidence: medium
+  skus:
+  - Qrevo Curv
+sources:
+- roborock-gap-roborock-qrevo-curv
+- roborock-us-qrevo-curv
+- roborock-live-qrevo-curv-20261211
+status: stub
+family: roborock-qrevo-curv-family
+inherit_from_family: false
+accuracy: sourced

@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: blackanddecker-hsv520j01
+brand: blackanddecker
+name: BLACK+DECKER POWERSERIES™ 2in1 Cordless Stick + Hand Vacuum HSV520J01
+model_number:
+  v: HSV520J01
+  src: blackanddecker-hsv520j01-pdp-20261211
+  quote: Model No. HSV520J01
+  conf: medium
+  loc: line 116
+type: stick
+sources:
+- blackanddecker-wayback-us-hsv520j01-20210423
+- blackanddecker-hsv520j01-pdp-20261211
+specs:
+  weight_lb:
+    v: '5.2'
+    unit: lb
+    src: blackanddecker-hsv520j01-pdp-20261211
+    loc: line 150
+    quote: Weight     5.2 lbs
+    conf: high
+  dust_cup_capacity:
+    v: '.5'
+    unit: L
+    src: blackanddecker-hsv520j01-pdp-20261211
+    loc: line 140
+    quote: Dustbin Capacity     .5 Liter
+    conf: high
+  battery:
+    v: Lithium-Ion
+    src: blackanddecker-hsv520j01-pdp-20261211
+    loc: line 136
+    quote: Battery Type     Lithium-Ion
+    conf: high
+  dimensions:
+    v: '8 x 24 x 6 in'
+    src: blackanddecker-hsv520j01-pdp-20261211
+    loc: line 146
+    quote: 'Product Dimensions (HxWxD)     8 x 24 x 6 in'
+    conf: low
+    note: 'Doubtful: the longest side is only 24.0 in, too short for a standing stick vacuum. It was probably measured folded, without the wand or in its box.'
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: blackanddecker-hsv520j01-pdp-20261211
+    loc: line 138
+    quote: 'Charge Duration     5 hrs'
+    conf: high
+  voltage_v:
+    v: '18'
+    unit: V
+    src: blackanddecker-wayback-us-hsv520j01-20210423
+    loc: line 144, model line 116
+    quote: Power Rating     18 V
+    conf: high
+status: partial
+family: blackanddecker-hsv520j01-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: SVF11
+    src: blackanddecker-hsv520j01-pdp-20261211
+    loc: line 147
+    quote: Replacement Filters     SVF11
+    conf: high

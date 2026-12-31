@@ -1,0 +1,62 @@
+kind: manufacturer
+id: sears
+name: Sears, Roebuck and Co.
+founded:
+  v: '1886'
+  src: wp-sears
+  loc: p.1
+  quote: Founded 1886 (140 years ago) ( 1886) as R.W. Sears Watch Company
+  conf: medium
+founders: null
+hq:
+  v: Hoffman Estates, Illinois
+  src: wp-sears
+  loc: p.1
+  quote: Headquarters Hoffman Estates, Illinois
+  conf: medium
+summary: Retailer that created Kenmore (1913) and sourced its products from other manufacturers; assets bought by Transformco in 2019.
+relations:
+- rel: owns_brand
+  target: kenmore
+  date: null
+  event: null
+  claim:
+    v: Sears
+    src: kenmore-livemore-tidbits
+    loc: p.1
+    quote: For many years, Kenmore products were closely associated with the Sears and Kmart retail chains.
+    conf: high
+- rel: licensor_of
+  target: cleva-na
+  date: '2019-02-28'
+  event: cleva-kenmore-license-2019
+  claim:
+    v: License Agreement
+    src: cleva-kenmore-license
+    loc: p.1
+    quote: Sears Enters Into License Agreement For Kenmore® Floor Care, Announces Cleva North America, Inc.
+    conf: high
+- rel: acquired_by
+  target: transformco
+  date: '2019-02-11'
+  event: transformco-sears-2019
+  claim:
+    v: Transformco
+    src: wp-kenmore
+    loc: p.1
+    quote: they were acquired by Transformco, formed in 2019 after acquiring the assets of Sears Holdings Corporation.
+    conf: medium
+key_dates:
+- date: '1913'
+  event: kenmore-brand-1913
+- date: '1932'
+  event: kenmore-vacuum-1932
+- date: '2019-02-11'
+  event: transformco-sears-2019
+- date: '2019-02-28'
+  event: cleva-kenmore-license-2019
+sources:
+- cleva-kenmore-license
+- kenmore-livemore-tidbits
+- wp-kenmore
+- wp-sears

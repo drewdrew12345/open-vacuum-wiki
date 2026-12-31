@@ -1,0 +1,71 @@
+kind: model
+id: kenmore-116-27515
+brand: kenmore
+family: kenmore-116-canisters
+name: Kenmore 116.27515 canister vacuum
+model_number:
+  v: '116.27515'
+  src: kenmore-l0705325-manual
+  quote: '                            116.27515'
+  conf: high
+  loc: line 13
+type: canister
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Dust bag (US)
+  part_number:
+    src: kenmore-l0705325-manual
+    loc: line 300
+    quote: Dust Bag                          Q         20-50557             20-50410
+    v: 20-50557
+    conf: high
+  type_code:
+    src: kenmore-l0705325-manual
+    loc: line 300
+    quote: Dust Bag                          Q         20-50557             20-50410
+    v: Q
+    conf: high
+- kind: filter
+  name: Exhaust filter (US)
+  part_number:
+    src: kenmore-l0705325-manual
+    loc: line 302
+    quote: Exhaust Filter                  EF-I        20-86889             2040324
+    v: 20-86889
+    conf: high
+- kind: filter
+  name: Motor safety filter (US)
+  part_number:
+    src: kenmore-l0705325-manual
+    loc: line 304
+    quote: Motor Safety Filter            CF-I      ......20-86883          '20-40'32i
+    v: 20-86883
+    conf: high
+- kind: belt
+  name: Power nozzle belt
+  type_code:
+    src: kenmore-l0705325-manual
+    loc: line 209
+    quote: Belt                               CB-3          20-52t8           20-4.0I 18
+    v: CB-3
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-l0705325-manual
+    loc: line 851
+    quote: '                                                                NEVER REUSE A DUST BAG. Very fine'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- kenmore-l0705325-manual
+status: stub
+todo:
+- The manual also lists 116.27514 (OCR reads it as 'I16.27514').

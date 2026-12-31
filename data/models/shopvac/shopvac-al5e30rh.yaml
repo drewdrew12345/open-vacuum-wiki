@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-al5e30rh
+brand: shopvac
+family: shopvac-al5e30rh-family
+name: Shop-Vac AL5E30RH
+model_number:
+  v: AL5E30RH
+  src: shopvac-al5e30rh-parts-20261211
+  loc: line 54
+  quote: 'Model Number: AL5E30RH'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-al5e30rh-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: AL5E30RH'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-manualslib-vacuum-cleaner
+- shopvac-al5e30rh-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-al5e30rh-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 3 Gallon* 5.0 Peak HP** Wet/Dry Vacuum'
+    v: '3'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-al5e30rh-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 3 Gallon* 5.0 Peak HP** Wet/Dry Vacuum'
+    v: '5.0'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

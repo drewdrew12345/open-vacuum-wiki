@@ -1,0 +1,60 @@
+kind: model
+tier: A
+id: dirtdevil-ud78110v
+brand: dirtdevil
+name: Dirt Devil Power Max XL UD78110V
+model_number:
+  v: 'UD78110V'
+  src: dirtdevil-live-ud78110v-20261211
+  loc: line 87
+  quote: 'Model #:UD78110V'
+  conf: high
+type: upright
+region: US
+specs:
+  weight_lb:
+    v: '12.32'
+    unit: lb
+    src: dirtdevil-auto-ud78110v
+    loc: line 132, model line 98
+    quote: Cord Length 25 Ft   Weight 12.32 Lbs
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: dirtdevil-auto-ud78110v
+    loc: line 132, model line 98
+    quote: Cord Length 25 Ft   Weight 12.32 Lbs
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/power-max-xl-upright-vacuum-3
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UD78110V
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-ud78110v
+- dirtdevil-live-ud78110v-20261211
+status: stub
+family: dirtdevil-ud78110v-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Endura odor-trapping pre-motor filter
+  part_number:
+    v: F112
+    src: dirtdevil-live-ud78110v-20261211
+    loc: line 106
+    quote: F112 Endura Pre Motor Filter - Odor Trapping
+    conf: high
+- kind: belt
+  name: Style 5 belt
+  replacement_name:
+    v: Belt Style 5
+    src: dirtdevil-live-ud78110v-20261211
+    loc: line 111
+    quote: Belt Style 5
+    conf: high

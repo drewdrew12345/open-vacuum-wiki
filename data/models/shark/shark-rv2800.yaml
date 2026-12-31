@@ -1,0 +1,163 @@
+kind: model
+id: shark-rv2800
+brand: shark
+family: shark-nevertouch-robot
+name: Shark NeverTouch self-empty robot (RV2800 series)
+model_number:
+  v: RV2800
+  src: shark-rv2800-guide
+  loc: p.1
+  quote: RV2800WD Series
+  conf: high
+type: robot
+type_basis:
+  v: 'Robot Vacuum'
+  src: shark-rv2800-guide
+  loc: p.1
+  quote: 'Robot Vacuum'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs:
+  runtime_min:
+    v: '60'
+    unit: min
+    src: shark-rv2800-guide
+    loc: p.21
+    quote: 'Expected runtime: 60 minutes'
+    conf: high
+  charge_time_h:
+    v: '6'
+    unit: h
+    src: shark-rv2800-guide
+    loc: p.21
+    quote: 'Expected charging time: 6 hours'
+    conf: high
+  mapping:
+    v: LIDAR
+    src: shark-rv2800-guide
+    loc: p.4
+    quote: LIDAR Module
+    conf: high
+    note: the guide describes a LiDAR navigation module
+consumables:
+- kind: filter
+  name: Base pre-motor filter
+  type_code: null
+  bag_type: null
+  part_number:
+    v: XBPFRV2500
+    src: shark-rv2800-guide
+    loc: p.11
+    quote: Base Pre-Motor Filter XBPFRV2500
+    conf: high
+  interval: null
+parts:
+- name: Brushroll
+  category: brush_roll
+  part_number:
+    v: 278KKU2800
+    src: shark-rv2800-guide
+    loc: p.11
+    quote: Brushroll 278KKU2800
+    conf: high
+- name: Side brush
+  category: attachment
+  part_number:
+    v: 102KY1000
+    src: shark-rv2800-guide
+    loc: p.11
+    quote: Side Brush As needed 102KY1000
+    conf: high
+- name: Mop pad
+  category: other
+  part_number:
+    v: PADRV28WDA
+    src: shark-rv2800-guide
+    loc: p.11
+    quote: will automatically wash the PADRV28WDA
+    conf: high
+issues:
+- symptom: Side brush stops / side-brush error
+  causes:
+  - cause: Side brush jammed by debris
+    fix: Switch off, clear hair and debris from around the side brush so it turns freely.
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.17
+    quote: Side brush is stuck.
+- symptom: Brushroll error / brushroll not spinning
+  causes:
+  - cause: Blockage in the brushroll
+    fix: Switch off, open the brushroll door and clear debris so the brushroll spins freely.
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.17
+    quote: Blockage in brushroll.
+- symptom: Cliff-sensor error
+  causes:
+  - cause: Dirty cliff sensors or robot on a dark/raised edge
+    fix: Move the robot to a new spot and wipe its cliff sensors with a dry cloth.
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.17
+    quote: Cliff sensor error.
+- symptom: Dust-bin error
+  causes:
+  - cause: Robot dust bin not seated
+    fix: Reinsert the dust bin until it clicks.
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.17
+    quote: Robot dust bin needs
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.7
+    quote: Low Battery
+maintenance:
+- task: Clean the base pre-motor filters
+  interval: null
+  parts_needed: []
+  steps:
+  - Open the filter housing on the base, lift out the foam and felt filters.
+  - Tap clean; rinse in cold water only (no soap).
+  - Air-dry completely before refitting (felt first, then foam).
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.12
+    quote: CLEAN PRE-MOTOR FILTERS ONCE A MONTH
+- task: Clean the side brush
+  interval: null
+  parts_needed: []
+  steps:
+  - Pull the side brush off its peg.
+  - Unwind hair or string; wipe with a dry cloth.
+  - Snap it back on; replace it if bent or damaged.
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.15
+    quote: CLEAN SIDE BRUSH AS NEEDED.
+- task: Clean sensors and charging contacts
+  interval: null
+  parts_needed: []
+  steps:
+  - Switch off.
+  - Dust the sensors and charging contacts on the robot and base with a dry cloth.
+  refs:
+  - src: shark-rv2800-guide
+    loc: p.15
+    quote: CLEAN SENSORS AND CHARGING CONTACTS AS NEEDED.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-rv2800-guide
+status: partial
+todo:
+- Guide prints no battery capacity, bin volume or suction figure; left empty.
+- Covers RV2800WD/YE/ZE/YS series codes; one page for the series.

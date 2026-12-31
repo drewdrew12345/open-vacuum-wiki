@@ -1,0 +1,72 @@
+kind: model
+id: eufy-clean-x8-pro-ses
+brand: eufy
+family: eufy-clean-x8-pro-ses
+name: eufy Clean X8 Pro SES
+model_number:
+  v: X8 Pro SES
+  src: eufy-clean-x8-pro-ses-manual-en
+  loc: line 783
+  quote: '      (For X8 Pro SES)'
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robotic Vacuum Cleaner
+  src: eufy-clean-x8-pro-ses-manual-en
+  loc: line 44
+  quote: 'Robotic Vacuum Cleaner with Self-Empty Station (X8 Pro SES):'
+  conf: high
+specs: {}
+sources:
+- eufy-clean-x8-pro-ses-manual-en
+status: stub
+tier: A
+consumables:
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    src: eufy-clean-x8-pro-ses-manual-en
+    loc: line 539
+    quote: Filter                        Once a week                  Every 3 months
+    v: Filter
+    conf: high
+  interval:
+    src: eufy-clean-x8-pro-ses-manual-en
+    loc: line 539
+    quote: Filter                        Once a week                  Every 3 months
+    v: 3 months
+    conf: high
+- kind: bag
+  name: Disposable dust bag
+  standard_fit:
+    src: eufy-clean-x8-pro-ses-manual-en
+    loc: line 147
+    quote: '   Disposable dust bag'
+    v: Disposable dust bag
+    conf: high
+  interval:
+    src: eufy-clean-x8-pro-ses-manual-en
+    loc: line 535
+    quote: Dust Bag (X8 Pro SES only)    the dust bag if you have a   Every 60 days
+    v: 60 days
+    conf: high
+- kind: mop_pad
+  name: Mopping Cloth
+  standard_fit:
+    src: eufy-clean-x8-pro-ses-manual-en
+    loc: line 538
+    quote: Mopping Cloth                 After each use               -
+    v: Mopping Cloth
+    conf: high
+maintenance:
+- task: Maintain the filter and rolling brush
+  steps:
+  - Clean the filter weekly and replace it every three months. Clean the rolling brush monthly and replace it every six to twelve months.
+  refs:
+  - src: eufy-clean-x8-pro-ses-manual-en
+    loc: line 539
+    quote: Filter                        Once a week                  Every 3 months
+  - src: eufy-clean-x8-pro-ses-manual-en
+    loc: line 545
+    quote: Rolling Brush                 Once a month                 Every 6-12 months

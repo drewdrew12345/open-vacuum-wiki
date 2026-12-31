@@ -1,0 +1,168 @@
+kind: model
+tier: A
+id: bosch-bcrd1w
+brand: bosch
+name: Bosch BCRD1W Saugroboter mit Wischfunktion Spotless +
+model_number:
+  v: BCRD1W
+  conf: high
+  quote: '                                                                            Internationale Bestellbezeichnung: .......................................BCRD1W'
+  src: bosch-de-spec-bcrd1w-20261211
+  loc: line 19
+type: robot
+type_basis:
+  v: Robot
+  src: bosch-de-bcrd1w
+  loc: lines 11 and 119
+  quote: BCRD1W
+  conf: high
+sources:
+- bosch-de-bcrd1w
+- bosch-de-spec-bcrd1w-20261211
+- bosch-bcrd1w-guide-20261230-583
+status: stub
+family: bosch-bcrd1w-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: brush_roll
+  name: Carbon Power Brush
+  part_number:
+    src: bosch-de-spec-bcrd1w-20261211
+    loc: line 32
+    quote: BHZRCR          Carbon Power Brush
+    v: BHZRCR
+    conf: high
+    note: "Optional equipment."
+- category: other
+  name: Side brush
+  part_number:
+    src: bosch-de-spec-bcrd1w-20261211
+    loc: line 35
+    quote: BHZRSB          Seitenbürste
+    v: BHZRSB
+    conf: high
+    note: "Optional equipment."
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    src: bosch-de-spec-bcrd1w-20261211
+    loc: line 33
+    quote: BHZRF12         Filter
+    v: BHZRF12
+    conf: high
+    note: "Optional equipment."
+- kind: mop_pad
+  name: Mop pads
+  part_number:
+    src: bosch-de-spec-bcrd1w-20261211
+    loc: line 34
+    quote: BHZRMP12        Pads für Wischmopp
+    v: BHZRMP12
+    conf: high
+    note: "Optional equipment."
+- kind: filter
+  name: Foam filter
+  part_number:
+    src: bosch-de-spec-bcrd1w-20261211
+    loc: line 36
+    quote: BHZRSFD         Schwammfilter
+    v: BHZRSFD
+    conf: high
+    note: "Optional equipment."
+maintenance:
+- task: Empty the service station bin
+  steps:
+  - Press the release and lift the bin out of the station. Pull the lever up to open the bottom flap and empty the bin.
+  - Check that both the robot and the station have their bins and filters in place before use.
+  refs:
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1141
+    quote: '  pliance returns to its starting position.      Emptying the station dust container'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1142
+    quote: '  If the cleaning robot started from the sta-    1. Press the release button and lift the dust'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1143
+    quote: '  tion, it automatically returns to the sta-        container out of the service station.'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1145
+    quote: Charging the appliance                           2. Pull the locking lever upwards.
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1147
+    quote: '   The appliance is charged at the station.         The bottom flap of the dust container'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1148
+    quote: '   Only charge the appliance in the temper-         opens.'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1149
+    quote: '   ature range between 10 °C and 40 °C.          3. Empty the dust container.'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 952
+    quote: '                                 Never operate the appliance without a            Place the station on a hard surface in or-'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 953
+    quote: '                                 dust container and filter.                       der to be able to use all the functions of'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 954
+    quote: '                                 Never operated the service station               the appliance.'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 955
+    quote: '                                 without a dust container or filter.              Place the station directly against the wall.'
+- task: Wipe the robot with a soft cloth
+  steps:
+  - Use a soft cloth alone. Avoid cleaning products, alcohol, abrasive cloths and sharp or metal tools.
+  refs:
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1204
+    quote: 'Requirement: The appliance is receiving                                                 Do not use abrasive cloths or cleaning'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1205
+    quote: signals from the WLAN home network (Wi-                                                 agents.
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1206
+    quote: Fi) at its installation location.                                                       Do not use cleaning agents containing
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1207
+    quote: 1. Scan the following QR code.                                                          alcohol or spirits.
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1208
+    quote: '      Fig. 14                                                                           Only clean the appliance with a soft cloth'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1209
+    quote: '   You can install the Home Connect app                                                 without any cleaning agent.'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1210
+    quote: '   and connect your appliance via the QR                                                Do not use any sharp, pointed or metal'
+  - src: bosch-bcrd1w-guide-20261230-583
+    loc: line 1211
+    quote: '   code.                                                                                objects.'
+specs:
+  dimensions:
+    v: 96x353x351 mm
+    src: bosch-de-bcrd1w
+    loc: lines 97 and 98, model line 44
+    quote: Abmessungen des Gerätes (H x B x T) 96x353x351 mm
+    conf: high
+  suction_pa:
+    v: '11000'
+    unit: Pa
+    src: bosch-de-bcrd1w
+    loc: lines 108 and 109, model line 44
+    quote: Maximaler Saugdruck 11000 Pa
+    conf: high
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: bosch-de-bcrd1w
+    loc: lines 119 and 120, model line 44
+    quote: Staubbehältervolumen Robot 0.4 l
+    conf: high
+  water_tank_capacity:
+    v: '220'
+    unit: ml
+    src: bosch-de-bcrd1w
+    loc: lines 121 and 122, model line 44
+    quote: Wassertankvolumen Robot 220 ml
+    conf: high

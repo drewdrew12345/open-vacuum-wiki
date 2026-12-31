@@ -1,0 +1,43 @@
+kind: model
+id: tineco-carpet-one-cruiser
+brand: tineco
+family: tineco-carpet-one-cruiser-series
+name: Tineco Carpet One Cruiser
+model_number:
+  v: CARPET ONE CRUISER
+  src: tineco-p4-carpet-one-cruiser
+  loc: line 1
+  quote: '    CARPET ONE CRUISER'
+  conf: high
+type: carpet_cleaner
+subtype: upright_extractor
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Sponge Filter
+  standard_fit:
+    src: tineco-p4-carpet-one-cruiser
+    loc: line 454
+    quote: '                                       Sponge Filter'
+    v: Sponge Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean up after use
+  steps:
+  - Clean and completely dry the tank, filters, brush roller, roller cover and two-in-one nozzle after each cleaning session.
+  refs:
+  - src: tineco-p4-carpet-one-cruiser
+    loc: line 836
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry the water tank, filters, brush
+  - src: tineco-p4-carpet-one-cruiser
+    loc: line 837
+    quote: '       roller, brush roller cover, 2 in 1 nozzle completely after each use.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-carpet-one-cruiser
+status: stub

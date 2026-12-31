@@ -1,0 +1,150 @@
+kind: model
+tier: A
+id: karcher-9-841-369-0
+brand: karcher
+name: Kärcher BD 50/50 C Bp Classic + Wet 9.841-369.0
+model_number:
+  v: '9.841-369.0'
+  src: karcher-live-9-841-369-0-20261211
+  loc: line 45
+  quote: 'Order number: 9.841-369.0'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor scrubber
+  src: karcher-live-9-841-369-0-20261211
+  loc: line 45 and title
+  quote: 'Order number: 9.841-369.0'
+  conf: high
+subtype: compact
+region: US
+specs:
+  sound_dba:
+    v: '66'
+    unit: dB(A)
+    src: karcher-auto-9-841-369-0
+    loc: line 57, model line 45
+    quote: Sound pressure level (dB(A))     66
+    conf: high
+  dimensions:
+    v: 47 x 21 x 39
+    unit: in
+    src: karcher-auto-9-841-369-0
+    loc: line 58, model line 45
+    quote: Dimensions (L x W x H) (in)     47 x 21 x 39
+    conf: high
+listed_attributes:
+- label: Drive type
+  value: Pad-assist
+- label: Vacuum working width ( in )
+  value: '33.5'
+- label: Fresh / waste water tank ( gal )
+  value: 13.2 / 13.2
+- label: Battery ( V / Ah )
+  value: 24 / 105
+- label: Battery runtime ( h )
+  value: '3'
+- label: Brush speed ( rpm )
+  value: '155'
+- label: Brush contact pressure ( lb )
+  value: 59 - 62
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/bd-50-50-c-bp-classic-wet-p98413690
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 9.841-369.0
+  - BD 50/50 C Bp Classic + Wet
+sources:
+- karcher-accessory-63690790-us-20261230
+- karcher-accessory-63690780-us-20261230
+- karcher-auto-9-841-369-0
+- karcher-live-9-841-369-0-20261211
+- karcher-accessory-44440150-us-20261230
+- karcher-accessory-47774010-us-20261230
+- karcher-accessory-49050270-us-20261230
+- karcher-accessory-50354880-us-20261230
+- karcher-accessory-62730230-us-20261230
+- karcher-accessory-69800770-us-20261230
+- karcher-accessory-69800780-us-20261230
+status: stub
+family: karcher-9-841-369-0-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: scrub_pad
+  name: Green pad
+  part_number:
+    v: 6.369-078.0
+    src: karcher-accessory-63690780-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 6.369-078.0'
+    conf: high
+- kind: scrub_pad
+  name: Red pad
+  part_number:
+    v: 6.369-079.0
+    src: karcher-accessory-63690790-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 6.369-079.0'
+    conf: high
+- kind: squeegee_blade
+  name: Oil-resistant squeegee blades for 900 mm V-shaped squeegees
+  part_number:
+    v: 6.273-023.0
+    src: karcher-accessory-62730230-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 6.273-023.0'
+    conf: high
+parts:
+- name: Suction hose for removing water from corners or containers
+  category: attachment
+  part_number:
+    v: 4.444-015.0
+    src: karcher-accessory-44440150-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 4.444-015.0'
+    conf: high
+- name: Straight squeegee
+  category: squeegee
+  part_number:
+    v: 4.777-401.0
+    src: karcher-accessory-47774010-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 4.777-401.0'
+    conf: high
+- name: Soft polishing disc brush, 20.08 in
+  category: other
+  part_number:
+    v: 4.905-027.0
+    src: karcher-accessory-49050270-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 4.905-027.0'
+    conf: high
+- name: Homebase adapter
+  category: attachment
+  part_number:
+    v: 5.035-488.0
+    src: karcher-accessory-50354880-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 5.035-488.0'
+    conf: high
+- name: Double hook
+  category: attachment
+  part_number:
+    v: 6.980-077.0
+    src: karcher-accessory-69800770-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 6.980-077.0'
+    conf: high
+  notes: Requires Homebase adapter 5.035-488.0.
+- name: Mop clip
+  category: attachment
+  part_number:
+    v: 6.980-078.0
+    src: karcher-accessory-69800780-us-20261230
+    loc: line 43, device list 9.841-369.0
+    quote: 'Order number: 6.980-078.0'
+    conf: high
+  notes: Requires Homebase adapter 5.035-488.0.

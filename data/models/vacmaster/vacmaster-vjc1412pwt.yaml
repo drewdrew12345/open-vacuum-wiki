@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: vacmaster-vjc1412pwt
+brand: vacmaster
+name: Vacmaster 14g Wet/Dry Vac
+model_number:
+  v: VJC1412PWT
+  src: vacmaster-vjc1412pwt-oem-20261210
+  quote: '       VJC1412PWT 0201'
+  conf: high
+  loc: line 11
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '14'
+    src: vacmaster-vjc1412pwt-oem-20261210
+    loc: line 9
+    quote: '             14 Gallon'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vjc1412pwt-oem-20261210
+    loc: line 367
+    quote: This Wet/Dry Vac has blowing capabilities. To use the blower feature follow the instructions listed.
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vjc1412pwt-oem-20261210
+status: stub
+family: vacmaster-vjc1412pwt-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dust Bag
+  standard_fit:
+    src: vacmaster-vjc1412pwt-oem-20261210
+    loc: line 192
+    quote: '                      E       Dust Bag………………………………… 2'
+    v: Dust Bag
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vjc1412pwt-oem-20261210
+    loc: line 199
+    quote: '                      L       Cartridge Filter…………………..…..…... 1'
+    v: Cartridge Filter
+    conf: high
+- kind: filter
+  name: Foam Sleeve
+  standard_fit:
+    src: vacmaster-vjc1412pwt-oem-20261210
+    loc: line 201
+    quote: '                      N       Foam Sleeve.......…………………….….. 1'
+    v: Foam Sleeve
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vjc1412pwt-oem-20261210
+    loc: line 453
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 4)
+  - src: vacmaster-vjc1412pwt-oem-20261210
+    loc: line 454
+    quote: 3. Allow filter to air dry before installing and using again.

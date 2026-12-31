@@ -1,0 +1,89 @@
+kind: model
+tier: B
+id: numatic-nbv240nx
+brand: numatic
+name: Numatic NBV240NX HEPA
+model_number:
+  v: NBV240NX
+  src: numatic-auto-nbv240nx
+  loc: JSON-LD
+  quote: 'title: NBV240NX HEPA'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Cordless Range
+  src: numatic-auto-nbv240nx
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Cordless Range > NBV240NX HEPA'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Cordless Range' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  weight_kg:
+    v: '8.1'
+    unit: kg
+    src: numatic-auto-nbv240nx
+    loc: spec table
+    quote: 'Weight: 8.1 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 360 mm x 370 mm x 380 mm
+    src: numatic-auto-nbv240nx
+    loc: spec table
+    quote: 'Dimensions: 360 mm x 370 mm x 380 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Type H14 (EN1822)
+    src: numatic-auto-nbv240nx
+    loc: spec table
+    quote: 'Filter Type: Type H14 (EN1822)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '80'
+    unit: min
+    src: numatic-auto-nbv240nx
+    loc: spec table
+    quote: 'Runtime: Lo 80 mins / Hi 50 mins'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "Lo setting; the same row prints 'Hi 50 mins'"
+  charge_time_h:
+    v: '2'
+    unit: h
+    src: numatic-auto-nbv240nx
+    loc: spec table
+    quote: 'Recharge Time: 80% = 1 Hour / 100% = 2 Hour'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "to 100%; the same row prints '80% = 1 Hour'"
+listed_attributes:
+- label: Power
+  value: 36 V
+- label: Suction
+  value: 1200 mm
+- label: Capacity
+  value: 9 L
+- label: Vacuum Motor
+  value: 1 x 350 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/nbv240nx-hepa/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NBV240NX
+sources:
+- numatic-auto-nbv240nx
+status: partial

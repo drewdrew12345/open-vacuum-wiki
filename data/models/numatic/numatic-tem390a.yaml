@@ -1,0 +1,85 @@
+kind: model
+tier: B
+id: numatic-tem390a
+brand: numatic
+name: Numatic TradeLine TEM390A
+model_number:
+  v: TEM390A
+  src: numatic-auto-tem390a
+  loc: JSON-LD
+  quote: 'title: TradeLine TEM390A'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: L + M Class Vacuums
+  src: numatic-auto-tem390a
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > L + M Class Vacuums > TradeLine TEM390A'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: maker's category only; 'L + M Class Vacuums' does not name a machine type and no cached text for
+    this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged
+    in truth audit 17)
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-tem390a
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '14.3'
+    unit: kg
+    src: numatic-auto-tem390a
+    loc: spec table
+    quote: 'Weight: 14.3 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 400 mm x 450 mm x 1010 mm
+    src: numatic-auto-tem390a
+    loc: spec table
+    quote: 'Dimensions: 400 mm x 450 mm x 1010 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Type H13 (EN1822)
+    src: numatic-auto-tem390a
+    loc: spec table
+    quote: 'Filter Type: Type H13 (EN1822)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Vacuum Motor
+  value: 1 x 620 W
+- label: Capacity
+  value: 18 L
+- label: Cleaning Range
+  value: 28 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2500 mm
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/tradeline-tem390a/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - TEM390A
+sources:
+- numatic-auto-tem390a
+status: partial

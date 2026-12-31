@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: irobot-y054020
+brand: irobot
+name: iRobot Roomba Combo 2 Essential robot + AutoEmpty dock Y054020
+model_number:
+  v: Y054020
+  src: irobot-us-y054020-20261211
+  loc: line 65
+  quote: 'Item # Y054020 y054020'
+  conf: high
+type: robot
+type_basis:
+  v: robot
+  src: irobot-us-y054020-20261211
+  loc: line 65 and title
+  quote: 'Item # Y054020 y054020'
+  conf: high
+maintenance:
+- task: Wash the mop pad after each job
+  steps:
+  - Wash the pad after every job in cold, warm or hot water, by hand.
+  - Swap in a new pad after 30 washes.
+  refs:
+  - src: irobot-us-y054020-20261211
+    loc: line 193, answer to line 192
+    quote: A. Yes, the mop pad is washable. It should be cleaned after each job in cold, warm, or hot water by hand. The pad should be replaced after 30 washes for best performance.
+sources:
+- irobot-part-4850948-20261230
+- irobot-wayback-y054020-20250123
+- irobot-us-y054020-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: irobot-y054020-family
+specs:
+  weight_lb:
+    v: '6.2'
+    unit: lb
+    src: irobot-wayback-y054020-20250123
+    loc: line 179, model line 73
+    quote: 'Robot Weight (lb): 6.2'
+    conf: high
+  dimensions:
+    v: 13.2 (L) x 13.2 (W) x 3.3 (H)
+    unit: in
+    src: irobot-wayback-y054020-20250123
+    loc: line 180, model line 73
+    quote: 'Robot Dimensions (in): 13.2 (L) x 13.2 (W) x 3.3 (H)'
+    conf: high
+  battery:
+    v: 2600 mAh Li-Ion
+    src: irobot-wayback-y054020-20250123
+    loc: line 181, model line 73
+    quote: 'Battery Type: 2600 mAh Li-Ion'
+    conf: high
+parts:
+- name: Battery
+  category: battery
+  part_number:
+    v: '4850948'
+    src: irobot-part-4850948-20261230
+    loc: line 94, fit name line 122
+    quote: 'Item # 4850948 4850948'
+    conf: high

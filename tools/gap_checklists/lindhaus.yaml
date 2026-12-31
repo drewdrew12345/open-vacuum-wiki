@@ -1,0 +1,400 @@
+# lindhaus family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: lindhaus
+note: 'Family checklist for Lindhaus (Lindhaus srl, Padova). Built 2026-11-05 to fill gaps beyond the ~30 current-US pages already in data/models/lindhaus/. Discovery from:
+  live lindhaus.com/us/product pages for RX eco Force, LS50 Hybrid, LW44/LW52 Flexy, PB L-ion / PB15e, and HF6 eco FORCE (these were missing from the wiki; gap_sources title_require
+  previously dropped RX-only titles); ManualsLib Lindhaus Vacuum Cleaner brand index (product names / titles only) for historic Valzer New Age / HEPA, Aria / Elite / Platinum,
+  DP-5 backpacks, RX 380E/450E/500E/Hepa, Dynamic ELECTRONIC, Activa Evolution/Pro/Eso, CH Pro / CHpro widths, Health Care, Sissy/F5; dealer listing titles for Valzer 5 (Carmen''s,
+  discontinued) and HCpro 12 (Ristenbatt archive). Valzer L-ION (All Things Clean dealer title) is NOT added as a new page: it is the same cordless machine as existing lindhaus-valzer-digital
+  (aliases Valzer Digital Pro L-ion / Valzer L-ion Digital Pro, model 26 11 10) and lindhaus-lb3-l-ion-digital-pro.   Diamante 300/380 ManualsLib rows covered by existing lindhaus-diamante.
+  Dynamic eco FORCE 300e/380e/450e and Healthcare pro eco Force already present. Manua.ls Lindhaus URL 404; Amazon titles empty; DirectIndustry 403; Wayback CDX noisy/502.
+  Coverage 2 (2026-11-06): 9 further Tier C stubs from the OEM 2026 USA full-line PDF, live US LW30/LW38 eco FORCE page (LW38 width was missing), live FR LW30 L-ion page, Wayback snapshot of the dropped US LB4 L-ion Superleggera page (CDX of /us/product/*), and PAL''s Sewing & Vacuum dealer titles (Robby robot; discontinued Karisma L-Ion Digital Pro; Activa 30). ManualsLib HTTP 403 this run (not bypassed); Manua.ls redirected to homepage; Amazon 200 with no Lindhaus titles; DirectIndustry robots.txt 403; Wayback CDX for karisma/robby empty. Valzer L-ION still not duplicated (same 26 11 10 as valzer-digital / lb3-l-ion-digital-pro). Every new row is Tier C: model name as printed, a type only where the cited source clearly names upright/scrubber/canister/trolley/backpack/robot, never retailer specs.
+  Coverage 3 (2026-11-18 ET; store folder lindhaus-coverage-3-2026-11-18/ is a UTC stamp): 8 further Tier C stubs from Wayback id_ captures of historic www.lindhaus.it OEM pages (Letizia HEPA CLASS A++; HF6 HEPA; HF6 pro; HF6 plus; LW30pro; LW38pro; HEALTHCARE Pro 320; Activa 30 pro). Live lindhaus.com sitemap and 2026 USA / 2026 IT domestic / 2025 IT professional full-line PDFs had no new names. Type only from a contiguous exact-model form-factor quote (HF6 HEPA canister; HF6 pro/plus aspirapolvere a carrello; LW30pro/LW38pro Scrubber Drier; Activa 30 pro upright); Letizia and HEALTHCARE Pro 320 stay type unknown. Held: Lindwash 30 Class A vs lavinia-30 (no printed same-machine mapping); Linda HEPA CLASS A++ vs linda-hepa-eco-7; Aria Red Elite vs aria-elite; Robby evo vs robby; Valzer HEPA Class A vs valzer-hepa; LW 30 Domestico vs lavinia-30/lw30. ManualsLib/manuals.plus/fccid.io/device.report HTTP 403; www.fcc.gov and www.directindustry.com robots.txt 403; iFixit /Search and Wikipedia /w/api.php disallowed; Manua.ls /lindhaus redirected to homepage; Wikipedia /wiki/Lindhaus 404; Vacuums R-Us API empty; Amazon titles of existing machines only — not bypassed. Every new row is Tier C; no specs; no inheritance.'
+sources:
+  lindhaus-dealer-carmens-valzer-5:
+    kind: retailer_listing
+    era: historic
+    url: https://carmensvacuum.com/products/lindhaus-valzer-5-class-a-upright-vacuum-cleaner
+  lindhaus-dealer-ristenbatt-healthcarepro-hcpro12:
+    kind: retailer_listing
+    era: historic
+    url: https://www.ristenbatt.com/xcart/Lindhaus-HEALTHCAREpro-HEPA-Vacuum-Cleaner.html
+  lindhaus-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/lindhaus/vacuum-cleaner.html
+  lindhaus-us-hf6-eco-force:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/hf6/
+  lindhaus-us-ls50-hybrid:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/ls50-hybrid/
+  lindhaus-us-lw44-easy-flexy:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/lw44-easy-flexy/
+  lindhaus-us-lw44-lw52-flexy:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/lw44-flexy-lw52-flexy/
+  lindhaus-us-pb12-pb14-l-ion-qr:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/pb12-pb14-l-ion-quick-release/
+  lindhaus-us-pb12e-pb14e-pb15e:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/pb12e-pb14e/
+  lindhaus-us-pb14e-l-ion:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/pb14e-l-ion/
+  lindhaus-us-rx-eco-force:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/rx-eco-force/
+  lindhaus-dealer-allthingsclean-valzer-l-ion:
+    kind: retailer_listing
+    era: current
+    url: https://allthingsclean.com/products/valzer-l-ion-digital-pro
+  lindhaus-us-full-line-2026:
+    kind: maker_document
+    era: both
+    url: https://lindhaus.com/wp-content/uploads/2026/01/Full-line-2026-USA-web.pdf
+  lindhaus-us-lw30-lw38-eco-force-20261106:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/us/product/lw30-lw38-eco-force/
+  lindhaus-fr-lw30-l-ion:
+    kind: maker_document
+    era: current
+    url: https://lindhaus.com/fr/produit/lw30-l-ion/
+  lindhaus-wayback-us-lb4-l-ion-superleggera-20260509:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260509171414/https://lindhaus.com/us/product/lb4-l-ion-superleggera/
+  lindhaus-wayback-cdx-us-product-20261106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=lindhaus.com/us/product/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000
+  lindhaus-dealer-pals-lindhaus-20261106:
+    kind: retailer_listing
+    era: both
+    url: https://www.palssewvac.com/lindhaus
+  lindhaus-dealer-pals-robby:
+    kind: retailer_listing
+    era: historic
+    url: https://www.palssewvac.com/product-page/lindhaus-robby-robotic-sweeper-and-mop
+  lindhaus-dealer-pals-activa-30:
+    kind: retailer_listing
+    era: historic
+    url: https://www.palssewvac.com/product-page/lindhaus-activa-30
+  lindhaus-wayback-it-letizia-hepa-class-a-20140415:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20140415192808id_/http://www.lindhaus.it:80/en/prodotti/healthcare-domestic-line/letizia-hepa-clas-aplusplus/
+  lindhaus-wayback-it-hf6-hepa-20100309:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20100309051735id_/http://www.lindhaus.it:80/eng/14-HF6_HEPA.php
+  lindhaus-wayback-it-hf6-pro-plus-20100210:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20100210074216id_/http://www.lindhaus.it:80/ita/4-HF6_pro_-_HF6_plus.php
+  lindhaus-wayback-it-lw30pro-lw38pro-20100309:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20100309051751id_/http://www.lindhaus.it:80/eng/59-LW30pro_-_LW38pro.php
+  lindhaus-wayback-it-healthcare-pro-320-20130122:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130122062019id_/http://www.lindhaus.it:80/fr/prodotti/professionale/healthcare-pro-320/
+  lindhaus-wayback-it-activa-30pro-20131004:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20131004030246id_/http://www.lindhaus.it:80/en/prodotti/professionale/activa-30pro/
+  lindhaus-wayback-it-eng-product-php-20071124:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20071124123609id_/http://www.lindhaus.it:80/eng/product.php
+  lindhaus-wayback-cdx-www-lindhaus-it-20261118:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lindhaus.it&matchType=prefix&from=19980101&to=20151231&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000
+families:
+- family: RX dual-motor commercial uprights (eco FORCE + historic)
+  models:
+  - model: RX eco FORCE 380e
+    name: Lindhaus RX eco FORCE 380e
+    src:
+    - lindhaus-us-rx-eco-force
+    - lindhaus-manualslib-vacuum-cleaner
+  - model: RX eco FORCE 450e
+    name: Lindhaus RX eco FORCE 450e
+    src:
+    - lindhaus-us-rx-eco-force
+    - lindhaus-manualslib-vacuum-cleaner
+  - model: RX eco FORCE 500e
+    name: Lindhaus RX eco FORCE 500e
+    src:
+    - lindhaus-us-rx-eco-force
+    - lindhaus-manualslib-vacuum-cleaner
+  - model: RX 380E
+    name: Lindhaus RX 380E
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: RX 450E
+    name: Lindhaus RX 450E
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: RX 500E
+    name: Lindhaus RX 500E
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: RX Hepa
+    name: Lindhaus RX Hepa
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: RX eco FORCE 380ee
+    name: Lindhaus RX eco FORCE 380ee
+    src: lindhaus-manualslib-vacuum-cleaner
+- family: LS wide-area uprights (Hybrid)
+  models:
+  - model: LS50 Hybrid
+    name: Lindhaus LS50 Hybrid
+    src:
+    - lindhaus-us-ls50-hybrid
+    - lindhaus-manualslib-vacuum-cleaner
+- family: LW Flexy scrubber-driers (missing current US)
+  models:
+  - model: LW44 easy Flexy
+    name: Lindhaus LW44 easy Flexy
+    src: lindhaus-us-lw44-easy-flexy
+  - model: LW44 Flexy
+    name: Lindhaus LW44 Flexy
+    src: lindhaus-us-lw44-lw52-flexy
+  - model: LW52 Flexy
+    name: Lindhaus LW52 Flexy
+    src: lindhaus-us-lw44-lw52-flexy
+  - model: LW38 eco FORCE
+    name: Lindhaus LW38 eco FORCE
+    src: lindhaus-us-lw30-lw38-eco-force-20261106
+  - model: LW30 L-ion
+    name: Lindhaus LW30 L-ion
+    src: lindhaus-fr-lw30-l-ion
+  - model: LW30pro
+    name: Lindhaus LW30pro
+    src:
+    - lindhaus-wayback-it-lw30pro-lw38pro-20100309
+    - lindhaus-wayback-it-eng-product-php-20071124
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+  - model: LW38pro
+    name: Lindhaus LW38pro
+    src:
+    - lindhaus-wayback-it-lw30pro-lw38pro-20100309
+    - lindhaus-wayback-it-eng-product-php-20071124
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+  unconfirmed:
+  - Lindwash 30 Class A / LindWash 30 Class A / LW 30 Domestico — historic domestic scrubber names on www.lindhaus.it; 10.2 kg / 14 cm dual-direction specs match existing lindhaus-lavinia-30 but no printed same-machine mapping; not aliased
+- family: LB4 backpack Superleggera (L-ion non-Digital-Pro)
+  models:
+  - model: LB4 L-ion Superleggera
+    name: Lindhaus LB4 L-ion Superleggera
+    src:
+    - lindhaus-wayback-us-lb4-l-ion-superleggera-20260509
+    - lindhaus-us-full-line-2026
+    - lindhaus-wayback-cdx-us-product-20261106
+- family: PB power brushes (missing current US SKUs)
+  models:
+  - model: PB12 -PB14 L-ion Quick release
+    name: Lindhaus PB12 -PB14 L-ion Quick release
+    src: lindhaus-us-pb12-pb14-l-ion-qr
+  - model: PB14e L-ion
+    name: Lindhaus PB14e L-ion
+    src: lindhaus-us-pb14e-l-ion
+  - model: PB15e
+    name: Lindhaus PB15e
+    src: lindhaus-us-pb12e-pb14e-pb15e
+  unconfirmed:
+  - PB 12 / PB 14 / PB12-dcs / PB14-PRO / PB14e LED / M30e / M38e power-nozzle ManualsLib rows (attachments; existing pb12e / pb14e-dcs cover current corded SKUs)
+- family: HF6 canister / trolley (eco FORCE non-Pro page)
+  models:
+  - model: HF6 eco FORCE
+    name: Lindhaus HF6 eco FORCE
+    src: lindhaus-us-hf6-eco-force
+  - model: HF6 HEPA
+    name: Lindhaus HF6 HEPA
+    src:
+    - lindhaus-wayback-it-hf6-hepa-20100309
+    - lindhaus-wayback-it-eng-product-php-20071124
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+  - model: HF6 pro
+    name: Lindhaus HF6 pro
+    src:
+    - lindhaus-wayback-it-hf6-pro-plus-20100210
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+  - model: HF6 plus
+    name: Lindhaus HF6 plus
+    src:
+    - lindhaus-wayback-it-hf6-pro-plus-20100210
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+- family: Valzer / Karisma compact uprights (historic + dealer names)
+  models:
+  - model: Valzer New Age
+    name: Lindhaus Valzer New Age
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Valzer HEPA
+    name: Lindhaus Valzer HEPA
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Valzer 5
+    name: Lindhaus Valzer 5
+    src: lindhaus-dealer-carmens-valzer-5
+  - model: Valzer
+    name: Lindhaus Valzer
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Karisma L-Ion Digital Pro
+    name: Lindhaus Karisma L-Ion Digital Pro
+    src: lindhaus-dealer-pals-lindhaus-20261106
+  unconfirmed:
+  - Valzer L-ION / Valzer L-ion Digital Pro dealer titles — same machine as existing lindhaus-valzer-digital (aliases Valzer Digital Pro L-ion / Valzer L-ion Digital Pro) and
+    lindhaus-lb3-l-ion-digital-pro (model 26 11 10); not duplicated
+  - Valzer HEPA Class A (www.lindhaus.it Class A marketing name; HOLD vs existing lindhaus-valzer-hepa)
+- family: Aria domestic multifunction vacuums (historic)
+  models:
+  - model: ARIA
+    name: Lindhaus ARIA
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: ARIA ELITE
+    name: Lindhaus ARIA ELITE
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: ARIA PLATINUM
+    name: Lindhaus ARIA PLATINUM
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Aria Elite 141119E
+    name: Lindhaus Aria Elite 141119E
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Aria Platinum 141119P
+    name: Lindhaus Aria Platinum 141119P
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Aria Platinum 141120P
+    name: Lindhaus Aria Platinum 141120P
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Aria Platinum 141121P
+    name: Lindhaus Aria Platinum 141121P
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: LETIZIA HEPA CLASS A++
+    name: Lindhaus LETIZIA HEPA CLASS A++
+    src:
+    - lindhaus-wayback-it-letizia-hepa-class-a-20140415
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+  unconfirmed:
+  - Aria 14 11 20 / Aria 141120E / Aria 141121E SKU-only ManualsLib rows (opaque vs ARIA / ELITE / PLATINUM family pages)
+  - Aria Red Elite (www.lindhaus.it dealer-line page / related-product only; empty DE capture; HOLD vs existing lindhaus-aria-elite; not aliased)
+  - ARIA Platinum Class A (historic Class A marketing name; HOLD vs existing lindhaus-aria-platinum)
+- family: Activa single-motor uprights (historic variants)
+  models:
+  - model: Activa Evolution
+    name: Lindhaus Activa Evolution
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Activa Pro
+    name: Lindhaus Activa Pro
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: activa eso 30-38
+    name: Lindhaus Activa Eso 30-38
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: Activa 30
+    name: Lindhaus Activa 30
+    src: lindhaus-dealer-pals-activa-30
+  - model: Activa 30 pro
+    name: Lindhaus Activa 30 pro
+    src:
+    - lindhaus-wayback-it-activa-30pro-20131004
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+  unconfirmed:
+  - Activa Series umbrella ManualsLib labels without a distinct model number beyond Activa 30 / Evolution / Pro / Eso / Platinum / Activa 30 pro
+- family: Dynamic ELECTRONIC uprights (pre–eco FORCE)
+  models:
+  - model: DYNAMIC 300 ELECTRONIC
+    name: Lindhaus Dynamic 300 ELECTRONIC
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: DYNAMIC 380 ELECTRONIC
+    name: Lindhaus Dynamic 380 ELECTRONIC
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: DYNAMIC 450 ELECTRONIC
+    name: Lindhaus Dynamic 450 ELECTRONIC
+    src: lindhaus-manualslib-vacuum-cleaner
+- family: CH Pro / CHpro dual-motor uprights (historic widths)
+  models:
+  - model: CH Pro 12
+    name: Lindhaus CH Pro 12
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: CH Pro 14
+    name: Lindhaus CH Pro 14
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: CHpro 30
+    name: Lindhaus CHpro 30
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: CHpro 38
+    name: Lindhaus CHpro 38
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: CHpro 45
+    name: Lindhaus CHpro 45
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: CH pro eF 30
+    name: Lindhaus CH pro eF 30
+    src: lindhaus-us-full-line-2026
+  - model: CH pro eF 45
+    name: Lindhaus CH pro eF 45
+    src: lindhaus-us-full-line-2026
+- family: Healthcare / Health Care historic names
+  models:
+  - model: Health Care
+    name: Lindhaus Health Care
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: HealthCare PRO
+    name: Lindhaus HealthCare PRO
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: HCpro 12
+    name: Lindhaus HCpro 12
+    src: lindhaus-dealer-ristenbatt-healthcarepro-hcpro12
+  - model: HEALTHCARE Pro 320
+    name: Lindhaus HEALTHCARE Pro 320
+    src:
+    - lindhaus-wayback-it-healthcare-pro-320-20130122
+    - lindhaus-wayback-cdx-www-lindhaus-it-20261118
+  unconfirmed:
+  - HEALTHCARE pro 300e / 380e ManualsLib rows — likely width/marketing variants of Healthcare / HPro line already covered by lindhaus-hpro-12 / lindhaus-hpro-14
+  - Linda HEPA CLASS A++ (www.lindhaus.it domestic heading; HOLD vs existing lindhaus-linda-hepa-eco-7; no printed same-machine mapping)
+- family: DP-5 backpacks
+  models:
+  - model: DP-5
+    name: Lindhaus DP-5
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: DP-5 HEPA
+    name: Lindhaus DP-5 HEPA
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: DP5 evolution
+    name: Lindhaus DP5 evolution
+    src: lindhaus-us-full-line-2026
+- family: Sissy / F5 historic domestic
+  models:
+  - model: Sissy eco 5-F5
+    name: Lindhaus Sissy eco 5-F5
+    src: lindhaus-manualslib-vacuum-cleaner
+  - model: F5
+    name: Lindhaus F5
+    src: lindhaus-manualslib-vacuum-cleaner
+- family: Robby domestic robot (dealer)
+  models:
+  - model: Robby
+    name: Lindhaus Robby
+    src: lindhaus-dealer-pals-robby
+  unconfirmed:
+  - Robby evo (2023 Wayback lindhaus.com page; same machine as existing lindhaus-robby; not duplicated)
+excluded:
+- Neutrolux / Depurair / Sterilair / Actiplus / Actistrong / Pure Power chemicals and Textile (gap_sources exclude; not vacuum machines)
+- Manua.ls Lindhaus vacuum URL 404 from this host (coverage 2 recapture: both /lindhaus and /vacuum-cleaners/lindhaus redirected to the Manua.ls homepage)
+- Amazon.com Lindhaus search HTML had no extractable listing titles from this host (coverage 2 recapture: HTTP 200, no captcha, still no Lindhaus titles)
+- Wayback CDX lindhaus.com/* returned 502 in coverage 1; coverage 2 /us/product/* CDX listed the dropped LB4 L-ion Superleggera slug (snapshot used). CDX for *karisma* and *robby* returned empty (0 bytes)
+- ManualsLib brand index HTTP 403 this run (not bypassed); coverage-1 vacuum-cleaner index not recaptured
+- DirectIndustry robots.txt HTTP 403 this run (not bypassed); Letizia HEPA Class A++ captured from archived lindhaus.it in coverage 3
+- Coverage 3 (2026-11-18): ManualsLib / manuals.plus / fccid.io / device.report HTTP 403; www.fcc.gov and www.directindustry.com robots.txt 403; iFixit /Search and Wikipedia /w/api.php disallowed; Manua.ls /lindhaus homepage redirect; Wikipedia /wiki/Lindhaus 404; Vacuums R-Us Lindhaus API empty; Amazon titles of already-listed machines only — none bypassed
+- Live US slug healthcare-eco-force titles Healthcare pro eco Force (covered by hpro-12 / hpro-14); LW30 eco FORCE covered by lindhaus-lw30; CH pro eF 38 covered by lindhaus-ch-pro-eco-force; HealthCare Pro 30 (PAL's) covered by hpro-12 / hcpro-12; Diamante 300e/380e covered by lindhaus-diamante; LB4 Superleggera Straight Suction covered by lindhaus-lb4-electric
+- Roborock-/third-party manuals are out of brand scope

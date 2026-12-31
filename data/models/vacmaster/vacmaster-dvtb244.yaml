@@ -1,0 +1,81 @@
+kind: model
+tier: A
+id: vacmaster-dvtb244
+brand: vacmaster
+name: Vacmaster Professional® 24V MAX Cordless Wet/Dry Vac
+model_number:
+  v: DVTB244
+  src: vacmaster-dvtb244-oem-20261210
+  quote: '                                    DVTB244 0201'
+  conf: high
+  loc: line 18
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-dvtb244-oem-20261210
+status: stub
+family: vacmaster-dvtb244-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '4'
+    unit: gal
+    conf: high
+    quote: '                              4 Gallon/ 4 Galones / 15 L'
+    src: vacmaster-dvtb244-oem-20261210
+    loc: line 16
+  blower:
+    src: vacmaster-dvtb244-oem-20261210
+    loc: line 659
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature, follow the
+    v: blowing capabilities
+    conf: high
+  voltage_v:
+    src: vacmaster-dvtb244-oem-20261210
+    loc: line 1
+    quote: '                                                                                         24V Cordless'
+    v: '24'
+    conf: high
+    unit: V
+    note: "Rating for the cordless vacuum."
+  power_configuration:
+    src: vacmaster-dvtb244-oem-20261210
+    loc: line 1
+    quote: '                                                                                         24V Cordless'
+    v: Cordless
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge Filter Assembly
+  part_number:
+    src: vacmaster-dvtb244-oem-20261210
+    loc: line 841
+    quote: ' 3     551346102         Cartridge Filter Assembly      1'
+    v: '551346102'
+    conf: high
+parts:
+- category: battery
+  name: Battery Pack
+  part_number:
+    src: vacmaster-dvtb244-oem-20261210
+    loc: line 851
+    quote: 12     211070122                 Battery Pack           1
+    v: '211070122'
+    conf: high
+maintenance:
+- task: Prepare for cleaning
+  steps:
+  - Switch off the vacuum and remove the battery pack before maintenance.
+  refs:
+  - src: vacmaster-dvtb244-oem-20261210
+    loc: line 735
+    quote: '       IMPORTANT!      BEFORE CLEANING YOUR VACUUM OR CARRYING OUT'
+  - src: vacmaster-dvtb244-oem-20261210
+    loc: line 736
+    quote: ANY MAINTENANCE, MAKE SURE THAT THE TOOL IS SWITCHED OFF AND REMOVE THE
+  - src: vacmaster-dvtb244-oem-20261210
+    loc: line 737
+    quote: BATTERY PACK TO PREVENT ACCIDENTAL START-UP.

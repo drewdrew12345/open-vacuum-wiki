@@ -1,0 +1,147 @@
+kind: model
+id: shark-rv2000
+brand: shark
+family: shark-ai-robot
+name: Shark AI Robot vacuum (RV2000 series, charging dock)
+model_number:
+  v: RV2000
+  src: shark-rv2000-guide
+  loc: p.28
+  quote: RV2000Series_IB_E_REV_Mv19_251203
+  conf: medium
+  note: the cover prints only "2000 Series"; the full series code comes from the guide's document code on the back page
+type: robot
+type_basis:
+  v: 'Robot Vacuum'
+  src: shark-rv2000-guide
+  loc: p.1
+  quote: 'Robot Vacuum'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: robot_vacuum
+region: US
+variants: []
+specs:
+  runtime_min:
+    v: '60'
+    unit: min
+    src: shark-rv2000-guide
+    loc: p.24
+    quote: 'Expected runtime: 60 minutes'
+    conf: high
+  charge_time_h:
+    v: '6'
+    unit: h
+    src: shark-rv2000-guide
+    loc: p.24
+    quote: 'Expected charging time: 6 hours'
+    conf: high
+consumables: []
+parts:
+- name: Charging dock
+  category: electrical
+  part_number:
+    v: XDCKRV2000
+    src: shark-rv2000-guide
+    loc: p.3
+    quote: XDCKRV2000 and use only battery
+    conf: high
+- name: Battery
+  category: battery
+  part_number:
+    v: RVBAT850A
+    src: shark-rv2000-guide
+    loc: p.3
+    quote: RVBAT850A. Use of batteries
+    conf: high
+issues:
+- symptom: Suction motor failure (CLEAN red + ! red flashing)
+  causes:
+  - cause: Full bin, dirty filter or blockage reducing suction
+    fix: Empty the dust bin, clean the filter and clear blockages.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.19
+    quote: Suction motor failure.
+- symptom: Side brush error
+  causes:
+  - cause: Side brush jammed by debris
+    fix: Clear debris from around the side brushes.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.19
+    quote: Side brush is stuck.
+- symptom: Brushroll error
+  causes:
+  - cause: Debris wrapped around the brushroll
+    fix: Open the brushroll door and remove debris.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.19
+    quote: Blockage in brushroll.
+- symptom: Cliff-sensor error
+  causes:
+  - cause: Dirty cliff sensors or robot on an edge
+    fix: Move the robot to a new spot and wipe its cliff sensors.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.19
+    quote: Cliff sensor error.
+- symptom: Drive wheel stuck
+  causes:
+  - cause: Debris wrapped around the wheel axles
+    fix: Clean the wheels and remove debris from the axles.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.19
+    quote: A drive wheel is stuck.
+- symptom: Robot cannot find the dock
+  causes:
+  - cause: Robot lost its position
+    fix: Pick the robot up and place it on the dock.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.19
+    quote: Robot cannot locate dock.
+maintenance:
+- task: Clean the dust-bin filter
+  interval: null
+  parts_needed: []
+  steps:
+  - Remove and empty the dust bin; clear the comb on the back of the bin.
+  - Pull the filter out by its tabs and tap it clean after each emptying.
+  - Rinse with water once a month and air-dry up to 24 hours before refitting.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.14
+    quote: the filter with water once a month
+  - src: shark-rv2000-guide
+    loc: p.14
+    quote: air-dry for up to 24 hours
+- task: Clear the brushroll
+  interval: null
+  parts_needed: []
+  steps:
+  - Push up the tabs on the brushroll door and lift it off.
+  - Lift out the brushroll, remove debris, refit flat end first and close the door.
+  - Replace the brushroll every 6 to 12 months or when worn.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.15
+    quote: Replace brushroll every 6 to 12 months
+- task: Clean sensors and charging contacts
+  interval: null
+  parts_needed: []
+  steps:
+  - Dust the sensors and contacts on the robot underside and the dock with a dry cloth.
+  refs:
+  - src: shark-rv2000-guide
+    loc: p.16
+    quote: CLEAN SENSORS AND CHARGING CONTACTS AS NEEDED.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-rv2000-guide
+status: partial
+todo:
+- Guide names replacement parts on p.18 without part numbers and prints no battery capacity, bin volume or suction figure; left empty.

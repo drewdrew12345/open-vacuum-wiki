@@ -1,0 +1,114 @@
+kind: model
+id: hoover-ch93619
+brand: hoover
+family: hoover-ch93619-series
+name: Hoover Commercial 40V Brushless Backpack Tool Only CH93619
+model_number:
+  v: CH93619
+  src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+  loc: line 4
+  quote: For use with model CH93619.
+  conf: high
+type: backpack
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: HEPA media final filter 2PK
+  part_number:
+    v: AH40006
+    src: hoover-auto-catalogue
+    loc: store record 8025397461143, fit list
+    quote: AH40006
+    conf: high
+  replacement_name:
+    v: HEPA Media Final Filter 2PK - Fits CH93619,CH34006, and CH93406
+    src: hoover-auto-catalogue
+    loc: store record 8025397461143, fit list
+    quote: HEPA Media Final Filter 2PK - Fits CH93619,CH34006, and CH93406
+    conf: high
+- kind: filter
+  name: Inlet filter
+  part_number:
+    v: '440009175'
+    src: hoover-auto-catalogue
+    loc: store record 8025397723287
+    quote: '440009175'
+    conf: high
+  replacement_name:
+    v: Inlet Filter - Fits CH93619, CH34006, CH93406
+    src: hoover-auto-catalogue
+    loc: store record 8025397723287
+    quote: Inlet Filter - Fits CH93619, CH34006, CH93406
+    conf: high
+- kind: bag
+  name: Allergen Filter Bag
+  standard_fit:
+    src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+    loc: line 207
+    quote: '          • Allergen Filter Bag'
+    v: Allergen Filter Bag
+    conf: high
+- kind: bag
+  name: Cloth Filter Bag
+  standard_fit:
+    src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+    loc: line 209
+    quote: '          • Cloth Filter Bag'
+    v: Cloth Filter Bag
+    conf: high
+parts:
+- category: battery
+  name: MPWR battery
+  part_number:
+    src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+    loc: line 179
+    quote: 'Commercial Battery Part #CH17360 only. Use of another battery may present a risk of fire or explosion. Dispose of used battery'
+    v: CH17360
+    conf: high
+- name: Straight wand
+  category: wand
+  part_number:
+    v: AH83005
+    src: hoover-auto-catalogue
+    loc: store record 8025672482967, fit list
+    quote: AH83005
+    conf: high
+  notes: 'Store title: Straight Wand -  Fits CH93619, CH34006, CH93406, and C2401'
+- name: 11" multi-surface tool
+  category: attachment
+  part_number:
+    v: AH83002
+    src: hoover-auto-catalogue
+    loc: store record 8025669632151, fit list
+    quote: AH83002
+    conf: high
+  notes: 'Store title: 11" Multi-Surface Tool  -  Fits CH93619, CH34006, CH93406, and C2401'
+- name: 11" turbo tool
+  category: attachment
+  part_number:
+    v: AH83001
+    src: hoover-auto-catalogue
+    loc: store record 8025409290391, fit list
+    quote: AH83001
+    conf: high
+  notes: 'Store title: 11" Turbo Tool -  Fits CH93619, CH34006, CH93406, and C2401'
+issues: []
+maintenance:
+- task: Inspect the final filter
+  steps:
+  - Check the HEPA media final filter monthly. Rinse when needed and replace it if you find damaged pleats.
+  refs:
+  - src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+    loc: line 594
+    quote: '              Inspect HEPA Media Final Filter every month, rinsing when necessary. Check for'
+  - src: hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+    loc: line 595
+    quote: '              wear of media and replace if pleats are damaged. Change filter regularly to maintain'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-p4-hoovercommercialmpwr40vcordlessbackpackusermanua
+- hoover-auto-catalogue
+status: stub

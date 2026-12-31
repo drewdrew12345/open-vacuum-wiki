@@ -1,0 +1,195 @@
+kind: lineage_set
+id: lineage-vorwerk
+brand: vorwerk
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: vorwerk-kobold-vk150
+  to: vorwerk
+  rel: brand_of
+  evidence:
+  - src: vorwerk-vk150-manual
+    loc: p.6
+    quote: Reference to Vorwerk’s customer
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: vorwerk-kobold-vk150
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk150-manual
+    loc: p.26
+    quote: is for you! The electric brush can be used on carpets
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (vorwerk-vk150-manual); type upright'
+- from: vorwerk-kobold-vk150
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk150-manual
+    loc: p.28
+    quote: into standby position, the rotating brushes will turn off automatically. Caution
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (vorwerk-vk150-manual); type upright'
+- from: vorwerk-kobold-vk150
+  to: electronic-brush-control
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk150-manual
+    loc: p.2
+    quote: 4.3 Kobold EB370 Electronic brush . . 70
+  conf: medium
+  basis: 'feature /automatic(?:ally)? (?:brush )?height|electronic(?:ally)? (?:brush|height|control)|brush roller (?:jam|overload|obstruction)|brush (?:obstruction|monitor)/: keyword
+    in the page''s own model-specific source (vorwerk-vk150-manual); type upright'
+- from: vorwerk-kobold-vk150
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk150-manual
+    loc: p.2
+    quote: 4.2.1 Exchange Premium Filter bag
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (vorwerk-vk150-manual); type upright'
+- from: vorwerk-kobold-vk200
+  to: vorwerk
+  rel: brand_of
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.2
+    quote: in grey Reference to Vorwerk customer service/support Information is marked with
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: vorwerk-kobold-vk200
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.6
+    quote: Kobold EB400 Automatic Electric Brush
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-kobold-vk200
+  to: beater-bar-agitator
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.75
+    quote: The rubber beater bars start to vibrate audibly
+  conf: medium
+  basis: 'feature /beater bar/: keyword in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-kobold-vk200
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.38
+    quote: Always switch the Kobold VK200
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-kobold-vk200
+  to: electronic-brush-control
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.36
+    quote: ligent floor detection. The electronic brush detects
+  conf: medium
+  basis: 'feature /automatic(?:ally)? (?:brush )?height|electronic(?:ally)? (?:brush|height|control)|brush roller (?:jam|overload|obstruction)|brush (?:obstruction|monitor)/: keyword
+    in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-kobold-vk200
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.7
+    quote: Filter fill level indicator, filter bags
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-kobold-vk7
+  to: vorwerk
+  rel: brand_of
+  evidence:
+  - src: vorwerk-vk7-manual
+    loc: p.5
+    quote: sold by an authorised Vorwerk organisation. If the device is used
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: vorwerk-kobold-vk7
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk7-manual
+    loc: p.21
+    quote: Maintenance-free BLDC motor, with max. 95,000 rpm
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (vorwerk-vk7-manual); type handheld'
+- from: vorwerk-kobold-vk7
+  to: handheld-vacuum
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk7-manual
+    loc: p.3
+    quote: Kobold VK7 cordless handheld vacuum
+  conf: medium
+  basis: 'feature /hand ?vac|hand-held|handheld/: keyword in a verified claim on this page; type handheld'
+- from: vorwerk-vk200
+  to: vorwerk
+  rel: brand_of
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.2
+    quote: in grey Reference to Vorwerk customer service/support Information is marked with
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: vorwerk-vk200
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.6
+    quote: Kobold EB400 Automatic Electric Brush
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-vk200
+  to: beater-bar-agitator
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.75
+    quote: The rubber beater bars start to vibrate audibly
+  conf: medium
+  basis: 'feature /beater bar/: keyword in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-vk200
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.38
+    quote: Always switch the Kobold VK200
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-vk200
+  to: electronic-brush-control
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.36
+    quote: ligent floor detection. The electronic brush detects
+  conf: medium
+  basis: 'feature /automatic(?:ally)? (?:brush )?height|electronic(?:ally)? (?:brush|height|control)|brush roller (?:jam|overload|obstruction)|brush (?:obstruction|monitor)/: keyword
+    in the page''s own model-specific source (vorwerk-vk200-manual); type upright'
+- from: vorwerk-vk200
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: vorwerk-vk200-manual
+    loc: p.103
+    quote: the 3in1 Premium Filter Bag is full or blocked,
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'

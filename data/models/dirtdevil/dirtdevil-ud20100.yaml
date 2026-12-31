@@ -1,0 +1,67 @@
+kind: model
+tier: A
+id: dirtdevil-ud20100
+brand: dirtdevil
+name: Dirt Devil Dynamite Cyclonic II Upright Vacuum UD20100
+model_number:
+  v: 'UD20100'
+  src: dirtdevil-live-ud20100-20261211
+  loc: line 83
+  quote: 'Model #:UD20100'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: dirtdevil-live-ud20100-20261211
+  loc: line 83 and title
+  quote: 'Model #:UD20100'
+  conf: high
+region: US
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: dirtdevil-auto-ud20100
+    loc: line 116, model line 94
+    quote: Cord Length 20 Ft
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/dynamite-cyclonic-ii-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UD20100
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-ud20100
+- dirtdevil-live-ud20100-20261211
+status: stub
+family: dirtdevil-ud20100-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Brush roll assembly
+  category: brush_roll
+  part_number:
+    v: '440001595'
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095960309926, fit list
+    quote: '440001595'
+    conf: high
+  notes: 'Store title: Brush Roll Assembly'
+consumables:
+- kind: belt
+  name: Style 15 belt
+  part_number:
+    v: 1SN0220001
+    src: dirtdevil-auto-parts-p2-20261102
+    loc: store record 6095982821542, fit list
+    quote: 1SN0220001
+    conf: high
+  replacement_name:
+    v: Belt Style 15
+    src: dirtdevil-auto-parts-p2-20261102
+    loc: store record 6095982821542, fit list
+    quote: Belt Style 15
+    conf: high

@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: ilife-a9
+brand: ilife
+name: ILIFE A9
+model_number:
+  v: A9
+  src: ilife-a9-manual-20261218
+  loc: line 6
+  quote: EN   A9 Robot Vacuum Cleaner
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: ilife-a9-manual-20261218
+  loc: line 6
+  quote: EN   A9 Robot Vacuum Cleaner
+  conf: high
+sources:
+- ilife-wayback-cdx-product-urls
+- ilife-a9-manual-20261218
+status: stub
+family: ilife-a9-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: High Performance Filter
+  standard_fit:
+    src: ilife-a9-manual-20261218
+    loc: line 802
+    quote: '     Cleaning the High Performance Filter'
+    v: High Performance Filter
+    conf: high
+maintenance:
+- task: Empty the dustbin
+  steps:
+  - Remove the dustbin after each use, open the cover and empty the debris. Keep the dustbin parts out of the trash.
+  refs:
+  - src: ilife-a9-manual-20261218
+    loc: line 695
+    quote: '          Dustbin                    After each use'
+  - src: ilife-a9-manual-20261218
+    loc: line 773
+    quote: '    • Press the dustbin release button. Remove the dustbin from the                    EN'
+  - src: ilife-a9-manual-20261218
+    loc: line 774
+    quote: '      robot (Fig. 1).'
+  - src: ilife-a9-manual-20261218
+    loc: line 775
+    quote: '    • Pull up the dustbin cover to open the dustbin (Fig. 2).'
+  - src: ilife-a9-manual-20261218
+    loc: line 776
+    quote: '    • Empty the dust and debris into trash. Be careful not to empty any dustbin'
+  - src: ilife-a9-manual-20261218
+    loc: line 777
+    quote: '      parts (Fig. 3).'
+specs:
+  weight_lb:
+    v: '6.85'
+    unit: lb
+    src: ilife-a9-manual-20261218
+    loc: line 1103
+    quote: '      Net weight:                           6.85 lb (3.1 kg)'
+    conf: high
+    note: Net weight.
+  charge_time_h:
+    v: '300'
+    unit: min
+    src: ilife-a9-manual-20261218
+    loc: line 1097
+    quote: '      Charging time:                        approx. 300 mins'
+    conf: high
+    note: Approximate charging time.
+  runtime_min:
+    v: '110'
+    unit: min
+    src: ilife-a9-manual-20261218
+    loc: line 1099
+    quote: '      Operation time on a full charge: approx. 110 mins'
+    conf: high
+    note: Approximately 110 minutes on a full charge. ILIFE does not specify the mode.
+  dimensions:
+    v: 12.6 x 3 x 13
+    unit: in
+    src: ilife-a9-manual-20261218
+    loc: line 1106
+    quote: '      Dimensions (W x H x D):               12.6 x 3 x 13 in (32 x 7.6 x 33 cm)'
+    conf: high
+    note: Width × height × depth.
+  battery:
+    v: Lithium battery
+    src: ilife-a9-manual-20261218
+    loc: line 1095
+    quote: '      Battery type:                         Lithium battery'
+    conf: high

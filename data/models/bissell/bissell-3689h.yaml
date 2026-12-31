@@ -1,0 +1,165 @@
+kind: model
+tier: A
+id: bissell-3689h
+brand: bissell
+name: BISSELL SpotClean HydroSteam™ Professional
+model_number:
+  v: 3689H
+  conf: high
+  quote: Model Number 3689H
+  src: bissell-au-3689h-20261211
+  loc: line 105
+type: carpet_cleaner
+sources:
+- bissell-au-products-p2
+- bissell-au-3689h-20261211
+- bissell-3689h-guide-20261230-65
+specs:
+  motor_power_w:
+    v: '1100'
+    unit: W
+    src: bissell-au-3689h-20261211
+    loc: line 106
+    quote: 'Wattage 1100w'
+    conf: high
+  clean_tank_capacity:
+    v: '1.9'
+    unit: L
+    src: bissell-au-3689h-20261211
+    loc: lines 167 and 168, model line 156
+    quote: Water Tank Capacity 1.9L
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-3689h-20261211
+    loc: lines 163 and 164, model line 156
+    quote: Power Cord Length 4.5m
+    conf: high
+status: stub
+region: AU
+family: bissell-3689h-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Red filter under the dirty tank
+  standard_fit:
+    v: Red filter
+    conf: high
+    src: bissell-3689h-guide-20261230-65
+    loc: line 412
+    quote: '                    Red filter under dirty tank may Remove any debris from the red filter.'
+maintenance:
+- task: Empty the tank after each use
+  steps:
+  - Empty and rinse the dirty tank, lock the lid with the handle and check the red filter underneath for debris.
+  refs:
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 356
+    quote: ' 4. Pour out dirty water. Rinse     5. Align lid and rotate handle   6. Place dirty water tank back'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 357
+    quote: ' out tank to remove any debris.     forward to lock into place.      onto machine.'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 369
+    quote: ' 1. Be sure to empty dirty water    2. Clean hose with                Turn dial to SteamWash™'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 370
+    quote: ' tank after use (see above).        HydroRinse™ Self-Cleaning         Max Clean Mode. With hose'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 412
+    quote: '                    Red filter under dirty tank may Remove any debris from the red filter.'
+- task: Clean the hose and steam nozzle
+  steps:
+  - For HydroRinse, clip the tool to the hose grip, select SteamWash Max Clean and hold the hose upright. Run the machine and press the tool trigger for 30 seconds.
+  - Alternatively, draw clean water from a bowl and lift and extend the hose to drain. Disconnect power before releasing the clear nozzle. Rinse it and wipe debris from the steam nozzle.
+  refs:
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 369
+    quote: ' 1. Be sure to empty dirty water    2. Clean hose with                Turn dial to SteamWash™'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 370
+    quote: ' tank after use (see above).        HydroRinse™ Self-Cleaning         Max Clean Mode. With hose'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 371
+    quote: '                                    Hose Tool: Attach tool to end     upright and machine ON, press'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 372
+    quote: '                                    of hose grip until it clicks.     HydroRinse trigger 30 seconds.'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 377
+    quote: ' Hose Cleaning Alternative:         3. Disconnect power. Lift latch   4. Wrap hose for storage.'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 378
+    quote: ' Suction clean water from bowl      on clear nozzle to remove.        Store indoors in a secure,'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 379
+    quote: ' (or bucket). Lift and stretch      Then rinse. Wipe away any         dry location.'
+  - src: bissell-3689h-guide-20261230-65
+    loc: line 380
+    quote: ' hose until all water is cleared.   debris from steam nozzle.'
+parts:
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1638905'
+    src: bissell-au-products-p2
+    loc: store record 8549901304052, fit list
+    quote: '1638905'
+    conf: high
+  notes: 'Store title: Hose Assembly for SpotClean HydroSteam'
+- name: Multi-surface tool
+  category: attachment
+  part_number:
+    v: '1639240'
+    src: bissell-au-products-p2
+    loc: store record 8560802267380, fit list
+    quote: '1639240'
+    conf: high
+  notes: 'Store title: Multi-Surface Tool for SpotClean HydroSteam'
+- name: Dirt tank assembly
+  category: recovery_tank
+  part_number:
+    v: '1638910'
+    src: bissell-au-products-p2
+    loc: store record 8560772612340, fit list
+    quote: '1638910'
+    conf: high
+  notes: 'Store title: Dirt Tank Assembly for SpotClean HydroSteam'
+- name: HydroRinse self-cleaning hose tool
+  category: attachment
+  part_number:
+    v: '1639239'
+    src: bissell-au-products-p2
+    loc: store record 8365791576308, fit list
+    quote: '1639239'
+    conf: high
+  notes: 'Store title: HydroRinse™ Self-Cleaning Hose Tool for Spotclean HydroSteam'
+- name: 5" tough stain tool
+  category: attachment
+  part_number:
+    v: '1639238'
+    src: bissell-au-products-p2
+    loc: store record 8365791314164, fit list
+    quote: '1639238'
+    conf: high
+  notes: 'Store title: 5" Tough Stain Tool for SpotClean HydroSteam'
+- name: Castor wheels
+  category: wheel
+  part_number:
+    v: '1638909'
+    src: bissell-au-products-p2
+    loc: store record 8346041417972, fit list
+    quote: '1638909'
+    conf: high
+  notes: 'Store title: Castor Wheels - 4 Pack - for SpotClean HydroSteam'
+- name: Clean tank
+  category: solution_tank
+  part_number:
+    v: '1638900'
+    src: bissell-au-products-p2
+    loc: store record 8318535794932, fit list
+    quote: '1638900'
+    conf: high
+  notes: 'Store title: Clean Tank for SpotClean HydroSteam'

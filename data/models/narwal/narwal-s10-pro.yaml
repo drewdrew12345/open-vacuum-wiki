@@ -1,0 +1,76 @@
+kind: model
+tier: A
+id: narwal-s10-pro
+brand: narwal
+family: narwal-s10-pro-family
+name: "Narwal S10 Pro Wet Dry Vacuum"
+model_number:
+  v: "S10 Pro"
+  src: narwal-manual-s10-pro-20261218
+  loc: "line 7"
+  quote: "Narwal Wet Dry Vacuum S10 Pro"
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Wet Dry"
+  src: narwal-manual-s10-pro-20261218
+  loc: "line 7"
+  quote: "Narwal Wet Dry Vacuum S10 Pro"
+  conf: high
+sources:
+- narwal-manual-s10-pro-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: narwal-manual-s10-pro-20261218
+    loc: line 276
+    quote: Filter                                                                                                                                                                                1. Clean the dirt suction port.   2. Stick the brush inside to
+    v: Filter
+    conf: high
+  interval:
+    src: narwal-manual-s10-pro-20261218
+    loc: line 278
+    quote: Clean after every use and replace every 3-6 months
+    v: 3-6 months
+    conf: high
+maintenance:
+- task: Clean the filter
+  steps:
+  - Clean the filter with fresh water after every use. Shake off excess water, return the filter to the machine for drying and replace it every three to six months.
+  refs:
+  - src: narwal-manual-s10-pro-20261218
+    loc: line 276
+    quote: Filter                                                                                                                                                                                1. Clean the dirt suction port.   2. Stick the brush inside to
+  - src: narwal-manual-s10-pro-20261218
+    loc: line 278
+    quote: Clean after every use and replace every 3-6 months
+  - src: narwal-manual-s10-pro-20261218
+    loc: line 280
+    quote: · Clean up the filter with clean water. You can open the
+  - src: narwal-manual-s10-pro-20261218
+    loc: line 282
+    quote: ' filter cover. Shake dry the filter and then put it back into'
+  - src: narwal-manual-s10-pro-20261218
+    loc: line 284
+    quote: ' the machine for filter drying.                                                           You can open it to clean'
+specs:
+  battery:
+    src: narwal-manual-s10-pro-20261218
+    loc: line 465
+    quote: '                                        Rated Capacity, Rated Energy: 3600mAh, 77.76Wh'
+    v: 3600mAh, 77.76Wh
+    conf: high
+parts:
+- name: Roller brush
+  category: brush_roll
+  replacement_name:
+    v: Roller Brush for S10 Pro
+    src: narwal-auto-catalogue
+    loc: store record 7895733698741
+    quote: Roller Brush for S10 Pro
+    conf: high

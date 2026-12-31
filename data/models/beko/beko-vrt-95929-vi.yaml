@@ -1,0 +1,89 @@
+kind: model
+tier: A
+id: beko-vrt-95929-vi
+brand: beko
+name: Beko VRT 95929 VI
+model_number:
+  v: VRT 95929 VI
+  src: beko-vrt-95929-vi-manual-20261218
+  loc: line 7
+  quote: '          VRT 95929 VI'
+  conf: high
+type: stick
+type_basis:
+  v: Cordless Stick
+  src: beko-vrt-95929-vi-manual-20261218
+  loc: lines 7 and 1
+  quote: '          VRT 95929 VI'
+  conf: high
+sources:
+- beko-manua-ls-brooms
+- beko-vrt-95929-vi-manual-20261218
+status: stub
+family: beko-vrt-95929-vi-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: 550
+    src: beko-vrt-95929-vi-manual-20261218
+    loc: line 277
+    quote: '1. On-Off switch                                   Nominal input power: 550 W'
+    conf: high
+    unit: W
+    note: Nominal input power of the vacuum. Adapter input and output are separate rows and are not stored.
+  runtime_min:
+    src: beko-vrt-95929-vi-manual-20261218
+    loc: line 292
+    quote: 14. Wand release button                            up to 60 min.
+    v: '60'
+    conf: high
+    unit: min
+    note: Up to 60 minutes at minimum power.
+consumables:
+- kind: filter
+  name: Metal filter
+  standard_fit:
+    src: beko-vrt-95929-vi-manual-20261218
+    loc: line 635
+    quote: the metal filter and inlet foam shall be cleaned. However, the appliance continues to operate.
+    v: metal filter
+    conf: high
+- kind: filter
+  name: Inlet foam
+  standard_fit:
+    src: beko-vrt-95929-vi-manual-20261218
+    loc: line 635
+    quote: the metal filter and inlet foam shall be cleaned. However, the appliance continues to operate.
+    v: inlet foam
+    conf: high
+- kind: filter
+  name: EPA E12 filter
+  standard_fit:
+    src: beko-vrt-95929-vi-manual-20261218
+    loc: line 885
+    quote: Inspect the outlet foam regularly.     Install the EPA E12 filter and outlet   Place the lid back.
+    v: EPA E12 filter
+    conf: high
+- kind: filter
+  name: Outlet foam
+  standard_fit:
+    src: beko-vrt-95929-vi-manual-20261218
+    loc: line 885
+    quote: Inspect the outlet foam regularly.     Install the EPA E12 filter and outlet   Place the lid back.
+    v: outlet foam
+    conf: high
+maintenance:
+- task: Respond to the filter warning
+  steps:
+  - Clean the metal filter and inlet foam when the filter cleaning animation appears.
+  refs:
+  - src: beko-vrt-95929-vi-manual-20261218
+    loc: line 633
+    quote: The filters shall be cleaned regularly to prevent loss of performance. When it is not cleaned regularly (in case of
+  - src: beko-vrt-95929-vi-manual-20261218
+    loc: line 634
+    quote: excessive dust), a filter cleaning animation is displayed on the screen for a very short period of time to indicate that
+  - src: beko-vrt-95929-vi-manual-20261218
+    loc: line 635
+    quote: the metal filter and inlet foam shall be cleaned. However, the appliance continues to operate.

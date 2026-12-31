@@ -1,0 +1,93 @@
+kind: model
+id: kenmore-cu7004
+brand: kenmore
+family: kenmore-cu-series
+name: Kenmore Elite CU7004
+model_number:
+  v: CU7004
+  src: kenmore-cu7004-manual
+  quote: 'Model/Modelo/Modèle: CU7004'
+  conf: high
+  loc: line 15
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-cu7004-manual
+  loc: lines 15 and 9
+  quote: 'Model/Modelo/Modèle: CU7004'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  power_configuration:
+    src: kenmore-cu7004-manual
+    loc: line 9
+    quote: Cordless Upright Vacuum with
+    v: Cordless
+    conf: high
+  charge_time_h:
+    src: kenmore-cu7004-manual
+    loc: line 504
+    quote: '                        Charging           take up to 4-5 hours to charge'
+    v: 4-5
+    conf: high
+    unit: h
+    note: Allow up to this time for a fully discharged battery.
+  battery:
+    src: kenmore-cu7004-manual
+    loc: line 123
+    quote: '  paint, paint thinner, moth-          • For use only with LB1024 battery'
+    v: LB1024
+    conf: high
+    note: Battery model specified by the guide. The order number is listed separately.
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-cu7004-manual
+    loc: line 286
+    quote: ' Foam Filter              561116101       561116101'
+    v: '561116101'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-cu7004-manual
+    loc: line 287
+    quote: ' Felt Filter             561116102        561116102'
+    v: '561116102'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA media exhaust filter
+  part_number:
+    src: kenmore-cu7004-manual
+    loc: line 289
+    quote: '                          561116103       561116103'
+    v: '561116103'
+    conf: high
+    note: "The US and Canadian versions use the same filter."
+parts:
+- category: battery
+  name: Battery Pack
+  part_number:
+    src: kenmore-cu7004-manual
+    loc: line 297
+    quote: ' Battery Pack             561116109       561116109'
+    v: '561116109'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-cu7004-manual
+    loc: line 984
+    quote: empty dust cup after every use.
+inherit_from_family: false
+sources:
+- kenmore-cu7004-manual
+status: stub

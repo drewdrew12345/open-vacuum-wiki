@@ -1,0 +1,630 @@
+kind: family
+id: miele-classic-c1
+brand: miele
+name: Classic C1 (SBAN0/SBCN0)
+type: canister
+years: null
+summary: The Classic C1 manual covers SBAN0 and SBCN0. Check the model page for the tools and filters supplied with each version.
+models:
+- miele-classic-c1-turbo-team-powerline-sban0
+- miele-classic-c1-pure-suction-powerline-sban0
+- miele-classic-c1-pure-suction-homecare-powerline-sbcn0
+- miele-classic-c1-home-care-powerline-sbcn0
+- miele-classic-c1-cat-and-dog-powerline-sbbn0
+covered_model_numbers:
+- v: SBAN0
+  src: miele-c1-manual
+  loc: line 5
+  quote: '     SBAN0'
+  conf: high
+- v: SBCN0
+  src: miele-c1-manual
+  loc: line 6
+  quote: '     SBCN0'
+  conf: high
+specs: {}
+consumables:
+- kind: bag
+  name: Original Miele FilterBag
+  type_code:
+    v: GN
+    src: miele-c1-manual
+    loc: line 566
+    quote: '- original Miele FilterBag (type GN)'
+    conf: high
+  bag_type: miele-gn
+  part_number: null
+  interval: null
+- kind: filter
+  name: Motor protection filter (supplied in every FilterBag pack)
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval:
+    v: with every new pack of FilterBags
+    src: miele-c1-manual
+    loc: line 633
+    quote: FilterBag must be replaced if this is the      whenever you start a new packet of Fil-
+    conf: high
+    derived: Miele supplies a motor protection filter in every pack of original FilterBags.
+- kind: filter
+  name: HEPA AirClean 30 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id001
+    v: SF-HA 30
+    src: miele-c1-manual
+    loc: line 828
+    quote: For dusting books, shelves, etc.            (SF-HA 30)
+    conf: medium
+  interval:
+    v: 50 operating hours
+    src: miele-c1-manual
+    loc: line 433
+    quote:  Press the foot switch .                  12). 50 operating hours equates to ap-
+    conf: high
+    note: Approximate interval, about a year at average use. Replace the filter when the TimeStrip is completely red.
+- kind: filter
+  name: Active AirClean 30 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id002
+    v: SF-AA 30
+    src: miele-c1-manual
+    loc: line 858
+    quote: (SF-AA 30)
+    conf: medium
+  interval:
+    v: 50 operating hours
+    src: miele-c1-manual
+    loc: line 433
+    quote:  Press the foot switch .                  12). 50 operating hours equates to ap-
+    conf: high
+    note: Approximate interval, about a year at average use. Replace the filter when the TimeStrip is completely red.
+parts:
+- name: TurboTeQ Turbobrush
+  category: floor_tool
+  part_number:
+    v: STB 305-3
+    src: miele-c1-manual
+    loc: line 799
+    quote: vacuum cleaners at www.mieleusa.com.       TurboTeQ Turbobrush (STB 305-3)
+    conf: high
+  notes: Optional across the range. Supplied as standard with US Turbo Team versions 10796490 and 11181010.
+- name: Parquet floor brush (natural bristle)
+  category: floor_tool
+  part_number:
+    v: SBB Parquet-3
+    src: miele-c1-manual
+    loc: line 477
+    quote: Parquet floorbrush (SBB Parquet-3)           Rewinding the cord
+    conf: high
+  notes: Supplied as standard on selected models.
+- name: Hardfloor floor brush
+  category: floor_tool
+  part_number:
+    v: SBB 235-3
+    src: miele-c1-manual
+    loc: line 803
+    quote: cleaning and care instructions.            Floor brush Hardfloor (SBB 235-3)
+    conf: high
+  notes: Optional accessory. Check the supplied tools for your model.
+- name: Handheld Turbobrush Mini
+  category: attachment
+  part_number:
+    v: STB 101
+    src: miele-c1-manual
+    loc: line 820
+    quote: '                                           Handheld Turbobrush Mini (STB 101)'
+    conf: high
+  notes: Optional accessory. Check the supplied tools for your model.
+- name: Universal brush
+  category: attachment
+  part_number:
+    v: SUB 20
+    src: miele-c1-manual
+    loc: line 827
+    quote: Universal brush (SUB 20)                    HEPA AirClean 30 exhaust filter
+    conf: high
+  notes: Optional accessory. Check the supplied tools for your model.
+- name: Radiator brush
+  category: attachment
+  part_number:
+    v: SHB 30
+    src: miele-c1-manual
+    loc: line 830
+    quote: Radiator brush (SHB 30)                     Ideal for people allergic to house dust.
+    conf: high
+  notes: Optional accessory. Check the supplied tools for your model.
+- name: Mattress tool
+  category: attachment
+  part_number:
+    v: SMD 10
+    src: miele-c1-manual
+    loc: line 834
+    quote: Mattress tool (SMD 10)                      use an AirClean Exhaust Filter instead of
+    conf: high
+  notes: Optional accessory. Check the supplied tools for your model.
+- name: XL upholstery nozzle
+  category: attachment
+  part_number:
+    v: SPD 20
+    src: miele-c1-manual
+    loc: line 851
+    quote: XL upholstery nozzle (SPD 20)
+    conf: high
+  notes: Optional accessory. Check the supplied tools for your model.
+- name: Comfort handle with lighting
+  category: attachment
+  part_number:
+    v: SGC 20
+    src: miele-c1-manual
+    loc: line 854
+    quote: Comfort handle with lighting (SGC 20)
+    conf: high
+  notes: Optional accessory. Check the supplied tools for your model.
+- name: HEPA AirClean 30 exhaust filter
+  category: filter
+  part_number: *id001
+- name: Active AirClean 30 exhaust filter
+  category: filter
+  part_number: *id002
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: null
+  wand_to_tool: null
+  power_nozzle_connection: null
+  notes: Miele does not specify the hose or wand connector diameter in this manual.
+issues:
+- symptom: Vacuum switches itself off (overheating)
+  causes:
+  - cause: An object blocking the suction wand
+    fix: Clear the blockage after unplugging the vacuum.
+  - cause: Full FilterBag or bag pores clogged with fine dust
+    fix: Fit a new FilterBag.
+  - cause: Heavily soiled motor-protection or exhaust filter
+    fix: Replace the filter(s).
+  notes: Switch off and unplug the vacuum immediately. After correcting the cause, let it cool for about 20–30 minutes before restarting.
+  refs:
+  - src: miele-c1-manual
+    loc: line 758
+    quote: The vacuum cleaner          A temperature limiter switches the vacuum cleaner off
+  - src: miele-c1-manual
+    loc: line 759
+    quote: turns off automatically.    automatically if it gets too hot.
+  - src: miele-c1-manual
+    loc: line 760
+    quote: '                            This can occur if, for instance, large objects block the'
+  - src: miele-c1-manual
+    loc: line 761
+    quote: '                            suction wand or when the FilterBag is full or contains'
+  - src: miele-c1-manual
+    loc: line 762
+    quote: '                            particles of fine dust. A heavily soiled motor protec-'
+  - src: miele-c1-manual
+    loc: line 763
+    quote: '                            tion filter or exhaust filter can also be the cause of'
+  - src: miele-c1-manual
+    loc: line 764
+    quote: '                            overheating.'
+  - src: miele-c1-manual
+    loc: line 765
+    quote: '                             Switch the vacuum cleaner off immediately using'
+  - src: miele-c1-manual
+    loc: line 766
+    quote: '                              the On/Off footswitch . Unplug the vacuum'
+  - src: miele-c1-manual
+    loc: line 767
+    quote: '                              cleaner from the electrical socket.'
+  - src: miele-c1-manual
+    loc: line 768
+    quote: '                            After removing the cause of the fault, wait for approxi-'
+  - src: miele-c1-manual
+    loc: line 769
+    quote: '                            mately 20–30 minutes to allow the vacuum cleaner to'
+  - src: miele-c1-manual
+    loc: line 770
+    quote: '                            cool down. It can then be turned on again.'
+- symptom: Bag indicator shows 'full' but the bag is nearly empty (or the reverse)
+  causes:
+  - cause: Fine dust such as flour or plaster blocks the bag pores.
+    fix: Replace the bag even if it looks nearly empty.
+  - cause: Hair or lint can fill the bag before the indicator reacts.
+    fix: Check the bag itself when vacuuming a lot of hair or lint.
+  refs:
+  - src: miele-c1-manual
+    loc: line 626
+    quote: However, if the vacuum cleaner has              Insert the hose connector into the
+  - src: miele-c1-manual
+    loc: line 627
+    quote: been used to vacuum up fine dust, such           suction socket on the vacuum cleaner
+  - src: miele-c1-manual
+    loc: line 628
+    quote: as saw dust, sand, plaster dust, or flour,       until it clicks into position (Fig. 01).
+  - src: miele-c1-manual
+    loc: line 629
+    quote: the pores of the FilterBag will become
+  - src: miele-c1-manual
+    loc: line 630
+    quote: blocked very quickly.                          Replacing the motor protection filter
+  - src: miele-c1-manual
+    loc: line 631
+    quote: The indicator will indicate that the Fil-      (Fig. 25)
+  - src: miele-c1-manual
+    loc: line 632
+    quote: terBag is “full” even when it is not. The      Replace the motor protection filter
+  - src: miele-c1-manual
+    loc: line 633
+    quote: FilterBag must be replaced if this is the      whenever you start a new packet of Fil-
+  - src: miele-c1-manual
+    loc: line 634
+    quote: case.                                          terBags.
+  - src: miele-c1-manual
+    loc: line 635
+    quote: If, on the other hand, you vacuum up a         Every packet of original Miele FilterBags
+  - src: miele-c1-manual
+    loc: line 636
+    quote: significant amount of hair, carpet lint,       contains a motor protection filter. Multi-
+  - src: miele-c1-manual
+    loc: line 637
+    quote: etc., the FilterBag will be full to bursting   packs contain 4 motor protection filters.
+  - src: miele-c1-manual
+    loc: line 638
+    quote: before the indicator reacts.
+maintenance:
+- task: Change the FilterBag
+  interval: null
+  parts_needed:
+  - GN FilterBag
+  steps:
+  - Unplug the vacuum. Press both release buttons and remove the hose. Pull up the lid release and open the dust compartment fully. The bag flap closes automatically.
+  - Use the grip on the collar to remove the old bag. Slide a new bag, still folded, into the holder as far as it goes.
+  - Close the lid until it clicks without trapping the bag. Never force the lid. Push the hose connector back in until it clicks.
+  refs:
+  - src: miele-c1-manual
+    loc: line 560
+    quote: ' Before carrying out any maintenance'
+  - src: miele-c1-manual
+    loc: line 561
+    quote: ' work, unplug the appliance from the      With 3D4U, Miele also offers free ac-'
+  - src: miele-c1-manual
+    loc: line 562
+    quote: ' electrical socket.                       cessories to download from your 3D'
+  - src: miele-c1-manual
+    loc: line 599
+    quote: Change the FilterBag when the color             Press both release buttons at the side
+  - src: miele-c1-manual
+    loc: line 600
+    quote: marker in the FilterBag change indicator         of the hose connector, and lift the
+  - src: miele-c1-manual
+    loc: line 601
+    quote: turns red.                                       hose from the socket (Fig. 01).
+  - src: miele-c1-manual
+    loc: line 602
+    quote: Blocked pores reduce the efficiency of          Pull the release button for the dust
+  - src: miele-c1-manual
+    loc: line 603
+    quote: the vacuum cleaner.                              compartment lid upwards and open
+  - src: miele-c1-manual
+    loc: line 604
+    quote: Dispose of the FilterBag when it is full.        the lid as far as it will go (Fig. 08).
+  - src: miele-c1-manual
+    loc: line 605
+    quote: Do not attempt to re-use the FilterBag.        The FilterBag has a flap which closes
+  - src: miele-c1-manual
+    loc: line 606
+    quote: '                                               automatically when the dust compart-'
+  - src: miele-c1-manual
+    loc: line 607
+    quote: Checking the FilterBag change indica-          ment lid is raised to prevent any dust
+  - src: miele-c1-manual
+    loc: line 608
+    quote: tor                                            escaping.
+  - src: miele-c1-manual
+    loc: line 609
+    quote:  Attach the adjustable floorhead or the        Pull the FilterBag out by the grip on
+  - src: miele-c1-manual
+    loc: line 610
+    quote: '  floorbrush to the vacuum cleaner (in-          the collar.'
+  - src: miele-c1-manual
+    loc: line 612
+    quote: '  model).                                       Insert the new FilterBag into the'
+  - src: miele-c1-manual
+    loc: line 613
+    quote: '                                                 holder as far as it will go. Leave the'
+  - src: miele-c1-manual
+    loc: line 614
+    quote:  Switch the vacuum cleaner on and se-           FilterBag folded up when you take it
+  - src: miele-c1-manual
+    loc: line 615
+    quote: '  lect the highest power setting.                out of the box.'
+  - src: miele-c1-manual
+    loc: line 616
+    quote:  Lift the adjustable floorhead/floor-          Close the dust compartment lid se-
+  - src: miele-c1-manual
+    loc: line 617
+    quote: '  brush off the floor a little.                  curely, making sure it clicks into posi-'
+  - src: miele-c1-manual
+    loc: line 618
+    quote: '                                                 tion. Take care not to trap the Fil-'
+  - src: miele-c1-manual
+    loc: line 620
+    quote: '                                                 terBag when doing so.'
+  - src: miele-c1-manual
+    loc: line 622
+    quote: The FilterBag change indicator is de-          An empty operation lock prevents the
+  - src: miele-c1-manual
+    loc: line 623
+    quote: signed for normal household dust. This         dust compartment lid from closing
+  - src: miele-c1-manual
+    loc: line 624
+    quote: generally contains a mixture of dust,          without a FilterBag in place. Do not
+  - src: miele-c1-manual
+    loc: line 625
+    quote: hair, threads, carpet lint, grit, etc.         force it.
+  - src: miele-c1-manual
+    loc: line 626
+    quote: However, if the vacuum cleaner has              Insert the hose connector into the
+  - src: miele-c1-manual
+    loc: line 627
+    quote: been used to vacuum up fine dust, such           suction socket on the vacuum cleaner
+  - src: miele-c1-manual
+    loc: line 628
+    quote: as saw dust, sand, plaster dust, or flour,       until it clicks into position (Fig. 01).
+- task: Replace the motor protection filter
+  interval:
+    v: with every new pack of FilterBags
+    src: miele-c1-manual
+    loc: line 633
+    quote: FilterBag must be replaced if this is the      whenever you start a new packet of Fil-
+    conf: high
+    derived: Miele supplies a motor protection filter in every pack of original FilterBags.
+  parts_needed:
+  - motor protection filter (in each FilterBag pack)
+  steps:
+  - Unplug the vacuum. Open the lid and remove the bag by the grip on the collar.
+  - Unclip the filter frame and replace the motor protection filter. Close the frame, slide the bag all the way in and close the lid.
+  refs:
+  - src: miele-c1-manual
+    loc: line 560
+    quote: ' Before carrying out any maintenance'
+  - src: miele-c1-manual
+    loc: line 561
+    quote: ' work, unplug the appliance from the      With 3D4U, Miele also offers free ac-'
+  - src: miele-c1-manual
+    loc: line 562
+    quote: ' electrical socket.                       cessories to download from your 3D'
+  - src: miele-c1-manual
+    loc: line 632
+    quote: terBag is “full” even when it is not. The      Replace the motor protection filter
+  - src: miele-c1-manual
+    loc: line 633
+    quote: FilterBag must be replaced if this is the      whenever you start a new packet of Fil-
+  - src: miele-c1-manual
+    loc: line 634
+    quote: case.                                          terBags.
+  - src: miele-c1-manual
+    loc: line 635
+    quote: If, on the other hand, you vacuum up a         Every packet of original Miele FilterBags
+  - src: miele-c1-manual
+    loc: line 636
+    quote: significant amount of hair, carpet lint,       contains a motor protection filter. Multi-
+  - src: miele-c1-manual
+    loc: line 637
+    quote: etc., the FilterBag will be full to bursting   packs contain 4 motor protection filters.
+  - src: miele-c1-manual
+    loc: line 638
+    quote: before the indicator reacts.
+  - src: miele-c1-manual
+    loc: line 639
+    quote: '                                                Open the dust compartment lid.'
+  - src: miele-c1-manual
+    loc: line 640
+    quote: '                                                Pull the FilterBag out by the grip on'
+  - src: miele-c1-manual
+    loc: line 641
+    quote: '                                                 the collar.'
+  - src: miele-c1-manual
+    loc: line 646
+    quote:  Unclip the filter frame and replace the   Replace these exhaust filters if the
+  - src: miele-c1-manual
+    loc: line 647
+    quote: '  motor protection filter.                  TimeStrip® exhaust filter change indica-'
+  - src: miele-c1-manual
+    loc: line 648
+    quote:  Close the filter frame.                   tor is completely red (Fig. 12).
+  - src: miele-c1-manual
+    loc: line 650
+    quote:  Insert the FilterBag into the holder as   red after approximately 50 operating
+  - src: miele-c1-manual
+    loc: line 651
+    quote: '  far as it will go.                        hours; this corresponds to approxi-'
+  - src: miele-c1-manual
+    loc: line 652
+    quote:  Close the dust compartment lid.           mately one year of average use. You can
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - HEPA AirClean 30 exhaust filter
+  - Active AirClean 30 exhaust filter
+  steps:
+  - Unplug the vacuum. Use only one exhaust filter at a time. Open the dust compartment lid.
+  - For plain AirClean, fit a fresh filter with each new pack of bags. Raise the grille and take out the filter by a clean section. Fit the new one and close the grille.
+  - For Active AirClean 30 and HEPA AirClean 30, replace the filter when the TimeStrip is fully red, after about 50 operating hours or a year of average use. Lift out the old filter, press the new one into position and press its TimeStrip indicator.
+  - Remove the grille completely when switching from plain AirClean to Active AirClean 30 or HEPA AirClean 30. Install the grille if switching back to plain AirClean. Close the lid.
+  refs:
+  - src: miele-c1-manual
+    loc: line 560
+    quote: ' Before carrying out any maintenance'
+  - src: miele-c1-manual
+    loc: line 561
+    quote: ' work, unplug the appliance from the      With 3D4U, Miele also offers free ac-'
+  - src: miele-c1-manual
+    loc: line 562
+    quote: ' electrical socket.                       cessories to download from your 3D'
+  - src: miele-c1-manual
+    loc: line 646
+    quote:  Unclip the filter frame and replace the   Replace these exhaust filters if the
+  - src: miele-c1-manual
+    loc: line 647
+    quote: '  motor protection filter.                  TimeStrip® exhaust filter change indica-'
+  - src: miele-c1-manual
+    loc: line 648
+    quote:  Close the filter frame.                   tor is completely red (Fig. 12).
+  - src: miele-c1-manual
+    loc: line 649
+    quote: '                                            The display will be completely filled with'
+  - src: miele-c1-manual
+    loc: line 650
+    quote:  Insert the FilterBag into the holder as   red after approximately 50 operating
+  - src: miele-c1-manual
+    loc: line 651
+    quote: '  far as it will go.                        hours; this corresponds to approxi-'
+  - src: miele-c1-manual
+    loc: line 652
+    quote:  Close the dust compartment lid.           mately one year of average use. You can
+  - src: miele-c1-manual
+    loc: line 653
+    quote: '                                            continue vacuuming in this case. How-'
+  - src: miele-c1-manual
+    loc: line 654
+    quote: Replacing the AirClean Exhaust Filter       ever, the suction power will be reduced
+  - src: miele-c1-manual
+    loc: line 655
+    quote: (Fig. 26)                                   as will the effectiveness of the filter.
+  - src: miele-c1-manual
+    loc: line 656
+    quote: ' Do not use more than one exhaust            Open the dust compartment lid.'
+  - src: miele-c1-manual
+    loc: line 657
+    quote: ' filter at a time.                           Lift the exhaust filter and remove it.'
+  - src: miele-c1-manual
+    loc: line 658
+    quote: Replace this exhaust filter every time       Insert a new exhaust filter, making
+  - src: miele-c1-manual
+    loc: line 659
+    quote: you start a new packet of Miele Fil-          sure it goes in properly, then push it
+  - src: miele-c1-manual
+    loc: line 660
+    quote: terBags. Every packet of original Miele       down into position.
+  - src: miele-c1-manual
+    loc: line 661
+    quote: FilterBags contains one AirClean Ex-         Press the TimeStrip® exhaust filter
+  - src: miele-c1-manual
+    loc: line 662
+    quote: haust Filter. Multipacks contain 4 Air-       change indicator (Fig. 10).
+  - src: miele-c1-manual
+    loc: line 665
+    quote:  Open the dust compartment lid.
+  - src: miele-c1-manual
+    loc: line 667
+    quote:  Release the filter grille and raise it    the display (Fig. 11).
+  - src: miele-c1-manual
+    loc: line 668
+    quote: '  upwards. Grasp the used AirClean'
+  - src: miele-c1-manual
+    loc: line 669
+    quote: '  Exhaust Filter by the clean, unsoiled     If you wish to install an AirClean Ex-'
+  - src: miele-c1-manual
+    loc: line 670
+    quote: '  section (see arrow) and take it out.      haust Filter, see “Replacing one type of'
+  - src: miele-c1-manual
+    loc: line 672
+    quote:  Replace it with a new AirClean Ex-
+  - src: miele-c1-manual
+    loc: line 673
+    quote: '  haust Filter.                              Close the dust compartment lid.'
+  - src: miele-c1-manual
+    loc: line 679
+    quote: ' Close the filter grille.                  with one of the following exhaust filters:'
+  - src: miele-c1-manual
+    loc: line 681
+    quote:  Close the dust compartment lid.           a AirClean
+  - src: miele-c1-manual
+    loc: line 682
+    quote: '                                            b Active AirClean 30 (black)'
+  - src: miele-c1-manual
+    loc: line 683
+    quote: Replacing the Active AirClean 30/
+  - src: miele-c1-manual
+    loc: line 684
+    quote: HEPA AirClean 30 Exhaust Filter             c HEPA AirClean 30 (white)
+  - src: miele-c1-manual
+    loc: line 697
+    quote: 1. If you wish to replace exhaust filter a
+  - src: miele-c1-manual
+    loc: line 698
+    quote: '   with filter b or c, you must completely      Risk of electric shock from volt-'
+  - src: miele-c1-manual
+    loc: line 699
+    quote: '   remove the filter grille before you in-     age.'
+  - src: miele-c1-manual
+    loc: line 700
+    quote: '   stall the new exhaust filter.               The supply voltage is applied to the'
+  - src: miele-c1-manual
+    loc: line 706
+    quote: 2. If you wish to replace exhaust filter b    Vacuum cleaner and accessories
+  - src: miele-c1-manual
+    loc: line 707
+    quote: '   or c with exhaust filter a, it is essen-'
+  - src: miele-c1-manual
+    loc: line 708
+    quote: '   tial that you also install the filter        Risk of electric shock from volt-'
+  - src: miele-c1-manual
+    loc: line 709
+    quote: '   grille* (Fig. 26).                          age.'
+- task: Replace the thread catchers on an adjustable floorhead
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug the vacuum. This applies only to models supplied with an adjustable floorhead. Once the pile wears down, lift the thread catchers out of the slots with a flat-head screwdriver and fit new ones.
+  refs:
+  - src: miele-c1-manual
+    loc: line 560
+    quote: ' Before carrying out any maintenance'
+  - src: miele-c1-manual
+    loc: line 561
+    quote: ' work, unplug the appliance from the      With 3D4U, Miele also offers free ac-'
+  - src: miele-c1-manual
+    loc: line 562
+    quote: ' electrical socket.                       cessories to download from your 3D'
+  - src: miele-c1-manual
+    loc: line 713
+    quote: Replacing the thread catchers                  Do not let the vacuum cleaner get
+  - src: miele-c1-manual
+    loc: line 714
+    quote: (Figs. 28 + 29)                                wet.
+  - src: miele-c1-manual
+    loc: line 715
+    quote: (only possible for models with an ad-
+  - src: miele-c1-manual
+    loc: line 716
+    quote: justable floorhead included as standard)      The vacuum cleaner and all plastic ac-
+  - src: miele-c1-manual
+    loc: line 717
+    quote: The thread catchers on the suction inlet      cessories can be cleaned with a com-
+  - src: miele-c1-manual
+    loc: line 718
+    quote: to the floorhead can be replaced. Re-         mercially available cleaner suitable for
+  - src: miele-c1-manual
+    loc: line 719
+    quote: place the thread catchers if the pile has     plastic.
+  - src: miele-c1-manual
+    loc: line 720
+    quote: worn down.                                      Damage due to unsuitable clean-
+  - src: miele-c1-manual
+    loc: line 721
+    quote:  Lift the thread catchers from the            ing agents.
+  - src: miele-c1-manual
+    loc: line 722
+    quote: '  slots. To do so use a suitable tool,         All surfaces are susceptible to'
+  - src: miele-c1-manual
+    loc: line 723
+    quote: '  e.g., a flat-head screwdriver.               scratching. Contact with unsuitable'
+  - src: miele-c1-manual
+    loc: line 724
+    quote:  Install new thread catchers.                 cleaning agents can alter or discolor
+sources:
+- miele-c1-manual
+status: partial

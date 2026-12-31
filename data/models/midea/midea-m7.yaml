@@ -1,0 +1,44 @@
+kind: model
+id: midea-m7
+brand: midea
+family: midea-m7
+name: Midea M7 / M7 Pro
+model_number:
+  v: M7
+  src: midea-m7-manual
+  loc: line 168
+  quote: '1. Product Model: M7/M7 Pro'
+  conf: high
+type: robot
+region: SG
+variants: []
+specs: {}
+consumables: []
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    src: midea-m7-manual
+    loc: line 175
+    quote: 8. Battery Model:BP14452B
+    v: BP14452B
+    conf: high
+issues: []
+maintenance:
+- task: Leave battery changes to a specialist
+  steps:
+  - Have a skilled person replace the battery.
+  refs:
+  - src: midea-m7-manual
+    loc: line 56
+    quote: 5. This appliance contains batteries that are only
+  - src: midea-m7-manual
+    loc: line 57
+    quote: '   replaceable by skilled persons.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- midea-m7-manual
+status: stub
+todo:
+- Auto-extractor first hit was the 16.9 V charging voltage; replaced with host rated voltage.

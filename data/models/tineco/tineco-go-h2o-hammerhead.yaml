@@ -1,0 +1,128 @@
+kind: model
+id: tineco-go-h2o-hammerhead
+brand: tineco
+family: tineco-go-h2o-hammerhead-series
+name: Tineco GO H2O HammerHead
+model_number:
+  v: GO H2O HammerHead
+  src: tineco-p4-cl2411e-go-h2o-hammerhead
+  quote: '     TINECO/GO H2O HammerHead'
+  conf: high
+  loc: line 1038
+type: wet_clean
+type_basis:
+  v: Floor Washer
+  src: tineco-p4-cl2411e-go-h2o-hammerhead
+  loc: lines 1038 and 2
+  quote: '     TINECO/GO H2O HammerHead'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '170'
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 282
+    quote: '   Rated Power                        170W'
+    conf: high
+    unit: W
+  voltage_v:
+    v: '25.2'
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 280
+    quote: '   Voltage                            25.2V     2000mAh Li-ion'
+    conf: high
+    unit: V
+  battery:
+    v: '2000'
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 280
+    quote: '   Voltage                            25.2V     2000mAh Li-ion'
+    conf: high
+    unit: mAh
+  runtime_min:
+    v: '25'
+    conf: high
+    unit: min
+    note: "Approximate run time."
+    quote: '   Running Time                       ~25 mins'
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 284
+  charge_time_h:
+    v: '5'
+    conf: high
+    unit: h
+    quote: '   Charging Time                      5 hrs'
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 286
+  clean_tank_capacity:
+    v: '1.0'
+    conf: high
+    unit: L
+    quote: '   CWT Capacity                       1.0L'
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 290
+  dirty_tank_capacity:
+    v: '0.8'
+    conf: high
+    unit: L
+    quote: '   DWT Capacity                       0.8L'
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 292
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 385
+    quote: '                                Dry filter and filter net can block large particles and'
+    v: Dry filter
+    conf: high
+  interval:
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 389
+    quote: '                                * Replace every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 385
+    quote: '                                Dry filter and filter net can block large particles and'
+    v: filter net
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: charger YLS0261A-T300060
+    src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 296
+    quote: • For use only with charger YLS0261A-T300060.
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues: []
+maintenance:
+- task: Maintain the dry filter
+  steps:
+  - Lift out the filter and remove the float. Rinse under running water and let the parts dry completely before refitting them to the dirty tank lid. Replace the filter every six months.
+  refs:
+  - src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 387
+    quote: '                                * Please install the dry filter before use, or it may lead to weak'
+  - src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 389
+    quote: '                                * Replace every 6 months.'
+  - src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 636
+    quote: • Grasp recessed area on each side of the dry filter and pull upward. Then pull out the floater. Rinse
+  - src: tineco-p4-cl2411e-go-h2o-hammerhead
+    loc: line 637
+    quote: '  under running water and must be completely dry before recombining with the lid of the DWT.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2411e-go-h2o-hammerhead
+status: stub

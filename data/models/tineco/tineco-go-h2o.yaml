@@ -1,0 +1,149 @@
+kind: model
+id: tineco-go-h2o
+brand: tineco
+family: tineco-tineco-go-h2o-series
+name: Tineco GO H2O
+model_number:
+  v: Tineco GO H2O
+  src: tineco-p4-cl2221h-02-tineco-go-h2o
+  loc: line 1
+  quote: '    Tineco GO H2O SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Cordless Floor Washer
+  src: tineco-p4-cl2221h-02-tineco-go-h2o
+  loc: lines 1 and 2
+  quote: '    Tineco GO H2O SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 2000mAh
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 273
+    quote: '        Voltage                                   21.6V   2000mAh / 2500mAh Li-ion'
+    conf: high
+  motor_power_w:
+    v: '170'
+    unit: W
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 275
+    quote: '        Rated Power                               170W'
+    conf: high
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 279
+    quote: '        Charging Time                             5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '0.6'
+    unit: L
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 283
+    quote: '        CWT Capacity                              0.6L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.5'
+    unit: L
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 285
+    quote: '        DWT Capacity                              0.5L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 273
+    quote: '        Voltage                                   21.6V   2000mAh / 2500mAh Li-ion'
+    v: '21.6'
+    conf: high
+    unit: V
+  runtime_min:
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 277
+    quote: '        Running Time                              ~10-20 mins'
+    v: ~10-20
+    conf: high
+    unit: min
+    note: About 20 minutes in Standard or Auto mode and 10 minutes in Max mode.
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 389
+    quote: '                                  Dry filter and filter net can block large particles and'
+    v: Dry filter
+    conf: high
+  interval:
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 393
+    quote: '                                  * Replace every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 389
+    quote: '                                  Dry filter and filter net can block large particles and'
+    v: filter net
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: charger KL-WA260060-J
+    src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 289
+    quote: '     • For use only with charger KL-WA260060-J.'
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 773
+    quote: The indicator blinks red Battery low                                Charge the appliance, or restart
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.21).
+  refs:
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 753
+    quote: '                       Auto protection for overheating              Restart after cooling down'
+maintenance:
+- task: Clean the dry filter and replace the roller
+  steps:
+  - Lift out the filter by the recesses at the sides. Rinse it and let it dry completely before refitting it to the dirty tank lid. Replace the filter every six months and the roller every six to eight months.
+  refs:
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 391
+    quote: '                                  * Please install the dry filter before use, or it may lead to weak'
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 393
+    quote: '                                  * Replace every 6 months.'
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 395
+    quote: '                                  Brush Roller'
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 399
+    quote: '                                  *Replace every 6~8 months.'
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 673
+    quote: '     Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and'
+  - src: tineco-p4-cl2221h-02-tineco-go-h2o
+    loc: line 674
+    quote: '     must be completely dry before recombining with the lid of the DWT.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2221h-02-tineco-go-h2o
+status: partial

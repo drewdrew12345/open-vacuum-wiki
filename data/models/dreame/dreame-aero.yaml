@@ -1,0 +1,86 @@
+kind: model
+tier: B
+id: dreame-aero
+brand: dreame
+name: Dreame Aero
+model_number:
+  v: Aero
+  src: dreame-auto-aero
+  loc: og:title
+  quote: 'title: Dreame Aero Wet Dry Vacuum | Dreame US'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry Vacuum
+  src: dreame-auto-aero
+  loc: og:title
+  quote: 'title: Dreame Aero Wet Dry Vacuum | Dreame US'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  weight_lb:
+    v: '10.3'
+    unit: lb
+    src: dreame-auto-aero
+    loc: spec table
+    quote: 'Weight: 10.3 lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 6 X 2,500 mAh
+    src: dreame-auto-aero
+    loc: spec table
+    quote: 'Battery Capacity: 6 X 2,500 mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '35'
+    unit: min
+    src: dreame-auto-aero
+    loc: spec table
+    quote: 'Maximum Runtime: 35 min (Quiet Mode)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: maximum, in Quiet mode (as printed)
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-auto-aero
+    loc: spec table
+    quote: 'Charging Time: 4 hours'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Rated Power
+  value: 315W
+- label: Clean Water Tank
+  value: 1,000mL
+- label: Used Water Tank
+  value: 600mL
+- label: Work Modes
+  value: Smart / Turbo / Quiet / Suction
+- label: Brush Type
+  value: Dual-Sided Edge-to-Edge
+- label: Display
+  value: LED
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/aero-wet-dry-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Aero
+sources:
+- dreame-auto-aero
+- dreame-browser-aero-wet-dry-vacuum-20261105
+status: partial

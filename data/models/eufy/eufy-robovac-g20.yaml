@@ -1,0 +1,76 @@
+kind: model
+tier: A
+id: eufy-robovac-g20
+brand: eufy
+family: eufy-robovac-g20
+name: eufy RoboVac G20
+model_number:
+  v: RoboVac G20
+  src: eufy-robovac-g20-manual-us
+  loc: line 1
+  quote: '                         RoboVac G20'
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: RoboVac
+  src: eufy-robovac-g20-manual-us
+  loc: lines 1 and 518
+  quote: '                         RoboVac G20'
+  conf: high
+aliases:
+- v: T2257
+  src: eufy-robovac-g20-manual-us
+  loc: line 7
+  quote: T2257 51005003140 V01
+  conf: high
+specs:
+  motor_power_w:
+    v: '55'
+    src: eufy-robovac-g20-manual-us
+    loc: line 845
+    quote: '                                                                                                                                                    Power Consumption         55 W'
+    conf: high
+    unit: W
+  bin_capacity:
+    v: 600 ml
+    src: eufy-robovac-g20-manual-us
+    loc: line 849
+    quote: 'Error 9: Magnetic Boundary                                                                                                                          Dust Collector Capacity   600 ml'
+    conf: high
+  voltage_v:
+    src: eufy-robovac-g20-manual-us
+    loc: line 842
+    quote: '                              a flat surface and a new position close to the original                                                               Battery Voltage           14.4 V'
+    v: '14.4'
+    conf: high
+    unit: V
+  battery:
+    src: eufy-robovac-g20-manual-us
+    loc: line 848
+    quote: '                                                                                                                                                                              Li-ion 2600 mAh'
+    v: Li-ion 2600 mAh
+    conf: high
+sources:
+- eufy-robovac-g20-manual-us
+status: partial
+consumables:
+- kind: filter
+  name: Dust collector filter
+  standard_fit:
+    src: eufy-robovac-g20-manual-us
+    loc: line 634
+    quote: Filter              Once every week                     Every 6 months or after every
+    v: Filter
+    conf: high
+maintenance:
+- task: Clean the filter
+  steps:
+  - Clean the filter every week, increasing to twice a week in homes with pets. Replace it every six months or after 50 cleaning rounds.
+  refs:
+  - src: eufy-robovac-g20-manual-us
+    loc: line 634
+    quote: Filter              Once every week                     Every 6 months or after every
+  - src: eufy-robovac-g20-manual-us
+    loc: line 635
+    quote: '                    (Twice a week if you have a pet)    50 rounds of cleaning'

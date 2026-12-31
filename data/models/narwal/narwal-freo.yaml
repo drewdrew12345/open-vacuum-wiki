@@ -1,0 +1,83 @@
+kind: model
+id: narwal-freo
+brand: narwal
+family: narwal-freo
+name: Narwal Freo (YJCC012)
+model_number:
+  v: YJCC012
+  src: narwal-freo-manual
+  loc: line 3
+  quote: 'Model: YJCC012'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: narwal-freo-manual
+  loc: lines 3 and 2
+  quote: 'Model: YJCC012'
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '45'
+    unit: W
+    src: narwal-freo-manual
+    loc: line 675
+    quote: '        Rated power: 45W                       Rated frequency: 50/60Hz'
+    conf: high
+    note: Robot rated power in the left column.
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: narwal-freo-manual
+    loc: line 672
+    quote: '        Rated voltage: 14.4V                   Rated output: 20V   3.0A'
+    conf: high
+    note: Robot rated voltage in the left column. The same line prints the base-station output at 20 V.
+  weight_kg:
+    v: '4.35'
+    unit: kg
+    src: narwal-freo-manual
+    loc: line 666
+    quote: '        Weight: Approx. 4.35kg                 Weight: Approx. 8.75kg'
+    conf: high
+    note: Robot weight in the left column. The same line prints the base station at 8.75 kg.
+  battery:
+    v: ≥5000mAh
+    src: narwal-freo-manual
+    loc: line 669
+    quote: '        Battery: ≥5000mAh                      Rated input: 100-240V~'
+    conf: high
+    note: Robot battery in the left column. The same line prints the base-station input.
+consumables:
+- kind: filter
+  name: Clean water tank sponge filter
+  standard_fit:
+    src: narwal-freo-manual
+    loc: line 456
+    quote: '                                                                                                                        sponge filter*2'
+    v: sponge filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Prepare the robot and base for cleaning
+  steps:
+  - Turn off the power and unplug before cleaning either unit. Keep liquids and damp cloths off the robot.
+  refs:
+  - src: narwal-freo-manual
+    loc: line 627
+    quote: fins                                                                                               15. Clean and maintain the robot and base station with the power supply turned off and the
+  - src: narwal-freo-manual
+    loc: line 628
+    quote: '                                                                                                   power plug removed.'
+  - src: narwal-freo-manual
+    loc: line 629
+    quote: '                                                                                                   16. Do not wipe any part of the robot with a damp cloth or any liquid.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- narwal-freo-manual
+status: partial
+todo: []

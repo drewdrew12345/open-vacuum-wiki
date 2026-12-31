@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: vacmaster-vjc607pf
+brand: vacmaster
+name: Vacmaster 6g Wet/Dry Vac
+model_number:
+  v: VJC607PF
+  src: vacmaster-vjc607pf-oem-20261210
+  quote: '               VJC607PF 0101'
+  conf: high
+  loc: line 11
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vjc607pf-oem-20261210
+status: stub
+family: vacmaster-vjc607pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Sleeve Filter
+  part_number:
+    src: vacmaster-vjc607pf-oem-20261210
+    loc: line 503
+    quote: 12    Foam Sleeve Filter           VFF51                    1
+    v: VFF51
+    conf: high
+- kind: filter
+  name: Reusable Cloth Filter
+  part_number:
+    src: vacmaster-vjc607pf-oem-20261210
+    loc: line 504
+    quote: 13    Reusable Cloth Filter        VRC5                     1
+    v: VRC5
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vjc607pf-oem-20261210
+    loc: line 443
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (ﬁg. 4)
+  - src: vacmaster-vjc607pf-oem-20261210
+    loc: line 444
+    quote: 3. Allow filter to air dry before installing and using again.

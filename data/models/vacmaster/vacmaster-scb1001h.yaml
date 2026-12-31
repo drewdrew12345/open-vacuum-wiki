@@ -1,0 +1,63 @@
+kind: model
+tier: A
+id: vacmaster-scb1001h
+brand: vacmaster
+name: Vacmaster 500 Series Heated Carpet & Upholstery Spot Cleaner
+model_number:
+  v: SCB1001H
+  src: vacmaster-scb1001h-oem-20261210
+  quote: 'Model: SCB1001H 0101'
+  conf: high
+  loc: line 171
+type: carpet_cleaner
+subtype: portable_spot
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-scb1001h-oem-20261210
+status: stub
+family: vacmaster-scb1001h-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    conf: high
+    quote: 'Rated Voltage: 120V AC'
+    src: vacmaster-scb1001h-oem-20261210
+    loc: line 172
+  motor_current_a:
+    v: '10'
+    unit: A
+    conf: high
+    quote: 'Nominal Current: 10A'
+    src: vacmaster-scb1001h-oem-20261210
+    loc: line 174
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - Rinse the dirty water tank with clean water after every use.
+  refs:
+  - src: vacmaster-scb1001h-oem-20261210
+    loc: line 499
+    quote: water tank. To keep the spot cleaner functioning properly, rinse out the dirty water
+  - src: vacmaster-scb1001h-oem-20261210
+    loc: line 500
+    quote: tank with clean water after each use.
+parts:
+- name: Dirty water tank (0101)
+  category: recovery_tank
+  part_number:
+    src: vacmaster-scb1001h-oem-20261210
+    loc: line 234
+    quote: '        Dirty Water Tank                         671036101'
+    v: '671036101'
+    conf: high
+- name: Clean water tank (0101)
+  category: solution_tank
+  part_number:
+    src: vacmaster-scb1001h-oem-20261210
+    loc: line 235
+    quote: '       Clean Water Tank                          671036102'
+    v: '671036102'
+    conf: high

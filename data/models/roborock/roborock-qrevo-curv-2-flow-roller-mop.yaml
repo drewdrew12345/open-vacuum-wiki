@@ -1,0 +1,185 @@
+kind: model
+tier: A
+id: roborock-qrevo-curv-2-flow-roller-mop
+brand: roborock
+family: roborock-qrevo-curv-2-flow-family
+name: Roborock Qrevo Curv 2 Flow
+model_number:
+  v: Qrevo Curv 2 Flow
+  src: roborock-qrevo-curv-2-flow-fcc-20261223
+  loc: line 1
+  quote: Roborock Qrevo Curv 2 Flow
+  conf: high
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robotic
+  src: roborock-qrevo-curv-2-flow-fcc-20261223
+  loc: lines 1 and 2
+  quote: Roborock Qrevo Curv 2 Flow
+  conf: high
+region: US
+specs:
+  filter_types:
+    v: washable filter
+    conf: high
+    quote: • Make sure dustbin, washable filter, dust bag, side brushes, mop cloth, roller mop cover, dirty water channel, on-board dirty
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 47
+  wifi_band:
+    v: Only 2.4 GHz
+    conf: high
+    quote: • Only 2.4 GHz WiFi is supported.
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 299
+  dock:
+    v: 'Empty Wash Fill Dock: EWFD53LRR'
+    conf: high
+    quote: '                        Empty Wash Fill Dock: EWFD53LRR'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 119
+  mopping:
+    v: roller mop
+    conf: high
+    note: The roller retracts for carpet cleaning.
+    quote: '                                                                                                                      • The robot will retract the roller mop to clean the carpet.'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 277
+  control_method:
+    v: app
+    conf: high
+    note: You can mark carpet as a no-go zone in the app.
+    quote: '                                                                                                                        You can also set the carpet as a no-go zone in the app'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 279
+  battery:
+    v: 5200 mAh
+    conf: high
+    note: Typical capacity of the robot battery.
+    quote: • The docking station can only be used to charge the robotic vacuum cleaner equipped with a 14.4 V/5200 mAh (TYP)
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 37
+  voltage_v:
+    v: 14.4
+    unit: V
+    conf: high
+    note: Robot battery voltage.
+    quote: • The docking station can only be used to charge the robotic vacuum cleaner equipped with a 14.4 V/5200 mAh (TYP)
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 37
+  suction_pa:
+    v: 20000
+    unit: Pa
+    conf: high
+    note: "Tested in Max+ mode with a full battery. Results can vary with the surroundings."
+    quote: With powerful 20,000 Pa HyperForce® suction, Qrevo Curv 2 Flow takes on tough cleaning challenges from carpets to stubborn floor gaps, ensuring your home remains impeccably spotless.
+    src: roborock-qrevo-curv-2-flow-us-20261224
+    loc: line 284
+  cliff_sensors:
+    v: Cliff Sensors
+    conf: high
+    quote: '                                                                                                                      D11-4—Cliff Sensors'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 430
+  carpet_detection:
+    v: Carpet Sensor
+    conf: high
+    quote: '                                                                                                                      D11-5—Carpet Sensor'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 432
+listed_attributes:
+- label: Retail box Dimensions
+  value: 561*499*517mm
+- label: Box Weight
+  value: 17.19kg
+- label: Robot+Dock Weight
+  value: 14.33kg
+- label: Robot Dimensions
+  value: 13.9*13.9*4.7 inch
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-qrevo-curv-2-flow
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Qrevo Curv 2 Flow Roller Mop
+sources:
+- roborock-auto-catalogue
+- roborock-auto-qrevo-curv-2-flow-roller-mop
+- roborock-qrevo-curv-2-flow-fcc-20261223
+- roborock-qrevo-curv-2-flow-us-20261224
+status: partial
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Replace the main brushes
+  interval:
+    v: 6-12 months
+    conf: high
+    quote: '                                                                                                            * Clean every 2 weeks and replace every 6-12 months.'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 373
+  steps:
+  - Clean the main brushes every two weeks between replacements.
+  refs:
+  - quote: '                                                                                                             D5   Main Brushes'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 372
+- task: Check the filter and other parts before a cleaning run
+  steps:
+  - Check that the dustbin, washable filter and dust bag are in place.
+  - Check the side brushes, main brushes and main brush cover.
+  - Make sure the mop cloth, roller mop cover, dirty water channel and onboard dirty water tank are fitted.
+  - Do not rinse the robot or the dock.
+  refs:
+  - quote: • Make sure dustbin, washable filter, dust bag, side brushes, mop cloth, roller mop cover, dirty water channel, on-board dirty
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 47
+  - quote: '  water tank, main brushes and main brush cover are installed in place before cleaning.'
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 48
+  - quote: • Do not rinse the robot and the dock.
+    src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 44
+issues:
+- symptom: The dock does not start drying the roller mop
+  causes:
+  - cause: Automatic drying may be off
+    fix: Check the auto-drying setting in the app and enable it if needed.
+  refs:
+  - src: roborock-qrevo-curv-2-flow-fcc-20261223
+    loc: line 640
+    quote: '                     • Auto-drying is disabled. Check in-app settings.'
+consumables:
+- kind: mop_pad
+  name: Roller mop
+  part_number:
+    v: RR-GTTB2-QrevoCurv2Flow-M01
+    src: roborock-auto-catalogue
+    loc: store record 7948950765686
+    quote: RR-GTTB2-QrevoCurv2Flow-M01
+    conf: high
+  replacement_name:
+    v: Roborock Roller Mop for Qrevo Curv 2 Flow
+    src: roborock-auto-catalogue
+    loc: store record 7948950765686
+    quote: Roborock Roller Mop for Qrevo Curv 2 Flow
+    conf: high
+parts:
+- name: Side brushes
+  category: other
+  part_number:
+    v: RR-BS1-QrevoCurv2Flow-M01
+    src: roborock-auto-catalogue
+    loc: store record 7948949880950
+    quote: RR-BS1-QrevoCurv2Flow-M01
+    conf: high
+  notes: 'Store title: Roborock Side Brushes Replacement for Qrevo Curv 2 Flow'
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7634916999286
+    quote: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    conf: high

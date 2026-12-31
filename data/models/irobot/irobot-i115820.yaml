@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: irobot-i115820
+brand: irobot
+name: iRobot Roomba i1 EVO Robot Vacuum I115820
+model_number:
+  v: I115820
+  src: irobot-live-i115820-20261211
+  quote: 'Item # I115820 i115820'
+  conf: medium
+  loc: line 97
+type: robot
+type_basis:
+  v: Robot Vacuums
+  src: irobot-live-i115820-20261211
+  loc: line 97 and title
+  quote: 'Item # I115820 i115820'
+  conf: high
+maintenance:
+- task: Rinse the robot bin by hand
+  steps:
+  - Take the filter out first. Rinse the bin by hand in warm water and keep it out of the dishwasher.
+  - Let the bin dry fully before the filter goes back in.
+  refs:
+  - src: irobot-live-i115820-20261211
+    loc: line 181, answer to line 180
+    quote: 'A: No. The washable bin should be rinsed by hand using warm water. Important: Be sure to remove the filter before rinsing the bin. Allow bin to dry completely before reinstalling the filter.'
+sources:
+- irobot-wayback-i115820-20260714
+- irobot-live-i115820-20261211
+status: stub
+family: irobot-i115820-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '7.44'
+    unit: lb
+    src: irobot-wayback-i115820-20260714
+    loc: line 188, model line 117
+    quote: 'Robot Weight: 7.44 lbs.'
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: irobot-wayback-i115820-20260714
+    loc: line 190, model line 117
+    quote: 'Battery Type: Lithium Ion'
+    conf: high

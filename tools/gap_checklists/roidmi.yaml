@@ -1,0 +1,254 @@
+brand: roidmi
+note: 'Family checklist for ROIDMI (Xiaomi ecosystem cordless / robot / wet-dry floor care; global Shopify
+  store roidmi.com and historic en.roidmi.com). Built 2026-11-05 from the Manua.ls Roidmi manuals brand
+  index (product names only), the Wayback Machine CDX index of archived roidmi.com/products Shopify handles
+  (ROIDMI''s own product URL text only), the Wayback Machine CDX index of archived en.roidmi.com product-page
+  URLs (model code in the path), and the ManualsLib Roidmi Vacuum Cleaner brand index. roidmi.com robots.txt
+  disallows /products.json and was not crawled as a model list; live TLS to roidmi.com/en.roidmi.com failed
+  from this host (unexpected EOF) so HTML catalog pages were not fetched live. Amazon.com blocked the
+  automated fetch; DuckDuckGo HTML and PartSelect returned no usable ROIDMI vacuum titles; Wikipedia opensearch
+  has no ROIDMI vacuum article; FCC ID search returned no usable ROIDMI vacuum filings; a Wayback snapshot
+  fetch of roidmi.com/collections/all hit Internet Archive temporarily offline after CDX succeeded. Hair
+  dryers (Miro, Miro CC, A100) are excluded. Every new row is a Tier C page: the model number or name
+  as printed, a type only where the cited URL or title''s own words name it (robot vacuum / wet-dry /
+  handheld), never a spec. Coverage 3 (2026-11-09): Wayback id_ copy of www.roidmi.com/en/f8.html product-center
+  lists Cordless Vacuum Cleaner F8E, F8 Lite, F8E Lite, and NEX as distinct from existing F8. Live www.roidmi.com
+  / en.roidmi.com / www.roidmi.sg robots 599 TLS EOF treated as disallow_all. Dedicated f8e/nex/f8elite snapshots
+  were nav stubs.   M10 / M10 Pro Shopify pages exist with empty description and no vacuum identity in the product
+  body. R20 / RS35 / H20 grouped-manual names, EVA 2023 vs EVA, Mattress Vacuum Cleaner vs M8, and F8 Storm vs F8
+  left unresolved. NEX vs later X20 unproven (NEX listed as its own 2019 OEM name, not aliased).
+  Coverage 4 (2026-11-18): home.miot-spec.com roidmi index adds F8 Pro / NEX2 Pro / NEX VX / NEX S as
+  Tier C stubs (type unknown; 无线手持吸尘器 on the NEX2 Pro card does not name NEX2 Pro in the same quote).
+  Wayback id_ OEM Shopify PDP adds M10 (ROIDMI M10 plus 23300Pa vacuum; type unknown). Live roidmi.com /
+  en.roidmi.com / regional OEM robots 599 TLS EOF treated as disallow_all; shop.roidmi.com HTTP 404.
+  Dedicated OEM p-f8s.html / p-s1s.html bodies print S1 Special; p-eveplus-b.html prints EVE PLUS;
+  p-b1.html / p-vx.html are empty shells. M10 Pro still empty. NEX2 / NEX2 Plus only as series members
+  on the NEX VX card. ManualsLib / fccid.io / device.report / manuals.plus HTTP 403 not bypassed.'
+sources:
+  roidmi-manua-ls-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/roidmi
+  roidmi-wayback-cdx-shopify-products:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/cdx/search/cdx?url=roidmi.com/products&matchType=prefix&collapse=urlkey&fl=original&filter=statuscode:200&limit=5000
+  roidmi-wayback-cdx-en-product-urls:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=en.roidmi.com&matchType=prefix&collapse=urlkey&fl=original&filter=statuscode:200&limit=5000
+  roidmi-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/roidmi/vacuum-cleaner.html
+  roidmi-wayback-f8-20190721:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20190721075508id_/https://www.roidmi.com/en/f8.html
+  roidmi-miot-spec-s-roidmi-20261118:
+    kind: review_site
+    era: both
+    url: https://home.miot-spec.com/s/roidmi
+  roidmi-wayback-m10-20240519:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20240519082541id_/https://roidmi.com/products/roidmi-m10
+families:
+- family: EVE / EVA robot vacuums
+  models:
+  - model: EVA
+    name: ROIDMI EVA
+    src: roidmi-manua-ls-brand
+  - model: EVE
+    name: ROIDMI EVE
+    src: roidmi-manua-ls-brand
+  - model: EVE CC
+    name: ROIDMI EVE CC
+    src: roidmi-manua-ls-brand
+  - model: EVE MAX
+    name: ROIDMI EVE MAX
+    src: roidmi-manua-ls-brand
+  - model: EVE Plus
+    name: ROIDMI EVE Plus
+    src: roidmi-manua-ls-brand
+  - model: EVE ROOK
+    name: ROIDMI EVE ROOK
+    src: roidmi-manua-ls-brand
+  - model: EVE ROOK S
+    name: ROIDMI EVE ROOK S
+    src: roidmi-manua-ls-brand
+  unconfirmed:
+  - 'EVE alone vs EVE Plus/MAX/ROOK/CC: Manua.ls lists each as a separate product page; kept distinct'
+- family: Cordless stick / X / S / Z / R / RS / F series
+  models:
+  - model: F8
+    name: ROIDMI F8
+    src: roidmi-manualslib-vacuum-cleaner
+  - model: F8E
+    name: ROIDMI F8E
+    src: roidmi-wayback-f8-20190721
+  - model: F8 Lite
+    name: ROIDMI F8 Lite
+    src: roidmi-wayback-f8-20190721
+  - model: F8E Lite
+    name: ROIDMI F8E Lite
+    src: roidmi-wayback-f8-20190721
+  - model: F8 Pro
+    name: ROIDMI F8 Pro
+    src: roidmi-miot-spec-s-roidmi-20261118
+  - model: NEX
+    name: ROIDMI NEX
+    src: roidmi-wayback-f8-20190721
+  - model: NEX S
+    name: ROIDMI NEX S
+    src: roidmi-miot-spec-s-roidmi-20261118
+  - model: NEX VX
+    name: ROIDMI NEX VX
+    src: roidmi-miot-spec-s-roidmi-20261118
+  - model: NEX2 Pro
+    name: ROIDMI NEX2 Pro
+    src: roidmi-miot-spec-s-roidmi-20261118
+  - model: Jet
+    name: ROIDMI Jet
+    src: roidmi-wayback-cdx-shopify-products
+  - model: R10
+    name: ROIDMI R10
+    src: roidmi-manua-ls-brand
+  - model: R100
+    name: ROIDMI R100
+    src: roidmi-manua-ls-brand
+  - model: R15
+    name: ROIDMI R15
+    src: roidmi-manua-ls-brand
+  - model: RM28
+    name: ROIDMI RM28
+    src: roidmi-manualslib-vacuum-cleaner
+  - model: RS40
+    name: ROIDMI RS40
+    src: roidmi-manua-ls-brand
+  - model: RS50
+    name: ROIDMI RS50
+    src: roidmi-manua-ls-brand
+  - model: RS60
+    name: ROIDMI RS60
+    src: roidmi-manua-ls-brand
+  - model: RS70
+    name: ROIDMI RS70
+    src: roidmi-manua-ls-brand
+  - model: S1
+    name: ROIDMI S1
+    src: roidmi-manua-ls-brand
+  - model: S1 Special
+    name: ROIDMI S1 Special
+    src: roidmi-manua-ls-brand
+  - model: S1E
+    name: ROIDMI S1E
+    src: roidmi-manua-ls-brand
+  - model: S2
+    name: ROIDMI S2
+    src: roidmi-manua-ls-brand
+  - model: X20
+    name: ROIDMI X20
+    src: roidmi-manua-ls-brand
+  - model: X20 Lite
+    name: ROIDMI X20 Lite
+    src: roidmi-manua-ls-brand
+  - model: X20 S
+    name: ROIDMI X20 S
+    src: roidmi-manua-ls-brand
+  - model: X200 Jet
+    name: ROIDMI X200 Jet
+    src: roidmi-manua-ls-brand
+  - model: X30
+    name: ROIDMI X30
+    src: roidmi-manua-ls-brand
+  - model: X30 Plus
+    name: ROIDMI X30 Plus
+    src: roidmi-manua-ls-brand
+  - model: X30 Pro
+    name: ROIDMI X30 Pro
+    src: roidmi-manua-ls-brand
+  - model: X30 VX
+    name: ROIDMI X30 VX
+    src: roidmi-manua-ls-brand
+  - model: X300
+    name: ROIDMI X300
+    src: roidmi-manua-ls-brand
+  - model: Z1
+    name: ROIDMI Z1
+    src: roidmi-manua-ls-brand
+  - model: Z1 Air
+    name: ROIDMI Z1 Air
+    src: roidmi-manua-ls-brand
+  - model: Z10
+    name: ROIDMI Z10
+    src: roidmi-manua-ls-brand
+  unconfirmed:
+  - 'Jet vs X200 Jet: Shopify has both roidmi-jet and roidmi-x200-jet handles; kept distinct'
+  - 'H10: listed on Manua.ls Roidmi manuals index but category (vacuum vs broom) not printed on the brand
+    index; added as unknown type'
+  - 'R20 / RS35: grouped-manual names with X20 | S2 | X20 Lite this run; not independently established as distinct machines'
+  - 'H20: grouped-manual name with Z1 | Z1 Air this run; not independently established as a distinct machine'
+  - 'F8 Storm: likely F8 marketing variant; no OEM exact-model body distinct from F8 this run; not aliased'
+  - 'F8S: OEM p-f8s.html body heading is Cordless Vacuum Cleaner S1 Special; F8S printed only as grouped-manual scope F8S|S1|Special; not added, not aliased'
+  - 'S1S: OEM p-s1s.html body heading is Cordless Vacuum Cleaner S1 Special; not added as distinct from existing S1 Special'
+  - 'NEX2 / NEX2 Plus: named only as series members on the NEX VX MIOT card (NEX2 | NEX VX | NEX2 Plus); not independently listed this run; not aliased to NEX2 Pro'
+  - 'NEX VX vs existing X30 VX: different printed names; relation unproven; NEX VX listed separately and not aliased'
+- family: Handheld / mattress / portable
+  models:
+  - model: M8
+    name: ROIDMI M8
+    src: roidmi-wayback-cdx-en-product-urls
+  - model: P1
+    name: ROIDMI P1
+    src: roidmi-wayback-cdx-en-product-urls
+  - model: P1 Pro
+    name: ROIDMI P1 Pro
+    src: roidmi-manua-ls-brand
+  - model: P2
+    name: ROIDMI P2
+    src: roidmi-manua-ls-brand
+- family: Wet/dry floor cleaners (NEO)
+  models:
+  - model: NEO
+    name: ROIDMI NEO
+    src: roidmi-manua-ls-brand
+  - model: NEO-CC
+    name: ROIDMI NEO CC
+    src: roidmi-wayback-cdx-shopify-products
+- family: Other / uncertain vacuum listings
+  models:
+  - model: H10
+    name: ROIDMI H10
+    src: roidmi-manua-ls-brand
+  - model: M10
+    name: ROIDMI M10
+    src: roidmi-wayback-m10-20240519
+  unconfirmed:
+  - 'M10 Pro: Shopify handle roidmi-m10-pro; 2024-04-24 Wayback PDP title ROIDMI M10 Pro with empty description and no vacuum/robot/wet-dry word in the product identity; not added'
+  - 'B1: OEM p-b1.html 2025-02-13 snapshot is an empty product shell (nav only); not added'
+  - 'EVE Plus B: OEM p-eveplus-b.html body prints Model EVE PLUS; not added as distinct from existing EVE Plus'
+  - 'VX (p-vx.html): 2025-02-17 snapshot is an empty product shell; not added as distinct from existing X30 VX'
+  - '睿米无线吸尘器旗舰版 (roidmi.cleaner.v58): MIOT heading without a public marketing model number this run; not added'
+  - '睿米真全能扫拖机器人 / 睿米扫地机器人66 (roidmi.vacuum.v66) vs existing EVA: distinctness unproven; not aliased'
+  - 'ROIDMI手持无线吸尘器 (roidmi.vacuum.v1, 2018): generic handheld-cordless heading, no marketing model number; not added'
+  - 'EVA 2023 vs EVA: year-suffixed listing not independently established as a distinct machine from existing EVA; not aliased'
+  - 'Mattress Vacuum Cleaner vs M8: no OEM exact-model proof they are distinct or the same; not aliased'
+  - 'NEX vs later X20: 2019 OEM product-center prints Cordless Vacuum Cleaner NEX as its own name; later X20 relation unproven; NEX listed separately and not aliased to X20'
+  - 'ManualsLib internal SKUs (XCQ*, SDJ*, XDJ*, JCZ12RM, XCQXZDS03 Series): OEM engineering codes without
+    a confirmed public marketing name mapping in this pass; not added as separate pages (SDJ06RM appears
+    tied to EVA on ManualsLib alt text)'
+excluded:
+- 'Miro / Miro CC / A100: hair dryers (Shopify handles say hairdryer / hair-dryer); not vacuums'
+- 'Shopify accessory SKUs (filters, brushes, docks, bags, solution, price-difference links): not machines'
+- 'Amazon.com: automated fetch blocked (api-services-support notice); no listing titles captured this
+  pass'
+- 'Wikipedia: no ROIDMI vacuum article with model numbers (opensearch)'
+- 'FCC / fccid.io: no usable ROIDMI vacuum FCC ID hit in this pass'
+- 'Live roidmi.com / en.roidmi.com: TLS unexpected EOF from this host; products.json disallowed by robots
+  — not used as a model list'
+- 'Wayback HTML snapshot of /collections/all: Internet Archive temporarily offline after CDX listing succeeded (Coverage 3); Coverage 4 CDX for collections/all returned empty'
+- 'LC / LC1 (en/lcindex, en/lc1index): OEM 2016-2018 pages are Music Bluetooth Car Chargers, not vacuums'
+- 'Kitchen waste disposer: site-nav category on 2025 OEM product shells; not a vacuum'
+- 'shop.roidmi.com: robots.txt HTTP 404 treated as allow_all; live homepage / products.json / collections/all HTTP 404'
+- 'ManualsLib / fccid.io / device.report / manuals.plus: HTTP 403 HostBlocked this run; not bypassed'

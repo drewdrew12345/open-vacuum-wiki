@@ -1,0 +1,49 @@
+kind: model
+tier: A
+id: midea-tk2c
+brand: midea
+name: Midea TK2C
+model_number:
+  v: TK2C
+  conf: high
+  quote: 产品型号       TK2C
+  src: midea-cn-tk2c-20261211
+  loc: line 64
+type: handheld
+sources:
+- midea-cn-tk2c-20261121
+- midea-cn-tk2c-20261211
+status: stub
+family: midea-tk2c-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 220
+    unit: V
+    src: midea-cn-tk2c-20261211
+    loc: line 65
+    quote: 电源电压（V）       220V
+    conf: low
+    note: 'Doubtful: a 0.225 kg handheld is unlikely to run on 220 V. This is probably the charger input.'
+  sound_dba:
+    v: 55
+    unit: dB
+    src: midea-cn-tk2c-20261211
+    loc: line 67
+    quote: 最大噪音（dB）      55
+    conf: high
+  weight_kg:
+    v: 0.225
+    unit: kg
+    src: midea-cn-tk2c-20261211
+    loc: line 83
+    quote: 产品净重(kg)：    0.225
+    conf: high
+  dimensions:
+    v: 长280x宽60x高60
+    unit: mm
+    src: midea-cn-tk2c-20261211
+    loc: line 82
+    quote: 产品尺寸(mm)：    长280x宽60x高60
+    conf: high

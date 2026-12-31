@@ -1,0 +1,75 @@
+kind: model
+tier: A
+id: simplicity-s100
+brand: simplicity
+name: Simplicity Sport S100
+model_number:
+  v: S100
+  conf: high
+  note: "The charcoal filter listing names the Sport S100 without a revision number."
+  quote: This charcoal filter fits the Sport model S100 portable canister vacuum. It is recommended you change out the filter every couple of months to keep your vacuum operating at peak efficiency.
+  src: simplicity-sport-s100-filter-20261223
+  loc: line 44
+type: canister
+type_basis:
+  v: canister
+  conf: high
+  note: "Portable canister vacuum."
+  quote: This charcoal filter fits the Sport model S100 portable canister vacuum. It is recommended you change out the filter every couple of months to keep your vacuum operating at peak efficiency.
+  src: simplicity-sport-s100-filter-20261223
+  loc: line 44
+specs:
+  filter_types:
+    v: charcoal filter
+    src: simplicity-sport-s100-filter-20261223
+    loc: line 44
+    quote: This charcoal filter fits the Sport model S100 portable canister vacuum. It is recommended you change out the filter every couple of months to keep your vacuum operating at peak efficiency.
+    conf: high
+    note: Simplicity lists this as a compatible replacement for the S100.
+maintenance:
+- task: Replace the charcoal filter
+  steps:
+  - Fit a new charcoal filter about every two months.
+  refs:
+  - src: simplicity-sport-s100-filter-20261223
+    loc: line 44
+    quote: This charcoal filter fits the Sport model S100 portable canister vacuum. It is recommended you change out the filter every couple of months to keep your vacuum operating at peak efficiency.
+sources:
+- simplicity-manua-ls-vacuum-cleaners
+- simplicity-vac-sitemap-20261105
+- simplicity-sport-s100-filter-20261223
+- simplicity-vacuum-bags-us-20261224
+- simplicity-sport-ss-6-us-20261223
+status: partial
+family: simplicity-s100-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Replacement charcoal filter
+  type_code: null
+  bag_type: null
+  interval:
+    v: every couple of months
+    conf: high
+    quote: This charcoal filter fits the Sport model S100 portable canister vacuum. It is recommended you change out the filter every couple of months to keep your vacuum operating at peak efficiency.
+    src: simplicity-sport-s100-filter-20261223
+    loc: line 44
+  part_number:
+    v: FA00011
+    conf: high
+    quote: FA00011
+    src: simplicity-sport-s100-filter-20261223
+    loc: line 35
+- kind: bag
+  name: Paper bags (6 per package)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    v: SS-6
+    conf: high
+    note: "Pack of six bags for the S100 Sport."
+    quote: SS-6
+    src: simplicity-sport-ss-6-us-20261223
+    loc: line 35

@@ -1,0 +1,58 @@
+kind: model
+id: dyson-v8-cyclone
+brand: dyson
+family: dyson-v8-cyclone
+name: Dyson V8 Cyclone cordless vacuum
+model_number:
+  v: V8 Cyclone
+  src: dyson-sv55-manual
+  loc: line 13
+  quote: '                          The Dyson V8 Cyclone'
+  conf: high
+type: stick
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: dyson-sv55-manual
+    loc: line 376
+    quote: Washing the Pre-filter
+    v: Pre-filter
+    conf: high
+- kind: filter
+  name: Post-filter
+  standard_fit:
+    src: dyson-sv55-manual
+    loc: line 437
+    quote: Washing the Post-filter
+    v: Post-filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Dry the washed filters
+  steps:
+  - Allow both filters to dry in a warm area with good airflow for at least 24 hours.
+  refs:
+  - src: dyson-sv55-manual
+    loc: line 376
+    quote: Washing the Pre-filter
+  - src: dyson-sv55-manual
+    loc: line 410
+    quote: Leave your filter to dry for at least 24 hours in a well-ventilated, warm place.                                8                 4
+  - src: dyson-sv55-manual
+    loc: line 437
+    quote: Washing the Post-filter
+  - src: dyson-sv55-manual
+    loc: line 472
+    quote: Leave your filter to dry for at least 24 hours in a well-ventilated, warm place.                            hrs
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dyson-sv55-manual
+status: stub
+todo:
+- Manual file is listed by Dyson under SV55; visual manual with no part numbers, runtime or wattage in the text.

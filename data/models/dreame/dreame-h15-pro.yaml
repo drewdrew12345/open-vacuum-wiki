@@ -1,0 +1,129 @@
+kind: model
+tier: A
+id: dreame-h15-pro
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H15 Pro Wet and Dry Vacuum
+model_number:
+  v: H15 Pro
+  src: dreame-us-h15-pro-20261121-20261209
+  quote: 'Product Name: Dreame H15 Pro Wet and Dry Vacuum'
+  conf: high
+  loc: line 788
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry Vacuum
+  src: dreame-us-h15-pro-20261121-20261209
+  quote: 'Product Name: Dreame H15 Pro Wet and Dry Vacuum'
+  conf: high
+  loc: line 788
+region: US
+specs:
+  dirt_response:
+    v: automatically adjusting suction power
+    src: dreame-us-h15-pro-20261121
+    loc: line 752
+    quote: H15 Pro’s enhanced RGB sensor detects different dirt and stain types, automatically adjusting suction power for optimal cleaning of every mess.
+    conf: high
+    note: An RGB sensor detects dirt and stains.
+  motor_power_w:
+    v: '400'
+    unit: W
+    src: dreame-us-h15-pro-20261121
+    loc: line 818, model line 817
+    quote: 'Rated Power: 400W'
+    conf: high
+  suction_pa:
+    v: '22000'
+    unit: Pa
+    src: dreame-us-h15-pro-20261121
+    loc: line 819, model line 817
+    quote: 'Suction Power: 22,000Pa'
+    conf: high
+  battery:
+    v: 6 x 5,000mAh
+    src: dreame-us-h15-pro-20261121
+    loc: line 820, model line 817
+    quote: 'Battery Capacity: 6 x 5,000mAh'
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-us-h15-pro-20261121
+    loc: line 822, model line 817
+    quote: 'Charging Time: 4hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '800'
+    unit: ml
+    src: dreame-us-h15-pro-20261121
+    loc: line 824, model line 817
+    quote: 'Clean Water Tank: 800ml'
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Wash the used water tank
+  steps:
+  - Rinse the tank and lid. Brush the inside walls, refit the filter and lid and click the tank back in.
+  - Keep rinse water away from the tube and dirt sensor.
+  refs:
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 376
+    quote: '      3.Rinse the used water tank and tank cover          4.Re-install the filter and the used water'
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 377
+    quote: '      with water. Use the provided cleaning               tank cover. Then re-install the used water'
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 378
+    quote: '      brush to clean the inner wall of the tank.          tank until you hear a click.'
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 393
+    quote: '      Note:                                                                                            Note: Do not rinse the tube or the dirt sensor.'
+- task: Maintain the filter and roller
+  steps:
+  - Rinse a dirty filter with clean water. Dry it completely before use.
+  - Replace the filter and roller brush every 3 to 6 months.
+  refs:
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 394
+    quote: '      • If the filter is dirty, rinse it with clean water and dry it completely before use.'
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 395
+    quote: '      • Replacing the filter every 3 to 6 months is recommended.'
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 425
+    quote: '      brush. Replacing the roller brush every 3        the roller brush cover to remove the cover.      charges slowly.      is too low or too high.            returns normal.'
+  - src: dreame-h15-pro-manual-20261230
+    loc: line 426
+    quote: '      to 6 months is recommended.                                                                       The suction          The filter is clogged.             Cleaning the filter.'
+sources:
+- dreame-h15-pro-manual-20261230
+- dreame-us-h15-pro-20261121
+- dreame-auto-h15-pro
+- dreame-auto-catalogue
+- dreame-browser-h15-pro-wet-dry-vacuum-20261105
+- dreame-us-h15-pro-20261121-20261209
+- amazon-replacement-dreame-h15-pro-kit-20261229
+status: stub
+consumables:
+- kind: filter
+  name: Filter in the H15 Pro kit
+  replacement_name:
+    v: Accessory Cleaning Kit
+    src: amazon-replacement-dreame-h15-pro-kit-20261229
+    loc: line 629
+    quote: This Accessory Cleaning Kit (brush roller *1+ filter*1) is perfectly compatible with Dreame H15 Pro Wet Dry Vacuum—keep your device clean and efficient!
+    conf: high
+    note: "Dreame names the H15 Pro in the description. The kit contains one roller and one filter."
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001856'
+    src: dreame-gap-products-json
+    loc: store record 14804355187060
+    quote: '20010100001856'
+    conf: high
+  notes: 'Store title: Dreame Accessory Cleaning Kit for H15 Pro'

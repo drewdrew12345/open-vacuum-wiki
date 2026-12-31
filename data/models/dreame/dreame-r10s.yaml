@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: dreame-r10s
+brand: dreame
+name: Dreame R10S Cordless Stick Vacuum
+model_number:
+  v: R10S
+  src: dreame-live-r10s-20261211
+  loc: line 708
+  quote: Dreame R10S's LED screen makes cleaning effortless—switch modes with one tap, lock continuous run, and get real-time status reminders.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: dreame-live-r10s-20261211
+  loc: page title
+  quote: Dreame R10S Cordless Stick Vacuum | Dreame US
+  conf: high
+region: US
+specs:
+  runtime_min:
+    v: '45'
+    unit: min
+    src: dreame-auto-r10s
+    loc: lines 850 and 851, model line 804
+    quote: Maximum Runtime 45min
+    conf: high
+    note: Maximum in Eco mode with the combination tool, measured in Dreame’s lab.
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: dreame-auto-r10s
+    loc: lines 854 and 855, model line 804
+    quote: Charging Time 4.5hrs
+    conf: high
+  dust_cup_capacity:
+    v: '0.5'
+    unit: L
+    src: dreame-auto-r10s
+    loc: lines 856 and 857, model line 804
+    quote: Dust Cup Capacity 0.5L
+    conf: high
+  battery:
+    v: 6*2200mAh
+    src: dreame-auto-r10s
+    loc: lines 848 and 849, model line 804
+    quote: Battery Capacity 6*2200mAh
+    conf: high
+  weight_kg:
+    v: '1.4'
+    unit: kg
+    src: dreame-auto-r10s
+    loc: lines 852 and 853, model line 804
+    quote: Vacuum Body Weight 1.4kg
+    conf: high
+    note: Vacuum body only.
+listed_attributes:
+- label: Product Name
+  value: Dreame R10S Cordless Stick Vacuum
+- label: Rated Power
+  value: 250W
+- label: Suction Power
+  value: 75AW
+- label: Vacuum Degree
+  value: 25,000Pa
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/r10s-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - R10S
+sources:
+- dreame-auto-catalogue
+- dreame-auto-r10s
+- dreame-live-r10s-20261211
+status: stub
+family: dreame-r10s-family
+inherit_from_family: false
+accuracy: sourced

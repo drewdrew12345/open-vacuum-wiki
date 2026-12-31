@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: shopvac-5430524
+brand: shopvac
+name: Shop-Vac Wet/Dry Handheld Vacuum
+model_number:
+  v: '5430524'
+  src: shopvac-5430524-oem-20261210
+  quote: 'Item: #5430524'
+  conf: high
+  loc: line 46
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: shopvac-5430524-oem-20261210
+  loc: line 46, title and line 52
+  quote: 'Item: #5430524'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430524-oem-20261210
+status: stub
+family: shopvac-5430524-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: '5430710'
+    src: shopvac-products-json-p1-20261106
+    loc: store record 9483696242942
+    quote: '5430710'
+    conf: high
+  replacement_name:
+    v: Shop-Vac® Filter Replacement Kit for 5430524, 5430525, 5430526, 5430573
+    src: shopvac-products-json-p1-20261106
+    loc: store record 9483696242942
+    quote: Shop-Vac® Filter Replacement Kit for 5430524, 5430525, 5430526, 5430573
+    conf: high
+specs:
+  airflow_cfm:
+    v: '28'
+    unit: CFM
+    src: shopvac-5430524-oem-20261210
+    loc: line 71
+    quote: 'Airflow, Max: 28 CFM'
+    conf: high
+    note: Maximum airflow.
+  weight_lb:
+    v: '1.43'
+    unit: lb
+    src: shopvac-5430524-oem-20261210
+    loc: line 56
+    quote: 'Lightweight & Easy to Maintain: Weighing just 1.43 lbs, this vacuum is lightweight and easy to use. It features a reusable filter and a one-click dustbin release, making maintenance simple and hassle-free for regular use.'
+    conf: high
+  voltage_v:
+    v: '7.2'
+    unit: V
+    src: shopvac-5430524-oem-20261210
+    loc: line 55
+    quote: 'Fast Charging & Long Runtime: The 7.2V lithium-ion battery charges in 2.5 hours, offering 14 minutes of runtime. This quick charging and sufficient runtime ensure uninterrupted cleaning for smaller tasks around the home or car.'
+    conf: high
+    note: Lithium-ion battery voltage.
+  charge_time_h:
+    v: '2.5'
+    unit: h
+    src: shopvac-5430524-oem-20261210
+    loc: line 55
+    quote: 'Fast Charging & Long Runtime: The 7.2V lithium-ion battery charges in 2.5 hours, offering 14 minutes of runtime. This quick charging and sufficient runtime ensure uninterrupted cleaning for smaller tasks around the home or car.'
+    conf: high
+  runtime_min:
+    v: '14'
+    unit: min
+    src: shopvac-5430524-oem-20261210
+    loc: line 55
+    quote: 'Fast Charging & Long Runtime: The 7.2V lithium-ion battery charges in 2.5 hours, offering 14 minutes of runtime. This quick charging and sufficient runtime ensure uninterrupted cleaning for smaller tasks around the home or car.'
+    conf: high

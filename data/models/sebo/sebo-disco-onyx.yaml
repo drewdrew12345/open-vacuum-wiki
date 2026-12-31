@@ -1,0 +1,84 @@
+kind: model
+id: sebo-disco-onyx
+brand: sebo
+family: sebo-disco
+name: SEBO DISCO Onyx suction floor polisher power head (9433AM)
+model_number:
+  v: 9433AM
+  src: sebo-disco-manual
+  quote: '                                           # 9433AM DISCO Onyx - USA'
+  conf: high
+  loc: line 467
+type: power_head
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: Drive belt
+  part_number:
+    src: sebo-disco-manual
+    loc: line 502
+    quote: '                                                                               29   3221       Drive belt'
+    v: '3221'
+    conf: high
+- kind: scrub_pad
+  name: Green SEBO floor pad
+  part_number:
+    src: sebo-disco-manual
+    loc: line 506
+    quote: '                                                           27                  33   3230ER30 SEBO floor pad, green'
+    v: 3230ER30
+    conf: high
+parts: []
+issues:
+- symptom: Won't turn on
+  causes:
+  - cause: Bad outlet
+    fix: Use another outlet.
+  - cause: Machine still in the upright locked position (swivel-neck switch off)
+    fix: Release the foot pedal and lower the handle to operating level.
+  refs:
+  - src: sebo-disco-manual
+    quote: '                                                                               9433AM & 9433FC DISCO Onyx Machine (Black)'
+    loc: line 469
+  - src: sebo-disco-manual
+    quote: '                                                                               9433AM & 9433FC DISCO Onyx Machine (Black)'
+    loc: line 469
+- symptom: Red LED on and machine shuts off
+  causes:
+  - cause: Vacuum bag full
+    fix: Replace the bag (see the vacuum's own manual).
+  - cause: Dirty microfilter
+    fix: Replace the microfilter.
+  refs:
+  - src: sebo-disco-manual
+    quote: '                                                                               9433AM & 9433FC DISCO Onyx Machine (Black)'
+    loc: line 469
+  - src: sebo-disco-manual
+    quote: '                                                                               9433AM & 9433FC DISCO Onyx Machine (Black)'
+    loc: line 469
+maintenance:
+- task: Inspect the floor pad
+  steps:
+  - Unplug before taking anything apart. Check the pad regularly for grit or sharp particles and change it when necessary.
+  refs:
+  - src: sebo-disco-manual
+    loc: line 352
+    quote: '        Always unplug machine from the outlet'
+  - src: sebo-disco-manual
+    loc: line 354
+    quote: '        before dismantling any part of the machine!'
+  - src: sebo-disco-manual
+    loc: line 356
+    quote: Check the floor pad regularly for sharp and abrasive materials such as grit,
+  - src: sebo-disco-manual
+    loc: line 357
+    quote: grains of sand, etc. If necessary, change the pad.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- sebo-disco-manual
+status: partial
+todo:
+- "This entry covers only the power head. Its instructions refer to the FELIX owner’s manual for the cleaner body."

@@ -1,0 +1,70 @@
+kind: model
+id: kenmore-cs2016
+brand: kenmore
+family: kenmore-cs-series
+name: Kenmore CS2016
+model_number:
+  v: CS2016
+  src: kenmore-cs2016-manual
+  quote: 'Model/Modelo: CS2016'
+  conf: high
+  loc: line 9
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-cs2016-manual
+  loc: lines 9 and 7
+  quote: 'Model/Modelo: CS2016'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  dust_cup_capacity:
+    src: kenmore-cs2016-manual
+    loc: line 199
+    quote: '                             0.85L)'
+    v: '0.85'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: "Foam Filter (US)"
+  part_number:
+    src: kenmore-cs2016-manual
+    loc: line 182
+    quote: ' Foam Filter         571043105'
+    v: '571043105'
+    conf: high
+- kind: filter
+  name: "Felt Filter (US)"
+  part_number:
+    src: kenmore-cs2016-manual
+    loc: line 183
+    quote: ' Felt Filter         571043104'
+    v: '571043104'
+    conf: high
+- kind: filter
+  name: "Exhaust Filter (US)"
+  part_number:
+    src: kenmore-cs2016-manual
+    loc: line 184
+    quote: ' Exhaust Filter      571043102'
+    v: '571043102'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-cs2016-manual
+    loc: line 563
+    quote: For best performance, empty the
+  - src: kenmore-cs2016-manual
+    loc: line 564
+    quote: dust cup after every use. Never
+inherit_from_family: false
+sources:
+- kenmore-cs2016-manual
+status: stub

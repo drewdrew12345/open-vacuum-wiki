@@ -1,0 +1,151 @@
+kind: model
+tier: A
+id: prolux-xforce
+brand: prolux
+name: "Prolux XForce"
+model_number:
+  v: "XForce"
+  src: "prolux-xforce-resi-manual-20261218"
+  loc: "line 194"
+  quote: "Model                   Xforce"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "Model number as printed in the manufacturer's manual."
+type: backpack
+type_basis:
+  v: "backpack"
+  src: "prolux-xforce-resi-manual-20261218"
+  loc: "line 3"
+  quote: "   Congratulations on purchasing the Prolux Xforce bagless backpack vacuum!"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "This line names the model and the machine form."
+specs:
+  voltage_v:
+    v: '120'
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 198
+    quote: Voltage                 120V AC
+    unit: V
+  airflow_cfm:
+    v: '100'
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 204
+    quote: Max CFM                 100
+    unit: CFM
+    note: Maximum airflow.
+  water_lift_in:
+    v: '80'
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 206
+    quote: Max Water Lift          80”
+    unit: in
+    note: Maximum water lift.
+  filtration:
+    v: HEPA
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 210
+    quote: Filtration              HEPA
+  dust_cup_capacity:
+    v: '2.3'
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 212
+    quote: Tank Capacity           2.4 Quarts (2.3L)
+    unit: L
+  cord_length_ft:
+    v: '30'
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 214
+    quote: Cord Length             30 Feet
+    unit: ft
+  sound_dba:
+    v: '72'
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 216
+    quote: Noise                   72 dbA ±5%
+    unit: dBA
+    note: The manual gives a tolerance of ±5%.
+  weight_lb:
+    v: '10.8'
+    conf: high
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 218
+    quote: Weight                  10.8 lb.
+    unit: lb
+sources:
+- prolux-xforce-resi-manual-20261218
+- prolux-xforce-pdp-20261213
+- prolux-xforce-filters-20261230
+status: stub
+family: prolux-xforce-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 383
+    quote: Replacing the Pre-Motor Filter
+    v: Pre-Motor Filter
+    conf: high
+  interval:
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 409
+    quote: '   dust as possible. Replace filters as needed or every 6 months, whichever comes first.'
+    v: 6 months
+    conf: high
+    note: Sooner if needed.
+  replacement_name:
+    v: Pre and Post Filter Set for the XForce Bagless Backpack
+    conf: high
+    src: prolux-xforce-filters-20261230
+    loc: line 59
+    quote: Pre and Post Filter Set for the XForce Bagless Backpack
+    note: Sold as a set with the post-filter.
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 419
+    quote: Replacing the Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: prolux-xforce-resi-manual-20261218
+    loc: line 438
+    quote: '      dust as possible. Replace filters as needed or every 6 months, whichever comes first.'
+    v: 6 months
+    conf: high
+    note: Sooner if needed.
+maintenance:
+- task: Check both motor filters
+  steps:
+  - Inspect both filters after every use. Replace each after six months or earlier if needed. Allow the post-motor filter to cool before removing it.
+  refs:
+  - src: prolux-xforce-resi-manual-20261218
+    loc: line 375
+    quote: '  4. Inspect both the pre-motor and post-motor filters after each use. Clean and/or replace'
+  - src: prolux-xforce-resi-manual-20261218
+    loc: line 376
+    quote: '     the filters following the instructions for filter replacements found in the next sections.'
+  - src: prolux-xforce-resi-manual-20261218
+    loc: line 409
+    quote: '   dust as possible. Replace filters as needed or every 6 months, whichever comes first.'
+  - src: prolux-xforce-resi-manual-20261218
+    loc: line 422
+    quote: 'Warning: The post-motor filter gets hot during vacuum use. Allow sufficient time for the filter'
+  - src: prolux-xforce-resi-manual-20261218
+    loc: line 423
+    quote: to cool before removing.
+  - src: prolux-xforce-resi-manual-20261218
+    loc: line 438
+    quote: '      dust as possible. Replace filters as needed or every 6 months, whichever comes first.'

@@ -1,0 +1,110 @@
+kind: family
+id: sebo-et-power-heads
+brand: sebo
+name: SEBO ET-1 / ET-2 electric power heads
+type: power_head
+years: null
+summary: Electric power nozzles sold with SEBO AIRBELT D4/E3/K3 canisters and as replacements; the ET-1 head is also the basis of the FELIX/DART uprights (same 5010AM roller, 2923 belt,
+  2973ER motor).
+models:
+- sebo-et-1
+- sebo-et-2
+covered_model_numbers:
+- v: 9260AM
+  src: sebo-et-parts
+  loc: p.1
+  quote: '#9260AM ET-1 Arctic White'
+  conf: high
+- v: 9259AM
+  src: sebo-et-parts
+  loc: p.4
+  quote: '#9259AM ET-2 White Power Head'
+  conf: high
+specs: {}
+consumables:
+- kind: belt
+  name: Toothed belt
+  type_code: null
+  bag_type: null
+  part_number:
+    v: '2923'
+    src: sebo-et-parts
+    loc: p.1
+    quote: 2923 Belt 333 3M HTDII-6
+    conf: high
+  interval: null
+parts:
+- name: Belt 333 3M HTDII-6
+  category: belt
+  part_number:
+    v: '2923'
+    src: sebo-et-parts
+    loc: p.1
+    quote: 2923 Belt 333 3M HTDII-6
+    conf: high
+- name: Carbon brush set
+  category: electrical
+  part_number:
+    v: 05141S
+    src: sebo-et-parts
+    loc: p.1
+    quote: 05141S Carbon brush set
+    conf: high
+- name: Chassis ET-1
+  category: housing
+  part_number:
+    v: 2324GS
+    src: sebo-et-parts
+    loc: p.1
+    quote: 2324GS Chassis ET-1
+    conf: high
+- name: Bumper, cpl.
+  category: other
+  part_number:
+    v: 2302GS
+    src: sebo-et-parts
+    loc: p.1
+    quote: 2302GS Bumper, cpl.
+    conf: high
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: null
+  wand_to_tool: sebo-wand-tool
+  power_nozzle_connection: null
+  notes: Clips to the SEBO telescopic tube via the brush-clip adapter; no OEM dimensions.
+issues:
+- symptom: Head stops and red light flashes
+  causes:
+  - cause: Roller jammed - electronic protector trips
+    fix: Unplug, clear the obstruction, restart.
+  refs:
+  - src: sebo-et-manual
+    loc: p.4
+    quote: red light will flash. This prevents the belt from break-
+maintenance:
+- task: Remove and clean the brush roller
+  interval: null
+  parts_needed:
+  - 5010AM (ET-1) / 2838AM (ET-2)
+  steps:
+  - Unplug.
+  - Press the roller release button, take off the end cap and pull the roller out.
+  - Cut away hair and thread; replace if bristles are worn.
+  refs:
+  - src: sebo-et-manual
+    loc: p.7
+    quote: Removing the Brush Roller - Figure 8
+- task: Fit the brush-clip adapter to the telescopic tube
+  interval: null
+  parts_needed: []
+  steps:
+  - Rest the tube on a firm surface and press the brush clip over the adapter until its outer ridges hold it.
+  refs:
+  - src: sebo-et-manual
+    loc: p.5
+    quote: Attaching the Brush Clip Adapter to the Telescopic Tube -
+sources:
+- sebo-et-manual
+- sebo-et-parts
+status: partial

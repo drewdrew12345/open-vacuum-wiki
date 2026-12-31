@@ -1,0 +1,612 @@
+kind: model
+id: kenmore-81414
+brand: kenmore
+family: kenmore-8-series
+name: Kenmore 81414
+model_number:
+  v: '81414'
+  src: kenmore-web-81414
+  loc: line 106
+  quote: '81414'
+  conf: high
+aliases:
+- v: '125.81414610'
+  src: kenmore-81414-manual
+  loc: line 11
+  quote: 'Model/Modelo/Modèle: 125.81414610'
+  conf: high
+type: canister
+type_basis:
+  v: Canister Vacuum
+  src: kenmore-web-81414
+  loc: line 106 and title
+  quote: '81414'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  motor_current_a:
+    v: '12'
+    unit: A
+    src: kenmore-web-81414
+    loc: line 176
+    quote: Number of Amps            12
+    conf: high
+  cord_length_ft:
+    v: '26'
+    unit: ft
+    src: kenmore-web-81414
+    loc: line 153, model line 124
+    quote: Cord Length (ft.)            26ft
+    conf: high
+  weight_lb:
+    v: '19.4'
+    unit: lb
+    src: kenmore-web-81414
+    loc: line 180, model line 124
+    quote: Item Weight (lbs.)            19.4
+    conf: high
+  cleaning_width_in:
+    v: '14'
+    unit: in
+    src: kenmore-web-81414
+    loc: line 165, model line 124
+    quote: Cleaning Width (in.)            14
+    conf: high
+  filtration:
+    v: HEPA
+    src: kenmore-web-81414
+    loc: line 182
+    quote: Filter Type            HEPA
+    conf: high
+consumables:
+- kind: belt
+  name: Belt (US)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: '53013'
+    src: kenmore-81414-manual
+    loc: line 186
+    quote: Belt                                  53013               -
+    conf: high
+    note: The guide gives no Canadian number for this item.
+  interval: null
+- kind: bag
+  name: Dust Bag (2-pack) (US)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: '53291'
+    src: kenmore-81414-manual
+    loc: line 187
+    quote: Dust Bag (2-pack)                     53291               -
+    conf: high
+    note: The guide gives no Canadian number for this item.
+  interval: null
+- kind: bag
+  name: Dust bag six-pack (US)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: '53292'
+    src: kenmore-81414-manual
+    loc: line 188
+    quote: Dust Bag (6-pack)                    53292             63292
+    conf: high
+  interval: null
+- kind: filter
+  name: HEPA Media Exhaust Filter (US)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: '591040103'
+    src: kenmore-81414-manual
+    loc: line 189
+    quote: HEPA Media Exhaust Filter          591040103              -
+    conf: high
+    note: The guide gives no Canadian number for this item.
+  interval: null
+- kind: filter
+  name: Motor Safety Filter (US)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: '81002'
+    src: kenmore-81414-manual
+    loc: line 190
+    quote: Motor Safety Filter                  81002                -
+    conf: high
+    note: The guide gives no Canadian number for this item.
+  interval: null
+- name: Dust bag six-pack (Canada)
+  part_number:
+    v: '63292'
+    conf: high
+    src: kenmore-81414-manual
+    loc: line 188
+    quote: Dust Bag (6-pack)                    53292             63292
+  kind: bag
+parts:
+- name: PowerMate Brushroll Assembly (US)
+  category: brush_roll
+  part_number:
+    v: KC84REEJZ000
+    src: kenmore-81414-manual
+    loc: line 191
+    quote: PowerMate® Brushroll Assembly    KC84REEJZ000             -
+    conf: high
+    note: The guide gives no Canadian number for this item.
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Unplugged or loose plug
+    fix: Plug in firmly and switch on.
+  - cause: Tripped breaker / blown fuse
+    fix: Reset the breaker or replace the fuse.
+  - cause: Hose electrical connection loose
+    fix: Reconnect both hose ends until they latch.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 945
+    quote: '                   Unplugged at wall outlet.             Plug in firmly, press ON/OFF switch.'
+  - src: kenmore-81414-manual
+    loc: line 947
+    quote: Vacuum cleaner Tripped circuit breaker/blown             Reset circuit breaker or replace fuse.
+  - src: kenmore-81414-manual
+    loc: line 950
+    quote: '                   Loose hose electrical connections. Reconnect hose ends.'
+- symptom: Poor pick-up / weak suction
+  causes:
+  - cause: Full or clogged bag
+    fix: Change the bag.
+  - cause: Clog in hose, wand or inlet
+    fix: Clear the airflow path (see Removing Clogs).
+  - cause: Dirty filters
+    fix: Clean or replace a dirty motor safety filter. Replace a dirty HEPA exhaust filter.
+  - cause: Split hose
+    fix: Replace the hose.
+  - cause: Worn or broken belt
+    fix: Replace the belt.
+  - cause: Wrong height setting
+    fix: Adjust the height setting.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 952
+    quote: '                   Full or clogged dust bag.             Change bag.'
+  - src: kenmore-81414-manual
+    loc: line 954
+    quote: '                   Clogged airflow passages.             Clear airflow passages.'
+  - src: kenmore-81414-manual
+    loc: line 956
+    quote: '                   Dirty filters.                        Clean/change filters.'
+  - src: kenmore-81414-manual
+    loc: line 963
+    quote: '                   Hole in hose.                         Replace hose.'
+  - src: kenmore-81414-manual
+    loc: line 967
+    quote: '                   Worn or broken belt.'
+  - src: kenmore-81414-manual
+    loc: line 958
+    quote: '                   Wrong pile height setting.            Adjust setting.'
+  - src: kenmore-81414-manual
+    loc: line 746
+    quote: clean when dirty.                                        then dry. Do not clean in dishwasher
+  - src: kenmore-81414-manual
+    loc: line 774
+    quote: evenly. The filter CANNOT be washed as               5. To replace the exhaust filter cover,
+- symptom: Brushroll / PowerMate won't spin
+  causes:
+  - cause: Overload protector tripped by a jam
+    fix: Clear the jam from the brushroll and end caps, then restart.
+  - cause: Dirty brushroll or end caps
+    fix: Clean the brushroll and end caps.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 1003
+    quote: '                 Dirty brushroll or end caps.'
+  - src: kenmore-81414-manual
+    loc: line 1005
+    quote: will not run                                          Remove any items that may be caught or
+  - src: kenmore-81414-manual
+    loc: line 1006
+    quote: when attached.   Tripped overload protector in        jammed, then re-start. If vacuum cleaner
+  - src: kenmore-81414-manual
+    loc: line 1007
+    quote: '                 PowerMate®. See OVERLOAD             starts and stops again, clean brushroll'
+  - src: kenmore-81414-manual
+    loc: line 1008
+    quote: '                 PROTECTOR (page 15).                 and end caps, then re-start.'
+- symptom: Starts, then shuts off
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: See Thermal Protector on page 15 for the reset procedure.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 994
+    quote: '                 Tripped thermal protector in         See THERMAL PROTECTOR (page 15).'
+- symptom: Cord won't rewind
+  causes:
+  - cause: Cord jammed
+    fix: Pull the cord out and rewind again.
+  - cause: Dirty cord
+    fix: Wipe the cord clean.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 1030
+    quote: rewind.          Cord jammed.                         Pull out cord and rewind.
+  - src: kenmore-81414-manual
+    loc: line 1029
+    quote: Cord won’t       Dirty power cord.                    Clean the power cord.
+maintenance:
+- task: Change the dust bag
+  interval: null
+  parts_needed:
+  - '53291'
+  - '53292'
+  - '63292'
+  steps:
+  - A red CHECK BAG light can mean a full bag or blocked airflow. Switch off and unplug the vacuum. Remove the hose, squeeze the hood release and lift the hood.
+  - Pull the used bag out. Never reuse a bag. Check the motor safety filter and clean or replace it if needed.
+  - Rotate the mount down and slide the cardboard tab into its slots without bending it. Press until it locks and the holes line up. Tuck the bag clear of the lid, latch the hood and snap the hose back in.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 690
+    quote: For best cleaning results, the dust bag should    DO NOT bend or crease the middle of the
+  - src: kenmore-81414-manual
+    loc: line 691
+    quote: be changed often. The CHECK BAG indicator         cardboard when installing the bag into the
+  - src: kenmore-81414-manual
+    loc: line 692
+    quote: will turn red when the bag needs to be            bag mount slots.
+  - src: kenmore-81414-manual
+    loc: line 693
+    quote: changed or the airflow is blocked.
+  - src: kenmore-81414-manual
+    loc: line 694
+    quote: '                                                  6. Rotate bag mount down and install bag'
+  - src: kenmore-81414-manual
+    loc: line 695
+    quote: 'NOTE: See REPLACEMENT PARTS for part                 into slots per illustration, pushing down'
+  - src: kenmore-81414-manual
+    loc: line 696
+    quote: number and purchase details (page 6).                untilthe cardboard tab locks into position
+  - src: kenmore-81414-manual
+    loc: line 697
+    quote: '                                                     and the holes align.'
+  - src: kenmore-81414-manual
+    loc: line 698
+    quote: 1. Turn oﬀ and unplug
+  - src: kenmore-81414-manual
+    loc: line 699
+    quote: '    vacuum cleaner.'
+  - src: kenmore-81414-manual
+    loc: line 701
+    quote: 2. Remove hose
+  - src: kenmore-81414-manual
+    loc: line 702
+    quote: '   from canister.'
+  - src: kenmore-81414-manual
+    loc: line 704
+    quote: 3. Squeeze the
+  - src: kenmore-81414-manual
+    loc: line 705
+    quote: '   hood release'
+  - src: kenmore-81414-manual
+    loc: line 706
+    quote: '   button, then lift'
+  - src: kenmore-81414-manual
+    loc: line 707
+    quote: '   canister hood.                                 7. Tuck the bag securely into the bag cavity'
+  - src: kenmore-81414-manual
+    loc: line 708
+    quote: '                                                     so that none of the bag will be pinched'
+  - src: kenmore-81414-manual
+    loc: line 709
+    quote: 4. Pull bag out of the bag mount.                    by the hood.
+  - src: kenmore-81414-manual
+    loc: line 711
+    quote: removing bag. This will prevent the hood          8. Close and latch canister hood.
+  - src: kenmore-81414-manual
+    loc: line 713
+    quote: '                                                  9. Insert hose into canister until it snaps in'
+  - src: kenmore-81414-manual
+    loc: line 714
+    quote: '                                                     place.'
+  - src: kenmore-81414-manual
+    loc: line 720
+    quote: '                                                      NEVER REUSE A DUST BAG. Very fine'
+  - src: kenmore-81414-manual
+    loc: line 722
+    quote: 5. Check the motor safety filter and clean            powder, fine dust, plaster, soot, new
+  - src: kenmore-81414-manual
+    loc: line 723
+    quote: '   or, if necessary, replace. See MOTOR SAFETY        carpet lint, etc. can clog the bag and'
+- task: Clean / replace the motor safety filter
+  interval: null
+  parts_needed:
+  - '81002'
+  steps:
+  - Switch off and unplug the vacuum. Check the motor safety filter occasionally. When dirty, wash it in warm soapy water, rinse it and let it dry completely before refitting. Do not use a dishwasher.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 734
+    quote: '                      MOTOR SAFETY FILTER CLEANING'
+  - src: kenmore-81414-manual
+    loc: line 738
+    quote: Turn oﬀ and unplug vacuum cleaner from
+  - src: kenmore-81414-manual
+    loc: line 739
+    quote: electrical outlet. Do not operate the
+  - src: kenmore-81414-manual
+    loc: line 740
+    quote: vacuum cleaner without the motor safety
+  - src: kenmore-81414-manual
+    loc: line 741
+    quote: filter. Be sure the filter is dry and properly
+  - src: kenmore-81414-manual
+    loc: line 742
+    quote: installed to prevent motor failure and/or
+  - src: kenmore-81414-manual
+    loc: line 743
+    quote: electrical shock.
+  - src: kenmore-81414-manual
+    loc: line 745
+    quote: Check motor safety filter occasionally and            3. Wash filter in warm soapy water, rinse,
+  - src: kenmore-81414-manual
+    loc: line 746
+    quote: clean when dirty.                                        then dry. Do not clean in dishwasher
+  - src: kenmore-81414-manual
+    loc: line 747
+    quote: '                                                         or install while damp.'
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - '591040103'
+  steps:
+  - Replace the HEPA exhaust filter when dirt covers its surface evenly. Never wash it. Washing reduces its ability to trap dust.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 760
+    quote: '                 HEPA MEDIA EXHAUST FILTER CHANGING'
+  - src: kenmore-81414-manual
+    loc: line 771
+    quote: The HEPA media exhaust filter cartridge must
+  - src: kenmore-81414-manual
+    loc: line 772
+    quote: be replaced when dirty. Replace the filter
+  - src: kenmore-81414-manual
+    loc: line 773
+    quote: when the entire surface area is covered
+  - src: kenmore-81414-manual
+    loc: line 774
+    quote: evenly. The filter CANNOT be washed as               5. To replace the exhaust filter cover,
+  - src: kenmore-81414-manual
+    loc: line 775
+    quote: it will lose its dust trapping ability.                 insert the two tabs on the cover into
+- task: Change the belt and clean the brushroll
+  interval: null
+  parts_needed:
+  - '53013'
+  steps:
+  - Switch off and unplug the vacuum. Press the handle release pedal and lower the swivel. Turn the PowerMate over and remove the four screws.
+  - Turn it upright, release the rear and side latches, then lift the cover from the back. Lift out the brush roll and remove the worn belt.
+  - At every belt change, clear debris from the belt path and remove hair, string and lint from the roll and end caps. Fit the new belt over the motor shaft, then over the belt path.
+  - Refit the roll and seat the front of the cover first. Snap the side and rear latches shut, check for gaps and reinstall the four underside screws.
+  - For daily use, clean the brush roll weekly. For two or three uses a week, clean it monthly. For weekly use, clean it every two months.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 810
+    quote: Always turn oﬀ and unplug vacuum
+  - src: kenmore-81414-manual
+    loc: line 811
+    quote: cleaner before performing maintenance
+  - src: kenmore-81414-manual
+    loc: line 812
+    quote: to the vacuum cleaner. Failure to do so
+  - src: kenmore-81414-manual
+    loc: line 821
+    quote: TO REMOVE BELT                                      3. Grasp cover by rear and pull up to
+  - src: kenmore-81414-manual
+    loc: line 822
+    quote: 1. Press handle release pedal and lower the            remove it from base.
+  - src: kenmore-81414-manual
+    loc: line 823
+    quote: '   swivel. Turn PowerMate® upside down and'
+  - src: kenmore-81414-manual
+    loc: line 824
+    quote: '   remove the four (4) screws securing base'
+  - src: kenmore-81414-manual
+    loc: line 825
+    quote: '   to PowerMate® cover.'
+  - src: kenmore-81414-manual
+    loc: line 830
+    quote: '                                                    4. Lift brushroll assembly out and remove'
+  - src: kenmore-81414-manual
+    loc: line 831
+    quote: '                                                       worn belt.'
+  - src: kenmore-81414-manual
+    loc: line 839
+    quote: '                                                    5. Check and clean end cap areas.'
+  - src: kenmore-81414-manual
+    loc: line 841
+    quote: 2. Turn PowerMate® right side up. Loosen               brushroll assembly.
+  - src: kenmore-81414-manual
+    loc: line 842
+    quote: '   the rear and side latches. (A flat blade'
+  - src: kenmore-81414-manual
+    loc: line 849
+    quote: 'TO CLEAN BRUSHROLL:                                TO REPLACE BELT'
+  - src: kenmore-81414-manual
+    loc: line 850
+    quote: 'NOTE: In order to keep cleaning eﬃciency           1. Install new belt over motor shaft, then'
+  - src: kenmore-81414-manual
+    loc: line 851
+    quote: high and to prevent damage to your vacu-              over belt path.
+  - src: kenmore-81414-manual
+    loc: line 852
+    quote: 'um cleaner, the brushroll must be cleaned          NOTE: See REPLACEMENT PARTS for part'
+  - src: kenmore-81414-manual
+    loc: line 853
+    quote: every time the belt is changed.                    number and purchase details (page 6).
+  - src: kenmore-81414-manual
+    loc: line 857
+    quote: ' Vacuum Cleaner Use        Clean Brushroll'
+  - src: kenmore-81414-manual
+    loc: line 859
+    quote: ' HEAVY-(used daily)        every week'
+  - src: kenmore-81414-manual
+    loc: line 860
+    quote: ' MODERATE-                 every month'
+  - src: kenmore-81414-manual
+    loc: line 861
+    quote: ' (used 2-3 times/week)'
+  - src: kenmore-81414-manual
+    loc: line 862
+    quote: ' LIGHT-'
+  - src: kenmore-81414-manual
+    loc: line 863
+    quote: ' (used 1 time/week)        every 2 months'
+  - src: kenmore-81414-manual
+    loc: line 865
+    quote: '                                                   2. Place brushroll'
+  - src: kenmore-81414-manual
+    loc: line 866
+    quote: IMPORTANT                                             assembly back
+  - src: kenmore-81414-manual
+    loc: line 867
+    quote: '                                                      into PowerMate®.'
+  - src: kenmore-81414-manual
+    loc: line 868
+    quote: Turn oﬀ and unplug vacuum cleaner from
+  - src: kenmore-81414-manual
+    loc: line 869
+    quote: electrical outlet. Check and remove hair,string
+  - src: kenmore-81414-manual
+    loc: line 870
+    quote: and lint build-up in the PowerMate® brushroll
+  - src: kenmore-81414-manual
+    loc: line 871
+    quote: and end cap areas.                                 3. Line up front of cover and base. Rest
+  - src: kenmore-81414-manual
+    loc: line 872
+    quote: '                                                      cover on front edge of base as shown.'
+  - src: kenmore-81414-manual
+    loc: line 873
+    quote: Remove any dirt or debris in the belt
+  - src: kenmore-81414-manual
+    loc: line 874
+    quote: patharea or in the brush unit area.
+  - src: kenmore-81414-manual
+    loc: line 883
+    quote: '                                                   4. Rotate cover back. Press cover firmly until'
+  - src: kenmore-81414-manual
+    loc: line 884
+    quote: '                                                      side and rear latches snap into place.'
+  - src: kenmore-81414-manual
+    loc: line 886
+    quote: '                                                   NOTE: Make sure there is no gap between'
+  - src: kenmore-81414-manual
+    loc: line 887
+    quote: '                                                   the cover and base.'
+  - src: kenmore-81414-manual
+    loc: line 889
+    quote: '                                                   5. Turn PowerMate® upside down and replace'
+  - src: kenmore-81414-manual
+    loc: line 890
+    quote: '                                                      the four (4) screws that secure the cover'
+  - src: kenmore-81414-manual
+    loc: line 891
+    quote: '                                                      to the base.'
+- task: Remove clogs
+  interval: null
+  parts_needed: []
+  steps:
+  - Switch off and unplug the vacuum. Replace a full bag, clean or replace a dirty motor safety filter, and replace a dirty HEPA exhaust filter. Never wash the exhaust filter.
+  - Clear thread and debris from the PowerMate belt path, brush roll, end caps and swivel. Check for obstructions in the hose, handle and wand if suction remains poor.
+  refs:
+  - src: kenmore-81414-manual
+    loc: line 644
+    quote: for clogs. Turn oﬀ and unplug
+  - src: kenmore-81414-manual
+    loc: line 645
+    quote: vacuum cleaner from outlet
+  - src: kenmore-81414-manual
+    loc: line 646
+    quote: before checking.
+  - src: kenmore-81414-manual
+    loc: line 651
+    quote: · Check dust bag and change if full. See
+  - src: kenmore-81414-manual
+    loc: line 654
+    quote: · Check motor safety filter and HEPA                   of the hose for suction. If there is good
+  - src: kenmore-81414-manual
+    loc: line 655
+    quote: '  media exhaust filter and clean or replace            suction on the hose handle, there is no'
+  - src: kenmore-81414-manual
+    loc: line 656
+    quote: '                                                       clog in the hose. If the suction is bad,'
+  - src: kenmore-81414-manual
+    loc: line 657
+    quote: '  if dirty. See MOTOR SAFETY FILTER                    remove any dirt or debris in the hose'
+  - src: kenmore-81414-manual
+    loc: line 658
+    quote: '  CLEANING (page 18) and HEPA MEDIA                    and handle.'
+  - src: kenmore-81414-manual
+    loc: line 659
+    quote: '  EXHAUST FILTER CHANGING (page 19).'
+  - src: kenmore-81414-manual
+    loc: line 660
+    quote: '                                                    2. Connect hose handle to wand. Check'
+  - src: kenmore-81414-manual
+    loc: line 661
+    quote: '                                                       the end of the wand for suction. If'
+  - src: kenmore-81414-manual
+    loc: line 662
+    quote: · Check PowerMate for any dirt or debris
+  - src: kenmore-81414-manual
+    loc: line 665
+    quote: '  in the belt path area or in the brushroll            wand, there is no clog in the wand. If'
+  - src: kenmore-81414-manual
+    loc: line 666
+    quote: '  area. Carefully remove any string or                 the suction is bad, remove any dirt or'
+  - src: kenmore-81414-manual
+    loc: line 667
+    quote: '  debris located on the brushroll or end               debris in the wand.'
+  - src: kenmore-81414-manual
+    loc: line 668
+    quote: '  caps. See TO CLEAN BRUSHROLL'
+  - src: kenmore-81414-manual
+    loc: line 669
+    quote: '  (page 21).                                        3. Check PowerMate® swivel. Remove any'
+  - src: kenmore-81414-manual
+    loc: line 670
+    quote: '                                                       dirt or debris.'
+  - src: kenmore-81414-manual
+    loc: line 745
+    quote: Check motor safety filter occasionally and            3. Wash filter in warm soapy water, rinse,
+  - src: kenmore-81414-manual
+    loc: line 746
+    quote: clean when dirty.                                        then dry. Do not clean in dishwasher
+  - src: kenmore-81414-manual
+    loc: line 771
+    quote: The HEPA media exhaust filter cartridge must
+  - src: kenmore-81414-manual
+    loc: line 772
+    quote: be replaced when dirty. Replace the filter
+  - src: kenmore-81414-manual
+    loc: line 773
+    quote: when the entire surface area is covered
+  - src: kenmore-81414-manual
+    loc: line 774
+    quote: evenly. The filter CANNOT be washed as               5. To replace the exhaust filter cover,
+  - src: kenmore-81414-manual
+    loc: line 775
+    quote: it will lose its dust trapping ability.                 insert the two tabs on the cover into
+inherit_from_family: false
+sources:
+- kenmore-81414-manual
+- kenmore-web-81414
+status: full
+todo:
+- The product page lists filter number 80002 and names 86880 in its exhaust filter FAQ. The 81414 manual lists 591040103 for the US exhaust filter and 81002 for the US motor safety filter. Check the label on your filter before ordering.

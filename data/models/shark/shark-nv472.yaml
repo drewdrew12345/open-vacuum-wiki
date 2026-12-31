@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: shark-nv472
+brand: shark
+name: SharkRocket Professional Vacuum NV472
+model_number:
+  v: NV472
+  src: shark-nv472-series-guide-20150109
+  loc: line 7
+  quote: '     NV472 SERIES'
+  conf: medium
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-nv472-series-guide-20150109
+  loc: lines 7 and 14
+  quote: '     NV472 SERIES'
+  conf: high
+sources:
+- shark-wayback-shark-rocket-professional-performance-plus-20170624
+- shark-browser-support-nv470-20261105
+- shark-nv472-series-guide-20150109
+status: stub
+family: shark-nv472-family
+inherit_from_family: false
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-nv472-series-guide-20150109
+    loc: line 22
+    quote: 'THANK YOU!              www.sharkrocket.com                                                                 Voltage:      120V., 60Hz'
+    conf: high
+  motor_power_w:
+    v: '700'
+    unit: W
+    src: shark-nv472-series-guide-20150109
+    loc: line 23
+    quote: '                            800.798.7398                                                                    Watts:        700W'
+    conf: high
+  rated_current_a:
+    v: '6'
+    unit: A
+    src: shark-nv472-series-guide-20150109
+    loc: line 24
+    quote: '                                                                                                            Amps:         6A'
+    conf: high
+consumables:
+- kind: filter
+  name: Foam and felt filters
+  part_number:
+    v: XFF450
+    src: shark-nv472-series-guide-20150109
+    loc: line 27
+    quote: '             Date of Purchase (Keep receipt):                                                             Foam filter:         XFF450             Every month'
+    conf: high
+- kind: filter
+  name: HEPA filter
+  part_number:
+    v: XHF450
+    src: shark-nv472-series-guide-20150109
+    loc: line 29
+    quote: '                                                                                                          HEPA Filter:         XHF450             Every 12 months'
+    conf: high
+maintenance:
+- task: Rinse the foam and felt filters monthly
+  steps:
+  - Remove the dust cup and rinse the filters by hand. Let both air dry fully before refitting.
+  refs:
+  - src: shark-nv472-series-guide-20150109
+    loc: line 27
+    quote: '             Date of Purchase (Keep receipt):                                                             Foam filter:         XFF450             Every month'
+  - src: shark-nv472-series-guide-20150109
+    loc: line 28
+    quote: '             __________________________________________________________                                   Felt Filter:         XFF450             Every month'
+  - src: shark-nv472-series-guide-20150109
+    loc: line 591
+    quote: "                   dustcup off the vacuum.                                   4\t\aWith the dust cup removed, remove and rinse                      pressing the red nozzle release button on the"
+  - src: shark-nv472-series-guide-20150109
+    loc: line 592
+    quote: '                                                                                the foam and felt filters every month. Let air dry               side of the vacuum. Turn the latch to the unlock'
+  - src: shark-nv472-series-guide-20150109
+    loc: line 594
+    quote: ' MAINTENANCE       press the bottom empty release latch located                 completely before replacing. Hand wash only.                     symbol to release the filter frame. Rinse the'
+- task: Clean the HEPA filter every 12 months
+  steps:
+  - Wash by hand and allow the filter to air dry completely before reinstalling it.
+  refs:
+  - src: shark-nv472-series-guide-20150109
+    loc: line 29
+    quote: '                                                                                                          HEPA Filter:         XHF450             Every 12 months'
+  - src: shark-nv472-series-guide-20150109
+    loc: line 589
+    quote: "                EMPTY THE DUST CUP                                           CLEAN THE FILTERS                                                5\t\aRemove and rinse the HEPA filter frame once"
+  - src: shark-nv472-series-guide-20150109
+    loc: line 590
+    quote: "                1\t\aPress the dust cup release button and lift the            See cleaning schedule on page 2                                     every year. First, remove the floor nozzle by"
+  - src: shark-nv472-series-guide-20150109
+    loc: line 594
+    quote: ' MAINTENANCE       press the bottom empty release latch located                 completely before replacing. Hand wash only.                     symbol to release the filter frame. Rinse the'
+  - src: shark-nv472-series-guide-20150109
+    loc: line 595
+    quote: '                                                                                Tap loose dirt off filters between washes as                     HEPA filter and let air dry completely before'
+  - src: shark-nv472-series-guide-20150109
+    loc: line 596
+    quote: '                   near the bottom of the front of the dust cup.                                                                                 replacing back into the vacuum. Hand wash only.'

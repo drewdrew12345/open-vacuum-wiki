@@ -1,0 +1,181 @@
+kind: model
+tier: A
+id: powrflite-solar-upright-pv030-w12-u
+brand: powrflite
+name: Powr-Flite Solar PV030-W12-U
+model_number:
+  v: PV030-W12-U
+  src: powrflite-pv030-w12-u-spec-20261223
+  loc: line 3
+  quote: '           ITEM# PV030-W12-U'
+  conf: high
+  retrieved: '2026-12-23'
+  note: Item number printed on the manufacturer's spec sheet.
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: powrflite-pv030-w12-u-spec-20261223
+  loc: lines 3 and 2
+  quote: '           ITEM# PV030-W12-U'
+  conf: high
+  retrieved: '2026-12-23'
+  note: The spec sheet names this machine an upright vacuum on the line paired with the item number.
+maintenance:
+- task: Change the vacuum bag
+  steps:
+  - Unplug the unit and unzip the cloth bag. Press the holder tab and pull the used bag off for disposal.
+  - Seat the bottom of the new bag collar in the holder. Press the top inward until it snaps under the tab. Zip the outer bag closed.
+  refs:
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 365
+    quote: 'CAUTION: First, unplug the vacuum'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 366
+    quote: cleaner from the electrical outlet.
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 368
+    quote: 1. Unzip outer cloth bag (Fig. 8).
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 369
+    quote: "2. \aRemove used bag by pressing the"
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 370
+    quote: '   bag holder tab and pulling bag off'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 371
+    quote: '   vacuum (Fig. 9). Discard used bag.'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 372
+    quote: "3. \aTo install new bag, position the"
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 373
+    quote: '    bottom of the bag collar into the'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 374
+    quote: '    bag collar holder (Fig. 10).           Fig. 8'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 375
+    quote: "4. \aPush the top of the bag collar"
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 376
+    quote: '    inward until the collar “snaps” into'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 377
+    quote: '    place under the bag holder tab.'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 378
+    quote: 5. Zip the outer cloth bag closed.
+- task: Inspect the drive belt
+  steps:
+  - Unplug the vacuum before checking the belt. Inspect it regularly and replace it if stretched, cracked or slipping excessively.
+  refs:
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 443
+    quote: 'CAUTION: First, unplug the vacuum cleaner'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 444
+    quote: from the electrical outlet.
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 461
+    quote: 'NOTE: To ensure maximum cleaning'
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 462
+    quote: efficiency, the belt should be checked
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 463
+    quote: regularly to be sure it is in good condition.
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 464
+    quote: Replace the belt if it is stretched, cracked,
+  - src: powrflite-solar-upright-pv030-w12-u-manual-20261230
+    loc: line 465
+    quote: or if excessive slipping is occurring.
+sources:
+- powrflite-solar-upright-pv030-w12-u-manual-20261230
+- powrflite-pv030-w12-u-spec-20261223
+status: stub
+family: powrflite-pv030-w12-u-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_current_a:
+    v: 5.5
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 59
+    quote: '        VACUUM MOTOR RATING                      5.5A / 660W'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: A
+  voltage_v:
+    v: 120
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 57
+    quote: '        POWER SUPPLY                              AC/120V'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: V
+  cleaning_width_in:
+    v: 12
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 44
+    quote: '        NOZZLE WIDTH                                 12”'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: in
+  cord_length_ft:
+    v: 35
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 48
+    quote: '        CORD TYPE AND LENGTH               35’ Direct Wire 18/3 SJT'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: ft
+  filtration:
+    v: 2 Stage with HEPA Bag
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 50
+    quote: '        FILTRATION                          2 Stage with HEPA Bag'
+    conf: high
+    retrieved: '2026-12-23'
+  bag_capacity:
+    v: 7.4 qt
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 67
+    quote: '        DUST CAPACITY                               7.4 qt'
+    conf: high
+    retrieved: '2026-12-23'
+  airflow_cfm:
+    v: 115
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 69
+    quote: '        AIRFLOW AT MOTOR                           115 cfm'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: cfm
+  sound_dba:
+    v: 79
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 71
+    quote: '        SOUND LEVEL                                79 d(B)A'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: dB(A)
+  weight_lb:
+    v: 8.4
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 86
+    quote: '        PRODUCT OPERATING WEIGHT                    8.4 lbs'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: lb
+    note: Operating weight printed without the cord on the following line.
+consumables:
+- kind: bag
+  name: HEPA bags (25 per carton)
+  part_number:
+    v: X1899
+    src: powrflite-pv030-w12-u-spec-20261223
+    loc: line 94
+    quote: '              X1899                 HEPA Bags (25 per carton)'
+    conf: high
+    note: Accessories table for PV030-W12-U on lines 92–94.

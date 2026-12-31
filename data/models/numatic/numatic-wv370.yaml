@@ -1,0 +1,128 @@
+kind: model
+tier: A
+id: numatic-wv370
+brand: numatic
+name: Numatic WV370
+model_number:
+  v: WV370
+  src: numatic-live-wv370-20261211
+  loc: line 130
+  quote: The WV370’s, by design, perform totally without compromise in either mode, wet or dry with our full TwinFlo performance specification ensuring exceptional results.
+  conf: high
+type: wet_dry
+subtype: portable
+region: UK/EU
+specs:
+  weight_kg:
+    v: '8.65'
+    unit: kg
+    src: numatic-live-wv370-20261211
+    loc: line 146
+    quote: Weight      8.65 kg
+    conf: high
+  dimensions:
+    v: 355 mm x 355 mm x 510 mm
+    src: numatic-live-wv370-20261211
+    loc: line 149
+    quote: Dimensions      355 mm x 355 mm x 510 mm
+    conf: high
+  airflow_ls:
+    v: '49'
+    conf: high
+    unit: l/s
+    quote: Airflow      49 l/s
+    src: numatic-live-wv370-20261211
+    loc: line 148
+  sealed_pressure:
+    v: '2400'
+    conf: high
+    unit: mm
+    quote: Suction      2400 mm
+    src: numatic-live-wv370-20261211
+    loc: line 152
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-wv370
+    loc: line 145, model line 128
+    quote: Power Cord      10 m
+    conf: high
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Wet
+  value: 9 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/wv370/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - WV370
+sources:
+- numatic-auto-wv370
+- numatic-live-wv370-20261211
+status: stub
+family: numatic-wv370-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: 12" TriTex Filter
+  part_number:
+    v: '604165'
+    quote: '604165'
+    src: numatic-auto-wv370
+    loc: accessory card 241
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 12″ TriTex Filter
+    quote: 12″ TriTex Filter
+    src: numatic-auto-wv370
+    loc: accessory card 241
+    conf: high
+    note: "Available accessory."
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-2BH
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-wv370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604016'
+    quote: '604016'
+    src: numatic-auto-wv370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-2BH HepaFlo Filter Bags
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-wv370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-wv370
+    loc: accessory card 6851
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-wv370
+    loc: accessory card 6851
+    conf: high
+    note: "Available accessory."

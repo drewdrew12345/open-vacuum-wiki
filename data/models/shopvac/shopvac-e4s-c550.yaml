@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-e4s-c550
+brand: shopvac
+family: shopvac-e4s-c550-family
+name: Shop-Vac E4S-C550
+model_number:
+  v: E4S-C550
+  src: shopvac-e4s-c550-parts-20261211
+  loc: line 54
+  quote: 'Model Number: E4S-C550'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-e4s-c550-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: E4S-C550'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-parts-list-json-p1
+- shopvac-e4s-c550-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-e4s-c550-parts-20261211
+    loc: line 55
+    quote: 'Product: 4 Gallon* 5.5 Peak HP** Wet/Dry Vacuum'
+    v: '4'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-e4s-c550-parts-20261211
+    loc: line 55
+    quote: 'Product: 4 Gallon* 5.5 Peak HP** Wet/Dry Vacuum'
+    v: '5.5'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

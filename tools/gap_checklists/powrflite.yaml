@@ -1,0 +1,128 @@
+# powrflite family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: powrflite
+note: 'Family checklist for Tacony Powr-Flite vacuum models only. Built 2026-11-05 from the Manua.ls Powr-Flite manuals
+  index (product names only). Extractors, scrubbers, air movers, sanders and fans listed on the same index are
+  unconfirmed/excluded. Tier C discovery only; no specs. Coverage live OEM (2026-11-13 ET; store folder
+  powrflite-coverage-2026-11-14/ is a UTC stamp): live www.powr-flite.com Magento PDPs add CPF6P-1C backpack, Newton
+  PV610-Q10-U canister, PF2030 wide-area (type unknown), PF54/PF53/PF55/PF57 wet/dry, Quasar PW050-W26-U sweeper, and
+  PS320 manual push sweeper as Tier C stubs. PF57 and PS320 promoted from the prior Manua.ls unconfirmed lines (live OEM
+  PDP names a wet/dry vacuum / manual push sweeper, not an extractor). BP6P category redirect, BP10S->BP10P, CPF6S-1->CPF6P-1C,
+  Borelli Dual Pro PV160-W14-U (existing), Newton/PF54/PF55 kits, X1200C battery accessory, PS320 parts letters, PF51/PF56/PF58
+  parts-only, and extractors/scrubbers/dryers held. www.tacony.com robots.txt HTTP 403 skipped, not bypassed. Retailer specs
+  never treated as validated.'
+sources:
+  powrflite-manua-ls-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/powr-flite
+  powrflite-cpf6p-1c-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/cpf6p-1.html
+  powrflite-pv610-q10-u-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/newton-tub-vac-pv610-q10-u.html
+  powrflite-pf2030-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/30-22-wide-area-vacuum.html
+  powrflite-pf54-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/15-gallon-wet-dry-tank-vacuum-with-poly-tank-and-tool-kit.html
+  powrflite-pf53-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/15-gallon-wet-dry-vacuum-with-stainless-steel-tank-and-tool-kit.html
+  powrflite-pf55-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/20-gallon-wet-dry-vacuum-with-stainless-steel-tank-and-tools.html
+  powrflite-pf57-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/20-gallon-wet-dry-vacuum-dual-motor-with-stainless-steel-tank.html
+  powrflite-pw050-w26-u-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/quasar-battery-sweeper.html
+  powrflite-ps320-pdp-20261114:
+    kind: maker_document
+    era: current
+    url: https://www.powr-flite.com/32-manual-push-sweeper-ps320.html
+families:
+- family: Tacony Powr-Flite vacuums (Manua.ls; vacuums only)
+  models:
+  - model: Pro-Lite BP4S
+    name: Powr-Flite Pro-Lite BP4S
+    src: powrflite-manua-ls-brand
+  - model: BP6S
+    name: Powr-Flite BP6S
+    src: powrflite-manua-ls-brand
+  - model: BP10P
+    name: Powr-Flite BP10P
+    src: powrflite-manua-ls-brand
+  - model: Rigel Deluxe PV130-W14-U
+    name: Powr-Flite Rigel Deluxe PV130-W14-U
+    src: powrflite-manua-ls-brand
+  - model: Rigel Pro PV100-W14-U
+    name: Powr-Flite Rigel Pro PV100-W14-U
+    src: powrflite-manua-ls-brand
+  - model: Solar Reach PV090-W12-U
+    name: Powr-Flite Solar Reach PV090-W12-U
+    src: powrflite-manua-ls-brand
+  - model: Solar Upright PV030-W12-U
+    name: Powr-Flite Solar Upright PV030-W12-U
+    src: powrflite-manua-ls-brand
+  - model: PV160-W14-U
+    name: Powr-Flite PV160-W14-U
+    src: powrflite-manua-ls-brand
+  - model: Gulper II PF85DX
+    name: Powr-Flite Gulper II PF85DX
+    src: powrflite-manua-ls-brand
+  unconfirmed:
+  - PAS26R / Predator PAS14G / Predator PAS20E / Multiwash / PFX* extractors and scrubbers (floor machines, not dry vacuums)
+  - PDF5 / PF50DC / PF99 / C201HD / C202 / Powr-Scrub (non-vacuum or ambiguous on Manua.ls index)
+- family: Coverage live OEM (www.powr-flite.com Magento PDPs)
+  models:
+  - model: CPF6P-1C
+    name: Powr-Flite Comfort Pro Freedom CPF6P-1C
+    src: powrflite-cpf6p-1c-pdp-20261114
+  - model: PV610-Q10-U
+    name: Powr-Flite Newton PV610-Q10-U
+    src: powrflite-pv610-q10-u-pdp-20261114
+  - model: PF2030
+    name: Powr-Flite PF2030
+    src: powrflite-pf2030-pdp-20261114
+  - model: PF54
+    name: Powr-Flite PF54
+    src: powrflite-pf54-pdp-20261114
+  - model: PF53
+    name: Powr-Flite PF53
+    src: powrflite-pf53-pdp-20261114
+  - model: PF55
+    name: Powr-Flite PF55
+    src: powrflite-pf55-pdp-20261114
+  - model: PF57
+    name: Powr-Flite PF57
+    src: powrflite-pf57-pdp-20261114
+  - model: PW050-W26-U
+    name: Powr-Flite Quasar PW050-W26-U
+    src: powrflite-pw050-w26-u-pdp-20261114
+  - model: PS320
+    name: Powr-Flite PS320
+    src: powrflite-ps320-pdp-20261114
+  unconfirmed:
+  - BP6P (comfort-pro-backpack-vacuum-bp6p.html redirected to the backpack category, not a product page)
+  - BP10S (comfort-pro-backpack-vacuum-bp10s.html redirected to existing BP10P)
+  - CPF6S-1 (cpf6s-1.html redirected to CPF6P-1C)
+  - Borelli Dual Pro PV160-W14-U (existing powrflite-pv160-w14-u; not an alias rewrite)
+  - Newton PV610-Q10-KIT / PF54-KIT / PF55-KIT (kits of filed machines)
+  - X1200C battery accessory (not a whole machine)
+  - PS320L / PS320A / PS320E / PS320DC / PS320D / PS320G / PS320I (parts of PS320)
+  - PF51 / PF56 / PF58 (parts-only listings)
+  - PFX3S / PFMW14 / PAS* extractors and PDF5 dryer (floor machines, not dry vacuums)
+excluded:
+- Powr-Flite extractors, scrubbers, air movers, fans, sanders on Manua.ls / ManualsLib (not dry vacuums)
+- Coverage live OEM: kits, battery accessories, parts-letter SKUs, and extractor/scrubber/dryer PDPs not added as vacuum pages

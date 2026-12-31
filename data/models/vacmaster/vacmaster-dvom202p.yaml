@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: vacmaster-dvom202p
+brand: vacmaster
+name: Vacmaster 2.5-Gallon* 20V Cordless Wet/Dry Vacuum
+model_number:
+  v: DVOM202P
+  src: vacmaster-dvom202p-oem-20261210
+  quote: '                                 DVOM202P 1101'
+  conf: high
+  loc: line 16
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manua-ls-vacuum-cleaners
+- vacmaster-dvom202p-oem-20261210
+status: stub
+family: vacmaster-dvom202p-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '2.5'
+    unit: gal
+    conf: high
+    quote: '                      2.5 Gallon / 2.5 Galones / 2.5 Gallon'
+    src: vacmaster-dvom202p-oem-20261210
+    loc: line 14
+    note: Total tank volume. Less space is available during use.
+  blower:
+    src: vacmaster-dvom202p-oem-20261210
+    loc: line 573
+    quote: This wet/dry vacuum has blowing capabilities. To use the blower feature follow the instructions
+    v: blowing capabilities
+    conf: high
+  voltage_v:
+    src: vacmaster-dvom202p-oem-20261210
+    loc: line 1
+    quote: '                                                                               20V MAX'
+    v: '20'
+    conf: high
+    unit: V
+    note: Maximum voltage.
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-dvom202p-oem-20261210
+    loc: line 757
+    quote: '  9    551009111     Foam Wet Filter                       1'
+    v: '551009111'
+    conf: high
+- kind: filter
+  name: Reusable Cloth Filter
+  part_number:
+    src: vacmaster-dvom202p-oem-20261210
+    loc: line 758
+    quote: ' 10    551012110     Reusable Cloth Filter                 1'
+    v: '551012110'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-dvom202p-oem-20261210
+    loc: line 688
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 4).
+  - src: vacmaster-dvom202p-oem-20261210
+    loc: line 689
+    quote: 3. Allow the wet filter to air dry completely before storing or installing onto the filter cage.

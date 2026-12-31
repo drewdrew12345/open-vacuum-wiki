@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-2tm350a
+brand: shopvac
+family: shopvac-2tm350a-family
+name: Shop-Vac 2TM350A
+model_number:
+  v: 2TM350A
+  src: shopvac-2tm350a-parts-20261211
+  loc: line 54
+  quote: 'Model Number: 2TM350A'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-2tm350a-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: 2TM350A'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-parts-list-json-p3
+- shopvac-2tm350a-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-2tm350a-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 2.5 Gallon* 3.5 Peak HP** Contractor Toolbox Wet/Dry Vac'
+    v: '2.5'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-2tm350a-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 2.5 Gallon* 3.5 Peak HP** Contractor Toolbox Wet/Dry Vac'
+    v: '3.5'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

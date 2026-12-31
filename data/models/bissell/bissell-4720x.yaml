@@ -1,0 +1,110 @@
+kind: model
+tier: A
+id: bissell-4720x
+brand: bissell
+name: BISSELL SpotClean Auto Mate
+model_number:
+  v: 4720X
+  conf: high
+  quote: Model Number 4720X
+  src: bissell-au-4720x-20261211
+  loc: line 105
+type: carpet_cleaner
+sources:
+- bissell-au-products-p3
+- bissell-au-4720x-20261211
+- bissell-4720x-guide-20261230-89
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-4720x-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '330'
+    unit: W
+    src: bissell-au-4720x-20261211
+    loc: lines 158 and 159, model line 153
+    quote: Wattage 330w
+    conf: high
+  clean_tank_capacity:
+    v: '1.1'
+    unit: L
+    src: bissell-au-4720x-20261211
+    loc: lines 164 and 165, model line 153
+    quote: Water Tank Capacity 1.1L
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-4720x-20261211
+    loc: lines 160 and 161, model line 153
+    quote: Power Cord Length 4.5M
+    conf: high
+  weight_kg:
+    v: '3.86'
+    unit: kg
+    src: bissell-au-4720x-20261211
+    loc: lines 162 and 163, model line 153
+    quote: Weight 3.86KG
+    conf: high
+parts:
+- name: Clean tank
+  category: solution_tank
+  part_number:
+    v: '1621603'
+    src: bissell-au-products-p3
+    loc: store record 6962822152341, fit list
+    quote: '1621603'
+    conf: high
+  notes: 'Store title: Clean Tank for SpotClean with Switch Power Button'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1636060'
+    src: bissell-au-products-p2
+    loc: store record 8178147262708, fit list
+    quote: '1636060'
+    conf: high
+  notes: 'Store title: Hose Assembly for SpotClean 4720H & 4720X, 2.2m Length'
+maintenance:
+- task: Rinse the float assembly
+  steps:
+  - Remove the dirty tank by pulling its top to the right. Open the plug and empty carefully as water may drain from the center.
+  - Turn the cap counterclockwise and pull the float stack out. Rinse away debris and air dry.
+  - Reassemble the stack and tighten the cap clockwise. Close the plug and push the tank back until it clicks.
+  refs:
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 299
+    quote: 1. To remove the Dirty Water                 2. Carefully empty Dirty Water               3. The float stack can be
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 300
+    quote: Tank simply pull the top of the              Tank, as some water may                      removed from the Dirty Water
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 301
+    quote: tank to the right. Pull the tab              enter/drain from the center                  Tank for cleaning. Turn the cap
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 302
+    quote: on the tank plug to open.                    float stack.                                 counter-clockwise to remove it.
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 303
+    quote: '                                                                                          Then pull the float stack outward'
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 304
+    quote: '                                                                                          to remove from the tank.'
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 309
+    quote: 4. Rinse with water until all                5. Return the float stack to                 6. Close tank plug and replace
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 310
+    quote: debris is removed and let air                the Dirty Water Tank. Ensure                 the tank on the machine. Push
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 311
+    quote: dry.                                         all pieces are assembled, as                 the top of the tank into place
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 312
+    quote: '                                             shown. Screw the cap back on                 until you hear a “click”.'
+  - src: bissell-4720x-guide-20261230-89
+    loc: line 313
+    quote: '                                             clockwise until tightened.'

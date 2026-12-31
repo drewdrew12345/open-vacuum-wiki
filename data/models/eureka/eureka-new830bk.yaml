@@ -1,0 +1,287 @@
+kind: model
+tier: A
+id: eureka-new830bk
+brand: eureka
+name: Eureka Floorshine 830, Wet Dry Vacuum Cleaner Cordless NEW830BK
+model_number:
+  v: NEW830BK
+  src: eureka-auto-catalogue
+  loc: store record 10420798521634
+  quote: NEW830BK
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry
+  src: eureka-auto-catalogue
+  loc: store record 10420798521634
+  quote: Eureka Floorshine 830, Wet Dry Vacuum Cleaner Cordless
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_kg:
+    v: '5.2'
+    unit: kg
+    src: eureka-auto-new830bk
+    loc: lines 290 and 291, heading line 287, store record 10420798521634
+    quote: Weight 5.2kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 4000mAh*6
+    src: eureka-auto-new830bk
+    loc: lines 296 and 297, heading line 287, store record 10420798521634
+    quote: Battery Capacity 4000mAh*6
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '60'
+    unit: min
+    src: eureka-auto-new830bk
+    loc: line 299, heading line 287, store record 10420798521634
+    quote: 'Max runtime: 60 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  sound_dba:
+    v: '78'
+    unit: dB
+    src: eureka-auto-new830bk
+    loc: lines 307 and 308, heading line 287, store record 10420798521634
+    quote: Noise 78dB
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '24000'
+    unit: Pa
+    src: eureka-auto-new830bk
+    loc: lines 294 and 295, heading line 287, store record 10420798521634
+    quote: Suction Power 24,000Pa
+    conf: high
+listed_attributes:
+- label: Product Size
+  value: 270x235x1160mm
+- label: Rated Power
+  value: 250W
+- label: Water Tank Capacity
+  value: 'Dirty tank: 700ml Clean tank: 750ml'
+- label: Smart Cleaning
+  value: 'No'
+- label: Anti-tangle
+  value: Anti-tangle 3.0
+- label: Edge Cleaning
+  value: Dual edge cleaning
+- label: Screen
+  value: LED Screen mini
+- label: Heated Water Self Cleaning
+  value: 113°F warm water
+- label: Voice Alert
+  value: 'Yes'
+- label: Brush Roller Speed
+  value: 450RPM
+- label: UPC
+  value: '840296521564'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-floorshine-830
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEW830BK
+sources:
+- eureka-auto-catalogue
+- eureka-auto-new830bk
+- eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+status: partial
+family: eureka-new830bk-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    v: Dirty water tank filter
+    conf: high
+    src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 465
+    quote: '                                           Dirty water tank filter is dirty or missing   Clean or install the filter'
+maintenance:
+- task: Empty the dirty water tank and clean the filter
+  steps:
+  - These care steps follow the 220–240 V manual linked by Eureka US. Unplug before cleaning. Press the release and pull the tank out. Support the tank itself when pouring so the handle does not break.
+  - Empty and rinse the tank. Remove the filter from the lid, rinse it and let it dry before refitting. Steady the machine as you press the tank back in until it clicks.
+  refs:
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 98
+    quote: • The plug must be removed from the socket-outlet before cleaning or maintaining the appliance.
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 334
+    quote: 2. Before cleaning, please disconnect the power supply
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 335
+    quote: '   to stop the machine.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 342
+    quote: 01        Press the release button of dirty water tank and pull
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 343
+    quote: '          outward to remove the tank.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 354
+    quote: '                                                                             The dirty water tank handle is only meant to'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 356
+    quote: '                                                                             Do not use the handle to directly pour out the'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 357
+    quote: '                                                                             dirty water, as this may cause the handle to'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 358
+    quote: '                                                                             break.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 362
+    quote: 03 Empty  the dirty water tank and rinse it, remove the filter
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 363
+    quote: '   from the top cover of the dirty water tank, rinse and dry'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 365
+    quote: '       it, and put it back.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 377
+    quote: 04     Install the dirty water tank back to the unit until there is
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 378
+    quote: '       a click sound (when installing dirty water tank, it is'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 381
+    quote: '       recommended to hold the body with another hand to'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 382
+    quote: '       avoid tipping over).'
+- task: Clean and air-dry the roller after each use
+  steps:
+  - Unplug the cleaner. Release and lift out the clean water tank. Move the handle at the right end of the roller aside and pull the roller out.
+  - Remove any hair left after self-cleaning. Clean and air-dry the roller after each use.
+  - Align the left end with the shaft and push the roller left. Click the right handle into its groove, then press the tank back into place until it clicks.
+  refs:
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 98
+    quote: • The plug must be removed from the socket-outlet before cleaning or maintaining the appliance.
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 371
+    quote: '                                                                                  • It is recommended to clean and air dry the'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 372
+    quote: '                                                                                    roller brush after each use to keep it clean'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 373
+    quote: '                                   Cleaning            Air dry                      and tidy.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 375
+    quote: '                                                                      01     Removing the clean water tank:'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 379
+    quote: '                                                                             Press the buckle according to the illustration and lift the'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 380
+    quote: '                                                                             clean water tank upward.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 389
+    quote: 'Dirty water                                                           02 Removing  the roller brush:'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 390
+    quote: '                                                                         Push aside the handle on the right end of the roller brush'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 391
+    quote: '       tank                                                                  and pull it out.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 415
+    quote: 04 After self-cleaning, if hair or other debris is still entangled
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 416
+    quote: '   on the roller brush, remove the entangled debris from                 06 Ifafter'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 419
+    quote: '       the roller brush. For heavy stains (e.g., ketchup, soy sauce,            instead of rinsing.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 426
+    quote: '07 Installing the roller brush:'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 427
+    quote: '   Hold the handle on the right end of the roller brush, align'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 428
+    quote: '       the left side of the brush with the brush shaft, push the'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 429
+    quote: '       entire brush to the left, then fully insert the handle on the'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 430
+    quote: '       right end of the brush into the groove on the right side'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 431
+    quote: '       of the floor brush. It will be successfully installed when'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 432
+    quote: '       you hear a "click".'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 438
+    quote: '   After cleaning, place the clean water tank into the floor'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 439
+    quote: '          It will be successfully installed when you hear a'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 440
+    quote: '       "click".'
+- task: Clear the suction port without rinsing the floor head
+  steps:
+  - Unplug first. Slide the floor brush motor gently outward and clear the port with a dry cloth or cleaning brush. Wipe stubborn marks with a damp cloth. Keep the floor head out of running water.
+  refs:
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 98
+    quote: • The plug must be removed from the socket-outlet before cleaning or maintaining the appliance.
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 402
+    quote: '03 Cleaning  the suction port:'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 403
+    quote: '   Gently slide the floor brush motor outward and use a dry'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 407
+    quote: '       cloth or a cleaning brush to clean the suction port of the'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 408
+    quote: '       floor brush.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 409
+    quote: '       *Do not rinse the floor brush directly under a faucet to'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 410
+    quote: '       avoid damaging the electrical components.'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 417
+    quote: '                                                                                there are any residual stains on the suction port'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 418
+    quote: '                                                                                    self-cleaning, please wipe it with a damp cloth'
+  - src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 419
+    quote: '       the roller brush. For heavy stains (e.g., ketchup, soy sauce,            instead of rinsing.'
+parts:
+- name: Charging base
+  category: electrical
+  replacement_name:
+    v: Base Station BC11B
+    src: eureka-p4-eureka-new830bk-user-manual-en-fr-de-it-es-pl-1
+    loc: line 103
+    quote: • For the purposes of recharging the battery, only use Base Station BC11B provided with this appliance.
+    conf: high
+  notes: This is the model specified in the manual. Check the label on your existing base before ordering.

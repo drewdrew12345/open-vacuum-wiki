@@ -1,0 +1,116 @@
+kind: model
+tier: A
+id: irobot-n185220
+brand: irobot
+name: iRobot Roomba Plus 505 Combo robot + AutoWash dock N185220
+model_number:
+  v: N185220
+  src: irobot-us-n185220-20261211
+  loc: line 87
+  quote: 'Item # N185220 n185220'
+  conf: high
+type: robot
+type_basis:
+  v: robot
+  src: irobot-us-n185220-20261211
+  loc: line 87 and title
+  quote: 'Item # N185220 n185220'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-us-n185220-20261211
+    loc: line 211, answer to line 210
+    quote: 'Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contacts & brushes, and change the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4861286-20261230
+- irobot-part-4849962-20261230
+- irobot-part-4849916-20261230
+- irobot-part-4849902-20261230
+- irobot-part-4849901-20261230
+- irobot-part-4849900-20261230
+- irobot-wayback-n185220-20251016
+- irobot-us-n185220-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: irobot-n185220-family
+specs:
+  weight_lb:
+    v: '9.44'
+    unit: lb
+    src: irobot-us-n185220-20261211
+    loc: line 192, model line 87
+    quote: 'Robot Weight (lb): 9.44'
+    conf: high
+  dimensions:
+    v: 14.1 x 13.8 x 4.2
+    unit: in
+    src: irobot-us-n185220-20261211
+    loc: line 193, model line 87
+    quote: 'Robot Dimensions (in): 14.1 x 13.8 x 4.2'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-us-n185220-20261211
+    loc: line 194, model line 87
+    quote: 'Battery Type: Lithium-ion'
+    conf: high
+consumables:
+- kind: filter
+  name: Filter, 3 per pack
+  part_number:
+    v: '4849900'
+    src: irobot-part-4849900-20261230
+    loc: line 78, fit name line 104
+    quote: 'Item # 4849900 4849900'
+    conf: high
+- kind: mop_pad
+  name: Mop pads, 6 per pack
+  part_number:
+    v: '4849901'
+    src: irobot-part-4849901-20261230
+    loc: line 78, fit name line 104
+    quote: 'Item # 4849901 4849901'
+    conf: high
+- kind: bag
+  name: Dirt disposal bags, 3 per pack
+  part_number:
+    v: '4849916'
+    src: irobot-part-4849916-20261230
+    loc: line 79, fit name line 107
+    quote: 'Item # 4849916 4849916'
+    conf: high
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 169
+    quote: 'Item # 4861286 4861286'
+    conf: high
+parts:
+- name: Multi-surface rubber brush
+  category: brush_roll
+  part_number:
+    v: '4849902'
+    src: irobot-part-4849902-20261230
+    loc: line 78, fit name line 104
+    quote: 'Item # 4849902 4849902'
+    conf: high
+- name: Replenishment kit
+  category: other
+  part_number:
+    v: '4849962'
+    src: irobot-part-4849962-20261230
+    loc: line 78, fit name line 109
+    quote: 'Item # 4849962 4849962'
+    conf: high

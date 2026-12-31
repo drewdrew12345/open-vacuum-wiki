@@ -1,0 +1,174 @@
+kind: model
+tier: A
+id: bosch-bcrdw3bx
+brand: bosch
+name: Bosch BCRDW3BX Saugroboter mit Wischfunktion Spotless Max Cam
+model_number:
+  v: BCRDW3BX
+  conf: high
+  quote: '                                                                           Internationale Bestellbezeichnung: .................................. BCRDW3BX'
+  src: bosch-de-spec-bcrdw3bx-20261211
+  loc: line 20
+type: robot
+type_basis:
+  v: Robot
+  src: bosch-de-bcrdw3bx
+  loc: lines 11 and 119
+  quote: BCRDW3BX
+  conf: high
+sources:
+- bosch-de-bcrdw3bx
+- bosch-de-spec-bcrdw3bx-20261211
+- bosch-bcrdw3b-guide-20261230-584
+status: stub
+family: bosch-bcrdw3bx-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: brush_roll
+  name: Carbon Power Brush
+  part_number:
+    src: bosch-de-spec-bcrdw3bx-20261211
+    loc: line 34
+    quote: BHZRCR          Carbon Power Brush
+    v: BHZRCR
+    conf: high
+    note: "Optional equipment."
+- category: other
+  name: Side brush
+  part_number:
+    src: bosch-de-spec-bcrdw3bx-20261211
+    loc: line 40
+    quote: BHZRSB          Seitenbürste
+    v: BHZRSB
+    conf: high
+    note: "Optional equipment."
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    src: bosch-de-spec-bcrdw3bx-20261211
+    loc: line 35
+    quote: BHZRDB          Staubbeutel
+    v: BHZRDB
+    conf: high
+    note: "Optional equipment."
+- kind: bag
+  name: Antibacterial dust bag
+  part_number:
+    src: bosch-de-spec-bcrdw3bx-20261211
+    loc: line 36
+    quote: BHZRDBAB        Antibakterielle Staubbeutel
+    v: BHZRDBAB
+    conf: high
+    note: "Optional equipment."
+- kind: filter
+  name: Filter
+  part_number:
+    src: bosch-de-spec-bcrdw3bx-20261211
+    loc: line 37
+    quote: BHZRF3          Filter
+    v: BHZRF3
+    conf: high
+    note: "Optional equipment."
+- kind: filter
+  name: Antibacterial filter
+  part_number:
+    src: bosch-de-spec-bcrdw3bx-20261211
+    loc: line 38
+    quote: BHZRFAB3        Antibakterieller Filter
+    v: BHZRFAB3
+    conf: high
+    note: "Optional equipment."
+- kind: mop_pad
+  name: Rotating mop pads
+  part_number:
+    src: bosch-de-spec-bcrdw3bx-20261211
+    loc: line 39
+    quote: BHZRMP3         Pads für rotierenden Wischmopp
+    v: BHZRMP3
+    conf: high
+    note: "Optional equipment."
+maintenance:
+- task: Check the robot and service station before use
+  steps:
+  - Make sure the robot has its bin and filter and the station has its dust bag and motor protection filter before running them.
+  - Empty the water tanks before moving the station.
+  refs:
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 941
+    quote: '                                 Never operate the appliance without a'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 943
+    quote: '                                 dust container and filter.'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 944
+    quote: '                                 Never operate the service station without 1. Slide the base plate into the service sta-'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 945
+    quote: '                                 a dust bag or motor protection filter.         tion and engage it audibly.'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 952
+    quote: '                                                                             Note: Empty the water tanks of the service'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 954
+    quote: '                                                                             station before moving the service station to'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 956
+    quote: '                                                                             another location.'
+- task: Wipe the robot with a soft cloth
+  steps:
+  - Use a soft cloth alone. Avoid cleaning products, alcohol, abrasive cloths and sharp or metal tools.
+  refs:
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1245
+    quote: '                                                Do not use abrasive cloths or cleaning'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1246
+    quote: '                                                agents.                                               Disposing of old appliance'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1252
+    quote: '                                                Do not use cleaning agents containing'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1254
+    quote: '                                                alcohol or spirits.'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1256
+    quote: '                                                Only clean the appliance with a soft cloth'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1257
+    quote: '                                                without any cleaning agent.                               Information about current disposal methods'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1258
+    quote: '                                                Do not use any sharp, pointed or metal                    are available from your specialist dealer or'
+  - src: bosch-bcrdw3b-guide-20261230-584
+    loc: line 1259
+    quote: '                                                objects.                                                  local authority.'
+specs:
+  dimensions:
+    v: 99x353x351 mm
+    src: bosch-de-bcrdw3bx
+    loc: lines 97 and 98, model line 44
+    quote: Abmessungen des Gerätes (H x B x T) 99x353x351 mm
+    conf: high
+  suction_pa:
+    v: '11000'
+    unit: Pa
+    src: bosch-de-bcrdw3bx
+    loc: lines 108 and 109, model line 44
+    quote: Maximaler Saugdruck 11000 Pa
+    conf: high
+  dust_cup_capacity:
+    v: '0.3'
+    unit: L
+    src: bosch-de-bcrdw3bx
+    loc: lines 119 and 120, model line 44
+    quote: Staubbehältervolumen Robot 0.3 l
+    conf: high
+  water_tank_capacity:
+    v: '55'
+    unit: ml
+    src: bosch-de-bcrdw3bx
+    loc: lines 121 and 122, model line 44
+    quote: Wassertankvolumen Robot 55 ml
+    conf: high

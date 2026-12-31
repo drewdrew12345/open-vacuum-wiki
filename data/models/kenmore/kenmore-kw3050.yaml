@@ -1,0 +1,98 @@
+kind: model
+id: kenmore-kw3050
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW3050
+model_number:
+  v: KW3050
+  src: kenmore-kw3050-manual
+  quote: 'Model/Modelo/Modèle: KW3050'
+  conf: high
+  loc: line 14
+type: wet_dry
+type_basis:
+  v: Wet/Dry
+  src: kenmore-web-kenmore-all-purpose-wet-dry-canister-vacuum-kw3050
+  loc: line 103, title and line 131
+  quote: KW3050
+  conf: high
+subtype: portable
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '18'
+    unit: ft
+    src: kenmore-web-kenmore-all-purpose-wet-dry-canister-vacuum-kw3050
+    loc: line 161, model line 119
+    quote: Cord Length (ft.)            18'
+    conf: high
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    v: '551009131'
+    src: kenmore-kw3050-manual
+    loc: line 229
+    quote: ' Foam Wet Filter                    551009131         551009131'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: filter
+  name: Exhaust Filter
+  part_number:
+    v: '551009114'
+    src: kenmore-kw3050-manual
+    loc: line 230
+    quote: ' Exhaust Filter                     551009114         551009114'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    v: '551009104'
+    src: kenmore-kw3050-manual
+    loc: line 231
+    quote: ' Cartridge Filter                   551009104         551009104'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: bag
+  name: Dust Bag (Optional)
+  part_number:
+    v: '551103105'
+    src: kenmore-kw3050-manual
+    loc: line 235
+    quote: ' Dust Bag (Optional)                551103105         551103105'
+    conf: high
+    note: The US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Wash the foam wet filter
+  steps:
+  - Wash the foam wet filter in mild soapy water, then rinse with clean water. Air-dry for 24 hours before fitting it over the filter cage.
+  refs:
+  - src: kenmore-kw3050-manual
+    loc: line 694
+    quote: '   upside-down position. Follow instructions       2. Use a mild soap and water solution to'
+  - src: kenmore-kw3050-manual
+    loc: line 695
+    quote: '   to remove the cartridge filter on page             wash the foam wet filter and rinse with'
+  - src: kenmore-kw3050-manual
+    loc: line 696
+    quote: '   18.                                                clean water.'
+  - src: kenmore-kw3050-manual
+    loc: line 704
+    quote: 4. Place the power head onto the collection        3. Allow the wet filter to air dry for 24
+  - src: kenmore-kw3050-manual
+    loc: line 705
+    quote: '   tank.                                              hours before installing onto the filter'
+  - src: kenmore-kw3050-manual
+    loc: line 706
+    quote: '                                                      cage.'
+inherit_from_family: false
+sources:
+- kenmore-kw3050-manual
+- kenmore-web-kenmore-all-purpose-wet-dry-canister-vacuum-kw3050
+status: stub
+todo: []
+cleaning_methods: []

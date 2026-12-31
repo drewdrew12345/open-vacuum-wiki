@@ -1,0 +1,57 @@
+kind: model
+id: nutone-pp6501
+brand: nutone
+family: nutone-pp-power-units
+name: NuTone PP6501 central vacuum power unit
+model_number:
+  v: PP6501
+  src: nutone-cvac-catalog
+  loc: p.6
+  quote: NuTone PP7001 and PP6501
+  conf: high
+type: central
+subtype: power_unit
+type_basis:
+  v: central vacuums
+  src: nutone-cvac-catalog
+  loc: p.4
+  quote: NuTone PurePower Series central vacuums
+  conf: high
+region: US
+variants: []
+specs:
+  air_watts:
+    v: '650'
+    unit: AW
+    src: nutone-cvac-catalog
+    loc: p.10
+    quote: 650 Air Watts
+    conf: medium
+    note: multi-column catalog page; value assigned to this model by column position
+  coverage_sqft:
+    v: 2,000 to 7,000
+    unit: sq ft
+    src: nutone-cvac-catalog
+    loc: p.10
+    quote: For homes 2,000 to 7,000 sq. ft.
+    conf: medium
+    note: multi-column catalog page; value assigned to this model by column position
+  sound_dba:
+    v: '64'
+    unit: dB
+    src: nutone-cvac-catalog
+    loc: p.10
+    quote: 64 dB
+    conf: medium
+    note: multi-column catalog page; value assigned to this model by column position
+consumables: []
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- nutone-cvac-catalog
+status: stub
+todo:
+- 'Catalog only: no per-model manual cached; CFM/sealed suction not stated in the catalog text.'

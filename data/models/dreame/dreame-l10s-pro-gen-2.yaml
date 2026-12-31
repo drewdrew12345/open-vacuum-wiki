@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: dreame-l10s-pro-gen-2
+brand: dreame
+family: dreame-l10s-pro-gen-2
+name: Dreame L10s Pro Gen 2 Robot Vacuum
+model_number:
+  v: 'L10s Pro Gen 2'
+  src: dreame-l10s-pro-gen-2-pdp-20261211
+  loc: 'line 683'
+  quote: 'Enhance carpet cleaning with the Dreamehome App. Have your L10s Pro Gen 2 robot clean your carpets twice*, ensuring an extra-deep clean for a pristine home. Experience next-level carpet care with a touch of convenience.'
+  conf: high
+type: robot
+type_basis:
+  v: 'robot'
+  src: dreame-l10s-pro-gen-2-pdp-20261211
+  loc: 'line 683'
+  quote: 'Enhance carpet cleaning with the Dreamehome App. Have your L10s Pro Gen 2 robot clean your carpets twice*, ensuring an extra-deep clean for a pristine home. Experience next-level carpet care with a touch of convenience.'
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-l10s-pro-gen-2-pdp-20261211
+- dreame-auto-catalogue
+status: stub
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100000898'
+    src: dreame-gap-products-json
+    loc: store record 7277769982157
+    quote: '20010100000898'
+    conf: high
+  replacement_name:
+    v: Dreame L10s Ultra/L10s Pro Gen2/L10s Plus/D10s Plus Gen2 Dust Box Filter
+    src: dreame-gap-products-json
+    loc: store record 7277769982157
+    quote: Dreame L10s Ultra/L10s Pro Gen2/L10s Plus/D10s Plus Gen2 Dust Box Filter
+    conf: high
+parts:
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: '20010100000717'
+    conf: high
+  replacement_name:
+    v: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE
+    conf: high
+specs:
+  carpet_detection:
+    v: Ultrasonic Carpet Detection
+    src: dreame-l10s-pro-gen-2-pdp-20261211
+    loc: line 673
+    quote: Benefiting from Ultrasonic Carpet Detection, L10s Pro Gen 2 innovatively identifies carpets and rugs, implementing specialized cleaning tactics, elevating mops by 7mm* to prevent carpet wetting.
+    conf: high
+    note: Dreame lists a 7 mm lift when the robot detects carpet or a rug.
+  obstacle_avoidance:
+    v: 3DAdapt Obstacle Avoidance System
+    src: dreame-l10s-pro-gen-2-pdp-20261211
+    loc: line 676
+    quote: L10s Pro Gen 2' 3DAdapt Obstacle Avoidance System avoids potential hazards, such as shoes, and cleans around objects, reducing the risk of encountering obstacles.
+    conf: high
+    note: The robot can steer around objects such as shoes.

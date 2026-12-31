@@ -1,0 +1,61 @@
+kind: model
+id: kenmore-116-39115
+brand: kenmore
+family: kenmore-116-canisters
+name: Kenmore 116.39115 upright vacuum
+model_number:
+  v: '116.39115'
+  src: kenmore-l0906210
+  quote: '                         116.39115'
+  conf: high
+  loc: line 8
+type: upright
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Exhaust filter (US)
+  part_number:
+    src: kenmore-l0906210
+    loc: line 219
+    quote: ' Exhaust Filter                                     EF-1                 20-86889                     20-40324'
+    v: 20-86889
+    conf: high
+  type_code:
+    src: kenmore-l0906210
+    loc: line 219
+    quote: ' Exhaust Filter                                     EF-1                 20-86889                     20-40324'
+    v: EF-1
+    conf: high
+- kind: bag
+  name: Dust bag (US)
+  part_number:
+    src: kenmore-l0906210
+    loc: line 220
+    quote: ' Dust Bag                                                O               20-50690                     20-50510'
+    v: 20-50690
+    conf: high
+  type_code:
+    src: kenmore-l0906210
+    loc: line 220
+    quote: ' Dust Bag                                                O               20-50690                     20-50510'
+    v: O
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-l0906210
+    loc: line 917
+    quote: Do not reuse       dust    bag.                                 prior to closing the
+inherit_from_family: false
+accuracy: sourced
+sources:
+- kenmore-l0906210
+status: stub
+todo:
+- Bilingual (EN/ES) manual covering 116.39110 and 116.39115.

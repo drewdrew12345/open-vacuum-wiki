@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: vacmaster-vwmb508
+brand: vacmaster
+name: Vacmaster 5-Gallon* 5 Peak HP† Remote Control Wall Mount Wet/Dry Vacuum
+model_number:
+  v: VWMB508
+  src: vacmaster-vwmb508-oem-20261210
+  quote: '             VWMB508 0101'
+  conf: high
+  loc: line 12
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 118
+  quote: VWMB508 0101 | 5g Wall Mountable Wet/Dry Vac
+  conf: high
+subtype: portable
+specs:
+  mounting:
+    v: wall mount rack
+    src: vacmaster-vwmb508-oem-20261210
+    loc: line 398
+    quote: 4. Mount the vacuum onto the wall mount rack by aligning the hanging hook on the rear of the
+    conf: high
+  filter_types:
+    v: foam wet filter
+    src: vacmaster-vwmb508-oem-20261210
+    loc: line 394
+    quote: 2. For wet vacuum cleaning, remove the cartridge filter, and install the supplied foam wet filter.
+    conf: high
+    note: For wet pickup, remove the cartridge filter before installing the foam filter.
+  blower:
+    v: blowing capabilities
+    src: vacmaster-vwmb508-oem-20261210
+    loc: line 567
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature follow the instructions
+    conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vwmb508-oem-20261210
+status: stub
+family: vacmaster-vwmb508-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: '551001141'
+    src: vacmaster-vwmb508-oem-20261210
+    loc: line 871
+    quote: ' 10    551001141     Foam Wet Filter                     1'
+    conf: high
+    note: "For the VWMB508 0101 version."
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '551301101'
+    src: vacmaster-vwmb508-oem-20261210
+    loc: line 872
+    quote: ' 11    551301101     Cartridge Filter                    1'
+    conf: high
+    note: "For the VWMB508 0101 version."
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Outside the living area, gently tap or brush dirt off the cartridge. If the filter is wet, air-dry it for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vwmb508-oem-20261210
+    loc: line 672
+    quote: 3. Clean the cartridge filter by gently tapping or brushing dirt off. Cleaning should not be done
+  - src: vacmaster-vwmb508-oem-20261210
+    loc: line 673
+    quote: '   indoors in living areas. For optimal performance a new filter is recommended.'
+  - src: vacmaster-vwmb508-oem-20261210
+    loc: line 675
+    quote: 5. Wet filters should be removed and allowed to air dry for 24 hours before installing onto the filter
+  - src: vacmaster-vwmb508-oem-20261210
+    loc: line 676
+    quote: '   cage.'

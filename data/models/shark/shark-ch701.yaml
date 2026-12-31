@@ -1,0 +1,90 @@
+kind: model
+tier: A
+id: shark-ch701
+brand: shark
+family: shark-ch701-family
+name: Shark Cyclone PET CH701
+model_number:
+  v: CH701
+  src: shark-ch701-us-support-20261229
+  loc: line 2
+  quote: 'This article contains the CH701 Series Shark Cyclone™ PET Handheld Vacuum FAQs. This supports the following
+    models: CH701C, CH700C, CH701, CH700WM and AA701.'
+  conf: high
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: shark-ch701-us-support-20261229
+  loc: line 2
+  quote: 'This article contains the CH701 Series Shark Cyclone™ PET Handheld Vacuum FAQs. This supports the following models: CH701C, CH700C, CH701, CH700WM and AA701.'
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clean the filter and dust cup
+  steps:
+  - Switch off, release the dust cup and take out the frame and filter. Empty the cup.
+  - Rinse the filter by hand in cold water. Air-dry it for at least 24 hours before refitting it. Keep it out of the dishwasher and dryer.
+  refs:
+  - src: shark-ch701-manual-20261230
+    loc: line 130
+    quote: "\a1 . \t\aTo install an accessory, align it with the nozzle, then slide it on.                       \a1 . \t\aSlide the switch to the \"O\" position to power off. Press the dust"
+  - src: shark-ch701-manual-20261230
+    loc: line 131
+    quote: " 2. \t\aTo remove an accessory, slide it straight off the nozzle.                                        cup release button and pull out the dust cup."
+  - src: shark-ch701-manual-20261230
+    loc: line 132
+    quote: "                                                                                                   2. \t\aCarefully take the filter frame out of the dust cup and"
+  - src: shark-ch701-manual-20261230
+    loc: line 133
+    quote: '                                                                                                       remove the filter.'
+  - src: shark-ch701-manual-20261230
+    loc: line 155
+    quote: "                                                                                                  3. \t\aEmpty the dust cup into the trash."
+  - src: shark-ch701-manual-20261230
+    loc: line 156
+    quote: "                                                                                                  4. \t\aHand-rinse the filter in cold water and let it air-dry for at least                               TECHNICAL SPECIFICATIONS"
+  - src: shark-ch701-manual-20261230
+    loc: line 158
+    quote: '                 correctly. Clear any obstructions and ensure the lid is completely closed.          24 hours before reinstalling. Air-dry only. DO NOT use a hair'
+  - src: shark-ch701-manual-20261230
+    loc: line 159
+    quote: '                                                                                                     dryer or clothes dryer.                                                     CH700 Series: 7.2V'
+  - src: shark-ch701-manual-20261230
+    loc: line 197
+    quote: 'following measures:                                                                               DO NOT wash any parts or accessories in a dishwasher.'
+- task: Dry the rinsed dust cup
+  steps:
+  - Lay the cup on its side with the lid open. Allow 24 to 48 hours for it to air-dry before refitting it.
+  refs:
+  - src: shark-ch701-manual-20261230
+    loc: line 189
+    quote: "digital device, pursuant to part 15 of the FCC Rules. These limits are designed to                5. \t\aTo clean the interior of the dust cup, rinse it with water. Place it"
+  - src: shark-ch701-manual-20261230
+    loc: line 190
+    quote: provide reasonable protection against harmful interference in a residential installation.            on its side with the lid open to air-dry for at least 24-48 hours
+  - src: shark-ch701-manual-20261230
+    loc: line 191
+    quote: This equipment generates, uses, and can radiate radio frequency energy and, if not                   before reinstalling.
+- task: Replace the filter
+  steps:
+  - For best results, change the filter every 6 to 9 months.
+  refs:
+  - src: shark-ch701-manual-20261230
+    loc: line 200
+    quote: ' 3 Connect the equipment into an outlet on a circuit different from that to which the             NOTE: For best results, replace the filter every 6 to 9 months.'
+sources:
+- shark-part-xdcfch700-20261230
+- shark-ch701-manual-20261230
+- shark-browser-support-handheld-expanded-20261105
+- shark-ch701-us-support-20261229
+status: stub
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: XDCFCH700
+    src: shark-part-xdcfch700-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XDCFCH700'
+    conf: high

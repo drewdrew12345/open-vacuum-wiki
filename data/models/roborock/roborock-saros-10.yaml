@@ -1,0 +1,195 @@
+kind: model
+tier: A
+id: roborock-saros-10
+brand: roborock
+name: Roborock Saros 10
+model_number:
+  v: Saros 10
+  src: roborock-live-saros-10-20261211
+  loc: line 383
+  quote: Saros 10 elevates the chassis up to 0.39 inches (10mm) on high-pile carpets, reducing suction port blockages from long fibers.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: roborock-live-saros-10-20261211
+  loc: line 383 and title
+  quote: Saros 10 elevates the chassis up to 0.39 inches (10mm) on high-pile carpets, reducing suction port blockages from long fibers.
+  conf: high
+region: US
+specs:
+  dimensions:
+    v: 13.78×13.9×3.14 inches
+    src: roborock-live-saros-10-20261211
+    loc: line 472, model line 368
+    quote: 'Robot Dimensions: 13.78×13.9×3.14 inches'
+    conf: high
+  battery:
+    v: 6400mAh Lithium lon
+    src: roborock-live-saros-10-20261211
+    loc: line 473, model line 368
+    quote: 'Battery Type: 6400mAh Lithium lon'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions
+  value: 17.91×20.94×16.73 inches
+- label: Box Weight
+  value: 49.38±0.66 lbs
+- label: Robot Weight
+  value: 36.38±0.66 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-saros-10
+  retrieved: '2026-11-18'
+  confidence: medium
+  skus:
+  - Saros 10
+sources:
+- roborock-gap-roborock-saros-10
+- roborock-auto-catalogue
+- roborock-live-saros-10-20261211
+- roborock-saros-10-guide-20261230-203
+status: stub
+family: roborock-saros-10-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  part_number:
+    v: RR-LW0-Saros10-M02
+    src: roborock-auto-catalogue
+    loc: store record 7745591640182
+    quote: RR-LW0-Saros10-M02
+    conf: high
+  replacement_name:
+    v: Roborock Washable Filter*2 pcs for Roborock Saros 10
+    src: roborock-auto-catalogue
+    loc: store record 7745591640182
+    quote: Roborock Washable Filter*2 pcs for Roborock Saros 10
+    conf: high
+- kind: mop_pad
+  name: Mop cloth pack
+  part_number:
+    v: RR-TBTZ2-Saros10-M04
+    src: roborock-auto-catalogue
+    loc: store record 7736908087414
+    quote: RR-TBTZ2-Saros10-M04
+    conf: high
+  replacement_name:
+    v: Roborock Mop Cloth Pack for Saros 10
+    src: roborock-auto-catalogue
+    loc: store record 7736908087414
+    quote: Roborock Mop Cloth Pack for Saros 10
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  part_number:
+    v: RR-TB2-Saros10-M02
+    src: roborock-auto-catalogue
+    loc: store record 7736903991414
+    quote: RR-TB2-Saros10-M02
+    conf: high
+  replacement_name:
+    v: Roborock Mop Cloth*2pcs for Saros 10
+    src: roborock-auto-catalogue
+    loc: store record 7736903991414
+    quote: Roborock Mop Cloth*2pcs for Saros 10
+    conf: high
+- kind: bag
+  name: Dock dust bag
+  standard_fit:
+    v: Disposable Dust Bag
+    conf: high
+    src: roborock-saros-10-guide-20261230-203
+    loc: line 232
+    quote: '       • Robot on dock: Press to start                           • Flashing slowly: Waiting for       A9   Disposable Dust Bag'
+- kind: filter
+  name: Dock water filter
+  standard_fit:
+    v: Water Filter
+    conf: high
+    src: roborock-saros-10-guide-20261230-203
+    loc: line 249
+    quote: A11-8—Water Filter                               B1   Important Information                                      cord inside the storage slot.
+maintenance:
+- task: Maintain the brushes
+  steps:
+  - Clean the main brushes every two weeks and replace them every 6–12 months.
+  - Clean the side brush once a month and replace it every 3–6 months.
+  refs:
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 439
+    quote: '                                                           in the app and a voice alert may sound.                     D1 Main Brushes'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 443
+    quote: '                                                                                                                      * Clean every 2 weeks and replace every 6-12 months.'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 495
+    quote: ' D2 Side Brush                                                  close the dustbin lid. Gently shake                   Note: A dirty mop cloth will affect the mopping'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 497
+    quote: '* Clean monthly and replace every 3-6 months.'
+- task: Wash the dustbin filter
+  steps:
+  - Every two weeks, rinse the filter and tap out dirt. Avoid touching the surface with fingers, brushes or hard objects.
+  - Give the filter at least 24 hours to dry completely before refitting it. Fit a new filter every 6–12 months.
+  refs:
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 512
+    quote: '                                                           D6 Washable Filter'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 515
+    quote: '                                                           * Clean every 2 weeks and replace every 6-12 months.       D9-1—Upward Sensor'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 521
+    quote: removed.                                                   D6-2—Rinse the filter repeatedly and tap it                     Sensor
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 522
+    quote: D3-2—Rinse the wheel and the axle with                          to remove as much dirt as possible.                   D9-4—Wall Sensor
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 523
+    quote: '     water to remove any hair and dirt.                    Note: Do not touch the surface of the filter with hands,   D9-5—Communication Sensor'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 524
+    quote: '                                                           brushes, or hard objects to avoid potential damage.'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 526
+    quote: '     and axle back in place.                               D6-3—Allow at least 24 hours for the filter to             D9-7—Carpet Sensor'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 527
+    quote: '                                                                dry thoroughly before reinstalling it.'
+- task: Maintain both mop cloths
+  steps:
+  - Clean the edge and VibraRise cloths as needed. Air-dry the VibraRise cloth after washing it. Replace both cloths every 3–6 months.
+  refs:
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 487
+    quote: 'Notes:                                                     D5-2—Pinch the dustbin lid latch to open it                D8 VibraRise Mop Cloth'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 490
+    quote: '                                                                and remove the washable filter, then                  * Clean as required and replace every 3-6 months.'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 491
+    quote: '  away from direct sunlight.                                    empty the dustbin.                                    D8-1—Remove the mop cloth from the mop'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 493
+    quote: '  clean the main brushes.                                  D5-3—Fill the dustbin with clean water,                         cloth mount. Clean the mop cloth'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 494
+    quote: '                                                                reinstall the washable filter and                          and air-dry it.'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 529
+    quote: '                                                           D7 Edgewise Mop Cloth'
+  - src: roborock-saros-10-guide-20261230-203
+    loc: line 531
+    quote: '                                                           * Clean as required and replace every 3-6 months.          Use a soft, dry cloth to wipe the charging'
+parts:
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7634916999286
+    quote: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    conf: high

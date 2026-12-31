@@ -1,0 +1,97 @@
+kind: model
+id: bissell-powerfresh-1940
+brand: bissell
+family: bissell-powerfresh-1940-family
+name: BISSELL PowerFresh 1940 steam mop
+model_number:
+  v: '1940'
+  conf: high
+  quote: Model No. 1940
+  src: bissell-wb-1940-20250322152914
+  loc: line 18
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: bissell-wb-1940-20250322152914
+  loc: page title
+  quote: PowerFresh® Scrubbing & Sanitizing Steam Mop 1940 | BISSELL®
+  conf: high
+subtype: steam_mop
+region: US
+variants: []
+specs:
+  cord_length_ft:
+    v: '23'
+    unit: ft
+    src: bissell-wb-1940-20250322152914
+    loc: lines 39 and 40, model line 51
+    quote: Power Cord Length 23'
+    conf: high
+  motor_power_w:
+    v: '1500'
+    unit: W
+    src: bissell-wb-1940-20250322152914
+    loc: lines 41 and 42, model line 51
+    quote: Power Rating 1500 watts
+    conf: high
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: bissell-wb-1940-20250322152914
+    loc: lines 59 and 60, model line 51
+    quote: Cleaning Path Width 12”
+    conf: high
+  clean_tank_capacity:
+    v: '16'
+    unit: oz
+    src: bissell-wb-1940-20250322152914
+    loc: lines 63 and 64, model line 51
+    quote: Clean Tank Capacity 16 oz
+    conf: high
+  weight_lb:
+    v: '6.2'
+    unit: lb
+    src: bissell-wb-1940-20250322152914
+    loc: lines 70 and 71, model line 51
+    quote: Weight 6.2 lbs
+    conf: high
+consumables:
+- kind: mop_pad
+  name: Microfiber Mop Pad
+  standard_fit:
+    src: bissell-1940-guide
+    loc: line 32
+    quote: 5. SmartSet™ Steam Control                                    9. Microfiber Mop Pad
+    v: Microfiber Mop Pad
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the mop pad
+  steps:
+  - Remove the scent disc if fitted. Machine-wash with warm water and liquid detergent. Avoid bleach and softener, then air-dry.
+  refs:
+  - src: bissell-1940-guide
+    loc: line 279
+    quote: ' 1. Turn OFF and unplug the                          2. Carefully remove mop pad                         3. Mop pads can be machine'
+  - src: bissell-1940-guide
+    loc: line 280
+    quote: ' machine from the grounded                           using the Quick Grip Release                        washed in warm water. Use only'
+  - src: bissell-1940-guide
+    loc: line 281
+    quote: ' outlet.                                             Tab from the mop head. Remove                       non-bleach liquid detergents.'
+  - src: bissell-1940-guide
+    loc: line 282
+    quote: '                                                     scent disc from mop pad if one                      Do not use fabric softeners or'
+  - src: bissell-1940-guide
+    loc: line 283
+    quote: '                                                     was inserted prior to cleaning.                     bleach. For best results, air dry.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-1940-guide
+- bissell-wb-1940-20250322152914
+status: stub
+todo:
+- "The cleaning method for this model is unconfirmed."
+tier: A

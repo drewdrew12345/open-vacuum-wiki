@@ -1,0 +1,38 @@
+kind: manufacturer
+id: chicago-pacific
+name: Chicago Pacific Corporation
+founded: null
+founders: null
+hq: null
+summary: Owned Hoover from c.1985 (year disputed) until its merger into Maytag, agreed in October 1988 and completed on 26 January 1989.
+relations:
+- rel: acquired
+  target: hoover
+  date: '1985'
+  event: chicago-pacific-buys-hoover
+  claim:
+    v: Hoover
+    src: wp-hoover
+    loc: p.1
+    quote: In 1985, Hoover was purchased by the Chicago Pacific Corporation
+    conf: medium
+- rel: acquired_by
+  target: maytag
+  date: '1989-01-26'
+  event: maytag-chicago-pacific-1988
+  claim:
+    v: Maytag
+    src: latimes-maytag-hoover-1989
+    loc: p.1
+    quote: Maytag paid Chicago Pacific Corp. $961.5 million to acquire the Hoover operation
+    conf: high
+gaps:
+- Founding date and HQ not sourced; its railroad origin is not covered by a fetched source.
+key_dates:
+- date: '1985'
+  event: chicago-pacific-buys-hoover
+- date: 1988-10
+  event: maytag-chicago-pacific-1988
+sources:
+- latimes-maytag-hoover-1989
+- wp-hoover

@@ -1,0 +1,882 @@
+# Sanitaire family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: sanitaire
+note: 'Family checklist for Sanitaire commercial vacuums (historically Electrolux/Eureka commercial line; now under Bissell Commercial as a distinct brand users search for
+  — brand id `sanitaire`, not re-homed under eureka, electrolux, bissell, royal, or tacony). Built 2026-11-05 from sanitairecommercial.com Shopify products.json (current catalog
+  titles / product_type only), the ManualsLib Sanitaire vacuum-cleaner manuals index (product names / title attributes only), and the Manua.ls Sanitaire manuals index (product
+  names only). Amazon.com search HTML had no extractable listing titles from this host; CPSC 403; fccid.io not usable; Wikipedia has no Sanitaire article with model numbers.
+  Every new row is Tier C: model number/name as printed, a type only where the cited title wording names upright / backpack / canister / carpet extractor / hard floor washer
+  / sweeper / steam mop, never a retailer or index ''spec''. Third-party Pudu/US STEAM/AirRam store listings, air movers, and parts excluded or unconfirmed. No overlapping
+  eureka-* SC pages found. Prior Electrolux coverage lane filed three Sanitaire SKUs as electrolux-sanitaire-sc684f / sc688 / sc689; those exact SKUs are covered there and
+  omitted from brand sanitaire. All other Sanitaire models use brand id sanitaire (distinct commercial brand under Bissell Commercial; not royal/tacony). Coverage 2 (2026-11-07): added 135 historic/OOS/discontinued whole-machine identities from the Vacuums R-Us Sanitaire parts-diagram models API (220 names / 3 pages), the Vacuums and More Sanitaire parts-diagrams index, and five Wayback id_ snapshots of sanitairecommercial.com product pages (SC200A, SL635A, SC6025D, SC899G, S3681D). PR168 recapture 2026-11-09 ET retargeted those 135 rows to new dated SIDs after independent recapture; 2026-11-07 hashes were not rewritten. Live www.manualslib.com HTTP 403 was not bypassed (Wayback 2013-02-24 snapshot registered separately). SC684F / SC688 / SC689 exact SKUs stay on electrolux-sanitaire-*; SC688A kept as a distinct printed SKU from Electrolux Sanitaire SC688. Hyphenated -N revision SKUs, SC80A/SC81A tools, SC679H parts diagram, and SC605x air movers left unconfirmed.'
+sources:
+  sanitaire-commercial-products-json:
+    kind: maker_document
+    era: current
+    url: https://www.sanitairecommercial.com/products.json
+  sanitaire-manua-ls-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/sanitaire
+  sanitaire-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/sanitaire/vacuum-cleaner.html
+  sanitaire-commercial-products-json-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.sanitairecommercial.com/products.json
+  sanitaire-manua-ls-brand-20261109:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/sanitaire
+  sanitaire-manualslib-vacuum-cleaner-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130224120631id_/http://www.manualslib.com:80/brand/sanitaire/vacuum-cleaner.html
+  sanitaire-vacuumsrus-api-p1-20261109:
+    kind: retailer_listing
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=sanitaire&per_page=100&page=1
+  sanitaire-vacuumsrus-api-p2-20261109:
+    kind: retailer_listing
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=sanitaire&per_page=100&page=2
+  sanitaire-vacuumsrus-api-p3-20261109:
+    kind: retailer_listing
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=sanitaire&per_page=100&page=3
+  sanitaire-evacuumsandmore-parts-diagrams-20261109:
+    kind: retailer_listing
+    era: historic
+    url: https://evacuumsandmore.com/pages/parts-diagrams-sanitaire
+  sanitaire-wayback-sc200a-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230317024932id_/https://www.sanitairecommercial.com/products/manual-sweeper-sc200a
+  sanitaire-wayback-sl635a-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20201001065950id_/https://www.sanitairecommercial.com/products/professional-upright-sl635a
+  sanitaire-wayback-sc6025d-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20191017162307id_/https://www.sanitairecommercial.com/products/floor-machine-sc6025d
+  sanitaire-wayback-sc899g-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20191117203713id_/https://www.sanitairecommercial.com/products/tradition%E2%84%A2-wide-track%C2%AE-upright-vacuum-sc899g
+  sanitaire-wayback-s3681d-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20191017160339id_/https://www.sanitairecommercial.com/products/canister-vacuum-s3681d
+families:
+- family: Sanitaire uprights (Tradition / FORCE / EON / RESPONSE / MULTI-SURFACE / PROFESSIONAL)
+  models:
+  - model: SC5900A
+    name: Sanitaire RESPONSE Multi-Surface Upright Vacuum SC5900A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+  - model: SC889D
+    name: Sanitaire TRADITION QuietClean Upright Vacuum SC889D
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC5500B
+    name: Sanitaire EON QuietClean Commercial Upright Vacuum SC5500B
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SL4110A
+    name: Sanitaire PROFESSIONAL Upright with Tools SL4110A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SL4410A
+    name: Sanitaire PROFESSIONAL Bagless Upright with Tools SL4410A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SL635B
+    name: Sanitaire PROFESSIONAL TRADITION Upright SL635B
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC689B
+    name: Sanitaire TRADITION Upright Vacuum SC689B
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC688B
+    name: Sanitaire TRADITION Upright Vacuum SC688B
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC679K
+    name: Sanitaire TRADITION Upright Vacuum SC679K
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC684G
+    name: Sanitaire TRADITION Upright Vacuum SC684G
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC887E
+    name: Sanitaire TRADITION Upright Vacuum SC887E
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC886G
+    name: Sanitaire TRADITION Upright Vacuum SC886G
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC888N
+    name: Sanitaire TRADITION Upright Vacuum SC888N
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC899H
+    name: Sanitaire TRADITION Wide Track Upright Vacuum SC899H
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC5815E
+    name: Sanitaire FORCE QuietClean Upright Vacuum SC5815E
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC5745D
+    name: Sanitaire FORCE QuietClean Upright Vacuum SC5745D
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC5713D
+    name: Sanitaire FORCE QuietClean Upright Vacuum SC5713D
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC5845D
+    name: Sanitaire FORCE QuietClean Upright Vacuum SC5845D
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC9180D
+    name: Sanitaire MULTI-SURFACE QuietClean Upright Vacuum SC9180D
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: S5000A
+    name: Sanitaire EON Upright Vacuum S5000A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+  - model: SC6001
+    name: Sanitaire SC6001
+    src: sanitaire-manua-ls-brand
+- family: Sanitaire TRANSPORT backpacks
+  models:
+  - model: SC570A
+    name: Sanitaire TRANSPORT Commercial Corded Backpack Vacuum SC570A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+  - model: SC580A
+    name: Sanitaire TRANSPORT Commercial Cordless Backpack Vacuum SC580A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC535A
+    name: Sanitaire TRANSPORT QuietClean Backpack Vacuum SC535A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC412B
+    name: Sanitaire TRANSPORT Backpack Vacuum SC412B
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+- family: Sanitaire EXTEND / PROFESSIONAL canisters
+  models:
+  - model: SC3700A
+    name: Sanitaire EXTEND Canister Vacuum SC3700A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC3683D
+    name: Sanitaire EXTEND Canister Vacuum SC3683D
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SL3681A
+    name: Sanitaire PROFESSIONAL EXTEND Canister SL3681A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+- family: Sanitaire RESTORE extractors / HydroClean / SPAN
+  models:
+  - model: SC6085B
+    name: Sanitaire RESTORE Carpet Extractor SC6085B
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC6100A
+    name: Sanitaire RESTORE Upright Carpet Extractor SC6100A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC930A
+    name: Sanitaire HydroClean Hard Floor Washer SC930A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manua-ls-brand
+  - model: SC6060A
+    name: Sanitaire RESTORE SC6060A
+    src: sanitaire-manua-ls-brand
+  - model: SC6093A
+    name: Sanitaire SPAN SC6093A
+    src: sanitaire-manua-ls-brand
+  unconfirmed:
+  - SC6056A / SC6058A Dry Time (Manua.ls; carpet dryer / air-mover class — left unconfirmed pending vacuum-scope check)
+  - Extractor hand tools SC80B / SC81B (hose/wand accessories on Shopify, not whole machines)
+- family: Sanitaire cordless (TRACER / QUICKBOOST)
+  models:
+  - model: SC7100A
+    name: Sanitaire TRACER Cordless Vacuum SC7100A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC7500A
+    name: Sanitaire QUICKBOOST Cordless Upright Vacuum SC7500A
+    src:
+    - sanitaire-commercial-products-json
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  unconfirmed:
+  - AirRam Cordless Vacuum 1984 (sold on sanitairecommercial.com; Gtech AirRam lineage / not an SC Sanitaire model number)
+- family: Sanitaire sweepers
+  models:
+  - model: SC210A
+    name: Sanitaire Manual Sweeper with Clear Window SC210A
+    src: sanitaire-commercial-products-json
+- family: Sanitaire historic / retired models (ManualsLib / Manua.ls)
+  models:
+  - model: SC889
+    name: Sanitaire Quiet Clean SC889
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC889B
+    name: Sanitaire Quiet Clean SC889B
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC886
+    name: Sanitaire Quick Kleen SC886
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC888
+    name: Sanitaire Quick Kleen SC888
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC899
+    name: Sanitaire Quick Kleen SC899
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5500A
+    name: Sanitaire Eon quietClean SC5500A
+    src:
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC5501
+    name: Sanitaire SC5501
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5502
+    name: Sanitaire SC5502
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5503
+    name: Sanitaire SC5503
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5504
+    name: Sanitaire SC5504
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5505
+    name: Sanitaire SC5505
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5745A
+    name: Sanitaire SC5745A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5745B
+    name: Sanitaire SC5745B
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5845
+    name: Sanitaire SC5845
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5845B
+    name: Sanitaire SC5845B
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC5815
+    name: Sanitaire SC5815
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC679
+    name: Sanitaire SC679
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC679J
+    name: Sanitaire SC679J Maid Saver Upright Vacuum
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC689A
+    name: Sanitaire SC689A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC695A
+    name: Sanitaire SC695A Commercial Upright Vacuum Cleaner
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC678A
+    name: Sanitaire SC678A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC412
+    name: Sanitaire SC412
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC420A
+    name: Sanitaire SC420A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC530B
+    name: Sanitaire TRANSPORT SC530B
+    src:
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC3683
+    name: Sanitaire SC3683
+    src:
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC6075A
+    name: Sanitaire SC6075A
+    src:
+    - sanitaire-manualslib-vacuum-cleaner
+    - sanitaire-manua-ls-brand
+  - model: SC6090
+    name: Sanitaire SC6090
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC6600
+    name: Sanitaire SC6600
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC6610
+    name: Sanitaire System Pro SC6610
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC785AT
+    name: Sanitaire SC785AT Commercial Vacuum
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC881A
+    name: Sanitaire SC881A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC883A
+    name: Sanitaire SC883A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC886-E
+    name: Sanitaire SC886-E
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC888H
+    name: Sanitaire SC888H
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC888J
+    name: Sanitaire SC888J
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC888K
+    name: Sanitaire SC888K
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC9150A
+    name: Sanitaire SC9150A Floor Care Upright Vacuum Cleaner
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC9180
+    name: Sanitaire DuraLux SC9180
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC9180A
+    name: Sanitaire SC9180A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SP6900
+    name: Sanitaire System Pro SP6900
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SP6951
+    name: Sanitaire System Pro SP6951
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SP5816
+    name: Sanitaire System Pro SP5816
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: S670
+    name: Sanitaire S670
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: S670A
+    name: Sanitaire S670A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: S677
+    name: Sanitaire S677
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: S677A
+    name: Sanitaire S677A
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: S634
+    name: Sanitaire S634 System_Pro
+    src: sanitaire-manualslib-vacuum-cleaner
+  - model: SC320A
+    name: Sanitaire Steam Mop SC320A
+    src: sanitaire-manua-ls-brand
+  - model: SC9050E
+    name: Sanitaire DuraLite SC9050E
+    src: sanitaire-manua-ls-brand
+  - model: SC5505B
+    name: Sanitaire EON Allergen SC5505B
+    src: sanitaire-manua-ls-brand
+  - model: SC6010D
+    name: Sanitaire SC6010D
+    src: sanitaire-manua-ls-brand
+  unconfirmed:
+  - SC684F / SC688 / SC689 already have Tier C pages under electrolux as electrolux-sanitaire-sc684f / -sc688 / -sc689 (Manua.ls Electrolux vacuum index printed 'Electrolux
+    Sanitaire …'); not duplicated under brand sanitaire — see gap_sources covered
+  - 'Bare series ManualsLib rows without a specific SKU: 200 / 3700 / 412 / 4500 / 580 / 600 / 670 / 680 / 800 / 880 / 9020 Series, SC500 / SC5700 / SC5800 / SC600 / SC6070
+    / SC7500 / SC785 / SC800 / SC889 Series, S3530 / S3680 / S3699 / S647 Series, Z4500 Series, SANITAIRE 5800 Series, PRECISION UPRIGHT/CANISTER/2-in-1 series, Professional
+    Upright (unnamed), Canister Vac (unnamed), EZkleen 680, Quick Kleen 800 SERIES, Electrolux 9100 Series (Electrolux-branded commercial manuals filed under Sanitaire), EON
+    DC5505 Series / EON SC5500 Series (variant flood covered by SC5500A/B + SC5501–SC5505), THE ULTIMATE TIME MACHINE reprint titles of models already listed'
+  - SC2800 Series / SC3680 Series / SC3699 Series (series label only; no distinct SKU beyond the series name on the ManualsLib index)
+  - DuraLux SC9180 vs SC9180A / SC9180D (SC9180 and SC9180A listed; SC9180D is the current Shopify SKU)
+- family: Sanitaire coverage 2 OEM Wayback OOS (sanitairecommercial.com snapshots)
+  models:
+  - model: S3681D
+    name: "Sanitaire S3681D"
+    src: sanitaire-wayback-s3681d-20261109
+  - model: SC200A
+    name: "Sanitaire SC200A"
+    src: sanitaire-wayback-sc200a-20261109
+  - model: SC6025D
+    name: "Sanitaire SC6025D"
+    src: sanitaire-wayback-sc6025d-20261109
+  - model: SC899G
+    name: "Sanitaire SC899G"
+    src: sanitaire-wayback-sc899g-20261109
+  - model: SL635A
+    name: "Sanitaire SL635A"
+    src: sanitaire-wayback-sl635a-20261109
+- family: Sanitaire coverage 2 historic uprights (Vacuums and More / Vacuums R-Us)
+  models:
+  - model: S4170AT
+    name: "Sanitaire S4170AT Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S634A
+    name: "Sanitaire S634A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S634B
+    name: "Sanitaire S634B Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S634D
+    name: "Sanitaire S634D Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S635A
+    name: "Sanitaire S635A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S647A
+    name: "Sanitaire S647A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S647B
+    name: "Sanitaire S647B Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S647D
+    name: "Sanitaire S647D Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S647E
+    name: "Sanitaire S647E Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S649A
+    name: "Sanitaire S649A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S654A
+    name: "Sanitaire S654A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S654B
+    name: "Sanitaire S654B Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S659A
+    name: "Sanitaire S659A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S661A
+    name: "Sanitaire S661A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S661D
+    name: "Sanitaire S661D Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S661E
+    name: "Sanitaire S661E Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S662A
+    name: "Sanitaire S662A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S663A
+    name: "Sanitaire S663A Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S663B
+    name: "Sanitaire S663B Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S663D
+    name: "Sanitaire S663D Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S675A
+    name: "Sanitaire S675A Upright Vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S9120A
+    name: "Sanitaire S9120A Commercial Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC4580AT
+    name: "Sanitaire SC4580AT Commercial Upright"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC45A
+    name: "Sanitaire SC45A Upright vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC5505A
+    name: "Sanitaire SC5505A EON Allergen Upright Vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC5815D
+    name: "Sanitaire SC5815D Force Upright Vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC688A
+    name: "Sanitaire SC688A Traditional Upright Vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC888M
+    name: "Sanitaire SC888M TRADITION Upright Vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC889A
+    name: "Sanitaire SC889A Upright Vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC9050D
+    name: "Sanitaire SC9050D Upright Vacuum"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+- family: Sanitaire coverage 2 historic canisters (Vacuums and More / Vacuums R-Us)
+  models:
+  - model: S3686E
+    name: "Sanitaire S3686E 3600 Series Compact Canister"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC3683A
+    name: "Sanitaire SC3683A Canister"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC3683B
+    name: "Sanitaire SC3683B Canister"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC3687A
+    name: "Sanitaire SC3687A Extend Canister"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6085A
+    name: "Sanitaire SC6085A Canister"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+- family: Sanitaire coverage 2 sticks / sweepers (Vacuums and More / OEM)
+  models:
+  - model: PE1000B
+    name: "Sanitaire PE1000B Pronto Stick Vac"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC435A
+    name: "Sanitaire SC435A Manual Sweeper"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SP1000A
+    name: "Sanitaire SP1000A Pronto Stick Vac"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+- family: Sanitaire coverage 2 extractors / auto-scrubbers (Vacuums and More)
+  models:
+  - model: SC6088B
+    name: "Sanitaire SC6088B Carpet Extractor"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6095A
+    name: "Sanitaire SC6095A Push Extractor"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6200A
+    name: "Sanitaire SC6200A 14\" Cordless Auto Scrubber"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6205A
+    name: "Sanitaire SC6205A 20\" Auto -Scrubber"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+- family: Sanitaire coverage 2 historic / OOS unknown-type SKUs (Vacuums R-Us / Vacuums and More)
+  models:
+  - model: PE6985A
+    name: "Sanitaire PE6985A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: PE7025A
+    name: "Sanitaire PE7025A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S107A
+    name: "Sanitaire S107A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: S3191B
+    name: "Sanitaire S3191B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S3191E
+    name: "Sanitaire S3191E"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S3681A
+    name: "Sanitaire S3681A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: S3681B
+    name: "Sanitaire S3681B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S3686A
+    name: "Sanitaire S3686A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S3686B
+    name: "Sanitaire S3686B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S3686D
+    name: "Sanitaire S3686D"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S639A
+    name: "Sanitaire S639A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: S645A
+    name: "Sanitaire S645A 600 Series Pro Upr 7 amp"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S657A
+    name: "Sanitaire S657A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: S670B
+    name: "Sanitaire S670B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S670D
+    name: "Sanitaire S670D"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S677B
+    name: "Sanitaire S677B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S677D
+    name: "Sanitaire S677D"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: S782AT
+    name: "Sanitaire S782AT"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: S782B
+    name: "Sanitaire S782B"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: S9020A
+    name: "Sanitaire S9020A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: SC1045A
+    name: "Sanitaire SC1045A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC2835A
+    name: "Sanitaire SC2835A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC3684A
+    name: "Sanitaire SC3684A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC408A
+    name: "Sanitaire SC408A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: SC412A
+    name: "Sanitaire SC412A Back Vac"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC4570AT
+    name: "Sanitaire SC4570AT"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: SC4570BT
+    name: "Sanitaire SC4570BT"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC4580BT
+    name: "Sanitaire SC4580BT"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC530A
+    name: "Sanitaire SC530A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC5713A
+    name: "Sanitaire SC5713A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC5713B
+    name: "Sanitaire SC5713B Main Body"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC5747G
+    name: "Sanitaire SC5747G"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC5815A
+    name: "Sanitaire SC5815A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: SC5815B
+    name: "Sanitaire SC5815B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC5845A
+    name: "Sanitaire SC5845A"
+    src: sanitaire-vacuumsrus-api-p1-20261109
+  - model: SC6001A
+    name: "Sanitaire SC6001A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6003A
+    name: "Sanitaire SC6003A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6005A
+    name: "Sanitaire SC6005A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6015A
+    name: "Sanitaire SC6015A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6025A
+    name: "Sanitaire SC6025A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6030
+    name: "Sanitaire SC6030"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC6030A
+    name: "Sanitaire SC6030A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6030D
+    name: "Sanitaire SC6030D"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC6035A
+    name: "Sanitaire SC6035A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6045A
+    name: "Sanitaire SC6045A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6045D
+    name: "Sanitaire SC6045D Cast Floor Machine"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6065A
+    name: "Sanitaire SC6065A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6070A
+    name: "Sanitaire SC6070A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6080A
+    name: "Sanitaire SC6080A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6090A
+    name: "Sanitaire SC6090A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6484AT
+    name: "Sanitaire SC6484AT"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC6484BT
+    name: "Sanitaire SC6484BT"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6484DT
+    name: "Sanitaire SC6484DT"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC6600A
+    name: "Sanitaire SC6600A"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC675A
+    name: "Sanitaire SC675A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC679G
+    name: "Sanitaire SC679G"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC679JGS
+    name: "Sanitaire SC679JGS"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC684E
+    name: "Sanitaire SC684E"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC685G
+    name: "Sanitaire SC685G"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC695B
+    name: "Sanitaire SC695B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC882A
+    name: "Sanitaire SC882A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC886B
+    name: "Sanitaire SC886B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC886D
+    name: "Sanitaire SC886D"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC886f
+    name: "Sanitaire SC886f"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC887A
+    name: "Sanitaire SC887A"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC887B
+    name: "Sanitaire SC887B 800 Series Com Upr Cup"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC887D
+    name: "Sanitaire SC887D TRADITION"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC888D
+    name: "Sanitaire SC888D"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC888E
+    name: "Sanitaire SC888E"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC888F
+    name: "Sanitaire SC888F"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC888G
+    name: "Sanitaire SC888G"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC899D
+    name: "Sanitaire SC899D"
+    src: sanitaire-vacuumsrus-api-p2-20261109
+  - model: SC899E
+    name: "Sanitaire SC899E"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC899F
+    name: "Sanitaire SC899F"
+    src: sanitaire-vacuumsrus-api-p3-20261109
+  - model: SC9050A
+    name: "Sanitaire SC9050A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC9050B
+    name: "Sanitaire SC9050B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC9150B
+    name: "Sanitaire SC9150B"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SC9180B
+    name: "Sanitaire SC9180B Main Body"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SCBP1
+    name: "Sanitaire SCBP1"
+    src: sanitaire-vacuumsrus-api-p3-20261109
+  - model: SP5035A
+    name: "Sanitaire SP5035A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SP5816A
+    name: "Sanitaire SP5816A"
+    src: sanitaire-vacuumsrus-api-p3-20261109
+  - model: SP6610A
+    name: "Sanitaire SP6610A"
+    src: sanitaire-vacuumsrus-api-p3-20261109
+  - model: SP6950A
+    name: "Sanitaire SP6950A"
+    src: sanitaire-vacuumsrus-api-p3-20261109
+  - model: SP6951A
+    name: "Sanitaire SP6951A"
+    src: sanitaire-vacuumsrus-api-p3-20261109
+  - model: SP6952A
+    name: "Sanitaire SP6952A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SP6952AC
+    name: "Sanitaire SP6952AC"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SP6985A
+    name: "Sanitaire SP6985A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  - model: SP7025A
+    name: "Sanitaire SP7025A"
+    src: sanitaire-evacuumsandmore-parts-diagrams-20261109
+  unconfirmed:
+  - "Hyphenated -1/-2/-3 parts-diagram revision SKUs of bases already listed or added (S3681A-1, SC5845A-2, SC684F-1/2/3, SC689A-1/2/3, and the rest of the Vacuums R-Us / Vacuums and More -N rows) — left unconfirmed, not aliased"
+  - "SC80A / SC81A extractor hand tools (same accessory class as listed SC80B / SC81B; not whole machines)"
+  - "SC679H Furniture Guard & Soleplate (Vacuums and More schematic title is a parts diagram, not a whole-machine identity)"
+  - "SC6051A / SC6052A / SC6053A / SC6054A / SC6055A / SC6056A / SC6057A Dry Time / air-mover class (Vacuums and More; out of dry-vacuum scope — SC6056A already unconfirmed on the RESTORE family)"
+  - "SC684F exact SKU remains on electrolux-sanitaire-sc684f; SC684F-1/2/3 not duplicated under sanitaire"
+excluded:
+- PUDU SH1 Upright Scrubber Dryer and PUDU CC1 Commercial Cleaning Robot (third-party Pudu machines sold on the Sanitaire Commercial store — not Sanitaire-branded models)
+- US STEAM Eagle / Eagle Plus commercial steam cleaners (US STEAM co-branded; not Sanitaire SC models)
+- Fan Blower 12988SAN and other air movers / fans (out of dry-vacuum scope)
+- Spare parts, bags, belts, filters, brush rolls, cords, batteries, harnesses, pad drivers (accessories, not models)
+- No Eureka or Electrolux wiki pages found for the same SC/SL/SP Sanitaire SKUs (eureka-* is consumer NE*/NEC*/NEN*/NER*/NES*/NEU*/NEW*/NEY* only) — nothing re-homed; brand
+  id sanitaire kept distinct
+- Amazon.com Sanitaire search HTML had no extractable listing titles from this host — not used
+- CPSC search 403; fccid.io Sanitaire vacuum search not usable as a model list
+- Wikipedia has no Sanitaire article (404); Eureka/Bissell articles mention Sanitaire as a Bissell Commercial subsidiary brand only (no model numbers)
+- sanitaire.com Wayback CDX is mostly asset URLs / ASP ids without clear model titles in the URL list — not bulk-imported
+- 'Coverage 2: live www.sanitaire.com robots.txt HTTP 403 (not bypassed); Eureka.com Commercial CDX empty; Amazon.com Sanitaire search titles were parts/accessories only (no new whole-machine SKUs)'
+- 'Coverage 2: hyphenated -N schematic revisions, SC80A/SC81A tools, SC679H furniture-guard diagram, SC605x air movers left unconfirmed'
+- SC684F / SC688 / SC689 exact SKUs already present as electrolux-sanitaire-* (Electrolux coverage lane); listed under gap_sources covered rather than re-created under sanitaire

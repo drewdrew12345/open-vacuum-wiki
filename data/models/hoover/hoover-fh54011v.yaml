@@ -1,0 +1,118 @@
+kind: model
+tier: A
+id: hoover-fh54011v
+brand: hoover
+name: Hoover Dual Power Max Pet FH54011V
+model_number:
+  v: FH54011V
+  conf: high
+  quote: FH54011V
+  src: hoover-us-fh54011v-20261211
+  loc: line 326
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: hoover-us-fh54011v-20261211
+  loc: line 326 and title
+  quote: FH54011V
+  conf: high
+subtype: upright_extractor
+region: US
+listed_attributes:
+- label: Perfect For Pets
+  value: 'Yes'
+- label: Surface Type
+  value: Carpet and Rugs
+- label: Unit Length
+  value: '17.9'
+- label: Motor Warranty
+  value: 2 Year(s)
+- label: Removable Solution Tank
+  value: 'Yes'
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Tank System
+  value: Dual Tank System
+- label: Removable Nozzle
+  value: 'Yes'
+- label: Assembled Unit Depth
+  value: 15.5 In
+- label: Assembled Unit Height
+  value: 43 In
+- label: Assembled Unit Width
+  value: 13 In
+- label: Color
+  value: gray
+- label: Hose Color
+  value: Black
+- label: Hose Type
+  value: Blow Molded
+- label: Lightweight
+  value: 'Yes'
+- label: Storage
+  value: Self-Standing
+- label: Unit Height
+  value: '24'
+- label: Unit Weight
+  value: '21'
+- label: Unit Width
+  value: '15.4'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/dual-power-max-pet-vn
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH54011V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh54011v
+- hoover-us-fh54011v-20261211
+status: stub
+family: hoover-fh54011v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '1'
+    unit: gal
+    src: hoover-auto-fh54011v
+    loc: line 366, model line 329
+    quote: Clean Water Capacity1 Gallons
+    conf: high
+  dirty_tank_capacity:
+    v: '0.6'
+    unit: gal
+    src: hoover-auto-fh54011v
+    loc: line 367, model line 329
+    quote: Dirty Water Capacity0.6 Gallons
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: hoover-auto-fh54011v
+    loc: line 374, model line 329
+    quote: Hose Length8 Ft
+    conf: high
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: hoover-auto-fh54011v
+    loc: line 375, model line 329
+    quote: Motor Amps8 Amps
+    conf: high
+consumables:
+- kind: filter
+  name: Dual Power Max Pet and Dual Spin filter basket
+  part_number:
+    v: '440014293'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301653565591, fit list
+    quote: '440014293'
+    conf: high
+  replacement_name:
+    v: Filter Basket Power Max Pet
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301653565591, fit list
+    quote: Filter Basket Power Max Pet
+    conf: high

@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: dreame-h12-pro-ultra
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H12 Pro Ultra
+model_number:
+  v: H12 Pro Ultra
+  src: dreame-h12-pro-ultra-oem-20261210
+  quote: Product name  Dreame H12 Pro Ultra wet and dry vacuum cleaner
+  conf: high
+  loc: line 373
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: Global
+sources:
+- dreame-global-h12-pro-ultra-20261109
+- dreame-global-h12-pro-ultra-20261109-20261209
+- dreame-h12-pro-ultra-oem-20261210
+status: stub
+type_basis:
+  v: wet and dry
+  src: dreame-h12-pro-ultra-oem-20261210
+  loc: line 373
+  quote: Product name  Dreame H12 Pro Ultra wet and dry vacuum cleaner
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: dreame-global-h12-pro-ultra-20261109-20261209
+    loc: line 374, model line 373
+    quote: Rated power  300 W
+    conf: high
+  weight_kg:
+    v: '4.9'
+    unit: kg
+    src: dreame-global-h12-pro-ultra-20261109-20261209
+    loc: line 375, model line 373
+    quote: Weight  4.9 kg
+    conf: high
+  battery:
+    v: 6 x 4000mAh
+    src: dreame-global-h12-pro-ultra-20261109-20261209
+    loc: line 376, model line 373
+    quote: Battery capacity  6 x 4000mAh
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: dreame-global-h12-pro-ultra-20261109-20261209
+    loc: line 377, model line 373
+    quote: Maximum Runtime  35 min
+    conf: high
+    note: Dreame lab result in Auto mode. Actual run time can vary.
+  clean_tank_capacity:
+    v: '900'
+    unit: ml
+    src: dreame-global-h12-pro-ultra-20261109-20261209
+    loc: line 379, model line 373
+    quote: Clean Water Tank  900 ml
+    conf: high
+  dirty_tank_capacity:
+    v: '700'
+    unit: ml
+    src: dreame-global-h12-pro-ultra-20261109-20261209
+    loc: line 380, model line 373
+    quote: Used Water Tank  700 ml
+    conf: high

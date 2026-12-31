@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: karcher-1-198-330-0
+brand: karcher
+name: Kärcher CVH 2 1.198-330.0
+model_number:
+  v: 1.198-330.0
+  src: karcher-de-11983300-20261211
+  quote: 'Bestellnummer: 1.198-330.0'
+  conf: medium
+  loc: line 60
+type: handheld
+sources:
+- karcher-int-11983300
+- karcher-de-11983300-20261211
+status: stub
+family: karcher-1-198-330-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '7.2'
+    unit: V
+    src: karcher-de-11983300-20261211
+    loc: line 71, model line 60
+    quote: Spannung (V)     7.2
+    conf: high
+  weight_kg:
+    v: '0.7'
+    unit: kg
+    src: karcher-de-11983300-20261211
+    loc: line 77, model line 60
+    quote: Gewicht ohne Zubehör (kg)     0.7
+    conf: high
+  motor_power_w:
+    v: '70'
+    unit: W
+    src: karcher-int-11983300
+    loc: line 140, model line 118
+    quote: Rated input power (W)       70
+    conf: high
+  battery:
+    v: Lithium-ion battery
+    src: karcher-int-11983300
+    loc: line 142, model line 118
+    quote: Battery type       Lithium-ion battery
+    conf: high
+  dimensions:
+    v: 330 x 76 x 76
+    unit: mm
+    src: karcher-int-11983300
+    loc: line 152, model line 118
+    quote: Dimensions (L × W × H) (mm)       330 x 76 x 76
+    conf: high

@@ -1,0 +1,93 @@
+kind: model
+tier: A
+id: roborock-qrevo-slim
+brand: roborock
+name: Roborock Qrevo Slim
+model_number:
+  v: Qrevo Slim
+  src: roborock-live-qrevo-slim-20261211
+  loc: line 377
+  quote: Powered by 3D sensors and an RGB camera for visual recognition, Roborock Qrevo Slim swiftly recognizes and evades 73 types of objects.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: roborock-live-qrevo-slim-20261211
+  loc: page title
+  quote: Roborock Qrevo Slim Robot Vacuum with Multifunctional Self-Cleaning Do | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: '11000'
+    unit: Pa
+    src: roborock-live-qrevo-slim-20261211
+    loc: line 381
+    quote: 'The dual counter-rotating all-rubber brushes and 11,000 Pa suction power make the Roborock Qrevo Slim an outstanding cleaning force. It conquers dirt, hair, and debris across various floor types like hardwood, tile, and carpets for a pristine, flawless finish.'
+    conf: high
+  battery:
+    v: 5200 mAh lithium-ion battery
+    src: roborock-auto-qrevo-slim
+    loc: line 480, heading line 475, store record 7471038201974
+    quote: 'Battery Type: 5200 mAh lithium-ion battery'
+    conf: high
+listed_attributes:
+- label: Shipping Box Dimensions
+  value: 22.87 *16.81*17.28 inches
+- label: Box Weight
+  value: 34.61 lbs
+- label: Robot Weight
+  value: '9.04 lbs; Dock Weight: 17.64 lbs'
+- label: Robot Dimensions
+  value: '13.78*13.9*3.23 inches; Dock Dimensions: 13.39*19.17*20.51 inches'
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-qrevo-slim
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Qrevo Slim
+sources:
+- roborock-auto-qrevo-slim
+- roborock-auto-catalogue
+- roborock-live-qrevo-slim-20261211
+status: stub
+family: roborock-qrevo-slim-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock Washable Filter*2 pcs for Roborock Qrevo Master, Qrevo Slim and Saros Z70
+    src: roborock-auto-catalogue
+    loc: store record 7418145341558
+    quote: Roborock Washable Filter*2 pcs for Roborock Qrevo Master, Qrevo Slim and Saros Z70
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  replacement_name:
+    v: Roborock Mop Cloth*4pcs for Qrevo S5V, Qrevo, Qrevo Pro, Qrevo S, Qrevo Master, Qrevo MaxV, Qrevo Plus, Qrevo Slim, Qrevo CurvX
+    src: roborock-auto-catalogue
+    loc: store record 6868946321526
+    quote: Roborock Mop Cloth*4pcs for Qrevo S5V, Qrevo, Qrevo Pro, Qrevo S, Qrevo Master, Qrevo MaxV, Qrevo Plus, Qrevo Slim, Qrevo CurvX
+    conf: high
+parts:
+- name: Main brush pack
+  category: brush_roll
+  part_number:
+    v: RR-ZS1-S8MaxVUltra-P01
+    src: roborock-auto-catalogue
+    loc: store record 7160735137910
+    quote: RR-ZS1-S8MaxVUltra-P01
+    conf: high
+  notes: 'Store title: Roborock Main Brush Pack for S8 MaxV Ultra, S8 Max Ultra, Qrevo Master and Qrevo Slim'
+- name: Side brushes
+  category: other
+  replacement_name:
+    v: Roborock Side Brushes Replacement (2 Pieces) for Q Series/S Series/Qrevo/Qrevo S/Qrevo Pro/Qrevo Master/Qrevo Plus /Qrevo Slim
+    src: roborock-gap-products-json
+    loc: store record 6849868464246
+    quote: Roborock Side Brushes Replacement (2 Pieces) for Q Series/S Series/Qrevo/Qrevo S/Qrevo Pro/Qrevo Master/Qrevo Plus /Qrevo Slim
+    conf: high

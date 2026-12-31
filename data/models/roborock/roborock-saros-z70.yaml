@@ -1,0 +1,81 @@
+kind: model
+tier: A
+id: roborock-saros-z70
+brand: roborock
+name: Roborock Saros Z70 Robot Vacuum with OmniGrip Mechanical Arm
+model_number:
+  v: Saros Z70
+  src: roborock-live-saros-z70-20261211
+  loc: line 358
+  quote: The Saros Z70's dual all-rubber brush design and impressive 22,000 Pa7 suction power makes it a formidable cleaning machine. It effortlessly lifts dirt, hair, and debris across surfaces like hardwood, tile, and carpets, ensuring a spotless, pristine finish every time.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: roborock-live-saros-z70-20261211
+  loc: page title
+  quote: Roborock Saros Z70 Robot Vacuum with OmniGrip™ Mechanical Arm | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  battery:
+    v: 6400 mAh Lithium lon
+    src: roborock-auto-saros-z70
+    loc: line 475, heading line 470, store record 7677077586038
+    quote: 'Battery Type: 6400 mAh Lithium lon'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions
+  value: 22.05 x 18.19 x19.76 inches
+- label: Box Weight
+  value: 47.62 lbs
+- label: Robot+Dock Weight
+  value: 38.14 Ibs
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-saros-z70
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Saros Z70
+sources:
+- roborock-auto-catalogue
+- roborock-auto-saros-z70
+- roborock-live-saros-z70-20261211
+status: stub
+family: roborock-saros-z70-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Mop cloth
+  part_number:
+    v: RR-KJTB4-Saros10R-M04
+    src: roborock-auto-catalogue
+    loc: store record 7736896684150
+    quote: RR-KJTB4-Saros10R-M04
+    conf: high
+  replacement_name:
+    v: Roborock Mop Cloth*4pcs for Saros 10R and Saros Z70
+    src: roborock-auto-catalogue
+    loc: store record 7736896684150
+    quote: Roborock Mop Cloth*4pcs for Saros 10R and Saros Z70
+    conf: high
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock Washable Filter*2 pcs for Roborock Qrevo Master, Qrevo Slim and Saros Z70
+    src: roborock-auto-catalogue
+    loc: store record 7418145341558
+    quote: Roborock Washable Filter*2 pcs for Roborock Qrevo Master, Qrevo Slim and Saros Z70
+    conf: high
+parts:
+- name: Main brush
+  category: brush_roll
+  part_number:
+    v: RR-ZS4-SarosZ70-M01
+    src: roborock-auto-catalogue
+    loc: store record 7745589936246
+    quote: RR-ZS4-SarosZ70-M01
+    conf: high
+  notes: 'Store title: Main Brush for Roborock Saros Z70'

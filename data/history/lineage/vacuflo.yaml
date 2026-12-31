@@ -1,0 +1,52 @@
+kind: lineage_set
+id: lineage-vacuflo
+brand: vacuflo
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: vacuflo-mx2500
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: vacuflo-mx2500-manual
+    loc: p.4
+    quote: before connecting or disconnecting motorized nozzle. • This appliance can be used
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (vacuflo-mx2500-manual); type central'
+- from: vacuflo-fc1550
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: vacuflo-pu-manual
+    loc: p.10
+    quote: 10" Filters - 8107-01, 8107-01-HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type central'
+- from: vacuflo-fc300
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: vacuflo-pu-manual
+    loc: p.10
+    quote: 10" Filters - 8107-01, 8107-01-HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type central'
+- from: vacuflo-fc550
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: vacuflo-pu-manual
+    loc: p.10
+    quote: 10" Filters - 8107-01, 8107-01-HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type central'
+- from: vacuflo-fc650
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: vacuflo-pu-manual
+    loc: p.10
+    quote: 10" Filters - 8107-01, 8107-01-HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type central'

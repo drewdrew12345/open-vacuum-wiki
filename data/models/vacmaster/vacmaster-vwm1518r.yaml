@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: vacmaster-vwm1518r
+brand: vacmaster
+name: Vacmaster Wall Mount 18 Remote | Wet & Dry Vacuum Cleaner
+model_number:
+  v: VWM1518R
+  src: vacmaster-vwm1518r-manual-20261211
+  quote: '     Model Number                                                                     VWM1518R'
+  conf: high
+  loc: line 497
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-eu-products-json
+- vacmaster-vwm1518r-manual-20261211
+specs:
+  weight_kg:
+    v: '11'
+    unit: kg
+    src: vacmaster-vwm1518r-manual-20261211
+    loc: line 501
+    quote: '     Net Weight                                                                              11kg'
+    conf: high
+  motor_power_w:
+    v: '1500'
+    unit: W
+    conf: high
+    quote: '     Power Input                                                                           1500W'
+    src: vacmaster-vwm1518r-manual-20261211
+    loc: line 499
+  voltage_v:
+    v: 220~240
+    unit: V
+    src: vacmaster-vwm1518r-manual-20261211
+    loc: line 498
+    quote: '     Motor                                                                       220~240V~50Hz'
+    conf: high
+    note: "Motor supply."
+  tank_capacity_gal:
+    v: '18'
+    unit: L
+    src: vacmaster-vwm1518r-manual-20261211
+    loc: line 500
+    quote: '     Tank Volume                                                                                 18L'
+    conf: high
+status: stub
+family: vacmaster-vwm1518r-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vwm1518r-manual-20261211
+    loc: line 185
+    quote: 2 On/Off Switch       11 Extension Wand Storage   20 Cartridge Filter (pre-installed)
+    v: Cartridge Filter
+    conf: high
+- kind: filter
+  name: Foam Filter
+  standard_fit:
+    src: vacmaster-vwm1518r-manual-20261211
+    loc: line 191
+    quote: 5 Container           14 Extension Hose           23 Foam Filter
+    v: Foam Filter
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vwm1518r-manual-20261211
+    loc: line 406
+    quote: '     Remove the foam filter and use a mild soap and water solution to wash and rinse with clean water'
+  - src: vacmaster-vwm1518r-manual-20261211
+    loc: line 407
+    quote: '     (Fig. 21). Allow filter to air dry before installing and using again.'

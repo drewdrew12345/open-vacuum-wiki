@@ -1,0 +1,76 @@
+kind: model
+tier: A
+id: karcher-9-841-240-0
+brand: karcher
+name: Kärcher BD 70/75 W Bp Classic + Li-ion 9.841-240.0
+model_number:
+  v: '9.841-240.0'
+  src: karcher-live-9-841-240-0-20261211
+  loc: line 45
+  quote: 'Order number: 9.841-240.0'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor scrubber
+  src: karcher-live-9-841-240-0-20261211
+  loc: line 45 and title
+  quote: 'Order number: 9.841-240.0'
+  conf: high
+region: US
+specs:
+  sound_dba:
+    v: '63'
+    unit: dB(A)
+    src: karcher-auto-9-841-240-0
+    loc: line 58, model line 45
+    quote: Sound pressure level (dB(A))     63
+    conf: high
+  dimensions:
+    v: 57 x 30 x 42
+    unit: in
+    src: karcher-auto-9-841-240-0
+    loc: line 59, model line 45
+    quote: Dimensions (L x W x H) (in)     57 x 30 x 42
+    conf: high
+listed_attributes:
+- label: Drive type
+  value: Battery
+- label: Vacuum working width ( in )
+  value: '40.5'
+- label: Fresh / waste water tank ( gal )
+  value: 19.8 / 19.8
+- label: Battery ( V / Ah )
+  value: 24 / 114
+- label: Voltage (power supply for battery charger) ( V )
+  value: '24'
+- label: Brush speed ( rpm )
+  value: '180'
+- label: Brush contact pressure ( psi )
+  value: '150'
+- label: Aisle turning width ( in )
+  value: '61'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/bd-70-75-w-bp-classic-li-ion-p98412400
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 9.841-240.0
+  - BD 70/75 W Bp Classic + Li-ion
+sources:
+- karcher-auto-9-841-240-0
+- karcher-live-9-841-240-0-20261211
+- karcher-accessory-44440150-us-20261230
+status: stub
+family: karcher-9-841-240-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Suction hose for removing water from corners or containers
+  category: attachment
+  part_number:
+    v: 4.444-015.0
+    src: karcher-accessory-44440150-us-20261230
+    loc: line 43, device list 9.841-240.0
+    quote: 'Order number: 4.444-015.0'
+    conf: high

@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: samsung-vs80f28dmp
+brand: samsung
+name: Samsung Bespoke AI Jet Stick Lite All-in-One Station VS80F28DMP/AA
+model_number:
+  v: VS80F28DMP/AA
+  src: samsung-vs80f28dmp-spec
+  loc: line 1
+  quote: '    VS80F28DMP/AA'
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: samsung-vs80f28dmp-spec
+  loc: lines 1 and 2
+  quote: '    VS80F28DMP/AA'
+  conf: high
+sources:
+- samsung-vs80f28dmp-spec
+status: partial
+specs:
+  sound_dba:
+    v: '88'
+    src: samsung-vs80f28dmp-spec
+    loc: line 40
+    quote: '    • 770W Motor Output                                                                             88 dBA                                                         • Extension Crevice Tool'
+    conf: high
+    unit: dBA
+  weight_lb:
+    v: '5.95'
+    src: samsung-vs80f28dmp-spec
+    loc: line 21
+    quote: '    • Up to 60 Minutes2 of Run Time                                                                 Battery Run Times2:                                            Weight: 5.95 lbs'
+    conf: high
+    unit: lb
+    note: "Vacuum only. The Clean Station weighs 25 lb separately."
+  dust_cup_capacity:
+    v: '0.5'
+    src: samsung-vs80f28dmp-spec
+    loc: line 35
+    quote: '                                                                                                    0.5L – Vacuum                                                  Ten (10) Years Motor'
+    conf: high
+    unit: L
+    note: "Vacuum bin only. The Clean Station has a separate bag."
+  dimensions:
+    v: 9.8" x 44.9" x 8.3"
+    src: samsung-vs80f28dmp-spec
+    loc: line 20
+    quote: '       the HexaJet™ 2.0 Motor1                                                                      (1) 25.2V Lithium Ion                                          Dimensions (WxHxD): 9.8" x 44.9" x 8.3"'
+    conf: high
+    note: "Vacuum only, width × height × depth."
+  voltage_v:
+    v: '25.2'
+    src: samsung-vs80f28dmp-spec
+    loc: line 20
+    quote: '       the HexaJet™ 2.0 Motor1                                                                      (1) 25.2V Lithium Ion                                          Dimensions (WxHxD): 9.8" x 44.9" x 8.3"'
+    conf: high
+    unit: V
+    note: "Battery voltage."
+  battery:
+    v: Lithium Ion
+    src: samsung-vs80f28dmp-spec
+    loc: line 20
+    quote: '       the HexaJet™ 2.0 Motor1                                                                      (1) 25.2V Lithium Ion                                          Dimensions (WxHxD): 9.8" x 44.9" x 8.3"'
+    conf: high
+    note: "One 25.2 V lithium-ion battery."
+  filtration:
+    v: Washable Microfiber Filter
+    src: samsung-vs80f28dmp-spec
+    loc: line 44
+    quote: '                                                                                                    Washable Microfiber Filter'
+    conf: high
+    note: "Samsung also describes the filtration system as HEPA."
+  motor_power_w:
+    src: samsung-vs80f28dmp-spec
+    loc: line 40
+    quote: '    • 770W Motor Output                                                                             88 dBA                                                         • Extension Crevice Tool'
+    v: '770'
+    conf: high
+    unit: W
+    note: Motor output.
+family: samsung-bespoke-ai-jet-lite
+consumables:
+- kind: filter
+  name: Washable Microfiber Filter
+  standard_fit:
+    src: samsung-vs80f28dmp-spec
+    loc: line 44
+    quote: '                                                                                                    Washable Microfiber Filter'
+    v: Washable Microfiber Filter
+    conf: high

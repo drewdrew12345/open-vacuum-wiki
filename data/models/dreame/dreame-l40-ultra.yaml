@@ -1,0 +1,160 @@
+kind: model
+tier: B
+id: dreame-l40-ultra
+brand: dreame
+name: Dreame L40 Ultra Robot Vacuum
+model_number:
+  v: L40 Ultra
+  src: dreame-auto-l40-ultra
+  loc: line 679
+  quote: Dreame L40 Ultra Robot Vacuum
+  conf: medium
+  note: "Product name. The regulatory model code is unconfirmed."
+  method: page_title
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-l40-ultra
+  loc: line 770
+  quote: L40 Ultra refills cleaning solution for mopping while keeping floors tidy. This robot vacuum ensures consistently wet mops, reducing the need for frequent solution changes and manual intervention during its upkeep.
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 350 x 350 x 103.8mm
+    src: dreame-auto-l40-ultra
+    loc: line 888, model line 857
+    quote: Robot Vacuum Dimensions  350 x 350 x 103.8mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '11000'
+    unit: Pa
+    src: dreame-auto-l40-ultra
+    loc: line 890, model line 857
+    quote: Maximum Suction  11,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-l40-ultra
+    loc: line 895, model line 857
+    quote: Battery Capacity  5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Charging Dock Dimensions
+  value: 340 x 456.7 x 590.5mm
+- label: Side Brush Extend
+  value: √
+- label: MopExtend RoboSwing
+  value: √
+- label: Mop Lifting Height
+  value: 10.5mm
+- label: Removable Mop
+  value: √
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Obstacle Crossing Height
+  value: 22mm
+- label: Dust Box Capacity
+  value: 300mL
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/l40ultra-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - L40 Ultra
+sources:
+- dreame-auto-catalogue
+- dreame-auto-l40-ultra
+status: partial
+consumables:
+- kind: bag
+  name: 3.2L dust bag
+  part_number:
+    v: '20010100000840'
+    src: dreame-gap-products-json
+    loc: store record 8884713455821, fit list
+    quote: '20010100000840'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame 3.2L Dust Bag (X/L/Aqua/Matrix Series)
+    src: dreame-gap-products-json
+    loc: store record 8884713455821, fit list
+    quote: Dreame 3.2L Dust Bag (X/L/Aqua/Matrix Series)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001065'
+    src: dreame-gap-products-json
+    loc: store record 8884699758797
+    quote: '20010100001065'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    src: dreame-gap-products-json
+    loc: store record 8884699758797
+    quote: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001067'
+    src: dreame-auto-catalogue
+    loc: store record 8837431328973
+    quote: '20010100001067'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame X40 Ultra/L40 Ultra Robot Vacuum Accessory Cleaning Kit'
+- name: Auto-lifting side brush 1.0
+  category: other
+  part_number:
+    v: '20010100001070'
+    src: dreame-gap-products-json
+    loc: store record 14694376505716, fit list
+    quote: '20010100001070'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 1.0'
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame TriCut Brush'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Rubber Brush'

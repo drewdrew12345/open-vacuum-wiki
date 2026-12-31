@@ -1,0 +1,158 @@
+kind: model
+tier: A
+id: vacmaster-voc812sf
+brand: vacmaster
+name: Vacmaster 8-Gallon* Premium Stainless Steel Wet/Dry Vacuum
+model_number:
+  v: VOC812SF
+  conf: high
+  note: "For the 1101 version only."
+  quote: '                        VOC812SF 1101'
+  src: vacmaster-voc812sf-1101-manual-20261224
+  loc: line 14
+type: wet_dry
+type_basis:
+  v: wet/dry vacuum cleaner
+  conf: high
+  quote: '                        VOC812SF 1101'
+  src: vacmaster-voc812sf-1101-manual-20261224
+  loc: lines 14 and 57
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-voc812sf-1101-manual-20261224
+status: full
+family: vacmaster-voc812sf-family
+inherit_from_family: false
+accuracy: sourced
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: 8
+    unit: gal
+    conf: high
+    quote: '                    8 Gallon / 8 Galones / 30 L'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 12
+    note: "Total tank volume. Less space is available during use."
+  hose_diameter:
+    v: 1-7/8
+    unit: in
+    conf: high
+    quote: '                                                          vacuum are 1-7/8” (47.6 mm) diameter.'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 287
+    note: "Hose and accessory diameter for the 1101 version."
+  blower:
+    v: true
+    conf: high
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature, follow the instructions
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 514
+  filter_types:
+    v: Cartridge filter and foam wet filter
+    derived: The two filter names appear separately in the same sentence about switching to wet pickup.
+    conf: high
+    quote: ' 9. For wet vacuum cleaning, remove the cartridge filter, and install the supplied foam wet filter.'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 358
+    note: "The 1101 version uses the foam filter for liquids and the cartridge filter for dry debris."
+consumables:
+- kind: filter
+  name: Cartridge filter for dry pickup (1101)
+  part_number:
+    v: '551030114'
+    conf: high
+    quote: ' 14    551030114                Cartridge Filter              1'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 726
+- kind: filter
+  name: Foam filter for wet pickup (1101)
+  part_number:
+    v: '551002118'
+    conf: high
+    quote: ' 21    551002118               Foam Wet Filter                1'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 733
+- kind: bag
+  name: Dust collection bag for dry pickup only (1101)
+  part_number:
+    v: '551188114'
+    conf: high
+    quote: ' 22    551188114             Dust Collection Bag              1'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 734
+issues:
+- symptom: Suction drops out and the motor speeds up during wet pickup
+  causes:
+  - cause: The float valve cuts off suction when the tank is full
+    fix: With dry hands, turn off all controls and unplug the vacuum by grasping the plug. Unscrew the drain cap and empty the tank into a suitable container or drain. Replace the drain cap before resuming wet pickup.
+  refs:
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 135
+  - quote: • Do not handle plug or vacuum with wet hands.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 141
+  - quote: • Turn off all controls before unplugging.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 147
+  - quote: 7. After use, empty the collection tank by unscrewing the drain cap. Drain liquids into a suitable
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 483
+  - quote: '   receptacle or drain (Fig. 7). Remember to refit the drain cap to the collection tank.'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 484
+  - quote: with a float valve that stops the suction action when the collection tank reaches its maximum
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 488
+  - quote: capacity. You will notice an increase in motor speed. When this happens, turn off the machine,
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 489
+  - quote: disconnect from power supply, and empty the liquid into a suitable receptacle or drain. To continue
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 490
+  - quote: vacuuming, refit the collection tank with the drain cap. After wet vacuuming, turn the machine
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 491
+maintenance:
+- task: Clean the foam wet filter
+  steps:
+  - With dry hands, turn off all controls and unplug the vacuum by grasping the plug.
+  - Remove the powerhead, turn it upside down and carefully take off the foam filter.
+  - Wash the foam filter with mild soap and water. Rinse it with clean water.
+  - Let it air-dry completely before storage or reinstallation. For dry pickup, use the cartridge filter in place of the foam filter.
+  refs:
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 135
+  - quote: • Do not handle plug or vacuum with wet hands.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 141
+  - quote: • Turn off all controls before unplugging.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 147
+  - quote: • To reduce the risk of injury from accidental starting, unplug power cord before changing or
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 144
+  - quote: '  cleaning filter.'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 145
+  - quote: REMEMBER! The foam wet filter must be removed after wet vacuuming and the cartridge filter
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 494
+  - quote: must be installed before dry vacuuming again.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 495
+  - quote: 1. With the removed powerhead in an upside-down position, carefully remove the foam wet filter
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 655
+  - quote: '   (Fig. 4).'
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 656
+  - quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 657
+  - quote: 3. Allow the wet filter to air dry completely before storing or installing onto the filter cage.
+    src: vacmaster-voc812sf-1101-manual-20261224
+    loc: line 658

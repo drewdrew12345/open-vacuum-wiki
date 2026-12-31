@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: bissell-recall-2151
+brand: bissell
+name: BISSELL Multi Reach 2151
+model_number:
+  v: '2151'
+  src: bissell-2151-ug-20261213
+  loc: line 5
+  quote: 2151 SERIES
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: bissell-2151-ug-20261213
+  loc: lines 5 and 2
+  quote: 2151 SERIES
+  conf: high
+sources:
+- cpsc-24107
+- bissell-2151-ug-20261213
+status: stub
+family: bissell-recall-2151-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Bin filter
+  standard_fit:
+    src: bissell-2151-ug-20261213
+    loc: line 275
+    quote: Remove the filter by pulling it from    You may gently wash the filter under
+    v: filter
+    conf: high
+maintenance:
+- task: Clean the bin filter
+  steps:
+  - Tap off dust. If washing is needed, use warm water without soap or detergent. Dry the filter fully before refitting.
+  refs:
+  - src: bissell-2151-ug-20261213
+    loc: line 275
+    quote: Remove the filter by pulling it from    You may gently wash the filter under
+  - src: bissell-2151-ug-20261213
+    loc: line 276
+    quote: the top of the bin. Tap the dirt from   warm water. Do not use detergents or
+  - src: bissell-2151-ug-20261213
+    loc: line 277
+    quote: the filter and tip any dirt from the    soaps. The filter must be completely
+  - src: bissell-2151-ug-20261213
+    loc: line 278
+    quote: filter housing. Wash the filter if      dry before using it. Never put the bin
+  - src: bissell-2151-ug-20261213
+    loc: line 279
+    quote: necessary.                              back without the filter inside. You
+specs:
+  charge_time_h:
+    src: bissell-2151-ug-20261213
+    loc: line 234
+    quote: After 4 hours the LEDs turn green        It is OK to charge for 1 hour for a
+    v: '4'
+    conf: high
+    unit: h

@@ -1,0 +1,322 @@
+kind: model
+tier: A
+id: roborock-f25-ultra
+brand: roborock
+name: Roborock F25 Ultra
+model_number:
+  v: WD6Y3A
+  conf: high
+  note: "Regulatory model code."
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD6Y3A'
+  src: roborock-f25-ultra-fcc-20261223
+  loc: line 154
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry
+  conf: high
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD6Y3A'
+  src: roborock-f25-ultra-fcc-20261223
+  loc: line 154
+region: US
+specs:
+  voltage_v:
+    v: '21.6'
+    conf: high
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 432
+    quote: '                 21.6 V    20 A'
+    unit: V
+  rated_current_a:
+    v: '20'
+    conf: high
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 432
+    quote: '                 21.6 V    20 A'
+    unit: A
+  battery:
+    v: '4600'
+    conf: high
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 435
+    quote: '                 21.6 V/4600 mAh (TYP)   Power'
+    unit: mAh
+    note: Typical capacity.
+listed_attributes:
+- label: Product Size (Wet & Dry Vacuum Cleaner)
+  value: 10.43 × 9.69 × 43.15 in
+- label: Product Size (Vacuum Cleaner with Dock)
+  value: 12.44 × 13.90 × 45.51 in
+- label: Package Size
+  value: 28.90 × 12.80 × 11.77 in
+- label: Box Size
+  value: 13.23 × 12.32 × 29.33 in
+- label: Gross Weight
+  value: 21.38 + 0.66 lbs
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-f25-ultra
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 Ultra
+sources:
+- roborock-auto-catalogue
+- roborock-auto-f25-ultra
+- roborock-f25-ultra-fcc-20261223
+status: partial
+family: roborock-f25-ultra-family
+inherit_from_family: false
+accuracy: sourced
+issues:
+- symptom: Won’t start and the LED screen stays dark
+  causes:
+  - cause: Low battery
+    fix: Charge the vacuum on its specified dock before trying again.
+  notes: The US WD6Y3A uses the MDS27LRR charging dock. Charge indoors on a dry surface. The battery charging range is 4°C to 40°C. Handle the power cord and plug only with dry hands.
+  refs:
+  - quote: The LED screen does not light up
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 473
+  - quote: and the vacuum cleaner cannot      • Low battery level. Charge it before use.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 474
+  - quote: start.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 475
+  - quote: '                                                               Dock Charger Model: MDS27LRR'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 156
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 68
+  - quote: '  when used with another battery pack.'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 69
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 49
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 58
+  - quote: '  Battery pack charging temperature                                                           4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 131
+- symptom: Cannot connect to Wi-Fi
+  causes:
+  - cause: Weak signal
+    fix: Move the vacuum to a spot with a stronger signal.
+  - cause: Wi-Fi is disabled
+    fix: Reset Wi-Fi on the vacuum and try again.
+  - cause: Connection error
+    fix: Reset Wi-Fi on the vacuum, install the latest version of the app and try again.
+  notes: The vacuum supports only 2.4 GHz Wi-Fi. If the connection fails unexpectedly, the router settings may be at fault. Contact Roborock support for help.
+  refs:
+  - quote: Unable to connect to WiFi.         • Abnormal WiFi connection. Reset the WiFi, download the latest app version, and try again.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 490
+  - quote: '                                   • Poor WiFi signal. Make sure that the vacuum cleaner is placed in an area with good WiFi signal.'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 489
+  - quote: '                                   • WiFi is disabled. Reset the WiFi and try again.'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 488
+  - quote: '                                   • Unable to connect to WiFi abruptly. There may be an error with your router settings. Contact Roborock'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 491
+  - quote: '                                     customer service for help with troubleshooting.'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 492
+  - quote: • Only 2.4 GHz WiFi is supported.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 305
+maintenance:
+- task: Replace the roller
+  interval:
+    v: 3 months
+    conf: high
+    quote: '                                                             * Roller: Clean as needed and replace every 3 months.'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 382
+  steps:
+  - Keep away from the cleaner head and nearby surfaces during Steam mode and while the steam outlets are hot. After steam or hot-water self-cleaning and drying, wait for the cleaner, roller and dock to cool before touching them or removing the clean tank.
+  - Remove the vacuum from the dock. Switch off all controls and unplug the dock before cleaning.
+  - Hold the clean tank by its handle. Press its release and lift it out at a slight angle. Use the roller release tab to pull the roller out along the cleaner head.
+  - Between changes, use the maintenance brush on the roller as needed and rinse the roller with clean water. Do not rinse the cleaner head.
+  - For replacement, pull the end cap out of the old roller and fit it to the new one. Refit the roller first and the clean tank second. The three-month interval depends on use. Replace the roller immediately if you see abnormal wear.
+  refs:
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 61
+    quote: • Brush may start unexpectedly. To reduce the risk of injury from moving parts, keep the power off before cleaning or servicing.
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 92
+    quote: • Turn off all controls before unplugging.
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 93
+    quote: • During and after steam or hot-water self-cleaning and drying, the temperature of accessible surfaces of the charging dock, roller, cleaner
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 94
+    quote: '  head and vacuum cleaner will be high. To prevent burns and scalds by steam, do not touch their surfaces or remove the clean tank.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 106
+    quote: • Do not touch the cleaner head or adjacent surfaces when using the Steam mode or when the steam outlets are heated.
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 380
+    quote: soft, dry cloth. Before cleaning, remove the                 D3 Clean Tank and Roller                                       Water Pathway
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 381
+    quote: 'vacuum cleaner from the charging dock and                    * Clean tank: Clean every 2–4 weeks.                     * Clean as needed.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 383
+    quote: power it off.                                                                                                         1. Power off the vacuum cleaner, place it in
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 353
+    quote: '                                                    • Self-cleaning and drying are available only when            • Before cleaning or maintaining the product, make sure'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 354
+    quote: C8 Charging and Self-Cleaning                         the vacuum cleaner is charging and has a sufficient           the vacuum cleaner is powered off or stopped and the
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 355
+    quote: '                                                      battery level. The required battery level varies by self-     charging dock is unplugged.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 356
+    quote: 1. Lock the vacuum cleaner when it is                 cleaning and drying mode. If the vacuum cleaner is set      • The frequency of replacement may vary with actual
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 357
+    quote: '                                                      to steam self-cleaning or fast drying but the battery         usage. If you notice any abnormal wear, replace the'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 358
+    quote: '   waiting for orders and place it onto the           level is low, it will automatically switch to hot-water       parts immediately.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 382
+    quote: '                                                             * Roller: Clean as needed and replace every 3 months.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 384
+    quote: '                                                             D3-1—Grip the clean tank handle, press the'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 386
+    quote: ' D1 Dirty Tank and Filter                                         release button, and pull the clean tank'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 389
+    quote: '                                                                  upwards at a slight angle to remove it.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 397
+    quote: '                                                             D3-3—Grab the roller release tab and pull'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 399
+    quote: '                                                                  the roller out along the cleaner head.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 400
+    quote: '     maintenance brush to clean the                                                                                   Note: Do not rinse the cleaner head directly with water.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 401
+    quote: '                                                                  Use the provided maintenance brush'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 403
+    quote: '                                                                  to remove dirt from the roller, and'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 405
+    quote: '                                                                  then rinse it with clean water.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 407
+    quote: '                                                             D3-4—To replace the roller, grab the roller'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 409
+    quote: '                                                                  cap and pull it out of the roller. Then,'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 411
+    quote: '                                                                  install the roller cap to a new roller.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 413
+    quote: "• Leave the filter to dry completely for at least 24 hours   D3-5—\aReinstall the roller and clean tank in"
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 415
+    quote: '  before reinstalling it.                                          sequence.                                          • Do not rinse the charging dock directly with water.'
+- task: If the vacuum smells unpleasant during use
+  steps:
+  - Turn off the vacuum and unplug the charging dock before cleaning.
+  - Clean the roller, the dirty water tank and the filter.
+  refs:
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 61
+    quote: • Brush may start unexpectedly. To reduce the risk of injury from moving parts, keep the power off before cleaning or servicing.
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 353
+    quote: '                                                    • Self-cleaning and drying are available only when            • Before cleaning or maintaining the product, make sure'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 354
+    quote: C8 Charging and Self-Cleaning                         the vacuum cleaner is charging and has a sufficient           the vacuum cleaner is powered off or stopped and the
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 355
+    quote: '                                                      battery level. The required battery level varies by self-     charging dock is unplugged.'
+  - src: roborock-f25-ultra-fcc-20261223
+    loc: line 476
+    quote: Unpleasant smell during use.       • Clean the roller, dirty tank, and filter.
+- task: Leave holiday mode
+  steps:
+  - In holiday mode the LED screen dims, and cleaning and Wi-Fi remote control stop. Take the vacuum off the dock and hold the Power button for 10 seconds.
+  - Turn off all controls. With dry hands, grasp the plug to unplug the dock, then plug it back in.
+  refs:
+  - quote: In holiday mode the device will switch to Low Power mode to minimize power consumption. This includes dimming of the LED screen, and the
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 530
+  - quote: stopping of all non-charging related functions including cleaning, remote control over WiFi, and more.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 531
+  - quote: 'To deactivate holiday mode, you need two steps:'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 535
+  - quote: 1. Remove the wet and dry vacuum cleaner from the charging dock and press and hold the Power button for 10 seconds.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 536
+  - quote: 2. Unplug the power cord and reconnect.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 537
+  - quote: • Turn off all controls before unplugging.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 92
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 57
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 58
+- task: Plan battery charging for long storage
+  steps:
+  - For the US WD6Y3A, use only the MDS27LRR dock. Charge indoors on a dry surface at 4°C to 40°C. Handle the cord and plug with dry hands.
+  - Before a long break, charge the cleaner fully and switch it off. Store it in a cool, dry place.
+  - Set a reminder to recharge at least once every three months while the cleaner is in storage. This helps prevent deep discharge.
+  refs:
+  - quote: • If left unused for a long period, please store the cleaner in a cool and dry place afer having it fully charged and switched oﬀ, charge it at
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 126
+  - quote: '  least every three months to avoid the battery being over discharged.'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 127
+  - quote: '                                                               Dock Charger Model: MDS27LRR'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 156
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 68
+  - quote: '  when used with another battery pack.'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 69
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 49
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 58
+  - quote: '  Battery pack charging temperature                                                           4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 131
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: roborock-f25-ultra-fcc-20261223
+    loc: line 386
+    quote: ' D1 Dirty Tank and Filter                                         release button, and pull the clean tank'
+    v: Filter
+    conf: high

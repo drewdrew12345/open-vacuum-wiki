@@ -1,0 +1,74 @@
+kind: model
+id: shark-uv440
+brand: shark
+family: shark-uv440-series
+name: Shark UV440
+model_number:
+  v: UV440
+  src: shark-p4-uv440
+  quote: UV440
+  conf: high
+  loc: line 6
+type: upright
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-p4-uv440
+    loc: line 137
+    quote: '    Voltage:             120V., 60Hz'
+    conf: high
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: shark-p4-uv440
+    loc: line 138
+    quote: '    Watts:               1200W'
+    conf: high
+  motor_current_a:
+    v: '10'
+    unit: A
+    src: shark-p4-uv440
+    loc: line 139
+    quote: '    Amps:                10A'
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor filter set
+  part_number:
+    src: shark-p4-uv440
+    loc: line 741
+    quote: "                   1   Pre-Motor Filter Set\t\t                XFF350"
+    v: XFF350
+    conf: high
+- kind: filter
+  name: HEPA filter
+  part_number:
+    src: shark-p4-uv440
+    loc: line 742
+    quote: "                   2   HEPA Filter\t\t                         XHF350"
+    v: XHF350
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the filters
+  steps:
+  - Under normal use, rinse the foam and felt filters every three months and let them air-dry. Clean the HEPA filter every two years or as needed.
+  refs:
+  - src: shark-p4-uv440
+    loc: line 504
+    quote: 2 Pre-Motor Foam Filter                        Rinse and air dry every 3 months under normal use.
+  - src: shark-p4-uv440
+    loc: line 505
+    quote: 3 Pre-Motor Felt Filter                        Rinse and air dry every 3 months under normal use.
+  - src: shark-p4-uv440
+    loc: line 506
+    quote: 4 Post-Motor HEPA Filter                       Clean once every 2 years or as needed.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-p4-uv440
+status: stub

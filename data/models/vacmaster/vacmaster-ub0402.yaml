@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: vacmaster-ub0402
+brand: vacmaster
+name: Vacmaster Ultra-Lightweight Bagged Upright Vacuum
+model_number:
+  v: UB0402
+  src: vacmaster-ub0402-manual-20261210
+  quote: 'Model Number: UB0402'
+  conf: high
+  loc: line 145
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: vacmaster-ub0402-manual-20261210
+  loc: lines 12 and 8
+  quote: '                   UB0402'
+  conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-ub0402-manual-20261210
+status: stub
+family: vacmaster-ub0402-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    conf: high
+    quote: 'Rated Voltage: 120V AC, 60Hz'
+    src: vacmaster-ub0402-manual-20261210
+    loc: line 146
+  motor_current_a:
+    v: '4'
+    unit: A
+    conf: high
+    quote: 'Rated Current Input: 4A'
+    src: vacmaster-ub0402-manual-20261210
+    loc: line 147
+  bag_capacity:
+    v: '14'
+    unit: L
+    src: vacmaster-ub0402-manual-20261210
+    loc: line 148
+    quote: 'Dust Bag Capacity: 14L'
+    conf: high
+    note: "Dust bag capacity."
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: '571040109'
+    src: vacmaster-ub0402-manual-20261210
+    loc: line 195
+    quote: '        Dust Bag                  571040109'
+    conf: high
+    note: "Replacement bag for the UB0402."
+- kind: belt
+  name: Belt
+  part_number:
+    v: '571040108'
+    src: vacmaster-ub0402-manual-20261210
+    loc: line 196
+    quote: '          Belt                    571040108'
+    conf: high
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '571040107'
+    src: vacmaster-ub0402-manual-20261210
+    loc: line 197
+    quote: '        Brushroll                 571040107'
+    conf: high
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Install a fresh bag monthly even if the old one has room. Change it more often in very dirty areas.
+  refs:
+  - src: vacmaster-ub0402-manual-20261210
+    loc: line 457
+    quote: Replace the dust bag monthly, even if it's not full. Replace more often in
+  - src: vacmaster-ub0402-manual-20261210
+    loc: line 458
+    quote: extremely dirty areas.

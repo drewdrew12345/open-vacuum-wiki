@@ -1,0 +1,128 @@
+kind: model
+id: tineco-pure-one-air-pet
+brand: tineco
+family: tineco-pure-one-air-pet-series
+name: Tineco Pure One Air Pet series
+model_number:
+  v: PURE ONE AIR PET
+  src: tineco-p4-pure-one-air-pet
+  loc: line 1
+  quote: '    PURE ONE AIR PET SERIES'
+  conf: high
+type: stick
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '230'
+    unit: W
+    src: tineco-p4-pure-one-air-pet
+    loc: line 158
+    quote: '        Rated Power                                  230W'
+    conf: high
+  battery:
+    v: 14.4V
+    src: tineco-p4-pure-one-air-pet
+    loc: line 156
+    quote: '        Voltage                                      14.4V'
+    conf: high
+  dust_cup_capacity:
+    v: '0.3'
+    unit: L
+    src: tineco-p4-pure-one-air-pet
+    loc: line 160
+    quote: '        Dustbin Capacity                             0.3L'
+    conf: high
+  charge_time_h:
+    v: 3-3.5
+    unit: h
+    src: tineco-p4-pure-one-air-pet
+    loc: line 162
+    quote: '        Charging Time                                3-3.5 hrs'
+    conf: high
+consumables:
+- kind: filter
+  name: Mesh filter
+  standard_fit:
+    src: tineco-p4-pure-one-air-pet
+    loc: line 516
+    quote: Dustbin and Mesh Filter
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-pure-one-air-pet
+    loc: line 513
+    quote: • Wash and dry the HEPA filter every 3 months, replacing it every 12 months.
+    v: HEPA filter
+    conf: high
+  interval:
+    src: tineco-p4-pure-one-air-pet
+    loc: line 513
+    quote: • Wash and dry the HEPA filter every 3 months, replacing it every 12 months.
+    v: every 12 months
+    conf: high
+parts:
+- name: Power supply
+  category: electrical
+  replacement_name:
+    v: KL-WA180100-V
+    src: tineco-p4-pure-one-air-pet
+    loc: line 143
+    quote: 28. Use only with <KL-WA180100-V> supply unit. This appliance contains batteries that are
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues:
+- symptom: Vacuum will not turn on
+  causes:
+  - cause: Overheating protection is active
+    fix: Let the vacuum cool before restarting it.
+  refs:
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 597
+    quote: '                             Auto protection for overheating        Restart after cooling down'
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 598
+    quote: ' The appliance does not'
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 599
+    quote: ' turn on'
+maintenance:
+- task: Clean the bin and filters
+  steps:
+  - Clean the dustbin and filters after each use. Rinse the mesh filter under cold running water.
+  - Wash the HEPA filter every three months and replace it yearly. Let both filters dry completely before reinstalling them.
+  refs:
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 512
+    quote: • Clean the dustbin and filters after each use.                                                               EN
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 513
+    quote: • Wash and dry the HEPA filter every 3 months, replacing it every 12 months.
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 516
+    quote: Dustbin and Mesh Filter
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 537
+    quote: The mesh filter can be washed under cold                 After cleaning, install the clean filter back into
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 538
+    quote: running water and must be completely dry before          the main body, then close the dustbin flap.
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 539
+    quote: reinstalling.
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 546
+    quote: Pull out the HEPA filter (in magnetic design) for        The HEPA filter can be washed under running
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 547
+    quote: cleaning. Do not use the appliance without first         water and must be completely dry before
+  - src: tineco-p4-pure-one-air-pet
+    loc: line 548
+    quote: installing the HEPA filter.                              reinstalling
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-pure-one-air-pet
+status: partial

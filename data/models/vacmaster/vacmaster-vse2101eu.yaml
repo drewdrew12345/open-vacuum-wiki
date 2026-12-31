@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: vacmaster-vse2101eu
+brand: vacmaster
+name: Vacmaster Orson Lite 24V | Cordless Vacuum Cleaner
+model_number:
+  v: VSE2101EU
+  src: vacmaster-vse2101eu-oem-20261210
+  quote: 'Model: VSE2101EU'
+  conf: high
+  loc: line 149
+type: stick
+region: EU
+sources:
+- vacmaster-cleva-eu-products-json
+- vacmaster-vse2101eu-oem-20261210
+- vacmaster-vse2101eu-guide-20261230-330
+status: stub
+family: vacmaster-vse2101eu-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '5.5'
+    unit: h
+    src: vacmaster-vse2101eu-oem-20261210
+    loc: lines 227 and 228, model line 208
+    quote: Battery Charging Time 5.5 Hours
+    conf: high
+  weight_kg:
+    v: '2.15'
+    unit: kg
+    src: vacmaster-vse2101eu-oem-20261210
+    loc: lines 231 and 232, model line 208
+    quote: Weight 2.15kg
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: vacmaster-vse2101eu-oem-20261210
+    loc: lines 233 and 234, model line 208
+    quote: Battery Type Lithium Ion
+    conf: high
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: vacmaster-vse2101eu-oem-20261210
+    loc: lines 237 and 238, model line 208
+    quote: Dust Capacity 0.6L
+    conf: high
+consumables:
+- kind: filter
+  name: Dust bin filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 181
+    quote: '  2   Power Switch                                    11 Filter (x2) (x1 pre-installed)'
+maintenance:
+- task: Empty the bin
+  steps:
+  - Switch off the vacuum and empty the bin after every use or as soon as dust reaches MAX.
+  refs:
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 319
+    quote: '     NOTE: For best performance, empty dust bin after every use or once dust reaches MAX fill line.'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 320
+    quote: '     Before emptying the dust bin, ensure the vacuum cleaner is turned off.'
+- task: Wash the dust bin filter
+  steps:
+  - Use a soft brush to clear loose debris. Rinse the filter in warm water and squeeze gently.
+  - Allow 24 hours for air-drying. Make sure both the filter and cage are fully dry before reuse.
+  refs:
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 334
+    quote: '     2) Remove the filter and filter cage from the dust bin (Fig. 19).'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 335
+    quote: '     3) Use a soft brush to clean loose debris from the filter and then rinse with warm water. Rinse and'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 336
+    quote: '        gently squeeze dry the filters. Set all filters aside and allow to air dry for 24 hours.'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 337
+    quote: '     IMPORTANT: The filters and the filter cage must be completely dry before reuse.'
+- task: Clear the roller
+  steps:
+  - Turn the floor head over and hold the left tab to release the roller. Lift it out and remove wrapped threads and dirt.
+  refs:
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 345
+    quote: '     Remove the Brush Roll'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 347
+    quote: '     2) Turn the floor head over to access the brush roll. Press and push the tab on the left hand side'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 348
+    quote: '        of the head to the left and hold it. This will unlock the brush roll (Fig. 21).'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 349
+    quote: '     3) With the tab pushed to the left, simply lift the brush roll out of the head housing. Clean off debris'
+  - src: vacmaster-vse2101eu-guide-20261230-330
+    loc: line 350
+    quote: '        and anything wrapped around the brush roll. Use a pair of scissors to remove threads, etc.'

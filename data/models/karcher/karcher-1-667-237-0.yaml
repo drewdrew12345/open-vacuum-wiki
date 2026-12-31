@@ -1,0 +1,121 @@
+kind: model
+tier: A
+id: karcher-1-667-237-0
+brand: karcher
+name: Kärcher NT 55/2 Tact² Me I 1.667-237.0
+model_number:
+  v: 1.667-237.0
+  src: karcher-pi-16672370-20261211
+  loc: line 7
+  quote: Order no.                                         1.667-237.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-16672370-20261211
+  loc: lines 7 and 41
+  quote: Order no.                                         1.667-237.0
+  conf: high
+family: karcher-1-667-237-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-16672370
+- karcher-pi-16672370-20261211
+- karcher-accessory-54070050-de-20261230
+status: stub
+consumables:
+- kind: filter
+  name: Dry flat pleated filter
+  part_number:
+    src: karcher-pi-16672370-20261211
+    loc: line 74
+    quote: Dry flat pleated filter, label, suitable for NT     1 6.907-276.0   Dry flat pleated filter made from cellulose fibre material with label for vacuuming fine dust and     
+    v: 6.907-276.0
+    conf: high
+- kind: filter
+  name: PTFE flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-16672370-20261211
+    loc: line 77
+    quote: Flat pleated filter, PTFE                           2 6.907-449.0   Polyester fleece with PTFE coating, dust class M, for Tact² vacuum cleaners. Particularly suitable for 
+    v: 6.907-449.0
+    conf: high
+- kind: filter
+  name: HEPA-14 flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-16672370-20261211
+    loc: line 336
+    quote: 'HEPA-14 (H14) flat pleated filter, dust class H,   64 6.904-364.0   For wet and dry vacuum cleaners: HEPA-14 (H14) flat pleated filter made of high-quality glass fibre '
+    v: 6.904-364.0
+    conf: high
+- kind: bag
+  name: PE disposal bag (optional)
+  part_number:
+    src: karcher-pi-16672370-20261211
+    loc: line 444
+    quote: Disposal bag PE Ø 510 mm 100 l                 89 6.904-348.0   Disposal bags made from PE for low-dust container emptying.                                          
+    v: 6.904-348.0
+    conf: high
+maintenance:
+- task: Empty the container
+  steps:
+  - Lower the container and remove it from the chassis. Roll the container away to empty it, leaving the machine and chassis in place.
+  refs:
+  - src: karcher-pi-16672370-20261211
+    loc: line 41
+    quote: Set-down mechanism                                   Real wet and dry vacuum cleaner                          Mobile stainless steel container
+  - src: karcher-pi-16672370-20261211
+    loc: line 43
+    quote: ■ Easy raising and lowering of the container.        ■ When vacuuming liquids, the vacuum                     ■ The deposited container can be conveniently
+  - src: karcher-pi-16672370-20261211
+    loc: line 45
+    quote: ■ Only the container is removed for emptying. The     automatically switches itself off if the maximum         removed from the chassis and driven for
+  - src: karcher-pi-16672370-20261211
+    loc: line 47
+    quote: ' device and chassis remain at the location of use.    filling level is reached, thanks to automatic filling    disposal/emptying.'
+specs:
+  tank_capacity_gal:
+    v: '55'
+    unit: L
+    src: karcher-int-16672370
+    loc: line 138, model line 119
+    quote: Container capacity (l)       55
+    conf: high
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: karcher-int-16672370
+    loc: line 142, model line 119
+    quote: Cable length (m)       10
+    conf: high
+  sound_dba:
+    v: '73'
+    unit: dB(A)
+    src: karcher-int-16672370
+    loc: line 143, model line 119
+    quote: Sound pressure level (dB(A))       73
+    conf: high
+  weight_kg:
+    v: '43'
+    unit: kg
+    src: karcher-int-16672370
+    loc: line 145, model line 119
+    quote: Weight without accessories (kg)       43
+    conf: high
+  dimensions:
+    v: 710 x 570 x 1070
+    unit: mm
+    src: karcher-int-16672370
+    loc: line 147, model line 119
+    quote: Dimensions (L × W × H) (mm)       710 x 570 x 1070
+    conf: high
+parts:
+- name: Clip to cone adapter, DN 35
+  category: attachment
+  part_number:
+    v: 5.407-005.0
+    src: karcher-accessory-54070050-de-20261230
+    loc: line 48, device list 1.667-237.0
+    quote: 'Bestellnummer: 5.407-005.0'
+    conf: high

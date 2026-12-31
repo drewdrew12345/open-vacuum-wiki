@@ -1,0 +1,82 @@
+kind: model
+id: irobot-combo-j7-plus
+brand: irobot
+family: irobot-roomba
+name: iRobot Roomba Combo j7+ (RCA-Y1)
+model_number:
+  v: RCA-Y1
+  src: irobot-j7combo-manual
+  loc: line 16
+  quote: 'Robot: RCA-Y1 | Dock: ADG-N1 | Battery: ABL-F | Radio Module: AXG-Y1'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: irobot-j7combo-manual
+  loc: line 710
+  quote: 'Robot : RCA-Y1 | Station : ADG-N1 | Batterie : ABL-F | Module de radio : AXG-Y1'
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Bin filter
+  standard_fit:
+    src: irobot-j7combo-manual
+    loc: line 394
+    quote: '                                                                                                    Filter                          Clean once a week (twice a       Every 2 months'
+    v: Filter
+    conf: high
+  interval:
+    src: irobot-j7combo-manual
+    loc: line 394
+    quote: '                                                                                                    Filter                          Clean once a week (twice a       Every 2 months'
+    v: 2 months
+    conf: high
+- kind: mop_pad
+  name: Mopping Pad
+  standard_fit:
+    src: irobot-j7combo-manual
+    loc: line 424
+    quote: Cleaning the Mopping Pad                                Emptying the Bin                              Cleaning the Filter
+    v: Mopping Pad
+    conf: high
+- kind: bag
+  name: Dirt disposal bags
+  standard_fit:
+    src: irobot-j7combo-manual
+    loc: line 410
+    quote: '     running. If this happens, unplug the unit, allow to cool for 30 minutes, clear any             Bags                            -                               Bags should be replaced'
+    v: Bags
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the filter and pad
+  steps:
+  - Clean the bin filter weekly, or twice a week in homes with pets. Do not wash it. Change the filter every two months. Wash the mopping pad with warm water.
+  refs:
+  - src: irobot-j7combo-manual
+    loc: line 394
+    quote: '                                                                                                    Filter                          Clean once a week (twice a       Every 2 months'
+  - src: irobot-j7combo-manual
+    loc: line 395
+    quote: '                                                                                                                                    week if you have a pet). Do'
+  - src: irobot-j7combo-manual
+    loc: line 396
+    quote: '         Blinking Red       There is a leak or    1. Make sure the canister lid is pushed down                                      not wash.'
+  - src: irobot-j7combo-manual
+    loc: line 424
+    quote: Cleaning the Mopping Pad                                Emptying the Bin                              Cleaning the Filter
+  - src: irobot-j7combo-manual
+    loc: line 432
+    quote: Thoroughly wash the pad with warm water.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- irobot-j7combo-manual
+status: stub
+todo:
+- "The guide gives no battery capacity or bin volume."

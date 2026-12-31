@@ -1,0 +1,57 @@
+kind: model
+tier: A
+id: shark-av753
+brand: shark
+name: Shark AV753
+model_number:
+  v: AV753
+  src: shark-us-av753-20261211
+  loc: line 272
+  quote: Item No. AV753
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-us-av753-20261211
+  loc: line 272 and title
+  quote: Item No. AV753
+  conf: high
+sources:
+- shark-part-rvbat850-20261230
+- shark-browser-support-search-20261105
+- shark-us-av753-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: shark-av753-family
+specs:
+  cleaning_width_in:
+    v: '5.9'
+    unit: in
+    src: shark-us-av753-20261211
+    loc: line 328, model line 323
+    quote: 'Cleaning Path Width :   5.9 in'
+    conf: high
+  runtime_min:
+    v: '120'
+    unit: min
+    src: shark-us-av753-20261211
+    loc: line 333, model line 323
+    quote: 'Battery Life (mins) :   120.00'
+    conf: high
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: shark-us-av753-20261211
+    loc: line 335, model line 323
+    quote: 'Voltage :   14.4 volts'
+    conf: high
+parts:
+- name: Robot Li-ion Battery
+  category: battery
+  part_number:
+    v: RVBAT850
+    src: shark-part-rvbat850-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: RVBAT850'
+    conf: high

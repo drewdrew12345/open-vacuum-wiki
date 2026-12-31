@@ -1,0 +1,86 @@
+kind: model
+id: shark-zu560
+brand: shark
+family: shark-navigator-zero-m-zu560
+name: Shark Navigator Lift Away Speed Self Cleaning Brushroll Vacuum ZU560
+model_number:
+  v: ZU560
+  src: shark-thd-zu560-owners-guide-20261110
+  quote: ZU560
+  conf: high
+  note: "Shark Canada groups this model under the ZU560C series."
+  loc: line 5
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-thd-zu560-owners-guide-20261110
+  loc: lines 5 and 3
+  quote: ZU560
+  conf: high
+region: US
+variants: []
+specs:
+  voltage_v:
+    src: shark-thd-zu560-owners-guide-20261110
+    loc: line 586
+    quote: 'Voltage:                      120V~ 60Hz'
+    v: '120'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: shark-thd-zu560-owners-guide-20261110
+    loc: line 587
+    quote: 'Watts:                        800W'
+    v: '800'
+    conf: high
+    unit: W
+  rated_current_a:
+    src: shark-lowes-82759335
+    loc: line 380
+    quote: '                                                                                                                   Amps:                         6.7A'
+    v: '6.7'
+    conf: high
+    unit: A
+consumables:
+- kind: filter
+  name: Pre-motor filters
+  standard_fit:
+    src: shark-lowes-82759335
+    loc: line 210
+    quote: lift to remove.                                                                                                 CLEAN PRE-MOTOR FILTERS                                   CLEAN HEPA FILTER
+    v: PRE-MOTOR FILTERS
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  standard_fit:
+    src: shark-lowes-82759335
+    loc: line 213
+    quote: '                                                                                                                                                              Filter Door and lift out. Remove HEPA Filter.'
+    v: HEPA Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the filters
+  steps:
+  - Use cold water only. Clean the pre-motor filters every three months and the HEPA filter once a year. Allow at least 24 hours for air-drying before reinstalling.
+  refs:
+  - src: shark-lowes-82759335
+    loc: line 197
+    quote: '                                                                                                          To clean filters, rinse with cold water only to prevent damage from cleaning chemicals. Allow all'
+  - src: shark-lowes-82759335
+    loc: line 198
+    quote: '                                                                                                          filters to air-dry for at least 24 hours before reinstalling them to prevent liquid from being drawn'
+  - src: shark-lowes-82759335
+    loc: line 210
+    quote: lift to remove.                                                                                                 CLEAN PRE-MOTOR FILTERS                                   CLEAN HEPA FILTER
+  - src: shark-lowes-82759335
+    loc: line 211
+    quote: '                                                                                                                    EVERY 3 MONTHS                                           EVERY YEAR'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-lowes-82759335
+- shark-browser-ca-zu560c-owners-guide-20261105
+- shark-thd-zu560-owners-guide-20261110
+status: stub

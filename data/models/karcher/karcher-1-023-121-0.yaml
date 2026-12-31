@@ -1,0 +1,155 @@
+kind: model
+tier: A
+id: karcher-1-023-121-0
+brand: karcher
+name: Kärcher CV 30/1 1.023-121.0
+model_number:
+  v: CV 30/1
+  src: karcher-pi-10231210-20261127
+  loc: p.1
+  quote: The upright brush-type vacuum cleaner CV 30/1 impresses with a patented centrifugal coupling, 3-way filter system, tool-free
+  conf: high
+type: upright
+type_basis:
+  v: upright brush-type vacuum cleaner
+  src: karcher-pi-10231210-20261127
+  loc: p.1
+  quote: The upright brush-type vacuum cleaner CV 30/1 impresses with a patented centrifugal coupling, 3-way filter system, tool-free
+  conf: high
+sources:
+- karcher-int-10231210
+- karcher-pi-10231210-20261127
+status: partial
+specs:
+  voltage_v:
+    quote: Voltage                            V            220 – 240                     Upholstery nozzle
+    src: karcher-pi-10231210-20261127
+    loc: p.1
+    v: 220 – 240
+    conf: high
+    unit: V
+  cleaning_width_in:
+    quote: Working width                      cm           30                            Stretchable suction hose
+    src: karcher-pi-10231210-20261127
+    loc: p.1
+    v: '11.81'
+    conf: medium
+    unit: in
+    derived: converted from 30 cm
+  motor_power_w:
+    quote: 'Nominal power                      W            850                           Roller brush, standard: 1 Piece(s)'
+    src: karcher-pi-10231210-20261127
+    loc: p.1
+    v: '850'
+    conf: high
+    unit: W
+    note: "Nominal power."
+  sound_dba:
+    quote: Sound pressure level               dB(A)        66
+    src: karcher-pi-10231210-20261127
+    loc: p.1
+    v: '66'
+    conf: high
+    unit: dB(A)
+  weight_kg:
+    quote: Weight without accessories         kg           8.3
+    src: karcher-pi-10231210-20261127
+    loc: p.1
+    v: '8.3'
+    conf: high
+    unit: kg
+  dimensions:
+    src: karcher-pi-10231210-20261127
+    loc: line 38
+    quote: Dimensions (L × W × H)             mm           340 × 310 × 1215
+    v: 340 × 310 × 1215
+    conf: high
+    unit: mm
+    note: Length × width × height.
+  airflow_ls:
+    v: '43'
+    unit: l/s
+    src: karcher-int-10231210
+    loc: line 138, model line 120
+    quote: Air flow (l/s)       43
+    conf: high
+  dust_cup_capacity:
+    v: '5.5'
+    unit: L
+    src: karcher-int-10231210
+    loc: line 140, model line 120
+    quote: Container capacity (l)       5,5
+    conf: high
+  cord_length_ft:
+    v: '12'
+    unit: m
+    src: karcher-int-10231210
+    loc: line 142, model line 120
+    quote: Cable length (m)       12
+    conf: high
+family: karcher-sheet-10231210
+region: INT
+aliases:
+- v: 1.023-121.0
+  src: karcher-pi-10231210-20261127
+  loc: p.1
+  quote: Order no.                                       1.023-121.0
+  conf: high
+parts:
+- category: brush_roll
+  name: Hard red roller brush
+  part_number:
+    src: karcher-pi-10231210-20261127
+    loc: line 71
+    quote: Roller brush, hard, red, CV 30/1                   3 6.906-642.0   Hard roller brush with a length of 277 mm and red polyamide bristles for all CV 30/1 upright           
+    v: 6.906-642.0
+    conf: high
+- category: brush_roll
+  name: Standard black roller brush
+  part_number:
+    src: karcher-pi-10231210-20261127
+    loc: line 73
+    quote: Roller brush, standard bristles, black, CV 30/1    4 6.906-641.0   Soft roller brush with a length of 277 mm and black standard polyamide bristles for all CV 30/1        
+    v: 6.906-641.0
+    conf: high
+consumables:
+- kind: bag
+  name: Fleece filter bags, 10 per pack
+  part_number:
+    src: karcher-pi-10231210-20261127
+    loc: line 80
+    quote: Fleece filter bags, 10 Piece(s), CV 30/1, CV       6 6.904-305.0   Tear-resistant 3-layer fleece filter bags of dust class M, suitable for Kärcher dry vacuum cleaners.   
+    v: 6.904-305.0
+    conf: high
+- kind: bag
+  name: Paper filter bags, 10 per pack
+  part_number:
+    src: karcher-pi-10231210-20261127
+    loc: line 83
+    quote: 'Paper filter bags, 10 Piece(s), CV 30/1, CV        7 6.904-294.0   Premium paper filter bags of dust class M, suitable for Kärcher dry vacuum cleaners. Contents:         '
+    v: 6.904-294.0
+    conf: high
+- kind: filter
+  name: HEPA 13 filter box
+  part_number:
+    src: karcher-pi-10231210-20261127
+    loc: line 87
+    quote: HEPA filter                                        8 2.889-286.0   Optional HEPA 13 filter box made of paper and plastic for increasing the filter capacity and purity    
+    v: 2.889-286.0
+    conf: high
+- kind: filter
+  name: Motor protection filter
+  part_number:
+    src: karcher-pi-10231210-20261127
+    loc: line 90
+    quote: Motor protection filter, 1 Piece(s), CV 30/1, CV   9 5.731-611.0   Motor protection filter for upright brush-type vacuum cleaner. The exchangeable fleece reliably        
+    v: 5.731-611.0
+    conf: high
+- kind: filter
+  name: Filter foam
+  standard_fit:
+    src: karcher-pi-10231210-20261127
+    loc: line 26
+    quote: 'Container capacity                 l            5.5                           filter foam: 1 Piece(s)'
+    v: filter foam
+    conf: high

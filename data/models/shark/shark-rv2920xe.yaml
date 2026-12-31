@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: shark-rv2920xe
+brand: shark
+name: Shark PowerDetect ThermaCharged Robot Vacuum and Mop RV2920XE
+model_number:
+  v: RV2920XE
+  src: shark-support-list-robots-20261230
+  loc: list line 32
+  quote: RV2910XE, RV2920XE, RV2930XE, RV2932XE, AV2900XE, AV2902XE, AV2920XE, AV2922XE, UR2950XE, RV2920XECA, UR2950XECA, AV2900XEUS, AV2902XEUS, RV2910XEUS, RV2920XEUS, RV2930XEUS, RV2932XEUS, AV2920XEUS, AV2922XEUS, UR2950XEUS, RV2920XECA, UR2950XECAShow less
+  conf: high
+  retrieved: '2026-12-30'
+type: robot
+type_basis:
+  v: Robots
+  src: shark-support-list-robots-20261230
+  loc: list line 32
+  quote: RV2910XE, RV2920XE, RV2930XE, RV2932XE, AV2900XE, AV2902XE, AV2920XE, AV2922XE, UR2950XE, RV2920XECA, UR2950XECA, AV2900XEUS, AV2902XEUS, RV2910XEUS, RV2920XEUS, RV2930XEUS, RV2932XEUS, AV2920XEUS, AV2922XEUS, UR2950XEUS, RV2920XECA, UR2950XECAShow less
+  conf: high
+  retrieved: '2026-12-30'
+sources:
+- shark-part-xpmfrv2300-20261230
+- shark-part-xbpfrv2500-20261230
+- shark-part-rvbat85014-20261230
+- shark-support-list-robots-20261230
+- shark-browser-page-rv2920xe-20261105
+status: stub
+consumables:
+- kind: filter
+  name: POWERDETECT Base Pre-Motor Filter
+  part_number:
+    v: XBPFRV2500
+    src: shark-part-xbpfrv2500-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XBPFRV2500'
+    conf: high
+- kind: filter
+  name: Robot Self-Empty Base Post-Motor Filter
+  part_number:
+    v: XPMFRV2300
+    src: shark-part-xpmfrv2300-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XPMFRV2300'
+    conf: high
+parts:
+- name: Robot Li-ion Battery (50E)
+  category: battery
+  part_number:
+    v: RVBAT85014
+    src: shark-part-rvbat85014-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: RVBAT85014'
+    conf: high
+family: shark-rv2920xe-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '12.4'
+    unit: in
+    src: shark-browser-page-rv2920xe-20261105
+    loc: line 379, model line 373
+    quote: 'Cleaning Path Width:  12.4 in'
+    conf: high
+  runtime_min:
+    v: '180'
+    unit: min
+    src: shark-browser-page-rv2920xe-20261105
+    loc: line 385, model line 373
+    quote: 'Battery Life (mins):  180'
+    conf: high
+    note: Up to 180 minutes per charge in dry mode on hard floors.

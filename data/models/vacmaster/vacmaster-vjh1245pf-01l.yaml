@@ -1,0 +1,137 @@
+kind: model
+tier: A
+id: vacmaster-vjh1245pf-01l
+brand: vacmaster
+name: Vacmaster WD L45 | 240V Dust Extractor
+model_number:
+  v: VJH1245PF-01L
+  src: vacmaster-vjh1245pf-01l-oem-20261210
+  quote: Model No. VJH1245PF-01L
+  conf: high
+  loc: line 171
+type: wet_dry
+type_basis:
+  v: Wet and Dry Vacuum Cleaner
+  src: vacmaster-vjh1245pf-01l-oem-20261210
+  loc: line 163, title and line 217
+  quote: VJH1245PF-01L
+  conf: high
+subtype: portable
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p1
+- vacmaster-vjh1245pf-01l-oem-20261210
+- vacmaster-vjh1245pf-01l-guide-20261230-322
+status: stub
+family: vacmaster-vjh1245pf-01l-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '45'
+    unit: L
+    src: vacmaster-vjh1245pf-01l-oem-20261210
+    loc: lines 264 and 265, model line 253
+    quote: Tank Size 45L
+    conf: high
+  cord_length_ft:
+    v: '9'
+    unit: m
+    src: vacmaster-vjh1245pf-01l-oem-20261210
+    loc: lines 292 and 293, model line 253
+    quote: Cable Length 9m
+    conf: high
+  weight_kg:
+    v: '9.2'
+    unit: kg
+    src: vacmaster-vjh1245pf-01l-oem-20261210
+    loc: lines 302 and 303, model line 253
+    quote: Weight 9.2kg
+    conf: high
+  voltage_v:
+    v: 220-240
+    conf: high
+    src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 513
+    quote: Motor                                                                             220-240V~50Hz
+    unit: V
+  sound_dba:
+    v: '78'
+    conf: high
+    src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 523
+    quote: Sound Pressure Level (LPA)                                                         78dB(A) K=2dB
+    unit: dBA
+    note: Sound pressure level with 2 dB uncertainty.
+consumables:
+- kind: filter
+  name: Cartridge filter
+  standard_fit:
+    v: Cartridge Filter
+    conf: high
+    src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 247
+    quote: '      3 Latch                     11 Accessory Storage                 19 Cartridge Filter (pre-installed)'
+- kind: filter
+  name: Foam filter for liquids
+  standard_fit:
+    v: Foam Filter
+    conf: high
+    src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 249
+    quote: '      4 Container                 12 Power Cord Storage Hook           20 Foam Filter'
+- kind: bag
+  name: Dust bag for dry pickup
+  standard_fit:
+    v: Dust Bag
+    conf: high
+    src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 253
+    quote: '      6 Drainage Port             14 Locking Extension Wand (x3)       22 Dust Bag'
+maintenance:
+- task: Clean the tank and check the dust bag
+  steps:
+  - Clear the tank after every use and leave it to dry before putting back the power head. Change the dust bag when full.
+  refs:
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 437
+    quote: 2) Clear all dirt or debris from the collection tank after each use. Allow to dry before replacing the
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 438
+    quote: '   power head. Do not use cleaning agents or solvents; these may damage the appliance.'
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 469
+    quote: '     cartridge filters as necessary. Replace full dust bags to prevent performance drops. A performance'
+- task: Service the dry filters
+  steps:
+  - Gently tap or brush loose dirt from the cartridge filter.
+  refs:
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 442
+    quote: 1. Cleaning Cartridge Filter
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 443
+    quote: Remove the filter and clean by gently tapping or brushing off dirt. For optimal performance it is
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 444
+    quote: recommended to replace the old filter with a new filter regularly.
+- task: Switch to wet pickup and clean the foam filter
+  steps:
+  - For liquids, leave out the dust bag and replace the cartridge with the foam filter.
+  - Wash the foam filter in mild soapy water. Rinse it with clean water and air-dry completely before storage or refitting.
+  refs:
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 287
+    quote: 5. For wet vacuum cleaning, replace the cartridge filter with the foam filter supplied. Do not use a
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 288
+    quote: '   dust bag when wet vacuuming. If the foam filter is not installed, refer to page 13.'
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 446
+    quote: 2. Cleaning Foam Filter
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 447
+    quote: Remove the foam filter and use a mild soap and water solution to wash and rinse with clean water
+  - src: vacmaster-vjh1245pf-01l-guide-20261230-322
+    loc: line 448
+    quote: (Fig. 11). Allow the filter to air dry completely before storing or re-installing.

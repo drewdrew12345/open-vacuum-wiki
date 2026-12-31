@@ -1,0 +1,178 @@
+kind: model
+id: miele-guard-l1-allergy
+brand: miele
+family: miele-guard-l1
+name: Miele Guard L1 Allergy
+model_number:
+  v: SUZE0
+  src: miele-fs-13115840
+  loc: line 13
+  quote: '                                           Product type                                      SUZE0'
+  conf: high
+aliases:
+- v: Guard L1 Allergy
+  src: miele-fs-13115840
+  loc: line 7
+  quote: '                                           Model number                                      Guard L1 Allergy'
+  conf: high
+  note: Miele’s model name for this product type and material number.
+type: canister
+type_basis:
+  v: 'canister vacuum cleaner'
+  src: miele-fs-13115840
+  loc: lines 13 and 11
+  quote: '                                           Product type                                      SUZE0'
+  conf: high
+region: US
+variants:
+- label: Brilliant White
+  number:
+    v: '13115840'
+    src: miele-fs-13115840
+    loc: line 8
+    quote: '                                           Manufacturer material number                      13115840'
+    conf: high
+  color:
+    v: Brilliant White
+    src: miele-fs-13115840
+    loc: line 15
+    quote: '                                           Color                                             Brilliant White'
+    conf: high
+  ean:
+    v: '4002517026203'
+    src: miele-fs-13115840
+    loc: line 9
+    quote: '                                           EAN number                                        4002517026203'
+    conf: high
+specs:
+  motor_power_w:
+    v: '890'
+    unit: W
+    src: miele-fs-13115840
+    loc: line 38
+    quote: '                                           Power                                             890'
+    conf: high
+  sound_dba:
+    v: '75.0'
+    unit: dB
+    src: miele-fs-13115840
+    loc: line 39
+    quote: '                                           Volume in dB                                      75.0'
+    conf: high
+  weight_lb:
+    v: '15'
+    unit: lb
+    src: miele-fs-13115840
+    loc: line 43
+    quote: '                                           Weight in lbs (kg)                                15 (6.6)'
+    conf: high
+  cord_length_ft:
+    v: '27'
+    unit: ft
+    src: miele-fs-13115840
+    loc: line 27
+    quote: '  stylish applications                     Cord length in ft (m)                             27 (8.5)'
+    conf: high
+  operating_radius_ft:
+    v: '39'
+    unit: ft
+    src: miele-fs-13115840
+    loc: line 26
+    quote: '• Premium design concept with              Operating radius in ft (m)                        39 (12)'
+    conf: high
+  bag_capacity:
+    v: '3.7'
+    unit: qt
+    src: miele-fs-13115840
+    loc: line 30
+    quote: '• For effortless cleaning: 2-in-1          FilterBag™ volume in qt (US) (l)                  3.7 (3.5) qt (US) (l)'
+    conf: high
+  width_in:
+    v: 19 5/8
+    unit: in
+    src: miele-fs-13115840
+    loc: line 40
+    quote: '                                           Width in inches (mm)                              19 5/8 (500)'
+    conf: high
+    note: "Machine width."
+  height_in:
+    v: 9 3/8
+    unit: in
+    src: miele-fs-13115840
+    loc: line 41
+    quote: '                                           Height in inches (mm)                             9 3/8 (239)'
+    conf: high
+  depth_in:
+    v: 11 3/8
+    unit: in
+    src: miele-fs-13115840
+    loc: line 42
+    quote: '                                           Depth in inches (mm)                              11 3/8 (288)'
+    conf: high
+  suction_control:
+    v: +/- footswitches
+    src: miele-fs-13115840
+    loc: line 17
+    quote: '                                           Electronic suction power setting                  +/- footswitches'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean Pure TU
+  type_code:
+    v: TU
+    src: miele-fs-13115840
+    loc: line 29
+    quote: '  ergonomic Comfort handle                 FilterBag type                                    HyClean Pure TU'
+    conf: high
+  bag_type: miele-tu
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: HEPA AirClean filter
+    src: miele-fs-13115840
+    loc: line 32
+    quote: '• Ideal for allergy sufferers thanks to    Exhaust filter                                    HEPA AirClean filter'
+    conf: high
+parts:
+- name: Floorhead
+  category: floor_tool
+  part_number:
+    v: SBD 365-3
+    src: miele-fs-13115840
+    loc: line 48
+    quote: '                                           Floorhead SBD 365-3                               •'
+    conf: high
+  notes: "Supplied as standard."
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-13115840
+    loc: line 45
+    quote: '                                           Upholstery nozzle                                 •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-13115840
+    loc: line 46
+    quote: '                                           Crevice nozzle                                    •'
+- name: Dust brush
+  standard: true
+  ref:
+    src: miele-fs-13115840
+    loc: line 47
+    quote: '                                           Dust brush                                        •'
+inherit_from_family: true
+sources:
+- miele-fs-13115840
+- miele-guard-l1-manual
+status: full
+todo:
+- Miele specifies a HyClean Pure TU bag but lists a HyClean Air TU bag among the supplied accessories.
+- The shared care and parts information is from the European manual. Miele also offers a US guide for the SUxxx series.

@@ -1,0 +1,117 @@
+kind: model
+id: kenmore-mc2020
+brand: kenmore
+family: kenmore-mc-series
+name: Kenmore MC2020
+model_number:
+  v: MC2020
+  src: kenmore-mc2020-manual
+  quote: 'Model/Modelo/Modèle: MC2020'
+  conf: high
+  loc: line 11
+type: handheld
+type_basis:
+  v: Handheld
+  src: kenmore-mc2020-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: MC2020'
+  conf: high
+subtype: mattress
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    src: kenmore-mc2020-manual
+    loc: line 250
+    quote: HEPA Filter                     771001103    771001103
+    v: '771001103'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Pre-filter
+  part_number:
+    src: kenmore-mc2020-manual
+    loc: line 252
+    quote: Pre-filter                      771001102    771001102
+    v: '771001102'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Rubber Flap Roller
+  part_number:
+    src: kenmore-mc2020-manual
+    loc: line 251
+    quote: Rubber Flap Roller              771002102    771002102
+    v: '771002102'
+    conf: high
+    note: US and Canadian columns list the same number.
+- category: brush_roll
+  name: Bristle Roller
+  part_number:
+    src: kenmore-mc2020-manual
+    loc: line 253
+    quote: Bristle Roller                  771002104    771002104
+    v: '771002104'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-mc2020-manual
+    loc: line 410
+    quote: empty dust cup after every use.              II
+- task: Wash the HEPA filter and pre-filter
+  steps:
+  - Kenmore recommends cleaning the filter assembly in cold water after every use. Separate the two filters and rinse them with clean water. Air dry for 24 hours before refitting.
+  - Replace worn or broken filters, or replace them if cleaning no longer restores suction.
+  refs:
+  - src: kenmore-mc2020-manual
+    loc: line 456
+    quote: It is recommended to clean the
+  - src: kenmore-mc2020-manual
+    loc: line 457
+    quote: filter assembly with cold water
+  - src: kenmore-mc2020-manual
+    loc: line 458
+    quote: after each use.
+  - src: kenmore-mc2020-manual
+    loc: line 460
+    quote: 'NOTE: When the cleaning of'
+  - src: kenmore-mc2020-manual
+    loc: line 461
+    quote: filters no longer restores vacuum
+  - src: kenmore-mc2020-manual
+    loc: line 462
+    quote: cleaner suction to full power, or
+  - src: kenmore-mc2020-manual
+    loc: line 463
+    quote: the filters are worn or broken,
+  - src: kenmore-mc2020-manual
+    loc: line 464
+    quote: replace the filters. To purchase
+  - src: kenmore-mc2020-manual
+    loc: line 486
+    quote: 3. Lift up the HEPA filter from the        4. Put the HEPA filter back into
+  - src: kenmore-mc2020-manual
+    loc: line 487
+    quote: '   pre-filter. Wash the HEPA filter           the pre-filter then place the'
+  - src: kenmore-mc2020-manual
+    loc: line 488
+    quote: '   and the pre-filter with clean              filter assembly back into the'
+  - src: kenmore-mc2020-manual
+    loc: line 489
+    quote: '   water and allow to air dry 24              dust cup.'
+  - src: kenmore-mc2020-manual
+    loc: line 490
+    quote: '   hours.                                  5. Reinstall the dust cup into the'
+inherit_from_family: false
+sources:
+- kenmore-mc2020-manual
+status: stub

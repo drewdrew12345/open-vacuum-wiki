@@ -1,0 +1,66 @@
+kind: model
+id: kenmore-du5080
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU5080
+model_number:
+  v: DU5080
+  src: kenmore-du5080-manual
+  quote: 'Model/Modelo/Modèle: DU5080'
+  conf: high
+  loc: line 13
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du5080-manual
+  loc: lines 13 and 9
+  quote: 'Model/Modelo/Modèle: DU5080'
+  conf: high
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-du5080-manual
+    loc: line 151
+    quote: ' Foam Filter                     561055105        561055105'
+    v: '561055105'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-du5080-manual
+    loc: line 152
+    quote: ' Felt Filter                     561055106        561055106'
+    v: '561055106'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: kenmore-du5080-manual
+    loc: line 153
+    quote: ' HEPA Media Exhaust Filter       561055118        561055118'
+    v: '561055118'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-du5080-manual
+    loc: line 670
+    quote: 'NOTE: For best performance, empty'
+  - src: kenmore-du5080-manual
+    loc: line 671
+    quote: dust cup after every use. Never operate
+inherit_from_family: false
+sources:
+- kenmore-du5080-manual
+status: stub

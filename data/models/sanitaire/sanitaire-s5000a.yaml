@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: sanitaire-s5000a
+brand: sanitaire
+name: Sanitaire EON Upright Vacuum S5000A
+model_number:
+  v: S5000A
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+  loc: line 10
+  quote: '       Series S5000A'
+  conf: high
+type: upright
+type_basis:
+  v: upright
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+  loc: lines 10 and 495
+  quote: '       Series S5000A'
+  conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+- sanitaire-commercial-catalogue-p2-20261230
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: sanitaire-s5000a-family
+consumables:
+- kind: bag
+  name: Dust bag
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+    loc: line 769
+    quote: '        • Align new dust bag collar with slots in bag holder'
+    v: dust bag
+    conf: high
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+    loc: line 781
+    quote: '        The pre-motor filter is located under the dust bag.'
+    v: pre-motor filter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+    loc: line 798
+    quote: '        • Install new HEPA filter.'
+    v: HEPA filter
+    conf: high
+- kind: filter
+  name: HF-50 HEPA filter 68904
+  part_number:
+    v: '68904'
+    src: sanitaire-commercial-catalogue-p2-20261230
+    loc: store record 1950582308962, fit list
+    quote: '68904'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: HF-50 HEPA Filter 68904
+    src: sanitaire-commercial-catalogue-p2-20261230
+    loc: store record 1950582308962, fit list
+    quote: HF-50 HEPA Filter 68904
+    conf: high
+    note: The fit list in the product description names this model.
+specs:
+  filtration:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+    loc: line 798
+    quote: '        • Install new HEPA filter.'
+    v: HEPA
+    conf: high
+maintenance:
+- task: Inspect the pre-motor filter
+  steps:
+  - Check the pre-motor filter under the bag each time you change the dust bag.
+  refs:
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+    loc: line 781
+    quote: '        The pre-motor filter is located under the dust bag.'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-a06113901-rev1san
+    loc: line 782
+    quote: '        Check this filter each time the dust bag is changed.'

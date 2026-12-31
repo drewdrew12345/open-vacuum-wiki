@@ -1,0 +1,141 @@
+kind: model
+id: shark-az2000
+brand: shark
+family: shark-az2000-series
+name: Shark AZ2000
+model_number:
+  v: AZ2000
+  src: shark-p4-az2000-series
+  loc: p.1
+  quote: AZ2000 Series
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-p4-az2000-series
+  loc: lines 6 and 4
+  quote: AZ2000 Series
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '1400'
+    unit: W
+    src: shark-p4-az2000-series
+    loc: line 383
+    quote: '                                                                                                                 Watts:                        1400W'
+    conf: high
+  motor_current_a:
+    v: '11.8'
+    unit: A
+    src: shark-p4-az2000-series
+    loc: line 385
+    quote: '     in the process of shipping, altering, or repairing the SharkNinja product (or any of its parts) when the    Amps:                         11.8A'
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor filters
+  standard_fit:
+    src: shark-p4-az2000-series
+    loc: line 186
+    quote: '                                                                                                                                                                                  CLEAN PRE-MOTOR FILTERS'
+    v: PRE-MOTOR FILTERS
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: shark-p4-az2000-series
+    loc: line 210
+    quote: '                                                                                                                                            CLEAN HEPA FILTER EVERY YEAR'
+    v: HEPA FILTER
+    conf: high
+parts: []
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Turn off and unplug the vacuum. Empty the cup, clean the filters and check the air path for blockages. Let the motor cool for at least 60 minutes before restarting.
+  refs:
+  - src: shark-p4-az2000-series
+    loc: line 323
+    quote: '                                                                                                                                   If your vacuum overheats, the thermostat will automatically turn off the motor. Perform the'
+  - src: shark-p4-az2000-series
+    loc: line 325
+    quote: '                                                                                                                                   following steps to restart:'
+  - src: shark-p4-az2000-series
+    loc: line 327
+    quote: '   delicate surfaces.                                                                                                              1. Turn vacuum off and unplug it.'
+  - src: shark-p4-az2000-series
+    loc: line 328
+    quote: "H \aSelf-Cleaning Pet Power Brush                                                                                                   2. \aEmpty dust cup and clean filters. See Emptying the Dust Cup and Cleaning the Filters"
+  - src: shark-p4-az2000-series
+    loc: line 330
+    quote: "   above-floor areas like carpeted stairs and                                                                                      3. \aCheck for blockages in hose, wand, floor nozzle, accessories, and inlet openings."
+  - src: shark-p4-az2000-series
+    loc: line 331
+    quote: "   upholstery, while actively removing hair                                                                                        4. \aAllow unit to cool for a minimum of 60 minutes."
+  - src: shark-p4-az2000-series
+    loc: line 333
+    quote: '                                                                                                                                   5. Plug in vacuum and turn it on.'
+maintenance:
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug the vacuum. Press the release on top of the pod, tilt the cup away from the wand and lift it off. Hold it over a bin and press the lower release.
+  refs:
+  - src: shark-p4-az2000-series
+    loc: line 169
+    quote: '                                    EMPTYING THE DUST CUP                                                                           CLEANING AND REPLACING THE FILTERS'
+  - src: shark-p4-az2000-series
+    loc: line 171
+    quote: '                     IMPORTANT: Unplug the power cord before performing any maintenance.                                                               CLEANING FILTERS'
+  - src: shark-p4-az2000-series
+    loc: line 191
+    quote: To remove Dust Cup, press release button on          To empty debris into trash, press lower release
+  - src: shark-p4-az2000-series
+    loc: line 192
+    quote: top of the pod. Tilt dust cup away from wand,        button and bottom of dust cup will drop open.
+  - src: shark-p4-az2000-series
+    loc: line 193
+    quote: then lift to remove.
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug the vacuum. Rinse the pre-motor filters monthly and the HEPA filter yearly. Use cold water only and let the filters air-dry for at least 24 hours before refitting them.
+  - Replace the pre-motor filters every 2.5 years and the post-motor filter every three years.
+  refs:
+  - src: shark-p4-az2000-series
+    loc: line 171
+    quote: '                     IMPORTANT: Unplug the power cord before performing any maintenance.                                                               CLEANING FILTERS'
+  - src: shark-p4-az2000-series
+    loc: line 176
+    quote: '                                                                                                       rinse filters with cold water only. Allow all'
+  - src: shark-p4-az2000-series
+    loc: line 177
+    quote: '                                                                                                       filters to air-dry for at least 24 hours before'
+  - src: shark-p4-az2000-series
+    loc: line 178
+    quote: '                                                                                                       reinstalling them to prevent liquid from being'
+  - src: shark-p4-az2000-series
+    loc: line 186
+    quote: '                                                                                                                                                                                  CLEAN PRE-MOTOR FILTERS'
+  - src: shark-p4-az2000-series
+    loc: line 187
+    quote: '                                                                                                                                                                                       EVERY MONTH'
+  - src: shark-p4-az2000-series
+    loc: line 210
+    quote: '                                                                                                                                            CLEAN HEPA FILTER EVERY YEAR'
+  - src: shark-p4-az2000-series
+    loc: line 215
+    quote: '                                                                                                        NOTE: The pre-motor filters should be replaced every 2.5 years. The post-motor filter should be replaced every 3 years.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-p4-az2000-series
+status: partial
+todo:
+- Built from Shark's own owner's manual (linked from its product page); only facts printed in the manual are listed.

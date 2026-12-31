@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: dewalt-dxv04t
+brand: dewalt
+name: DeWALT DXV04T
+model_number:
+  v: DXV04T
+  conf: high
+  quote: DXV04T DeWALT Portable 4 Gallon Wet/Dry Vac   $129.99
+  src: alton-dewalt-wet-dry-catalog-20261224
+  loc: line 66
+type: wet_dry
+type_basis:
+  v: Wet/Dry
+  conf: high
+  quote: DXV04T DeWALT Portable 4 Gallon Wet/Dry Vac   $129.99
+  src: alton-dewalt-wet-dry-catalog-20261224
+  loc: line 66
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Unplug the vacuum. Shake or brush loose dirt off the cartridge, or rinse it from the inside.
+  - If rinsed, let the filter dry completely before refitting it. Allow about 24 hours.
+  refs:
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 355
+    quote: '          To reduce the risk of injury from accidental starting, unplug power             To clean the tank:'
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 356
+    quote: '          cord before changing or cleaning filter.                                        1. Dump out debris.'
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 267
+    quote: '          4. To clean the cartridge filter, shake or brush off excess dirt or'
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 269
+    quote: '             rinse (from the inside of the filter) with water, dry completely'
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 270
+    quote: '             (approximately 24 hours) and re-install.                                  Remove all dirt and debris found in the tank. The vacuum requires'
+- task: Wash the tank
+  steps:
+  - Empty the debris, then wash the tank with warm water and mild soap. Wipe it out with a dry cloth.
+  refs:
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 355
+    quote: '          To reduce the risk of injury from accidental starting, unplug power             To clean the tank:'
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 356
+    quote: '          cord before changing or cleaning filter.                                        1. Dump out debris.'
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 357
+    quote: '          Your filter should be cleaned often to maintain peak vac                        2. Wash tank thoroughly with warm water and mild soap.'
+  - src: dewalt-dxv04t-manual-20261230
+    loc: line 358
+    quote: '          performance.                                                                    3. Wipe out with dry cloth.'
+sources:
+- dewalt-dxv04t-manual-20261230
+- dewalt-amazon-b07byhm9nk-20261202
+- alton-dewalt-wet-dry-catalog-20261224
+- dewalt-dxv04t-parts-pm63-20261229
+status: stub
+family: dewalt-dxv04t-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: 4
+    unit: gal
+    conf: high
+    quote: DXV04T DeWALT Portable 4 Gallon Wet/Dry Vac   $129.99
+    src: alton-dewalt-wet-dry-catalog-20261224
+    loc: line 66
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: dewalt-dxv04t-parts-pm63-20261229
+    loc: line 58, model line 39
+    quote: 'Cord Length: 20'''
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: DXVC4001
+    src: dewalt-dxv04t-parts-pm63-20261229
+    loc: line 62
+    quote: 'Cartridge Filter: DXVC4001, DXVC4002, DXVC4003'
+    conf: high
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: DXVC4002
+    src: dewalt-dxv04t-parts-pm63-20261229
+    loc: line 62
+    quote: 'Cartridge Filter: DXVC4001, DXVC4002, DXVC4003'
+    conf: high
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: DXVC4003
+    src: dewalt-dxv04t-parts-pm63-20261229
+    loc: line 62
+    quote: 'Cartridge Filter: DXVC4001, DXVC4002, DXVC4003'
+    conf: high
+- kind: bag
+  name: Disposable filter bag
+  part_number:
+    v: DXVA25-4040
+    src: dewalt-dxv04t-parts-pm63-20261229
+    loc: line 63
+    quote: 'Disposable filter Bag: DXVA25-4040,'
+    conf: high

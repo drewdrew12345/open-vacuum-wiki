@@ -1,0 +1,68 @@
+kind: model
+tier: B
+id: riccar-r10e-prg
+brand: riccar
+name: Riccar SupraLite Entry Upright Vacuum - Pink Ribbon Good Edition R10E.PRG
+model_number:
+  v: R10E.PRG
+  src: riccar-auto-r10e-prg
+  loc: line 67
+  quote: R10E.PRG
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: riccar-auto-r10e-prg
+  loc: line 67 and title
+  quote: R10E.PRG
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: The manufacturer calls this an upright vacuum in the product title.
+region: US
+specs:
+  weight_lb:
+    v: '8'
+    unit: lb
+    src: riccar-auto-r10e-prg
+    loc: line 99, model line 67
+    quote: Weight (lb)   8
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: riccar-auto-r10e-prg
+    loc: line 102, model line 67
+    quote: Cord Length   30 Feet
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'Yes'
+- label: Brushroll
+  value: Wood
+- label: Floor Type
+  value: Carpet, Multi-Surface, Bare Floor, Hardwood, Area Rugs
+- label: Headlight
+  value: 'Yes'
+- label: Tools and Attachments
+  value: Squeegee
+- label: Warranty
+  value: 1 Year
+- label: Wheels
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/supralite-entry-upright-vacuum-pink-ribbon-good-edition
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - R10E.PRG
+sources:
+- riccar-auto-r10e-prg
+status: stub

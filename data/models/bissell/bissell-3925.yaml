@@ -1,0 +1,94 @@
+kind: model
+tier: A
+id: bissell-3925
+brand: bissell
+name: BISSELL Cleanview Pet Slim Corded Stick Vacuum 3925
+model_number:
+  v: '3925'
+  conf: high
+  quote: Model No. 3925
+  src: bissell-wb-3925-20241010073926
+  loc: line 16
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: bissell-wb-3925-20241010073926
+  loc: page title
+  quote: CleanView® Pet Slim Corded Stick Vacuum Cleaner 3925
+  conf: high
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3925-20241010073926
+- bissell-guide-77-e0b04bdf18-20261230
+status: stub
+family: bissell-3925-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_current_a:
+    v: '4.2'
+    unit: A
+    src: bissell-wb-3925-20241010073926
+    loc: lines 42 and 43, model line 38
+    quote: Power Rating 4.2 Amps
+    conf: high
+  cord_length_ft:
+    v: '27'
+    unit: ft
+    src: bissell-wb-3925-20241010073926
+    loc: lines 48 and 49, model line 38
+    quote: Power Cord Length 27'
+    conf: high
+  cleaning_width_in:
+    v: '8.5'
+    unit: in
+    src: bissell-wb-3925-20241010073926
+    loc: lines 55 and 56, model line 38
+    quote: Cleaning Path Width 8.5"
+    conf: high
+  dust_cup_capacity:
+    v: '0.5'
+    unit: L
+    src: bissell-wb-3925-20241010073926
+    loc: lines 57 and 58, model line 38
+    quote: Dirty Tank Capacity 0.5 L
+    conf: high
+  weight_lb:
+    v: '9.25'
+    unit: lb
+    src: bissell-wb-3925-20241010073926
+    loc: lines 66 and 67, model line 38
+    quote: Weight 9.25 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirt tank filter
+  standard_fit:
+    src: bissell-guide-77-e0b04bdf18-20261230
+    loc: line 213
+    quote: ' filter after each use. Turn           filter from filter frame housing.     for 24 hours until completely'
+    v: filter
+    conf: high
+maintenance:
+- task: Clean the dirt tank filter
+  steps:
+  - After each use, switch off and remove the tank. Tap dust off the filter over a bin. Rinse with warm water and squeeze out dirt. Let it dry completely for 24 hours, then put it back with the tag against the frame.
+  refs:
+  - src: bissell-guide-77-e0b04bdf18-20261230
+    loc: line 211
+    quote: ' 1. For best cleaning                  2. Twist top to remove filter         3. Rinse under warm water and'
+  - src: bissell-guide-77-e0b04bdf18-20261230
+    loc: line 212
+    quote: ' performance, always clean             frame from separator. Remove          squeeze to remove dirt. Lay out'
+  - src: bissell-guide-77-e0b04bdf18-20261230
+    loc: line 213
+    quote: ' filter after each use. Turn           filter from filter frame housing.     for 24 hours until completely'
+  - src: bissell-guide-77-e0b04bdf18-20261230
+    loc: line 214
+    quote: ' machine OFF. Remove dirt              Tap filter against the side of a      dry. Reinstall filter into frame'
+  - src: bissell-guide-77-e0b04bdf18-20261230
+    loc: line 215
+    quote: ' tank by pressing tank release         trash bin to remove dust and          with tag side touching frame.'
+  - src: bissell-guide-77-e0b04bdf18-20261230
+    loc: line 216
+    quote: ' button and sliding tank out.          debris.'

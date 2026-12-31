@@ -1,0 +1,74 @@
+kind: model
+id: vorwerk-kobold-vk7
+brand: vorwerk
+family: vorwerk-kobold-vk7
+name: Vorwerk Kobold VK7
+model_number:
+  v: VK7
+  src: vorwerk-vk7-manual
+  loc: line 831
+  quote: Kobold VK7 cordless handheld vacuum cleaner
+  conf: high
+type: handheld
+type_basis:
+  v: cordless handheld vacuum
+  src: vorwerk-vk7-manual
+  loc: line 831
+  quote: Kobold VK7 cordless handheld vacuum cleaner
+  conf: high
+  note: wiki type taken from the maker's own description
+region: EU/UK
+variants: []
+specs:
+  sound_dba:
+    src: vorwerk-vk7-manual
+    loc: line 854
+    quote: Sound power level        77 dB(A) re 1 pW (for Kobold VK7 cordless handheld vacuum cleaner
+    v: '77'
+    conf: high
+    unit: dB
+    note: Sound power on carpet with the EB7 floor brush.
+consumables:
+- kind: bag
+  name: Kobold premium filter bag
+  standard_fit:
+    src: vorwerk-vk7-manual
+    loc: line 496
+    quote: '                           •   Only use the device with an original Kobold premium filter bag'
+    v: Kobold premium filter bag
+    conf: high
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: vorwerk-vk7-manual
+    loc: line 570
+    quote: improper use!             •   Only use the device with the motor protection filter installed.
+    v: motor protection filter
+    conf: high
+parts:
+- name: Dual battery charger
+  category: electrical
+  part_number:
+    v: PC7
+    src: vorwerk-vk7-manual
+    loc: line 209
+    quote: '                   charger Kobold VK7 modular cleaning system. The Kobold PC7 dual battery'
+    conf: high
+issues: []
+maintenance:
+- task: Dry the motor protection filter
+  steps:
+  - If damp, let the motor protection filter dry in a warm place for 24 hours before reinserting it.
+  refs:
+  - src: vorwerk-vk7-manual
+    loc: line 566
+    quote: improper use!             •   If the motor protection filter is damp, let it dry out in a warm
+  - src: vorwerk-vk7-manual
+    loc: line 567
+    quote: '                              place for 24 hours before putting it back into the device.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vorwerk-vk7-manual
+status: stub
+todo: []

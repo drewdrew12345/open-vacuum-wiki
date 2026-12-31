@@ -1,0 +1,76 @@
+kind: model
+tier: A
+id: bosch-bhh4gn28
+brand: bosch
+name: Bosch BHH4GN28 Serie 4 Akku-Staubsauger Flexxo 28 Vmax Grau
+model_number:
+  v: BHH4GN28
+  src: bosch-bhh4gn28-spec-fr-20261218
+  loc: line 66
+  quote: BHH4GN28
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bhh4gn28-spec-fr-20261218
+  loc: lines 66 and 68
+  quote: BHH4GN28
+  conf: high
+specs:
+  runtime_min:
+    v: '60'
+    src: bosch-bhh4gn28-spec-fr-20261218
+    loc: line 79
+    quote: '- Autonomie extra-longue de 60 minutes.'
+    conf: high
+    unit: min
+    note: Maximum run time in Eco mode without a powered accessory attached.
+  battery:
+    v: Li-Ion
+    src: bosch-bhh4gn28-spec-fr-20261218
+    loc: line 20
+    quote: '                                                                                 Type de batterie: ........................................................................ Li-Ion'
+    conf: high
+  sound_dba:
+    v: '79'
+    src: bosch-bhh4gn28-spec-fr-20261218
+    loc: line 32
+    quote: '                                                                                 Niveau sonore: .........................................................79 dB(A) re 1 pW'
+    conf: high
+    unit: dB(A)
+    note: "A-weighted sound power level, relative to 1 pW."
+  dust_cup_capacity:
+    v: '0.4'
+    src: bosch-bhh4gn28-spec-fr-20261218
+    loc: line 100
+    quote: '- Capacité du bac : 0.4 l'
+    conf: high
+    unit: l
+  voltage_v:
+    src: bosch-bhh4gn28-spec-fr-20261218
+    loc: line 2
+    quote: Flexxo 28 Vmax, Gris                                                             puissant et un aspirateur à main amovible.
+    v: '28'
+    conf: high
+    unit: V
+    note: Maximum voltage.
+  weight_kg:
+    v: '3.9'
+    unit: kg
+    src: bosch-de-bhh4gn28
+    loc: lines 36 and 37, model line 29
+    quote: Gew. betriebsbereit gemessen 3.9 kg
+    conf: high
+  dimensions:
+    v: 1145x250x192 mm
+    src: bosch-de-bhh4gn28
+    loc: lines 63 and 64, model line 29
+    quote: Abmessungen des Gerätes (H x B x T) 1145x250x192 mm
+    conf: high
+sources:
+- bosch-de-bhh4gn28
+- bosch-bhh4gn28-spec-fr-20261218
+status: stub
+family: bosch-bhh4gn28-family
+inherit_from_family: false
+accuracy: sourced

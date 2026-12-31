@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: bissell-3704
+brand: bissell
+name: BISSELL Pet Stain Eraser Duo Portable Carpet Cleaner 3704
+model_number:
+  v: '3704'
+  src: bissell-wb-us-guide-3704-duo-20261106
+  loc: line 3
+  quote: 3704, 3705, 3706, 3709 SERIES
+  conf: medium
+type: carpet_cleaner
+subtype: portable_spot
+type_basis:
+  v: PORTABLE CARPET CLEANER
+  src: bissell-wb-us-guide-3704-duo-20261106
+  loc: lines 3 and 2
+  quote: 3704, 3705, 3706, 3709 SERIES
+  conf: high
+sources:
+- bissell-wb-us-guide-3704-duo-20261106
+status: stub
+family: bissell-3704-family
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Dry vacuum filter
+  standard_fit:
+    v: filter
+    src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 343
+    quote: bin. Tap filter firmly on side of              tank in warm water and mild                    filter and filter cup. Twist to
+    conf: high
+maintenance:
+- task: Empty the dry dirt tank
+  steps:
+  - Switch off before the debris reaches FULL. Hold the unit upright and release the dirt tank.
+  - Empty the tank and tap dust from the filter into the bin.
+  refs:
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 335
+    quote: 1. Empty before debris reaches                 2. Hold machine vertically and                 3. Grasp filter tabs and pull up
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 336
+    quote: FULL line. Turn power OFF.                     press release button to remove                 to remove.
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 342
+    quote: '4. Empty dirt tank into trash                  5. Optional: Hand wash dirt                    6. After heavy use, clean'
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 343
+    quote: bin. Tap filter firmly on side of              tank in warm water and mild                    filter and filter cup. Twist to
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 344
+    quote: trash bin.                                     dish detergent.                                separate.
+- task: Clean the dry filter after heavy use
+  steps:
+  - Separate the filter and cup. Wash both by hand with warm water and mild dish soap.
+  - Rinse well. Wait until the filter and tank are completely dry before refitting them.
+  refs:
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 342
+    quote: '4. Empty dirt tank into trash                  5. Optional: Hand wash dirt                    6. After heavy use, clean'
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 343
+    quote: bin. Tap filter firmly on side of              tank in warm water and mild                    filter and filter cup. Twist to
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 344
+    quote: trash bin.                                     dish detergent.                                separate.
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 349
+    quote: 7. Wash filter and cup gently                  8. Let tank and filter                         9. Reinstall dirt tank. Tank will
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 350
+    quote: by hand in warm water and                      dry completely before                          click into place.
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 351
+    quote: mild dish detergent. Rinse                     reassembling.
+  - src: bissell-wb-us-guide-3704-duo-20261106
+    loc: line 353
+    quote: thoroughly.

@@ -1,0 +1,163 @@
+kind: model
+tier: A
+id: bissell-bg100
+brand: bissell
+name: BISSELL BG100
+model_number:
+  v: BG100
+  src: bissell-comm-bg100-spec-20261121
+  loc: p.1
+  quote: '   Model:                      BG100'
+  conf: high
+type: upright
+sources:
+- bissell-comm-bg100-spec-20261121
+- bissell-comm-bg100-page-20261121
+- bissell-manua-ls-vc-p2
+- bissell-comm-bg100-page-20261127
+- bissell-bg100-guide-20261230-91
+status: partial
+family: bissell-commercial-upright
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: 'Model: BG100 Motor: 870 watt Motor Hood: Black Handle: Straight Vacuum Width: 12 inches Weight: 13.5 lbs. Power Cord: 50 feet Bag: Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet Bar: No UPC: 011120164824'
+  src: bissell-comm-bg100-page-20261127
+  loc: line 161 and title
+  v: Upright Vacuum
+  conf: high
+specs:
+  motor_power_w:
+    quote: 'Model: BG100 Motor: 870 watt Motor Hood: Black Handle: Straight Vacuum Width: 12 inches Weight: 13.5 lbs. Power Cord: 50 feet Bag: Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet Bar: No UPC: 011120164824'
+    src: bissell-comm-bg100-page-20261127
+    loc: line 161
+    v: '870'
+    conf: high
+    unit: W
+  width_in:
+    quote: 'Model: BG100 Motor: 870 watt Motor Hood: Black Handle: Straight Vacuum Width: 12 inches Weight: 13.5 lbs. Power Cord: 50 feet Bag: Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet Bar: No UPC: 011120164824'
+    src: bissell-comm-bg100-page-20261127
+    loc: line 161
+    v: '12'
+    conf: high
+    unit: in
+  weight_lb:
+    quote: 'Model: BG100 Motor: 870 watt Motor Hood: Black Handle: Straight Vacuum Width: 12 inches Weight: 13.5 lbs. Power Cord: 50 feet Bag: Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet Bar: No UPC: 011120164824'
+    src: bissell-comm-bg100-page-20261127
+    loc: line 161
+    v: '13.5'
+    conf: high
+    unit: lb
+  cord_length_ft:
+    quote: 'Model: BG100 Motor: 870 watt Motor Hood: Black Handle: Straight Vacuum Width: 12 inches Weight: 13.5 lbs. Power Cord: 50 feet Bag: Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet Bar: No UPC: 011120164824'
+    src: bissell-comm-bg100-page-20261127
+    loc: line 161
+    v: '50'
+    conf: high
+    unit: ft
+consumables:
+- kind: bag
+  name: Shakeout cloth bag
+  standard_fit:
+    src: bissell-comm-bg100-spec-20261121
+    loc: line 6
+    quote: '  • Non-Stick cloth bag. (Shakeout)'
+    v: Non-Stick cloth bag
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-comm-bg100-spec-20261121
+    loc: line 31
+    quote: '   Brush Drive:                Belt'
+    v: belt
+    conf: high
+  part_number:
+    v: 203-7843
+    conf: high
+    src: bissell-bg100-guide-20261230-91
+    loc: line 496
+    quote: '                                                                                                                  Belt                                    203-7843                  1'
+- kind: bag
+  name: Twill Bag Assembly
+  replacement_name:
+    src: bissell-comm-bg100-page-20261127
+    loc: line 210
+    quote: Twill Bag Assembly (BG100)
+    v: Twill Bag Assembly
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    v: BGOR-23
+    src: bissell-comm-bg100-page-20261127
+    loc: line 190
+    quote: Belt BGOR-23
+    conf: high
+maintenance:
+- task: Empty the shake-out bag frequently
+  steps:
+  - Switch off and unplug the vacuum. Unhook the spring from the upper cord wrap and release the bag from the base.
+  - Slide the clasp and spring off the top and empty the bag.
+  - Hook the bottom of the bag to the back of the base. Align the latch, pull the collar forward and turn the latch to lock it on the rivet.
+  refs:
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 332
+    quote: '                                                bag. Please remember to empty'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 334
+    quote: '                                                bag often so that vacuum cleaner'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 336
+    quote: '                                                can efficiently operate.'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 356
+    quote: shock, or injury,turn power
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 358
+    quote: OFF and disconnect plug from
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 359
+    quote: electrical outlet before performing                    Removing and
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 361
+    quote: maintenance or troubleshooting.                        Emptying Shake-out Bag                                    l'utiliser. Si l'aspirateur est trop difficile
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 354
+    quote: '                                                  1. Unclip the spring at the top of the vacuum               2. Utilisez le sélecteur de réglage situé sur le'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 355
+    quote: '                                                     bag from the upper cord wrap.                               pied de l’aspirateur pour choisir le réglage'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 352
+    quote: '                                                    2. Unlatch the bottom of the bag from the                    prise de courant.'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 353
+    quote: '                                                       base of the vacuum.'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 349
+    quote: '                                                     3. Remove the silver clasp and spring by                 de la hauteur au tapis'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 350
+    quote: '               5b.                      5a.             sliding it off the top of the bag.'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 347
+    quote: '                                                             4. Empty the contents of the bag.'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 340
+    quote: '                                               5. Attach bag back onto vacuum by finding'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 341
+    quote: '                                                  hook on the bottom of the bag and hooking                        REMARQUE : Les poudres et les'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 342
+    quote: '                                                  it to the back of the vacuum base. Align                         substances très fines peuvent'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 343
+    quote: '                                                  latch with the back of the vacuum and bring                      obstruer le sac de toile. N''oubliez'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 344
+    quote: '                                                  the collar forward. Turn latch so that bag                       pas de vider le sac fréquemment'
+  - src: bissell-bg100-guide-20261230-91
+    loc: line 345
+    quote: '                                                  locks onto rivet.                                                afin d''assurer le fonctionnement'

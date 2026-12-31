@@ -1,0 +1,85 @@
+kind: model
+tier: B
+id: numatic-ntt2003
+brand: numatic
+name: Numatic NTT2003
+model_number:
+  v: NTT2003
+  src: numatic-auto-ntt2003
+  loc: JSON-LD
+  quote: 'title: NTT2003'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Industrial Vacuums
+  src: numatic-auto-ntt2003
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > Industrial Vacuums > NTT2003'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: maker's category only; 'Industrial Vacuums' does not name a machine type and no cached text for
+    this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged
+    in truth audit 17)
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '41.0'
+    unit: ft
+    src: numatic-auto-ntt2003
+    loc: spec table
+    quote: 'Power Cord: 12.5 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 12.5 m
+  weight_kg:
+    v: '36'
+    unit: kg
+    src: numatic-auto-ntt2003
+    loc: spec table
+    quote: 'Weight: 36 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 560 mm x 660 mm x 1075 mm
+    src: numatic-auto-ntt2003
+    loc: spec table
+    quote: 'Dimensions: 560 mm x 660 mm x 1075 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Permatex
+    src: numatic-auto-ntt2003
+    loc: spec table
+    quote: 'Filter Type: Permatex'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 80 L
+- label: Cleaning Range
+  value: 31.8 m
+- label: Airflow
+  value: 147 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 3 x 1000 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/ntt2003/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NTT2003
+sources:
+- numatic-auto-ntt2003
+status: partial

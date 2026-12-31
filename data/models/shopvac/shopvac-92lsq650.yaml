@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-92lsq650
+brand: shopvac
+family: shopvac-92lsq650-family
+name: Shop-Vac 92LSQ650
+model_number:
+  v: 92LSQ650
+  src: shopvac-92lsq650-parts-20261211
+  loc: line 54
+  quote: 'Model Number: 92LSQ650'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-92lsq650-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: 92LSQ650'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-manualslib-vacuum-cleaner
+- shopvac-92lsq650-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-92lsq650-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 16 Gallon* 6.5 Peak HP** Stainless Steel Contractor Wet/Dry Vac'
+    v: '16'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-92lsq650-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 16 Gallon* 6.5 Peak HP** Stainless Steel Contractor Wet/Dry Vac'
+    v: '6.5'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

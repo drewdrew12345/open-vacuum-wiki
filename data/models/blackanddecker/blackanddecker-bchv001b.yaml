@@ -1,0 +1,120 @@
+kind: model
+tier: B
+id: blackanddecker-bchv001b
+brand: blackanddecker
+name: BLACK+DECKER dustbuster 20V MAX* POWERCONNECT Cordless Handheld Vacuum (Tool Only) BCHV001B
+model_number:
+  v: BCHV001B
+  src: blackanddecker-auto-bchv001b
+  loc: line 278
+  quote: BCHV001B
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: handheld
+type_basis:
+  v: Handheld
+  src: blackanddecker-auto-bchv001b
+  loc: line 278 and title
+  quote: BCHV001B
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bchv001b
+    loc: lines 304 and 305, model line 286
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '3.0'
+    unit: lb
+    src: blackanddecker-auto-bchv001b
+    loc: lines 320 and 321, model line 286
+    quote: 'Weight: 3.0 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '44'
+    unit: min
+    src: blackanddecker-auto-bchv001b
+    loc: lines 332 and 333, model line 286
+    quote: 'Run Time: 44 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '500'
+    unit: ml
+    src: blackanddecker-auto-bchv001b
+    loc: lines 336 and 337, model line 286
+    quote: 'Dustbin Capacity: 500 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '20'
+    unit: V
+    src: blackanddecker-auto-bchv001b
+    loc: lines 324 and 325, model line 286
+    quote: 'Voltage: 20 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Initial maximum without a load. Nominal battery voltage is 18 V.
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: BCHVF10
+    src: blackanddecker-auto-bchv001b
+    loc: line 335
+    quote: BCHVF10
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'No'
+- label: Battery Qty
+  value: '0'
+- label: Battery Amp Hours
+  value: 1.5 Ah
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: '885911520324'
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 7.6 IN
+- label: Length
+  value: 17.9 IN
+- label: Width
+  value: 5.6 IN
+- label: Crevice Tools
+  value: 'Yes'
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bchv001b
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BCHV001B
+sources:
+- blackanddecker-auto-bchv001b
+- blackanddecker-auto-catalogue
+status: partial

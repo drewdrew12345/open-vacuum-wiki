@@ -1,0 +1,62 @@
+kind: lineage_set
+id: lineage-bosch
+brand: bosch
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: bosch-gas-18v-12-mc
+  to: bsh
+  rel: brand_of
+  evidence:
+  - src: bosch-gas18v12-manual
+    loc: p.1
+    quote: GAS 18V-12 MC Robert Bosch Power Tools GmbH 70538 Stuttgart GERMANY
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: bosch-gas-18v-12-mc
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: bosch-gas18v12-manual
+    loc: p.12
+    quote: filter (32) is a HEPA pleated filter with extremely
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (bosch-gas18v12-manual); type wet_dry'
+- from: bosch-serie8-bgl8
+  to: bsh
+  rel: brand_of
+  evidence:
+  - src: bosch-bgl8-manual
+    loc: p.1
+    quote: 'GREY Register your new Bosch now: www.bosch-home.com/welcome Moodpic 2 98,6 x'
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: bosch-serie8-bgl8
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: bosch-bgl8-manual
+    loc: p.3
+    quote: transporting ........................................................23 Replacing the dust bag ...........................................................24 3
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (bosch-bgl8-manual); type canister'
+- from: bosch-bgl8
+  to: bsh
+  rel: brand_of
+  evidence:
+  - src: bosch-bgl8-manual
+    loc: p.1
+    quote: 'GREY Register your new Bosch now: www.bosch-home.com/welcome Moodpic 2 98,6 x'
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: bosch-bgl8
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: bosch-bgl8-manual
+    loc: p.12
+    quote: A A Dust bag BBZ41GXXLP
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'

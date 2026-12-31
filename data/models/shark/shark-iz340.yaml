@@ -1,0 +1,88 @@
+kind: model
+id: shark-iz340
+brand: shark
+family: shark-iz340-series
+name: Shark IZ340
+model_number:
+  v: IZ340
+  src: shark-p4-powerfins-cordless-5460
+  loc: p.1
+  quote: IZ340 Series
+  conf: high
+type: stick
+type_basis:
+  v: Cordless Vacuum
+  src: shark-p4-powerfins-cordless-5460
+  loc: p.1
+  quote: ROCKET® PowerFins™ Cordless Vacuum
+  conf: medium
+  note: cover names Cordless Vacuum (Shark Rocket / wand + handheld, wiki type stick)
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '181'
+    unit: W
+    src: shark-p4-powerfins-cordless-5460
+    loc: p.10
+    quote: 'Watts: 181W'
+    conf: high
+  battery:
+    v: 21.6V
+    src: shark-p4-powerfins-cordless-5460
+    loc: p.10
+    quote: 'Voltage: 21.6V'
+    conf: high
+consumables: []
+parts:
+- name: Shark battery pack
+  category: battery
+  part_number:
+    v: XSBT600
+    src: shark-p4-powerfins-cordless-5460
+    loc: p.2
+    quote: Shark battery pack XSBT600
+    conf: high
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.8).
+  refs:
+  - src: shark-p4-powerfins-cordless-5460
+    loc: p.8
+    quote: issues, and overheating. If vacuum turns off on its own,
+- symptom: Brushroll doesn't turn
+  causes:
+  - cause: Brushroll jammed, stopped or not engaged
+    fix: Clear hair and debris from the brushroll.
+  refs:
+  - src: shark-p4-powerfins-cordless-5460
+    loc: p.8
+    quote: Brushroll does not spin.
+maintenance:
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Emptying the Dust Cup” section (p.8) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-p4-powerfins-cordless-5460
+    loc: p.8
+    quote: Emptying the Dust Cup
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Cleaning the filters” section (p.6) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-p4-powerfins-cordless-5460
+    loc: p.6
+    quote: CLEANING THE FILTERS
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-p4-powerfins-cordless-5460
+status: partial
+todo:
+- Built from Shark's own owner's manual (linked from its product page); only facts printed in the manual are listed.

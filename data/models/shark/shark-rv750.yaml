@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: shark-rv750
+brand: shark
+name: Shark RV750
+model_number:
+  v: RV750
+  src: shark-id-rv750-20261211
+  loc: line 44
+  quote: 'Model #: RV750'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: shark-id-rv750-20261211
+  loc: page title
+  quote: Shark ION™ Robot 750 Vacuum with Wi-Fi Connectivity + Voice Control (RV750) | Shark®
+  conf: high
+maintenance:
+- task: Empty the bin after use and check the robot weekly
+  steps:
+  - Empty the dust bin after every use.
+  - Once a week, clean the bin filter, check the main and side brushes, and take out the front wheel to clean it. Switch the robot off first.
+  refs:
+  - src: shark-id-rv750-20261211
+    loc: line 157, answer to line 151
+    quote: 'Caution: Turn off the power before performing any maintenance.'
+  - src: shark-id-rv750-20261211
+    loc: line 152, answer to line 151
+    quote: 'Dust bin: Empty after each use.'
+  - src: shark-id-rv750-20261211
+    loc: line 153, answer to line 151
+    quote: 'Main brushroll: Check weekly.'
+  - src: shark-id-rv750-20261211
+    loc: line 154, answer to line 151
+    quote: 'Side brushes: Check weekly.'
+  - src: shark-id-rv750-20261211
+    loc: line 155, answer to line 151
+    quote: 'Dust bin filter: Clean weekly.'
+  - src: shark-id-rv750-20261211
+    loc: line 156, answer to line 151
+    quote: 'Front caster wheel: Remove and clean weekly.'
+- task: Clean the dust bin filter
+  steps:
+  - Take the bin out and pull hair off its comb. Open the filter door and take the filters out.
+  - Tap the filter or brush the dust out of its pleats. Never wash it.
+  - Fit a new filter every two months.
+  refs:
+  - src: shark-id-rv750-20261211
+    loc: line 203, answer to line 202
+    quote: With the dust bin out of the unit, clear hair from the Anti-Tangle Comb on the dust bin.
+  - src: shark-id-rv750-20261211
+    loc: line 204, answer to line 202
+    quote: Press the filter door release button to open the door and remove the filters.
+  - src: shark-id-rv750-20261211
+    loc: line 205, answer to line 202
+    quote: Tap the filters clean or use the included cleaning brush to remove dust trapped between the pleats. The filter is NOT washable.
+  - src: shark-id-rv750-20261211
+    loc: line 139, answer to line 136
+    quote: 'Dust bin filter: Replace every 2 months.'
+- task: Clear hair from the brushroll
+  steps:
+  - Lift off the access door and take the brushroll out. Cut hair away with scissors or the supplied cleaning tool.
+  - Fit a new main brushroll every 6 to 12 months.
+  refs:
+  - src: shark-id-rv750-20261211
+    loc: line 587, answer to line 586
+    quote: Remove the brushroll from the unit by lifting off the brushroll access door, then pulling out the brushroll.
+  - src: shark-id-rv750-20261211
+    loc: line 587, answer to line 586
+    quote: Use scissors or the cleaning tool provided with your unit to cut away any debris or hair.
+  - src: shark-id-rv750-20261211
+    loc: line 137, answer to line 136
+    quote: 'Main brushroll: Replace every 6-12 months.'
+- task: Clean the side brushes
+  steps:
+  - Unwind any string and hair, then wipe the brushes with a damp cloth. Let them air-dry before refitting.
+  - Replace them once they look worn.
+  refs:
+  - src: shark-id-rv750-20261211
+    loc: line 315, answer to line 313
+    quote: 1. Carefully unwind and remove string and hair from side brushes.
+  - src: shark-id-rv750-20261211
+    loc: line 316, answer to line 313
+    quote: 2. Gently wipe side brushes with a damp cloth. Be sure to let them air-dry completely before replacing them.
+  - src: shark-id-rv750-20261211
+    loc: line 138, answer to line 136
+    quote: 'Side brushes: Replace when visibly worn.'
+sources:
+- shark-browser-support-robots-20261104
+- shark-id-rv750-20261211
+status: stub
+family: shark-rv750-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: shark-id-rv750-20261211
+    loc: line 193, answer to line 192
+    quote: Your Shark ION™ Robot needs about 3 hours to fully charge.
+    conf: high
+    note: Approximate time to fully charge the robot.

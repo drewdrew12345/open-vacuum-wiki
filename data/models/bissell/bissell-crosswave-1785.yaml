@@ -1,0 +1,93 @@
+kind: model
+id: bissell-crosswave-1785
+brand: bissell
+family: bissell-crosswave-1785-family
+name: BISSELL CrossWave All-in-One Multi-Surface Cleaner (1785 series)
+model_number:
+  v: '1785'
+  conf: high
+  quote: Model No. 1785
+  src: bissell-wb-1785-20250325061636
+  loc: line 17
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wb-1785-20250325061636
+    loc: lines 21 and 22, model line 37
+    quote: Power Cord Length 25'
+    conf: high
+  motor_current_a:
+    v: '4.4'
+    unit: A
+    src: bissell-wb-1785-20250325061636
+    loc: lines 23 and 24, model line 37
+    quote: Power Rating 4.4 Amps
+    conf: high
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: bissell-wb-1785-20250325061636
+    loc: lines 45 and 46, model line 37
+    quote: Cleaning Path Width 12"
+    conf: high
+  dirty_tank_capacity:
+    v: '14.5'
+    unit: oz
+    src: bissell-wb-1785-20250325061636
+    loc: lines 47 and 48, model line 37
+    quote: Dirty Tank Capacity 14.5 oz
+    conf: high
+  clean_tank_capacity:
+    v: '28'
+    unit: oz
+    src: bissell-wb-1785-20250325061636
+    loc: lines 49 and 50, model line 37
+    quote: Clean Tank Capacity 28 oz.
+    conf: high
+  weight_lb:
+    v: '11.5'
+    unit: lb
+    src: bissell-wb-1785-20250325061636
+    loc: lines 56 and 57, model line 37
+    quote: Weight 11.5 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Tank filter
+  standard_fit:
+    src: bissell-1785-guide
+    loc: line 303
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and'
+    v: filter
+    conf: high
+  interval:
+    src: bissell-1785-guide
+    loc: line 304
+    quote: performance. Replace the filter every 3 months.
+    v: 3 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the tank filter
+  steps:
+  - Clean the filter after every use and dry it thoroughly. Replace it every three months.
+  refs:
+  - src: bissell-1785-guide
+    loc: line 303
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and'
+  - src: bissell-1785-guide
+    loc: line 304
+    quote: performance. Replace the filter every 3 months.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-1785-guide
+- bissell-wb-1785-20250325061636
+status: stub
+tier: A

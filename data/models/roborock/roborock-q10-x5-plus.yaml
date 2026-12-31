@@ -1,0 +1,136 @@
+kind: model
+tier: B
+id: roborock-q10-x5-plus
+brand: roborock
+name: Roborock Q10 X5+
+model_number:
+  v: Q10 X5+
+  src: roborock-auto-parts
+  loc: store record 7738350141558
+  quote: Roborock Q10 X5+ Robot Vacuum and Mop with Auto-Empty Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot
+  src: roborock-auto-parts
+  loc: store record 7738350141558
+  quote: Roborock Q10 X5+ Robot Vacuum and Mop with Auto-Empty Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '15.43'
+    unit: lb
+    src: roborock-auto-q10-x5-plus
+    loc: line 410, model line 359
+    quote: 'Robot Weight: 15.43 lbs'
+    conf: low
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: 'Doubtful: most robots weigh 6 to 11 lb on their own. The figure probably includes the dock.'
+  dimensions:
+    v: 13.9 x 13.9 x 3.9 inches
+    src: roborock-auto-q10-x5-plus
+    loc: line 411, model line 359
+    quote: 'Robot Dimensions: 13.9 x 13.9 x 3.9 inches'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5200 mAh lithium-ion battery
+    src: roborock-auto-q10-x5-plus
+    loc: line 412, model line 359
+    quote: 'Battery Type: 5200 mAh lithium-ion battery'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 16.62 x 16.62 x 14.17 inches
+- label: Box Weight
+  value: 22.05 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-q10-x5-plus
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Q10 X5+
+sources:
+- roborock-auto-parts
+- roborock-auto-q10-x5-plus
+- roborock-auto-catalogue
+status: partial
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: RR-CDYCX0-Q5-06
+    src: roborock-auto-catalogue
+    loc: store record 6706531762294
+    quote: RR-CDYCX0-Q5-06
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    src: roborock-auto-catalogue
+    loc: store record 6706531762294
+    quote: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock Washable Filter*2 pcs for Roborock Q10 S5, Q10 S5+, Q10 X5 and Q10 X5+
+    src: roborock-auto-catalogue
+    loc: store record 7783463190646
+    quote: Roborock Washable Filter*2 pcs for Roborock Q10 S5, Q10 S5+, Q10 X5 and Q10 X5+
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: mop_pad
+  name: Mop cloth
+  part_number:
+    v: RR-TB2-Q10X5-M02
+    src: roborock-auto-catalogue
+    loc: store record 7783177257078
+    quote: RR-TB2-Q10X5-M02
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Roborock Mop Cloth*2pcs for Q10 X5 and Q10 X5+
+    src: roborock-auto-catalogue
+    loc: store record 7783177257078
+    quote: Roborock Mop Cloth*2pcs for Q10 X5 and Q10 X5+
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Main Brush for Roborock Q10 S5, Q10 S5+, Q10 X5, Q10 X5+
+    src: roborock-auto-catalogue
+    loc: store record 7786336026742
+    quote: Main Brush for Roborock Q10 S5, Q10 S5+, Q10 X5, Q10 X5+
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- name: Side brush
+  category: other
+  replacement_name:
+    v: Roborock Side Brush for Qrevo Curv Series, Qrevo Edge Series, Saros Series, QV Series, Qrevo S5V, Q10 X5, Q10 S5, Q7 M5, Q7 L5, Q10 X5+, Q10 S5+, Q7 M5+, Q7 L5+
+    src: roborock-auto-catalogue
+    loc: store record 7634916376694
+    quote: Roborock Side Brush for Qrevo Curv Series, Qrevo Edge Series, Saros Series, QV Series, Qrevo S5V, Q10 X5, Q10 S5, Q7 M5, Q7 L5, Q10 X5+, Q10 S5+, Q7 M5+, Q7 L5+
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'

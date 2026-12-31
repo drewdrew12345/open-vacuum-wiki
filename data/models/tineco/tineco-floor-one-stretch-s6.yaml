@@ -1,0 +1,129 @@
+kind: model
+id: tineco-floor-one-stretch-s6
+brand: tineco
+family: tineco-floor-one-stretch-s6-series
+name: Tineco Floor One Stretch S6 series
+model_number:
+  v: FLOOR ONE STRETCH S6
+  src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+  loc: line 1
+  quote: '    FLOOR ONE STRETCH S6 SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Smart Cordless Floor Washer
+  src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE STRETCH S6 SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 4000mAh
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 294
+    quote: '   Voltage                        21.6V     4000mAh Li-Ion'
+    conf: high
+  motor_power_w:
+    v: '220'
+    unit: W
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 296
+    quote: '   Rated Power                    220W'
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 298
+    quote: '   Running Time                   ≈35 mins'
+    conf: high
+    note: Approximate running time.
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 300
+    quote: '   Charging Time                  4-5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 304
+    quote: '   CWT Capacity                   ≈0.8L'
+    conf: high
+    note: Approximate capacity.
+  dirty_tank_capacity:
+    v: '0.72'
+    unit: L
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 306
+    quote: '   DWT Capacity                   ≈0.72L'
+    conf: high
+    note: Approximate capacity.
+  voltage_v:
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 294
+    quote: '   Voltage                        21.6V     4000mAh Li-Ion'
+    v: '21.6'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 431
+    quote: '                                     Dry Filter'
+    v: Dry Filter
+    conf: high
+parts:
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    v: 9FWWC060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 10383413641378, fit list
+    quote: 9FWWC060000
+    conf: high
+  notes: Tineco Canada lists a 1 L replacement. The tank supplied with this machine holds about 0.8 L.
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: 9FWBR220000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8681480454306, fit list
+    quote: 9FWBR220000
+    conf: high
+  notes: Tineco Canada lists this roller for the Stretch S6.
+issues: []
+maintenance:
+- task: Clean the tanks, dry filter and roller
+  steps:
+  - Clean both water tanks, the filter and the roller after each use. Dry them thoroughly.
+  - Lift the filter by its side recesses and rinse it under the tap. Let it dry fully before refitting it to the dirty tank lid.
+  - Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 814
+    quote: • For optimal performance and to prevent odors, always clean and dry DWT, CWT, filters, brush        EN
+  - src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 815
+    quote: '  roller completely after each use.'
+  - src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 861
+    quote: '     • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and'
+  - src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 862
+    quote: '       must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2328b-01-floor-one-stretch-s6
+    loc: line 937
+    quote: '     • To maintain optimal performance, replace the brush roller every 6 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2328b-01-floor-one-stretch-s6
+status: partial

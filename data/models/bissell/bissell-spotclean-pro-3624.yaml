@@ -1,0 +1,152 @@
+kind: model
+id: bissell-spotclean-pro-3624
+brand: bissell
+family: bissell-spotclean
+name: BISSELL SpotClean Pro Portable Carpet Cleaner 3624
+model_number:
+  v: '3624'
+  src: bissell-pp-3624
+  loc: p.1
+  quote: 'ID: 3624'
+  conf: high
+type: carpet_cleaner
+subtype: portable_spot
+type_basis:
+  v: Portable Carpet Cleaner
+  src: bissell-pp-3624
+  loc: p.1
+  quote: 'Name: SpotClean Pro™ Portable Carpet Cleaner'
+  conf: high
+  note: machine type as printed in the product name on the BISSELL US product page for model 3624 (browser-visible text saved 2026-11-05)
+use_surface:
+- carpet
+- upholstery
+- stairs
+- auto
+- rugs
+region: US
+variants:
+- label: Black
+  number:
+    v: '3624'
+    src: bissell-pp-3624
+    loc: p.1
+    quote: 'ID: 3624'
+    conf: high
+  color:
+    v: Black
+    src: bissell-pp-3624
+    loc: p.1
+    quote: 'Color: Black'
+    conf: high
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: bissell-3624-guide
+    loc: p.2
+    quote: designed for use on a nominal 120-volt circuit
+    conf: high
+  motor_current_a:
+    v: '5.7'
+    unit: A
+    src: bissell-pp-3624
+    loc: p.1
+    quote: 'Power Rating: 5.7 amps'
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: bissell-pp-3624
+    loc: p.1
+    quote: "Hose Length: 5'"
+    conf: high
+  clean_tank_capacity:
+    v: ¾ gallon
+    src: bissell-pp-3624
+    loc: p.1
+    quote: 'Clean Tank Capacity: ¾ gallon'
+    conf: high
+attachments:
+- name: 6" Stair Tool
+  standard: true
+  ref:
+    src: bissell-pp-3624
+    loc: p.1
+    quote: Armed with a 6" Stair Tool and a 3" Tough Stain Tool
+- name: 3 Inch Tough Stain Tool
+  standard: true
+  ref:
+    src: bissell-pp-3624
+    loc: p.1
+    quote: 'Stain Tools: 3 Inch Tough Stain Tool'
+consumables: []
+parts: []
+issues:
+- symptom: Reduced spray or no spray
+  causes:
+  - cause: Clean water tank empty
+    fix: Refill the tank.
+  - cause: Pump has lost prime
+    fix: Hold the end of the hose below the water level in the tank to prime it.
+  refs:
+  - src: bissell-3624-guide
+    loc: p.2
+    quote: Clean Water Tank may be
+  - src: bissell-3624-guide
+    loc: p.2
+    quote: Hold end of hose below water level in tank
+- symptom: Loss of suction power
+  causes:
+  - cause: Dirty water tank full
+    fix: Empty the tank.
+  refs:
+  - src: bissell-3624-guide
+    loc: p.2
+    quote: Dirty Water Tank is full.
+maintenance:
+- task: Empty the dirty water tank
+  interval: null
+  parts_needed: []
+  steps:
+  - Empty when it reaches the FULL line.
+  - Unlock the handle, remove the lid, pour out and rinse.
+  - Clear debris from the red filter before refitting.
+  refs:
+  - src: bissell-3624-guide
+    loc: p.1
+    quote: Emptying the Dirty Water Tank
+- task: Fill the formula tank
+  interval: null
+  parts_needed: []
+  steps:
+  - Remove the clean tank from the back of the machine.
+  - Fill with hot tap water to the fill line, no hotter than the stated maximum (140 °F / 60 °C).
+  - Add the stated amount of BISSELL formula, refit the bottle insert and cap.
+  refs:
+  - src: bissell-3624-guide
+    loc: p.3
+    quote: Fill tank with hot tap water
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-3624-guide
+- bissell-pp-3624
+status: partial
+todo:
+- One guide covers series 3624, 2458, 2505 and 2891 (SpotClean Pro / Little Green Pro); facts here apply to the whole guide.
+- The guide limits fill water to 140 °F / 60 °C and says to use only genuine BISSELL formulas; it does not describe a heater, so 'heated' is left unknown.
+- Specs from BISSELL's US product page https://www.bissell.com/en-us/product/spotclean-pro-portable-carpet-cleaner-3624.html (browser-visible text saved 2026-11-05). The page prints two weights (summary 13 lbs vs detailed 13.25 lbs) and two cord lengths (summary 20’ vs detailed 22 ft); neither pair is recorded as a spec. See reports/open-questions.md.
+- The page lists similar models 36241, 36248, 3624P, 3624Q, 3624C, 3624G - not merged here. Availability shown as no longer available.
+cleaning_methods:
+- method: water_rinse_extraction
+  via: native
+  basis: editorial
+  claim:
+    v: To lift away the stain, apply
+    src: bissell-3624-guide
+    loc: p.4
+    quote: To lift away the stain, apply
+    conf: medium
+    note: our classification - the OEM text does not use this method's name
+  heated: null

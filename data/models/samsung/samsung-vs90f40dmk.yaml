@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: samsung-vs90f40dmk
+brand: samsung
+name: Samsung Bespoke AI Jet Stick Ultra Clean Station VS90F40DMK/AA
+model_number:
+  v: VS90F40DMK/AA
+  src: samsung-vs90f40dmk-spec
+  loc: line 1
+  quote: '    VS90F40DMK/AA'
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: samsung-vs90f40dmk-spec
+  loc: lines 1 and 2
+  quote: '    VS90F40DMK/AA'
+  conf: high
+sources:
+- samsung-vs90f40dmk-spec
+status: partial
+specs:
+  sound_dba:
+    v: '87'
+    src: samsung-vs90f40dmk-spec
+    loc: line 40
+    quote: '    • 1050W Motor Output                                                                            87 dBA                                                         • Extension Crevice Tool'
+    conf: high
+    unit: dBA
+  weight_lb:
+    v: '7'
+    src: samsung-vs90f40dmk-spec
+    loc: line 21
+    quote: '    • Up to 100 Minutes2 of Run Time                                                                Battery Run Times2:                                            Weight: 7 lbs'
+    conf: high
+    unit: lb
+    note: "Vacuum only. The Clean Station weighs 25 lb separately."
+  dust_cup_capacity:
+    v: '0.5'
+    src: samsung-vs90f40dmk-spec
+    loc: line 35
+    quote: '                                                                                                    0.5L – Vacuum                                                  Ten (10) Years Motor'
+    conf: high
+    unit: L
+    note: "Vacuum bin only. The Clean Station has a separate bag."
+  dimensions:
+    v: 9.8" x 44.9" x 8.3"
+    src: samsung-vs90f40dmk-spec
+    loc: line 20
+    quote: '       the HexaJet™ 2.0 Motor1                                                                      (1) 25.2V Lithium Ion                                          Dimensions (WxHxD): 9.8" x 44.9" x 8.3"'
+    conf: high
+    note: "Vacuum only, width × height × depth."
+  voltage_v:
+    v: '25.2'
+    src: samsung-vs90f40dmk-spec
+    loc: line 20
+    quote: '       the HexaJet™ 2.0 Motor1                                                                      (1) 25.2V Lithium Ion                                          Dimensions (WxHxD): 9.8" x 44.9" x 8.3"'
+    conf: high
+    unit: V
+    note: "Battery voltage."
+  battery:
+    v: Lithium Ion
+    src: samsung-vs90f40dmk-spec
+    loc: line 20
+    quote: '       the HexaJet™ 2.0 Motor1                                                                      (1) 25.2V Lithium Ion                                          Dimensions (WxHxD): 9.8" x 44.9" x 8.3"'
+    conf: high
+    note: "One 25.2 V lithium-ion battery."
+  filtration:
+    v: Washable Microfiber Filter
+    src: samsung-vs90f40dmk-spec
+    loc: line 44
+    quote: '                                                                                                    Washable Microfiber Filter'
+    conf: high
+    note: "Samsung also describes the filtration system as HEPA."
+  motor_power_w:
+    src: samsung-vs90f40dmk-spec
+    loc: line 40
+    quote: '    • 1050W Motor Output                                                                            87 dBA                                                         • Extension Crevice Tool'
+    v: '1050'
+    conf: high
+    unit: W
+    note: Motor output.
+family: samsung-bespoke-ai-jet-ultra
+consumables:
+- kind: filter
+  name: Washable Microfiber Filter
+  standard_fit:
+    src: samsung-vs90f40dmk-spec
+    loc: line 44
+    quote: '                                                                                                    Washable Microfiber Filter'
+    v: Washable Microfiber Filter
+    conf: high

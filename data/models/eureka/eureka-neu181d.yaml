@@ -1,0 +1,154 @@
+kind: model
+tier: A
+id: eureka-neu181d
+brand: eureka
+name: EUREKA PowerSpeed Lightweight Powerful Upright Vacuum Cleaner for Carpet and Hard Floor NEU181D, Pet Turbo, Black,Yellow
+model_number:
+  v: NEU181D
+  src: eureka-auto-neu181d
+  loc: line 207
+  quote: NEU181D
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-neu181d
+  loc: line 207 and title
+  quote: NEU181D
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  sound_dba:
+    v: '88'
+    unit: dB
+    src: eureka-auto-neu181d
+    loc: lines 210 and 211, model line 207
+    quote: Noise Level 88 dB
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 13.4"L x 14"W x 44.5"H
+    src: eureka-auto-neu181d
+    loc: lines 214 and 215, model line 207
+    quote: Product Dimensions 13.4"L x 14"W x 44.5"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '10'
+    unit: lb
+    src: eureka-auto-neu181d
+    loc: lines 216 and 217, model line 207
+    quote: Item Weight 10 pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  motor_power_w:
+    v: '960'
+    unit: W
+    src: eureka-auto-neu181d
+    loc: lines 218 and 219, model line 207
+    quote: Wattage 960 watts
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cleaning_width_in:
+    v: '12.6'
+    unit: in
+    src: eureka-auto-neu181d
+    loc: lines 222 and 223, model line 207
+    quote: Cleaning Path 12.6"
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: eureka-auto-neu181d
+    loc: lines 220 and 221, model line 207
+    quote: Hose Length 7 Feet
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Number of Wheels
+  value: '4'
+- label: Capacity
+  value: 2.6 Liters
+- label: Cordless
+  value: 'No'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/powerspeed-lightweight-powerful-upright-vacuum-cleaner-neu181d
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU181D
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu181d
+- eureka-p4-neu180-series
+status: partial
+inherit_from_family: false
+family: eureka-neu180-series
+consumables:
+- kind: filter
+  name: Washable foam filter
+  part_number:
+    src: eureka-p4-neu180-series
+    loc: line 608
+    quote: '                                  E0202 (all)'
+    v: E0202
+    conf: high
+- kind: belt
+  name: Drive belt
+  part_number:
+    src: eureka-p4-neu180-series
+    loc: line 617
+    quote: Belt                              E0205 (all)
+    v: E0205
+    conf: high
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: eureka-p4-neu180-series
+    loc: line 611
+    quote: Brushroll                       E0203B (all)
+    v: E0203B
+    conf: high
+maintenance:
+- task: Clear the brushroll
+  steps:
+  - Switch off the vacuum and unplug it. Check for debris on the roller. Use scissors to cut away heavy thread or string.
+  refs:
+  - src: eureka-p4-neu180-series
+    loc: line 405
+    quote: '    Make sure vacuum is turned off'
+  - src: eureka-p4-neu180-series
+    loc: line 406
+    quote: '    and power cord is unplugged.'
+  - src: eureka-p4-neu180-series
+    loc: line 414
+    quote: • To avoid unnecessary service
+  - src: eureka-p4-neu180-series
+    loc: line 415
+    quote: '  calls, check brushroll for debris.'
+  - src: eureka-p4-neu180-series
+    loc: line 417
+    quote: • Use scissors to clip heavy
+  - src: eureka-p4-neu180-series
+    loc: line 418
+    quote: '  threads or strings.'
+- task: Clean the washable filter monthly
+  steps:
+  - Clean the filter once a month. It is washable.
+  refs:
+  - src: eureka-auto-neu181d
+    loc: line 239, answer to line 238
+    quote: Yes, but it is washable. It needs to be cleaned monthly

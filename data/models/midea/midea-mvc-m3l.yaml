@@ -1,0 +1,89 @@
+kind: model
+tier: A
+id: midea-mvc-m3l
+brand: midea
+name: Midea MVC-M3L
+model_number:
+  v: MVC-M3L
+  src: midea-mvc-m3l-manual-20261218
+  loc: line 10
+  quote: MVC-M3L
+  conf: high
+type: robot
+type_basis:
+  v: ROBOT
+  src: midea-mvc-m3l-manual-20261218
+  loc: lines 10 and 8
+  quote: MVC-M3L
+  conf: high
+sources:
+- midea-manualslib-vacuum-cleaner
+- midea-mvc-m3l-manual-20261218
+status: stub
+family: midea-mvc-m3l-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 14.4
+    src: midea-mvc-m3l-manual-20261218
+    loc: line 299
+    quote: '3. Host Rated Voltage: 14.4 V'
+    conf: high
+    unit: V
+    note: Host rated voltage.
+  motor_power_w:
+    v: 40
+    src: midea-mvc-m3l-manual-20261218
+    loc: line 300
+    quote: '4. Host Rated Power: 40 W'
+    conf: high
+    unit: W
+    note: Host rated power.
+  battery:
+    v: 2600mAh 37.44Wh
+    src: midea-mvc-m3l-manual-20261218
+    loc: line 306
+    quote: '10.Battery Capacity: 2600mAh 37.44Wh'
+    conf: high
+    note: Host battery capacity.
+  battery_wh:
+    v: 37.44
+    src: midea-mvc-m3l-manual-20261218
+    loc: line 306
+    quote: '10.Battery Capacity: 2600mAh 37.44Wh'
+    conf: high
+    unit: Wh
+    note: Battery energy printed next to the milliamp-hour capacity.
+consumables:
+- kind: filter
+  name: Dust box filter assembly
+  standard_fit:
+    src: midea-mvc-m3l-manual-20261218
+    loc: line 436
+    quote: (3) Clean the dust box and filter assembly (fig 3)- dust box can be
+    v: filter assembly
+    conf: high
+maintenance:
+- task: Empty and clean the dust box
+  steps:
+  - Open the top, pour out the dust and clean the dust box and filter assembly. Dry before refitting and check that the box is secure.
+  refs:
+  - src: midea-mvc-m3l-manual-20261218
+    loc: line 434
+    quote: '(2) Dust pouring: open the upper cover of the dust box and pour out'
+  - src: midea-mvc-m3l-manual-20261218
+    loc: line 435
+    quote: the dust sideways (fig 2).
+  - src: midea-mvc-m3l-manual-20261218
+    loc: line 436
+    quote: (3) Clean the dust box and filter assembly (fig 3)- dust box can be
+  - src: midea-mvc-m3l-manual-20261218
+    loc: line 437
+    quote: washable.
+  - src: midea-mvc-m3l-manual-20261218
+    loc: line 438
+    quote: '(4) Re-install: after drying in the sun, re-install and check whether it is'
+  - src: midea-mvc-m3l-manual-20261218
+    loc: line 439
+    quote: firm.

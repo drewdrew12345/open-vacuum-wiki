@@ -1,0 +1,124 @@
+kind: model
+tier: A
+family: hoover-fh50700-family
+inherit_from_family: false
+id: hoover-fh50700
+brand: hoover
+name: Hoover FH50700
+model_number:
+  v: FH50700
+  src: hoover-manuals-index-20261211
+  loc: line 330
+  quote: 'PowerDash Pet Compact Carpet Cleaner  FH50700'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+type: carpet_cleaner
+subtype: upright_extractor
+type_basis:
+  v: 'Carpet Cleaner'
+  src: hoover-manuals-index-20261211
+  loc: line 330
+  quote: 'PowerDash Pet Compact Carpet Cleaner  FH50700'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+auto:
+  extractor: manuals-index/1
+  page_url: https://hoover.com/pages/product-manuals
+  retrieved: '2026-12-11'
+  confidence: high
+maintenance:
+- task: Empty the dirty water tank
+  steps:
+  - When the cleaning sound changes, switch off and unplug the machine.
+  - Empty the dirty water tank through its Quick Pour spout. Rinse the tank and leave it to air-dry.
+  refs:
+  - src: hoover-fh50700-manual-20261230
+    loc: line 108
+    quote: '                                                                                                            Turn power OFF and unplug the power cord.'
+  - src: hoover-fh50700-manual-20261230
+    loc: line 134
+    quote: 'NOTE: To avoid damage to wood floors                   IMPORTANT: Empty Dirty Water Tank when                                                                    Rinse brush roll and allow to air dry.'
+  - src: hoover-fh50700-manual-20261230
+    loc: line 135
+    quote: '                                                       you hear an audible change. Ensure the tank is'
+  - src: hoover-fh50700-manual-20261230
+    loc: line 121
+    quote: '                                                                                                            Open the Quick Pour Spout to empty the tank.'
+  - src: hoover-fh50700-manual-20261230
+    loc: line 122
+    quote: '                                                                                                            Rinse, and allow to air dry.                         3'
+- task: Rinse the brush roll
+  steps:
+  - Unplug the machine before working on the brush roll. Rinse the removed roll and let it air dry.
+  refs:
+  - src: hoover-fh50700-manual-20261230
+    loc: line 161
+    quote: '                                                       Brush roll may suddenly restart – unplug before'
+  - src: hoover-fh50700-manual-20261230
+    loc: line 162
+    quote: '                                                       cleaning or servicing.'
+  - src: hoover-fh50700-manual-20261230
+    loc: line 134
+    quote: 'NOTE: To avoid damage to wood floors                   IMPORTANT: Empty Dirty Water Tank when                                                                    Rinse brush roll and allow to air dry.'
+sources:
+- hoover-fh50700-manual-20261230
+- hoover-auto-parts
+- hoover-manuals-index-20261211
+- hoover-auto-catalogue
+status: stub
+parts:
+- name: Solution tank with cap
+  category: solution_tank
+  part_number:
+    v: '440012802'
+    src: hoover-auto-catalogue
+    loc: store record 6301650780311, fit list
+    quote: '440012802'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Solution Tank with Cap for PowerDash'
+- name: Nozzle
+  category: floor_tool
+  part_number:
+    v: '440012795'
+    src: hoover-auto-catalogue
+    loc: store record 6301650485399, fit list
+    quote: '440012795'
+    conf: high
+  notes: 'Store title: Nozzle for PowerDash'
+- name: Solution tank cap
+  category: other
+  part_number:
+    v: '440012803'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301650878615, fit list
+    quote: '440012803'
+    conf: high
+  notes: 'Store title: Solution Tank Cap for PowerDash, SmartWash, and FloorMate Jet'
+consumables:
+- kind: belt
+  name: PowerDash belt
+  part_number:
+    v: '440014074'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301652910231, fit list
+    quote: '440014074'
+    conf: high
+  replacement_name:
+    v: Belt for PowerDash
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301652910231, fit list
+    quote: Belt for PowerDash
+    conf: high
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: hoover-fh50700-manual-20261230
+    loc: line 77
+    quote: '  around sharp edges or corners. Do not run                                                                                          This appliance is for use on a nominal 120-volt'
+    conf: high
+    note: Nominal supply voltage in the US instructions.

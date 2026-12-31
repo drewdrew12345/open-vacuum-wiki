@@ -1,0 +1,93 @@
+kind: model
+tier: A
+id: vacmaster-vbvb1518pf
+brand: vacmaster
+name: Vacmaster VBVB1518PF
+model_number:
+  v: VBVB1518PF
+  src: vacmaster-vbvb1518pf-manual-20261211
+  quote: Model Number                                                                  VBVB1518PF 01
+  conf: high
+  loc: line 554
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vbvb1518pf-manual-20261211
+specs:
+  weight_kg:
+    v: '5.5'
+    unit: kg
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 564
+    quote: Net Weight                                                                                5.5kg
+    conf: high
+  voltage_v:
+    v: 220-240
+    unit: V
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 555
+    quote: Motor                                                                          220-240V~50Hz
+    conf: high
+    note: "Motor supply."
+  motor_power_w:
+    v: '1500'
+    unit: W
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 556
+    quote: Power Input                                                                             1500W
+    conf: high
+    note: Labeled Power Input.
+  tank_capacity_gal:
+    v: '18'
+    unit: L
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 557
+    quote: Tank Volume                                                                                 18L
+    conf: high
+  sound_dba:
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 558
+    quote: Sound Pressure Level (LPA)                                                    76.1dB(A) K=3dB
+    v: '76.1'
+    conf: high
+    unit: dB
+    note: "Sound pressure level with an uncertainty of 3 dB."
+  blower:
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 407
+    quote: This wet/dry vacuum converts to a detachable blower that can be used for leaf blowing in gardens,
+    v: detachable blower
+    conf: high
+status: stub
+family: vacmaster-vbvb1518pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable Cartridge Filter
+  standard_fit:
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 283
+    quote: '                                                                             Washable Cartridge Filter'
+    v: Washable Cartridge Filter
+    conf: high
+- kind: filter
+  name: Nylon Pre-filter
+  standard_fit:
+    src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 288
+    quote: ' 4 Suction Port                13 Hose Storage / Cord Storage           22 Nylon Pre-filter (pre-installed)'
+    v: Nylon Pre-filter
+    conf: high
+maintenance:
+- task: Wash the cartridge filter and nylon pre-filter
+  steps:
+  - Wash both filters in mild soapy water and rinse with clean water. Let them air-dry completely before storage or reinstallation.
+  refs:
+  - src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 492
+    quote: 2) Use a mild soap and water solution to wash cartridge filter and nylon pre-filter and rinse with
+  - src: vacmaster-vbvb1518pf-manual-20261211
+    loc: line 493
+    quote: '   clean water. Allow the filters to air dry completely before storing or re-installing (Fig. 21 & 22).'

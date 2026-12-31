@@ -1,0 +1,144 @@
+kind: model
+id: kenmore-kw3010
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW3010
+model_number:
+  v: KW3010
+  src: kenmore-kw3010-manual
+  quote: 'Model/Modelo/Modèle: KW3010'
+  conf: high
+  loc: line 14
+type: canister
+type_basis:
+  v: Canister Vacuum
+  src: kenmore-web-dry-canister-vacuum-kw3010
+  loc: line 102 and title
+  quote: KW3010
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: kenmore-web-dry-canister-vacuum-kw3010
+    loc: line 153, model line 117
+    quote: Cord Length (ft.)            30'
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    v: '551590102'
+    src: kenmore-kw3010-manual
+    loc: line 137
+    quote: ' HEPA Filter                         551590102          551590102'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: bag
+  name: Dust Bag
+  part_number:
+    v: '551590111'
+    src: kenmore-kw3010-manual
+    loc: line 144
+    quote: ' Dust Bag                            551590111          551590111'
+    conf: high
+    note: The US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Clean and replace the filters
+  steps:
+  - Gently tap dirt off the pre-filter. If necessary, rinse in cool clean water. Do not scrub or brush it. Replace it every three to six months.
+  - Wash and rinse the inlet filter in cool clean water. Tap dust off the exhaust filter and rinse if needed. Never scrub or brush the wet exhaust filter. Replace it yearly.
+  - Air-dry washed filters for 24 hours before refitting. Never refit a damp pre-filter.
+  refs:
+  - src: kenmore-kw3010-manual
+    loc: line 392
+    quote: '   the collection tank.                              2. Clean the pre-filter by gently tapping'
+  - src: kenmore-kw3010-manual
+    loc: line 393
+    quote: '                                                        or brushing dirt off. If necessary, gently'
+  - src: kenmore-kw3010-manual
+    loc: line 394
+    quote: 'NOTE: Ensure the dust bag and the pre-                  rinse the pre-filter with cool clean'
+  - src: kenmore-kw3010-manual
+    loc: line 395
+    quote: filter are correctly installed before each              water. Do not scrub or brush the pre-
+  - src: kenmore-kw3010-manual
+    loc: line 396
+    quote: use.                                                    filter. Allow the pre-filter to air dry for
+  - src: kenmore-kw3010-manual
+    loc: line 397
+    quote: '                                                        24 hours before re-installing. DO NOT'
+  - src: kenmore-kw3010-manual
+    loc: line 398
+    quote: '                                                        install pre-filter if it is damp, or it will'
+  - src: kenmore-kw3010-manual
+    loc: line 399
+    quote: '                                                        damage the vacuum.'
+  - src: kenmore-kw3010-manual
+    loc: line 400
+    quote: '                                                     3. For optimal performance, it is'
+  - src: kenmore-kw3010-manual
+    loc: line 401
+    quote: '                                                        recommended to replace the pre-filter'
+  - src: kenmore-kw3010-manual
+    loc: line 402
+    quote: '                                                        every 3 to 6 months.'
+  - src: kenmore-kw3010-manual
+    loc: line 423
+    quote: '           REMOVING & CLEANING THE AIR INLET FILTER'
+  - src: kenmore-kw3010-manual
+    loc: line 425
+    quote: 3. Wash and rinse the air inlet filter with
+  - src: kenmore-kw3010-manual
+    loc: line 426
+    quote: '   cool clean water.'
+  - src: kenmore-kw3010-manual
+    loc: line 427
+    quote: 4. Allow the wet filter to air dry for 24
+  - src: kenmore-kw3010-manual
+    loc: line 428
+    quote: '   hours before re-installing.'
+  - src: kenmore-kw3010-manual
+    loc: line 442
+    quote: 1. Verify that the power cord is                    3. Remove the exhaust filter from the
+  - src: kenmore-kw3010-manual
+    loc: line 443
+    quote: '   disconnected from the outlet.                       vacuum and clean by gently tapping'
+  - src: kenmore-kw3010-manual
+    loc: line 444
+    quote: '                                                       or brushing off dirt. If necessary, gently'
+  - src: kenmore-kw3010-manual
+    loc: line 445
+    quote: '                                                       rinse the exhaust filter with cool clean'
+  - src: kenmore-kw3010-manual
+    loc: line 446
+    quote: '                                                       water. Do not scrub or brush the exhaust'
+  - src: kenmore-kw3010-manual
+    loc: line 447
+    quote: '                                                       filter while wet. Allow the exhaust'
+  - src: kenmore-kw3010-manual
+    loc: line 448
+    quote: '                                                       filter to air dry for 24 hours before re-'
+  - src: kenmore-kw3010-manual
+    loc: line 449
+    quote: '                                                       installing.'
+  - src: kenmore-kw3010-manual
+    loc: line 461
+    quote: '                                                    4. For optimal performance, it is'
+  - src: kenmore-kw3010-manual
+    loc: line 462
+    quote: '                                                       recommended to replace the old exhaust'
+  - src: kenmore-kw3010-manual
+    loc: line 463
+    quote: '                                                       filter with a new filter every year.'
+inherit_from_family: false
+sources:
+- kenmore-kw3010-manual
+- kenmore-web-dry-canister-vacuum-kw3010
+status: stub
+todo:
+- "Kenmore’s table gives pre-filter 561055118, while the manual and FAQ give 551590105."

@@ -1,0 +1,51 @@
+kind: model
+tier: A
+id: narwal-flow
+brand: narwal
+name: Narwal Flow Robot Vacuum & Mop
+model_number:
+  v: Flow
+  src: narwal-live-flow-20261211
+  loc: line 188
+  quote: A 6400mAh battery means less stopping, more cleaning — Narwal Flow goes the distance without slowing you down.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: robot
+subtype: robot_vacuum_mop
+region: US
+specs:
+  battery:
+    v: '6400'
+    unit: mAh
+    src: narwal-live-flow-20261211
+    loc: line 188
+    quote: A 6400mAh battery means less stopping, more cleaning — Narwal Flow goes the distance without slowing you down.
+    conf: high
+listed_attributes:
+- label: Color
+  value: white
+- label: Rated Capacity
+  value: 5000mAh
+- label: Rated voltage
+  value: 14.4V
+- label: Rated input
+  value: 120V 60Hz
+- label: Rated output
+  value: 20V-2.0A
+- label: Charging
+  value: 45W
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.narwal.com/products/flow-robot-vacuum-and-mop
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Flow
+sources:
+- narwal-auto-catalogue
+- narwal-auto-flow
+- narwal-live-flow-20261211
+status: stub
+family: narwal-flow-family
+inherit_from_family: false
+accuracy: sourced

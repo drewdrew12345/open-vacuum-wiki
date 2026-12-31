@@ -1,0 +1,124 @@
+kind: model
+tier: A
+id: prolux-plc8k
+brand: prolux
+name: "Prolux PLC8K"
+model_number:
+  v: "PLC8K"
+  src: prolux-plc8k-pdp-20261213
+  loc: line 31
+  quote: "Burn up another vacuum? You need to experience The Prolux PLC8K upright vacuum!"
+  conf: high
+  note: "One body line on the manufacturer's page names this model."
+type: upright
+type_basis:
+  v: "upright vacuum"
+  src: prolux-plc8k-pdp-20261213
+  loc: line 31
+  quote: "Burn up another vacuum? You need to experience The Prolux PLC8K upright vacuum!"
+  conf: high
+  note: "The same line names the model and the machine form."
+sources:
+- prolux-plc8k-pdp-20261213
+- prolux-plc8k-guide-20261230-557
+status: stub
+family: prolux-plc8k-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_current_a:
+    v: '12.0'
+    conf: high
+    src: prolux-plc8k-guide-20261230-557
+    loc: line 168
+    quote: PLC8K         12.0     1-Speed       Yes         Yes     30 feet
+    unit: A
+  cord_length_ft:
+    v: '30'
+    conf: high
+    src: prolux-plc8k-guide-20261230-557
+    loc: line 168
+    quote: PLC8K         12.0     1-Speed       Yes         Yes     30 feet
+    unit: ft
+consumables:
+- kind: filter
+  name: Secondary filter
+  standard_fit:
+    v: secondary filter
+    conf: high
+    src: prolux-plc8k-guide-20261230-557
+    loc: line 216
+    quote: '   *Important: The secondary filter protects the motor from dust and dirt.'
+- kind: filter
+  name: Post-filter
+  standard_fit:
+    v: auxiliary post filter
+    conf: high
+    src: prolux-plc8k-guide-20261230-557
+    loc: line 231
+    quote: '   The auxiliary post filter captures fine dust particles and purifies air exiting your'
+maintenance:
+- task: Change the bag and check the secondary filter
+  steps:
+  - Replace a full bag. Open the compartment with the top knob and slide the cardboard collar off the holder.
+  - Check the secondary filter for dirt and clean as needed. Slide the new bag collar onto the holder, keeping the lever behind it. Snap the cover shut.
+  refs:
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 204
+    quote: Replace with a genuine dust bag when full.
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 206
+    quote: '   1. Push down on knob at top of dust cover to open compartment.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 207
+    quote: '   2. Pull cardboard bag collar off holder. Remove and discard used dust bag.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 208
+    quote: '   3. Slide clean replacement bag collar onto holder. The bag lever must be'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 209
+    quote: '      positioned behind bag collar. Never pull up the lever, rather, push it down with'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 210
+    quote: '      dust bag.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 211
+    quote: '   4. Close dust cover by reinserting tab on end into groove on housing and snap'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 212
+    quote: '      shut.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 215
+    quote: '      Checking the Secondary Filter:'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 216
+    quote: '   *Important: The secondary filter protects the motor from dust and dirt.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 217
+    quote: '      1. Check for accumulated dust and dirt when replacing dust bag. Filter may'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 218
+    quote: '         be cleaned as needed.'
+- task: Check the post-filter
+  steps:
+  - Clean or change this filter with every third bag change or sooner as needed. Do not wash it.
+  - Lower the handle with the release pedal. Press the knob beside the filter to remove the cover and replace a soiled filter.
+  refs:
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 230
+    quote: 'Checking the Post Filter:'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 234
+    quote: '   Change or clean the post filter with every third dust bag replacement, or as'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 235
+    quote: '   needed.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 236
+    quote: '   1. Depress handle release pedal to drop vacuum cleaner to low position.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 237
+    quote: '   2. Push knob at side of post filter to remove post filter cover.'
+  - src: prolux-plc8k-guide-20261230-557
+    loc: line 238
+    quote: '   3. Remove soiled filter and replace with new one. (Do not wash.)'

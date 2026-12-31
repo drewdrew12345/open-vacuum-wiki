@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: oreck-u3771
+brand: oreck
+name: 'Oreck XL Silver Vacuum U3771'
+model_number:
+  v: U3771
+  src: oreck-manual-u3771-20261211
+  loc: line 70
+  quote: '                                          powerful upright Oreck has ever developed. The U3771 features a 3-year warranty and 1 free tune-up. The Celoc®'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+type: upright
+type_basis:
+  v: 'Upright'
+  src: oreck-manual-u3771-20261211
+  loc: line 70
+  quote: '                                          powerful upright Oreck has ever developed. The U3771 features a 3-year warranty and 1 free tune-up. The Celoc®'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+auto:
+  extractor: oem-manual/1
+  page_url: https://oreck.com/cdn/shop/files/u3771_manual.pdf
+  retrieved: '2026-12-11'
+  confidence: high
+sources:
+- oreck-manua-ls-vacuum-cleaners
+- oreck-manual-u3771-20261211
+status: stub
+consumables:
+- kind: bag
+  name: Saniseal odor-fighting hypoallergenic bags (8-pack)
+  part_number:
+    v: CCPK8OF
+    src: oreck-manual-u3771-20261211
+    loc: line 480
+    quote: '                                               Dust Bag, 8 Pack, Saniseal Odor Fighting Hypo-Allergenic                         CCPK8OF'
+    conf: high
+    method: spec_table
+    retrieved: '2026-12-11'
+- kind: bag
+  name: Saniseal hypoallergenic bags (8-pack)
+  part_number:
+    v: CCPK8DW
+    src: oreck-manual-u3771-20261211
+    loc: line 482
+    quote: '                                               Dust Bag, 8 Pack, Saniseal Hypo-Allergenic                                       CCPK8DW'
+    conf: high
+    method: spec_table
+    retrieved: '2026-12-11'
+- kind: belt
+  name: Belts (3-pack)
+  part_number:
+    v: '0300604'
+    src: oreck-manual-u3771-20261211
+    loc: line 483
+    quote: '                                               Belts, 3 Pack                                                                    0300604'
+    conf: high
+    method: spec_table
+    retrieved: '2026-12-11'
+inherit_from_family: false
+accuracy: sourced
+family: oreck-xl-upright
+maintenance:
+- task: Check and replace the bag
+  steps:
+  - Inspect the disposable bag at least once a month. Keep the contents below the fill line.
+  - Change the Celoc inner bag monthly even when it still has room. Replace it more often in very dirty areas.
+  refs:
+  - src: oreck-manual-u3771-20261211
+    loc: line 214
+    quote: '                                          7. Check the disposable filter dust bag at least once a month.'
+  - src: oreck-manual-u3771-20261211
+    loc: line 235
+    quote: '                                          DO NOT FILL ABOVE THE LINE INDICATED ON THE DUST BAG.'
+  - src: oreck-manual-u3771-20261211
+    loc: line 253
+    quote: '                                          efficiency. The Celoc layered disposable inner dust bag must be replaced once a month even if it is not full. Change'
+  - src: oreck-manual-u3771-20261211
+    loc: line 254
+    quote: '                                          it more often if it is used in extremely dirty areas. Increase the cleaning power of your vacuum by changing the bag'
+- task: Clear the brush roll and change the belt
+  steps:
+  - Unplug the cleaner before servicing it. Check the brush roll at least monthly and clear tangled hair, thread and lint. Replace the belt every six months.
+  refs:
+  - src: oreck-manual-u3771-20261211
+    loc: line 293
+    quote: '                                              WARNING: Unplug cord from electrical outlet before servicing.'
+  - src: oreck-manual-u3771-20261211
+    loc: line 274
+    quote: '                                          Note: At least once a month, check for and remove excessive lint, string or hair from'
+  - src: oreck-manual-u3771-20261211
+    loc: line 275
+    quote: '                                          revolving brush. Patented cleaning grooves on brush roll will allow easier cleaning.'
+  - src: oreck-manual-u3771-20261211
+    loc: line 213
+    quote: '                                          6. For optimal performance, replace the belt every 6 months.'

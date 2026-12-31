@@ -1,0 +1,75 @@
+kind: model
+tier: A
+id: tineco-floor-one-s6-master
+brand: tineco
+family: tineco-floor-one-s6-master-family
+name: Tineco FLOOR ONE S6 Master
+model_number:
+  v: FLOOR ONE S6 Master
+  src: tineco-floor-one-s6-master-product-20261229
+  loc: line 2
+  quote: FLOOR ONE S6 Master
+  conf: high
+type: wet_clean
+type_basis:
+  v: hard floor
+  src: tineco-floor-one-s6-master-support-20261226
+  loc: lines 3 and 14
+  quote: Support For FLOOR ONE S6 MASTER
+  conf: high
+  note: "For even, sealed hard floors."
+subtype: wet_dry_hard_floor
+specs:
+  runtime_min:
+    v: '45'
+    unit: min
+    src: tineco-floor-one-s6-master-product-20261229
+    loc: lines 11 and 12, model line 4
+    quote: Run Time Up to 45 mins
+    conf: high
+    note: Up to 45 minutes.
+  suction_pa:
+    v: 20000
+    unit: Pa
+    src: tineco-floor-one-s6-master-product-20261229
+    loc: line 14
+    quote: 20kpa
+    conf: high
+    derived: Suction Power on lines 13–14. Multiply 20 kPa by 1,000 Pa per kPa.
+  power_configuration:
+    v: Cordless
+    src: tineco-floor-one-s6-master-product-20261229
+    loc: line 15
+    quote: Cordless
+    conf: high
+  clean_tank_capacity:
+    v: 1
+    unit: L
+    src: tineco-floor-one-s6-master-product-20261229
+    loc: line 22
+    quote: 1 L
+    conf: high
+  dirty_tank_capacity:
+    v: 0.7
+    unit: L
+    src: tineco-floor-one-s6-master-product-20261229
+    loc: line 24
+    quote: 0.7 L
+    conf: high
+consumables:
+- kind: filter
+  name: Included dry filter
+  standard_fit:
+    v: Dry Fliter
+    src: tineco-floor-one-s6-master-product-20261229
+    loc: line 32
+    quote: Dry Fliter
+    conf: high
+    note: "Dry filter included."
+sources:
+- tineco-wayback-cdx-us-products
+- tineco-floor-one-s6-master-product-20261229
+- tineco-floor-one-s6-master-support-20261226
+status: stub
+inherit_from_family: false
+accuracy: sourced

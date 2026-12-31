@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: bissell-3548
+brand: bissell
+name: BISSELL Turboclean Hard Floors 3548
+model_number:
+  v: '3548'
+  src: bissell-us-guide-3548-20261211
+  loc: p.1
+  quote: 3548 SERIES
+  conf: high
+type: wet_dry
+sources:
+- bissell-part-1630737-20261231
+- bissell-vacuumsrus-api-p7
+- bissell-us-guide-3548-20261211
+status: stub
+type_basis:
+  v: wet/dry vac
+  conf: high
+  quote: 3548 SERIES
+  src: bissell-us-guide-3548-20261211
+  loc: lines 3 and 2
+family: bissell-3548-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pleated tank filter
+  standard_fit:
+    src: bissell-us-guide-3548-20261211
+    loc: line 273
+    quote: ' 4. Remove the pleated and          5. Wash filters with warm water    6. Remove the brush roll cover.'
+    v: pleated
+    conf: high
+- kind: filter
+  name: Mesh tank filter
+  standard_fit:
+    src: bissell-us-guide-3548-20261211
+    loc: line 274
+    quote: ' mesh filters from the top of the   and mild detergent. Rinse the'
+    v: mesh filters
+    conf: high
+- kind: filter
+  name: TurboClean Hard Floors filter assembly
+  part_number:
+    v: '1630737'
+    src: bissell-part-1630737-20261231
+    loc: line 24, part data series 3548
+    quote: Model No. 1630737
+    conf: high
+maintenance:
+- task: Clean the tank filters
+  steps:
+  - Pull up on the pleated and mesh filters. Wash in warm water with mild detergent and wait for both filters to dry completely before refitting.
+  refs:
+  - src: bissell-us-guide-3548-20261211
+    loc: line 273
+    quote: ' 4. Remove the pleated and          5. Wash filters with warm water    6. Remove the brush roll cover.'
+  - src: bissell-us-guide-3548-20261211
+    loc: line 274
+    quote: ' mesh filters from the top of the   and mild detergent. Rinse the'
+  - src: bissell-us-guide-3548-20261211
+    loc: line 275
+    quote: ' tank by pulling up.                bottom of the tank cover.'
+  - src: bissell-us-guide-3548-20261211
+    loc: line 276
+    quote: '                                    Note: Filters must be'
+  - src: bissell-us-guide-3548-20261211
+    loc: line 277
+    quote: '                                    completely dry before'
+  - src: bissell-us-guide-3548-20261211
+    loc: line 278
+    quote: '                                    reinstalling.'

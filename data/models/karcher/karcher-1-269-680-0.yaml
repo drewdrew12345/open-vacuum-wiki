@@ -1,0 +1,50 @@
+kind: model
+tier: A
+id: karcher-1-269-680-0
+brand: karcher
+name: Kärcher RVF 7 1.269-680.0
+model_number:
+  v: 1.269-680.0
+  src: karcher-de-12696800-20261211
+  quote: 'Bestellnummer: 1.269-680.0'
+  conf: medium
+  loc: line 60
+type: robot
+sources:
+- karcher-int-12696800
+- karcher-de-12696800-20261211
+- karcher-accessory-22696800-de-20261230
+status: stub
+family: karcher-1-269-680-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '230'
+    unit: min
+    src: karcher-int-12696800
+    loc: line 155, model line 118
+    quote: Battery charging time (min)       230
+    conf: high
+  battery:
+    v: Lithium-ion battery
+    src: karcher-int-12696800
+    loc: line 156, model line 118
+    quote: Battery type       Lithium-ion battery
+    conf: high
+  voltage_v:
+    v: 14.4
+    unit: V
+    src: karcher-int-12696800
+    loc: line 157, model line 118
+    quote: Battery voltage (V)       14,4
+    conf: high
+parts:
+- name: Universal roller
+  category: brush_roll
+  part_number:
+    v: 2.269-680.0
+    src: karcher-accessory-22696800-de-20261230
+    loc: line 59, device list 1.269-680.0
+    quote: 'Bestellnummer: 2.269-680.0'
+    conf: high

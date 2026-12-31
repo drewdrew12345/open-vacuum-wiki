@@ -1,0 +1,57 @@
+kind: model
+tier: A
+id: shark-la502
+brand: shark
+family: shark-la502-family
+name: Shark Rotator Lift-Away ADV LA502
+model_number:
+  v: LA502
+  src: shark-la502-us-support-20261229
+  loc: line 2
+  quote: This article contains the Owner's Guide for the LA500 Series Shark® Rotator® Lift-Away® ADV Upright Vacuum.
+    This supports the following product SKUs LA500, LA500WM and LA502.
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-la502-us-support-20261229
+  loc: line 2
+  quote: This article contains the Owner's Guide for the LA500 Series Shark® Rotator® Lift-Away® ADV Upright Vacuum.
+    This supports the following product SKUs LA500, LA500WM and LA502.
+  conf: high
+  note: Shark lists LA502 in its upright guide alongside LA500 and LA500WM.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-xhf320-20261230
+- shark-part-xffk320-20261230
+- shark-part-1483fc2000-20261230
+- shark-wayback-list-upright-vacuums-20210615
+- shark-la502-us-support-20261229
+status: stub
+consumables:
+- kind: filter
+  name: Foam & Felt Filter Kit
+  part_number:
+    v: XFFK320
+    src: shark-part-xffk320-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XFFK320'
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    v: XHF320
+    src: shark-part-xhf320-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XHF320'
+    conf: high
+parts:
+- name: Soft Brushroll
+  category: brush_roll
+  part_number:
+    v: 1483FC2000
+    src: shark-part-1483fc2000-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 1483FC2000'
+    conf: high

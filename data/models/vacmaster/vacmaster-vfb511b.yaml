@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: vacmaster-vfb511b
+brand: vacmaster
+name: Vacmaster Professional Beast Series™ 5-Gallon* 6 Peak HP† Wet/Dry Vacuum
+model_number:
+  v: VFB511B
+  src: vacmaster-vfb511b-oem-20261210
+  quote: '                                    VFB511B 0202'
+  conf: high
+  loc: p.1
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 132
+  quote: VFB511B 0201 | 5g Jobsite Wet/Dry Vac | Beast
+  conf: high
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '5'
+    unit: gal
+    src: vacmaster-vfb511b-oem-20261210
+    loc: p.1
+    quote: '                              5 Gallon / 5 Galones / 19 L'
+    conf: high
+    note: "Nominal tank capacity, also given as 19 L."
+  blower:
+    src: vacmaster-vfb511b-oem-20261210
+    loc: line 560
+    quote: This Wet/Dry Vac has blowing capabilities. To use the blower feature, follow the instructions listed
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vfb511b-oem-20261210
+status: stub
+family: vacmaster-vfb511b-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vfb511b-oem-20261210
+    loc: line 779
+    quote: '  4    551062107          Cartridge Filter                      1'
+    v: '551062107'
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vfb511b-oem-20261210
+    loc: line 793
+    quote: ' 18    551009111          Foam Wet Filter                       1'
+    v: '551009111'
+    conf: high
+- kind: bag
+  name: Dust Collection Bag
+  part_number:
+    src: vacmaster-vfb511b-oem-20261210
+    loc: line 794
+    quote: ' 19    551644105          Dust Collection Bag                   1'
+    v: '551644105'
+    conf: high
+maintenance:
+- task: Empty the collection tank
+  steps:
+  - Empty the tank, then clean and dry it inside and out.
+  refs:
+  - src: vacmaster-vfb511b-oem-20261210
+    loc: line 538
+    quote: off and remove plug from power supply. Empty the collection tank, clean, and dry the inside and
+  - src: vacmaster-vfb511b-oem-20261210
+    loc: line 539
+    quote: outside before storage.

@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: dreame-h16-pro-steam
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H16 Pro Steam Wet and Dry Vacuum Cleaner
+model_number:
+  v: H16 Pro Steam
+  src: dreame-nz-h16-pro-steam-20261109-20261209
+  quote: Dreame H16 Pro Steam
+  conf: high
+  loc: line 657
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: NZ
+specs:
+  suction_pa:
+    v: '28000'
+    unit: Pa
+    src: dreame-nz-h16-pro-steam-20261109-20261209
+    loc: lines 662 and 663, model line 528
+    quote: 'Suction Power: 28,000Pa'
+    conf: high
+  battery:
+    v: 6 x 5,000mAh
+    src: dreame-nz-h16-pro-steam-20261109-20261209
+    loc: lines 666 and 667, model line 528
+    quote: 'Battery Capacity: 6 x 5,000mAh'
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-nz-h16-pro-steam-20261109-20261209
+    loc: lines 672 and 673, model line 528
+    quote: 'Charging Time: 4hrs'
+    conf: high
+sources:
+- dreame-nz-h16-pro-steam-20261109
+- dreame-nz-user-manuals-20261109
+- dreame-nz-h16-pro-steam-20261109-20261209
+- dreame-h16-pro-steam-guide-20261230-214
+status: stub
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 178
+    quote: '                     Brush         Brush Roller         Filter            Solution'
+maintenance:
+- task: Wash the tank and filter
+  steps:
+  - Empty the dirty water. Rinse the tank, lid and solids basket with clean water.
+  - Tap loose dust off the filter and rinse if necessary. Fit it back into the lid only once fully dry.
+  refs:
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 355
+    quote: '     1. Pour dirty water out,       2. Gently knock off the          3. After fully drying the'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 356
+    quote: '     remove the filter, and rinse   floating dust on the filter      filter, reinstall it into the                                                                                             12'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 357
+    quote: '     tank, tank cover and solid     surface. When the filter is      used water tank cover.'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 359
+    quote: '     waste filter basket with       dirty and needs washing,         Insert used water tank'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 360
+    quote: '     clean water.                   rinse it with water.             cover into the tank.                10. After fully drying the     11. Flip the brush roller 12. Rinse the scraper with'
+- task: Clean the roller and inlet
+  steps:
+  - Remove the roller, clear tangled debris and rinse the detached roller in clean water. Let it dry completely before refitting.
+  - Wipe the inlet. Keep rinse water off the brush assembly.
+  refs:
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 344
+    quote: '                                                                                                         7. Pull up the roller brush 8. Remove any hair or debris       9. Wipe the suction inlet'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 345
+    quote: '                                                                                                         handle to remove the roller tangled on the roller brush        with a dry cloth or wet'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 346
+    quote: '                                                                                                         brush.                      with the provided cleaning         tissue. Do not rinse the'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 347
+    quote: '                                                                                                                                     brush. Rinse the roller brush      brush assembly with water.'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 348
+    quote: '                                                                                                                                     with clean water.'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 360
+    quote: '     clean water.                   rinse it with water.             cover into the tank.                10. After fully drying the     11. Flip the brush roller 12. Rinse the scraper with'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 361
+    quote: '                                                                                                         roller brush, hold the roller cover, pull out the Rigid  clean water.'
+  - src: dreame-h16-pro-steam-guide-20261230-214
+    loc: line 362
+    quote: '                                                                                                         brush handle and reinstall it. Arm, and push the scraper'

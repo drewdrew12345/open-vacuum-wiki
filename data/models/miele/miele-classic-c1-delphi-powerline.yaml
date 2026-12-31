@@ -1,0 +1,90 @@
+kind: model
+tier: C
+id: miele-classic-c1-delphi-powerline
+brand: miele
+name: Miele Classic C1 Delphi PowerLine - SBAN0
+model_number:
+  v: Classic C1 Delphi PowerLine
+  src: miele-fs-10015220-20261118
+  loc: p.1
+  quote: Classic C1 Delphi PowerLine - SBAN0
+  conf: high
+  note: 'Shared Product type SBAN0 is a body code, not a unique model number. Exact sheet line: "Product type                                       SBAN0".'
+type: unknown
+region: US
+variants:
+- label: Sprint blue
+  number:
+    v: '10015220'
+    src: miele-fs-10015220-20261118
+    loc: line 9
+    quote: '                               Manufacturer material number                       10015220'
+    conf: high
+  color:
+    v: Sprint blue
+    src: miele-fs-10015220-20261118
+    loc: line 16
+    quote: '                               Color                                              Sprint blue'
+    conf: high
+  ean:
+    v: '4002515536520'
+    src: miele-fs-10015220-20261118
+    loc: line 10
+    quote: '                               EAN number                                         4002515536520'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean GN
+  type_code:
+    v: GN
+    src: miele-fs-10015220-20261118
+    loc: line 31
+    quote: '                               FilterBag type                                     HyClean GN'
+    conf: high
+  bag_type: miele-gn
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: AirClean filter
+    src: miele-fs-10015220-20261118
+    loc: line 34
+    quote: '                               Exhaust filter                                     AirClean filter'
+    conf: high
+parts: []
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015220-20261118
+    loc: line 46
+    quote: '                               Upholstery nozzle                                  •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015220-20261118
+    loc: line 47
+    quote: '                               Crevice nozzle                                     •'
+- name: Dust brush
+  standard: true
+  ref:
+    src: miele-fs-10015220-20261118
+    loc: line 48
+    quote: '                               Dust brush                                         •'
+- name: 217-3 electrobrush
+  standard: true
+  ref:
+    src: miele-fs-10015220-20261118
+    loc: line 49
+    quote: '                               217-3 electrobrush                                 •'
+inherit_from_family: false
+sources:
+- miele-fs-10015220
+- miele-fs-10015220-20261118
+- miele-c1-manual
+status: partial

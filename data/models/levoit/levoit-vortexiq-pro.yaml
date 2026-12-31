@@ -1,0 +1,56 @@
+kind: model
+tier: A
+id: levoit-vortexiq-pro
+brand: levoit
+name: Levoit VortexIQ Pro
+model_number:
+  v: VortexIQ Pro
+  src: levoit-vortexiq-pro-20261204
+  loc: line 314
+  quote: The VortexIQ Pro is ideal for larger households, pet owners, and homes with extensive upholstery.
+  conf: high
+  note: FAQ sentence on this model's product page.
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: levoit-vortexiq-pro-20261204
+  loc: line 310 and title
+  quote: 'Key upgrades on the VortexIQ Pro include:'
+  conf: high
+specs:
+  charge_time_h:
+    v: 3 to 4
+    unit: h
+    src: levoit-vortexiq-pro-20261204
+    loc: line 324
+    quote: The Levoit VortexIQ Pro takes approximately 3 to 4 hours to reach a full charge.
+    conf: high
+    note: Approximate time for a full charge.
+  battery:
+    v: removable battery pack
+    src: levoit-vortexiq-pro-20261204
+    loc: line 327
+    quote: 'Yes, the VortexIQ Pro features a removable battery pack that offers dual charging options:'
+    conf: high
+maintenance:
+- task: Wash and replace the pre-filters
+  steps:
+  - Wash the foam and felt pre-filters at least once a month. Fit new ones every three months.
+  refs:
+  - src: levoit-vortexiq-pro-20261204
+    loc: line 336
+    quote: '- Pre-Filters (Foam and Felt): wash at least once a month; replace every 3 months.'
+- task: Wash and replace the HEPA filter
+  steps:
+  - Wash the HEPA filter from time to time. Fit a new one at least once a year.
+  refs:
+  - src: levoit-vortexiq-pro-20261204
+    loc: line 337
+    quote: '- HEPA Filter: wash periodically and replace at least once a year.'
+sources:
+- levoit-gap-products-json
+- levoit-vortexiq-pro-20261204
+status: stub
+family: levoit-vortexiq-pro-family
+inherit_from_family: false
+accuracy: sourced

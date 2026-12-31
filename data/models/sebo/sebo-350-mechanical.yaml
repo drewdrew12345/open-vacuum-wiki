@@ -1,0 +1,104 @@
+kind: model
+id: sebo-350-mechanical
+brand: sebo
+family: sebo-mechanical
+name: SEBO 350 Mechanical
+model_number:
+  v: 91313AM
+  src: sebo-mech-manual
+  loc: line 963
+  quote: ' #91313AM 350 MECHANICAL - Dark Gray/Light Gray'
+  conf: high
+type: upright
+subtype: commercial
+region: US/CA
+variants:
+- label: Dark Gray/Light Gray
+  number:
+    v: 91313AM
+    src: sebo-mech-manual
+    loc: line 963
+    quote: ' #91313AM 350 MECHANICAL - Dark Gray/Light Gray'
+    conf: high
+inherit_from_family: true
+sources:
+- sebo-mech-manual
+- sebo-mech-parts
+status: partial
+consumables:
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    src: sebo-mech-parts
+    loc: line 50
+    quote: '                                           19                3                           30   50170ER    Exhaust filter'
+    v: 50170ER
+    conf: high
+- kind: filter
+  name: Pre-motor microfilter
+  part_number:
+    src: sebo-mech-parts
+    loc: line 51
+    quote: '                                                                                         31   5036AM     Pre-motor microfilter'
+    v: 5036AM
+    conf: high
+- kind: bag
+  name: Ultra filter bag
+  part_number:
+    src: sebo-mech-parts
+    loc: line 52
+    quote: '                                                                                         32   5093AM     Ultra filter bag'
+    v: 5093AM
+    conf: high
+- kind: belt
+  name: Belt 219 3M HTD
+  part_number:
+    src: sebo-mech-parts
+    loc: line 233
+    quote: '                                                                              122   5110        Belt 219 3M HTDII-6'
+    v: '5110'
+    conf: high
+- kind: belt
+  name: Belt 312 3M HTD
+  part_number:
+    src: sebo-mech-parts
+    loc: line 243
+    quote: 145                                                                    105    131   5379        Belt 312 3M HTDII-6
+    v: '5379'
+    conf: high
+parts:
+- category: other
+  name: Brush strip
+  part_number:
+    src: sebo-mech-parts
+    loc: line 231
+    quote: 139                                                                           120   2046        Brush strip
+    v: '2046'
+    conf: high
+- category: brush_roll
+  name: Brush roller 350
+  part_number:
+    src: sebo-mech-parts
+    loc: line 232
+    quote: '                                                                              121   50471ER     Brush roller 350'
+    v: 50471ER
+    conf: high
+maintenance:
+- task: Check the bag indicator
+  steps:
+  - Change the bag if the indicator turns orange and there is no clog.
+  refs:
+  - src: sebo-mech-manual
+    loc: line 572
+    quote: When the “bag full” warning indicator (4 - figure 15) turns
+  - src: sebo-mech-manual
+    loc: line 573
+    quote: orange, and there is not a clog, change the filter bag. To
+specs:
+  cord_length_ft:
+    v: '39'
+    unit: ft
+    src: sebo-mech-manual
+    loc: line 50
+    quote: Cord length               39 feet
+    conf: high

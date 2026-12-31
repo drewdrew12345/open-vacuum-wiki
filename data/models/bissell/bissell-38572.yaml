@@ -1,0 +1,73 @@
+kind: model
+tier: A
+id: bissell-38572
+brand: bissell
+name: BISSELL Little Green Max Pet Smartmix Portable Carpet Cleaner 38572
+model_number:
+  v: '38572'
+  conf: high
+  quote: Model No. 38572
+  src: bissell-wb-38572-20241209080651
+  loc: line 19
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-38572-20241209080651
+  loc: line 19 and title
+  quote: Model No. 38572
+  conf: high
+subtype: portable_spot
+specs:
+  solution_tank:
+    v: Automatically mixes formula and water
+    src: bissell-wb-38572-20241209080651
+    loc: line 37
+    quote: Automatically mixes formula and water for the right cleaning solution every time - no measuring required. Additionally, switch between the water only Rinse Mode or Max Clean Mode with formula and water to customize your cleaning experience.
+    conf: high
+    note: Rinse Mode uses water only. Max Clean Mode combines formula and water.
+  dirty_tank_capacity:
+    v: '32'
+    unit: oz
+    src: bissell-wb-38572-20241209080651
+    loc: lines 58 and 59, model line 52
+    quote: Dirty Tank Capacity 32 oz
+    conf: high
+  clean_tank_capacity:
+    v: '32'
+    unit: oz
+    src: bissell-wb-38572-20241209080651
+    loc: lines 60 and 61, model line 52
+    quote: Clean Tank Capacity 32 oz.
+    conf: high
+  weight_lb:
+    v: '8.2'
+    unit: lb
+    src: bissell-wb-38572-20241209080651
+    loc: lines 63 and 64, model line 52
+    quote: Weight 8.2 lbs
+    conf: high
+sources:
+- bissell-auto-sitemap
+- bissell-wb-38572-20241209080651
+- bissell-38572-guide-20261229-3
+status: stub
+family: bissell-38572-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Empty the dirty water tank
+  steps:
+  - Empty the tank when the water reaches MAX. Tilt the tank away from the machine to remove it, then lift off the lid.
+  refs:
+  - src: bissell-38572-guide-20261229-3
+    loc: line 230
+    quote: ' 1. Empty dirty water tank        2. Tilt and pull away dirty        3. Pull up on dirty tank lid to'
+  - src: bissell-38572-guide-20261229-3
+    loc: line 231
+    quote: ' when “MAX” full line is          water tank to remove from          remove.'
+  - src: bissell-38572-guide-20261229-3
+    loc: line 232
+    quote: ' reached. Do not allow water      machine.'
+  - src: bissell-38572-guide-20261229-3
+    loc: line 233
+    quote: ' level to exceed MAX full line.'

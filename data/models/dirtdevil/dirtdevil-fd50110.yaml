@@ -1,0 +1,44 @@
+kind: model
+tier: A
+id: dirtdevil-fd50110
+brand: dirtdevil
+name: Dirt Devil Enhance Carpet Washer FD50110
+model_number:
+  v: 'FD50110'
+  src: dirtdevil-live-fd50110-20261211
+  loc: line 84
+  quote: 'Model #:FD50110'
+  conf: high
+type: carpet_cleaner
+subtype: upright_extractor
+region: US
+specs:
+  weight_lb:
+    v: '10.2'
+    unit: lb
+    src: dirtdevil-auto-fd50110
+    loc: line 116, model line 95
+    quote: Cord Length 20 Ft   Weight 10.2 Lbs
+    conf: high
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: dirtdevil-auto-fd50110
+    loc: line 116, model line 95
+    quote: Cord Length 20 Ft   Weight 10.2 Lbs
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/enhance-trade-carpet-washer
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FD50110
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-fd50110
+- dirtdevil-live-fd50110-20261211
+status: stub
+family: dirtdevil-fd50110-family
+inherit_from_family: false
+accuracy: sourced

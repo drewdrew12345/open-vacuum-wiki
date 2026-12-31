@@ -1,0 +1,123 @@
+kind: model
+id: roborock-s8
+brand: roborock
+family: roborock-s8
+name: Roborock S8 (S80ULT)
+model_number:
+  v: S80ULT
+  src: roborock-s8-manual
+  loc: line 70
+  quote: '                        Robotic Vacuum Cleaner Model: S80ULT'
+  conf: high
+type: robot
+type_basis:
+  v: Robotic Vacuum Cleaner
+  src: roborock-s8-manual
+  loc: line 70
+  quote: '                        Robotic Vacuum Cleaner Model: S80ULT'
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs:
+  battery:
+    v: '5200'
+    unit: mAh
+    src: roborock-s8-manual
+    loc: line 376
+    quote: '                                                                                                                                                              14.4V/5200mAh (TYP)'
+    conf: high
+    note: Typical capacity.
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: roborock-s8-manual
+    loc: line 376
+    quote: '                                                                                                                                                              14.4V/5200mAh (TYP)'
+    conf: high
+    note: Battery voltage.
+  charge_time_h:
+    v: < 6
+    unit: h
+    src: roborock-s8-manual
+    loc: line 381
+    quote: '                                                                                                                                       Charging Time          < 6 hours'
+    conf: high
+consumables:
+- kind: filter
+  name: Washable Filter
+  standard_fit:
+    src: roborock-s8-manual
+    loc: line 359
+    quote: '                                                                                                                             C6   Washable Filter'
+    v: Washable Filter
+    conf: high
+  interval:
+    src: roborock-s8-manual
+    loc: line 360
+    quote: '                                                                                                                            * Clean every 2 weeks and replace every 6-12 months.'
+    v: 6-12 months
+    conf: high
+- kind: filter
+  name: Water Filter
+  standard_fit:
+    src: roborock-s8-manual
+    loc: line 109
+    quote: '          • White: Battery level ≥ 20%                     A3-1—WiFi Indicator Light             A7-2—Water Filter'
+    v: Water Filter
+    conf: high
+- kind: mop_pad
+  name: VibraRise Mop Cloth
+  standard_fit:
+    src: roborock-s8-manual
+    loc: line 399
+    quote: ' C8   VibraRise Mop Cloth                                                                                                              Charging Battery'
+    v: VibraRise Mop Cloth
+    conf: high
+  interval:
+    src: roborock-s8-manual
+    loc: line 401
+    quote: '* Clean after each use and replace every 3-6 months.                                                                                                          lithium-ion battery'
+    v: 3-6 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the washable filter
+  steps:
+  - Clean the filter every two weeks. Give it 24 hours to dry before refitting. Replace it every six to twelve months.
+  refs:
+  - src: roborock-s8-manual
+    loc: line 359
+    quote: '                                                                                                                             C6   Washable Filter'
+  - src: roborock-s8-manual
+    loc: line 360
+    quote: '                                                                                                                            * Clean every 2 weeks and replace every 6-12 months.'
+  - src: roborock-s8-manual
+    loc: line 377
+    quote: C6-3— Allow 24 hours for the filter to dry                        robot.                                                               Battery
+  - src: roborock-s8-manual
+    loc: line 379
+    quote: '      thoroughly and reinstall it.'
+- task: Clean the main brushes
+  steps:
+  - Every two weeks, wipe the main brushes with a damp cloth. Let them dry out of direct sunlight. Replace them every six to twelve months.
+  refs:
+  - src: roborock-s8-manual
+    loc: line 319
+    quote: 'Notes:                                                         C1   Main Brushes                                                  wheel.'
+  - src: roborock-s8-manual
+    loc: line 321
+    quote: '                                                              * Clean every 2 weeks and replace every 6-12 months.          Note: The omnidirectional wheel bracket cannot be removed.'
+  - src: roborock-s8-manual
+    loc: line 349
+    quote: hold the button and at the same time,                         • Main brush should be wiped down with a wet cloth and left         and then pour out the dirty water.
+  - src: roborock-s8-manual
+    loc: line 350
+    quote: '                                                                to dry away from direct sunlight.                           Note: To prevent blockage, only use clean water without any'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- roborock-s8-manual
+status: stub
+todo: []

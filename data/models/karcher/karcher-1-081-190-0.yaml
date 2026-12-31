@@ -1,0 +1,181 @@
+kind: model
+tier: A
+id: karcher-1-081-190-0
+brand: karcher
+name: Kärcher SE 6 Signature Line 1.081-190.0
+model_number:
+  v: 1.081-190.0
+  src: karcher-de-10811900-20261211
+  quote: 'Bestellnummer: 1.081-190.0'
+  conf: medium
+  loc: line 60
+type: carpet_cleaner
+sources:
+- karcher-accessory-64144980-de-20261230
+- karcher-int-10811900
+- karcher-de-10811900-20261211
+- karcher-accessory-28630000-at-20261230
+- karcher-accessory-28632210-de-20261230
+- karcher-accessory-28632340-de-20261230
+- karcher-accessory-28633060-at-20261230
+- karcher-accessory-28633160-de-20261230
+- karcher-accessory-28633560-de-20261230
+- karcher-accessory-28633580-at-20261230
+- karcher-accessory-28633590-at-20261230
+- karcher-accessory-28633600-de-20261230
+- karcher-accessory-28633700-at-20261230
+- karcher-accessory-28633710-at-20261230
+- karcher-accessory-28633740-de-20261230
+status: stub
+family: karcher-1-081-190-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '1000'
+    unit: W
+    src: karcher-de-10811900-20261211
+    loc: line 66, model line 60
+    quote: Nennleistungsaufnahme (W)     1000
+    conf: high
+  cord_length_ft:
+    v: '6'
+    unit: m
+    src: karcher-de-10811900-20261211
+    loc: line 73, model line 60
+    quote: Anschlusskabel (m)     6
+    conf: high
+  weight_kg:
+    v: '7.5'
+    unit: kg
+    src: karcher-de-10811900-20261211
+    loc: line 75, model line 60
+    quote: Gewicht ohne Zubehör (kg)     7.5
+    conf: high
+  clean_tank_capacity:
+    v: '4'
+    unit: L
+    src: karcher-int-10811900
+    loc: line 156, model line 118
+    quote: Fresh water container capacity (l)       4
+    conf: high
+  dirty_tank_capacity:
+    v: '4'
+    unit: L
+    src: karcher-int-10811900
+    loc: line 157, model line 118
+    quote: Dirty water container capacity (l)       4
+    conf: high
+  dimensions:
+    v: 424 x 320 x 466
+    unit: mm
+    src: karcher-int-10811900
+    loc: line 165, model line 118
+    quote: Dimensions (L × W × H) (mm)       424 x 320 x 466
+    conf: high
+consumables:
+- kind: filter
+  name: Flat pleated filter
+  part_number:
+    v: 6.414-498.0
+    src: karcher-accessory-64144980-de-20261230
+    loc: line 59, device list 1.081-190.0
+    quote: 'Bestellnummer: 6.414-498.0'
+    conf: high
+- kind: bag
+  name: Fleece filter bags KFI 657
+  part_number:
+    v: 2.863-371.0
+    src: karcher-accessory-28633710-at-20261230
+    loc: line 55, device list 1.081-190.0
+    quote: 'Artikelnummer: 2.863-371.0'
+    conf: high
+parts:
+- name: Switchable wet and dry floor nozzle
+  category: floor_tool
+  part_number:
+    v: 2.863-000.0
+    src: karcher-accessory-28630000-at-20261230
+    loc: line 55, device list 1.081-190.0
+    quote: 'Artikelnummer: 2.863-000.0'
+    conf: high
+- name: Dusting brush set
+  category: attachment
+  part_number:
+    v: 2.863-221.0
+    src: karcher-accessory-28632210-de-20261230
+    loc: line 59, device list 1.081-190.0
+    quote: 'Bestellnummer: 2.863-221.0'
+    conf: high
+- name: Drilling dust nozzle
+  category: attachment
+  part_number:
+    v: 2.863-234.0
+    src: karcher-accessory-28632340-de-20261230
+    loc: line 59, device list 1.081-190.0
+    quote: 'Bestellnummer: 2.863-234.0'
+    conf: high
+- name: Extra-long crevice tool
+  category: attachment
+  part_number:
+    v: 2.863-306.0
+    src: karcher-accessory-28633060-at-20261230
+    loc: line 55, device list 1.081-190.0
+    quote: 'Artikelnummer: 2.863-306.0'
+    conf: high
+- name: Car nozzle
+  category: attachment
+  part_number:
+    v: 2.863-316.0
+    src: karcher-accessory-28633160-de-20261230
+    loc: line 59, device list 1.081-190.0
+    quote: 'Bestellnummer: 2.863-316.0'
+    conf: high
+- name: Household kit with floor and upholstery nozzles
+  category: attachment
+  part_number:
+    v: 2.863-356.0
+    src: karcher-accessory-28633560-de-20261230
+    loc: line 59, device list 1.081-190.0
+    quote: 'Bestellnummer: 2.863-356.0'
+    conf: high
+- name: SE support handle
+  category: other
+  part_number:
+    v: 2.863-358.0
+    src: karcher-accessory-28633580-at-20261230
+    loc: line 55, device list 1.081-190.0
+    quote: 'Artikelnummer: 2.863-358.0'
+    conf: high
+- name: Upholstery extraction nozzle
+  category: upholstery_tool
+  part_number:
+    v: 2.863-359.0
+    src: karcher-accessory-28633590-at-20261230
+    loc: line 55, device list 1.081-190.0
+    quote: 'Artikelnummer: 2.863-359.0'
+    conf: high
+- name: Crevice extraction nozzle
+  category: attachment
+  part_number:
+    v: 2.863-360.0
+    src: karcher-accessory-28633600-de-20261230
+    loc: line 59, device list 1.081-190.0
+    quote: 'Bestellnummer: 2.863-360.0'
+    conf: high
+- name: Shoe cleaning attachment
+  category: attachment
+  part_number:
+    v: 2.863-370.0
+    src: karcher-accessory-28633700-at-20261230
+    loc: line 55, device list 1.081-190.0
+    quote: 'Artikelnummer: 2.863-370.0'
+    conf: high
+- name: Flexible crevice tool
+  category: attachment
+  part_number:
+    v: 2.863-374.0
+    src: karcher-accessory-28633740-de-20261230
+    loc: line 59, device list 1.081-190.0
+    quote: 'Bestellnummer: 2.863-374.0'
+    conf: high

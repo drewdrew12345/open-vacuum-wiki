@@ -1,0 +1,143 @@
+kind: model
+tier: A
+id: beko-vrr-62514-vb
+brand: beko
+name: Beko VRR 62514 VB
+model_number:
+  v: VRR 62514 VB
+  src: beko-oem-vrr-62514-vb-20261211
+  quote: '               VRR 62514 VB'
+  conf: high
+  loc: line 7
+type: robot
+sources:
+- beko-manua-ls-vc-p1
+- beko-oem-vrr-62514-vb-20261211
+status: stub
+type_basis:
+  quote: '               VRR 62514 VB'
+  src: beko-oem-vrr-62514-vb-20261211
+  loc: lines 7 and 1
+  v: Robot Vacuum Cleaner
+  conf: high
+family: beko-vrr-62514-vb-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  battery:
+    v: 3200
+    unit: mAh
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 281
+    quote: ' Nominal Values                                        14.4V         3200mAh'
+    conf: high
+  voltage_v:
+    v: 14.4
+    unit: V
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 281
+    quote: ' Nominal Values                                        14.4V         3200mAh'
+    conf: high
+  motor_power_w:
+    v: 50
+    unit: W
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 282
+    quote: ' Nominal Power                                         50 W'
+    conf: high
+  bin_capacity:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 285
+    quote: ' Dust Box Volume:                                      0.34 litres'
+    v: '0.34'
+    conf: high
+    unit: L
+  water_tank_capacity:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 286
+    quote: ' Water Tank Volume                                     0.25 litres'
+    v: '0.25'
+    conf: high
+    unit: L
+  runtime_min:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 279
+    quote: '                                                       Standard : 120 minutes'
+    v: '120'
+    conf: high
+    unit: min
+    note: Standard mode.
+  charge_time_h:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 275
+    quote: ' Charging Time                                         4-6 hours'
+    v: 4-6
+    conf: high
+    unit: h
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 542
+    quote: ' High Efficiency Filter (HEPA)      Once a week                     Once every 3 to 6 months'
+    v: High Efficiency Filter (HEPA)
+    conf: high
+  interval:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 542
+    quote: ' High Efficiency Filter (HEPA)      Once a week                     Once every 3 to 6 months'
+    v: Once every 3 to 6 months
+    conf: high
+- kind: filter
+  name: Primary filter
+  standard_fit:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 589
+    quote: 5. Clean the dust container, the primary filter and the sponge filter with water.
+    v: primary filter
+    conf: high
+- kind: filter
+  name: Sponge filter
+  standard_fit:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 589
+    quote: 5. Clean the dust container, the primary filter and the sponge filter with water.
+    v: sponge filter
+    conf: high
+- kind: bag
+  name: Dust bag
+  standard_fit:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 206
+    quote: '     Mopping tool      Cleaning Brush         Dust Bag                HEPA filter'
+    v: Dust Bag
+    conf: high
+- kind: mop_pad
+  name: Mopping cloth
+  standard_fit:
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 211
+    quote: '    Mopping cloth'
+    v: Mopping cloth
+    conf: high
+maintenance:
+- task: Maintain the HEPA filter
+  steps:
+  - Clean the HEPA filter weekly and replace it every three to six months.
+  refs:
+  - src: beko-oem-vrr-62514-vb-20261211
+    loc: line 541
+    quote: ' Part                               Care Frequency                  Replacement Time'
+  - src: beko-oem-vrr-62514-vb-20261211
+    loc: line 542
+    quote: ' High Efficiency Filter (HEPA)      Once a week                     Once every 3 to 6 months'
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    v: C1251B7
+    conf: high
+    src: beko-oem-vrr-62514-vb-20261211
+    loc: line 115
+    quote: • Use with C1251B7 batteries only.

@@ -1,0 +1,124 @@
+kind: model
+tier: A
+id: ecovacs-winbot-mini-2
+brand: ecovacs
+family: ecovacs-winbot-mini-2-family
+name: ECOVACS WINBOT mini 2
+model_number:
+  v: WINBOT mini 2
+  conf: high
+  quote: '"Edge cleaning distance as low as 1mm": Refers to the ECOVACS WINBOT mini 2 window cleaning robot''s closest edge cleaning distance of 1mm for its mop.'
+  src: ecovacs-winbot-mini-2-hk-20261223
+  loc: line 306
+type: robot
+type_basis:
+  v: window cleaning robot
+  conf: high
+  quote: '"Edge cleaning distance as low as 1mm": Refers to the ECOVACS WINBOT mini 2 window cleaning robot''s closest edge cleaning distance of 1mm for its mop.'
+  src: ecovacs-winbot-mini-2-hk-20261223
+  loc: line 306
+region: HK
+specs:
+  robot_body_height_mm:
+    v: 55
+    unit: mm
+    conf: high
+    note: Body height of the Hong Kong model. Check clearance around the window separately.
+    quote: '"NO.1": Refers to the ECOVACS WINBOT mini 2''s body height of 55mm, making it the thinnest among all generations of ECOVACS products.'
+    src: ecovacs-winbot-mini-2-hk-20261223
+    loc: line 307
+  window_grip_lab_max_pa:
+    v: 8000
+    unit: Pa
+    conf: high
+    note: Maximum fan suction in ECOVACS laboratory tests for the Hong Kong model. Actual performance may vary.
+    quote: '"8000Pa": Data sourced from ECOVACS laboratories. The ECOVACS WINBOT mini 2''s fan can achieve a maximum suction power of 8000Pa; actual use may vary.'
+    src: ecovacs-winbot-mini-2-hk-20261223
+    loc: line 314
+  mopping:
+    v: closest edge cleaning distance of 1mm for its mop
+    conf: high
+    quote: '"Edge cleaning distance as low as 1mm": Refers to the ECOVACS WINBOT mini 2 window cleaning robot''s closest edge cleaning distance of 1mm for its mop.'
+    src: ecovacs-winbot-mini-2-hk-20261223
+    loc: line 306
+  window_area_per_fill_lab:
+    v: up to 30㎡
+    conf: high
+    note: ECOVACS reports this upper limit for one tank of water in lab tests of the Hong Kong model. Actual coverage varies.
+    quote: '"50ml, 30㎡": Data sourced from ECOVACS laboratories. The ECOVACS WINBOT mini 2''s internal water tank can support cleaning up to 30㎡ of windows; actual use may vary.'
+    src: ecovacs-winbot-mini-2-hk-20261223
+    loc: line 312
+  edge_sensor_response_lab:
+    v: as little as 0.02 seconds
+    conf: high
+    note: ECOVACS measured the optocoupler’s response to a window edge in lab tests of the Hong Kong model. Actual response times vary.
+    quote: '"0.02s": Data sourced from ECOVACS laboratories. The ECOVACS WINBOT mini 2''s optocoupler sensor can react quickly in as little as 0.02 seconds to detect edges; actual use may vary.'
+    src: ecovacs-winbot-mini-2-hk-20261223
+    loc: line 316
+consumables:
+- kind: mop_pad
+  name: Wiping pad
+  standard_fit:
+    v: Wiping pad
+    conf: high
+    src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 157
+    quote: '                 ECOVACS WINBOT Cleaning Solution                                         Wiping pad'
+  replacement_name:
+    v: Mopping Pads for WINBOT mini 2
+    conf: high
+    src: ecovacs-winbot-mini-2-mopping-pad-20261230
+    loc: line 56
+    quote: Mopping Pads for WINBOT mini 2
+    note: "Pack of two pads."
+maintenance:
+- task: Wash the wiping pad
+  steps:
+  - Remove the pad, wash it in tap water and wring it out until it stops dripping.
+  - Replace it if it wears out or no longer sticks firmly to the holder.
+  refs:
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 458
+    quote: a. Replace Wiping pad                                                             b. Wash Wiping pad
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 459
+    quote: Remove the dirty wiping pad and attach a new one flatly within the                Remove the wiping pad. Wash it with tap water, and wring it
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 460
+    quote: wiping pad holder at the bottom of WINBOT.                                        thoroughly until the pad is not dripping before use.
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 476
+    quote: '                                                                                  * Regularly clean the wiping pad to extend its service life. If the wiping pad'
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 477
+    quote: '                                                                                  becomes worn or no longer adheres securely to the velcro, replace it with a new'
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 478
+    quote: '                                      Wide Side                                   one to achieve optimal cleaning performance.'
+- task: Clean the pad holder and sensors
+  steps:
+  - Brush dust off the hook-and-loop fastener. Keep water out of the pad holder.
+  - Wipe the spherical sensors with a dry cloth.
+  refs:
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 482
+    quote: '*If the velcro on the wiping pad holder is dusty, use a cleaning brush to'
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 483
+    quote: '  remove the dust. Do not wash with water to prevent water from entering'
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 484
+    quote: '  WINBOT''s bottom, which may cause damage.'
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 500
+    quote: 'After cleaning the driving wheel tracks, install the wiping pad and        Spherical Sensors: Wipe clean with a dry cloth to maintain their'
+  - src: ecovacs-winbot-mini-2-manual-20261230
+    loc: line 501
+    quote: resume cleaning tasks.                                                     sensitivity.
+sources:
+- ecovacs-winbot-mini-2-manual-20261230
+- ecovacs-winbot-mini-2-hk-20261223
+- ecovacs-winbot-mini-2-mopping-pad-20261230
+status: partial
+inherit_from_family: false
+accuracy: sourced

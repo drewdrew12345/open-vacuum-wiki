@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: numatic-epr170
+brand: numatic
+name: Numatic EPR170
+model_number:
+  v: EPR170
+  src: numatic-live-epr170-20261211
+  loc: line 130
+  quote: Built for professional performance, the EPR170 is a tough, versatile vacuum packed with smart, time-saving features.
+  conf: high
+type: canister
+region: UK/EU
+specs:
+  airflow_ls:
+    v: '48'
+    unit: l/s
+    src: numatic-auto-epr170
+    loc: line 156, model line 128
+    quote: Airflow      48 l/s
+    conf: high
+  weight_kg:
+    v: '8.1'
+    unit: kg
+    src: numatic-auto-epr170
+    loc: line 160, model line 128
+    quote: Weight      8.1 kg
+    conf: high
+  dimensions:
+    v: 360 mm x 370 mm x 390 mm
+    src: numatic-auto-epr170
+    loc: line 157, model line 128
+    quote: Dimensions      360 mm x 370 mm x 390 mm
+    conf: high
+  cord_length_ft:
+    v: '12.5'
+    unit: m
+    src: numatic-auto-epr170
+    loc: line 162, model line 128
+    quote: Power Cord      12.5 m
+    conf: high
+listed_attributes:
+- label: Cleaning Range
+  value: 31 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Capacity
+  value: 7.2 L
+- label: Suction
+  value: 1750 mm
+- label: Vacuum Motor
+  value: 1 x 420 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/epr170/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - EPR170
+sources:
+- numatic-auto-epr170
+- numatic-live-epr170-20261211
+status: stub
+family: numatic-epr170-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: 11" TriTex Filter
+  part_number:
+    v: '901607'
+    quote: '901607'
+    src: numatic-auto-epr170
+    loc: accessory card 1427
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 11″ TriTex Filter
+    quote: 11″ TriTex Filter
+    src: numatic-auto-epr170
+    loc: accessory card 1427
+    conf: high
+    note: "Available accessory."
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1CH
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-epr170
+    loc: accessory card 6880
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604015'
+    quote: '604015'
+    src: numatic-auto-epr170
+    loc: accessory card 6880
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-1CH HepaFlo Filter Bags
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-epr170
+    loc: accessory card 6880
+    conf: high
+    note: "Available accessory."

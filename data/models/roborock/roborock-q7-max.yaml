@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: roborock-q7-max
+brand: roborock
+name: Roborock Q7 Max
+model_number:
+  v: Q7 Max
+  src: roborock-auto-q7-max
+  loc: og:title
+  quote: Roborock Q7 Max Robot Vacuum and Mop with 4200 Pa Power Suction
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot
+  src: roborock-auto-catalogue
+  loc: store record 6710291529846
+  quote: Roborock Q7 Max Robot Vacuum and Mop with 4200 Pa Power Suction
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+region: US
+specs:
+  weight_lb:
+    v: '8.38'
+    src: roborock-auto-q7-max
+    loc: line 417, heading line 414, store record 6710291529846
+    quote: 'Robot Weight: 8.38 lbs.'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+  dimensions:
+    v: 13.90×13.78×3.80 inches
+    src: roborock-auto-q7-max
+    loc: line 418, heading line 414, store record 6710291529846
+    quote: 'Robot Dimensions: 13.90×13.78×3.80 inches'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5200 mAh
+    src: roborock-auto-q7-max
+    loc: line 419, heading line 414, store record 6710291529846
+    quote: 'Battery Type: 5200 mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail box Dimensions
+  value: 17.48×15.39×5.47 inches
+- label: Box Weight
+  value: 13.23 lbs.
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-q7-max
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Q7 Max
+sources:
+- roborock-auto-q7-max
+- roborock-auto-catalogue
+status: partial
+family: roborock-q7-max-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    src: roborock-gap-products-json
+    loc: store record 6565164089462
+    quote: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    conf: high

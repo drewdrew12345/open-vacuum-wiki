@@ -1,0 +1,59 @@
+kind: model
+tier: B
+id: eureka-ney100
+brand: eureka
+name: Eureka SpotClean NEY100
+model_number:
+  v: NEY100
+  src: eureka-auto-catalogue
+  loc: product Eureka SpotClean NEY100 – Stains Gone in a Snap.
+  quote: 'sku: NEY100'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: carpet_cleaner
+subtype: portable_spot
+type_basis:
+  v: portable spot cleaner
+  src: eureka-auto-ney100
+  loc: jsonld
+  quote: 'description: The Eureka SpotClean NEY100 is a portable spot cleaner for carpets, upholstery and stairs — stains gone in a snap.'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: machine type as printed in the product page's own description
+region: US
+specs:
+  cord_length_ft:
+    v: '16'
+    unit: ft
+    src: eureka-auto-ney100
+    loc: spec table
+    quote: 'Cord Length: 16 feet'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Dimensions (in) W*D*H
+  value: 18" x 16" x 13"
+- label: Color
+  value: Blue
+- label: Product Weight (lbs kg)
+  value: 12.23lbs
+- label: Water Tank Capacity
+  value: 50.7 oz
+- label: Hose Length
+  value: 5.5 feet
+- label: Warranty
+  value: 2 Year
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/ney100-portable-carpet-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEY100
+sources:
+- eureka-auto-catalogue
+- eureka-auto-ney100
+status: stub

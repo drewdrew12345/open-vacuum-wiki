@@ -1,0 +1,79 @@
+kind: model
+tier: A
+id: kenmore-31150
+brand: kenmore
+name: Kenmore Elite 31150
+model_number:
+  v: '31150'
+  src: kenmore-wb-02031150000
+  quote: NEW Item !| Item# 02031150000 | Model# 31150
+  conf: medium
+  loc: line 265
+type: upright
+type_basis:
+  v: Upright Vacuum Cleaner
+  src: kenmore-wb-02031150000
+  loc: line 265 and title
+  quote: NEW Item !| Item# 02031150000 | Model# 31150
+  conf: high
+sources:
+- kenmore-wb-02031150000
+- kenmore-wb-kcom-upright-2018
+- kenmore-manua-ls-vc
+- kenmore-31150-parts-pf129-20261229
+status: stub
+family: kenmore-31150-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '35'
+    conf: high
+    unit: ft
+    quote: 'Cord Length (Feet):     35'
+    src: kenmore-wb-02031150000
+    loc: line 293
+  weight_lb:
+    v: '21'
+    conf: high
+    unit: lb
+    quote: 'Item Weight (lbs.):     21'
+    src: kenmore-wb-02031150000
+    loc: line 298
+  motor_current_a:
+    v: '12'
+    conf: high
+    unit: A
+    quote: 'Number of Amps:     12'
+    src: kenmore-wb-02031150000
+    loc: line 306
+  cleaning_width_in:
+    v: "14"
+    unit: in
+    src: kenmore-wb-02031150000
+    loc: line 303
+    quote: "Cleaning Width (in.):     14"
+    conf: high
+  filtration:
+    v: "HEPA"
+    src: kenmore-wb-02031150000
+    loc: line 305
+    quote: "Filter Type:     HEPA"
+    conf: high
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: '02051001000'
+    src: kenmore-wb-02031150000
+    loc: line 323
+    quote: 'Bag Item Number:     02051001000'
+    conf: high
+- kind: bag
+  name: Type O HEPA bags, two-pack
+  part_number:
+    v: '53293'
+    src: kenmore-31150-parts-pf129-20261229
+    loc: line 127
+    quote: '53293'
+    conf: high

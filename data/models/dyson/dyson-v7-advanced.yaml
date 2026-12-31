@@ -1,0 +1,69 @@
+kind: model
+id: dyson-v7-advanced
+brand: dyson
+family: dyson-v7
+name: Dyson V7 Advanced cordless vacuum
+model_number:
+  v: V7 Advanced
+  src: dyson-v7-manual
+  loc: p.1
+  quote: V7 Advanced
+  conf: high
+type: stick
+type_basis:
+  v: cordless
+  src: dyson-v7-manual
+  loc: p.2
+  quote: The Dyson cordless
+  conf: medium
+  note: 'machine type as printed in the manual; the wiki files Dyson''s cordless wand vacuums under stick (the manual''s picture captions are column-split: ''The Dyson cordless … vacuum
+    drops into the wall dock'')'
+region: US
+variants: []
+specs:
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: dyson-v7-manual
+    loc: p.5
+    quote: A full charge will take approximately 4.5 hours.
+    conf: high
+consumables: []
+parts: []
+issues: []
+maintenance:
+- task: Charge the battery
+  interval: null
+  parts_needed: []
+  steps:
+  - Fully charge before first use, on the charger or in the dock.
+  - A full charge takes about 4.5 hours.
+  refs:
+  - src: dyson-v7-manual
+    loc: p.5
+    quote: A full charge will take approximately 4.5 hours.
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Emptying your bin” section (p.6) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: dyson-v7-manual
+    loc: p.6
+    quote: Emptying your bin
+- task: Clear clogs
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Clearing blockages” section (p.8) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: dyson-v7-manual
+    loc: p.8
+    quote: Clearing blockages
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dyson-v7-manual
+status: partial
+todo:
+- 'Visual manual: no part numbers, runtime or wattage in the text.'

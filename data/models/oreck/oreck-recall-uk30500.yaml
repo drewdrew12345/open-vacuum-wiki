@@ -1,0 +1,56 @@
+kind: model
+id: oreck-recall-uk30500
+brand: oreck
+family: oreck-uk30500-series
+name: Oreck Discover UK30500
+model_number:
+  v: UK30500
+  src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+  loc: line 10
+  quote: 'MODEL: UK30500                                                                                                                   2 pieces, the body and the handle.                  the power button facing away from the user.'
+  conf: high
+type: upright
+type_basis:
+  v: UPRIGHT VACUUM
+  src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+  loc: lines 601 and 7
+  quote: 'MODELO: UK30500'
+  conf: high
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: HEPA inner bags, six per pack
+  part_number:
+    src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 220
+    quote: '                                                       HEPA Oder Fighting Inner Bag, 6 Pack                                                 AK1LW6H'
+    v: AK1LW6H
+    conf: high
+- kind: bag
+  name: HEPA inner bags, three per pack
+  part_number:
+    src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 222
+    quote: '                                                       HEPA Oder Fighting Inner Bag, 3 Pack                                                 AK1LW3H'
+    v: AK1LW3H
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Check the disposable inner bag
+  steps:
+  - Check the inner bag at least monthly.
+  refs:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 111
+    quote: '                                                     properly.                                                                                            • Check the disposable inner bag at least once'
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: line 112
+    quote: '                                                                                                                                                            a month.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+status: stub

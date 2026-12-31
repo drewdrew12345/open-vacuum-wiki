@@ -1,0 +1,125 @@
+kind: model
+tier: A
+id: bissell-3631f
+brand: bissell
+name: BISSELL ProHeat 2X Revolution Pet
+model_number:
+  v: 3631F
+  conf: high
+  quote: Model Number 3631F
+  src: bissell-au-3631f-20261211
+  loc: line 130
+type: carpet_cleaner
+sources:
+- bissell-au-products-p3
+- bissell-au-3631f-20261211
+- bissell-3631f-guide-20261230-59
+- bissell-au-products-p1
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-3631f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-3631f-20261211
+    loc: line 131, model line 130
+    quote: Water Tank Capacity 3.7L
+    conf: high
+consumables:
+- kind: belt
+  name: Brush belt
+  part_number:
+    v: '1611130'
+    src: bissell-au-3631f-20261211
+    loc: line 544
+    quote: '1611130'
+    conf: high
+- kind: belt
+  name: Flat pump belt
+  part_number:
+    v: '1606428'
+    src: bissell-au-3631f-20261211
+    loc: line 552
+    quote: '1606428'
+    conf: high
+- kind: belt
+  name: Cogged pump belt
+  part_number:
+    v: '1611129'
+    src: bissell-au-3631f-20261211
+    loc: line 560
+    quote: '1611129'
+    conf: high
+parts:
+- name: Brush roll assembly
+  category: brush_roll
+  part_number:
+    v: '1613166'
+    src: bissell-au-3631f-20261211
+    loc: line 584
+    quote: '1613166'
+    conf: high
+- name: Spraying crevice tool
+  category: attachment
+  part_number:
+    v: '2036655'
+    src: bissell-au-products-p1
+    loc: store record 1707843420212, fit list
+    quote: '2036655'
+    conf: high
+  notes: 'Store title: Spraying Crevice Tool (2036655)'
+- name: Dirt tank cap
+  category: other
+  part_number:
+    v: '1606413'
+    src: bissell-au-products-p2
+    loc: store record 8159965675764, fit list
+    quote: '1606413'
+    conf: high
+  notes: 'Store title: Dirt Tank Cap for ProHeat 2x Revolution'
+- name: Hose assembly, 10 ft
+  category: hose
+  part_number:
+    v: '1612906'
+    src: bissell-au-products-p3
+    loc: store record 4497432248372, fit list
+    quote: '1612906'
+    conf: high
+  notes: 'Store title: Revolution Hose Assembly, 10ft'
+maintenance:
+- task: Rinse out formula
+  steps:
+  - Rinse the clean tank, refill with warm tap water and tighten the cap. On carpet, make passes while holding the trigger for 15 seconds. Release it and extract the water.
+  refs:
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 310
+    quote: '                                                                                                         1. Rinse out the clean water tank to remove formula. Fill tank with warm tap water. Twist cap back'
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 311
+    quote: '                                                                                                         on tightly.'
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 312
+    quote: '                                                                                                         2. Turn machine ON and press trigger for 15 seconds while making back and forth passes on a section'
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 313
+    quote: ' Switch between dry      Dry Cleaning                   Wet Cleaning                                     of carpet. Release the trigger and extract the water. See above to clean the dirty water tank.'
+- task: Clear the nozzle and brush rolls
+  steps:
+  - Press both releases and lift the cover. Rinse the nozzle and use the cleaning tool on blockages. Comb debris out of the rollers and click both sides of the cover shut.
+  refs:
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 320
+    quote: '                                                                                                          1. Press two release buttons      2. Rinse the nozzle. Use the       3. Reinstall cover by pushing'
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 321
+    quote: ' Emptying the Dirt Bin                                                                                    and lift up to remove cover.      clean out tool to unclog debris.   down until both sides click.'
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 322
+    quote: ' 1. Twist dirt bin to open. Empty debris into a garbage bin.                                                                                Use the comb to brush out'
+  - src: bissell-3631f-guide-20261230-59
+    loc: line 323
+    quote: ' 2. Rinse dirt bin. Let dry completely before reinstalling.                                                                                 debris from the brush rolls.'

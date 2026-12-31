@@ -1,0 +1,44 @@
+kind: model
+tier: A
+id: bissell-bg9100nm
+brand: bissell
+name: Bissell Commercial BG9100NM Battery Sweeper
+model_number:
+  v: BG9100NM
+  src: bissell-comm-bg9100nm-spec-20261121
+  loc: p.1
+  quote: '    • Item Number BG9100NM - Nickel-Metal-Hydride Battery'
+  conf: high
+type: sweeper
+region: US
+sources:
+- bissell-comm-bg9100nm-spec-20261121
+- bissell-comm-bg9100nm-page-20261121
+- bissell-comm-col-sweepers
+- bissell-comm-bg9100nm-page-20261127
+status: stub
+family: bissell-commercial-sweeper
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: Bissell Commercial BG9100NM 12" Battery Sweeper Specification Sheet
+  src: bissell-comm-bg9100nm-page-20261127
+  loc: line 173
+  v: Battery Sweeper
+  conf: high
+specs:
+  battery:
+    quote: '    • Item Number BG9100NM - Nickel-Metal-Hydride Battery'
+    src: bissell-comm-bg9100nm-spec-20261121
+    loc: line 41
+    v: Nickel-Metal-Hydride
+    conf: high
+consumables:
+- kind: belt
+  name: Geared drive belt
+  standard_fit:
+    src: bissell-comm-bg9100nm-spec-20261121
+    loc: line 29
+    quote: '    • Non slip geared belt'
+    v: Non slip geared belt
+    conf: high

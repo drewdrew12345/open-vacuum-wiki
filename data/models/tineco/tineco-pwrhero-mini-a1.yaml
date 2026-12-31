@@ -1,0 +1,108 @@
+kind: model
+id: tineco-pwrhero-mini-a1
+brand: tineco
+family: tineco-pwrhero-mini-a1-series
+name: Tineco PWRHERO Mini A1
+model_number:
+  v: PWRHERO MINI A1
+  src: tineco-p4-zb1980d-01-mini-a1
+  quote: '      Product                 PWRHERO MINI A1'
+  conf: high
+  loc: line 365
+type: handheld
+type_basis:
+  v: Hand Vac
+  src: tineco-p4-zb1980d-01-mini-a1
+  loc: lines 1 and 7
+  quote: '    PWRHERO MINI A1'
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '50'
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 369
+    quote: '      Rated Power             50W'
+    conf: high
+    unit: W
+  voltage_v:
+    v: '10.8'
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 367
+    quote: '      Voltage                 10.8V'
+    conf: high
+    unit: V
+  battery:
+    v: '1500'
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 373
+    quote: '      Battery                 1500mAh'
+    conf: high
+    unit: mAh
+  dust_cup_capacity:
+    v: '0.2'
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 371
+    quote: EN    Dustbin Capacity        0.2L
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: Mesh filter
+  standard_fit:
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 311
+    quote: '     • For optimal performance, wash and dry the mesh filter and HEPA bi-'
+    v: mesh filter
+    conf: high
+  interval:
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 312
+    quote: '       weekly, replacing both parts every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 311
+    quote: '     • For optimal performance, wash and dry the mesh filter and HEPA bi-'
+    v: HEPA
+    conf: high
+  interval:
+    src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 312
+    quote: '       weekly, replacing both parts every 6 months.'
+    v: 6 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the mesh and HEPA filters
+  steps:
+  - Separate the HEPA filter from the mesh filter. Wash both with water every two weeks and let them air-dry completely. Replace both every six months.
+  refs:
+  - src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 311
+    quote: '     • For optimal performance, wash and dry the mesh filter and HEPA bi-'
+  - src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 312
+    quote: '       weekly, replacing both parts every 6 months.'
+  - src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 348
+    quote: '                Remove HEPA from the mesh filter, clean with'
+  - src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 349
+    quote: '                the hair cleaning tool. Or wash both parts'
+  - src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 350
+    quote: '                with water and air dry completely if necessary'
+  - src: tineco-p4-zb1980d-01-mini-a1
+    loc: line 351
+    quote: '                (recommended every two weeks).'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb1980d-01-mini-a1
+status: stub

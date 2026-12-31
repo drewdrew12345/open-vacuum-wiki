@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: vacmaster-vza0708p
+brand: vacmaster
+name: Vacmaster VZA0708P
+model_number:
+  v: VZA0708P
+  src: vacmaster-vza0708p-manual-20261211
+  quote: '     Model Number                                                                         VZA0708P'
+  conf: high
+  loc: line 394
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vza0708p-manual-20261211
+specs:
+  weight_kg:
+    v: '6.6'
+    unit: kg
+    src: vacmaster-vza0708p-manual-20261211
+    loc: line 398
+    quote: '     Net Weight                                                                                 6.6kg'
+    conf: high
+  motor_power_w:
+    v: '720'
+    unit: W
+    conf: high
+    quote: '     Power Input                                                                                720W'
+    src: vacmaster-vza0708p-manual-20261211
+    loc: line 396
+  voltage_v:
+    v: 220-240
+    unit: V
+    src: vacmaster-vza0708p-manual-20261211
+    loc: line 395
+    quote: '     Motor                                                                           220-240V~50Hz'
+    conf: high
+    note: "Motor supply."
+  tank_capacity_gal:
+    v: '8'
+    unit: L
+    src: vacmaster-vza0708p-manual-20261211
+    loc: line 397
+    quote: '     Tank Volume                                                                                   8L'
+    conf: high
+  sound_dba:
+    src: vacmaster-vza0708p-manual-20261211
+    loc: line 400
+    quote: '     Sound Pressure Level                                                    67dB(A), Uncertainty 2dB'
+    v: '67'
+    conf: high
+    unit: dB
+    note: Sound pressure level. Uncertainty is 2 dB.
+status: stub
+family: vacmaster-vza0708p-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: vacmaster-vza0708p-manual-20261211
+    loc: line 195
+    quote: '      3   Rear Wheel              11   Floor Nozzle Storage        19 Pre-filter (pre-installed)'
+    v: Pre-filter
+    conf: high
+- kind: filter
+  name: Exhaust Filter
+  standard_fit:
+    src: vacmaster-vza0708p-manual-20261211
+    loc: line 199
+    quote: '      5   Suction Inlet Port     13 Power Cable                    21 Exhaust Filter (pre-installed)'
+    v: Exhaust Filter
+    conf: high
+maintenance:
+- task: Clean the collection tank
+  steps:
+  - Remove debris after each use. Let the tank dry before refitting the power head. Avoid cleaning agents and solvents.
+  refs:
+  - src: vacmaster-vza0708p-manual-20261211
+    loc: line 285
+    quote: '     2) Clear all dirt or debris from the collection tank after each use. Allow to dry before replacing the'
+  - src: vacmaster-vza0708p-manual-20261211
+    loc: line 286
+    quote: '        power head. Do not use cleaning agents or solvents; these may damage the appliance.'

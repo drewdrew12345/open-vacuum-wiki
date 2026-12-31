@@ -1,0 +1,89 @@
+kind: model
+tier: A
+id: eufy-robovac-30
+brand: eufy
+family: eufy-robovac-30
+name: eufy RoboVac 30
+model_number:
+  v: RoboVac 30
+  src: eufy-robovac-30-manual-en
+  quote: '                        RoboVac 30 (T2116)'
+  conf: high
+  loc: line 2
+type: robot
+subtype: robot_vacuum
+aliases:
+- v: T2116
+  src: eufy-robovac-30-manual-en
+  quote: '                        RoboVac 30 (T2116)'
+  conf: high
+  loc: line 2
+specs:
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: eufy-robovac-30-manual-en
+    loc: line 637
+    quote: '                                                                                                                  Dust Collector Capacity          0.6 L'
+    conf: high
+    note: Dust collector capacity in the English specifications.
+  battery:
+    src: eufy-robovac-30-manual-en
+    loc: line 636
+    quote: '                                                                                                                                                   Li-ion 2600 mAh'
+    v: Li-ion 2600 mAh
+    conf: high
+  voltage_v:
+    src: eufy-robovac-30-manual-en
+    loc: line 634
+    quote: '                                                                                                                                                   DC 14.4 V'
+    v: '14.4'
+    conf: high
+    unit: V
+  runtime_min:
+    src: eufy-robovac-30-manual-en
+    loc: line 638
+    quote: Error Tones                                                                                                       Cleaning Time                    Max. 100 mins
+    v: '100'
+    conf: high
+    unit: min
+    note: Maximum cleaning time.
+sources:
+- eufy-robovac-30-manual-en
+status: stub
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: eufy-robovac-30-manual-en
+    loc: line 195
+    quote: '                                                  Pre-filter'
+    v: Pre-filter
+    conf: high
+- kind: filter
+  name: High-performance filter
+  standard_fit:
+    src: eufy-robovac-30-manual-en
+    loc: line 200
+    quote: '                                               High-performance filter              1                         6               Adjust time'
+    v: High-performance filter
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: eufy-robovac-30-manual-en
+    loc: line 202
+    quote: '                                               Foam filter                          2                                         Cleaning mode'
+    v: Foam filter
+    conf: high
+maintenance:
+- task: Maintain the filters and rolling brush
+  steps:
+  - Clean the filters and the rolling brush each week. Replace the filters every two months and the rolling brush every six to twelve months.
+  refs:
+  - src: eufy-robovac-30-manual-en
+    loc: line 514
+    quote: ' Filters              Once every week         Every 2 months'
+  - src: eufy-robovac-30-manual-en
+    loc: line 515
+    quote: ' Rolling Brush        Once every week         Every 6-12 months                                  Put the filters and pre-filter back together in the dust collector.'

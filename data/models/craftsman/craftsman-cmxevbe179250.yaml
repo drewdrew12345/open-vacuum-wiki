@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: craftsman-cmxevbe179250
+brand: craftsman
+name: "CRAFTSMAN CMXEVBE179250"
+model_number:
+  v: "CMXEVBE179250"
+  src: "craftsman-cmxevbe179250-manual-20261218"
+  loc: "line 971"
+  quote: "                                     Model Number: CMXEVBE179250"
+  conf: "high"
+  retrieved: "2026-12-18"
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: "craftsman-cmxevbe179250-manual-20261218"
+  loc: "lines 971 and 6"
+  quote: "                                     Model Number: CMXEVBE179250"
+  conf: "high"
+  retrieved: "2026-12-18"
+sources:
+- craftsman-cmxevbe179250-manual-20261218
+status: stub
+family: craftsman-cmxevbe179250-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 5
+    unit: "gal"
+    src: "craftsman-cmxevbe179250-manual-20261218"
+    loc: "line 970"
+    quote: "                                        5 Gallon (18 Liter) Wet/Dry Vac"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Tank capacity."
+  voltage_v:
+    v: 120
+    unit: "V"
+    src: "craftsman-cmxevbe179250-manual-20261218"
+    loc: "line 972"
+    quote: "                                  Electrical Rating: 120 V~ 8.5 A 60 Hz"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Supply voltage."
+  motor_current_a:
+    v: 8.5
+    unit: "A"
+    src: "craftsman-cmxevbe179250-manual-20261218"
+    loc: "line 972"
+    quote: "                                  Electrical Rating: 120 V~ 8.5 A 60 Hz"
+    conf: "high"
+    retrieved: "2026-12-18"
+  blower:
+    v: true
+    src: "craftsman-cmxevbe179250-manual-20261218"
+    loc: "line 806"
+    quote: "    Your Vac features a Blowing Port. It can blow sawdust and"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Has a blowing port."
+consumables:
+- kind: filter
+  name: Replacement filter sold by stock number
+  part_number:
+    src: craftsman-cmxevbe179250-manual-20261218
+    loc: line 255
+    quote: '                                                                CMXZVBE38741.'
+    v: CMXZVBE38741
+    conf: high
+    note: "Retail stock number in the unpacking instructions."
+- kind: filter
+  name: Filter in the repair parts diagram
+  part_number:
+    src: craftsman-cmxevbe179250-manual-20261218
+    loc: line 1018
+    quote: '    16 CMXZVBE38754 Filter'
+    v: CMXZVBE38754
+    conf: high
+    note: "Repair part number for the filter. The stock number in the unpacking instructions is different."
+maintenance:
+- task: Dry the filter
+  steps:
+  - Let the filter dry before storing the vacuum or picking up dry debris.
+  refs:
+  - src: craftsman-cmxevbe179250-manual-20261218
+    loc: line 922
+    quote: '    Be sure to dry the Filter before storing or picking up dry         with a cloth dampened with warm water and mild soap.'
+  - src: craftsman-cmxevbe179250-manual-20261218
+    loc: line 923
+    quote: '    debris.                                                            To clean the Drum:'

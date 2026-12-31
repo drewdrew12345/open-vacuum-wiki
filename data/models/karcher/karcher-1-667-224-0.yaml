@@ -1,0 +1,117 @@
+kind: model
+tier: A
+id: karcher-1-667-224-0
+brand: karcher
+name: Kärcher NT 70/2 Me Classic 1.667-224.0
+model_number:
+  v: 1.667-224.0
+  src: karcher-pi-16672240-20261211
+  loc: line 8
+  quote: Order no.                                       1.667-224.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-16672240-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                       1.667-224.0
+  conf: high
+family: karcher-1-667-224-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-16672240
+- karcher-pi-16672240-20261211
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-16672240-20261211
+    loc: line 21
+    quote: 'Voltage                            V            220 – 240                              Quantity of suction tubes: 2 Piece(s)'
+    conf: high
+  motor_power_w:
+    v: '2300'
+    unit: W
+    src: karcher-pi-16672240-20261211
+    loc: line 27
+    quote: 'Rated input power                  W            max. 2300                              Cartridge filter: Paper'
+    conf: high
+    note: "Maximum."
+  sound_dba:
+    v: '76'
+    unit: dBA
+    src: karcher-pi-16672240-20261211
+    loc: line 30
+    quote: Sound pressure level               dB(A)        76                                     Moisture-resistant filter basket
+    conf: high
+  weight_kg:
+    v: '18.5'
+    unit: kg
+    src: karcher-pi-16672240-20261211
+    loc: line 32
+    quote: Weight without accessories         kg           18.5
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 580 × 510 × 850
+    unit: mm
+    src: karcher-pi-16672240-20261211
+    loc: line 34
+    quote: Dimensions (L × W × H)             mm           580 × 510 × 850
+    conf: high
+  sealed_pressure:
+    src: karcher-pi-16672240-20261211
+    loc: line 24
+    quote: 'Vacuum                             mbar / kPa 225 / 22.5                               Dry floor nozzle: 360 mm'
+    v: '225'
+    conf: high
+    unit: mbar
+  tank_capacity_gal:
+    v: '70'
+    unit: L
+    src: karcher-int-16672240
+    loc: line 143, model line 119
+    quote: Container capacity (l)       70
+    conf: high
+  cord_length_ft:
+    v: '7.5'
+    unit: m
+    src: karcher-int-16672240
+    loc: line 147, model line 119
+    quote: Cable length (m)       7,5
+    conf: high
+status: stub
+consumables:
+- kind: filter
+  name: Paper cartridge filter
+  part_number:
+    src: karcher-pi-16672240-20261211
+    loc: line 72
+    quote: Cartridge filter, paper                             1 6.907-038.0   Paper cartridge filter (M BIA-C dust class M), suitable as a main filter for dry and wet pick up.      
+    v: 6.907-038.0
+    conf: high
+- kind: filter
+  name: Filter basket
+  part_number:
+    src: karcher-pi-16672240-20261211
+    loc: line 107
+    quote: Filter basket NT, NT 50/2, NT 70/2, NT 90/2         9 9.771-117.0   Filter basket made from hard-wearing PE fleece material. Suitable for all twin-motor wet and dry       
+    v: 9.771-117.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags, 5 per pack
+  part_number:
+    src: karcher-pi-16672240-20261211
+    loc: line 95
+    quote: Fleece filter bags, 5 Piece(s), NT 65, NT 70, NT    7 2.885-753.0   Tear-resistant fleece filter bags of dust class M, suitable for Kärcher wet and dry vacuum cleaners.   
+    v: 2.885-753.0
+    conf: high
+- kind: bag
+  name: Paper filter bags, 5 per pack
+  part_number:
+    src: karcher-pi-16672240-20261211
+    loc: line 103
+    quote: Paper filter bags, 5 Piece(s), NT 48, NT 65, NT     8 6.904-285.0   Premium 3-layer paper filter bags of dust class M, suitable for Kärcher wet and dry vacuum             
+    v: 6.904-285.0
+    conf: high

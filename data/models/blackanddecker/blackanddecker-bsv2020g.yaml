@@ -1,0 +1,125 @@
+kind: model
+tier: B
+id: blackanddecker-bsv2020g
+brand: blackanddecker
+name: BLACK+DECKER POWERSERIES Extreme Cordless Stick Vacuum Cleaner BSV2020G
+model_number:
+  v: BSV2020G
+  src: blackanddecker-auto-catalogue
+  loc: product POWERSERIES Extreme Cordless Stick Vacuum Cleaner
+  quote: 'sku: BSV2020G'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: blackanddecker-auto-catalogue
+  loc: product POWERSERIES Extreme Cordless Stick Vacuum Cleaner
+  quote: 'product_type: Stick Vacuum'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bsv2020g
+    loc: spec table
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '10.9'
+    unit: lb
+    src: blackanddecker-auto-bsv2020g
+    loc: spec table
+    quote: 'Weight: 10.9 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '55'
+    unit: min
+    src: blackanddecker-auto-bsv2020g
+    loc: spec table
+    quote: 'Run Time: 55 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '650'
+    unit: ml
+    src: blackanddecker-auto-bsv2020g
+    loc: spec table
+    quote: 'Dustbin Capacity: 650 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: BSVF1
+    src: blackanddecker-auto-bsv2020g
+    loc: spec table
+    quote: 'Replacement Filter: BSVF1'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Battery Qty
+  value: '1'
+- label: Battery Amp Hours
+  value: 2 Ah
+- label: Charger Included
+  value: 'Yes'
+- label: Charger Type
+  value: Wall Mountable Charging Base
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911676205
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 27.8 IN
+- label: Length
+  value: 12.4 IN
+- label: Width
+  value: 6.4 IN
+- label: Voltage
+  value: 20 V
+- label: Watt Hours
+  value: '40'
+- label: Crevice Tools
+  value: 'Yes'
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Anti-tangle Bar
+  value: 'Yes'
+- label: Upholstery Brush
+  value: 'Yes'
+- label: Converts To Handheld
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bsv2020g
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BSV2020G
+sources:
+- blackanddecker-auto-bsv2020g
+- blackanddecker-auto-catalogue
+status: partial

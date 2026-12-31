@@ -1,0 +1,451 @@
+kind: model
+tier: A
+id: roborock-qrevo-s-pro
+brand: roborock
+name: Roborock Qrevo S Pro Robot Vacuum and Mop - 18,500 Pa Suction & Multifunctional Dock
+model_number:
+  v: Qrevo S Pro
+  src: roborock-auto-catalogue
+  loc: store record 8004657971318
+  quote: Roborock Qrevo S Pro Robot Vacuum and Mop - 18,500 Pa Suction & Multifunctional Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: Qrevo S Pro is the product name. The store uses a separate stock code.
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot
+  src: roborock-auto-catalogue
+  loc: store record 8004657971318
+  quote: Roborock Qrevo S Pro Robot Vacuum and Mop - 18,500 Pa Suction & Multifunctional Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 13.8 x 13.9 x 3.8 in
+    src: roborock-auto-qrevo-s-pro
+    loc: line 407, heading line 403, store record 8004657971318
+    quote: 'Robot Dimensions: 13.8 x 13.9 x 3.8 in'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5200 mAh
+    src: roborock-auto-qrevo-s-pro
+    loc: line 408, heading line 403, store record 8004657971318
+    quote: 'Battery Capacity: 5200 mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 22.1 x 15.3 x 17.0 in
+- label: Dock Dimensions
+  value: 13.4 x 19.2 x 20.4 in
+- label: Net Weight (Robot + Dock)
+  value: 25.6 ± 0.7 lb
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-qrevo-s-pro-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Qrevo S Pro
+sources:
+- roborock-auto-catalogue
+- roborock-auto-qrevo-s-pro
+- roborock-qrevo-s-pro-guide-20261230-8
+status: stub
+family: roborock-qrevo-s-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable dust bin filter
+  standard_fit:
+    v: Washable Filter
+    conf: high
+    src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 148
+    quote: '                                                   A2-10—Cliff Sensors                              A6-4—Washable Filter'
+  interval:
+    v: 6-12 months
+    conf: high
+    src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 378
+    quote: '                                                                                                                       * Clean every 2 weeks and replace every 6-12 months.'
+- kind: mop_pad
+  name: Mop cloths
+  standard_fit:
+    v: Mop Cloths
+    conf: high
+    src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 147
+    quote: '                                                   A2-9—Mop Cloths                                  A6-3—Filter Latch'
+  interval:
+    v: 1-3 months
+    conf: high
+    src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 390
+    quote: '     the bearing.                                          D4   Main Wheels                                            * Clean as required and replace every 1-3 months.'
+- kind: bag
+  name: Disposable dock bag
+  standard_fit:
+    v: Disposable Dust Bag
+    conf: high
+    src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 405
+    quote: ' D8   Robot Sensors                                                D12 Replacing Disposable Dust Bag                          Basic Parameters'
+- kind: filter
+  name: Dock cleaning tray filter
+  standard_fit:
+    v: Cleaning Tray Filter
+    conf: high
+    src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 185
+    quote: A2-5—Main Brush Cover                                                                               A9-18—Cleaning Tray Filter
+maintenance:
+- task: Empty and rinse the dust bin
+  steps:
+  - Switch off and unplug before maintenance. Open the robot lid, press the bin catch and lift the bin out. Take the filter out and empty the bin.
+  - Use clean water alone. Fill the bin, refit the filter, shake gently and pour out the water. Dry both pieces completely for at least 24 hours before refitting.
+  refs:
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 361
+    quote: • The product must be switched off and the plug must      • Do not use corrosive cleaning fluid or disinfectant to
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 362
+    quote: '  be removed from socket outlet before cleaning or          clean the main brush.                                      D5-3—Fill the dustbin with clean water and'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 363
+    quote: '  maintaining the product.                                                                                                  reinstall the washable filter. Gently'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 354
+    quote: '                                                                                                                       D5-1—Open the top cover of the robot and'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 356
+    quote: '                                                                                                                            press the dustbin latch to take out'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 357
+    quote: '                                                          Notes:                                                            the dustbin.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 359
+    quote: '                                                            cloth. If the main brush is wet, air-dry it away from      D5-2—Remove the washable filter and empty'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 360
+    quote: 'Notes:                                                      direct sunlight.                                                the dustbin.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 366
+    quote: '                                                           D2   Side Brush                                                  shake the dustbin, and then pour out'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 367
+    quote: '  immediately.                                            * Clean monthly and replace every 3-6 months.                     the dirty water.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 368
+    quote: '                                                          D2-1—Turn over the robot, unscrew the                        Note: To prevent blockage, only use clean water without'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 369
+    quote: ' D1   Main Brush                                               side brush, then remove and clean it.                   any cleaning liquid.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 372
+    quote: '                                                          D2-2—Align the central groove with the raised                D5-4—Allow at least 24 hours for the dustbin'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 373
+    quote: D1-1—Main Brush Cover                                          position on the robot and tighten the                        and washable filter to dry thoroughly
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 374
+    quote: D1-2—Main Brush Cover Latches                                  screw to reinstall the side brush.                           before reinstalling them.
+- task: Rinse the washable filter every two weeks
+  steps:
+  - Remove the filter, rinse it several times and tap out the dirt. Keep fingers, brushes and sharp objects off the filter surface.
+  - Allow at least 24 hours for complete drying before refitting. Replace the filter every 6–12 months.
+  refs:
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 376
+    quote: D1-4—Main Brush Caps                                       D3   Omnidirectional Wheel                                   D6   Washable Filter
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 378
+    quote: '                                                                                                                       * Clean every 2 weeks and replace every 6-12 months.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 380
+    quote: D1-6—Turn over the robot and press the                    D3-1—Use a tool, such as a small screwdriver,                D6-1—Remove the filter.
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 381
+    quote: '     two latches inwards to remove the                         to pry out the axle slowly and take                     D6-2—Rinse the filter repeatedly and tap it'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 382
+    quote: '     main brush cover.                                         out the wheel.                                               to remove as much dirt as possible.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 383
+    quote: 'D1-7—Pull out the main brush and remove                   Note: The omnidirectional wheel bracket cannot be removed.   Note: Do not touch the surface of the filter with hands,'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 384
+    quote: '     the main brush bearing. Rotate the                                                                                brushes, or sharp objects to avoid potential damage.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 386
+    quote: '     main brush caps in the direction as                       water to remove any hair and dirt.                      D6-3—Allow at least 24 hours for the filter to'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 387
+    quote: '     shown in the diagram to remove them,                      Air-dry, reinstall, and press the wheel                      dry thoroughly before reinstalling it.'
+- task: Clear the main brush every two weeks
+  steps:
+  - Switch off and unplug first. Turn the robot over, squeeze the two catches inward and lift off the cover. Remove the roller and bearing, then twist off the end caps.
+  - Clear hair and dirt from both ends and the bearing. If you wipe the brush with a wet cloth, air-dry it out of direct sunlight. Avoid corrosive cleaners and disinfectants.
+  - Refit the brush and engage all four cover teeth before pressing the cover until it clicks. Replace the brush every 6–12 months.
+  refs:
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 361
+    quote: • The product must be switched off and the plug must      • Do not use corrosive cleaning fluid or disinfectant to
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 362
+    quote: '  be removed from socket outlet before cleaning or          clean the main brush.                                      D5-3—Fill the dustbin with clean water and'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 363
+    quote: '  maintaining the product.                                                                                                  reinstall the washable filter. Gently'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 369
+    quote: ' D1   Main Brush                                               side brush, then remove and clean it.                   any cleaning liquid.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 371
+    quote: '* Clean every 2 weeks and replace every 6-12 months.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 380
+    quote: D1-6—Turn over the robot and press the                    D3-1—Use a tool, such as a small screwdriver,                D6-1—Remove the filter.
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 381
+    quote: '     two latches inwards to remove the                         to pry out the axle slowly and take                     D6-2—Rinse the filter repeatedly and tap it'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 382
+    quote: '     main brush cover.                                         out the wheel.                                               to remove as much dirt as possible.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 383
+    quote: 'D1-7—Pull out the main brush and remove                   Note: The omnidirectional wheel bracket cannot be removed.   Note: Do not touch the surface of the filter with hands,'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 384
+    quote: '     the main brush bearing. Rotate the                                                                                brushes, or sharp objects to avoid potential damage.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 386
+    quote: '     main brush caps in the direction as                       water to remove any hair and dirt.                      D6-3—Allow at least 24 hours for the filter to'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 387
+    quote: '     shown in the diagram to remove them,                      Air-dry, reinstall, and press the wheel                      dry thoroughly before reinstalling it.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 388
+    quote: '     and remove any entangled hair or dirt                     and axle back in place.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 389
+    quote: '     at both ends of the main brush and                                                                                 D7   Mop Cloths'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 390
+    quote: '     the bearing.                                          D4   Main Wheels                                            * Clean as required and replace every 1-3 months.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 358
+    quote: ' D Routine Maintenance                                    • It is recommended to wipe the main brush with a wet'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 359
+    quote: '                                                            cloth. If the main brush is wet, air-dry it away from      D5-2—Remove the washable filter and empty'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 360
+    quote: 'Notes:                                                      direct sunlight.                                                the dustbin.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 392
+    quote: D1-8—Reinstall the main brush.                            * Clean as required.                                         D7-1—Remove the mop cloths from the mop
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 351
+    quote: '"Restoring factory settings. This will take               D1-9—Reinstall the main brush cover. Make                     D5   Dustbin'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 352
+    quote: about 5 minutes." The robot will then be                       sure its four teeth are fully seated in                 * Clean as required.
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 353
+    quote: restored to factory settings.                                  the slots, and press the main brush
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 355
+    quote: '                                                               cover until you hear it lock with a click.'
+- task: Clean the side brush monthly
+  steps:
+  - With the robot off and power disconnected, turn it over and unscrew the side brush. Clean it, align its center groove with the raised fitting and tighten the screw. Replace every 3–6 months.
+  refs:
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 361
+    quote: • The product must be switched off and the plug must      • Do not use corrosive cleaning fluid or disinfectant to
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 362
+    quote: '  be removed from socket outlet before cleaning or          clean the main brush.                                      D5-3—Fill the dustbin with clean water and'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 363
+    quote: '  maintaining the product.                                                                                                  reinstall the washable filter. Gently'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 366
+    quote: '                                                           D2   Side Brush                                                  shake the dustbin, and then pour out'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 367
+    quote: '  immediately.                                            * Clean monthly and replace every 3-6 months.                     the dirty water.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 368
+    quote: '                                                          D2-1—Turn over the robot, unscrew the                        Note: To prevent blockage, only use clean water without'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 369
+    quote: ' D1   Main Brush                                               side brush, then remove and clean it.                   any cleaning liquid.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 372
+    quote: '                                                          D2-2—Align the central groove with the raised                D5-4—Allow at least 24 hours for the dustbin'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 373
+    quote: D1-1—Main Brush Cover                                          position on the robot and tighten the                        and washable filter to dry thoroughly
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 374
+    quote: D1-2—Main Brush Cover Latches                                  screw to reinstall the side brush.                           before reinstalling them.
+- task: Clean and air-dry the mop cloths
+  steps:
+  - Take dirty cloths off the mounts, clean them as needed and let them air-dry. Press them back on flat. Replace the cloths every 1–3 months.
+  refs:
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 389
+    quote: '     at both ends of the main brush and                                                                                 D7   Mop Cloths'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 390
+    quote: '     the bearing.                                          D4   Main Wheels                                            * Clean as required and replace every 1-3 months.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 392
+    quote: D1-8—Reinstall the main brush.                            * Clean as required.                                         D7-1—Remove the mop cloths from the mop
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 393
+    quote: '                                                          Clean the main wheels with a soft, dry cloth.                     cloth mounts. Clean the mop cloths and'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 394
+    quote: '                                                                                                                            air-dry them.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 397
+    quote: 'Note: A dirty mop cloth will affect the mopping performance.       D11 Charging Contacts                                      D13-2—Rinse the cleaning tray and the filter'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 398
+    quote: Clean it before use.
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 400
+    quote: D7-2—Stick the mop cloths on the mounts
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 402
+    quote: '     flat in place.'
+- task: Change the dock bag as needed
+  steps:
+  - Lift the cover with both hands. Pull the old bag out by its handle to seal it and discard it. Wipe the filter with a dry cloth.
+  - Slide a fresh bag fully into its slot, spread it out evenly and close the cover securely. Always fit a bag before replacing the cover.
+  refs:
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 405
+    quote: ' D8   Robot Sensors                                                D12 Replacing Disposable Dust Bag                          Basic Parameters'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 407
+    quote: '                                                                   * Replace as required.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 409
+    quote: '                                                                   D12-1—Remove the dust container cover.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 411
+    quote: '                                                                   Note: To prevent the dust container cover from falling      Model                    RRE0PEE'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 412
+    quote: D8-1—Reactive Tech Obstacle Avoidance Sensor                       and hitting the robot, remove the cover with both
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 413
+    quote: D8-2—Wall Sensor                                                   hands, one on each side.                                                             14.4 V/5200 mAh (TYP)
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 416
+    quote: '                                                                   D12-2—Remove the disposable dust bag'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 417
+    quote: D8-4—Carpet Sensor                                                       and discard it.                                       Rated Input              20 V     1A
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 419
+    quote: '                                                                   • The dust bag handle seals the bag on removal to          of the robot.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 420
+    quote: ' D9   Moving Dock                                                    prevent leakage.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 421
+    quote: '                                                                   • Always install a dust bag before putting back the dust'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 422
+    quote: To move the dock, grip the cord storage                              container cover to avoid auto-emptying without the       Empty Wash Fill Dock
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 423
+    quote: '                                                                     bag. You can also disable auto-emptying in the app.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 426
+    quote: inner side of the front board with the other                       D12-3—Clean the filter with a dry cloth,
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 427
+    quote: hand. Do not lift the dock base, water tank                              insert a new disposable dust bag                      Rated Input Voltage 120 V~
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 428
+    quote: handles, or dust container cover directly to                             into the slot all the way in, and                     Rated Frequency            60 Hz
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 429
+    quote: prevent the dock from falling off.                                       spread it evenly.
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 435
+    quote: '* Clean as required.                                               D12-4—Reinstall the dust container cover                    Rated Input'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 437
+    quote: '                                                                         in place to make sure the dust                        (Non-dust collection)'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 439
+    quote: dirty water. Fill the tank with clean water, close                       container is securely sealed.                         Rated Output               20 V    1.5 A
+- task: Rinse the dirty water tank and cleaning tray
+  steps:
+  - Empty the dirty water tank as needed. Add clean cold water, latch the lid and shake. Empty it again, lock the lid and wipe any water off the outside before refitting.
+  - Remove the dock tray as needed. Rinse the tray and its filter with water, then reinstall the tray.
+  refs:
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 433
+    quote: D10 Dirty Water Tank                                               installed to avoid waste escaping and damaging the dock.
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 435
+    quote: '* Clean as required.                                               D12-4—Reinstall the dust container cover                    Rated Input'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 438
+    quote: Open the dirty water tank lid and pour out the
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 439
+    quote: dirty water. Fill the tank with clean water, close                       container is securely sealed.                         Rated Output               20 V    1.5 A
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 440
+    quote: the lid, lock the latch, and shake. Pour out the
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 441
+    quote: dirty water. Lock the lid and reinstall the tank.                  D13 Cleaning Tray
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 443
+    quote: 'Notes:                                                             * Clean as required.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 445
+    quote: • To avoid deformation, only use cold water.                       D13-1—Remove the cleaning tray.
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 446
+    quote: • If any water stains remain on the outside of the water tank,
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 447
+    quote: '  wipe them with a soft, dry cloth before reinstalling the tank.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 397
+    quote: 'Note: A dirty mop cloth will affect the mopping performance.       D11 Charging Contacts                                      D13-2—Rinse the cleaning tray and the filter'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 399
+    quote: '                                                                   * Clean as required.                                             with water.'
+  - src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 401
+    quote: '                                                                   Use a soft, dry cloth to wipe the charging                 D13-3—Reinstall the cleaning tray.'
+parts:
+- name: Empty Wash Fill Dock
+  category: electrical
+  replacement_name:
+    v: roborock EWFD24LRR docking station
+    src: roborock-qrevo-s-pro-guide-20261230-8
+    loc: line 44
+    quote: • For use only with roborock EWFD24LRR docking station.
+    conf: high
+  notes: "Check the model code on your existing dock before ordering."

@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: karcher-9-998-002-0
+brand: karcher
+name: Kärcher BD 50/55 W Bp Classic 9.998-002.0
+model_number:
+  v: '9.998-002.0'
+  src: karcher-live-9-998-002-0-20261211
+  loc: line 45
+  quote: 'Order number: 9.998-002.0'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor scrubber
+  src: karcher-live-9-998-002-0-20261211
+  loc: line 45 and title
+  quote: 'Order number: 9.998-002.0'
+  conf: high
+region: US
+specs:
+  sound_dba:
+    v: '65'
+    unit: dB(A)
+    src: karcher-auto-9-998-002-0
+    loc: line 57, model line 45
+    quote: Sound pressure level (dB(A))     65
+    conf: high
+  dimensions:
+    v: 52 x 22.5 x 42
+    unit: in
+    src: karcher-auto-9-998-002-0
+    loc: line 58, model line 45
+    quote: Dimensions (L x W x H) (in)     52 x 22.5 x 42
+    conf: high
+listed_attributes:
+- label: Drive type
+  value: Battery
+- label: Fresh / waste water tank ( gal )
+  value: 14.5 / 14.5
+- label: Battery ( V )
+  value: '24'
+- label: Battery runtime ( h )
+  value: '3'
+- label: Voltage (power supply for battery charger) ( V )
+  value: '24'
+- label: Brush speed ( rpm )
+  value: '180'
+- label: Brush contact pressure ( lb )
+  value: '59'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/bd-50-55-w-bp-classic-p99980020
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 9.998-002.0
+  - BD 50/55 W Bp Classic
+sources:
+- karcher-auto-9-998-002-0
+- karcher-live-9-998-002-0-20261211
+status: stub
+family: karcher-9-998-002-0-family
+inherit_from_family: false
+accuracy: sourced

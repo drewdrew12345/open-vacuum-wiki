@@ -1,0 +1,42 @@
+kind: model
+tier: A
+id: xiaomi-vacuum-cleaner-p30
+brand: xiaomi
+name: Xiaomi Vacuum Cleaner P30
+model_number:
+  v: Vacuum Cleaner P30
+  src: xiaomi-wayback-p30-20250917
+  quote: '*Do not place Xiaomi Vacuum Cleaner P30 in direct sunlight. Avoid leaving it in your car during high summer temperatures to prevent potential hazards.'
+  conf: medium
+  note: model name as printed on the archived manufacturer product page
+  loc: line 59
+type: stick
+sources:
+- xiaomi-wayback-p30-20250917
+status: stub
+family: xiaomi-vacuum-cleaner-p30-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '40'
+    unit: min
+    src: xiaomi-wayback-p30-20250917
+    loc: line 94
+    quote: '*40min long-lasting battery: Tested by Suzhou GTT Service Co., Ltd. In Eco mode, using the main unit with the brush bar or 2-in-1 crevice brush, the battery lasted at least 40 minutes. Report No.: 0768-25A-01.'
+    conf: high
+    note: The P30 ran for at least 40 minutes in Eco mode with the brush bar or the 2-in-1 crevice brush in the cited test.
+  battery:
+    v: '2000'
+    unit: mAh
+    src: xiaomi-wayback-p30-20250917
+    loc: line 95
+    quote: '*2000mAh lithium-ion battery: 2000mAh is the nominal battery capacity.'
+    conf: high
+    note: Nominal capacity per battery.
+  filtration:
+    v: single-cone cyclone filtration system
+    src: xiaomi-wayback-p30-20250917
+    loc: line 34
+    quote: The new single-cone cyclone filtration system* generates centrifugal force through high-speed airflow, efficiently separating dust from air and reducing the risk of filter clogging.
+    conf: high

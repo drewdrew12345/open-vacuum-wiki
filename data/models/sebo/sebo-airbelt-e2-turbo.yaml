@@ -1,0 +1,85 @@
+kind: model
+id: sebo-airbelt-e2-turbo
+brand: sebo
+family: sebo-airbelt-e
+name: SEBO AIRBELT E2 Turbo
+model_number:
+  v: 91620AM
+  src: sebo-e-parts
+  loc: line 7
+  quote: ' #91620AM    AIRBELT E2 Turbo - Dark Blue (USA)'
+  conf: high
+type: canister
+region: US/CA
+variants:
+- label: Dark Blue (USA)
+  number:
+    v: 91620AM
+    src: sebo-e-parts
+    loc: line 7
+    quote: ' #91620AM    AIRBELT E2 Turbo - Dark Blue (USA)'
+    conf: high
+- label: Dark Blue (Canada)
+  number:
+    v: 91620FC
+    src: sebo-e-parts
+    loc: line 9
+    quote: ' #91620FC    AIRBELT E2 Turbo - Dark Blue (Canada)'
+    conf: high
+- label: Red (Canada)
+  number:
+    v: 91621FC
+    src: sebo-e-parts
+    loc: line 11
+    quote: ' #91621FC    AIRBELT E2 Turbo - Red (Canada)'
+    conf: high
+- label: Pastel Blue (Canada)
+  number:
+    v: 91623FC
+    src: sebo-e-parts
+    loc: line 13
+    quote: ' #91623FC    AIRBELT E2 Turbo - Pastel Blue (Canada)'
+    conf: high
+- label: Pastel Mint (Canada)
+  number:
+    v: 91624FC
+    src: sebo-e-parts
+    loc: line 15
+    quote: ' #91624FC    AIRBELT E2 Turbo - Pastel Mint (Canada)'
+    conf: high
+inherit_from_family: true
+sources:
+- sebo-e-manual
+- sebo-e-parts
+status: partial
+consumables:
+- kind: filter
+  name: Microfilter box E
+  part_number:
+    src: sebo-e-parts
+    loc: line 32
+    quote: '        37                                                                              20 8322AM          Microfilter box E - pre-motor'
+    v: 8322AM
+    conf: high
+- kind: bag
+  name: AeraPure filter bags E
+  part_number:
+    src: sebo-e-parts
+    loc: line 35
+    quote: ' 34                                                                                     21 8300AM          AeraPure™ filter bags E'
+    v: 8300AM
+    conf: high
+maintenance:
+- task: Respond to the bag or clog light
+  steps:
+  - Switch off and unplug the vacuum. Check for a full bag, a clog or a very dirty filter. Replace a full bag or clear the obstruction.
+  refs:
+  - src: sebo-e-manual
+    loc: line 573
+    quote: When the “BAG FULL OR CLOG” indicator, located on top of the canister (15), illuminates, airflow is
+  - src: sebo-e-manual
+    loc: line 574
+    quote: reduced due to a full bag, a clog in the airflow pathway, or an excessively dirty filter. Turn the power off,         15
+  - src: sebo-e-manual
+    loc: line 575
+    quote: unplug the machine and immediately insert a new bag (see page 12) or remove the clog (see page 14).

@@ -1,0 +1,127 @@
+kind: model
+tier: A
+id: karcher-1-428-560-0
+brand: karcher
+name: Kärcher NT 30/1 Me Classic 1.428-560.0
+model_number:
+  v: 1.428-560.0
+  src: karcher-pi-14285600-20261211
+  loc: line 8
+  quote: Order no.                                        1.428-560.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-14285600-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                        1.428-560.0
+  conf: high
+family: karcher-1-428-560-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-14285600
+- karcher-pi-14285600-20261211
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-14285600-20261211
+    loc: line 21
+    quote: 'Voltage                             V            220 – 240                                  Quantity of suction tubes: 1 Piece(s)'
+    conf: high
+  motor_power_w:
+    v: '1500'
+    unit: W
+    src: karcher-pi-14285600-20261211
+    loc: line 27
+    quote: Rated input power                   W            max. 1500                                  Crevice nozzle
+    conf: high
+    note: "Maximum."
+  airflow_ls:
+    v: '59'
+    unit: l/s
+    src: karcher-pi-14285600-20261211
+    loc: line 23
+    quote: 'Air flow                            l/s          59                                         Suction tubes material: Steel'
+    conf: high
+  sound_dba:
+    v: '78'
+    unit: dBA
+    src: karcher-pi-14285600-20261211
+    loc: line 30
+    quote: Sound pressure level                dB(A)        78
+    conf: high
+  weight_kg:
+    v: '8'
+    unit: kg
+    src: karcher-pi-14285600-20261211
+    loc: line 32
+    quote: Weight without accessories          kg           8
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 375 × 360 × 645
+    unit: mm
+    src: karcher-pi-14285600-20261211
+    loc: line 33
+    quote: Dimensions (L × W × H)              mm           375 × 360 × 645
+    conf: high
+  sealed_pressure:
+    src: karcher-pi-14285600-20261211
+    loc: line 24
+    quote: 'Vacuum                              mbar / kPa 227 / 22.7                                   Quantity of filter bags: 1 Piece(s)'
+    v: '227'
+    conf: high
+    unit: mbar
+  tank_capacity_gal:
+    v: '30'
+    unit: L
+    src: karcher-int-14285600
+    loc: line 140, model line 119
+    quote: Container capacity (l)       30
+    conf: high
+  cord_length_ft:
+    v: '6.5'
+    unit: m
+    src: karcher-int-14285600
+    loc: line 144, model line 119
+    quote: Cable length (m)       6,5
+    conf: high
+status: stub
+consumables:
+- kind: filter
+  name: PES cartridge filter
+  part_number:
+    src: karcher-pi-14285600-20261211
+    loc: line 101
+    quote: Cartridge filter PES, suitable for NT Me Classic    8 2.885-891.0   Moisture-resistant PES cartridge filter for wet and dry vacuum cleaning.                             
+    v: 2.885-891.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags, 10 per pack
+  part_number:
+    src: karcher-pi-14285600-20261211
+    loc: line 92
+    quote: Fleece filter bags, 10 Piece(s), NT 30/1            7 9.755-358.0   Tear-resistant 3-layer fleece filter bags of dust class M, suitable for Kärcher wet and dry vacuum   
+    v: 9.755-358.0
+    conf: high
+- kind: filter
+  name: Permanent main filter basket
+  part_number:
+    src: karcher-pi-14285600-20261211
+    loc: line 68
+    quote: Permanent main filter basket, NT 20/1 Me            1 9.770-994.0   The permanent main filter basket made of non-woven material can be washed by hand at 30 °C           
+    v: 9.770-994.0
+    conf: high
+maintenance:
+- task: Wash the permanent filter basket
+  steps:
+  - Hand-wash the permanent main filter basket at 30 °C for reuse.
+  refs:
+  - src: karcher-pi-14285600-20261211
+    loc: line 68
+    quote: Permanent main filter basket, NT 20/1 Me            1 9.770-994.0   The permanent main filter basket made of non-woven material can be washed by hand at 30 °C           
+  - src: karcher-pi-14285600-20261211
+    loc: line 69
+    quote: 'Classic, NT 30/1 Me Classic, NT 38/1 Me                             and reused. Contents: 1 piece.'

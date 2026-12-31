@@ -1,0 +1,394 @@
+kind: lineage_set
+id: lineage-oreck
+brand: oreck
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: oreck-bb1200-series
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: p.4
+    quote: product was purchased from Oreck or an Oreck Authorized Retail
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-bb1200-series
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: p.4
+    quote: HEPA filter (not shown)
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-p4-bb1200db-oreck-user-manual); type canister'
+- from: oreck-bb1200-series
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: p.3
+    quote: 'IMPORTANT: Make sure filter bag is in place. Do not'
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (oreck-p4-bb1200db-oreck-user-manual); type canister'
+- from: oreck-uk30100-series
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: from Oreck or an Oreck Authorized Retail Dealer
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-uk30100-series
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.4
+    quote: Allergène et AK1CC6H – HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl); type upright'
+- from: oreck-uk30100-series
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: I. Power Head
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl); type upright'
+- from: oreck-uk30100-series
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: Brushroll continues to rotate while product is
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl);
+    type upright'
+- from: oreck-uk30100-series
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.2
+    quote: ORECK® replacement bags (for Oreck bagged uprights), parts
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl); type upright'
+- from: oreck-uk30500-series
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.1
+    quote: Your new Oreck Discover Vacuum will come with
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-uk30500-series
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.2
+    quote: HEPA ODOR FIGHTING INNER BAG
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1); type upright'
+- from: oreck-uk30500-series
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.1
+    quote: Place foot on power head
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1); type upright'
+- from: oreck-uk30500-series
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.1
+    quote: parts. Brushroll continues to operate when in
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1);
+    type upright'
+- from: oreck-uk30500-series
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.3
+    quote: Oder Fighting Inner Bag, 6 Pack
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1); type upright'
+- from: oreck-xl-compact-canister
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-bb880-manual
+    loc: p.3
+    quote: product was purchased from Oreck
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-xl-compact-canister
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: oreck-bb880-manual
+    loc: p.1
+    quote: CANISTER
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (oreck-bb880-manual); type canister'
+- from: oreck-xl-upright
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.4
+    quote: Replacement, Motor Filter and Oreck Fresh Air® Scent
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-xl-upright
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.7
+    quote: HEPA-Celoc® Hypo-Allergenic Filter System
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-xl21600-manual); type upright'
+- from: oreck-xl-upright
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.6
+    quote: 3 Place foot on power head and lean handle back gently
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (oreck-xl21600-manual); type upright'
+- from: oreck-xl-upright
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.5
+    quote: Is anything clogging the revolving brush, lower tube, intake opening
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (oreck-xl21600-manual); type upright'
+- from: oreck-xl-upright
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.4
+    quote: cont., To Replace Filter Dust Bag
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (oreck-xl21600-manual); type upright'
+- from: oreck-bb1200db
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: p.4
+    quote: product was purchased from Oreck or an Oreck Authorized Retail
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-bb1200db
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: p.4
+    quote: HEPA filter (not shown)
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-p4-bb1200db-oreck-user-manual); type canister'
+- from: oreck-bb1200db
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: p.6
+    quote: 1.Filter bag is full.
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: oreck-bb880
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-bb880-manual
+    loc: p.3
+    quote: product was purchased from Oreck
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-bb880
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-bb880-manual
+    loc: p.8
+    quote: 1. Filter bag is full.
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: oreck-bb880
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: oreck-bb880-manual
+    loc: p.1
+    quote: CANISTER
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (oreck-bb880-manual); type canister'
+- from: oreck-recall-uk30500
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.1
+    quote: Your new Oreck Discover Vacuum will come with
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-recall-uk30500
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.2
+    quote: HEPA ODOR FIGHTING INNER BAG
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1); type upright'
+- from: oreck-recall-uk30500
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.1
+    quote: Place foot on power head
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1); type upright'
+- from: oreck-recall-uk30500
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.1
+    quote: parts. Brushroll continues to operate when in
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1);
+    type upright'
+- from: oreck-recall-uk30500
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1
+    loc: p.3
+    quote: Oder Fighting Inner Bag, 6 Pack
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (oreck-p4-961152247-r0-oreckdiscoveryupright-mnl-retail-1); type upright'
+- from: oreck-uk30100pc
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: from Oreck or an Oreck Authorized Retail Dealer
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-uk30100pc
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.4
+    quote: Allergène et AK1CC6H – HEPA
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl); type upright'
+- from: oreck-uk30100pc
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: I. Power Head
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl); type upright'
+- from: oreck-uk30100pc
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: Brushroll continues to rotate while product is
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl);
+    type upright'
+- from: oreck-uk30100pc
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.2
+    quote: ORECK® replacement bags (for Oreck bagged uprights), parts
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (oreck-p4-964a00253-r1-oreckelevatecontrol-mnl); type upright'
+- from: oreck-xl21
+  to: oreck
+  rel: brand_of
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.4
+    quote: Replacement, Motor Filter and Oreck Fresh Air® Scent
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: oreck-xl21
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.7
+    quote: HEPA-Celoc® Hypo-Allergenic Filter System
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (oreck-xl21600-manual); type upright'
+- from: oreck-xl21
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.6
+    quote: 3 Place foot on power head and lean handle back gently
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (oreck-xl21600-manual); type upright'
+- from: oreck-xl21
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.5
+    quote: Is anything clogging the revolving brush, lower tube, intake opening
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (oreck-xl21600-manual); type upright'
+- from: oreck-xl21
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: oreck-xl21600-manual
+    loc: p.4
+    quote: 2. Belts, 3 Pack 0300604
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'

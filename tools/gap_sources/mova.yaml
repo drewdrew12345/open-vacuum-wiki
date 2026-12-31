@@ -1,0 +1,14 @@
+mova:
+  label: MOVA
+  type_map:
+  - re: robot vacuum
+    type: robot
+  - re: wet and dry vacuum
+    type: wet_clean
+    subtype: wet_dry_hard_floor
+  sources:
+  - kind: shopify
+    base: https://us.mova.tech
+    ptypes: ^(?:Robot Vacuum|Wet and Dry Vacuum)$
+    exclude: live only|refurb|accessor|kit|mop pad|filter|100% off|garage|brush|bag|\bpad\b|station|solution|cleaner fluid|base
+    stop: Black|White|Complete

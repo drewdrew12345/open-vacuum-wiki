@@ -1,0 +1,168 @@
+kind: model
+tier: B
+id: dreame-x60-max-ultra-complete
+brand: dreame
+name: Dreame X60 Max Ultra Complete
+model_number:
+  v: X60 Max Ultra Complete
+  src: dreame-auto-parts
+  loc: store record 14899236176244
+  quote: Dreame X60 Max Ultra Complete Robot Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-auto-parts
+  loc: store record 14899236176244
+  quote: Dreame X60 Max Ultra Complete Robot Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+specs:
+  dimensions:
+    v: 13.78 x 13.78 x 3.13in (350 x 350 x 79.5mm)
+    src: dreame-auto-x60-max-ultra-complete
+    loc: lines 1065 and 1066, model line 1064
+    quote: Robot Vacuum Dimensions 13.78 x 13.78 x 3.13in (350 x 350 x 79.5mm)
+    conf: high
+    note: With the top sensor lowered. Dreame lists 4.05in (103mm) with it raised.
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '10.36'
+    unit: lb
+    src: dreame-auto-x60-max-ultra-complete
+    loc: lines 1075 and 1076, model line 1064
+    quote: Robot Vacuum Weight 10.36 lbs (4.7kg)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '35000'
+    unit: Pa
+    src: dreame-auto-x60-max-ultra-complete
+    loc: lines 1089 and 1090, model line 1064
+    quote: Maximum Suction (Pa) 35,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 6,400mAh
+    src: dreame-auto-x60-max-ultra-complete
+    loc: lines 1103 and 1104, model line 1064
+    quote: Battery Capacity (mAh) 6,400mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: X60 Max Ultra Complete
+- label: Base Station Dimensions
+  value: 15.34 x 16.65 x 19.65in (390 x 423 x 499mm)
+- label: Base Station Weight
+  value: 23.37 lbs (10.6kg)
+- label: Obstacle Crossing Height
+  value: 3.47in (8.8cm) (double-layer step), 1.77in (4.5cm) (single-layer step)
+- label: Navigation
+  value: VersaLift DToF
+- label: Obstacle Avoidance
+  value: AI Camera x2 + LED
+- label: Main Brush Type
+  value: HyperStream Detangling DuoBrush 2.0
+- label: Mop Type
+  value: Dual Omni-Scrub Mops
+- label: Mop Material
+  value: Thermal Mop Pads
+- label: Mop Lifting
+  value: 0.41in (10.5mm)
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Dust Box Capacity
+  value: 235ml
+- label: Voice Control
+  value: Direct & Third-Party
+- label: Clean/Used Water Tank Capacity
+  value: 4.2L/3.0L
+- label: Auto Mop Cleaning with Hot Water
+  value: ✓ (212°F/100°C)
+- label: AI Recognition & Object Type Count
+  value: ✓, 280
+- label: Self-Cleaning Washboard
+  value: ✓ (AceClean DryBoard)
+- label: Auto Solution Adding
+  value: ✓ (Dual-Tank Compartment)
+- label: Auto-Empty
+  value: ✓(100 Days)
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/x60-max-ultra-complete-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - X60 Max Ultra Complete
+sources:
+- dreame-auto-parts
+- dreame-auto-x60-max-ultra-complete
+status: partial
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100002333'
+    src: dreame-auto-catalogue
+    loc: store record 14989155008884, fit list
+    quote: '20010100002333'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Dust Box Filter (X60 Series)
+    src: dreame-auto-catalogue
+    loc: store record 14989155008884, fit list
+    quote: Dreame Dust Box Filter (X60 Series)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: mop_pad
+  name: Thermal mop pad
+  part_number:
+    v: '20010100001733'
+    src: dreame-auto-catalogue
+    loc: store record 14891558437236, fit list
+    quote: '20010100001733'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Thermal Mop Pad
+    src: dreame-auto-catalogue
+    loc: store record 14891558437236, fit list
+    quote: Dreame Thermal Mop Pad
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Auto-lifting side brush 2.0
+  category: other
+  part_number:
+    v: '20010100002335'
+    src: dreame-auto-catalogue
+    loc: store record 14987740447092, fit list
+    quote: '20010100002335'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 2.0'
+- name: Hyperstream detangling duobrush 2.0
+  category: brush_roll
+  part_number:
+    v: '20010100002330'
+    src: dreame-auto-catalogue
+    loc: store record 14961486987636, fit list
+    quote: '20010100002330'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 2.0 (X60 Series)'

@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: vacmaster-vsh01
+brand: vacmaster
+name: Vacmaster VSH01 Corded Stick
+model_number:
+  v: VSH01
+  src: vacmaster-vsh01-oem-20261210
+  quote: 'Model: VSH01'
+  conf: high
+  loc: line 100
+type: stick
+type_basis:
+  v: Stick Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 164
+  quote: VSH01 | Corded Stick Vac
+  conf: high
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-vsh01-oem-20261210
+status: stub
+family: vacmaster-vsh01-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    conf: high
+    quote: 'Rated Voltage: 120V AC'
+    src: vacmaster-vsh01-oem-20261210
+    loc: line 101
+  motor_current_a:
+    v: '3.3'
+    unit: A
+    conf: high
+    quote: 'Nominal Current: 3.3A'
+    src: vacmaster-vsh01-oem-20261210
+    loc: line 103
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    src: vacmaster-vsh01-oem-20261210
+    loc: line 152
+    quote: '        Filter             571001109'
+    v: '571001109'
+    conf: high
+maintenance:
+- task: Wash the filter
+  steps:
+  - When washing is needed, hand-wash with lukewarm water. Air-dry for 24 hours.
+  refs:
+  - src: vacmaster-vsh01-oem-20261210
+    loc: line 422
+    quote: 3. After repeated use, it may be necessary to wash the filter. Hand wash in
+  - src: vacmaster-vsh01-oem-20261210
+    loc: line 423
+    quote: '   lukewarm water. After washing, set aside and allow to air dry for 24 hours.'

@@ -1,0 +1,59 @@
+kind: model
+tier: A
+id: shark-ip3251
+brand: shark
+name: Shark PowerDetect Clean & Empty Cordless Stick Vacuum & Auto-Empty System with Powerful Suction IP3251
+model_number:
+  v: IP3251
+  src: shark-us-ip3251-20261211
+  loc: line 277
+  quote: Item No. IP3251
+  conf: high
+type: stick
+sources:
+- shark-part-xhfip3251-20261230
+- shark-part-xaffip3251-20261230
+- shark-bestbuy-search-shark-vacuum
+- shark-us-ip3251-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: shark-ip3251-family
+specs:
+  cleaning_width_in:
+    v: '10.2'
+    unit: in
+    src: shark-us-ip3251-20261211
+    loc: line 337, model line 331
+    quote: 'Cleaning Path Width :   10.2 in'
+    conf: high
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: shark-us-ip3251-20261211
+    loc: line 343, model line 331
+    quote: 'Voltage :   21.6 volts'
+    conf: high
+  dimensions:
+    v: 10.24 in L x 18.6 in W x 46.34 in H
+    src: shark-us-ip3251-20261211
+    loc: line 338, model line 331
+    quote: 'Product Dimensions :   10.24 in L x 18.6 in W x 46.34 in H'
+    conf: high
+consumables:
+- kind: filter
+  name: Auto-Empty Dock Pre-Motor Filter Assembly
+  part_number:
+    v: XAFFIP3251
+    src: shark-part-xaffip3251-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: XAFFIP3251'
+    conf: high
+- kind: filter
+  name: Auto-Empty Dock HEPA Filter
+  part_number:
+    v: XHFIP3251
+    src: shark-part-xhfip3251-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: XHFIP3251'
+    conf: high

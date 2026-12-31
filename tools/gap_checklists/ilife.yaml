@@ -1,0 +1,437 @@
+# ILIFE family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: ilife
+note: 'Family checklist for ILIFE (Shenzhen Zhiyi Technology) robot vacuums, wet/dry floor cleaners, Shinebot floor-washing robots and handheld/stick vacuums (global range
+  via www.iliferobot.com; current and historic). Built 2026-11-05 from the Wayback Machine CDX index of ILIFE''s own archived www.iliferobot.com/products/ and /Details/ URLs
+  (model code in the URL path only), Amazon.com search-result listing titles for ''ilife robot vacuum'' and ''ilife vacuum'', the iFixit iLife Robotic Vacuum Cleaner device
+  hub, the Manua.ls iLife V55 manual index, and the live www.iliferobot.com/robotvacuum catalog page. www.ilife.com / us.ilife.com robots.txt disallows products.json and were
+  not used as a model list (Wayback of ilife.com is an unrelated historic portal). Wikipedia has no ILIFE robot article with model numbers; FCC search returned no usable vacuum
+  filings in this pass; the 2026 product catalog PDF on iliferobot.com is image-only. Every new row is a Tier C page: the model number or name as printed, a type only where
+  the cited title or URL''s own words name it, never a spec. Refurbished/Renewed Details URLs, parts (PW-/PX-), accessory kits and bare series hubs are excluded or unconfirmed.
+  Coverage 2026-11-18: live OEM store/regional PDPs plus Wayback id_ copies added W180, H90 Pro, V5x, NOISZ S8 Pro, and V50 Pro as Tier C stubs. iliferobot.store products.json
+  is Allowed; live HTML product page cited for W180. jp.iliferobot.com / ru.iliferobot.com / es.iliferobot.com / pl.iliferobot.com / my.iliferobot.com robots Allow product pages
+  (Disallow /inc/ /manage/ /static/ /tmp/ only). Live www.ilife.com / us.ilife.com / ilife.com robots.txt HTTP 599 treated as disallow-all (not bypassed). ManualsLib HTTP 403
+  HostBlocked, fccid.io HTTP 403 HostBlocked, www.fcc.gov robots.txt HTTP 403 HostBlocked, manuals.plus page 2+ HTTP 403 HostBlocked after the brand index 200, archive.org
+  search HTML is JS-only (advancedsearch.php used instead; Thingiverse hits only). No title:/og:title:/sku: quotes. No specs taken.
+  Coverage 2026-11-21: fccid.io answered 200 for Zhiyi grantees 2BD8J and 2AO2M. Added X480, X491S, X391S, X380, A20S from the 2BD8J index rows, and X380S, X950, X960 from manual-exhibit titles (type unknown). Wayback id_ OEM pages added L100 (type unknown), V5s Pro 2 (type robot), and V7s Pro (type unknown). Amazon B0HK2NHQSP added V7 Plus (type unknown). A581 is the A9 SDoC id, not a new machine. Chuwi 2AHLZ is PCs and tablets. No live label/value spec table was promoted.'
+sources:
+  ilife-amazon-search-ilife-robot-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=ilife+robot+vacuum
+  ilife-ifixit-robotic-vacuum-cleaner:
+    kind: encyclopedia
+    era: both
+    url: https://www.ifixit.com/Device/iLife_Robotic_Vacuum_Cleaner
+  ilife-manua-ls-v55:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/ilife/v55/manual
+  ilife-official-robotvacuum:
+    kind: maker_document
+    era: current
+    url: https://www.iliferobot.com/robotvacuum
+  ilife-wayback-cdx-product-urls:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.iliferobot.com/products&matchType=prefix&collapse=urlkey&fl=original&filter=statuscode:200&limit=5000
+  ilife-w180-store-20261118:
+    kind: maker_document
+    era: current
+    url: https://iliferobot.store/products/ilife-w180
+  ilife-h90pro-ru-20261118:
+    kind: maker_document
+    era: current
+    url: https://ru.iliferobot.com/products/H90Pro/
+  ilife-v5x-jp-20261118:
+    kind: maker_document
+    era: current
+    url: https://jp.iliferobot.com/products/V5x/
+  ilife-s8-pro-wayback-20250622-20261118:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250622073920id_/https://iliferobot.store/products/ilife-s8-pro
+  ilife-v50pro-wayback-20210927-20261118:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20210927035220id_/https://ru.iliferobot.com/products/V50Pro/
+  ilife-fcc-2bd8j-20261121:
+    kind: regulatory
+    era: current
+    url: https://fccid.io/2BD8J
+  ilife-fcc-x380-20261121:
+    kind: regulatory
+    era: current
+    url: https://fccid.io/2BD8J-X380
+  ilife-fcc-a20s-20261121:
+    kind: regulatory
+    era: current
+    url: https://fccid.io/2BD8J-A20S
+  ilife-l100-wayback-20250417-20261121:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250417184807id_/https://my.iliferobot.com/products/L100/
+  ilife-v5spro2-wayback-20210623-20261121:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20210623170626id_/https://www.iliferobot.com/Details/V5sPro2/
+  ilife-v7spro-wayback-20171106-20261121:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20171106165318id_/http://www.iliferobot.com/en/detailV7s.html
+  ilife-v7-plus-amazon-20261121:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/ILIFE%C2%AE-Cleaner-Sweeping-Cleaning-Mopping/dp/B0HK2NHQSP
+families:
+- family: A Series (carpet / LiDAR robots)
+  models:
+  - model: A10
+    name: ILIFE A10
+    src: ilife-wayback-cdx-product-urls
+  - model: A10s
+    name: ILIFE A10s
+    src: ilife-wayback-cdx-product-urls
+  - model: A11
+    name: ILIFE A11
+    src: ilife-wayback-cdx-product-urls
+  - model: A12Pro
+    name: ILIFE A12 Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: A20
+    name: ILIFE A20
+    src: ilife-wayback-cdx-product-urls
+  - model: A20S
+    name: ILIFE A20S
+    src: ilife-fcc-2bd8j-20261121
+  - model: A30Pro
+    name: ILIFE A30 Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: A4s
+    name: ILIFE A4s
+    src: ilife-wayback-cdx-product-urls
+  - model: A4sMax
+    name: ILIFE A4s Max
+    src: ilife-wayback-cdx-product-urls
+  - model: A4sPro
+    name: ILIFE A4s Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: A7
+    name: ILIFE A7
+    src: ilife-wayback-cdx-product-urls
+  - model: A8
+    name: ILIFE A8
+    src: ilife-wayback-cdx-product-urls
+  - model: A80Max
+    name: ILIFE A80 Max
+    src: ilife-wayback-cdx-product-urls
+  - model: A80MaxMop
+    name: ILIFE A80 MaxMop
+    src: ilife-wayback-cdx-product-urls
+  - model: A80Plus
+    name: ILIFE A80 Plus
+    src: ilife-wayback-cdx-product-urls
+  - model: A80Pro
+    name: ILIFE A80 Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: A9
+    name: ILIFE A9
+    src: ilife-wayback-cdx-product-urls
+  - model: A9s
+    name: ILIFE A9s
+    src: ilife-wayback-cdx-product-urls
+  - model: A30s Plus
+    name: ILIFE A30s Plus
+    src: ilife-official-robotvacuum
+  - model: A30s
+    name: ILIFE A30s
+    src: ilife-official-robotvacuum
+  - model: A4
+    name: ILIFE A4
+    src: ilife-ifixit-robotic-vacuum-cleaner
+  unconfirmed:
+  - A6 (only appears as A6Renewed on an archived Details URL; not added as a separate page)
+  - A4s vs A4 (distinct machines; both listed where sourced)
+- family: Handheld, stick and other floorcare
+  models:
+  - model: B5Max
+    name: ILIFE B5 Max
+    src: ilife-wayback-cdx-product-urls
+  - model: F100
+    name: ILIFE F100
+    src: ilife-wayback-cdx-product-urls
+  - model: G50
+    name: ILIFE G50
+    src: ilife-wayback-cdx-product-urls
+  - model: G80
+    name: ILIFE G80
+    src: ilife-wayback-cdx-product-urls
+  - model: H11
+    name: ILIFE H11
+    src: ilife-wayback-cdx-product-urls
+  - model: H50
+    name: ILIFE H50
+    src: ilife-wayback-cdx-product-urls
+  - model: H55
+    name: ILIFE H55
+    src: ilife-wayback-cdx-product-urls
+  - model: H70
+    name: ILIFE H70
+    src: ilife-wayback-cdx-product-urls
+  - model: H70Plus
+    name: ILIFE H70 Plus
+    src: ilife-wayback-cdx-product-urls
+  - model: H75
+    name: ILIFE H75
+    src: ilife-wayback-cdx-product-urls
+  - model: H80
+    name: ILIFE H80
+    src: ilife-wayback-cdx-product-urls
+  - model: H90 Pro
+    name: ILIFE H90 Pro
+    src: ilife-h90pro-ru-20261118
+  - model: M50
+    name: ILIFE M50
+    src: ilife-wayback-cdx-product-urls
+  - model: S50
+    name: ILIFE S50
+    src: ilife-wayback-cdx-product-urls
+  - model: S90Pro
+    name: ILIFE S90 Pro
+    src: ilife-wayback-cdx-product-urls
+  unconfirmed:
+  - ILIFE Cordless Stick Vacuum Cleaner with Auto-Empty System (Amazon title with no model number; not added)
+  - MY H90Pro URL printed an S90 Pro heading this pass; not used and not aliased to S90 Pro
+- family: Shinebot Series (floor washing robots)
+  models:
+  - model: ShinebotW400
+    name: ILIFE Shinebot W400
+    src: ilife-wayback-cdx-product-urls
+  - model: ShinebotW400s
+    name: ILIFE Shinebot W400s
+    src: ilife-wayback-cdx-product-urls
+  - model: ShinebotW450
+    name: ILIFE Shinebot W450
+    src: ilife-wayback-cdx-product-urls
+  - model: ShinebotW455
+    name: ILIFE Shinebot W455
+    src: ilife-wayback-cdx-product-urls
+  unconfirmed:
+  - Refurbished-W400 / W400 renewed listings (refurb SKUs of Shinebot W400; not added)
+- family: T Series (self-empty robots)
+  models:
+  - model: T10s
+    name: ILIFE T10s
+    src: ilife-wayback-cdx-product-urls
+  - model: T20s
+    name: ILIFE T20s
+    src: ilife-wayback-cdx-product-urls
+  - model: T20sUltra
+    name: ILIFE T20s Ultra
+    src: ilife-wayback-cdx-product-urls
+  - model: T60s
+    name: ILIFE T60s
+    src: ilife-wayback-cdx-product-urls
+- family: V Series (pet hair / gyro robots)
+  models:
+  - model: V10
+    name: ILIFE V10
+    src: ilife-wayback-cdx-product-urls
+  - model: V2
+    name: ILIFE V2
+    src: ilife-wayback-cdx-product-urls
+  - model: V20
+    name: ILIFE V20
+    src: ilife-wayback-cdx-product-urls
+  - model: V30
+    name: ILIFE V30
+    src: ilife-wayback-cdx-product-urls
+  - model: V3sMax
+    name: ILIFE V3s Max
+    src: ilife-wayback-cdx-product-urls
+  - model: V3sPro
+    name: ILIFE V3s Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: V3x
+    name: ILIFE V3x
+    src: ilife-wayback-cdx-product-urls
+  - model: V4
+    name: ILIFE V4
+    src: ilife-wayback-cdx-product-urls
+  - model: V50
+    name: ILIFE V50
+    src: ilife-wayback-cdx-product-urls
+  - model: V50Power
+    name: ILIFE V50 Power
+    src: ilife-wayback-cdx-product-urls
+  - model: V55Pro
+    name: ILIFE V55 Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: V5sPlus
+    name: ILIFE V5s Plus
+    src: ilife-wayback-cdx-product-urls
+  - model: V5sPro
+    name: ILIFE V5s Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: V5sUltra
+    name: ILIFE V5s Ultra
+    src: ilife-wayback-cdx-product-urls
+  - model: V7sPlus
+    name: ILIFE V7s Plus
+    src: ilife-wayback-cdx-product-urls
+  - model: V80Max
+    name: ILIFE V80 Max
+    src: ilife-wayback-cdx-product-urls
+  - model: V80MaxMop
+    name: ILIFE V80 MaxMop
+    src: ilife-wayback-cdx-product-urls
+  - model: V80Pro
+    name: ILIFE V80 Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: V8c
+    name: ILIFE V8c
+    src: ilife-wayback-cdx-product-urls
+  - model: v8plus
+    name: ILIFE V8 Plus
+    src: ilife-wayback-cdx-product-urls
+  - model: V8s
+    name: ILIFE V8s
+    src: ilife-wayback-cdx-product-urls
+  - model: V9
+    name: ILIFE V9
+    src: ilife-wayback-cdx-product-urls
+  - model: V9e
+    name: ILIFE V9e
+    src: ilife-wayback-cdx-product-urls
+  - model: V9Pro
+    name: ILIFE V9 Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: V10 Pro
+    name: ILIFE V10 Pro
+    src: ilife-official-robotvacuum
+  - model: V2 Pro
+    name: ILIFE V2 Pro
+    src: ilife-official-robotvacuum
+  - model: V5s Max
+    name: ILIFE V5s Max
+    src: ilife-amazon-search-ilife-robot-vacuum
+  - model: V3s
+    name: ILIFE V3s
+    src: ilife-ifixit-robotic-vacuum-cleaner
+  - model: V5
+    name: ILIFE V5
+    src: ilife-ifixit-robotic-vacuum-cleaner
+  - model: V55
+    name: ILIFE V55
+    src: ilife-manua-ls-v55
+  - model: V5x
+    name: ILIFE V5x
+    src: ilife-v5x-jp-20261118
+  - model: V5s Pro 2
+    name: ILIFE V5s Pro 2
+    src: ilife-v5spro2-wayback-20210623-20261121
+  - model: V7s Pro
+    name: ILIFE V7s Pro
+    src: ilife-v7spro-wayback-20171106-20261121
+  - model: V7 Plus
+    name: ILIFE V7 Plus
+    src: ilife-v7-plus-amazon-20261121
+  - model: V50 Pro
+    name: ILIFE V50 Pro
+    src: ilife-v50pro-wayback-20210927-20261118
+  unconfirmed:
+  - V7 Serie (iFixit series hub, not a single machine; not added)
+  - V7s (customer line "ILife V7s" on the V7s Pro page; not added as a separate machine)
+  - V7 (comparison phrase "larger than V7" on the V7s Pro page; not a product heading)
+  - V3 / V3s (iFixit lists V3S; V3 alone only appears inside Amazon parts-kit titles; not added separately)
+  - V50 Pro vs V50 vs V50 Power (distinct machines; all listed where sourced)
+  - V5x vs V3x (distinct machines; both listed where sourced)
+  - live www.iliferobot.com/products/V5x/ and /products/V50Pro/ empty catalog shells this pass; not used
+  - 'P4 / P4s / V5s / V7 / V7s / V8 / V80 / T10 / A12 / A30 / A80 / X5 / X430: no OEM products/ CDX 200 this pass; not added'
+  - 'A6 / X5 / X800 / V1: Amazon hits this pass were parts-compatibility titles, not whole-machine pages'
+  - 'V60Pro: my.iliferobot.com/products/V60Pro/ Wayback 200 body says the item does not exist'
+  - 'T20s Pro: manuals.plus token was T20s next to an unrelated Pro; no printed T20s Pro page; not added'
+- family: W Series (wet and dry vacuums)
+  models:
+  - model: W100
+    name: ILIFE W100
+    src: ilife-wayback-cdx-product-urls
+  - model: W150
+    name: ILIFE W150
+    src: ilife-wayback-cdx-product-urls
+  - model: W455
+    name: ILIFE W455
+    src: ilife-wayback-cdx-product-urls
+  - model: W90
+    name: ILIFE W90
+    src: ilife-wayback-cdx-product-urls
+  - model: W90Pro
+    name: ILIFE W90 Pro
+    src: ilife-wayback-cdx-product-urls
+  - model: W180
+    name: ILIFE W180
+    src: ilife-w180-store-20261118
+  unconfirmed:
+  - live www.iliferobot.com/products/W180/ empty catalog shell this pass; cited iliferobot.store PDP instead
+- family: NOISZ S Series (robot vacuums)
+  models:
+  - model: S8 Pro
+    name: ILIFE NOISZ S8 Pro
+    src: ilife-s8-pro-wayback-20250622-20261118
+  unconfirmed:
+  - live iliferobot.store/products.json no longer lists S8 Pro this pass; cited Wayback id_ OEM store page
+- family: X Series (large-space AI robots)
+  models:
+  - model: X1000
+    name: ILIFE X1000
+    src: ilife-wayback-cdx-product-urls
+  - model: X620
+    name: ILIFE X620
+    src: ilife-ifixit-robotic-vacuum-cleaner
+  - model: X750
+    name: ILIFE X750
+    src: ilife-ifixit-robotic-vacuum-cleaner
+  - model: X380
+    name: ILIFE X380
+    src: ilife-fcc-2bd8j-20261121
+  - model: X380S
+    name: ILIFE X380S
+    src: ilife-fcc-x380-20261121
+  - model: X391S
+    name: ILIFE X391S
+    src: ilife-fcc-2bd8j-20261121
+  - model: X480
+    name: ILIFE X480
+    src: ilife-fcc-2bd8j-20261121
+  - model: X491S
+    name: ILIFE X491S
+    src: ilife-fcc-2bd8j-20261121
+  - model: X950
+    name: ILIFE X950
+    src: ilife-fcc-a20s-20261121
+  - model: X960
+    name: ILIFE X960
+    src: ilife-fcc-a20s-20261121
+  unconfirmed:
+  - 'X321: 2BD8J-X321 also prints a label title for existing V5s Max; not added as a separate page'
+  - 'A580 / A582 / A586: 2AO2M grant model codes in the same series as A581, which the A9 manual SDoC prints as 2AO2M-A581; not added'
+  - 'A581: FCC product code of the existing A9, not a separate machine'
+- family: L Series (laser navigation robot)
+  models:
+  - model: L100
+    name: ILIFE L100
+    src: ilife-l100-wayback-20250417-20261121
+excluded:
+- 'Amazon parts/filter/brush kits naming V3/V5 series: accessories, not machines'
+- 'PW-/PX- Details URLs on iliferobot.com: parts and accessory SKUs'
+- 'products/i-1.html and similar numeric listing shells: not model pages'
+- 'ILIFE Product Catalog 2026 PDF on iliferobot.com: image-only scan (pdftotext empty); not used'
+- 'Wikipedia: no ILIFE robot-vacuum article with model numbers'
+- 'Chuwi grantee 2AHLZ (fccid.io): tablets, mini PCs, and portable PCs; no vacuum filing'
+- 'china-ilife.com and de.iliferobot.com / fr.iliferobot.com: robots.txt disallows the crawler; not bypassed'
+- 'manuals.plus /ilife: HTTP 403 HostBlocked; not bypassed'
+- 'Live www.iliferobot.com/products/T10s/ and /products/L100/ shells did not print a spec table this pass'
+- 'www.ilife.com / us.ilife.com: different or empty hosts (robots.txt blocks products.json; Wayback of ilife.com is an unrelated historic portal)'
+- 'Easine-by-ilife G80/H55/H70/M50/W100 Shopify handles: existing ILIFE numbers, not separate machines'
+- 'Refurbished/renewed store SKUs (A6/A7/A8/A9/W400/V3s/V5s Plus/V8s/V9 Pro): refurb of existing bases'
+- 'ILIFE ISB316 Retro Wireless Bluetooth Speaker (manuals.plus): not floor-care'
+- 'Thingiverse A6/V6/V80 print titles: not OEM whole-machine listings'

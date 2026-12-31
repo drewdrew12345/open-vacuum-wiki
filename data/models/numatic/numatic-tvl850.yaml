@@ -1,0 +1,132 @@
+kind: model
+tier: A
+id: numatic-tvl850
+brand: numatic
+name: Numatic TVL850
+model_number:
+  v: TVL850
+  src: numatic-tvl850-exp-20261218
+  loc: line 2
+  quote: '   TVL850 (150ah/200ah/250ah/300ah) / Telematics'
+  conf: high
+  retrieved: '2026-12-18'
+type: floor_scrubber
+type_basis:
+  v: Scrubber Dryer
+  src: numatic-tvl850-exp-20261218
+  loc: lines 2 and 4
+  quote: '   TVL850 (150ah/200ah/250ah/300ah) / Telematics'
+  conf: high
+  retrieved: '2026-12-18'
+region: UK
+inherit_from_family: false
+accuracy: sourced
+sources:
+- numatic-tvl850-exp-20261218
+- numatic-tvl850-page-repairobs
+status: stub
+family: numatic-tvl850-family
+parts:
+- category: battery
+  name: NX1K LFP battery
+  part_number:
+    src: numatic-tvl850-exp-20261218
+    loc: line 57
+    quote: '    1                                          NX1K LFP BATTERY TYPE (LI-ION)                                                    911948'
+    v: '911948'
+    conf: high
+- name: 300mm Octo Polyscrub Brush
+  category: other
+  part_number:
+    v: '606152'
+    quote: '606152'
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 6914
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 300mm Octo Polyscrub Brush
+    quote: 300mm Octo Polyscrub Brush
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 6914
+    conf: high
+    note: "Available accessory."
+- name: 300mm Octo Nyloscrub Brush
+  category: other
+  part_number:
+    v: '606151'
+    quote: '606151'
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 6927
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 300mm Octo Nyloscrub Brush
+    quote: 300mm Octo Nyloscrub Brush
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 6927
+    conf: high
+    note: "Available accessory."
+- name: 300mm Ten-Tec Octo Brush
+  category: other
+  part_number:
+    v: '918292'
+    quote: '918292'
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 7591
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 300mm Ten-Tec Octo Brush
+    quote: 300mm Ten-Tec Octo Brush
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 7591
+    conf: high
+    note: "Available accessory."
+consumables:
+- kind: filter
+  name: Float basket filter
+  part_number:
+    src: numatic-tvl850-exp-20261218
+    loc: line 58
+    quote: '    2                                                 FLOAT BASKET FILTER                                                        909396'
+    v: '909396'
+    conf: high
+- kind: filter
+  name: Red tank filter
+  part_number:
+    src: numatic-tvl850-exp-20261218
+    loc: line 59
+    quote: '    3                                                   TANK FILTER (RED)                                                        908342'
+    v: '908342'
+    conf: high
+- kind: squeegee_blade
+  name: 1053mm Replacement Blade Set
+  part_number:
+    v: '900520'
+    quote: '900520'
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 6356
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 1053mm Replacement Blade Set
+    quote: 1053mm Replacement Blade Set
+    src: numatic-tvl850-page-repairobs
+    loc: accessory card 6356
+    conf: high
+    note: "Available accessory."
+specs:
+  battery:
+    src: numatic-tvl850-exp-20261218
+    loc: line 57
+    quote: '    1                                          NX1K LFP BATTERY TYPE (LI-ION)                                                    911948'
+    v: LFP
+    conf: high
+  brush_rpm:
+    src: numatic-tvl850-exp-20261218
+    loc: line 9
+    quote: Speed 212
+    v: '212'
+    conf: high
+    unit: rpm

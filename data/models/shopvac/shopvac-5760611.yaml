@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: shopvac-5760611
+brand: shopvac
+name: The Shop-Vac 6 Gallon* 3.5 Peak HP** Wet/Dry Vacuum
+model_number:
+  v: '5760611'
+  src: shopvac-5760611-oem-20261210
+  quote: 'Item: #5760611'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-5760611-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5760611'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5760611-oem-20261210
+- shopvac-5760611-guide-20261230-259
+status: stub
+family: shopvac-5760611-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '12'
+    unit: ft
+    src: shopvac-5760611-oem-20261210
+    loc: line 53, model line 46
+    quote: 'Cord Length: 12 Feet'
+    conf: high
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: shopvac-5760611-oem-20261210
+    loc: line 69, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 8.0 Amps'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shopvac-5760611-oem-20261210
+    loc: line 69, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 8.0 Amps'
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  standard_fit:
+    v: Cartridge filter
+    conf: high
+    src: shopvac-5760611-guide-20261230-259
+    loc: line 67
+    quote: '   Cartridge filter'
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    v: Foam sleeve
+    conf: high
+    src: shopvac-5760611-guide-20261230-259
+    loc: line 77
+    quote: '   Foam sleeve'
+- kind: bag
+  name: Filter bag
+  standard_fit:
+    v: Filter bag
+    conf: high
+    src: shopvac-5760611-guide-20261230-259
+    loc: line 69
+    quote: '   Filter bag'
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Shake or brush off excess dirt. Alternatively, rinse from the inside out with water. Allow about 24 hours for the filter to dry completely.
+  refs:
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 354
+    quote: '                          25. To clean cartridge filter                            the deflector guide. NOTE: Hose'
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 355
+    quote: '                          shake or brush off excess dirt.                          must be removed before the inlet'
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 361
+    quote: '                          26. Or rinse (from the inside of                         right side of the filter bag. Slide'
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 362
+    quote: '                          the filter) with water.                                  the filter bag collar over the inlet'
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 363
+    quote: '                          FIGURE 20. Dry completely                                deflector, matching the notches of'
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 364
+    quote: '                          (approximately 24 hours).                                the bag collar to the tabs on the inlet'
+- task: After wet pickup
+  steps:
+  - Before storage or dry pickup, clean and dry the inside of the tank and the underside of the lid. Clean the filters and let them dry completely.
+  refs:
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 444
+    quote: 41. Before storing the vacuum cleaner or using for dry          ALWAYS WEAR EYE PROTECTION TO PREVENT
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 445
+    quote: pick up, clean and dry the interior of the tank and the         ROCKS OR DEBRIS FROM BEING BLOWN OR
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 446
+    quote: underside of the tank cover. Clean and allow the filters        RICOCHETING INTO THE EYES OR FACE WHICH
+  - src: shopvac-5760611-guide-20261230-259
+    loc: line 447
+    quote: to dry completely.                                              CAN RESULT IN SERIOUS INJURY.

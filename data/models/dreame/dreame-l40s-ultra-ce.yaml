@@ -1,0 +1,155 @@
+kind: model
+tier: B
+id: dreame-l40s-ultra-ce
+brand: dreame
+name: Dreame L40s Ultra CE Robot Vacuum
+model_number:
+  v: L40s Ultra CE
+  src: dreame-auto-l40s-ultra-ce
+  loc: page title
+  quote: Dreame L40s Ultra CE Robot Vacuum and Mop | Dreame US
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-l40s-ultra-ce
+  loc: page title
+  quote: Dreame L40s Ultra CE Robot Vacuum and Mop | Dreame US
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 350mm x 350mm x 104mm
+    src: dreame-auto-l40s-ultra-ce
+    loc: line 842, heading line 841, page title
+    quote: Robot Vacuum Dimensions350mm x 350mm x 104mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: from the specification table on the maker's page for this machine
+  weight_kg:
+    v: '3.9'
+    src: dreame-auto-l40s-ultra-ce
+    loc: line 844, heading line 841, page title
+    quote: Robot Vacuum Weight  3.9kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: kg
+    note: from the specification table on the maker's page for this machine
+  suction_pa:
+    v: '13000'
+    src: dreame-auto-l40s-ultra-ce
+    loc: line 846, heading line 841, page title
+    quote: Maximum Suction 13,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: Pa
+    note: from the specification table on the maker's page for this machine
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-l40s-ultra-ce
+    loc: line 848, heading line 841, page title
+    quote: Battery Capacity 5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: from the specification table on the maker's page for this machine
+listed_attributes:
+- label: Base Station Dimensions
+  value: 340mm x 457mm x 590mm
+- label: Base Station Weight
+  value: 8.3kg
+- label: Mop Lifting Height
+  value: 10.5mm
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Dust Box Capacity
+  value: 320ml
+- label: Clean/Used Water Tank Capacity
+  value: 4.5L/4L
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/l40s-ultra-ce-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - L40s Ultra CE
+sources:
+- dreame-auto-catalogue
+- dreame-auto-l40s-ultra-ce
+- dreame-gap-products-json
+status: partial
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001065'
+    src: dreame-gap-products-json
+    loc: store record 8884699758797, fit list
+    quote: '20010100001065'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    src: dreame-gap-products-json
+    loc: store record 8884699758797, fit list
+    quote: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100000905'
+    src: dreame-gap-products-json
+    loc: store record 8884717486285
+    quote: '20010100000905'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame L40s Ultra AE/L40s Ultra CE/L10s Ultra Gen2 Robot Vacuum Accessory Cleaning Kit'
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame TriCut Brush'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285
+    quote: '20010100000717'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Rubber Brush'

@@ -1,0 +1,126 @@
+kind: model
+tier: B
+id: lg-lrv790r
+brand: lg
+name: LG Hom-Bot Square Robot Vacuum Cleaner LRV790R
+model_number:
+  v: LRV790R
+  src: lg-auto-lrv790r
+  loc: line 283
+  quote: LrV790R
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: lg-auto-lrv790r
+  loc: line 283 and title
+  quote: LrV790R
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: DC 16.8V
+    src: lg-auto-lrv790r
+    loc: 'product data, POWER CONSUMPTION: Battery'
+    quote: DC 16.8V
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+    note: "LiPB battery."
+  sound_dba:
+    v: '50'
+    unit: dB
+    src: lg-auto-lrv790r
+    loc: 'product data, FEATURES: Noise Level'
+    quote: 50 dB
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+  filtration:
+    v: HEPA Filter
+    src: lg-auto-lrv790r
+    loc: 'product data, FEATURES: Filter Type'
+    quote: HEPA Filter
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: lg-auto-lrv790r
+    loc: 'product data, FEATURES: Dust Bin Capacity'
+    quote: 0.6L
+    conf: high
+    method: data_layer
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Accessories
+  value: Side Brush Set, Filter, Carpet Brush
+- label: Hom-Bot
+  value: 18 Watts
+- label: Home Station
+  value: 23 Watts
+- label: Carton (WxDxH)
+  value: 17 3/4" W x 20 3/4" H x 6 1/8" D
+- label: 'Weight: Product / Shipping'
+  value: 6.6 lbs /12.3 lbs
+- label: Home Station (WxH)
+  value: 9 3/5" x 5 1/5" x 7 3/5"
+- label: Product (DxH)
+  value: 14 1/10" x 3 1/2"
+- label: Floor Type
+  value: Bare Floor/Tile/Carpet
+- label: Navigation Method
+  value: Dual Camera Visual Mapping
+- label: Cleaning Modes
+  value: 7 Modes (Cell by Cell/Spot/Manual/Zig Zag/Turbo/My Space/Repeat)
+- label: Scheduled Cleaning
+  value: Yes (up to 2,6,12 hours)
+- label: Sensors
+  value: Vision, Optical Flow, Ultrasonic, Infrared, Gyro, Accelerometer
+- label: Stair Recognition
+  value: 'Yes'
+- label: Easy-to-Empty Dust Bin
+  value: 'Yes'
+- label: Voice Alert
+  value: 'Yes'
+- label: Auto Docking and Recharging
+  value: 'Yes'
+- label: Auto Power Saving
+  value: 'Yes'
+- label: Approximate Running Time
+  value: 100 Min.
+- label: Approximate Charging Time
+  value: 2 Hr.
+- label: Cleaning Path Width (Without / With Side Brushes)
+  value: 7 2/5" / 14 3/5"
+- label: Edge Cleaning
+  value: Corner Master
+- label: Remote Control
+  value: 'Yes'
+- label: Mapping Algorithm Upper
+  value: 'CV-SLAM : Celing Vision Based Simultaneous Localization and Mapping'
+- label: Mapping Algorithm Lower
+  value: OFS (Optical Flow Sensor)
+- label: SmartDiagnosis
+  value: 'Yes'
+- label: HEPA Filter
+  value: 'Yes'
+- label: Limited Warranty
+  value: 'Body : 2 year, Battery : 6 months'
+- label: UPC
+  value: 048231318228
+auto:
+  extractor: extract_b/1:lg_json
+  page_url: https://www.lg.com/us/vacuum-cleaners/lg-LrV790R-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - LRV790R
+sources:
+- lg-auto-lrv790r
+status: partial

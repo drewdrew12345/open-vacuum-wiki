@@ -1,0 +1,83 @@
+kind: model
+id: irobot-combo-j5
+brand: irobot
+family: irobot-roomba
+name: iRobot Roomba Combo j5 (RVE-Y1)
+model_number:
+  v: RVE-Y1
+  src: irobot-combo-j5-manual
+  loc: line 2769
+  quote: '                    (Nur RVE-Y1 Modelle)'
+  conf: high
+type: robot
+type_basis:
+  v: robot
+  src: irobot-combo-j5-manual
+  loc: line 1191
+  quote: '    l’aspirateur robot modèle RVE-Y1/RVE-Y2 est conforme à la             substances extrêmement préoccupantes conformément au règlement'
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Bin filter
+  standard_fit:
+    src: irobot-combo-j5-manual
+    loc: line 370
+    quote: ' Filter'
+    v: Filter
+    conf: high
+  interval:
+    src: irobot-combo-j5-manual
+    loc: line 407
+    quote: '                                                                                                                                            the filter every two months.'
+    v: two months
+    conf: high
+- kind: mop_pad
+  name: Mopping Pad
+  standard_fit:
+    src: irobot-combo-j5-manual
+    loc: line 223
+    quote: '     Mopping Pad'
+    v: Mopping Pad
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the bin filter and pad
+  steps:
+  - Clean the bin filter weekly, or twice weekly in homes with pets. Do not wash the filter. Replace it every two months. The mopping pad may be washed by hand in warm water.
+  refs:
+  - src: irobot-combo-j5-manual
+    loc: line 367
+    quote: '                             Clean once a week (twice a week if you   Every 2 months'
+  - src: irobot-combo-j5-manual
+    loc: line 370
+    quote: ' Filter'
+  - src: irobot-combo-j5-manual
+    loc: line 371
+    quote: '                             have a pet).Do not wash.                                             Open bin door to empty bin.               Remove debris by tapping'
+  - src: irobot-combo-j5-manual
+    loc: line 407
+    quote: '                                                                                                                                            the filter every two months.'
+  - src: irobot-combo-j5-manual
+    loc: line 507
+    quote: '     Cleaning the Sensors, Camera                        Cleaning the Mopping Pad   Replacing the Wick Cap'
+  - src: irobot-combo-j5-manual
+    loc: line 512
+    quote: '                                                         HAND WASHING'
+  - src: irobot-combo-j5-manual
+    loc: line 513
+    quote: '                                                         Thoroughly wash the'
+  - src: irobot-combo-j5-manual
+    loc: line 514
+    quote: '                                                         pad with warm water.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- irobot-combo-j5-manual
+status: stub
+todo:
+- "The guide gives no battery capacity or bin volume."

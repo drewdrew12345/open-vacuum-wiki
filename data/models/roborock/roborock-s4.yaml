@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: roborock-s4
+brand: roborock
+name: Roborock S4
+model_number:
+  v: S4
+  src: roborock-s4-manual-20261218
+  loc: line 1
+  quote: Roborock S4 Robot Vacuum User Manual
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-s4-manual-20261218
+  loc: line 1
+  quote: Roborock S4 Robot Vacuum User Manual
+  conf: high
+sources:
+- roborock-gap-9-to-5-toys-roborock-debuts-new-s4-robotic-vacuu
+- roborock-s4-manual-20261218
+status: stub
+family: roborock-s4-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dustbin filter
+  standard_fit:
+    src: roborock-s4-manual-20261218
+    loc: line 526
+    quote: Dustbin and filter * Weekly cleaning is recommended                    Clean the filter * Bi-weekly cleaning is recommended
+    v: filter
+    conf: high
+maintenance:
+- task: Wash the filter
+  steps:
+  - Remove and clean the filter with water. Give it 24 hours to dry and check it is dry before refitting.
+  refs:
+  - src: roborock-s4-manual-20261218
+    loc: line 548
+    quote: 3. Remove the filter and clean it with water.
+  - src: roborock-s4-manual-20261218
+    loc: line 543
+    quote: '                                                                                  5. Leave the filter to dry before reinstalling it.'
+  - src: roborock-s4-manual-20261218
+    loc: line 545
+    quote: '                                                                                   Allow the filter to dry thoroughly before use. 24-hours of drying is recommended.'
+specs:
+  dimensions:
+    v: 354.7×350×96
+    unit: mm
+    src: roborock-s4-manual-20261218
+    loc: line 601
+    quote: 2. The wall sensor on the right of the robot.                                     Dimensions                           354.7×350×96 mm
+    conf: high
+    note: Robot only.
+  weight_kg:
+    v: '3.8'
+    unit: kg
+    src: roborock-s4-manual-20261218
+    loc: line 605
+    quote: '                                                                                    Weight                                Approx. 3.8 kg'
+    conf: high
+    note: Approximate robot weight in Roborock’s CE manual.
+  battery:
+    v: '5200'
+    unit: mAh
+    src: roborock-s4-manual-20261218
+    loc: line 603
+    quote: '                                                                                    Battery                    14.4 V/5200 mAh lithium battery'
+    conf: high
+    note: Lithium battery in the robot.
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: roborock-s4-manual-20261218
+    loc: line 609
+    quote: '                                                Omnidirectional wheel            Rated voltage                               14.4VDC'
+    conf: high
+  motor_power_w:
+    v: '58'
+    unit: W
+    src: roborock-s4-manual-20261218
+    loc: line 611
+    quote: '                                                                                 Rated power                                    58W'
+    conf: high
+    note: Rated power of the robot.
+  wifi_band:
+    v: '2.4'
+    unit: GHz
+    src: roborock-s4-manual-20261218
+    loc: line 349
+    quote: '    Only 2.4GHz WiFi is supported.'
+    conf: high
+  mapping:
+    v: laser mapping system
+    src: roborock-s4-manual-20261218
+    loc: line 158
+    quote: This robot vacuum features a precision laser mapping system able to quickly and accurately create maps of your home. Adaptive
+    conf: high

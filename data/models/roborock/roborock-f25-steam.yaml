@@ -1,0 +1,59 @@
+kind: model
+tier: A
+id: roborock-f25-steam
+brand: roborock
+name: Roborock F25 Steam Wet & Dry Vacuum with Steam and High Temperature Self Cleaning
+model_number:
+  v: F25 Steam
+  src: roborock-auto-f25-steam
+  loc: og:title
+  quote: Roborock F25 Steam Wet & Dry Vacuum with Steam and High Temperature Self Cleaning
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the product title; the store SKU is an internal code and the regulatory model number is not on the page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet & Dry
+  src: roborock-auto-catalogue
+  loc: store record 8077541834870
+  quote: Roborock F25 Steam Wet & Dry Vacuum with Steam and High Temperature Self Cleaning
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  weight_lb:
+    v: '12.35'
+    src: roborock-auto-f25-steam
+    loc: line 380, heading line 375, store record 8077541834870
+    quote: 'Net Weight: Wet Dry Vacuum Cleaner ：12.35 lb'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+listed_attributes:
+- label: Wet & Dry Vacuum Cleaner
+  value: 10.43 × 9.69 × 43.15 in
+- label: Vacuum Cleaner with Dock
+  value: 12.44 × 13.90 × 45.51 in
+- label: Shipping Box
+  value: 29.41 × 11.26 × 13.11 in
+- label: Gross Weight：
+  value: 9.6 kg
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-f25-steam-wet-dry-vacuum-with-steam-and-high-temperature-cleaning
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 Steam
+sources:
+- roborock-auto-catalogue
+- roborock-auto-f25-steam
+status: stub
+family: roborock-f25-steam-family
+inherit_from_family: false
+accuracy: sourced

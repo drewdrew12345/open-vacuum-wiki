@@ -1,0 +1,109 @@
+kind: model
+tier: A
+id: ecovacs-deebot-t90-pro-omni
+brand: ecovacs
+family: ecovacs-deebot-t90-pro-omni
+name: ECOVACS DEEBOT T90 PRO OMNI
+model_number:
+  v: DEEBOT T90 PRO OMNI
+  conf: high
+  src: ecovacs-us-deebot-t90-pro-omni-20261121
+  loc: page title
+  quote: DEEBOT T90 PRO OMNI Automated Vacuum Cleaner (30,000Pa Suction, 10.63 inch Long Roller Mop, BLAST) - ECOVACS US
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot Vacuum
+  conf: high
+  src: ecovacs-ae-t90-pro-omni-20261230
+  loc: page title
+  quote: DEEBOT T90 PRO OMNI Robot Vacuum & Mop
+  note: "ECOVACS identifies the T90 PRO OMNI as a robot vacuum and mop in the UAE. The specifications here are for the US."
+region: US
+aliases:
+- v: DEX95
+  conf: high
+  src: ecovacs-manual-us-t90-pro-omni
+  loc: line 1050
+  quote: '  Model                                                        DEX95'
+  note: US regulatory model.
+variants: []
+specs:
+  suction_pa:
+    v: 30,000
+    src: ecovacs-us-deebot-t90-pro-omni-20261121
+    loc: line 53, DEEBOT highlight 61
+    quote: DEEBOT T90 PRO OMNI Automated Vacuum Cleaner (30,000Pa Suction, 10.63 inch Long Roller Mop, BLAST)
+    conf: high
+    unit: Pa
+    note: Maximum suction.
+  mopping:
+    v: Long Roller Mop
+    src: ecovacs-us-deebot-t90-pro-omni-20261121
+    loc: line 53, DEEBOT highlight 58
+    quote: DEEBOT T90 PRO OMNI Automated Vacuum Cleaner (30,000Pa Suction, 10.63 inch Long Roller Mop, BLAST)
+    conf: high
+    note: The US listing gives two slightly different rounded lengths for the roller.
+  battery:
+    v: Li-ion
+    src: ecovacs-us-deebot-t90-pro-omni-20261121
+    loc: lines 254 and 255, heading line 243, page title
+    quote: Battery type Li-ion
+    conf: high
+  charge_time_h:
+    v: '2.5'
+    unit: h
+    src: ecovacs-us-deebot-t90-pro-omni-20261121
+    loc: lines 260 and 261, heading line 243, page title
+    quote: charging time(H) 2.5h
+    conf: high
+consumables:
+- kind: bag
+  name: Dust bag
+  replacement_name:
+    v: Antibacterial* Dust Bag * 3pcs for X11 PRO OMNI/T90/X9S/X12 PRO OMNI
+    src: ecovacs-help-us-deebot-t90-omni
+    loc: line 59, fits line 60
+    quote: Antibacterial* Dust Bag * 3pcs for X11 PRO OMNI/T90/X9S/X12 PRO OMNI
+    conf: high
+    note: "Listed as compatible by ECOVACS US."
+- kind: filter
+  name: Filter
+  replacement_name:
+    v: Antibacterial Filter for T90 /X9S/X12
+    src: ecovacs-help-us-deebot-t90-omni
+    loc: line 55, fits line 56
+    quote: Antibacterial Filter for T90 /X9S/X12
+    conf: high
+    note: "Listed as compatible by ECOVACS US."
+- kind: mop_pad
+  name: Roller mop
+  replacement_name:
+    v: Antibacterial* Roller Mop for T90/X9S/X12
+    src: ecovacs-help-us-deebot-t90-omni
+    loc: line 47, fits line 48
+    quote: Antibacterial* Roller Mop for T90/X9S/X12
+    conf: high
+    note: "Listed as compatible by ECOVACS US."
+parts:
+- category: brush_roll
+  name: Main brush
+  replacement_name:
+    v: Anti-Tangle Main Brush for T90/X9S/X12
+    src: ecovacs-help-us-deebot-t90-omni
+    loc: line 51, fits line 52
+    quote: Anti-Tangle Main Brush for T90/X9S/X12
+    conf: high
+    note: "Listed as compatible by ECOVACS US."
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-us-deebot-t90-pro-omni-20261121
+- ecovacs-manual-us-t90-pro-omni
+- ecovacs-help-us-deebot-t90-pro-omni
+- ecovacs-ae-t90-pro-omni-20261230
+- ecovacs-help-us-deebot-t90-omni
+status: partial
+todo: []

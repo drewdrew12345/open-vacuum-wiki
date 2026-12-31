@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: simplicity-jill
+brand: simplicity
+name: Simplicity Jill
+model_number:
+  v: Jill
+  src: simplicity-jill-us-20261223
+  loc: line 36
+  quote: The Jill bagged canister vacuum cleans small spaces with bare floors beautifully.
+  conf: high
+  retrieved: '2026-12-23'
+type: canister
+type_basis:
+  v: canister
+  src: simplicity-jill-us-20261223
+  loc: line 36
+  quote: The Jill bagged canister vacuum cleans small spaces with bare floors beautifully.
+  conf: high
+  retrieved: '2026-12-23'
+sources:
+- simplicity-manua-ls-vacuum-cleaners
+- simplicity-vac-sitemap-20261105
+- simplicity-jill-pdp-20261223
+- simplicity-jill-us-20261223
+- simplicity-jill-bags-us-20261223
+- simplicity-jill-filter-us-20261223
+- simplicity-jill-hose-20261224
+- simplicity-jill-filter-frame-20261224
+- simplicity-jill-floors-20261224
+- simplicity-jill-guide-20261229-27
+status: partial
+family: simplicity-jill-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA media bags (6 per package)
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    v: SZH-6
+    conf: high
+    quote: SZH-6
+    src: simplicity-jill-bags-us-20261223
+    loc: line 35
+- kind: filter
+  name: HEPA media and secondary filter set
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    v: SF-I4.3
+    conf: high
+    note: "The full stock code ends in .3, which is omitted from the product title."
+    quote: SF-I4.3
+    src: simplicity-jill-filter-us-20261223
+    loc: line 35
+specs:
+  weight_lb:
+    v: 9
+    unit: lb
+    conf: high
+    quote: Compact design - Weighing only 9 pounds, the Jill is easy to carry and store.
+    src: simplicity-jill-floors-20261224
+    loc: line 63
+  filtration:
+    v: 3-stage
+    conf: high
+    note: A secondary filter is one of the three stages.
+    quote: Secondary filter - part of the Jill's 3-stage filtration
+    src: simplicity-jill-us-20261223
+    loc: line 71
+  cord_length_ft:
+    v: 18.5
+    unit: ft
+    conf: high
+    quote: The Jill does not include a bare floor squeegee, so it won't actively direct dirt and debris toward the suction. Additionally, its 18.5-foot cord may require repositioning for larger rooms.
+    src: simplicity-jill-floors-20261224
+    loc: line 69
+parts:
+- name: Stretch hose
+  category: hose
+  part_number:
+    v: C361-0700
+    conf: high
+    quote: C361-0700
+    src: simplicity-jill-hose-20261224
+    loc: line 35
+- name: Filter frame
+  category: housing
+  part_number:
+    v: B361-4300
+    conf: high
+    quote: B361-4300
+    src: simplicity-jill-filter-frame-20261224
+    loc: line 35
+maintenance:
+- task: Replace the filter set
+  steps:
+  - Fit a fresh filter set every six months. Keep the secondary filter holder. Do not wash the filters for reuse.
+  refs:
+  - src: simplicity-jill-guide-20261229-27
+    loc: line 231
+    quote: '    NOTE: Do NOT throw away the secondary filter                Fig. 3'
+  - src: simplicity-jill-guide-20261229-27
+    loc: line 232
+    quote: '    holder. The filters cannot be washed and reused.'
+  - src: simplicity-jill-guide-20261229-27
+    loc: line 234
+    quote: '    It is recommended to replace the filter set every'
+  - src: simplicity-jill-guide-20261229-27
+    loc: line 235
+    quote: '    six months.'

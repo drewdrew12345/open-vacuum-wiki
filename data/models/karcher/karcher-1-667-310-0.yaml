@@ -1,0 +1,156 @@
+kind: model
+tier: A
+id: karcher-1-667-310-0
+brand: karcher
+name: Kärcher NT 65/2 Tact² 1.667-310.0
+model_number:
+  v: '1.667-310.0'
+  src: karcher-live-1-667-310-0-20261211
+  loc: line 45
+  quote: 'Order number: 1.667-310.0'
+  conf: high
+type: wet_dry
+region: US
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: karcher-auto-1-667-310-0
+    loc: line 49, model line 45
+    quote: Voltage (V)     120
+    conf: high
+  airflow_cfm:
+    v: '280'
+    unit: CFM
+    src: karcher-auto-1-667-310-0
+    loc: line 51, model line 45
+    quote: Air flow (cfm)     280
+    conf: high
+  tank_capacity_gal:
+    v: '17.2'
+    unit: gal
+    src: karcher-auto-1-667-310-0
+    loc: line 54, model line 45
+    quote: Container capacity (gal)     17.2
+    conf: high
+  cord_length_ft:
+    v: '33'
+    unit: ft
+    src: karcher-auto-1-667-310-0
+    loc: line 57, model line 45
+    quote: Length of cord (ft)     33
+    conf: high
+  sound_dba:
+    v: '73'
+    unit: dB(A)
+    src: karcher-auto-1-667-310-0
+    loc: line 58, model line 45
+    quote: Sound pressure level (dB(A))     73
+    conf: high
+  weight_lb:
+    v: '54'
+    unit: lb
+    src: karcher-auto-1-667-310-0
+    loc: line 60, model line 45
+    quote: Weight without accessories (lb)     54
+    conf: high
+  dimensions:
+    v: 22.6 x 19.3 x 34.6
+    unit: in
+    src: karcher-auto-1-667-310-0
+    loc: line 62, model line 45
+    quote: Dimensions (L x W x H) (in)     22.6 x 19.3 x 34.6
+    conf: high
+  motor_power_w:
+    v: '950'
+    unit: W
+    src: karcher-live-1-667-310-0-20261211
+    loc: line 55, model line 45
+    quote: Rated input power (W)     950
+    conf: high
+listed_attributes:
+- label: Phase ( Ph )
+  value: '1'
+- label: Waterlift ( in )
+  value: '89'
+- label: Vacuum ( kPa )
+  value: '22.1'
+- label: Amps ( W )
+  value: '950'
+- label: Standard nominal width ( in )
+  value: '1.6'
+- label: Color
+  value: anthracite
+- label: Weight incl. packaging ( lb )
+  value: '72.3'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/nt-65-2-tact-p16673100
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.667-310.0
+  - NT 65/2 Tact²
+sources:
+- karcher-auto-1-667-310-0
+- karcher-live-1-667-310-0-20261211
+- karcher-accessory-50324270-us-20261230
+- karcher-accessory-69002750-us-20261230
+- karcher-accessory-69030330-us-20261230
+- karcher-accessory-69043640-us-20261230
+- karcher-accessory-69072770-us-20261230
+- karcher-accessory-69074080-us-20261230
+status: stub
+family: karcher-1-667-310-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Plastic elbow
+  category: attachment
+  part_number:
+    v: 5.032-427.0
+    src: karcher-accessory-50324270-us-20261230
+    loc: line 43, device list 1.667-310.0
+    quote: 'Order number: 5.032-427.0'
+    conf: high
+- name: Metal suction tube
+  category: wand
+  part_number:
+    v: 6.900-275.0
+    src: karcher-accessory-69002750-us-20261230
+    loc: line 43, device list 1.667-310.0
+    quote: 'Order number: 6.900-275.0'
+    conf: high
+- name: Crevice tool
+  category: attachment
+  part_number:
+    v: 6.903-033.0
+    src: karcher-accessory-69030330-us-20261230
+    loc: line 43, device list 1.667-310.0
+    quote: 'Order number: 6.903-033.0'
+    conf: high
+- name: Floor nozzle
+  category: floor_tool
+  part_number:
+    v: 6.907-408.0
+    src: karcher-accessory-69074080-us-20261230
+    loc: line 43, device list 1.667-310.0
+    quote: 'Order number: 6.907-408.0'
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA flat pleated filter
+  part_number:
+    v: 6.904-364.0
+    src: karcher-accessory-69043640-us-20261230
+    loc: line 43, device list 1.667-310.0
+    quote: 'Order number: 6.904-364.0'
+    conf: high
+- kind: filter
+  name: Flat pleated filter
+  part_number:
+    v: 6.907-277.0
+    src: karcher-accessory-69072770-us-20261230
+    loc: line 43, device list 1.667-310.0
+    quote: 'Order number: 6.907-277.0'
+    conf: high

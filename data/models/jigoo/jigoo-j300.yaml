@@ -1,0 +1,79 @@
+kind: model
+tier: A
+id: jigoo-j300
+brand: jigoo
+name: JIGOO J300
+model_number:
+  v: J300
+  conf: high
+  note: The buying guide describes the J300 and J300 Pro separately.
+  quote: If you want a dedicated mattress vacuum for regular home cleaning, the JIGOO J300 offers a practical combination of essential features.
+  src: jigoo-mattress-vacuum-guide-20261224
+  loc: line 133
+type: mattress_vacuum
+type_basis:
+  v: dedicated mattress vacuum
+  conf: high
+  quote: If you want a dedicated mattress vacuum for regular home cleaning, the JIGOO J300 offers a practical combination of essential features.
+  src: jigoo-mattress-vacuum-guide-20261224
+  loc: line 133
+sources:
+- jigoo-mattress-vacuum-guide-20261224
+- jigoo-j300-gift-guide-20261227
+- amazon-replacement-jigoo-j300-filter-20261229
+status: partial
+family: jigoo-j300-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  suction_inlet_width_mm:
+    v: 205
+    unit: mm
+    conf: high
+    note: JIGOO gives the J300 and J300 Pro a 205 mm inlet. The 230 mm inlet belongs to the S300 Pro.
+    quote: Its 230mm suction inlet provides a broader cleaning path than the 205mm inlet on the J300 and J300 Pro, helping cover more surface area with each pass.
+    src: jigoo-mattress-vacuum-guide-20261224
+    loc: line 140
+  heated_airflow_c:
+    v: 55
+    unit: °C
+    conf: high
+    quote: The J300 also features 55°C heated airflow, UV-C light, and ultrasonic technology.
+    src: jigoo-mattress-vacuum-guide-20261224
+    loc: line 135
+    note: JIGOO gives the temperature of the airflow. The surface temperature is unspecified.
+  light_source:
+    v: UV-C light
+    conf: high
+    quote: The J300 also features 55°C heated airflow, UV-C light, and ultrasonic technology.
+    src: jigoo-mattress-vacuum-guide-20261224
+    loc: line 135
+  ultrasonic_feature:
+    v: ultrasonic technology
+    conf: high
+    quote: The J300 also features 55°C heated airflow, UV-C light, and ultrasonic technology.
+    src: jigoo-mattress-vacuum-guide-20261224
+    loc: line 135
+  dust_cup_design:
+    v: dual dust cup
+    conf: high
+    quote: The J300 also boasts 55°C hot air, UV-C ultraviolet light, ultrasonic technology, a dual dust cup design and an intelligent dust mite sensor.
+    src: jigoo-j300-gift-guide-20261227
+    loc: line 149
+  mattress_sensor:
+    v: dust mite sensor
+    conf: high
+    quote: The J300 also boasts 55°C hot air, UV-C ultraviolet light, ultrasonic technology, a dual dust cup design and an intelligent dust mite sensor.
+    src: jigoo-j300-gift-guide-20261227
+    loc: line 149
+    note: JIGOO uses this term for the sensor. It does not indicate how many mites the vacuum detects or removes.
+consumables:
+- kind: filter
+  name: Filter core
+  replacement_name:
+    v: genuine original filter core
+    src: amazon-replacement-jigoo-j300-filter-20261229
+    loc: line 76
+    quote: For optimal performance, it is recommended to use the genuine original filter core with your Jigoo J300 Anti-Mite Vacuum. This will ensure that your vacuum cleaner functions at its best.
+    conf: high
+    note: JIGOO names the J300 in its filter listing.

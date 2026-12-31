@@ -1,0 +1,118 @@
+kind: model
+tier: A
+id: eureka-neu350
+brand: eureka
+name: Eureka MaxSwivel Pro NEU350
+model_number:
+  v: NEU350
+  src: eureka-auto-catalogue
+  loc: store record 9612547522850
+  quote: NEU350
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-catalogue
+  loc: store record 9612547522850
+  quote: MaxSwivel Pro NEU350 – Upright Vacuum with Pet Tool & Wide Swivel
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 12.3"L x 12.4"W x 41.9"H
+    src: eureka-auto-neu350
+    loc: lines 213 and 214, model line 149
+    quote: Product Dimensions 12.3"L x 12.4"W x 41.9"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '10.4'
+    unit: lb
+    src: eureka-auto-neu350
+    loc: lines 215 and 216, model line 149
+    quote: Item Weight 10.4 pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Included Components
+  value: Dusting Brush, Pet Tool, Crevice Tool
+- label: Is Cordless?
+  value: 'No'
+- label: Capacity
+  value: 1.5 Liters
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-maxswivel-pro-neu350-with-pet-tool
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU350
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu350
+- eureka-p4-neu350c-user-manual-compressed
+status: stub
+inherit_from_family: false
+family: eureka-neu350-family
+consumables:
+- kind: filter
+  name: Washable foam filter
+  part_number:
+    src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 531
+    quote: '                                                                                  E0202 (all)'
+    v: E0202
+    conf: high
+- kind: belt
+  name: Drive belt
+  part_number:
+    src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 540
+    quote: '                             Belt                                                 E0105 (all)'
+    v: E0105
+    conf: high
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 534
+    quote: '                             Brushroll                                            E0203B (all)'
+    v: E0203B
+    conf: high
+maintenance:
+- task: Wash the exhaust filter
+  steps:
+  - Switch off and unplug the vacuum. Slide the exhaust filter cover lock to the left. Wipe debris off over a bin.
+  - Wash the filter with water every three months. Allow at least 24 hours for drying. Only refit the filter once completely dry. Push the lock to the right to secure the cover.
+  refs:
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 279
+    quote: '    Make sure vacuum is turned off'
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 280
+    quote: '    and power cord is unplugged.'
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 327
+    quote: '                               How to clean exhaust filter'
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 339
+    quote: '    Locate and unlock filter cover as shown.                                               Wash with water every 3'
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 340
+    quote: '                                         Wipe with cloth over garbage bin,                 months, allow at least 24 hours'
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 341
+    quote: '    Push left to un-lock, right to lock.'
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 342
+    quote: '        Push left to un-lock, right to lock.       removing dirt and debris.               to dry and make sure it is dry'
+  - src: eureka-p4-neu350c-user-manual-compressed
+    loc: line 343
+    quote: '                                                                                           thoroughly before re-using.'

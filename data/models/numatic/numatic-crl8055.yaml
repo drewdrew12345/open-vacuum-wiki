@@ -1,0 +1,140 @@
+kind: model
+tier: A
+id: numatic-crl8055
+brand: numatic
+name: Numatic CRL8055
+model_number:
+  v: CRL8055
+  src: numatic-crl8055-exp-20261218
+  loc: line 3
+  quote: '   CRL8055 (50ah/100ah) / Telematics Exploded Spares'
+  conf: high
+  retrieved: '2026-12-18'
+type: floor_scrubber
+type_basis:
+  v: Scrubber Dryer
+  src: numatic-crl8055-exp-20261218
+  loc: lines 3 and 4
+  quote: '   CRL8055 (50ah/100ah) / Telematics Exploded Spares'
+  conf: high
+  retrieved: '2026-12-18'
+region: UK
+inherit_from_family: false
+accuracy: sourced
+sources:
+- numatic-crl8055-exp-20261218
+- numatic-crl8055-page-repairobs
+status: stub
+family: numatic-crl8055-family
+parts:
+- category: battery
+  name: NX1K LFP battery
+  part_number:
+    src: numatic-crl8055-exp-20261218
+    loc: line 57
+    quote: '    1                              NX1K LFP BATTERY TYPE (LI-ION) (50AH X1) (100AH X2)                                           911948'
+    v: '911948'
+    conf: high
+- name: 550mm Nyloscrub Brush
+  category: other
+  part_number:
+    v: '606550'
+    quote: '606550'
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 287
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 550mm Nyloscrub Brush
+    quote: 550mm Nyloscrub Brush
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 287
+    conf: high
+    note: "Available accessory."
+- name: 550mm Polyscrub Brush
+  category: other
+  part_number:
+    v: '606028'
+    quote: '606028'
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 289
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 550mm Polyscrub Brush
+    quote: 550mm Polyscrub Brush
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 289
+    conf: high
+    note: "Available accessory."
+- name: 500MM PadLoc Drive Board
+  category: pad_driver
+  part_number:
+    v: '606403'
+    quote: '606403'
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 6941
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 500MM PadLoc Drive Board
+    quote: 500MM PadLoc Drive Board
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 6941
+    conf: high
+    note: "Available accessory."
+- name: 550mm Ten-Tec Brush
+  category: other
+  part_number:
+    v: '918295'
+    quote: '918295'
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 7045
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 550mm Ten-Tec Brush
+    quote: 550mm Ten-Tec Brush
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 7045
+    conf: high
+    note: "Available accessory."
+consumables:
+- kind: filter
+  name: Red meshless filter basket
+  part_number:
+    src: numatic-crl8055-exp-20261218
+    loc: line 58
+    quote: '    2                                           MESHLESS FILTER BASKET (RED)                                                     906070'
+    v: '906070'
+    conf: high
+- kind: squeegee_blade
+  name: 805mm Replacement Blade Set
+  part_number:
+    v: '900518'
+    quote: '900518'
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 6354
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 805mm Replacement Blade Set
+    quote: 805mm Replacement Blade Set
+    src: numatic-crl8055-page-repairobs
+    loc: accessory card 6354
+    conf: high
+    note: "Available accessory."
+specs:
+  battery:
+    src: numatic-crl8055-exp-20261218
+    loc: line 57
+    quote: '    1                              NX1K LFP BATTERY TYPE (LI-ION) (50AH X1) (100AH X2)                                           911948'
+    v: LFP
+    conf: high
+  brush_rpm:
+    src: numatic-crl8055-exp-20261218
+    loc: line 9
+    quote: Speed 150
+    v: '150'
+    conf: high
+    unit: rpm

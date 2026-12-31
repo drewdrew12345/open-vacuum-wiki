@@ -1,0 +1,140 @@
+kind: model
+tier: A
+id: sanitaire-sc570a
+brand: sanitaire
+name: Sanitaire TRANSPORT Commercial Corded Backpack Vacuum SC570A
+model_number:
+  v: SC570A
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+  loc: line 16
+  quote: Series SC570A
+  conf: high
+type: backpack
+type_basis:
+  v: backpack
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+  loc: lines 16 and 13
+  quote: Series SC570A
+  conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: sanitaire-sc570a-family
+consumables:
+- kind: bag
+  name: Paper dust bag
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 273
+    quote: ' • Insert new paper bag making sure to align lid'
+    v: paper bag
+    conf: high
+- kind: bag
+  name: Cloth bag
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 272
+    quote: ' • Remove the cloth bag, clean and reinstall.'
+    v: cloth bag
+    conf: high
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 280
+    quote: ' It is important to replace the pre-motor filter and'
+    v: pre-motor filter
+    conf: high
+  interval:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 281
+    quote: ' exhaust filter approximately every six months.'
+    v: approximately every six months
+    conf: high
+- kind: filter
+  name: Pleated HEPA exhaust filter
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 275
+    quote: ' Changing the pleated HEPA exhaust filter                     3   4'
+    v: pleated HEPA exhaust filter
+    conf: high
+  interval:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 281
+    quote: ' exhaust filter approximately every six months.'
+    v: approximately every six months
+    conf: high
+maintenance:
+- task: Change the paper bag and clean the filters
+  steps:
+  - Switch off the vacuum. Discard the used paper bag. Turn the cloth bag inside out and shake out dust. Never wash it. Reinstall it and fit a fresh paper bag with the opening aligned to the lid nozzle.
+  - Shake loose dust off the HEPA exhaust filter, rinse in warm water and let it dry. Replace the pre-motor and exhaust filters about every six months.
+  refs:
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 267
+    quote: ' • Turn off the power switch (Fig. 1).'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 270
+    quote: ' • Separate lid from paper bag insert and dispose'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 271
+    quote: '   of paper bag (Fig. 4).'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 272
+    quote: ' • Remove the cloth bag, clean and reinstall.'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 273
+    quote: ' • Insert new paper bag making sure to align lid'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 274
+    quote: '   nozzle with bag hole and secure latches.'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 275
+    quote: ' Changing the pleated HEPA exhaust filter                     3   4'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 280
+    quote: ' It is important to replace the pre-motor filter and'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 281
+    quote: ' exhaust filter approximately every six months.'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 282
+    quote: ' To replace the HEPA exhaust filter                           5'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 283
+    quote: ' • Turn off the power switch.'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 288
+    quote: ' • Clean or replace filter. To clean, shake off loose'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 289
+    quote: '   dust, rinse with warm water then allow to dry'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 290
+    quote: '   (Fig. 6).'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 300
+    quote: ' NOTE: The cloth bag can NOT be washed'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 301
+    quote: ' and reused.                                                  7'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 302
+    quote: ' • Clean the cloth bag regularly. After removing the'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 303
+    quote: '   cloth bag, turn it inside out and shake as much'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 304
+    quote: '   dust out of the fabric as possible. Optimum'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 305
+    quote: '   performance is achieved by using a paper filter'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1644560-user-guid
+    loc: line 306
+    quote: '   bag with the cloth bag.'

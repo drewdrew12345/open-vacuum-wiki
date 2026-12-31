@@ -1,0 +1,153 @@
+kind: model
+tier: A
+id: vacmaster-ha2203uk
+brand: vacmaster
+name: Vacmaster EasyClean HVA | Hard Floor Cleaner
+model_number:
+  v: HA2203UK
+  src: vacmaster-ha2203uk-oem-20261210
+  quote: HA2203UK
+  conf: high
+  loc: line 252
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p1
+- vacmaster-ha2203uk-oem-20261210
+- vacmaster-ha2203uk-guide-20261230-311
+status: stub
+family: vacmaster-ha2203uk-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '22.2'
+    unit: V
+    src: vacmaster-ha2203uk-oem-20261210
+    loc: lines 253 and 254, model line 252
+    quote: Voltage 22.2V
+    conf: high
+  weight_kg:
+    v: '3.95'
+    unit: kg
+    src: vacmaster-ha2203uk-oem-20261210
+    loc: lines 275 and 276, model line 252
+    quote: Weight 3.95kg
+    conf: high
+  battery:
+    v: 22.2V,2.2Ah
+    conf: high
+    src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 643
+    quote: '      Battery power                                      22.2V,2.2Ah'
+  dirty_tank_capacity:
+    v: 500ml
+    conf: high
+    src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 647
+    quote: '      Dirty Water Tank Capacity                          500ml'
+  clean_tank_capacity:
+    v: 700ml
+    conf: high
+    src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 649
+    quote: '      Clean Water Tank Capacity                          700ml'
+  runtime_min:
+    v: '45'
+    conf: high
+    src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 651
+    quote: '      Max Run Time                                       45mins'
+    unit: min
+    note: Maximum stated runtime.
+  charge_time_h:
+    v: 2.5~3.5
+    conf: high
+    src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 653
+    quote: '      Charging Time                                      2.5~3.5 hours'
+    unit: h
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 215
+    quote: ' 7      Brushroll Cover Release Button                     19        Filter (preinstalled)'
+maintenance:
+- task: Clean the dirty water tank and light guides
+  steps:
+  - After every use, empty and rinse the tank. Clear and wash the strainer. Wash the lid and light guides with clean water, then air-dry them.
+  refs:
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 404
+    quote: performance, empty and rinse the dirty water tank after each use.
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 410
+    quote: 2) Lift the dirty water tank lid up and away. Remove the strainer, clear it of any debris and wash
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 411
+    quote: '   with clean water. Empty the contents of the dirty water tank. Clean the tank with the cleaning'
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 417
+    quote: 4) Wash the dirty water tank lid and light guides ( 1 ) with clean water and allow to air dry. Ensure
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 419
+    quote: IMPORTANT! Wash the light guides after each use. If the light guides are dirty, clean them
+- task: Check the tank filter
+  steps:
+  - Wash the filter with clean water when it looks dirty or suction drops. Wait for it to air-dry fully before refitting or storing it.
+  refs:
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 413
+    quote: 3) Remove the filter from the dirty water tank lid. If needed, wash the filter with clean water (Fig.
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 415
+    quote: 'NOTE: Allow the wet filter to air dry completely before storing or reinstalling into the dirty water'
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 416
+    quote: tank lid. Wash the filter when there is a lack of suction or when it is visibly dirty.
+- task: Remove hair from the roller
+  steps:
+  - Remove the cover, then lift out the roller using its tab. Clear hair and debris with the roller tool. Wash the roller in clean water and let it air-dry fully before reinstalling it.
+  refs:
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 481
+    quote: 1) Remove the brushroll cover from the floor head. See instructions in Cleaning The Brushroll
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 483
+    quote: 2) Remove the brushroll by pressing the brushroll tab and pulling upward (Fig. 21).
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 484
+    quote: 3) Remove the brushroll cleaning tool from the handle of the 2-in-1 cleaning tool. Using the
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 485
+    quote: '   brushroll cleaning tool, remove any hair and debris wrapped around the roller. After use, put the'
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 487
+    quote: 4) Wash the brushroll with clean water. A mild detergent can also be used (Fig. 23).
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 488
+    quote: 5) Allow to air dry completely before storing or reinstalling (Fig. 24).
+- task: Dry the roller on the base
+  steps:
+  - Set the cleaner on the plugged-in base. The automatic roller drying cycle runs for about four hours.
+  refs:
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 463
+    quote: '     2. Brushroll Air Drying'
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 464
+    quote: '     1) Place the hard floor cleaner onto the charging base to air dry the brushroll. This will last'
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 465
+    quote: '        approximately 4 hours.'
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 466
+    quote: '     2) Ensure the charging base is plugged in. The cleaner will automatically charge and air dry the'
+  - src: vacmaster-ha2203uk-guide-20261230-311
+    loc: line 467
+    quote: '        brushroll. See instructions in Charging and Brushroll Air Drying (page 9).'

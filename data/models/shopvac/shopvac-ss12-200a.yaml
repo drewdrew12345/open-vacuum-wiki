@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-ss12-200a
+brand: shopvac
+family: shopvac-ss12-200a-family
+name: Shop-Vac SS12-200A
+model_number:
+  v: SS12-200A
+  src: shopvac-ss12-200a-parts-20261211
+  loc: line 54
+  quote: 'Model Number: SS12-200A'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Utility Vacuum
+  src: shopvac-ss12-200a-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: SS12-200A'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-manualslib-vacuum-cleaner
+- shopvac-ss12-200a-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-ss12-200a-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 5 Gallon* 2.0 Peak HP** Wet/Dry Utility Vacuum'
+    v: '5'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-ss12-200a-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 5 Gallon* 2.0 Peak HP** Wet/Dry Utility Vacuum'
+    v: '2.0'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

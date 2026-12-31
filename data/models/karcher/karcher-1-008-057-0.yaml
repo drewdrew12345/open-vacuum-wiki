@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: karcher-1-008-057-0
+brand: karcher
+name: Kärcher BRC 30/15 C 1.008-057.0
+model_number:
+  v: 1.008-057.0
+  src: karcher-de-10080570-20261211
+  quote: 'Bestellnummer: 1.008-057.0'
+  conf: medium
+  loc: line 49
+type: carpet_cleaner
+sources:
+- karcher-int-10080570
+- karcher-de-10080570-20261211
+- karcher-accessory-86000010-de-20261230
+- karcher-accessory-86000750-de-20261230
+- karcher-accessory-86216040-de-20261230
+status: stub
+family: karcher-1-008-057-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_ls:
+    v: '46'
+    unit: l/s
+    src: karcher-de-10080570-20261211
+    loc: line 56, model line 49
+    quote: Luftmenge (l/s)     46
+    conf: high
+  weight_kg:
+    v: '36'
+    unit: kg
+    src: karcher-de-10080570-20261211
+    loc: line 64, model line 49
+    quote: Gewicht ohne Zubehör (kg)     36
+    conf: high
+  dimensions:
+    v: 920 x 360 x 750
+    unit: mm
+    src: karcher-int-10080570
+    loc: line 145, model line 119
+    quote: Dimensions (L × W × H) (mm)       920 x 360 x 750
+    conf: high
+parts:
+- name: Spray and suction hose, 3.5 m
+  category: hose
+  part_number:
+    v: 8.600-001.0
+    src: karcher-accessory-86000010-de-20261230
+    loc: line 48, device list 1.008-057.0
+    quote: 'Bestellnummer: 8.600-001.0'
+    conf: high
+- name: BRC spray and suction hose adapter
+  category: attachment
+  part_number:
+    v: 8.600-075.0
+    src: karcher-accessory-86000750-de-20261230
+    loc: line 48, device list 1.008-057.0
+    quote: 'Bestellnummer: 8.600-075.0'
+    conf: high
+  notes: Adapter for the spray and suction hose 8.600-001.0.
+- name: Standard black roller brush, 300 mm
+  category: brush_roll
+  part_number:
+    v: 8.621-604.0
+    src: karcher-accessory-86216040-de-20261230
+    loc: line 48, device list 1.008-057.0
+    quote: 'Bestellnummer: 8.621-604.0'
+    conf: high

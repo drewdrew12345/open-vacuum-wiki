@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: shopvac-5430098
+brand: shopvac
+name: Shop-Vac Ultra Quiet 12 Gallon 5.5 Peak HP Wet/Dry Vacuum
+model_number:
+  v: '5430098'
+  src: shopvac-5430098-oem-20261210
+  quote: 'Item: #5430098'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-5430098-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5430098'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430098-oem-20261210
+- shopvac-5430098-guide-20261230-242
+status: stub
+family: shopvac-5430098-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: shopvac-5430098-oem-20261210
+    loc: line 57, model line 46
+    quote: 'Cord Length: 25 Feet'
+    conf: high
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: shopvac-5430098-oem-20261210
+    loc: line 58, model line 46
+    quote: 'Hose Length: 7 Feet'
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  standard_fit:
+    v: Cartridge filter
+    conf: high
+    src: shopvac-5430098-guide-20261230-242
+    loc: line 62
+    quote: '    Cartridge filter                                             1'
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    v: Foam sleeve
+    conf: high
+    src: shopvac-5430098-guide-20261230-242
+    loc: line 73
+    quote: '    Foam sleeve'
+- kind: bag
+  name: Filter bag
+  standard_fit:
+    v: Filter bag
+    conf: high
+    src: shopvac-5430098-guide-20261230-242
+    loc: line 65
+    quote: '    Filter bag'
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Shake or brush off excess dirt. Alternatively, rinse from the inside out with water. Allow about 24 hours for the filter to dry completely.
+  refs:
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 287
+    quote: '                     COVER.                                                            21. To clean cartridge filter'
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 288
+    quote: 'NOTE: If foam sleeve (not standard with all models)                                    shake or brush off excess dirt.'
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 294
+    quote: '                                                                                       22. Or rinse (from the inside of'
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 295
+    quote: recommend using a foam sleeve (not standard with                                       the filter) with water.
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 296
+    quote: all models) instead of the cartridge filter. When picking                              FIGURE 16. Dry completely
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 297
+    quote: up fine dust or powders a high efficiency filter bag (not                              (approximately 24 hours).
+- task: After wet pickup
+  steps:
+  - Before storage or dry pickup, clean and dry the inside of the tank and the underside of the lid. Clean the filters and let them dry completely.
+  refs:
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 368
+    quote: FIGURE 21                                                     37. Before storing the vacuum cleaner or using for dry
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 369
+    quote: 31. When secured in place, expand the filter bag and          pick up, clean and dry the interior of the tank and the
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 370
+    quote: position around the inside of the tank. Replace tank cover.   underside of the tank cover. Clean and allow the filters
+  - src: shopvac-5430098-guide-20261230-242
+    loc: line 371
+    quote: '                                                              to dry completely.'

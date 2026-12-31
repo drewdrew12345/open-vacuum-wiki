@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: karcher-1-008-062-0
+brand: karcher
+name: Kärcher BRC 40/22 C 1.008-062.0
+model_number:
+  v: BRC 40/22 C
+  src: karcher-pi-10080620-20261127
+  loc: p.1
+  quote: Compact BRC 40/22 C carpet cleaner for economic and rapid spray extraction or intermediate cleaning of carpeted surfaces of
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: carpet cleaner
+  src: karcher-pi-10080620-20261127
+  loc: p.1
+  quote: Compact BRC 40/22 C carpet cleaner for economic and rapid spray extraction or intermediate cleaning of carpeted surfaces of
+  conf: high
+sources:
+- karcher-int-10080620
+- karcher-pi-10080620-20261127
+status: partial
+specs:
+  airflow_ls:
+    quote: Air flow                           l/s          47
+    src: karcher-pi-10080620-20261127
+    loc: p.1
+    v: '47'
+    conf: high
+    unit: l/s
+  cleaning_width_in:
+    quote: Working width, vacuuming           cm           48
+    src: karcher-pi-10080620-20261127
+    loc: p.1
+    v: '18.90'
+    conf: medium
+    unit: in
+    derived: converted from 48 cm
+  weight_kg:
+    quote: Weight without accessories         kg           44.5
+    src: karcher-pi-10080620-20261127
+    loc: p.1
+    v: '44.5'
+    conf: high
+    unit: kg
+  motor_power_w:
+    v: '1200'
+    conf: high
+    unit: W
+    note: Turbine capacity.
+    quote: Turbine capacity                   W            1200
+    src: karcher-pi-10080620-20261127
+    loc: line 35
+  brush_motor_w:
+    v: '400'
+    conf: high
+    unit: W
+    quote: Motor rating of brush motor        W            400
+    src: karcher-pi-10080620-20261127
+    loc: line 36
+  clean_tank_capacity:
+    v: '22'
+    conf: high
+    unit: l
+    note: "Clean water tank. The dirty water tank holds 19 L."
+    quote: Fresh/dirty water tank             l            22 / 19
+    src: karcher-pi-10080620-20261127
+    loc: line 34
+  dirty_tank_capacity:
+    v: '19'
+    conf: high
+    unit: l
+    note: "Dirty water tank. The clean water tank holds 22 L."
+    quote: Fresh/dirty water tank             l            22 / 19
+    src: karcher-pi-10080620-20261127
+    loc: line 34
+  dimensions:
+    v: 889 × 470 × 1118
+    conf: high
+    unit: mm
+    quote: Dimensions (L × W × H)             mm           889 × 470 × 1118
+    src: karcher-pi-10080620-20261127
+    loc: line 39
+  sealed_pressure:
+    src: karcher-pi-10080620-20261127
+    loc: line 24
+    quote: Vacuum                             mbar / kPa 290 / 29                                 Equipment
+    v: '290'
+    conf: high
+    unit: mbar
+family: karcher-sheet-10080620
+region: INT
+aliases:
+- v: 1.008-062.0
+  src: karcher-pi-10080620-20261127
+  loc: p.1
+  quote: Order no.                                       1.008-062.0
+  conf: high
+parts:
+- category: brush_roll
+  name: Medium-hard green roller brush
+  part_number:
+    src: karcher-pi-10080620-20261127
+    loc: line 71
+    quote: Roller brush, Medium-hard, green, 400 mm         1 4.762-000.0   Medium-hard, light green roller brush for effective cleaning of textile floor coverings. Particularly     
+    v: 4.762-000.0
+    conf: high
+- category: brush_roll
+  name: Soft blue roller brush
+  part_number:
+    src: karcher-pi-10080620-20261127
+    loc: line 73
+    quote: Roller brush, Soft, Blue, 400 mm                 2 4.762-254.0   Soft blue roller brush for cleaning textile floor coverings. Particularly suitable for loop-pile textiles. 
+    v: 4.762-254.0
+    conf: high

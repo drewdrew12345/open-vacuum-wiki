@@ -1,0 +1,166 @@
+kind: model
+tier: A
+id: beko-bks-9375
+brand: beko
+name: Beko BKS 9375
+model_number:
+  v: BKS 9375
+  src: beko-oem-bks-9375
+  loc: line 7
+  quote: BKS 9375
+  conf: medium
+type: carpet_cleaner
+type_basis:
+  v: Halı Yıkama Makinesi
+  src: beko-oem-bks-9375
+  loc: lines 7 and 1
+  quote: BKS 9375
+  conf: medium
+sources:
+- beko-oem-bks-9375
+status: stub
+family: beko-bks-9375-family
+inherit_from_family: false
+specs:
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: beko-oem-bks-9375
+    loc: line 216
+    quote: '                                                                   Güç (Max/Nom)      : 2400 W / 1200 W'
+    conf: high
+    note: Nominal input.
+  weight_kg:
+    v: '7'
+    unit: kg
+    src: beko-oem-bks-9375
+    loc: line 226
+    quote: 'D2 : Tekerlekli yürütme şasesi                                     Ağırlık (Brüt/Net) : 12 kg / 7 kg'
+    conf: high
+    note: Net weight.
+  voltage_v:
+    v: '230'
+    unit: V
+    src: beko-oem-bks-9375
+    loc: line 214
+    quote: '                                                                   Besleme gerilimi : 230V~, 50Hz'
+    conf: high
+consumables:
+- kind: filter
+  name: Motor protection sponge filter
+  standard_fit:
+    v: Sünger filtre
+    src: beko-oem-bks-9375
+    loc: line 200
+    quote: 'A4 : Sünger filtre                                                  G Küçük yıkama ucu'
+    conf: high
+- kind: filter
+  name: Water filter sponges (pair)
+  standard_fit:
+    v: su filtre süngerini
+    src: beko-oem-bks-9375
+    loc: line 487
+    quote: '                                                         2 adet su filtre süngerini ve su filtresi borusunu'
+    conf: high
+- kind: filter
+  name: Foam disc filter
+  standard_fit:
+    v: Sünger pul filtre
+    src: beko-oem-bks-9375
+    loc: line 519
+    quote: •• Sünger pul filtre ılık ve sabunlu suda ya da akan       koymayın. Cihaz zarar görebilir.
+    conf: high
+maintenance:
+- task: Clean the tank and rinse the tubes
+  steps:
+  - After washing carpet, draw water without shampoo through the tubes and accessories for a few minutes. Draw air through them to dry them.
+  - After each use, switch off and unplug the machine. Detach the hose, undo the latches and lift off the upper body. Empty, clean and dry the clear tank.
+  refs:
+  - src: beko-oem-bks-9375
+    loc: line 496
+    quote: •• Her kullanımdan sonra şeffaf su tankını (B7)          kontrolü üst gövde grubunun yukarı aşağı
+  - src: beko-oem-bks-9375
+    loc: line 497
+    quote: '   temizleyin ve kurutun.                                hareket ettirilmesi ile yapılabilir.'
+  - src: beko-oem-bks-9375
+    loc: line 498
+    quote: •• Halı yıkama işleminden sonra uzatma boruları       •• Periyodik olarak üst gövde grubunun üstünde
+  - src: beko-oem-bks-9375
+    loc: line 499
+    quote: '   ve aksesuarların temizlenmesi için birkaç dakika      yer alan sünger filtre temizliği kontrol edilmelidir.'
+  - src: beko-oem-bks-9375
+    loc: line 500
+    quote: '   şampuansız su emdirin. Daha sonra temiz hava          Gerektiğinde ılık su ile temizlenmelidir.'
+  - src: beko-oem-bks-9375
+    loc: line 501
+    quote: '   emdirerek bunları kurutun.'
+  - src: beko-oem-bks-9375
+    loc: line 484
+    quote: Temizlik yapmadan önce cihazı kapatın ve fişini
+  - src: beko-oem-bks-9375
+    loc: line 486
+    quote: prizden çekin.
+  - src: beko-oem-bks-9375
+    loc: line 505
+    quote: •• Şeffaf su tankını (B7) boşaltmadan önce hortum •• Cihazın fişini çekin.
+  - src: beko-oem-bks-9375
+    loc: line 506
+    quote: '   grubunu çıkarın ve mandallarını çözdükten sonra'
+  - src: beko-oem-bks-9375
+    loc: line 507
+    quote: '   üst gövde grubunu kaldırarak ayırın.                 •• Cihazı, çocukların ulaşamayacağı bir yerde'
+- task: Clean the float and water filter
+  steps:
+  - Clean the water filter body, both sponges and the water filter tube.
+  - Clean the float and its housing so the float can move freely.
+  refs:
+  - src: beko-oem-bks-9375
+    loc: line 485
+    quote: '                                                      •• Su filtre gövdesini, bu gövde üzerinde bulunan'
+  - src: beko-oem-bks-9375
+    loc: line 487
+    quote: '                                                         2 adet su filtre süngerini ve su filtresi borusunu'
+  - src: beko-oem-bks-9375
+    loc: line 488
+    quote: '             UYARI: Cihazı temizlemek için               temizleyin.'
+  - src: beko-oem-bks-9375
+    loc: line 493
+    quote: '                                                      •• Şamandıranın serbest hareket edebilmesi için'
+  - src: beko-oem-bks-9375
+    loc: line 494
+    quote: '                                                         şamandıra ve yuvasını temizleyin.'
+- task: Wash the foam filters by hand
+  steps:
+  - Wash the motor protection sponge and foam disc in lukewarm soapy water or under running water. Do not machine wash them.
+  - Let both filters dry before refitting them.
+  refs:
+  - src: beko-oem-bks-9375
+    loc: line 482
+    quote: 4.1 Temizlik                                          •• Sünger filtreyi ve sünger pul filtreyi çamaşır
+  - src: beko-oem-bks-9375
+    loc: line 483
+    quote: '                                                         makinesinde yıkamayın.'
+  - src: beko-oem-bks-9375
+    loc: line 509
+    quote: •• Motor koruyucu sünger filtre ılık ve sabunlu suda
+  - src: beko-oem-bks-9375
+    loc: line 510
+    quote: '   ya da akan suyun altında yıkanabilir. Yıkadıktan'
+  - src: beko-oem-bks-9375
+    loc: line 511
+    quote: '   sonra yerine takmadan önce kurutun.                  4.3 Taşıma ve nakliye'
+  - src: beko-oem-bks-9375
+    loc: line 514
+    quote: ' A             UYARI: Sünger filtreyi (A4)'
+  - src: beko-oem-bks-9375
+    loc: line 515
+    quote: '               çamaşır makinesinde yıkamayın.'
+  - src: beko-oem-bks-9375
+    loc: line 519
+    quote: •• Sünger pul filtre ılık ve sabunlu suda ya da akan       koymayın. Cihaz zarar görebilir.
+  - src: beko-oem-bks-9375
+    loc: line 520
+    quote: '   suyun altında yıkanabilir.'
+  - src: beko-oem-bks-9375
+    loc: line 522
+    quote: •• Yıkadıktan sonra yerine takmadan önce kurutun.          çalışmayabilir veya kalıcı hasar oluşabilir.

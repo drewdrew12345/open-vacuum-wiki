@@ -1,0 +1,141 @@
+kind: model
+id: tineco-pure-one-x
+brand: tineco
+family: tineco-pure-one-x-series
+name: Tineco Pure One X series
+model_number:
+  v: PURE ONE X
+  src: tineco-p4-pure-one-x-pet
+  loc: line 1
+  quote: '    PURE ONE X SERIES'
+  conf: high
+type: stick
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '260'
+    unit: W
+    src: tineco-p4-pure-one-x-pet
+    loc: line 210
+    quote: '   Rated Power                                  260W'
+    conf: high
+  battery:
+    v: 21.6V
+    src: tineco-p4-pure-one-x-pet
+    loc: line 208
+    quote: '   Voltage                                      21.6V'
+    conf: high
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: tineco-p4-pure-one-x-pet
+    loc: line 212
+    quote: '   Dustbin Capacity                             0.4L'
+    conf: high
+  charge_time_h:
+    v: 3-4
+    unit: h
+    src: tineco-p4-pure-one-x-pet
+    loc: line 214
+    quote: '   Charging Time                                3-4 hrs'
+    conf: high
+consumables:
+- kind: filter
+  name: Mesh filter
+  standard_fit:
+    src: tineco-p4-pure-one-x-pet
+    loc: line 664
+    quote: '     Dustbin and Mesh Filter'
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-pure-one-x-pet
+    loc: line 661
+    quote: '       Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: HEPA filter
+    conf: high
+  interval:
+    src: tineco-p4-pure-one-x-pet
+    loc: line 661
+    quote: '       Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: every 12 months
+    conf: high
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: tineco-p4-pure-one-x-pet
+    loc: line 659
+    quote: '     • Use the cleaning tool to thoroughly clean the pre-filter when the indicator blinking red rapidly. To'
+    v: pre-filter
+    conf: high
+  interval:
+    src: tineco-p4-pure-one-x-pet
+    loc: line 660
+    quote: '       maintain high performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+    v: every 6 months
+    conf: high
+parts: []
+issues:
+- symptom: Vacuum will not turn on
+  causes:
+  - cause: Overheating protection is active
+    fix: Let the vacuum cool before restarting it.
+  refs:
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 822
+    quote: '                                  Auto protection for overheating        Restart after cooling down'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 823
+    quote: '      The appliance does not'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 824
+    quote: '      turn on                     The appliance is blocked'
+maintenance:
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - Clean the bin and filters after each use. Wipe the bin and mesh filter with a damp cloth and let them air-dry completely. Do not wash the bin because it contains a sensor.
+  - Wash and dry the pre-filter monthly and the HEPA filter every three months. Replace the pre-filter every six months and the HEPA filter yearly.
+  refs:
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 658
+    quote: EN   • Clean the dustbin and filters after each use.
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 659
+    quote: '     • Use the cleaning tool to thoroughly clean the pre-filter when the indicator blinking red rapidly. To'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 660
+    quote: '       maintain high performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 661
+    quote: '       Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 664
+    quote: '     Dustbin and Mesh Filter'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 679
+    quote: '     Turn counter-clockwise to remove the filters.       Clean the dustbin and mesh filter with a damp cloth.'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 680
+    quote: '                                                         Air dry completely before reinstalling.'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 702
+    quote: '     place. Install the clean filter and dustbin         Do not wash the dustbin as it contains a dust sensor.'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 750
+    quote: '     The HEPA filter can be washed under running         * The HEPA is detachable. Simply rotate to'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 751
+    quote: '     water and must be completely dry before               remove and replace.'
+  - src: tineco-p4-pure-one-x-pet
+    loc: line 752
+    quote: '     reinstalling.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-pure-one-x-pet
+status: partial

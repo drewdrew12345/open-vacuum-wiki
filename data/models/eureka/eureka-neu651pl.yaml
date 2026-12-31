@@ -1,0 +1,60 @@
+kind: model
+id: eureka-neu651pl
+brand: eureka
+family: eureka-neu651pl-series
+name: Eureka FlexReach NEU651PL
+model_number:
+  v: NEU651PL
+  src: eureka-p4-16175000a41737-eureka-neu651pl-user-manual-frc-4
+  quote: Product Model      NEU651PL      Rating Voltage       120V~
+  conf: high
+  loc: line 96
+type: upright
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: eureka-p4-16175000a41737-eureka-neu651pl-user-manual-frc-4
+    quote: Product Model      NEU651PL      Rating Voltage       120V~
+    conf: high
+    loc: line 96
+  dust_cup_capacity:
+    v: '2.3'
+    unit: L
+    src: eureka-web-flexreach-neu651pl
+    loc: lines 208 and 209, model line 207
+    quote: Dust Cup Capacity 2.3 L
+    conf: high
+consumables:
+- kind: filter
+  name: Dust Cup Filter
+  standard_fit:
+    src: eureka-p4-16175000a41737-eureka-neu651pl-user-manual-frc-4
+    loc: line 266
+    quote: '    Cleaning the Dust Cup Filter'
+    v: Dust Cup Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the dust cup filter
+  steps:
+  - Shake dust from the filter regularly. Rinse every three months and dry it completely.
+  refs:
+  - src: eureka-p4-16175000a41737-eureka-neu651pl-user-manual-frc-4
+    loc: line 266
+    quote: '    Cleaning the Dust Cup Filter'
+  - src: eureka-p4-16175000a41737-eureka-neu651pl-user-manual-frc-4
+    loc: line 267
+    quote: Lift out the dust cup filter and shake of dust frequently every
+  - src: eureka-p4-16175000a41737-eureka-neu651pl-user-manual-frc-4
+    loc: line 268
+    quote: 3 months, rinse filter and dry THOROUGHLY.                        02 Remove the filter.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-p4-16175000a41737-eureka-neu651pl-user-manual-frc-4
+- eureka-web-flexreach-neu651pl
+status: stub

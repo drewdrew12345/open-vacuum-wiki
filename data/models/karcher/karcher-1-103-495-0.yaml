@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: karcher-1-103-495-0
+brand: karcher
+name: Kärcher NT 68/1 with Front Squeegee 1.103-495.0
+model_number:
+  v: 1.103-495.0
+  src: karcher-1-103-495-0-oem-20261210
+  loc: line 44
+  quote: 'Order number: 1.103-495.0'
+  conf: high
+type: wet_dry
+sources:
+- karcher-us-11034950
+- karcher-1-103-495-0-oem-20261210
+- karcher-accessory-69038620-us-20261230
+- karcher-accessory-69074080-us-20261230
+status: stub
+family: karcher-1-103-495-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_cfm:
+    v: '142'
+    unit: CFM
+    src: karcher-us-11034950
+    loc: line 47, model line 44
+    quote: Air flow (cfm)     142
+    conf: high
+  tank_capacity_gal:
+    v: '18'
+    unit: gal
+    src: karcher-us-11034950
+    loc: line 49, model line 44
+    quote: Container capacity (gal)     18
+    conf: high
+  cord_length_ft:
+    v: '50'
+    unit: ft
+    src: karcher-us-11034950
+    loc: line 52, model line 44
+    quote: Length of cord (ft)     50
+    conf: high
+  sound_dba:
+    v: '71'
+    unit: dB(A)
+    src: karcher-us-11034950
+    loc: line 53, model line 44
+    quote: Sound pressure level (dB(A))     71
+    conf: high
+  dimensions:
+    v: 35.5 x 24.5 x 37.5
+    unit: in
+    src: karcher-us-11034950
+    loc: line 55, model line 44
+    quote: Dimensions (L x W x H) (in)     35.5 x 24.5 x 37.5
+    conf: high
+  motor_power_w:
+    v: '1380'
+    unit: W
+    src: karcher-1-103-495-0-oem-20261210
+    loc: line 50, model line 44
+    quote: Rated input power (W)     1380
+    conf: high
+parts:
+- name: Dusting brush
+  category: attachment
+  part_number:
+    v: 6.903-862.0
+    src: karcher-accessory-69038620-us-20261230
+    loc: line 43, device list 1.103-495.0
+    quote: 'Order number: 6.903-862.0'
+    conf: high
+- name: Floor nozzle
+  category: floor_tool
+  part_number:
+    v: 6.907-408.0
+    src: karcher-accessory-69074080-us-20261230
+    loc: line 43, device list 1.103-495.0
+    quote: 'Order number: 6.907-408.0'
+    conf: high
+  notes: Kärcher lists this nozzle for the NT 68/1, but specifies 40 mm on the nozzle page and a standard nominal width of 1.37 inches for the machine. Check the connection before ordering.

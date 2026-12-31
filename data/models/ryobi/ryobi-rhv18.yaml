@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: ryobi-rhv18
+brand: ryobi
+name: Ryobi RHV18
+model_number:
+  v: "RHV18"
+  src: ryobi-rhv18-manual-20261223
+  loc: line 249
+  quote: "Model                                     RHV18"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "Model number as printed in the product specifications."
+type: handheld
+type_basis:
+  v: "hand vac"
+  src: ryobi-rhv18-manual-20261223
+  loc: lines 6 and 16
+  quote: "RHV18"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "The manual names this machine a hand vac."
+sources:
+- ryobi-rhv18-manual-20261223
+status: stub
+family: ryobi-rhv18-family
+inherit_from_family: false
+accuracy: sourced
+region: AU
+specs:
+  dust_cup_capacity:
+    v: 600
+    unit: ml
+    src: ryobi-rhv18-manual-20261223
+    loc: line 256
+    quote: "Dust storage capacity                     600 ml"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Dust storage capacity printed in the product specifications."
+  voltage_v:
+    v: '18'
+    src: ryobi-rhv18-manual-20261223
+    loc: line 251
+    quote: Voltage                                   18 V               considers the safety of all users of our products to be of
+    conf: high
+    unit: V
+  weight_kg:
+    v: '0.95'
+    src: ryobi-rhv18-manual-20261223
+    loc: line 259
+    quote: Weight - excluding battery pack           0.95 kg            responsibility of the purchasing customer to ensure that any
+    conf: high
+    unit: kg
+    note: Excludes the battery pack.
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '5131045634'
+    src: ryobi-rhv18-manual-20261223
+    loc: line 263
+    quote: Filter                                    5131045634         a risk assessment be carried out by the purchasing
+    conf: high
+maintenance:
+- task: Clean the plastic surfaces
+  steps:
+  - Use clean cloths to lift dirt and carbon dust. Avoid solvents that can damage the plastic.
+  refs:
+  - src: ryobi-rhv18-manual-20261223
+    loc: line 19
+    quote: The hand vac is intended for dry vacuuming for household               ■   Avoid using solvents when cleaning plastic parts. Most
+  - src: ryobi-rhv18-manual-20261223
+    loc: line 20
+    quote: or similar non-industrial applications.                                    plastics are susceptible to various types of commercial
+  - src: ryobi-rhv18-manual-20261223
+    loc: line 21
+    quote: '                                                                           solvents and may be damaged by their use. Use clean'
+  - src: ryobi-rhv18-manual-20261223
+    loc: line 22
+    quote: Do not use the product for any other purpose. Use of the
+  - src: ryobi-rhv18-manual-20261223
+    loc: line 23
+    quote: '                                                                           cloths to remove dirt, carbon dust, etc.'

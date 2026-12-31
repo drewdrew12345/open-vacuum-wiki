@@ -1,0 +1,85 @@
+kind: model
+tier: A
+id: beko-vrt-86325-vi
+brand: beko
+name: Beko PowerClean VRT 86325 VI
+model_number:
+  v: VRT 86325 VI
+  src: beko-oem-vrt-86325-vi-20261211
+  quote: '           VRT 86325 VI'
+  conf: high
+  loc: line 7
+type: stick
+type_basis:
+  v: Cordless Stick Vacuum Cleaner
+  src: beko-oem-vrt-86325-vi-20261211
+  quote: '           VRT 86325 VI'
+  conf: high
+  loc: lines 7 and 1
+sources:
+- beko-manua-ls-vc-p1
+- beko-uk-cordless
+- beko-oem-vrt-86325-vi-20261211
+status: stub
+family: beko-vrt-86325-vi-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: 4-6
+    conf: high
+    unit: h
+    note: Stated charge-time range.
+    quote: ' Charging time                          4-6 hours'
+    src: beko-oem-vrt-86325-vi-20261211
+    loc: line 361
+  runtime_min:
+    src: beko-oem-vrt-86325-vi-20261211
+    loc: line 364
+    quote: ' Runtime at min. power                   60 mins'
+    v: '60'
+    conf: high
+    unit: min
+    note: Minimum power setting.
+consumables:
+- kind: filter
+  name: Prefilter
+  standard_fit:
+    src: beko-oem-vrt-86325-vi-20261211
+    loc: line 626
+    quote: 2. If the prefilter or EPA12 is missing, this icon will warn you and the product will not
+    v: prefilter
+    conf: high
+- kind: filter
+  name: EPA E12 filter
+  standard_fit:
+    src: beko-oem-vrt-86325-vi-20261211
+    loc: line 713
+    quote: In order to clean EPA E12      Clean the EPA E12 filter by
+    v: EPA E12 filter
+    conf: high
+- kind: mop_pad
+  name: Mopping cloths
+  standard_fit:
+    src: beko-oem-vrt-86325-vi-20261211
+    loc: line 590
+    quote: ' C        Mopping cloths can be washed in washing machine.'
+    v: Mopping cloths
+    conf: high
+maintenance:
+- task: Clean the EPA E12 filter
+  steps:
+  - Shake dust out of the EPA E12 filter. Do not wash it.
+  refs:
+  - src: beko-oem-vrt-86325-vi-20261211
+    loc: line 660
+    quote: ' A        WARNING: Do not wash the filters.'
+  - src: beko-oem-vrt-86325-vi-20261211
+    loc: line 713
+    quote: In order to clean EPA E12      Clean the EPA E12 filter by
+  - src: beko-oem-vrt-86325-vi-20261211
+    loc: line 714
+    quote: Filter, press the button (1)   shaking in order to clean
+  - src: beko-oem-vrt-86325-vi-20261211
+    loc: line 715
+    quote: and remove the filter part.    the dust.

@@ -1,0 +1,91 @@
+kind: model
+tier: A
+id: powrflite-pw050-w26-u
+brand: powrflite
+name: Powr-Flite Quasar PW050-W26-U
+model_number:
+  v: PW050-W26-U
+  src: powrflite-pw050-w26-u-spec-20261218
+  loc: line 3
+  quote: '           Item# PW050-W26-U'
+  conf: high
+  retrieved: '2026-12-18'
+  note: Model number printed on the manufacturer's spec sheet or manual.
+type: sweeper
+type_basis:
+  v: Sweeper
+  src: powrflite-pw050-w26-u-spec-20261218
+  loc: lines 3 and 2
+  quote: '           Item# PW050-W26-U'
+  conf: high
+  retrieved: '2026-12-18'
+  note: The sheet names this machine's type on the line paired with the model number.
+sources:
+- powrflite-pw050-w26-u-spec-20261218
+- powrflite-pw050-w26-u-pdp-20261114
+status: stub
+family: powrflite-pw050-w26-u-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust filter
+  part_number:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 111
+    quote: '                                                    90100                                    FILTER'
+    v: '90100'
+    conf: high
+parts:
+- category: other
+  name: Main broom
+  part_number:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 109
+    quote: '                                                    39122                                 MAIN BROOM'
+    v: '39122'
+    conf: high
+- category: other
+  name: Side brush
+  part_number:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 110
+    quote: '                                                    39167                                  SIDEBRUSH'
+    v: '39167'
+    conf: high
+specs:
+  weight_lb:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 55
+    quote: '                         124 lbs                Efficient top-loading dirt collector     The side brush sweeps dirt out of corners'
+    v: '124'
+    conf: high
+    unit: lb
+    note: With batteries.
+  cleaning_width_in:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 58
+    quote: '                           26”'
+    v: '26'
+    conf: high
+    unit: in
+  battery:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 70
+    quote: '                       12v / 12Ah'
+    v: 12Ah
+    conf: high
+  voltage_v:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 70
+    quote: '                       12v / 12Ah'
+    v: '12'
+    conf: high
+    unit: V
+  charge_time_h:
+    src: powrflite-pw050-w26-u-spec-20261218
+    loc: line 77
+    quote: '                          4HRS                  motor. Includes rechargeable batteries   little training to operate.'
+    v: '4'
+    conf: high
+    unit: h

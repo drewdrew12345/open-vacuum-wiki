@@ -1,0 +1,53 @@
+kind: model
+tier: A
+id: irobot-x184020
+brand: irobot
+name: iRobot Roomba Max 705X Combo Robot Vacuum & Mop with AutoWash Dock X184020
+model_number:
+  v: X184020
+  src: irobot-wb-x184020-20260907061317
+  quote: 'Item # X184020 x184020'
+  conf: medium
+  loc: line 118
+type: robot
+type_basis:
+  v: robot
+  src: irobot-wb-x184020-20260907061317
+  loc: line 118 and title
+  quote: 'Item # X184020 x184020'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-wb-x184020-20260907061317
+    loc: line 259, answer to line 258
+    quote: 'A: Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contact & brushes, and change the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-wayback-x184020-20260731
+- irobot-wb-x184020-20260907061317
+status: stub
+family: irobot-x184020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  dimensions:
+    v: 14.65 (L) x 14.4 (W) x 4.13 (H)
+    unit: in
+    src: irobot-wayback-x184020-20260731
+    loc: line 227, model line 114
+    quote: 'Robot Dimensions (in): 14.65 (L) x 14.4 (W) x 4.13 (H)'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-wayback-x184020-20260731
+    loc: line 230, model line 114
+    quote: 'Battery Type: Lithium-ion'
+    conf: high

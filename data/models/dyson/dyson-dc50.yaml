@@ -1,0 +1,52 @@
+kind: model
+id: dyson-dc50
+brand: dyson
+family: dyson-ball
+name: Dyson DC50 upright
+model_number:
+  v: DC50
+  src: dyson-dc50-manual
+  quote: '                                                                     DC50'
+  conf: high
+  loc: line 32
+type: upright
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Filter A
+  standard_fit:
+    src: dyson-dc50-manual
+    loc: line 355
+    quote: •   The brush bar will automatically stop if it becomes obstructed. See ‘Brush bar –           Filter A
+    v: Filter A
+    conf: high
+- kind: filter
+  name: Filter B
+  standard_fit:
+    src: dyson-dc50-manual
+    loc: line 369
+    quote: '                                                                                               Filter B'
+    v: Filter B
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the filters
+  steps:
+  - Wash both filters at least monthly using cold water.
+  refs:
+  - src: dyson-dc50-manual
+    loc: line 251
+    quote: '                                                     Wash filters with cold water at least every month.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dyson-dc50-manual
+- dyson-wp-list-of-dyson-products
+status: stub
+todo:
+- The manual names the model only in its online-help web addresses (e.g. www.dyson.com/dc50gettingstarted).
+- No weight, cord length, bin capacity, power or launch year in the manual text; none claimed.
+- No part numbers in the manual text.

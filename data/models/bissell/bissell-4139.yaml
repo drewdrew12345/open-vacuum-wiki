@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: bissell-4139
+brand: bissell
+name: BISSELL AeroSlim™ Cordless Handheld Vacuum
+model_number:
+  v: '4139'
+  conf: high
+  quote: Model Number 4139
+  src: bissell-au-4139-20261211
+  loc: line 128
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: bissell-au-4139-20261211
+  loc: line 89 and title
+  quote: '4139'
+  conf: high
+sources:
+- bissell-au-products-p1
+- bissell-au-4139-20261211
+- bissell-4139-guide-20261230-84
+status: stub
+region: AU
+family: bissell-4139-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '12'
+    unit: min
+    src: bissell-au-4139-20261211
+    loc: lines 163 and 164, model line 160
+    quote: Run Time 12 mins
+    conf: high
+  charge_time_h:
+    v: '2.5'
+    unit: h
+    src: bissell-au-4139-20261211
+    loc: lines 165 and 166, model line 160
+    quote: Recharge Time 2.5 hours
+    conf: high
+  dust_cup_capacity:
+    v: '0.1'
+    unit: L
+    src: bissell-au-4139-20261211
+    loc: lines 169 and 170, model line 160
+    quote: Dirt Tank Capacity 0.1L
+    conf: high
+maintenance:
+- task: Empty the dirt tank and clean the filters
+  steps:
+  - Twist off the tank and lift out the filter. Empty the bin, turn the filters clockwise to separate them and tap dust into the trash.
+  - After heavy use, hand wash the filter and its cup with warm water and mild dish soap. Rinse and let everything dry completely before reassembly.
+  refs:
+  - src: bissell-4139-guide-20261230-84
+    loc: line 149
+    quote: 1. Twist dirt tank to        2. Remove filter by pulling   3. Separate filters by turning
+  - src: bissell-4139-guide-20261230-84
+    loc: line 150
+    quote: remove from base.            up from dirt tank. Empty      clockwise and pulling up.
+  - src: bissell-4139-guide-20261230-84
+    loc: line 151
+    quote: '                             dirt into waste container.    Tap filters on side of waste'
+  - src: bissell-4139-guide-20261230-84
+    loc: line 152
+    quote: '                                                           container to clean out dust.'
+  - src: bissell-4139-guide-20261230-84
+    loc: line 157
+    quote: 4. When finished             5. After heavy use, clean the filter and filter cup by
+  - src: bissell-4139-guide-20261230-84
+    loc: line 158
+    quote: emptying the dirt tank,      washing gently by hand in warm water and mild dish
+  - src: bissell-4139-guide-20261230-84
+    loc: line 159
+    quote: reassemble machine as        detergent. Rinse thoroughly and make certain it is
+  - src: bissell-4139-guide-20261230-84
+    loc: line 160
+    quote: shown above.                 completely dry before reinserting it.
+consumables:
+- kind: filter
+  name: Filter set
+  part_number:
+    v: '1624405'
+    src: bissell-au-products-p1
+    loc: store record 8998051086580, fit list
+    quote: '1624405'
+    conf: high
+  replacement_name:
+    v: Filter Set for AeroSlim
+    src: bissell-au-products-p1
+    loc: store record 8998051086580, fit list
+    quote: Filter Set for AeroSlim
+    conf: high
+parts:
+- name: Dirt cup
+  category: other
+  part_number:
+    v: '1624404'
+    src: bissell-au-products-p1
+    loc: store record 8998081593588, fit list
+    quote: '1624404'
+    conf: high
+  notes: 'Store title: Dirt Cup for AeroSlim'

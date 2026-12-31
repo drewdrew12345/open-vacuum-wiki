@@ -1,0 +1,165 @@
+kind: model
+tier: A
+id: sanitaire-sc580a
+brand: sanitaire
+name: Sanitaire TRANSPORT Commercial Cordless Backpack Vacuum SC580A
+model_number:
+  v: SC580A
+  src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+  loc: line 21
+  quote: '    Series SC580A'
+  conf: high
+type: backpack
+type_basis:
+  v: backpack
+  src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+  loc: lines 21 and 18
+  quote: '    Series SC580A'
+  conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-manua-ls-brand
+- sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: sanitaire-sc580a-family
+specs:
+  voltage_v:
+    v: 24
+    unit: V
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 229
+    quote: '      This vacuum is equipped with two 24volt 8Ah'
+    conf: high
+  battery:
+    v: 8
+    unit: Ah
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 229
+    quote: '      This vacuum is equipped with two 24volt 8Ah'
+    conf: high
+consumables:
+- kind: bag
+  name: Paper dust bag
+  standard_fit:
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 273
+    quote: '     • Insert new paper bag making sure to align lid'
+    v: paper bag
+    conf: high
+- kind: bag
+  name: Cloth bag
+  standard_fit:
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 272
+    quote: '     • Remove the cloth bag, clean and reinstall.'
+    v: cloth bag
+    conf: high
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 281
+    quote: '     It is important to replace the pre-motor filter and'
+    v: pre-motor filter
+    conf: high
+  interval:
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 282
+    quote: '     exhaust filter approximately every six months.'
+    v: approximately every six months
+    conf: high
+- kind: filter
+  name: Pleated HEPA exhaust filter
+  standard_fit:
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 276
+    quote: '     Changing the pleated HEPA exhaust filter'
+    v: pleated HEPA exhaust filter
+    conf: high
+  interval:
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 282
+    quote: '     exhaust filter approximately every six months.'
+    v: approximately every six months
+    conf: high
+maintenance:
+- task: Change the paper bag and clean the filters
+  steps:
+  - Switch off and remove the batteries. Discard the used paper bag. Turn the cloth bag inside out and shake out dust. Never wash it. Reinstall it and fit a fresh paper bag with the opening aligned to the lid nozzle.
+  - Shake loose dust off the HEPA exhaust filter, rinse in warm water and let it dry. Replace the pre-motor and exhaust filters about every six months.
+  refs:
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 266
+    quote: '     • Turn off the power switch and remove batteries'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 270
+    quote: '     • Separate lid from paper bag insert and dispose of'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 271
+    quote: '        paper bag (Fig. 4).'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 272
+    quote: '     • Remove the cloth bag, clean and reinstall.'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 273
+    quote: '     • Insert new paper bag making sure to align lid'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 274
+    quote: '        nozzle with bag hole and secure latches.'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 276
+    quote: '     Changing the pleated HEPA exhaust filter'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 281
+    quote: '     It is important to replace the pre-motor filter and'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 282
+    quote: '     exhaust filter approximately every six months.'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 284
+    quote: '     To replace the HEPA exhaust filter'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 285
+    quote: '     • Turn off the power switch and remove batteries.'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 289
+    quote: '     • Clean or replace filter. To clean, shake off loose'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 290
+    quote: '        dust, rinse with warm water then allow to dry'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 291
+    quote: '        (Fig. 6).'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 302
+    quote: '     NOTE: The cloth bag can NOT be washed and reused.'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 303
+    quote: '                                                               7'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 304
+    quote: '     • Clean the cloth bag regularly. After removing the'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 305
+    quote: '        cloth bag, turn it inside out and'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 306
+    quote: '        shake as much dust out of the fabric as possible.'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 307
+    quote: '        Optimum performance is achieved by using a'
+  - src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 308
+    quote: '        paper filter bag with the cloth bag.'
+parts:
+- category: battery
+  name: Battery pack
+  part_number:
+    v: '3719'
+    conf: high
+    src: sanitaire-oem-cdn-shop-files-1643191-user-guide-sanitaire-sc58
+    loc: line 172
+    quote: '     • Use only battery pack 3719'

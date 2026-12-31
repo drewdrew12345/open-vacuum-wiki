@@ -1,0 +1,160 @@
+kind: model
+tier: A
+id: karcher-1-783-330-0
+brand: karcher
+name: Kärcher BRS 40/1000 C 1.783-330.0
+model_number:
+  v: 1.783-330.0
+  src: karcher-pi-17833300-20261211
+  loc: line 41
+  quote: Order no.                                     1.783-330.0
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: floor scrubber
+  src: karcher-pi-17833300-20261211
+  loc: lines 41 and 2
+  quote: Order no.                                     1.783-330.0
+  conf: high
+family: karcher-1-783-330-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-de-17833300
+- karcher-pi-17833300-20261211
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-17833300-20261211
+    loc: line 48
+    quote: Supply voltage                       V / Hz   220 – 240 / 50
+    conf: high
+  motor_power_w:
+    v: '2100'
+    unit: W
+    src: karcher-pi-17833300-20261211
+    loc: line 46
+    quote: Rated input power                    W        max. 2100
+    conf: high
+    note: Maximum.
+  dimensions:
+    v: 520 × 470 × 250
+    unit: mm
+    src: karcher-pi-17833300-20261211
+    loc: line 50
+    quote: Dimensions (L x W x H)               mm       520 × 470 × 250
+    conf: high
+  weight_kg:
+    v: '27'
+    src: karcher-pi-17833300-20261211
+    loc: line 49
+    quote: Weight (with accessories)            kg       27
+    conf: high
+    unit: kg
+    note: With accessories.
+  brush_rpm:
+    v: '1000'
+    src: karcher-pi-17833300-20261211
+    loc: line 47
+    quote: Brush rotational speed               rpm      1000
+    conf: high
+    unit: rpm
+  cleaning_path:
+    v: '400'
+    src: karcher-pi-17833300-20261211
+    loc: line 43
+    quote: Working width                        mm       400
+    conf: high
+    unit: mm
+  productivity:
+    v: '450'
+    src: karcher-pi-17833300-20261211
+    loc: line 45
+    quote: Max. area performance                m²/h     450
+    conf: high
+    unit: m²/h
+    note: Maximum area per hour.
+status: stub
+parts:
+- category: brush_roll
+  name: Very soft white roller brush
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 78
+    quote: Roller brush                   1 4.762-250.0     very soft   400 mm   White     1               White roller brush for cleaning sensitive floor coverings.
+    v: 4.762-250.0
+    conf: high
+- category: brush_roll
+  name: Soft natural roller brush
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 81
+    quote: '                               2 4.762-274.0     soft        400 mm   natural   1               Very soft, made of horsehair, perfect for spray cleaning and'
+    v: 4.762-274.0
+    conf: high
+- category: brush_roll
+  name: Medium red roller brush
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 84
+    quote: '                               3 4.762-003.0     medium      400 mm   red       1               Red standard roller brush for maintenance cleaning.'
+    v: 4.762-003.0
+    conf: high
+- category: brush_roll
+  name: Orange roller brush
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 87
+    quote: '                               4 4.762-251.0                 400 mm   orange    1               Orange roller brush with high-low structure for particularly'
+    v: 4.762-251.0
+    conf: high
+- category: brush_roll
+  name: Hard green roller brush
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 90
+    quote: '                               5 4.762-252.0     hard        400 mm   green     1               Green, abrasive roller brush for deep cleaning and removal'
+    v: 4.762-252.0
+    conf: high
+- category: brush_roll
+  name: Very hard black roller brush
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 93
+    quote: '                               6 4.762-481.0     very hard   400 mm   black     1               Black, very abrasive roller brush for the deep cleaning of'
+    v: 4.762-481.0
+    conf: high
+consumables:
+- kind: scrub_pad
+  name: Brown stripping roller
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 122
+    quote: Stripping roller               2 8.635-691.0                400 mm           brown             Very abrasive roller pad for chemical-free care film and
+    v: 8.635-691.0
+    conf: high
+- kind: scrub_pad
+  name: Soft yellow roller pad
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 125
+    quote: Roller pad on sleeve           3 6.369-724.0     soft       400 mm   96 mm   yellow            Yellow roller pad for cleaning and polishing non-textured
+    v: 6.369-724.0
+    conf: high
+- kind: scrub_pad
+  name: Medium red roller pad
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 128
+    quote: '                               4 6.369-726.0     medium     400 mm   96 mm   red               Red standard roller pad for the maintenance cleaning of'
+    v: 6.369-726.0
+    conf: high
+- kind: scrub_pad
+  name: Hard green roller pad
+  part_number:
+    src: karcher-pi-17833300-20261211
+    loc: line 131
+    quote: '                               5 6.369-725.0     hard       400 mm   96 mm   green             Green, abrasive roller pad for deep cleaning, as well as the'
+    v: 6.369-725.0
+    conf: high

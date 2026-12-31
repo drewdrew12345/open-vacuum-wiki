@@ -1,0 +1,70 @@
+kind: model
+id: kenmore-du4396
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU4396
+model_number:
+  v: DU4396
+  src: kenmore-du4396-manual
+  quote: 'Model/Modelo/Modèle: DU4396'
+  conf: high
+  loc: line 14
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du4396-manual
+  loc: lines 14 and 8
+  quote: 'Model/Modelo/Modèle: DU4396'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  dust_cup_capacity:
+    src: kenmore-du4396-manual
+    loc: line 226
+    quote: '                         3L)              Button'
+    v: '3'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-du4396-manual
+    loc: line 178
+    quote: ' Foam Filter                       561055105    561055105'
+    v: '561055105'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-du4396-manual
+    loc: line 179
+    quote: ' Felt Filter                       561055106    561055106'
+    v: '561055106'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: kenmore-du4396-manual
+    loc: line 180
+    quote: ' HEPA Media Exhaust Filter         571022102    571022102'
+    v: '571022102'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-du4396-manual
+    loc: line 787
+    quote: empty dust cup after every use.                                  Port
+inherit_from_family: false
+sources:
+- kenmore-du4396-manual
+status: stub

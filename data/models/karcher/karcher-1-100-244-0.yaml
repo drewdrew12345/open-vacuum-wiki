@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: karcher-1-100-244-0
+brand: karcher
+name: Kärcher Puzzi 8/1 C 1.100-244.0
+model_number:
+  v: '1.100-244.0'
+  src: karcher-live-1-100-244-0-20261211
+  loc: line 44
+  quote: 'Order number: 1.100-244.0'
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet extractor
+  src: karcher-live-1-100-244-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 1.100-244.0'
+  conf: high
+region: US
+specs:
+  airflow_cfm:
+    v: '150'
+    unit: CFM
+    src: karcher-auto-1-100-244-0
+    loc: line 48, model line 44
+    quote: Air flow (cfm)     150
+    conf: high
+  cord_length_ft:
+    v: '33'
+    unit: ft
+    src: karcher-auto-1-100-244-0
+    loc: line 52, model line 44
+    quote: Length of cord (ft)     33
+    conf: high
+  weight_lb:
+    v: '19'
+    unit: lb
+    src: karcher-auto-1-100-244-0
+    loc: line 54, model line 44
+    quote: Weight without accessories (lb)     19
+    conf: high
+  dimensions:
+    v: 20.6 x 13.1 x 17.4
+    unit: in
+    src: karcher-auto-1-100-244-0
+    loc: line 57, model line 44
+    quote: Dimensions (L x W x H) (in)     20.6 x 13.1 x 17.4
+    conf: high
+listed_attributes:
+- label: Spray pressure/ram pressure ( bar )
+  value: '1'
+- label: Spray rate ( gal/min )
+  value: '0.26'
+- label: Fresh / waste water tank ( gal )
+  value: 2.1 / 1.8
+- label: Color
+  value: anthracite
+- label: Weight (with accessories) ( lb )
+  value: '23.2'
+- label: Weight incl. packaging ( lb )
+  value: '26.9'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/puzzi-8-1-c-p11002440
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.100-244.0
+  - Puzzi 8/1 C
+sources:
+- karcher-auto-1-100-244-0
+- karcher-live-1-100-244-0-20261211
+- karcher-accessory-41300100-us-20261230
+status: stub
+family: karcher-1-100-244-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Crevice tool
+  category: attachment
+  part_number:
+    v: 4.130-010.0
+    src: karcher-accessory-41300100-us-20261230
+    loc: line 43, device list 1.100-244.0
+    quote: 'Order number: 4.130-010.0'
+    conf: high

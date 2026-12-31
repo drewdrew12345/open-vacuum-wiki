@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: shark-zs350
+brand: shark
+name: Shark Rocket Pet Pro Corded Stick ZS350
+model_number:
+  v: ZS350
+  src: shark-support-list-corded-vacuums-20261230
+  loc: list line 14
+  quote: UC165, ZS341, HV345, ZS350C, ZS350, ZS351, ZS351C, ZS352Show less
+  conf: high
+  retrieved: '2026-12-30'
+type: stick
+type_basis:
+  v: Stick
+  src: shark-support-list-corded-vacuums-20261230
+  loc: list line 14
+  quote: UC165, ZS341, HV345, ZS350C, ZS350, ZS351, ZS351C, ZS352Show less
+  conf: high
+  retrieved: '2026-12-30'
+sources:
+- shark-part-1084ftv320-20261230
+- shark-support-list-corded-vacuums-20261230
+- shark-browser-support-search-20261105
+- shark-browser-support-hv345-20261105
+- shark-zs350-series-guide-20190118
+status: stub
+consumables:
+- kind: filter
+  name: Post-Motor Filter
+  part_number:
+    v: 1084FTV320
+    src: shark-part-1084ftv320-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 1084FTV320'
+    conf: high
+- kind: filter
+  name: Pre-motor filter kit
+  part_number:
+    v: XPMFK320
+    src: shark-zs350-series-guide-20190118
+    loc: line 227
+    quote: '                                                                                                            XPMFK320                                                1084FTV320'
+    conf: high
+    note: "The post-motor filter is separate from this pre-motor kit."
+family: shark-zs350-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Wash the filters
+  steps:
+  - Unplug the vacuum. Rinse the pre-motor filters monthly and the post-motor filter every nine months. Use water alone, without soap.
+  - Let the filters air-dry for at least 24 hours before putting them back.
+  refs:
+  - src: shark-zs350-series-guide-20190118
+    loc: line 200
+    quote: 'IMPORTANT: Unplug the vacuum before performing any maintenance.                                             IMPORTANT: Unplug the vacuum before performing any maintenance.'
+  - src: shark-zs350-series-guide-20190118
+    loc: line 207
+    quote: '                                                                                                            IMPORTANT: To prevent damage, rinse filters with water ONLY. DO NOT use soap. Allow filters to air-dry for'
+  - src: shark-zs350-series-guide-20190118
+    loc: line 208
+    quote: '                                                                                                            at least 24 hours before reinstalling them to prevent liquid from being drawn into electric parts.'
+  - src: shark-zs350-series-guide-20190118
+    loc: line 220
+    quote: handheld vacuum off the wand.                        press the Empty button on the front of the dust cup.   Wash the pre-motor filters once a month.                Wash the post-motor filter every 9 months.
+- task: Replace the filters
+  steps:
+  - Unplug the vacuum. Replace the pre-motor filters every two and a half years and the post-motor filter every three years.
+  refs:
+  - src: shark-zs350-series-guide-20190118
+    loc: line 200
+    quote: 'IMPORTANT: Unplug the vacuum before performing any maintenance.                                             IMPORTANT: Unplug the vacuum before performing any maintenance.'
+  - src: shark-zs350-series-guide-20190118
+    loc: line 235
+    quote: '                                                                                                            NOTE: The pre-motor filters should be'
+  - src: shark-zs350-series-guide-20190118
+    loc: line 236
+    quote: '                                                                                                            replaced every 2.5 years. The post-motor filter'
+  - src: shark-zs350-series-guide-20190118
+    loc: line 237
+    quote: '                                                                                                            should be replaced every 3 years.'

@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: hoover-ch50300
+brand: hoover
+family: hoover-ch50300
+name: Hoover Prime Lite CH50300
+model_number:
+  v: CH50300
+  src: hoover-us-ch50300-20261121-20261209
+  quote: CH50300
+  conf: high
+  loc: line 330
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: hoover-us-ch50300-20261121-20261209
+  loc: line 330 and title
+  quote: CH50300
+  conf: high
+subtype: commercial
+region: US
+specs: {}
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-us-ch50300-20261121
+- hoover-auto-catalogue
+- hoover-us-ch50300-20261121-20261209
+- hoover-p4-ch50300-manual-1
+status: stub
+consumables:
+- kind: bag
+  name: Disposable filter bag
+  part_number:
+    src: hoover-p4-ch50300-manual-1
+    loc: line 113
+    quote: '                                                      MODEL NO. AH10300                                                                                        the tube.'
+    v: AH10300
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: hoover-p4-ch50300-manual-1
+    loc: line 121
+    quote: '                                                                                                             Remove the belt from the brush roll pulley and'
+    v: belt
+    conf: high
+maintenance:
+- task: Fit a clean bag
+  steps:
+  - Unzip the outer bag and remove the full one. Hook the new collar under lip B and pull it up over lip A. Press along the edges to seat the collar completely.
+  refs:
+  - src: hoover-p4-ch50300-manual-1
+    loc: line 133
+    quote: one screw into top hole and one screw into the        Unzip outer bag and remove filled bag.
+  - src: hoover-p4-ch50300-manual-1
+    loc: line 134
+    quote: bottom hole, then tighten firmly until handle is no   Hook bottom of bag collar opening under lip “B”        3
+  - src: hoover-p4-ch50300-manual-1
+    loc: line 135
+    quote: longer loose.                                         of connector assembly. Pull up on bag collar and       Loop the new belt over the motor drive shaft.     3
+  - src: hoover-p4-ch50300-manual-1
+    loc: line 136
+    quote: '                                                      snap over lip “A” of connector.                                                                          Twist lower collar counter clockwise to slide up.'
+  - src: hoover-p4-ch50300-manual-1
+    loc: line 159
+    quote: '                                                      Press on edges of bag collar to insure bag is'
+  - src: hoover-p4-ch50300-manual-1
+    loc: line 161
+    quote: '                                                      completely installed.'

@@ -1,0 +1,87 @@
+kind: model
+tier: A
+id: eufy-robovac-g20-hybrid
+brand: eufy
+family: eufy-robovac-g20-hybrid
+name: eufy RoboVac G20 Hybrid
+model_number:
+  v: RoboVac G20 Hybrid
+  src: eufy-robovac-g20-hybrid-manual-us
+  loc: line 1
+  quote: '                        RoboVac G20 Hybrid'
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: RoboVac
+  src: eufy-robovac-g20-hybrid-manual-us
+  loc: lines 1 and 520
+  quote: '                        RoboVac G20 Hybrid'
+  conf: high
+aliases:
+- v: T2258
+  src: eufy-robovac-g20-hybrid-manual-us
+  loc: p.1
+  quote: T2258 51005003142 V01
+  conf: high
+specs:
+  motor_power_w:
+    v: '55'
+    src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 942
+    quote: '                                                                                                 Power Consumption     55 W'
+    conf: high
+    unit: W
+  bin_capacity:
+    v: 450 ml
+    src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 946
+    quote: 'Error 9: Magnetic Boundary                                                                       Dust Collector        450 ml'
+    conf: high
+sources:
+- eufy-robovac-g20-hybrid-manual-us
+status: partial
+consumables:
+- kind: filter
+  name: Dust collector filter
+  standard_fit:
+    src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 672
+    quote: '  (i.e. Google Home, Google Home Mini). These devices are sold separately.             Filter              Once every week                     Every 6 months or after every'
+    v: Filter
+    conf: high
+maintenance:
+- task: Clean the dust collector and filter
+  steps:
+  - Empty the collector after each use. Clean the filter weekly, twice a week with pets. Rinse both pieces without hot water or detergent. Air-dry for 24 hours and refit only when fully dry. Replace the filter every six months or after 50 cleanings.
+  refs:
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 668
+    quote: • RoboVac is connected with the EufyHome app.                                          RoboVac Part        Cleaning Frequency                  Replacement Frequency
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 670
+    quote: '                                                                                       Dust Collector      After each use                      -'
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 672
+    quote: '  (i.e. Google Home, Google Home Mini). These devices are sold separately.             Filter              Once every week                     Every 6 months or after every'
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 673
+    quote: '                                                                                                           (Twice a week if you have a pet)    50 rounds of cleaning'
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 698
+    quote: 2 Open and empty the dust collector.
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 699
+    quote: '                                                                         Do not use hot water or any detergent to clean the filter.'
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 703
+    quote: '                                                                 6 Air-dry the dust collector and filter completely before next use. You may use'
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 704
+    quote: '                                                                     another filter if the original one is not dry.'
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 709
+    quote: '                                                                                                                      24h'
+  - src: eufy-robovac-g20-hybrid-manual-us
+    loc: line 733
+    quote: 5 Rinse the dust collector and filter thoroughly with water.

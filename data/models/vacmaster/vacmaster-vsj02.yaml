@@ -1,0 +1,95 @@
+kind: model
+tier: A
+id: vacmaster-vsj02
+brand: vacmaster
+name: Vacmaster VSJ02 2-in-1 Stick Vacuum
+model_number:
+  v: VSJ02
+  src: vacmaster-vsj02-20261211
+  loc: line 155
+  quote: Make everyday cleaning simple with the Vacmaster VSJ02 2-in-1 Stick Vacuum.
+  conf: high
+type: stick
+type_basis:
+  v: Stick
+  src: vacmaster-vsj02-20261211
+  loc: line 155
+  quote: Make everyday cleaning simple with the Vacmaster VSJ02 2-in-1 Stick Vacuum.
+  conf: high
+region: US
+family: vacmaster-vsj02-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vacmaster-vsj02-20261211
+- vacmaster-vsj02-guide-20261230-331
+status: stub
+specs:
+  voltage_v:
+    v: '120'
+    conf: high
+    src: vacmaster-vsj02-guide-20261230-331
+    loc: line 127
+    quote: 'Rated Voltage: 120V AC'
+    unit: V
+  rated_current_a:
+    v: '3'
+    conf: high
+    src: vacmaster-vsj02-guide-20261230-331
+    loc: line 129
+    quote: 'Nominal Current: 3A'
+    unit: A
+    note: Nominal current.
+consumables:
+- kind: filter
+  name: Multi-level filter
+  part_number:
+    v: '571055102'
+    conf: high
+    src: vacmaster-vsj02-guide-20261230-331
+    loc: line 191
+    quote: '          Multi-Level Filter                        571055102'
+- kind: filter
+  name: Cyclone filter
+  part_number:
+    v: '571055103'
+    conf: high
+    src: vacmaster-vsj02-guide-20261230-331
+    loc: line 193
+    quote: '            Cyclone Filter                          571055103'
+maintenance:
+- task: Clean the multi-level filter
+  steps:
+  - About every six months, clear debris from the filter. If washing is necessary, twist the two sections apart and hand-wash them in lukewarm water.
+  - Air-dry for 24 hours and check the parts are fully dry. Vacmaster recommends a new filter after two washes.
+  refs:
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 420
+    quote: 2. For best performance, clean the Multi-Level Filter approximately every 6
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 421
+    quote: '   months. Please note that the Multi-Level Filter is designed for limited cleaning'
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 422
+    quote: '   cycles: after two washes, we recommend replacing it with a new one to ensure'
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 423
+    quote: '   consistent suction and filtration.'
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 432
+    quote: 3. Remove the filter from the dust cup and clean the accumulated debris from the
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 433
+    quote: '   filter.'
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 444
+    quote: 4. After repeated use, it may be necessary to wash the filter. Rotate the filter to
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 445
+    quote: '   dismantle it into two parts as shown for better cleaning. Hand wash in lukewarm'
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 446
+    quote: '   water. After washing, set aside and allow to air dry for 24 hours.'
+  - src: vacmaster-vsj02-guide-20261230-331
+    loc: line 451
+    quote: 'IMPORTANT: The filters must be completely dry before reuse.'

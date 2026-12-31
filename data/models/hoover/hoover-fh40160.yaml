@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: hoover-fh40160
+brand: hoover
+name: Hoover FH40160
+model_number:
+  v: FH40160
+  src: hoover-manuals-index-20261211
+  loc: line 378
+  quote: 'FloorMate Deluxe Hard Floor Cleaner  FH40160'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: 'Hard Floor Cleaner'
+  src: hoover-manuals-index-20261211
+  loc: line 378
+  quote: 'FloorMate Deluxe Hard Floor Cleaner  FH40160'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+auto:
+  extractor: manuals-index/1
+  page_url: https://hoover.com/pages/product-manuals
+  retrieved: '2026-12-11'
+  confidence: high
+sources:
+- hoover-auto-parts
+- hoover-manuals-index-20261211
+- hoover-p4-961152249-r0-floormate-mnl
+status: stub
+family: hoover-fh40160-series
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: hoover-p4-961152249-r0-floormate-mnl
+    loc: line 182
+    quote: '   and pull tank straight out. Carry tank to sink.                                                          5. Check foam filter for debris before'
+    v: foam filter
+    conf: high
+maintenance:
+- task: Check the foam filter
+  steps:
+  - Inspect the foam filter for debris before reassembly. If it is dirty, rinse it with water.
+  refs:
+  - src: hoover-p4-961152249-r0-floormate-mnl
+    loc: line 182
+    quote: '   and pull tank straight out. Carry tank to sink.                                                          5. Check foam filter for debris before'
+  - src: hoover-p4-961152249-r0-floormate-mnl
+    loc: line 183
+    quote: '                                                                                                               reassembly. If filter has debris, rinse with         5                        6'
+  - src: hoover-p4-961152249-r0-floormate-mnl
+    loc: line 185
+    quote: '                                                                                                               water.'

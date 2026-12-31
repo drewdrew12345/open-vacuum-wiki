@@ -1,0 +1,158 @@
+kind: model
+tier: B
+id: numatic-ppt220
+brand: numatic
+name: Numatic PPT220
+model_number:
+  v: PPT220
+  src: numatic-auto-ppt220
+  loc: page title
+  quote: PPT220
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Commercial Dry Vacuums
+  src: numatic-auto-ppt220
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Commercial Dry Vacuums > PPT220'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: maker's category only; 'Commercial Dry Vacuums' does not name a machine type and no cached text
+    for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged
+    in truth audit 17)
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '12.5'
+    unit: m
+    src: numatic-auto-ppt220
+    loc: line 146, model line 128
+    quote: Power Cord      12.5 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '12.3'
+    unit: kg
+    src: numatic-auto-ppt220
+    loc: line 147, model line 128
+    quote: Weight      12.3 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 355 mm x 355 mm x 615 mm
+    src: numatic-auto-ppt220
+    loc: line 150, model line 128
+    quote: Dimensions      355 mm x 355 mm x 615 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-ppt220
+    loc: line 151, model line 128
+    quote: Filter Type      Tritex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 9 L
+- label: Cleaning Range
+  value: 31.4 m
+- label: Airflow
+  value: 48 l/s
+- label: Caddy
+  value: 1 x 5L
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+- label: Caddy Capacity
+  value: 1 x 5L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/ppt220/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - PPT220
+sources:
+- numatic-auto-ppt220
+status: partial
+consumables:
+- kind: filter
+  name: 12" TriTex Filter
+  part_number:
+    v: '604165'
+    quote: '604165'
+    src: numatic-auto-ppt220
+    loc: accessory card 241
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: 12″ TriTex Filter
+    quote: 12″ TriTex Filter
+    src: numatic-auto-ppt220
+    loc: accessory card 241
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-ppt220
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-ppt220
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1CH
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-ppt220
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  part_number:
+    v: '604015'
+    quote: '604015'
+    src: numatic-auto-ppt220
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: NVM-1CH HepaFlo Filter Bags
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-ppt220
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'

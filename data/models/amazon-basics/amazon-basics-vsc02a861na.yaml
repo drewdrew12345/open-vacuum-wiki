@@ -1,0 +1,153 @@
+kind: model
+tier: A
+id: amazon-basics-vsc02a861na
+brand: amazon-basics
+name: Amazon Basics VSC02A861NA
+model_number:
+  v: VSC02A861NA
+  src: amazon-basics-vsc02a861na-manual-20261224
+  loc: line 457
+  quote: ' Model number                             VSC02A861NA'
+  conf: medium
+type: stick
+sources:
+- amazon-basics-vsc02a861na-manual-20261224
+status: stub
+family: amazon-basics-vsc02a861na-family
+inherit_from_family: false
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: amazon-basics-vsc02a861na-manual-20261224
+  loc: lines 457 and 1
+  quote: ' Model number                             VSC02A861NA'
+  conf: high
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 459
+    quote: ' Rated voltage                            120V AC, 60Hz'
+    conf: high
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 461
+    quote: ' Rated power input                        300W'
+    conf: high
+  dust_cup_capacity:
+    v: '0.45'
+    unit: L
+    src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 469
+    quote: ' Dust cup capacity                        1.9 cups (0.45L)'
+    conf: high
+  cord_length_ft:
+    v: '19.68'
+    unit: ft
+    src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 471
+    quote: ' Power cord length                        19.68ft (6m)'
+    conf: high
+  filtration:
+    v: HEPA filter
+    src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 183
+    quote: I   HEPA filter                            R   Extension stick connector
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    v: B0D6QKN12X
+    src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 410
+    quote: '     I      HEPA filter                                         B0D6QKN12X'
+    conf: high
+- kind: filter
+  name: Motor filter
+  standard_fit:
+    v: Motor filter
+    src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 181
+    quote: H   Motor filter                           Q   Adjustable upper cord storage
+    conf: high
+maintenance:
+- task: Empty the cup at 80% full
+  steps:
+  - Release the cup and lift out the HEPA filter. Empty the cup and wash it with mild detergent and water.
+  - Dry the cup with a clean cloth, seat the filter and click the cup into place.
+  refs:
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 299
+    quote: '      NOTICE      Empty the dust cup (K) when it reaches 80% capacity.'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 301
+    quote: "1.\t     Press the dust cup release button (L) to detach the dust cup (K) from the motor unit (E) (Fig. 3)."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 316
+    quote: "2.\t     Remove the HEPA filter (I) from the dust cup (K) (Fig. 4). If the HEPA filter (I) is visibly dirty, refer to chapter Cleaning the"
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 334
+    quote: "3.\t    Dispose of any contents in the dust cup (K)."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 335
+    quote: "4.\t    Clean the dust cup (K) using water and mild detergent."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 336
+    quote: "5.\t    Dry the dust cup (K) thoroughly with a clean, dry cloth."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 337
+    quote: "6.\t    Place the HEPA filter (I) securely into the dust cup (K)."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 338
+    quote: "7.\t    Reattach the dust cup (K) to the motor unit (E). The dust cup (K) is securely engaged when it clicks into place."
+- task: Clean both filters at least twice a year or when visibly dirty
+  steps:
+  - Remove the HEPA filter from the cup and the motor filter from the inlet. Tap off debris and loosen residue on the HEPA filter with a soft dry brush.
+  - Rinse under running water. Avoid machine washing, hair dryers and direct sunlight.
+  - Allow at least 24 hours for drying. Refit only when fully dry. Replace the HEPA filter with the same model when needed.
+  refs:
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 343
+    quote: '  »       Do not wash the filters (H/I) in a washing machine.'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 344
+    quote: '  »       Do not dry the filters (H/I) using a hair dryer.'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 347
+    quote: ' »        Depending on usage frequency, it is recommended to clean the HEPA filter (I) and motor filter (H) at least twice'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 348
+    quote: '          a year or when they are visibly dirty. A clogged filter can reduce the appliance’s airflow and cause the motor to'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 350
+    quote: ' »        Replace the HEPA filter (I) with an identical replacement part (model: B0D6QKN12X) when needed.'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 352
+    quote: "1.\t    Press the dust cup release button (L) to detach the dust cup (K) from the motor unit (E) (Fig. 3)."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 353
+    quote: "2.\t    Remove the HEPA filter (I) from the dust cup (K) (Fig. 4)."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 354
+    quote: "3.\t    Remove the motor filter (H) from the motor air inlet (G) (Fig. 5)."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 364
+    quote: "4.\t    Tap the HEPA filter (I) and motor filter (H) gently to remove any debris. Use a soft, dry brush to remove stubborn"
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 365
+    quote: '       residue from the HEPA filter (I).'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 374
+    quote: "5.\t Rinse the HEPA filter (I) and motor filter (H) under running water."
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 375
+    quote: "6.\t Leave the HEPA filter (I) and motor filter (H) to dry completely for at least 24 hours. Avoid exposing them to direct"
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 376
+    quote: '    sunlight.'
+  - src: amazon-basics-vsc02a861na-manual-20261224
+    loc: line 377
+    quote: "7.\t Reattach the HEPA filter (I) and motor filter (H) after they are completely dry."

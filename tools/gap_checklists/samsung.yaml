@@ -1,0 +1,2855 @@
+# Samsung family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: samsung
+note: 'Family checklist for Samsung (brand id `samsung`). Built 2026-11-05 from Manua.ls Samsung vacuum and robot manuals indexes (?p=1-3), the ManualsLib Samsung vacuum manuals
+  index (~985 manuals; names/series only), Appliance Factory Parts Samsung all-models index (22 model numbers), the Wayback CDX index of samsung.com/us/vacuum-cleaners/ product
+  URLs (SKU slugs), the Samsung US support vacuum selection page (marketing names), and the Samsung UK all-vacuum-cleaners listing (model codes in page HTML). Coverage 2026-11-09
+  adds Manua.ls p.1–p.6 + robot p.1 recapture, manuals.co.uk vacuum/robot indexes, Wayback id_ ManualsLib 2013-04-14 and 2025-07-19 (live ManualsLib HTTP 403, not bypassed),
+  and Wayback id_ samsung.com regional product pages (NL/UK/FR/DE/AU/IN canisters, robots, sticks, uprights). Every new row is Tier C: model number/name as printed; a type
+  only where the cited wording names robot / stick / canister / cylinder / upright / handheld / POWERbot / Navibot / Jet Bot / POWERstick / Aspirateur traineau / Canister VC
+  / Saugroboter / Up-right VC; never a retailer or index spec. Regional colour/suffix SKUs of existing bases and SC/VC, SR/VR, SS/VS recodes stay unconfirmed. Coverage 2026-11-10
+  adds Wayback id_ samsung.com/sec plus IT/CA/TR/AT/HU/UA/CL product pages (live www.samsung.com HostBlocked HTTP 403 after /sec sitemap, not bypassed) and Internet Archive
+  item titles for historic VCC6140 / VCC96P0H1G / VCC61J0V33 / SC8441 / SR8F50. Remaining-locale CDX of /vacuum-cleaners (49 locales; Korea /sec/vacuum-cleaners 375 rows)
+  used for discovery only. Colour/suffix/recode SKUs stay unconfirmed (distinctness unresolved, not an alias). Blocked this run: live samsung.com 403, live ManualsLib 403, AFP 403,
+  fcc.gov robots 403, Amazon 503, Wikipedia API robots-disallow, CPSC search Disallow — none bypassed. Coverage 3 (2026-11-13 ET; store folder samsung-coverage-3-2026-11-13/ is a UTC stamp) adds remaining-locale Wayback id_ PDPs (BE/TH) plus IA item titles. Colour/suffix/SC-VC/SR-VR recodes of existing bases stay unconfirmed. Live www.samsung.com HostBlocked, not bypassed. Original Coverage 1–2 registry rows left immutable. Coverage 4 (2026-11-18 ET; store folder samsung-coverage-4-2026-11-18/ is a UTC stamp) adds Manua.ls vacuum p.7 + robot p.2, manuals.co.uk vacuum p.2, Wayback id_ BR/UK/Levant PDPs, and IA item titles. Colour/suffix/SC-VC/SR-VR/SS-VS recodes of existing bases stay unconfirmed. Live www.samsung.com HostBlocked, not bypassed. Original Coverage 1–3 registry rows left immutable.'
+sources:
+  samsung-afp-allmodels:
+    kind: parts_diagram
+    era: both
+    url: https://www.appliancefactoryparts.com/vacuumcleaners/brands/samsung/allmodels.html
+  samsung-manua-ls-robot-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/samsung
+  samsung-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/samsung
+  samsung-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/samsung/vacuum-cleaner.html
+  samsung-support-ans10002048:
+    kind: maker_document
+    era: current
+    url: https://www.samsung.com/us/support/answer/ANS10002048/
+  samsung-wayback-cdx-us-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.samsung.com/us/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=2000
+  samsung-manua-ls-vacuum-p1-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/vacuum-cleaners/samsung"
+  samsung-manua-ls-vacuum-p2-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/vacuum-cleaners/samsung?p=2"
+  samsung-manua-ls-vacuum-p3-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/vacuum-cleaners/samsung?p=3"
+  samsung-manua-ls-vacuum-p4-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/vacuum-cleaners/samsung?p=4"
+  samsung-manua-ls-vacuum-p5-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/vacuum-cleaners/samsung?p=5"
+  samsung-manua-ls-vacuum-p6-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/vacuum-cleaners/samsung?p=6"
+  samsung-manua-ls-robot-p1-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/robot-vacuum-cleaners/samsung"
+  samsung-manuals-co-uk-vacuum-20261109:
+    kind: manual_library
+    era: both
+    url: "https://www.manuals.co.uk/vacuum-cleaners/samsung"
+  samsung-manualslib-wayback-20250719:
+    kind: manual_library
+    era: both
+    url: "https://web.archive.org/web/20250719074410id_/https://www.manualslib.com/brand/samsung/vacuum-cleaner.html"
+  samsung-wayback-nl-vc04k51e0vb-20190716:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20190716042333id_/https://www.samsung.com/nl/vacuum-cleaners/canister-sc04k51e0vb/"
+  samsung-wayback-nl-sc05k41h0hg-20250516:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20250516054508id_/https://www.samsung.com/nl/vacuum-cleaners/canister/canister-sc05k41h0hg/"
+  samsung-wayback-nl-sc05m21a0vn-20191022:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20191022141308id_/https://www.samsung.com/nl/vacuum-cleaners/canister-sc05m21a0vn/VC05M21A0VNEN/"
+  samsung-wayback-nl-sc05m31c0hg-20190825:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20190825221536id_/https://www.samsung.com/nl/vacuum-cleaners/canister-sc05m31c0hg/"
+  samsung-wayback-au-sc15h4050v-20170427:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170427215212id_/https://www.samsung.com/au/vacuum-cleaners/canister-sc15h4050v/"
+  samsung-wayback-de-sr1gm7010uw-20171208:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20171208181104id_/https://www.samsung.com/de/vacuum-cleaners/robot-sr1gm7010uw/VR1GM7010UWEG/"
+  samsung-wayback-de-sr1gm7020ug-20180126:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20180126123423id_/https://www.samsung.com/de/vacuum-cleaners/robot-sr1gm7020ug/"
+  samsung-wayback-de-sr1gm7030ww-20171025:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20171025021627id_/https://www.samsung.com/de/vacuum-cleaners/robot-sr1gm7030ww/"
+  samsung-wayback-fr-sr20m7050u-20261008:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20261008144305id_/https://www.samsung.com/fr/vacuum-cleaners/robot/robot-sr20m7050u/"
+  samsung-wayback-nl-sr2dm704nus-20170520:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170520151635id_/https://www.samsung.com/nl/vacuum-cleaners/robot-sr2dm704nus/VR2DM704NUSEN/"
+  samsung-wayback-de-sr2dm7060wd-20170616:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170616072929id_/https://www.samsung.com/de/vacuum-cleaners/robot-sr2dm7060wd/VR2DM7060WDEG/"
+  samsung-wayback-de-ss60m6010ka-20180126:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20180126143639id_/https://www.samsung.com/de/vacuum-cleaners/stick-handy-ss60m6010ka/"
+  samsung-wayback-uk-su08h3020p-20190915:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20190915222017id_/https://www.samsung.com/uk/vacuum-cleaners/upright-su08h3020p/VU08H3020PBEU/"
+  samsung-wayback-uk-su10f70sa-20171228:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20171228053722id_/https://www.samsung.com/uk/vacuum-cleaners/upright-su10f70sa/"
+  samsung-wayback-sec-vc33k4130lr-20170806:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170806221205id_/https://www.samsung.com/sec/vacuum-cleaners/vc33k4130lr/"
+  samsung-wayback-sec-vc33k5110lb-20170301:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170301151228id_/https://www.samsung.com/sec/vacuum-cleaners/vc33k5110lb/"
+  samsung-wayback-sec-vc33k7130lb-20170721:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170721222317id_/https://www.samsung.com/sec/vacuum-cleaners/vc33k7130lb/"
+  samsung-wayback-sec-vc33m2100lb-20221023:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20221023040000id_/https://www.samsung.com/sec/vacuum-cleaners/powermotion-vc33m2100lb-d2c/VC33M2100LB/"
+  samsung-wayback-sec-vc33m3120lu-20221023:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20221023041339id_/https://www.samsung.com/sec/vacuum-cleaners/canister-vc33m3120lu-d2c/VC33M3120LU/"
+  samsung-wayback-sec-vc33t3550l7-20230601:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20230601000000id_/https://www.samsung.com/sec/vacuum-cleaners/powermotion-vc33t3550l7-d2c/VC33T3550L7/"
+  samsung-wayback-sec-vc44k4130lg-20190718:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20190718180326id_/https://www.samsung.com/sec/vacuum-cleaners/vc44k4130lg/"
+  samsung-wayback-sec-vc44m7171ld-20180508:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20180508141403id_/https://www.samsung.com/sec/vacuum-cleaners/canister-vc44m7171ld/VC44M7171LD/"
+  samsung-wayback-sec-vc77f70lhcd-20170531:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170531223718id_/https://www.samsung.com/sec/vacuum-cleaners/vc77f70lhcd/"
+  samsung-wayback-sec-vr50c95a46s-20250115:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20250115161709id_/https://www.samsung.com/sec/vacuum-cleaners/jetbot-vr50c95a46s-d2c/VR50C95A46S/"
+  samsung-wayback-sec-vs30d973hrg-20250314:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20250314043730id_/https://www.samsung.com/sec/vacuum-cleaners/bespoke-jet-vs30d973hr-d2c/VS30D973HRG/"
+  samsung-wayback-sec-vc-h22-20230205:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20230205220409id_/https://www.samsung.com/sec/vacuum-cleaners/stick-handy-vc-h22/VC-H22/"
+  samsung-wayback-sec-vc-h71-20230202:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20230202125027id_/https://www.samsung.com/sec/vacuum-cleaners/stick-handy-vc-h71/VC-H71/"
+  samsung-wayback-sec-vc-h20-20170111:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170111233041id_/https://www.samsung.com/sec/vacuum-cleaners/vc-h20/"
+  samsung-wayback-it-vc05k51e0vb-20250215:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20250215193944id_/https://www.samsung.com/it/vacuum-cleaners/canister/canister-sc05k51e0vb/"
+  samsung-wayback-it-vc04k71g0hc-20190823:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20190823045227id_/https://www.samsung.com/it/vacuum-cleaners/canister-vc04k71g0hc/"
+  samsung-wayback-tr-vc07r302mvb-20200807:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20200807043904id_/https://www.samsung.com/tr/vacuum-cleaners/canister-r302/VC07R302MVBTR/"
+  samsung-wayback-tr-vc07t357mhb-20230605:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20230605200045id_/https://www.samsung.com/tr/vacuum-cleaners/canister/vc3500tm-cycloneforce-blue-vc07t357mhb-tr/"
+  samsung-wayback-ca-vc13m3110vg-20170806:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170806192937id_/https://www.samsung.com/ca/vacuum-cleaners/canister__vc13m3110vg/VC13M3110VGAC/"
+  samsung-wayback-ca-vc13bvndcrd-20170404:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170404070510id_/https://www.samsung.com/ca/vacuum-cleaners/canister-vcdc13bv/"
+  samsung-wayback-it-vs7500-20250516:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20250516134618id_/https://www.samsung.com/it/vacuum-cleaners/stick/stick-handy-ss75n8011kr/"
+  samsung-wayback-at-vr10f53tbcg-20191112:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20191112140743id_/https://www.samsung.com/at/vacuum-cleaners/robot-sr8f40/"
+  samsung-wayback-ua-vcc45w0s36-20220513:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20220513095114id_/https://www.samsung.com/ua/vacuum-cleaners/canister/vcc45w0s36-uk/"
+  samsung-wayback-cl-vcma20cv-20170724:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170724034952id_/https://www.samsung.com/cl/vacuum-cleaners/canister-vcma20cv/"
+  samsung-wayback-hu-sc05f60wv-20180524:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20180524110051id_/https://www.samsung.com/hu/vacuum-cleaners/canister-vc05f60wnv1ge/"
+  samsung-ia-vcc6140-20261110:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-5739326"
+  samsung-ia-vcc96p0h1g-20261110:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7265384"
+  samsung-ia-vcc61j0v33-20261110:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-6822061"
+  samsung-ia-sc8441-20261110:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7207761"
+  samsung-ia-sr8f50-20261110:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-6830746"
+  samsung-wayback-cdx-sec-vacuum-cleaners-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/cdx/search/cdx?url=www.samsung.com/sec/vacuum-cleaners/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000"
+  samsung-wayback-cdx-ru-vacuum-cleaners-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/cdx/search/cdx?url=www.samsung.com/ru/vacuum-cleaners/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000"
+  samsung-wayback-be-vc06h70f0hd-20190717:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20190717165213id_/https://www.samsung.com/be/vacuum-cleaners/canister-sc06h70/VC06H70F0HDEN/"
+  samsung-wayback-be-vs80n8015kr-20230402:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20230402065201id_/https://www.samsung.com/be/vacuum-cleaners/stick/powerstick-vs80n8015kr/"
+  samsung-wayback-th-vr20k9350wk-20210508:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20210508065210id_/https://www.samsung.com/th/vacuum-cleaners/robot/robot-vr20k9350wk/"
+  samsung-wayback-be-vcc43u0v3kx-20190724:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20190724055427id_/https://www.samsung.com/be/vacuum-cleaners/canister-sc43u0/VCC43U0V3KXEN/"
+  samsung-wayback-be-vr10m702nug-20230321:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20230321183741id_/https://www.samsung.com/be/vacuum-cleaners/robot/robot-vr10m702nug/"
+  samsung-ia-vcma15qs-20261113:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7191755"
+  samsung-ia-vc20f70hder-20261113:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7199571"
+  samsung-ia-su10f70sa-20261113:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7185313"
+  samsung-wayback-br-vr3mb77312k-20250126:
+    kind: archive_snapshot
+    era: current
+    url: "https://web.archive.org/web/20250126095053id_/https://www.samsung.com/br/vacuum-cleaners/robot/vr7700bm-ebony-black-vr3mb77312k-fz/"
+  samsung-wayback-uk-vu10f40sbau-20150310:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20150310044057id_/http://www.samsung.com/uk/consumer/home-appliances/vacuum-cleaner/upright/VU10F40SBAU/EU"
+  samsung-wayback-levant-sw7555-20170903:
+    kind: archive_snapshot
+    era: historic
+    url: "https://web.archive.org/web/20170903145832id_/http://www.samsung.com/levant/vacuum-cleaners/sw7555/"
+  samsung-wayback-br-vs15r8548s5-20241212:
+    kind: archive_snapshot
+    era: current
+    url: "https://web.archive.org/web/20241212152936id_/https://www.samsung.com/br/vacuum-cleaners/stick/stickhandy-vs15r8548s5/"
+  samsung-wayback-levant-vs20c9547tb-20251025:
+    kind: archive_snapshot
+    era: current
+    url: "https://web.archive.org/web/20251025200525id_/https://www.samsung.com/levant/vacuum-cleaners/stick/vs9500al-stick-more-advance-cleaning-performance-hexajet-motor-jet-cyclone-blue-vs20c9547tb-eu/"
+  samsung-wayback-levant-vcc885fh3p-20251212:
+    kind: archive_snapshot
+    era: current
+    url: "https://web.archive.org/web/20251212122110id_/https://www.samsung.com/levant/vacuum-cleaners/canister/bagless-vacuum-cleaner-red-vcc885fh3p-sbw/"
+  samsung-ia-vcf300g-20261118:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-6838029"
+  samsung-ia-sc88p-20261118:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7394148"
+  samsung-ia-sc88b0-20261118:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7195913"
+  samsung-ia-sc9630-20261118:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-6830855"
+  samsung-ia-su10f40su-20261118:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-7185315"
+  samsung-ia-vc-u364-20261118:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzz-id-4243081"
+  samsung-ia-sr8847-20261118:
+    kind: manual_library
+    era: historic
+    url: "https://archive.org/details/manualzilla-id-6830743"
+  samsung-manua-ls-vacuum-p7-20261118:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/vacuum-cleaners/samsung?p=7"
+  samsung-manuals-co-uk-vacuum-p2-20261118:
+    kind: manual_library
+    era: both
+    url: "https://www.manuals.co.uk/vacuum-cleaners/samsung?p=2"
+  samsung-manua-ls-robot-p2-20261118:
+    kind: manual_library
+    era: both
+    url: "https://www.manua.ls/robot-vacuum-cleaners/samsung?p=2"
+
+families:
+- family: Jet Stick / Bespoke Jet cordless sticks (VS15 / VS20 / VS60 / VS70 / VS80 / VS90)
+  models:
+  - model: VR7MD96514G/AA
+    name: Samsung VR7MD96514G/AA
+    src: samsung-wayback-cdx-us-vacuum-cleaners
+  - model: VS15A6032R7/AA
+    name: Samsung VS15A6032R7/AA
+    src:
+    - samsung-wayback-cdx-us-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VS20B75AGR5/AA
+    name: Samsung VS20B75AGR5/AA
+    src: samsung-wayback-cdx-us-vacuum-cleaners
+  - model: VS20C8522TW/AA
+    name: Samsung VS20C8522TW/AA
+    src: samsung-wayback-cdx-us-vacuum-cleaners
+  - model: VS70H25WFT/AA
+    name: Samsung VS70H25WFT/AA
+    src: samsung-wayback-cdx-us-vacuum-cleaners
+  - model: VS70H28GFC/AA
+    name: Samsung VS70H28GFC/AA
+    src: samsung-wayback-cdx-us-vacuum-cleaners
+  - model: VS80F28DMP/AA
+    name: Samsung VS80F28DMP/AA
+    src: samsung-wayback-cdx-us-vacuum-cleaners
+  - model: VS90F40DMK/AA
+    name: Samsung VS90F40DMK/AA
+    src: samsung-wayback-cdx-us-vacuum-cleaners
+  - model: VR20H9050UW/AA
+    name: Samsung VR20H9050UW/AA
+    src: samsung-afp-allmodels
+  - model: VR2AH9051UW/AA
+    name: Samsung VR2AH9051UW/AA
+    src: samsung-afp-allmodels
+  - model: VR2AJ9010UG/AA
+    name: Samsung VR2AJ9010UG/AA
+    src: samsung-afp-allmodels
+  - model: VR2AJ9020UG/AA
+    name: Samsung VR2AJ9020UG/AA
+    src: samsung-afp-allmodels
+  - model: VR2AJ9040WG/AA
+    name: Samsung VR2AJ9040WG/AA
+    src: samsung-afp-allmodels
+  - model: VR2AJ9250WW/AA
+    name: Samsung VR2AJ9250WW/AA
+    src: samsung-afp-allmodels
+  - model: VR2AK9000UG/AA
+    name: Samsung VR2AK9000UG/AA
+    src: samsung-afp-allmodels
+  - model: VR2AK9350WK/AA
+    name: Samsung VR2AK9350WK/AA
+    src: samsung-afp-allmodels
+  - model: VR50T95735W
+    name: Samsung VR50T95735W
+    src:
+    - samsung-afp-allmodels
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manua-ls-robot-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: Bespoke Jet Elite
+    name: Samsung Bespoke Jet Elite
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 60 Pet
+    name: Samsung Jet 60 Pet
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: Jet 60 Turbo
+    name: Samsung Jet 60 Turbo
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: Jet 65 Pet
+    name: Samsung Jet 65 Pet
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 70
+    name: Samsung Jet 70
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 70 Complete
+    name: Samsung Jet 70 Complete
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 75
+    name: Samsung Jet 75
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 75 Complete
+    name: Samsung Jet 75 Complete
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 75+
+    name: Samsung Jet 75+
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 75E Turbo
+    name: Samsung Jet 75E Turbo
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 85 Multi
+    name: Samsung Jet 85 Multi
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 85 Pet
+    name: Samsung Jet 85 Pet
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR10J5010U
+    name: Samsung SR10J5010U
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR10M7019UW
+    name: Samsung SR10M7019UW
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR10M703WWW
+    name: Samsung SR10M703WWW
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR20J9020U
+    name: Samsung SR20J9020U
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR20J9040W
+    name: Samsung SR20J9040W
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR2AJ9020U
+    name: Samsung SR2AJ9020U
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR2AJ9040W
+    name: Samsung SR2AJ9040W
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8730
+    name: Samsung SR8730
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8750
+    name: Samsung SR8750
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8751
+    name: Samsung SR8751
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8825
+    name: Samsung SR8825
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8845
+    name: Samsung SR8845
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8850
+    name: Samsung SR8850
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8855
+    name: Samsung SR8855
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8875
+    name: Samsung SR8875
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8896
+    name: Samsung SR8896
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8950
+    name: Samsung SR8950
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8980
+    name: Samsung SR8980
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SW17H9090H
+    name: Samsung SW17H9090H
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SW7550
+    name: Samsung SW7550
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR05R5050WK
+    name: Samsung VR05R5050WK
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR10F71UCBC
+    name: Samsung VR10F71UCBC
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR10M701PU5
+    name: Samsung VR10M701PU5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR5000
+    name: Samsung VR5000
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS03R6523J1
+    name: Samsung VS03R6523J1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS15A6031R1
+    name: Samsung VS15A6031R1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS15A6032R5
+    name: Samsung VS15A6032R5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS15R8544S1
+    name: Samsung VS15R8544S1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS15T7031R1
+    name: Samsung VS15T7031R1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS15T7031R4
+    name: Samsung VS15T7031R4
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20A95843W
+    name: Samsung Bespoke Jet VS20A95843W
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20A95943N
+    name: Samsung Bespoke Jet VS20A95943N
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20A95973B
+    name: Samsung VS20A95973B
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20B75AGR1
+    name: Samsung Jet 75E Pet VS20B75AGR1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20B95823W
+    name: Samsung VS20B95823W
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20B95943N
+    name: Samsung VS20B95943N
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VS20C8524TB
+    name: Samsung VS20C8524TB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20R9044S2
+    name: Samsung VS20R9044S2
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20R9046T3
+    name: Samsung VS20R9046T3
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20R9049T3
+    name: Samsung VS20R9049T3
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20T7532T1
+    name: Samsung VS20T7532T1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20T7534T5
+    name: Samsung Jet 75 Multi VS20T7534T5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20T7536T5
+    name: Samsung VS20T7536T5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20T7538T5
+    name: Samsung VS20T7538T5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS20T7551R5
+    name: Samsung VS20T7551R5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VS9500
+    name: Samsung Bespoke Jet VS9500
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: Jet 75E
+    name: Samsung Jet 75E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: Jet 90 Pet
+    name: Samsung Jet 90 Pet
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR05R5050WK/SW
+    name: Samsung VR05R5050WK/SW
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS15A60
+    name: Samsung Jet 60 Turbo VS15A60 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS15A6031N5
+    name: Samsung Jet VS15A6031N5
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS15A6032R7/AC
+    name: Samsung Jet VS15A6032R7/AC
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20A95
+    name: Samsung Bespoke Jet VS20A95 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20A9580
+    name: Samsung BESPOKE Jet VS20A9580 All-in-one Clean Station Guide
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20A9580VB
+    name: Samsung Jet VS20A9580VB
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20A9580VW
+    name: Samsung Jet VS20A9580VW
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20A95923W/AC
+    name: Samsung Bespoke Jet VS20A95923W/AC
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20B75
+    name: Samsung JET 75E VS20B75 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20B95
+    name: Samsung BESPOKE Jet VS20B95 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20B95943N/SA
+    name: Samsung BESPOKE Jet VS20B95943N/SA
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS20B95973B
+    name: Samsung Bespoke Jet VS20B95973B
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS25C97
+    name: Samsung Bespoke Jet Ultra VS25C97 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS28C97
+    name: Samsung Bespoke Jet Ultra VS28C97 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS6700
+    name: Samsung Jet 60 Pet VS6700
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VS90F40
+    name: Samsung Bespoke Jet Ultra VS90F40 Series
+    src: samsung-manualslib-vacuum-cleaner
+  unconfirmed:
+  - VS90F40DMK (ManualsLib) — same machine as existing samsung-vs90f40dmk (VS90F40DMK/AA); not duplicated
+  - BESPOKE Jet Cordless Stick Vacuum with All In One Clean Station VS20A95923 (ManualsLib) — covered by VS20A95923 / Bespoke Jet rows; bare 'Vacuum' token dropped
+- family: Jet Bot robot vacuums (VR30 / VR50 / VR7 / VR85)
+  models:
+  - model: VR30T85513W
+    name: Samsung POWERbot VR30T85513W
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR7000
+    name: Samsung POWERbot VR7000
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR20T6001MW
+    name: Samsung Jetbot Mop VR20T6001MW
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR30T80313W
+    name: Samsung Jet Bot VR30T80313W
+    src:
+    - samsung-manua-ls-robot-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VR30T85513B
+    name: Samsung Jet Bot VR30T85513B
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR7MD97714G
+    name: Samsung Jet Bot Combo VR7MD97714G
+    src:
+    - samsung-manua-ls-robot-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VR8500
+    name: Samsung Jet Bot VR8500
+    src:
+    - samsung-manua-ls-robot-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VR9500
+    name: Samsung Jet Bot AI+ VR9500
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR30T80
+    name: Samsung Jet Bot VR30T80
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR30T80313
+    name: Samsung Jet Bot VR30T80313 SW
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR30T80313W/EU
+    name: Samsung Jet Bot VR30T80313W/EU
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR30T80313WA
+    name: Samsung Jet Bot VR30T80313WA
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR30T85
+    name: Samsung Jet Bot VR30T85 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR30T85513W/EU
+    name: Samsung Jet Bot VR30T85513W/EU
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR30T85513W/SW
+    name: Samsung Jet Bot VR30T85513W/SW
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR50T95
+    name: Samsung Jet Bot VR50T95 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR50T95735W/SA
+    name: Samsung Jet Bot VR50T95735W/SA
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR50T95735W/SW
+    name: Samsung Jet Bot VR50T95735W/SW
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR50T95735WA
+    name: Samsung Jet Bot VR50T95735WA
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR7MD96
+    name: Samsung Jet Bot Combo VR7MD96 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR7MD96514
+    name: Samsung Jet Bot Combo VR7MD96514 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR7MD97
+    name: Samsung Jet Bot Combo VR7MD97 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR7MD97714
+    name: Samsung Jet Bot Combo VR7MD97714 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VR7MD97714G/EU
+    name: Samsung Jet Bot Combo VR7MD97714G/EU
+    src: samsung-manualslib-vacuum-cleaner
+- family: POWERbot / Navibot robot vacuums (VR / SR historic)
+  models:
+  - model: Navibot
+    name: Samsung Navibot
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: POWERbot
+    name: Samsung POWERbot
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: POWERbot R7070
+    name: Samsung POWERbot R7070
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR20H9050U
+    name: Samsung PowerBot SR20H9050U
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SR8895
+    name: Samsung NaviBot Silencio SR8895
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR20H9050UW
+    name: Samsung PowerBot VR20H9050UW
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR20R7250WC
+    name: Samsung POWERbot VR20R7250WC
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR9000
+    name: Samsung POWERbot VR9000
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR9200
+    name: Samsung POWERbot VR9200
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VR9300
+    name: Samsung POWERbot VR9300
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: POWERbot R7010
+    name: Samsung POWERbot R7010
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: PowerBot-E
+    name: Samsung PowerBot-E
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: Powerbot R7065
+    name: Samsung Powerbot R7065
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: SR10M701SUW
+    name: Samsung POWERbot SR10M701SUW
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: SR20K9000UB
+    name: Samsung POWERbot SR20K9000UB
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: SR20M707SWD
+    name: Samsung POWERbot SR20M707SWD
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: SR8F30
+    name: Samsung Navibot SR8F30
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR1AM7040WG
+    name: Samsung POWERbot VR1AM7040WG
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR20R7250WD
+    name: Samsung PowerBot VR20R7250WD
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR2AJ9020UG
+    name: Samsung POWERbot Essential VR2AJ9020UG
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR2AJ9040WG
+    name: Samsung POWERbot VR2AJ9040WG
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR2AJ9250WW
+    name: Samsung POWERbot VR2AJ9250WW
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR2AK9000UG
+    name: Samsung POWERbot VR2AK9000UG
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR2AM7070WS
+    name: Samsung POWERbot VR2AM7070WS
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: VR2AM7090WD
+    name: Samsung POWERbot VR2AM7090WD
+    src: samsung-manua-ls-robot-vacuum-cleaners
+  - model: POWERbot VR A72 Series
+    name: Samsung POWERbot VR A72 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: POWERbot VR AM70 Series
+    name: Samsung POWERbot VR AM70 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: POWERbot VR R72 Series
+    name: Samsung POWERbot VR R72 Series
+    src: samsung-manualslib-vacuum-cleaner
+- family: POWERstick cordless sticks
+  models:
+  - model: VS6000
+    name: Samsung POWERstick VS6000
+    src: samsung-manua-ls-vacuum-cleaners
+- family: Bagless canisters / CycloneForce / Air Track (SC / VC cylinders)
+  models:
+  - model: CycloneForce F500
+    name: Samsung CycloneForce F500
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC06H70F0H
+    name: Samsung SC06H70F0H
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07F50VV
+    name: Samsung SC07F50VV
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07F60WU
+    name: Samsung SC07F60WU
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07F70HR
+    name: Samsung SC07F70HR
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07F80HQ
+    name: Samsung CycloneForce SC07F80HQ
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07H40E0V
+    name: Samsung SC07H40E0V
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07K51E0VB
+    name: Samsung SC07K51E0VB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07K51G0HG
+    name: Samsung SC07K51G0HG
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M2110SB
+    name: Samsung SC07M2110SB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M2110SR
+    name: Samsung SC07M2110SR
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M21A0V1
+    name: Samsung SC07M21A0V1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M21A0VN
+    name: Samsung SC07M21A0VN
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M25E0WR
+    name: Samsung SC07M25E0WR
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M3110VB
+    name: Samsung SC07M3110VB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M3179VD
+    name: Samsung SC07M3179VD
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC07M31D0HU
+    name: Samsung SC07M31D0HU
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC08F60WU
+    name: Samsung SC08F60WU
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC15F30WD
+    name: Samsung SC15F30WD
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC15F30WE
+    name: Samsung SC15F30WE
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC15F30WH
+    name: Samsung SC15F30WH
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC15F30WJ
+    name: Samsung SC15F30WJ
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC15F50VV
+    name: Samsung CycloneForce SC15F50VV
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC18M2120SB
+    name: Samsung SC18M2120SB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC18M3110VB
+    name: Samsung SC18M3110VB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC20F70HA
+    name: Samsung SC20F70HA
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC20F70HB
+    name: Samsung SC20F70HB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC21F50HD
+    name: Samsung SC21F50HD
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC21K5130VB
+    name: Samsung SC21K5130VB
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4020
+    name: Samsung SC4020
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4040
+    name: Samsung SC4040
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4130
+    name: Samsung SC4130
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4135
+    name: Samsung SC4135
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4180
+    name: Samsung SC4180
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4181
+    name: Samsung SC4181
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC41E0
+    name: Samsung SC41E0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC41U1
+    name: Samsung SC41U1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4320
+    name: Samsung SC4320
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4325
+    name: Samsung SC4325
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4330
+    name: Samsung SC4330
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4380
+    name: Samsung SC4380
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC43Q0
+    name: Samsung SC43Q0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC43U0
+    name: Samsung SC43U0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4470
+    name: Samsung SC4470
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4550
+    name: Samsung SC4550
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4570
+    name: Samsung SC4570
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4580
+    name: Samsung SC4580
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4581
+    name: Samsung SC4581
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC45W0
+    name: Samsung SC45W0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4740
+    name: Samsung SC4740
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4750
+    name: Samsung SC4750
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC4790
+    name: Samsung SC4790
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC52E5
+    name: Samsung SC52E5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC52F0
+    name: Samsung SC52F0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC5450
+    name: Samsung SC5450
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC5455
+    name: Samsung SC5455
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC5480
+    name: Samsung SC5480
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC54E1
+    name: Samsung SC54E1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC54F5
+    name: Samsung SC54F5
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC5640
+    name: Samsung SC5640
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC5670
+    name: Samsung SC5670
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC6145
+    name: Samsung SC6145
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC61E1
+    name: Samsung SC61E1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC61U2
+    name: Samsung SC61U2
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC61U4
+    name: Samsung SC61U4
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC6340
+    name: Samsung SC6340
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC6360
+    name: Samsung SC6360
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC6571
+    name: Samsung SC6571
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC6780
+    name: Samsung SC6780
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC6790
+    name: Samsung SC6790
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC6890
+    name: Samsung SC6890
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC7060
+    name: Samsung SC7060
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC7480
+    name: Samsung SC7480
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC7850
+    name: Samsung SC7850
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8280
+    name: Samsung SC8280
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8431
+    name: Samsung SC8431
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8461
+    name: Samsung SC8461
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8480
+    name: Samsung SC8480
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8650
+    name: Samsung SC8650
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8780
+    name: Samsung SC8780
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8790
+    name: Samsung SC8790
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC87H0
+    name: Samsung SC87H0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8835
+    name: Samsung SC8835
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8836
+    name: Samsung SC8836
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC8850
+    name: Samsung SC8850
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC88L0
+    name: Samsung SC88L0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC9180
+    name: Samsung SC9180
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC91E0
+    name: Samsung SC91E0
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC9540
+    name: Samsung SC9540
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC9560
+    name: Samsung SC9560
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC9580
+    name: Samsung SC9580
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SD9420
+    name: Samsung SD9420
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SD9480
+    name: Samsung SD9480
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VC-5853
+    name: Samsung VC-5853
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VC-6015V
+    name: Samsung VC-6015V
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VC-7414V
+    name: Samsung VC-7414V
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VC-7425V
+    name: Samsung VC-7425V
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: VC07K41F0VR
+    name: Samsung VC07K41F0VR
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VC07K51L9H1
+    name: Samsung VC07K51L9H1
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VC07M31B0HN
+    name: Samsung VC07M31B0HN
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VC15F50HDTR
+    name: Samsung CycloneForce Cilinder VC15F50HDTR
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VC18M21M0VN
+    name: Samsung VC18M21M0VN
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VC18M31A0HP
+    name: Samsung VC18M31A0HP
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VC4000
+    name: Samsung VC4000
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCC45S0S3R
+    name: Samsung Air Track VCC45S0S3R
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCC88B0H1K
+    name: Samsung Super TwinChamber VCC88B0H1K
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCDC08QH
+    name: Samsung VCDC08QH
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCDC15RH
+    name: Samsung VCDC15RH
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCDC15SV
+    name: Samsung VCDC15SV
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCJG05TV
+    name: Samsung VCJG05TV
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCJG07SV
+    name: Samsung VCJG07SV
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCJG08QH
+    name: Samsung VCJG08QH
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCJG15RV
+    name: Samsung VCJG15RV
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: VCJG24AV
+    name: Samsung VCJG24AV
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SC 8570
+    name: Samsung SC 8570
+    src: samsung-manualslib-vacuum-cleaner
+  - model: SC-9815TP
+    name: Samsung SC-9815TP
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC- W113
+    name: Samsung VC- W113
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5813
+    name: Samsung VC-5813
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5813H
+    name: Samsung VC-5813H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5814
+    name: Samsung VC-5814
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5814H
+    name: Samsung VC-5814H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5815V
+    name: Samsung VC-5815V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5913
+    name: Samsung VC-5913
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5914
+    name: Samsung VC-5914
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5914V
+    name: Samsung VC-5914V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5915
+    name: Samsung VC-5915 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5915V
+    name: Samsung VC-5915V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5924
+    name: Samsung VC-5924 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5953
+    name: Samsung VC-5953
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5956
+    name: Samsung VC-5956 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-5956V
+    name: Samsung VC-5956V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6000
+    name: Samsung VC-6000 SERIES
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6012
+    name: Samsung VC-6012
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6013
+    name: Samsung VC-6013
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6013N
+    name: Samsung VC-6013N
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6013V
+    name: Samsung VC-6013V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6014N
+    name: Samsung VC-6014N
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6014V
+    name: Samsung VC-6014V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6016V
+    name: Samsung VC-6016V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6313
+    name: Samsung VC-6313
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6313H
+    name: Samsung VC-6313H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6314
+    name: Samsung VC-6314
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6314H
+    name: Samsung VC-6314H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6713
+    name: Samsung VC-6713
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6713H
+    name: Samsung VC-6713H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6714
+    name: Samsung VC-6714
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6714H
+    name: Samsung VC-6714H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6813V
+    name: Samsung VC-6813V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6813VN
+    name: Samsung VC-6813VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6814H
+    name: Samsung VC-6814H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6814VN
+    name: Samsung VC-6814VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6814VT
+    name: Samsung VC-6814VT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6815V
+    name: Samsung VC-6815V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6815VN
+    name: Samsung VC-6815VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6816HT
+    name: Samsung VC-6816HT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6915H
+    name: Samsung VC-6915H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-6915HT
+    name: Samsung VC-6915HT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7113
+    name: Samsung VC-7113
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7113H
+    name: Samsung VC-7113H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7114H
+    name: Samsung VC-7114H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7412
+    name: Samsung VC-7412 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7413
+    name: Samsung VC-7413 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7413V
+    name: Samsung VC-7413V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7414
+    name: Samsung VC-7414 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7415
+    name: Samsung VC-7415 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7415V
+    name: Samsung VC-7415V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7422
+    name: Samsung VC-7422
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7423
+    name: Samsung VC-7423 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7423V
+    name: Samsung VC-7423V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7424
+    name: Samsung VC-7424 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7424V
+    name: Samsung VC-7424V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7424VN
+    name: Samsung VC-7424VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7425
+    name: Samsung VC-7425 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7425VN
+    name: Samsung VC-7425VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7426
+    name: Samsung VC-7426 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7426V
+    name: Samsung VC-7426V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7426VN
+    name: Samsung VC-7426VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7515T
+    name: Samsung VC-7515T
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7515TS
+    name: Samsung VC-7515TS
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7515V
+    name: Samsung VC-7515V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7600
+    name: Samsung VC-7600
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7614V
+    name: Samsung VC-7614V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7615
+    name: Samsung VC-7615
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7615V
+    name: Samsung VC-7615V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7616V
+    name: Samsung VC-7616V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7616VN
+    name: Samsung VC-7616VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7616VT
+    name: Samsung VC-7616VT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-77
+    name: Samsung VC-77 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7700
+    name: Samsung VC-7700 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7714V
+    name: Samsung VC-7714V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7715H
+    name: Samsung VC-7715H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7715V
+    name: Samsung VC-7715V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7715VP
+    name: Samsung VC-7715VP
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7716V
+    name: Samsung VC-7716V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7716VN
+    name: Samsung VC-7716VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7726V
+    name: Samsung VC-7726V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-7726VN
+    name: Samsung VC-7726VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8614H
+    name: Samsung VC-8614H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8614V
+    name: Samsung VC-8614V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8614VN
+    name: Samsung VC-8614VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8615E
+    name: Samsung VC-8615E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8615EN
+    name: Samsung VC-8615EN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8615V
+    name: Samsung VC-8615V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8715HT
+    name: Samsung VC-8715HT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8715V
+    name: Samsung VC-8715V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8716H
+    name: Samsung VC-8716H
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8716HT
+    name: Samsung VC-8716HT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8716VT
+    name: Samsung VC-8716VT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8726HT
+    name: Samsung VC-8726HT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8726VT
+    name: Samsung VC-8726VT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8736HT
+    name: Samsung VC-8736HT
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8828E
+    name: Samsung VC-8828E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8916VN
+    name: Samsung VC-8916VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8918V
+    name: Samsung VC-8918V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8920V
+    name: Samsung VC-8920V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8926E
+    name: Samsung VC-8926E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8926EN
+    name: Samsung VC-8926EN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8927E
+    name: Samsung VC-8927E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8927EN
+    name: Samsung VC-8927EN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8928E
+    name: Samsung VC-8928E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8928EN
+    name: Samsung VC-8928EN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8930E
+    name: Samsung VC-8930E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8930EN
+    name: Samsung VC-8930EN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8930ET
+    name: Samsung VC-8930ET
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8932E
+    name: Samsung VC-8932E
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-8932ET
+    name: Samsung VC-8932ET
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9015V
+    name: Samsung VC-9015V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9515T
+    name: Samsung VC-9515T
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9615TPS
+    name: Samsung VC-9615TPS
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9815TPS
+    name: Samsung VC-9815TPS
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9820TPS
+    name: Samsung VC-9820TPS
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9830
+    name: Samsung VC-9830
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9840
+    name: Samsung VC-9840
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-9850
+    name: Samsung VC-9850
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-H113
+    name: Samsung VC-H113
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-H114
+    name: Samsung VC-H114
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-H130
+    name: Samsung VC-H130
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-RA50V
+    name: Samsung VC-RA50V Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-RA52V
+    name: Samsung VC-RA52V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-RA84V
+    name: Samsung VC-RA84V Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-RL50V
+    name: Samsung VC-RL50V Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-RL52V
+    name: Samsung VC-RL52V Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-RL84V
+    name: Samsung VC-RL84V Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-S110
+    name: Samsung VC-S110
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-S112V
+    name: Samsung VC-S112V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-U313
+    name: Samsung VC-U313
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-U314
+    name: Samsung VC-U314
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-U314V
+    name: Samsung VC-U314V
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-U316
+    name: Samsung VC-U316
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC-U366
+    name: Samsung VC-U366
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VC21F60JUDB/SW
+    name: Samsung VC21F60JUDB/SW
+    src: samsung-manualslib-vacuum-cleaner
+- family: Uprights (SU / Smart Drum / VAC upright)
+  models:
+  - model: SU-8551
+    name: Samsung SU-8551
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SU12F70
+    name: Samsung SU12F70
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SU2911
+    name: Samsung SU2911
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SU3350
+    name: Samsung SU3350
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SU8860
+    name: Samsung SU8860
+    src: samsung-manua-ls-vacuum-cleaners
+  - model: SU-2900
+    name: Samsung SU-2900 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: SU-2910
+    name: Samsung SU-2910 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: SU-2930
+    name: Samsung SU-2930 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: SU-2950
+    name: Samsung SU-2950 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: SU-4340
+    name: Samsung SU-4340 SERIES
+    src: samsung-manualslib-vacuum-cleaner
+  - model: SU-8500
+    name: Samsung SU-8500 Series
+    src: samsung-manualslib-vacuum-cleaner
+- family: Older VAC / RC canister and upright series
+  models:
+  - model: VAC-9068G
+    name: Samsung VAC-9068G
+    src:
+    - samsung-afp-allmodels
+    - samsung-manualslib-vacuum-cleaner
+  - model: RC-5511
+    name: Samsung RC-5511
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: RC-5513
+    name: Samsung RC-5513
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: RC5513V
+    name: Samsung RC5513V
+    src:
+    - samsung-manua-ls-vacuum-cleaners
+    - samsung-manualslib-vacuum-cleaner
+  - model: RC-5510
+    name: Samsung RC-5510
+    src: samsung-manualslib-vacuum-cleaner
+  - model: RC-5511N
+    name: Samsung RC-5511N
+    src: samsung-manualslib-vacuum-cleaner
+  - model: RC-5513N
+    name: Samsung RC-5513N
+    src: samsung-manualslib-vacuum-cleaner
+  - model: RC-5521
+    name: Samsung RC-5521
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-5800
+    name: Samsung VAC-5800 SERIES
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-5900
+    name: Samsung VAC-5900 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-5913VB
+    name: Samsung VAC-5913VB
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-5913VN
+    name: Samsung VAC-5913VN
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-5913VW
+    name: Samsung VAC-5913VW
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-7049B
+    name: Samsung VAC-7049B
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-7049N
+    name: Samsung VAC-7049N
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-7700
+    name: Samsung VAC-7700 Series
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-7713SP
+    name: Samsung VAC-7713SP
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-9048B
+    name: Samsung VAC-9048B
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-9048R
+    name: Samsung VAC-9048R
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-9049B
+    name: Samsung VAC-9049B
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-9049R
+    name: Samsung VAC-9049R
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-9069G
+    name: Samsung VAC-9069G
+    src: samsung-manualslib-vacuum-cleaner
+  - model: VAC-9073R
+    name: Samsung VAC-9073R
+    src: samsung-manualslib-vacuum-cleaner
+- family: Support-page marketing names (no discrete SKU on the cited page)
+  models:
+  - model: Bespoke Jet AI Cordless Stick Vacuum
+    name: Samsung Bespoke Jet AI Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Bespoke Jet Bot Combo AI Robot Vacuum and Mop
+    name: Samsung Bespoke Jet Bot Combo AI Robot Vacuum and Mop
+    src: samsung-support-ans10002048
+  - model: Bespoke Jet Bot Combo Robot Vacuum and Mop
+    name: Samsung Bespoke Jet Bot Combo Robot Vacuum and Mop
+    src: samsung-support-ans10002048
+  - model: Bespoke Jet Cordless Stick Vacuum
+    name: Samsung Bespoke Jet Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Jet 60 Cordless Stick Vacuum
+    name: Samsung Jet 60 Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Jet 60 Pet Cordless Stick Vacuum
+    name: Samsung Jet 60 Pet Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Jet 75 Cordless Stick Vacuum
+    name: Samsung Jet 75 Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Jet 75 Pet Cordless Stick Vacuum
+    name: Samsung Jet 75 Pet Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Jet 75+ Cordless Stick Vacuum
+    name: Samsung Jet 75+ Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Jet 90 Complete Cordless Stick Vacuum
+    name: Samsung Jet 90 Complete Cordless Stick Vacuum
+    src: samsung-support-ans10002048
+  - model: Jet Bot AI+ Robot Vacuum with Object Recognition
+    name: Samsung Jet Bot AI+ Robot Vacuum with Object Recognition
+    src: samsung-support-ans10002048
+  - model: Jet Bot+ Robot Vacuum with Clean Station
+    name: Samsung Jet Bot+ Robot Vacuum with Clean Station
+    src: samsung-support-ans10002048
+- family: Coverage 2026-11-09 historic and regional canisters (SC / VC)
+  models:
+  - model: "SC05K71H9HD"
+    name: "Samsung SC05K71H9HD"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC05M25H0WB"
+    name: "Samsung SC05M25H0WB"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC07F30WJ"
+    name: "Samsung SC07F30WJ"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC08F70HQ"
+    name: "Samsung SC08F70HQ"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SC12F50"
+    name: "Samsung SC12F50"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC15F60WU"
+    name: "Samsung SC15F60WU"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC15H4050V"
+    name: "Samsung Compact Canister Vacuum SC15H4050V"
+    src: samsung-wayback-au-sc15h4050v-20170427
+  - model: "SC15K4110VR"
+    name: "Samsung SC15K4110VR"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC20F30WA"
+    name: "Samsung SC20F30WA"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC20M2510WB"
+    name: "Samsung SC20M2510WB"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4023"
+    name: "Samsung SC4023"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC4030"
+    name: "Samsung SC4030"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC4035"
+    name: "Samsung SC4035"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4045"
+    name: "Samsung SC4045"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4047"
+    name: "Samsung SC4047"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4137"
+    name: "Samsung SC4137"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4140"
+    name: "Samsung SC4140"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4170"
+    name: "Samsung SC4170"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4187"
+    name: "Samsung SC4187"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SC41A7"
+    name: "Samsung SC41A7"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC41A9"
+    name: "Samsung SC41A9"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC41U0"
+    name: "Samsung SC41U0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4335"
+    name: "Samsung SC4335"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC4340"
+    name: "Samsung SC4340"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4341"
+    name: "Samsung SC4341"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4350"
+    name: "Samsung SC4350"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4360"
+    name: "Samsung SC4360"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4370"
+    name: "Samsung SC4370"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC43E0"
+    name: "Samsung SC43E0"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4471"
+    name: "Samsung SC4471"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4472"
+    name: "Samsung SC4472"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4473"
+    name: "Samsung SC4473"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4474"
+    name: "Samsung SC4474"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC44E0"
+    name: "Samsung SC44E0"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC44E1"
+    name: "Samsung SC44E1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4520"
+    name: "Samsung SC4520"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4530"
+    name: "Samsung SC4530"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4540"
+    name: "Samsung SC4540"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4545"
+    name: "Samsung SC4545"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4590"
+    name: "Samsung SC4590"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC45S0"
+    name: "Samsung SC45S0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC45T0"
+    name: "Samsung SC45T0"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC4770"
+    name: "Samsung SC4770"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SC4780"
+    name: "Samsung SC4780"
+    src: samsung-manua-ls-vacuum-p1-20261109
+  - model: "SC4785"
+    name: "Samsung SC4785"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC4787"
+    name: "Samsung SC4787"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC47E0"
+    name: "Samsung SC47E0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC47F0"
+    name: "Samsung SC47F0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC47F1"
+    name: "Samsung SC47F1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5120"
+    name: "Samsung SC5120"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5130"
+    name: "Samsung SC5130"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC5135"
+    name: "Samsung SC5135"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC5138"
+    name: "Samsung SC5138"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC5150"
+    name: "Samsung SC5150"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5156"
+    name: "Samsung SC5156"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5225"
+    name: "Samsung SC5225"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC5240"
+    name: "Samsung SC5240"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC5250"
+    name: "Samsung SC5250"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5285"
+    name: "Samsung SC5285"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC52E0"
+    name: "Samsung SC52E0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC52U0"
+    name: "Samsung SC52U0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC52U1"
+    name: "Samsung SC52U1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC52U6"
+    name: "Samsung SC52U6"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC5345"
+    name: "Samsung SC5345"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5370"
+    name: "Samsung SC5370"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5485"
+    name: "Samsung SC5485"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC54F0"
+    name: "Samsung SC54F0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC54F6"
+    name: "Samsung SC54F6"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC54J0"
+    name: "Samsung SC54J0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC54Q0"
+    name: "Samsung SC54Q0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC54Q1"
+    name: "Samsung SC54Q1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC54Q5"
+    name: "Samsung SC54Q5"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC54T1"
+    name: "Samsung SC54T1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC5610"
+    name: "Samsung SC5610"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC56BO"
+    name: "Samsung SC56BO"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC6140"
+    name: "Samsung SC6140"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC61E0"
+    name: "Samsung SC61E0"
+    src: samsung-manua-ls-vacuum-p1-20261109
+  - model: "SC61E2"
+    name: "Samsung SC61E2"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC61E3"
+    name: "Samsung SC61E3"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC61G0"
+    name: "Samsung SC61G0"
+    src: samsung-manua-ls-vacuum-p1-20261109
+  - model: "SC61G1"
+    name: "Samsung SC61G1"
+    src: samsung-manua-ls-vacuum-p1-20261109
+  - model: "SC61J0"
+    name: "Samsung SC61J0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC6260"
+    name: "Samsung SC6260"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC62E0"
+    name: "Samsung SC62E0"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC6520"
+    name: "Samsung SC6520"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC6530"
+    name: "Samsung SC6530"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC6540"
+    name: "Samsung SC6540"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC6550"
+    name: "Samsung SC6550"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC6560"
+    name: "Samsung SC6560"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC6570"
+    name: "Samsung SC6570"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC6580"
+    name: "Samsung SC6580"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC65A1"
+    name: "Samsung SC65A1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC6750"
+    name: "Samsung SC6750"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC6940"
+    name: "Samsung SC6940"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC6950"
+    name: "Samsung SC6950"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7020"
+    name: "Samsung SC7020"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7025"
+    name: "Samsung SC7025"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7030"
+    name: "Samsung SC7030"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC7050"
+    name: "Samsung SC7050"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC7053"
+    name: "Samsung SC7053"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7061"
+    name: "Samsung SC7061"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7063"
+    name: "Samsung SC7063"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC7065"
+    name: "Samsung SC7065"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC7070"
+    name: "Samsung SC7070"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7071"
+    name: "Samsung SC7071"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7215"
+    name: "Samsung SC7215"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7250"
+    name: "Samsung SC7250"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7485"
+    name: "Samsung SC7485"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC7495"
+    name: "Samsung SC7495"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SC7803"
+    name: "Samsung SC7803"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7820"
+    name: "Samsung SC7820"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7830"
+    name: "Samsung SC7830"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7840"
+    name: "Samsung SC7840"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7845"
+    name: "Samsung SC7845"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7851"
+    name: "Samsung SC7851"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7852"
+    name: "Samsung SC7852"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7870"
+    name: "Samsung SC7870"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC7970"
+    name: "Samsung SC7970"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC8020"
+    name: "Samsung SC8020"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8040"
+    name: "Samsung SC8040"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8130"
+    name: "Samsung SC8130"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8150"
+    name: "Samsung SC8150"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8170"
+    name: "Samsung SC8170"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8240"
+    name: "Samsung SC8240"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8421"
+    name: "Samsung SC8421"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8430"
+    name: "Samsung SC8430"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SC8442"
+    name: "Samsung SC8442"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC8451"
+    name: "Samsung SC8451"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC8481"
+    name: "Samsung SC8481"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC8551"
+    name: "Samsung SC8551"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC8571"
+    name: "Samsung SC8571"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC8581"
+    name: "Samsung SC8581"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SC8680"
+    name: "Samsung SC8680"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8690"
+    name: "Samsung SC8690"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC8830"
+    name: "Samsung SC8830"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC8870"
+    name: "Samsung SC8870"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC88E0"
+    name: "Samsung SC88E0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC88E1"
+    name: "Samsung SC88E1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC88H0"
+    name: "Samsung SC88H0"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SC88H1"
+    name: "Samsung SC88H1"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9120"
+    name: "Samsung SC9120"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9150"
+    name: "Samsung SC9150"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "SC9190"
+    name: "Samsung SC9190"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9210"
+    name: "Samsung SC9210"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9220"
+    name: "Samsung SC9220"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9250"
+    name: "Samsung SC9250"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9251"
+    name: "Samsung SC9251"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9271"
+    name: "Samsung SC9271"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9273"
+    name: "Samsung SC9273"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC9295"
+    name: "Samsung SC9295"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SC96P0"
+    name: "Samsung SC96P0"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VC04K51E0VB"
+    name: "Samsung VC5100 Anti-tangle Eco Plus VC04K51E0VB"
+    src: samsung-wayback-nl-vc04k51e0vb-20190716
+  - model: "VC05K41H0HG"
+    name: "Samsung VC05K41H0HG"
+    src: samsung-wayback-nl-sc05k41h0hg-20250516
+  - model: "VC05M21A0VN"
+    name: "Samsung VC2100 Anti-tangle Compact Eco VC05M21A0VN"
+    src: samsung-wayback-nl-sc05m21a0vn-20191022
+  - model: "VC05M31C0HG"
+    name: "Samsung VC3100 Anti-tangle Eco Comfort VC05M31C0HG"
+    src: samsung-wayback-nl-sc05m31c0hg-20190825
+  - model: "VC07RVNJGRL"
+    name: "Samsung VC07RVNJGRL"
+    src: samsung-manua-ls-vacuum-p3-20261109
+  - model: "VC12F70HNKC"
+    name: "Samsung VC F700 VC12F70HNKC"
+    src: samsung-manua-ls-vacuum-p6-20261109
+- family: Coverage 2026-11-09 robots (SR / VR / POWERbot / Navibot SKUs)
+  models:
+  - model: "SR10J5035U"
+    name: "Samsung SR10J5035U"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SR20H9030U"
+    name: "Samsung SR20H9030U"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR2DM706UWS"
+    name: "Samsung SR2DM706UWS"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SR2FM7050US"
+    name: "Samsung POWERbot SR2FM7050US"
+    src: samsung-wayback-fr-sr20m7050u-20261008
+  - model: "SR8759"
+    name: "Samsung SR8759"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SR8824"
+    name: "Samsung SR8824"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8828"
+    name: "Samsung SR8828"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SR8830"
+    name: "Samsung SR8830"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8848"
+    name: "Samsung SR8848"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8874"
+    name: "Samsung SR8874"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8898"
+    name: "Samsung SR8898"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SR8930"
+    name: "Samsung SR8930"
+    src: samsung-manua-ls-vacuum-p1-20261109
+  - model: "SR8940"
+    name: "Samsung SR8940"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8957"
+    name: "Samsung SR8957"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8958"
+    name: "Samsung SR8958"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8987"
+    name: "Samsung SR8987"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SR8988"
+    name: "Samsung SR8988"
+    src: samsung-manua-ls-vacuum-p2-20261109
+  - model: "VR05R503PWG"
+    name: "Samsung VR05R503PWG"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "VR1GM7010UW"
+    name: "Samsung VR7000 POWERbot VR1GM7010UW"
+    src: samsung-wayback-de-sr1gm7010uw-20171208
+  - model: "VR1GM7020UG"
+    name: "Samsung VR7000 POWERbot VR1GM7020UG"
+    src: samsung-wayback-de-sr1gm7020ug-20180126
+  - model: "VR1GM7030WW"
+    name: "Samsung VR7000 POWERbot VR1GM7030WW"
+    src: samsung-wayback-de-sr1gm7030ww-20171025
+  - model: "VR2AM7065WS"
+    name: "Samsung VR2AM7065WS"
+    src: samsung-manua-ls-robot-p1-20261109
+  - model: "VR2AR7260WC"
+    name: "Samsung POWERbot VR2AR7260WC"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "VR2DM704NUS"
+    name: "Samsung VR2DM704NUS"
+    src: samsung-wayback-nl-sr2dm704nus-20170520
+  - model: "VR2DM7060WD"
+    name: "Samsung VR7000 POWERbot VR2DM7060WD"
+    src: samsung-wayback-de-sr2dm7060wd-20170616
+- family: Coverage 2026-11-09 uprights (SU / VU)
+  models:
+  - model: "SU2912"
+    name: "Samsung SU2912"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU2913"
+    name: "Samsung SU2913"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU2914"
+    name: "Samsung SU2914"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU2915"
+    name: "Samsung SU2915"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU2917"
+    name: "Samsung SU2917"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU2920"
+    name: "Samsung SU2920"
+    src: samsung-manuals-co-uk-vacuum-20261109
+  - model: "SU2931"
+    name: "Samsung SU2931"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SU2953"
+    name: "Samsung SU2953"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU2955"
+    name: "Samsung SU2955"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3330"
+    name: "Samsung SU3330"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3352"
+    name: "Samsung SU3352"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "SU3354"
+    name: "Samsung SU3354"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3355"
+    name: "Samsung SU3355"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3358"
+    name: "Samsung SU3358"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3361"
+    name: "Samsung SU3361"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3363"
+    name: "Samsung SU3363"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3364"
+    name: "Samsung SU3364"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3480"
+    name: "Samsung SU3480"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3485"
+    name: "Samsung SU3485"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU3486"
+    name: "Samsung SU3486"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU4040"
+    name: "Samsung SU4040"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU4041"
+    name: "Samsung SU4041"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU4042"
+    name: "Samsung SU4042"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU4043"
+    name: "Samsung SU4043"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU4060"
+    name: "Samsung SU4060"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU4080"
+    name: "Samsung SU4080"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU4341"
+    name: "Samsung SU4341"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU6760"
+    name: "Samsung SU6760"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU6780"
+    name: "Samsung SU6780"
+    src: samsung-manua-ls-vacuum-p2-20261109
+  - model: "SU8550"
+    name: "Samsung SU8550"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU8563"
+    name: "Samsung SU8563"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU8583"
+    name: "Samsung SU8583"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU9360"
+    name: "Samsung SU9360"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU9365"
+    name: "Samsung SU9365"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU9380"
+    name: "Samsung SU9380"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SU9385"
+    name: "Samsung SU9385"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VU08H3020PB"
+    name: "Samsung VU3000 Up-right VU08H3020PB"
+    src: samsung-wayback-uk-su08h3020p-20190915
+  - model: "VU10F70SHAF"
+    name: "Samsung VU7000 Up-right VU10F70SHAF"
+    src: samsung-wayback-uk-su10f70sa-20171228
+- family: Coverage 2026-11-09 cordless sticks (VS / SS / SW)
+  models:
+  - model: "SS60K6030KB"
+    name: "Samsung SS60K6030KB"
+    src: samsung-manua-ls-vacuum-p1-20261109
+  - model: "SS80M8070"
+    name: "Samsung SS80M8070"
+    src: samsung-manua-ls-vacuum-p1-20261109
+  - model: "SS80N8016K2"
+    name: "Samsung SS80N8016K2"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "SW7250"
+    name: "Samsung SW7250"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SW7260"
+    name: "Samsung SW7260"
+    src: samsung-manualslib-wayback-20250719
+  - model: "SW7530"
+    name: "Samsung SW7530"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "VS20C9544TB"
+    name: "Samsung VS20C9544TB"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VS20R9076T3"
+    name: "Samsung VS20R9076T3"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VS60M6010KA"
+    name: "Samsung VS6000 Essential VS60M6010KA"
+    src: samsung-wayback-de-ss60m6010ka-20180126
+- family: Coverage 2026-11-09 older VAC series
+  models:
+  - model: "VAC6013R"
+    name: "Samsung VAC6013R"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VAC6313G"
+    name: "Samsung VAC6313G"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VAC7723RP"
+    name: "Samsung VAC7723RP"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VAC8913EP"
+    name: "Samsung VAC8913EP"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VAC9013BP"
+    name: "Samsung VAC9013BP"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VAC9023GP"
+    name: "Samsung VAC9023GP"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VAC9033GP"
+    name: "Samsung VAC9033GP"
+    src: samsung-manualslib-wayback-20250719
+- family: Coverage 2026-11-09 VCC / VCDC / VCJG / VCR / VC- legacy numbers
+  models:
+  - model: "VCC5251V3R"
+    name: "Samsung VCC5251V3R"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "VCC5480"
+    name: "Samsung VCC5480"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "VCC7490"
+    name: "Samsung VCC7490"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VCC8480"
+    name: "Samsung VCC8480"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "VCC9180"
+    name: "Samsung VCC9180"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VCDC12QH"
+    name: "Samsung VCDC12QH"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "VCDC15QH"
+    name: "Samsung VCDC15QH"
+    src: samsung-manua-ls-vacuum-p4-20261109
+  - model: "VCDC20AH"
+    name: "Samsung VCDC20AH"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VCJG05RV"
+    name: "Samsung VCJG05RV"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "VCJG07RV"
+    name: "Samsung VCJG07RV"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VCJG07UH"
+    name: "Samsung VCJG07UH"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VCJG07VH"
+    name: "Samsung VCJG07VH"
+    src: samsung-manua-ls-vacuum-p6-20261109
+  - model: "VCJG08RV"
+    name: "Samsung VCJG08RV"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VCJG15QH"
+    name: "Samsung VCJG15QH"
+    src: samsung-manualslib-wayback-20250719
+  - model: "VCJG247H"
+    name: "Samsung VCJG247H"
+    src: samsung-manua-ls-vacuum-p5-20261109
+  - model: "VCR8845"
+    name: "Samsung VCR8845"
+    src: samsung-manua-ls-vacuum-p3-20261109
+  - model: "VCR8980"
+    name: "Samsung VCR8980"
+    src: samsung-manua-ls-vacuum-p5-20261109
+- family: Coverage 2026-11-09 colour/suffix/rebadge SKUs held back
+  models: []
+  unconfirmed:
+  - SR2AK9350WK — SR/VR recode of existing samsung-vr2ak9350wk-aa (power+year+4-digit 2K9350); not added
+  - SR20K9350WK — SR/VR recode of existing samsung-vr2ak9350wk-aa (2K9350); not added
+  - SR20J9250U — SR/VR recode of existing samsung-vr2aj9250ww (2J9250); not added
+  - SR2FM7070WD — SR/VR recode of existing samsung-vr2am7070ws (2M7070); not added
+  - VR2GM7070WS — SR/VR recode of existing samsung-vr2am7070ws (2M7070); not added
+  - SR10F71 — SR/VR recode of existing samsung-vr10f71ucbc (1F71); not added
+  - VC-6014 — bare base of existing samsung-vc-6014n / samsung-vc-6014v; not added
+  - SR1AM7010UW — SR/VR recode of samsung-vr1gm7010uw (1M7010 trio; one page kept); not added
+  - SR1FM7010UG — SR/VR recode of samsung-vr1gm7010uw (1M7010 trio; one page kept); not added
+  - SR10M7020U — SR/VR recode of samsung-vr1gm7020ug (1M7020 pair; one page kept); not added
+  - VR2GM7050UU — SR/VR recode of samsung-sr2fm7050us (2M7050 pair; one page kept); not added
+  - VR10M703NWG — SR/VR recode of existing samsung-sr10m703www (1M703); not added
+  - VR20M707NWS — SR/VR recode of existing samsung-sr20m707swd (2M707); not added
+  - SC07K41F0HG — held back (sc-vc-recode-stem:vc07k41; vs samsung-vc07k41f0vr); colour/suffix/rebadge of an existing base, not added
+  - VC07K41F0HP — held back (series-stem:vc07k41; vs samsung-vc07k41f0vr); colour/suffix/rebadge of an existing base, not added
+  - VR10M701NUW — held back (vs-8prefix:vr10m701; vs samsung-vr10m701pu5); colour/suffix/rebadge of an existing base, not added
+  - SC07H40 — held back (series-stem:sc07h40; vs samsung-sc07h40e0v); colour/suffix/rebadge of an existing base, not added
+  - SC15H40 — held back (series-stem:sc15h40; vs samsung-sc15h4050v); colour/suffix/rebadge of an existing base, not added
+  - VAC5913B — held back (series-stem:vac5913; vs samsung-vac-5913vb); colour/suffix/rebadge of an existing base, not added
+  - VAC5913R — held back (series-stem:vac5913; vs samsung-vac-5913vb); colour/suffix/rebadge of an existing base, not added
+  - VAC5913S — held back (series-stem:vac5913; vs samsung-vac-5913vb); colour/suffix/rebadge of an existing base, not added
+  - VAC7049G — held back (last-char; vs samsung-vac-7049b); colour/suffix/rebadge of an existing base, not added
+  - VCDC15QV — held back (last-char; vs samsung-vcdc15qh); colour/suffix/rebadge of an existing base, not added
+  - VCJG24AH — held back (last-char; vs samsung-vcjg24av); colour/suffix/rebadge of an existing base, not added
+  - VS9500AL — held back (alpha-suffix; vs samsung-vs9500); colour/suffix/rebadge of an existing base, not added
+  - SC07F30WL — held back (last-char; vs samsung-sc07f30wj); colour/suffix/rebadge of an existing base, not added
+  - SC07F50H1 — held back (series-stem:sc07f50; vs samsung-sc07f50vv); colour/suffix/rebadge of an existing base, not added
+  - SC07F50HV — held back (series-stem:sc07f50; vs samsung-sc07f50vv); colour/suffix/rebadge of an existing base, not added
+  - SC07F50HX — held back (series-stem:sc07f50; vs samsung-sc07f50vv); colour/suffix/rebadge of an existing base, not added
+  - SC07F50V3 — held back (last-char; vs samsung-sc07f50vv); colour/suffix/rebadge of an existing base, not added
+  - SC07F50VR — held back (last-char; vs samsung-sc07f50vv); colour/suffix/rebadge of an existing base, not added
+  - SC07F60JV — held back (series-stem:sc07f60; vs samsung-sc07f60wu); colour/suffix/rebadge of an existing base, not added
+  - SC07F70HQ — held back (last-char; vs samsung-sc07f70hr); colour/suffix/rebadge of an existing base, not added
+  - SC07F70HS — held back (last-char; vs samsung-sc07f70hr); colour/suffix/rebadge of an existing base, not added
+  - SC07F70HY — held back (last-char; vs samsung-sc07f70hr); colour/suffix/rebadge of an existing base, not added
+  - SC07F80HD — held back (last-char; vs samsung-sc07f80hq); colour/suffix/rebadge of an existing base, not added
+  - SC08F60JR — held back (series-stem:sc08f60; vs samsung-sc08f60wu); colour/suffix/rebadge of an existing base, not added
+  - SC08F60JV — held back (series-stem:sc08f60; vs samsung-sc08f60wu); colour/suffix/rebadge of an existing base, not added
+  - SC08F60YX — held back (series-stem:sc08f60; vs samsung-sc08f60wu); colour/suffix/rebadge of an existing base, not added
+  - SC08F70HR — held back (last-char; vs samsung-sc08f70hq); colour/suffix/rebadge of an existing base, not added
+  - SC08F70HV — held back (last-char; vs samsung-sc08f70hq); colour/suffix/rebadge of an existing base, not added
+  - SC15F30WG — held back (last-char; vs samsung-sc15f30wd); colour/suffix/rebadge of an existing base, not added
+  - SC15F30WL — held back (last-char; vs samsung-sc15f30wd); colour/suffix/rebadge of an existing base, not added
+  - SC15F50HT — held back (sc-vc-recode-stem:vc15f50; vs samsung-vc15f50hdtr); colour/suffix/rebadge of an existing base, not added
+  - SC15F50HU — held back (sc-vc-recode-stem:vc15f50; vs samsung-vc15f50hdtr); colour/suffix/rebadge of an existing base, not added
+  - SC15F50HY — held back (sc-vc-recode-stem:vc15f50; vs samsung-vc15f50hdtr); colour/suffix/rebadge of an existing base, not added
+  - SC15F50UW — held back (sc-vc-recode-stem:vc15f50; vs samsung-vc15f50hdtr); colour/suffix/rebadge of an existing base, not added
+  - SC15F50V3 — held back (sc-vc-recode-stem:vc15f50; vs samsung-vc15f50hdtr); colour/suffix/rebadge of an existing base, not added
+  - SC15F50VR — held back (sc-vc-recode-stem:vc15f50; vs samsung-vc15f50hdtr); colour/suffix/rebadge of an existing base, not added
+  - SC20F70HC — held back (last-char; vs samsung-sc20f70ha); colour/suffix/rebadge of an existing base, not added
+  - SC20F70HD — held back (last-char; vs samsung-sc20f70ha); colour/suffix/rebadge of an existing base, not added
+  - SC21F50HE — held back (last-char; vs samsung-sc21f50hd); colour/suffix/rebadge of an existing base, not added
+  - SC21F50UG — held back (series-stem:sc21f50; vs samsung-sc21f50hd); colour/suffix/rebadge of an existing base, not added
+  - SC21F50VA — held back (series-stem:sc21f50; vs samsung-sc21f50hd); colour/suffix/rebadge of an existing base, not added
+  - SC21F60JD — held back (sc-vc-recode-stem:vc21f60; vs samsung-vc21f60judb-sw); colour/suffix/rebadge of an existing base, not added
+  - SR10F71UB — held back (alpha-suffix; vs samsung-vr10f71ucbc); colour/suffix/rebadge of an existing base, not added
+  - SR10F71UC — held back (alpha-suffix; vs samsung-vr10f71ucbc); colour/suffix/rebadge of an existing base, not added
+  - VAC5913RN — held back (series-stem:vac5913; vs samsung-vac-5913vb); colour/suffix/rebadge of an existing base, not added
+  - VAC7713RP — held back (series-stem:vac7713; vs samsung-vac-7713sp); colour/suffix/rebadge of an existing base, not added
+  - VAC9013GP — held back (series-stem:vac9013; vs samsung-vac9013bp); colour/suffix/rebadge of an existing base, not added
+  - VAC9013OP — held back (series-stem:vac9013; vs samsung-vac9013bp); colour/suffix/rebadge of an existing base, not added
+  - VAC9013RP — held back (series-stem:vac9013; vs samsung-vac9013bp); colour/suffix/rebadge of an existing base, not added
+  - VAC9013SE — held back (series-stem:vac9013; vs samsung-vac9013bp); colour/suffix/rebadge of an existing base, not added
+  - VAC9013YP — held back (series-stem:vac9013; vs samsung-vac9013bp); colour/suffix/rebadge of an existing base, not added
+  - VAC9013YV — held back (series-stem:vac9013; vs samsung-vac9013bp); colour/suffix/rebadge of an existing base, not added
+  - VAC9073BP — held back (series-stem:vac9073; vs samsung-vac-9073r); colour/suffix/rebadge of an existing base, not added
+  - VAC9073RP — held back (alpha-suffix; vs samsung-vac-9073r); colour/suffix/rebadge of an existing base, not added
+  - SC06H70E0H — held back (series-stem:sc06h70; vs samsung-sc06h70f0h); colour/suffix/rebadge of an existing base, not added
+  - SC06H70E1H — held back (series-stem:sc06h70; vs samsung-sc06h70f0h); colour/suffix/rebadge of an existing base, not added
+  - SC06H70F1H — held back (series-stem:sc06h70; vs samsung-sc06h70f0h); colour/suffix/rebadge of an existing base, not added
+  - SC15H40E0V — held back (series-stem:sc15h40; vs samsung-sc15h4050v); colour/suffix/rebadge of an existing base, not added
+  - SR10J503AU — held back (vs-8prefix:sr10j503; vs samsung-sr10j5035u); colour/suffix/rebadge of an existing base, not added
+  - VS20R9049S — held back (vs-8prefix:vs20r904; vs samsung-vs20r9044s2); colour/suffix/rebadge of an existing base, not added
+  - VS90F40DMK — held back (series-prefix:vs90f40; vs samsung-vs90f40); colour/suffix/rebadge of an existing base, not added
+  - SC07K41H0VB — held back (sc-vc-recode-stem:vc07k41; vs samsung-vc07k41f0vr); colour/suffix/rebadge of an existing base, not added
+  - SC07K51F0VP — held back (sc-vc-recode-stem:vc07k51; vs samsung-vc07k51l9h1); colour/suffix/rebadge of an existing base, not added
+  - SC07K51L9H1 — held back (sc-vc-recode:vc07k51l9h1; vs samsung-vc07k51l9h1); colour/suffix/rebadge of an existing base, not added
+  - SC07M21N9VD — held back (series-stem:sc07m21; vs samsung-sc07m2110sb); colour/suffix/rebadge of an existing base, not added
+  - SC07M25E0WB — held back (last-char; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC07M25F0WP — held back (series-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC07M25G0WC — held back (series-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC07M25H0WB — held back (series-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC07M25J0WP — held back (series-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC07M25K0WN — held back (series-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC07M25L0WC — held back (series-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC07M25M9WD — held back (series-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - SC15K4170VP — held back (series-stem:sc15k41; vs samsung-sc15k4110vr); colour/suffix/rebadge of an existing base, not added
+  - SC18M3150VU — held back (sc-vc-recode-stem:vc18m31; vs samsung-vc18m31a0hp); colour/suffix/rebadge of an existing base, not added
+  - SC18M3160VG — held back (sc-vc-recode-stem:vc18m31; vs samsung-vc18m31a0hp); colour/suffix/rebadge of an existing base, not added
+  - SC20M2530WR — held back (series-stem:sc20m25; vs samsung-sc20m2510wb); colour/suffix/rebadge of an existing base, not added
+  - SR10M7010UW — held back (vs-8prefix:sr10m701; vs samsung-sr10m7019uw); colour/suffix/rebadge of an existing base, not added
+  - SR20M7070WS — held back (vs-8prefix:sr20m707; vs samsung-sr20m707swd); colour/suffix/rebadge of an existing base, not added
+  - SR2AM7070WS — held back (sc-vc-recode:vr2am7070ws; vs samsung-vr2am7070ws); colour/suffix/rebadge of an existing base, not added
+  - SS60K6050KW — held back (series-stem:ss60k60; vs samsung-ss60k6030kb); colour/suffix/rebadge of an existing base, not added
+  - SS60K6080KD — held back (series-stem:ss60k60; vs samsung-ss60k6030kb); colour/suffix/rebadge of an existing base, not added
+  - SS60M6010KG — held back (sc-vc-recode-last-char:vs60m6010ka; vs samsung-vs60m6010ka); colour/suffix/rebadge of an existing base, not added
+  - VC07M2110SR — held back (sc-vc-recode:sc07m2110sr; vs samsung-sc07m2110sr); colour/suffix/rebadge of an existing base, not added
+  - VC07M21A0VG — held back (sc-vc-recode-stem:sc07m21; vs samsung-sc07m2110sb); colour/suffix/rebadge of an existing base, not added
+  - VC07M25F0WP — held back (sc-vc-recode-stem:sc07m25; vs samsung-sc07m25e0wr); colour/suffix/rebadge of an existing base, not added
+  - VC07M3130V1 — held back (sc-vc-recode-stem:sc07m31; vs samsung-sc07m3110vb); colour/suffix/rebadge of an existing base, not added
+  - VC07M3150VU — held back (sc-vc-recode-stem:sc07m31; vs samsung-sc07m3110vb); colour/suffix/rebadge of an existing base, not added
+  - VC07M31C0HG — held back (sc-vc-recode-stem:sc07m31; vs samsung-sc07m3110vb); colour/suffix/rebadge of an existing base, not added
+  - VC18M3110VB — held back (sc-vc-recode:sc18m3110vb; vs samsung-sc18m3110vb); colour/suffix/rebadge of an existing base, not added
+  - VC21K5170HG — held back (sc-vc-recode-stem:sc21k51; vs samsung-sc21k5130vb); colour/suffix/rebadge of an existing base, not added
+  - VS03R6523J2 — held back (last-char; vs samsung-vs03r6523j1); colour/suffix/rebadge of an existing base, not added
+  - VS15A6031R3 — held back (series-prefix:vs15a60; vs samsung-vs15a60); colour/suffix/rebadge of an existing base, not added
+  - VS15A6031R7 — held back (series-prefix:vs15a60; vs samsung-vs15a60); colour/suffix/rebadge of an existing base, not added
+  - VS15A6032R7 — held back (series-prefix:vs15a60; vs samsung-vs15a60); colour/suffix/rebadge of an existing base, not added
+  - VS15R8548S5 — held back (vs-8prefix:vs15r854; vs samsung-vs15r8544s1); colour/suffix/rebadge of an existing base, not added
+  - VS15T7036R5 — held back (vs-8prefix:vs15t703; vs samsung-vs15t7031r1); colour/suffix/rebadge of an existing base, not added
+  - VS20A95823W — held back (series-prefix:vs20a95; vs samsung-vs20a95); colour/suffix/rebadge of an existing base, not added
+  - VS20A95923N — held back (series-prefix:vs20a95; vs samsung-vs20a95); colour/suffix/rebadge of an existing base, not added
+  - VS20A95923W — held back (series-prefix:vs20a95; vs samsung-vs20a95); colour/suffix/rebadge of an existing base, not added
+  - VS20A95993B — held back (series-prefix:vs20a95; vs samsung-vs20a95); colour/suffix/rebadge of an existing base, not added
+  - VS20B75AGR5 — held back (series-prefix:vs20b75; vs samsung-vs20b75); colour/suffix/rebadge of an existing base, not added
+  - VS20C8522TW — held back (region-base; vs samsung-vs20c8524tb); colour/suffix/rebadge of an existing base, not added
+  - VS20C8527TB — held back (vs-8prefix:vs20c852; vs samsung-vs20c8524tb); colour/suffix/rebadge of an existing base, not added
+  - VS20R9042T2 — held back (vs-8prefix:vs20r904; vs samsung-vs20r9044s2); colour/suffix/rebadge of an existing base, not added
+  - VS20R9044T2 — held back (vs-8prefix:vs20r904; vs samsung-vs20r9044s2); colour/suffix/rebadge of an existing base, not added
+  - VS20R9046P3 — held back (vs-8prefix:vs20r904; vs samsung-vs20r9044s2); colour/suffix/rebadge of an existing base, not added
+  - VS20R9049S3 — held back (vs-8prefix:vs20r904; vs samsung-vs20r9044s2); colour/suffix/rebadge of an existing base, not added
+  - VS20T7511T5 — held back (series-prefix:vs20t75; vs samsung-jet75); colour/suffix/rebadge of an existing base, not added
+  - VS20T7531T1 — held back (series-prefix:vs20t75; vs samsung-jet75); colour/suffix/rebadge of an existing base, not added
+  - VS20T7536P5 — held back (series-prefix:vs20t75; vs samsung-jet75); colour/suffix/rebadge of an existing base, not added
+  - VS20T7551P5 — held back (series-prefix:vs20t75; vs samsung-jet75); colour/suffix/rebadge of an existing base, not added
+  - VS28C9762UK — held back (series-prefix:vs28c97; vs samsung-vs28c97); colour/suffix/rebadge of an existing base, not added
+  - VS28C9784QK — held back (series-prefix:vs28c97; vs samsung-vs28c97); colour/suffix/rebadge of an existing base, not added
+  - VS60K6030KY — held back (sc-vc-recode-last-char:ss60k6030kb; vs samsung-ss60k6030kb); colour/suffix/rebadge of an existing base, not added
+  - VS60K6050KW — held back (sc-vc-recode-stem:ss60k60; vs samsung-ss60k6030kb); colour/suffix/rebadge of an existing base, not added
+  - VS60K6080KD — held back (sc-vc-recode-stem:ss60k60; vs samsung-ss60k6030kb); colour/suffix/rebadge of an existing base, not added
+
+- family: Coverage 2026-11-10 remaining-locale OEM (Korea /sec + IT/CA/TR/AT/HU/UA/CL) and IA historic manuals
+  models:
+  - model: VC33K4130LR
+    name: "Samsung POWERmotion 4000 VC33K4130LR"
+    src: samsung-wayback-sec-vc33k4130lr-20170806
+  - model: VC33K5110LB
+    name: "Samsung VC33K5110LB Blue Cosmo"
+    src: samsung-wayback-sec-vc33k5110lb-20170301
+  - model: VC33K7130LB
+    name: "Samsung Motion Sync VC33K7130LB"
+    src: samsung-wayback-sec-vc33k7130lb-20170721
+  - model: VC33M2100LB
+    name: "Samsung POWERmotion 2100 VC33M2100LB"
+    src: samsung-wayback-sec-vc33m2100lb-20221023
+  - model: VC33M3120LU
+    name: "Samsung POWERmotion 3000 VC33M3120LU"
+    src: samsung-wayback-sec-vc33m3120lu-20221023
+  - model: VC33T3550L7
+    name: "Samsung POWERmotion 3500 VC33T3550L7"
+    src: samsung-wayback-sec-vc33t3550l7-20230601
+  - model: VC44K4130LG
+    name: "Samsung VC44K4130LG"
+    src: samsung-wayback-sec-vc44k4130lg-20190718
+  - model: VC44M7171LD
+    name: "Samsung POWERmotion 7000 VC44M7171LD"
+    src: samsung-wayback-sec-vc44m7171ld-20180508
+  - model: VC77F70LHCD
+    name: "Samsung Motion Sync VC77F70LHCD"
+    src: samsung-wayback-sec-vc77f70lhcd-20170531
+  - model: VR50C95A46S
+    name: "Samsung BESPOKE Jet Bot AI VR50C95A46S"
+    src: samsung-wayback-sec-vr50c95a46s-20250115
+  - model: VS30D973HRG
+    name: "Samsung BESPOKE AI Jet VS30D973HRG"
+    src: samsung-wayback-sec-vs30d973hrg-20250314
+  - model: VC-H22
+    name: "Samsung Airbone VC-H22"
+    src: samsung-wayback-sec-vc-h22-20230205
+  - model: VC-H71
+    name: "Samsung Airbone VC-H71"
+    src: samsung-wayback-sec-vc-h71-20230202
+  - model: VC-H20
+    name: "Samsung VC-H20"
+    src: samsung-wayback-sec-vc-h20-20170111
+  - model: VC05K51E0VB
+    name: "Samsung VC5100 Cyclone Force VC05K51E0VB"
+    src: samsung-wayback-it-vc05k51e0vb-20250215
+  - model: VC04K71G0HC
+    name: "Samsung VC7100 Motion Sync VC04K71G0HC"
+    src: samsung-wayback-it-vc04k71g0hc-20190823
+  - model: VC07R302MVB
+    name: "Samsung VC07R302MVB"
+    src: samsung-wayback-tr-vc07r302mvb-20200807
+  - model: VC07T357MHB
+    name: "Samsung VC3500TM VC07T357MHB"
+    src: samsung-wayback-tr-vc07t357mhb-20230605
+  - model: VC13M3110VG
+    name: "Samsung VC13M3110VG Canister"
+    src: samsung-wayback-ca-vc13m3110vg-20170806
+  - model: VC13BVNDCRD
+    name: "Samsung Calypso VC13BVNDCRD"
+    src: samsung-wayback-ca-vc13bvndcrd-20170404
+  - model: VS7500
+    name: "Samsung POWERstick PRO VS7500"
+    src: samsung-wayback-it-vs7500-20250516
+  - model: VR10F53TBCG
+    name: "Samsung NaviBot Fresh VR10F53TBCG"
+    src: samsung-wayback-at-vr10f53tbcg-20191112
+  - model: VCC45W0S36
+    name: "Samsung VCC45W0S36"
+    src: samsung-wayback-ua-vcc45w0s36-20220513
+  - model: VCMA20CV
+    name: "Samsung VCMA20CV MARCH"
+    src: samsung-wayback-cl-vcma20cv-20170724
+  - model: SC05F60WV
+    name: "Samsung SC05F60WV"
+    src: samsung-wayback-hu-sc05f60wv-20180524
+  - model: VCC6140
+    name: "Samsung VCC6140"
+    src: samsung-ia-vcc6140-20261110
+  - model: VCC96P0H1G
+    name: "Samsung VCC96P0H1G"
+    src: samsung-ia-vcc96p0h1g-20261110
+  - model: VCC61J0V33
+    name: "Samsung VCC61J0V33"
+    src: samsung-ia-vcc61j0v33-20261110
+  - model: SC8441
+    name: "Samsung SC8441"
+    src: samsung-ia-sc8441-20261110
+  - model: SR8F50
+    name: "Samsung SR8F50"
+    src: samsung-ia-sr8f50-20261110
+  unconfirmed:
+  - "SR8F40 — printed NaviBot Fresh VR10F53TBCG/EG on the same AT OEM page; distinctness unresolved vs VR10F53TBCG, not an alias"
+  - "SS75N8011KR — IT page keywords/SKU for POWERstick PRO VS7500; distinctness unresolved vs VS7500, not an alias"
+  - "VR10BTBATBB — long SKU on the archived AT SR8750 page (existing samsung-sr8750); distinctness unresolved, not an alias"
+  - "VR7200 — marketing name on the BR page titled VR20R7250WD (existing samsung-vr20r7250wd); distinctness unresolved, not an alias"
+  - "VCJG05SV / VC05SVNJGWQ — last-char colour of existing samsung-vcjg05rv / samsung-vcjg05tv; distinctness unresolved, not an alias"
+  - "SC47Q0 — IT page prints SC4700 (series of existing samsung-sc47e0); distinctness unresolved, not an alias"
+  - "SC05K51E0VB — SC/VC recode of added VC05K51E0VB; not an alias"
+  - "VCDC13BV — URL slug of added VC13BVNDCRD; not an alias"
+  - "VC05F60WNV1 — long market SKU of added SC05F60WV; not an alias"
+  - "VS70H18GVG — archived Korea title is a Jet Fit water-mop brush package, not a whole machine"
+  - "VR50B9563AE — Wayback id_ HTTP 404 this run, not bypassed"
+  - "VC33M4142L4 / VC33M7141LW / VC44K7150LD and other Korea VC33/VC44 colour/suffix SKUs of the new 7-stems — distinctness unresolved, not an alias"
+  - "SR8857 — near existing samsung-sr8855; distinctness unresolved, not an alias"
+  - "VC24AVNJGPT — near existing samsung-vcjg24av; distinctness unresolved, not an alias"
+  - "VC12QHNDCBB — colour SKU of existing samsung-vcdc12qh; distinctness unresolved, not an alias"
+  - "VS20B75BGR1 — suffix of existing VS20B75 series; distinctness unresolved, not an alias"
+  - "SC12F70 / SC20F70 / SC21F50 / SC96P Series IA titles — series names of already-paged lettered SKUs; distinctness unresolved, not an alias"
+  - "remaining regional CDX colour/suffix/SC-VC/SR-VR/SS-VS recodes of existing bases — distinctness unresolved, not an alias"
+
+- family: Coverage 3 remaining-locale Wayback and IA historic
+  models:
+  - {model: VC06H70F0HD, name: Samsung Stofzuiger VC06H70F0HD, src: samsung-wayback-be-vc06h70f0hd-20190717}
+  - {model: VS80N8015KR, name: Samsung POWERstick PRO VS80N8015KR, src: samsung-wayback-be-vs80n8015kr-20230402}
+  - {model: VR20K9350WK, name: Samsung POWERbot VR20K9350WK, src: samsung-wayback-th-vr20k9350wk-20210508}
+  - {model: VCC43U0V3K, name: Samsung VCC43 Slim VCC43U0V3K, src: samsung-wayback-be-vcc43u0v3kx-20190724}
+  - {model: VR10M702NUG, name: Samsung POWERbot Control VR10M702NUG, src: samsung-wayback-be-vr10m702nug-20230321}
+  - {model: VCMA15QS, name: Samsung VCMA15QS, src: samsung-ia-vcma15qs-20261113}
+  - {model: VC20F70HDER, name: Samsung VC20F70HDER, src: samsung-ia-vc20f70hder-20261113}
+  - {model: SU10F70SA, name: Samsung SU10F70SA, src: samsung-ia-su10f70sa-20261113}
+  unconfirmed:
+  - "VC07M3130V1 / VC07M25M9WD / VC07M21N9VD — Coverage 2026-11-09 holds vs SC07M31 / SC07M25 / SC07M21 recodes; not added"
+  - "VS60K6050KW / VS28C9784QK — Coverage 2026-11-09 holds vs SS60K60 / VS28C97 series; not added"
+  - "VR20J9250UC — SR/VR recode near existing samsung-vr2aj9250ww; not added"
+  - "SC08F70HU / SC15F50HT — last-char / recode of existing SC08F70HQ / VC15F50HDTR; not added"
+  - "VCC61E3V3KX — Wayback id_ body did not print the SKU; URL slug not used as identity"
+  - "remaining-locale CDX colour/suffix/SC-VC/SR-VR/SS-VS recodes of existing bases — distinctness unresolved, not an alias"
+  - "live www.samsung.com HostBlocked HTTP 403, not bypassed"
+- family: Coverage 3 unresolved discovery
+  models: []
+  unconfirmed:
+  - "Wayback CDX jp/vacuum-cleaners empty this run"
+  - "live ManualsLib / AFP / fcc.gov / Amazon / Wikipedia API / CPSC — prior blocks left in place, not bypassed"
+
+- family: Coverage 4 Manua.ls p.7 / manuals.co.uk p.2 / Wayback BR-UK-Levant / IA historic
+  models:
+  - {model: VR3MB77312K, name: Samsung POWERbot VR7700BM VR3MB77312K, src: samsung-wayback-br-vr3mb77312k-20250126}
+  - {model: VU10F40SBAU, name: Samsung VU10F40SBAU Motion Sync Vacuum Cleaner, src: samsung-wayback-uk-vu10f40sbau-20150310}
+  - {model: SW7555, name: Samsung SW7555 Wet / Dry VC, src: samsung-wayback-levant-sw7555-20170903}
+  - {model: VS15R8548S5, name: Samsung POWERstick Jet Light VS15R8548S5, src: samsung-wayback-br-vs15r8548s5-20241212}
+  - {model: VS20C9547TB, name: Samsung Jet95 Pro Stick Vacuum VS20C9547TB, src: samsung-wayback-levant-vs20c9547tb-20251025}
+  - {model: VCC885FH3P, name: Samsung VCC885FH3P, src: samsung-wayback-levant-vcc885fh3p-20251212}
+  - {model: VCF300G, name: Samsung VCF300G, src: samsung-ia-vcf300g-20261118}
+  - {model: SC88P, name: Samsung SC88P, src: samsung-ia-sc88p-20261118}
+  - {model: SC88B0, name: Samsung SC88B0, src: samsung-ia-sc88b0-20261118}
+  - {model: SC9630, name: Samsung SC9630, src: samsung-ia-sc9630-20261118}
+  - {model: SU10F40SU, name: Samsung SU10F40SU, src: samsung-ia-su10f40su-20261118}
+  - {model: VC-U364, name: Samsung VC-U364, src: samsung-ia-vc-u364-20261118}
+  - {model: SR8847, name: Samsung SR8847, src: samsung-ia-sr8847-20261118}
+  - {model: SC5630, name: Samsung SC5630, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC5655, name: Samsung SC5655, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC6630, name: Samsung SC6630, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC9160, name: Samsung SC9160, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC9670, name: Samsung SC9670, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC07F60JV, name: Samsung SC07F60JV, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC08F60JR, name: Samsung SC08F60JR, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC20M2530WR, name: Samsung SC20M2530WR, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: VS20A95993B, name: Samsung VS20A95993B, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: VS20R9044T2, name: Samsung VS20R9044T2, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: VS20T7536P5, name: Samsung VS20T7536P5, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: VC07K41G9HD, name: Samsung VC07K41G9HD, src: samsung-manua-ls-vacuum-p7-20261118}
+  - {model: SC07H40F0V, name: Samsung SC07H40F0V, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: SC08F60JV, name: Samsung SC08F60JV, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: SC18M3150VU, name: Samsung SC18M3150VU, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: SC21F60JD, name: Samsung SC21F60JD, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: SC21F60WA, name: Samsung SC21F60WA, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: SC6160, name: Samsung SC6160, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: SC6240, name: Samsung SC6240, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: VS15T7036R5, name: Samsung VS15T7036R5, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: VS20R9049S3, name: Samsung VS20R9049S3, src: samsung-manuals-co-uk-vacuum-p2-20261118}
+  - {model: SR10M7010UW, name: Samsung SR10M7010UW, src: samsung-manua-ls-robot-p2-20261118}
+  unconfirmed:
+  - "VS6500RL / VS03R6523J2 — BR vacuum-cleaner-vs6500 JSON-LD sku VS03R6523J2; last-char of existing samsung-vs03r6523j1; not added"
+  - "VS28C9762UK — BR Bespoke Jet AI SKU of existing samsung-vs28c97 series (same hold as VS28C9784QK); not added"
+  - "VS90F40DFG / VS80F28DES / VS80F28DGS / VS80F28DFP / VS80F28DLP — colour/suffix of existing VS90F40 / VS80F28DMP; not added"
+  - "VS60K6050KW / VS60K6080KC / VS80N8014KW — Coverage 1/3 holds vs SS60K60 / VS80N8015KR; not added"
+  - "VC2100M / VC2500M / VC3100M — Levant marketing names of existing VC05M21 / VC05M31 machines; not added"
+  - "SS7555 — SS/SW recode of added SW7555; not an alias"
+  - "SC21F50HE / SC15F50HU / SC08F70HV / SU10F70SD and other F50/F70 last-char colour SKUs — distinctness unresolved, not an alias"
+  - "SC/VC SR/VR recodes (SR20K9350WK, SC18M21M0VN, VR20J9010UR, VCC4135 vs SC4135) — distinctness unresolved, not an alias"
+  - "VCA-* Clean Station / accessory SKUs on IE/UK consumer CDX — not whole vacuums"
+  - "live www.samsung.com HostBlocked HTTP 403, not bypassed"
+  - "Vacuums R-Us Samsung models API returned 0 items this run"
+  - "Wayback CDX jp/vacuum-cleaners and jp/home-appliances empty this run"
+  - "downloadcenter.samsung.com CDX first 2000 rows had no vacuum model slugs this run"
+
+excluded:
+- Regional colour/suffix SKUs of existing Samsung bases left unconfirmed (see Coverage 2026-11-09 held-back family)
+- Accessories and Clean Station / VCA-* part numbers (not whole vacuums)
+- Manua.ls Samsung dustbusters index (Galaxy phones, TVs, refrigerators — wrong category dump)
+- Samsung steam-cleaner Manua.ls index (dryer / non-vacuum)
+- FCC ID search for 'samsung vacuum' (no Samsung-grantee robot/stick hits; third-party holders only)
+- Amazon.com search HTML (no product titles returned)
+- CPSC recall API (no Samsung vacuum recalls returned)
+- Live www.manualslib.com HTTP 403 this run (not bypassed; Wayback id_ copies of 2013-04-14 and 2025-07-19 used)
+- Appliance Factory Parts HTTP 403 this run (not bypassed)
+- www.fcc.gov robots.txt HTTP 403 (not bypassed); fccid.io search had no extractable Samsung vacuum titles
+- Amazon.com / Amazon UK search HTTP 503 this run (not bypassed)
+- Wikipedia API robots-disallowed (not bypassed); Samsung Electronics article fetched, no extra SKUs
+- CPSC /search and /*recalls query Disallow; SaferProducts Recall API allowed, 0 Samsung vacuum recalls
+- samsung.com/sec/vacuums Wayback CDX empty this run
+- Wayback CDX URL slugs not promoted to machine identities (bodies used instead)
+- Regional colour/suffix SKUs of existing Samsung bases left unconfirmed (see Coverage 2026-11-09 held-back family)

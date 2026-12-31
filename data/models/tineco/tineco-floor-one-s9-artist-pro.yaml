@@ -1,0 +1,129 @@
+kind: model
+id: tineco-floor-one-s9-artist-pro
+brand: tineco
+family: tineco-floor-one-s9-artist-pro-series
+name: Tineco Floor One S9 Artist Pro series
+model_number:
+  v: FLOOR ONE S9 ARTIST PRO
+  src: tineco-p4-floor-one-s9-artist-pro-manual
+  loc: line 1
+  quote: '    FLOOR ONE S9 ARTIST PRO SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: 'Smart Cordless Floor Washer'
+  src: tineco-p4-floor-one-s9-artist-pro-manual
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE S9 ARTIST PRO SERIES'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 6250mAh
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 298
+    quote: '   Voltage                           25.2V      6250mAh Li-ion'
+    conf: high
+  motor_power_w:
+    v: '230'
+    unit: W
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 300
+    quote: '   Rated Power                       230W'
+    conf: high
+  runtime_min:
+    v: '75'
+    unit: min
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 302
+    quote: '   Running Time                      ~75 mins'
+    conf: high
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 304
+    quote: '   Charging Time                     <3.5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '1'
+    unit: L
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 308
+    quote: '   CWT Capacity                      ≈1L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.75'
+    unit: L
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 310
+    quote: '   DWT Capacity                      ≈0.75L (Lay-flat status: 0.6L)'
+    conf: high
+  voltage_v:
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 298
+    quote: '   Voltage                           25.2V      6250mAh Li-ion'
+    v: '25.2'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 427
+    quote: '                                     Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 428
+    quote: '                                     Dry filter and filter net can block large particles and debris, ensure'
+    v: filter net
+    conf: high
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: 9FWBR060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8820597293218, fit list
+    quote: 9FWBR060000
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Tineco FLOOR ONE S9 Artist Pro/Steam/S7 Stretch Ultra Replacement Brush Roller'
+issues: []
+maintenance:
+- task: Care for the dry filter and roller
+  steps:
+  - Clean and dry both tanks, filters and brush roller after each use.
+  - Lift the dry filter out by the recesses at its sides. Rinse under running water and let it dry completely before fitting it to the tank lid.
+  - Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 767
+    quote: • For optimal performance and to prevent odors, always clean and dry DWT, CWT, filters, brush       EN
+  - src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 768
+    quote: '  roller completely after each use.'
+  - src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 816
+    quote: '     • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and'
+  - src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 817
+    quote: '       must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-floor-one-s9-artist-pro-manual
+    loc: line 890
+    quote: '     • To maintain optimal performance, replace the brush roller every 6 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-floor-one-s9-artist-pro-manual
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

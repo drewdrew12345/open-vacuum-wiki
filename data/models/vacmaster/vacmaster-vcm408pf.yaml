@@ -1,0 +1,63 @@
+kind: model
+tier: A
+id: vacmaster-vcm408pf
+brand: vacmaster
+name: Vacmaster 4-Gallon 3.5 Peak HP Wet/Dry Vac
+model_number:
+  v: VCM408PF
+  src: vacmaster-vcm408pf-oem-20261210
+  quote: '                                    VCM408PF 1101'
+  conf: high
+  loc: line 15
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-collection-p20-20261204
+- vacmaster-vcm408pf-oem-20261210
+status: stub
+family: vacmaster-vcm408pf-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '4'
+    unit: gal
+    conf: high
+    quote: '                              4 Gallon / 4 Galones / 15 L'
+    src: vacmaster-vcm408pf-oem-20261210
+    loc: line 13
+    note: Total tank volume. Less space is available during use.
+  blower:
+    src: vacmaster-vcm408pf-oem-20261210
+    loc: line 478
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature, follow the instructions
+    v: blowing capabilities
+    conf: high
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vcm408pf-oem-20261210
+    loc: line 667
+    quote: 16     551566109         Foam Wet Filter                    1
+    v: '551566109'
+    conf: high
+- kind: filter
+  name: Reusable Cloth Filter
+  part_number:
+    src: vacmaster-vcm408pf-oem-20261210
+    loc: line 668
+    quote: 17     551012110         Reusable Cloth Filter              1
+    v: '551012110'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vcm408pf-oem-20261210
+    loc: line 594
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vcm408pf-oem-20261210
+    loc: line 595
+    quote: 3. Allow the wet filter to air dry completely before storing or installing onto the filter cage.

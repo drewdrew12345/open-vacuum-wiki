@@ -1,0 +1,87 @@
+kind: model
+tier: A
+id: bissell-3067
+brand: bissell
+name: BISSELL Turboclean Dualpro Pet Carpet Cleaner 3067
+model_number:
+  v: '3067'
+  conf: high
+  quote: Model No. 3067
+  src: bissell-wb-3067-20250320183527
+  loc: line 17
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-3067-20250320183527
+  loc: line 17 and title
+  quote: Model No. 3067
+  conf: high
+subtype: upright_extractor
+maintenance:
+- task: Rinse the nozzle and dirty tank
+  steps:
+  - Take off the nozzle and the dirty water tank after every use and clean them.
+  refs:
+  - src: bissell-wb-3067-20250320183527
+    loc: line 37
+    quote: The TurboClean™ DualPro Pet Carpet Cleaner has several removable parts for easy maintenance. Detach the nozzle and dirty water tank quickly to clean your machine after every use.
+sources:
+- bissell-part-1626474-20261231
+- bissell-auto-sitemap
+- bissell-wb-3067-20250320183527
+status: stub
+family: bissell-3067-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: bissell-wb-3067-20250320183527
+    loc: lines 42 and 43, model line 56
+    quote: Power Cord Length 20'
+    conf: high
+  motor_current_a:
+    v: '6'
+    unit: A
+    src: bissell-wb-3067-20250320183527
+    loc: lines 44 and 45, model line 56
+    quote: Power Rating 6 Amps
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: bissell-wb-3067-20250320183527
+    loc: lines 50 and 51, model line 56
+    quote: Hose Length 8'
+    conf: high
+  cleaning_width_in:
+    v: '11'
+    unit: in
+    src: bissell-wb-3067-20250320183527
+    loc: lines 64 and 65, model line 56
+    quote: Cleaning Path Width 11"
+    conf: high
+  clean_tank_capacity:
+    v: '1.25'
+    unit: gal
+    src: bissell-wb-3067-20250320183527
+    loc: lines 68 and 69, model line 56
+    quote: Clean Tank Capacity 1.25 Gallon
+    conf: high
+  weight_lb:
+    v: '12'
+    unit: lb
+    src: bissell-wb-3067-20250320183527
+    loc: lines 78 and 79, model line 56
+    quote: Weight 12 lbs
+    conf: high
+parts:
+- name: Cobalt blue brush roll
+  category: brush_roll
+  part_number:
+    v: '1626474'
+    src: bissell-part-1626474-20261231
+    loc: line 24, part data series 3067
+    quote: Model No. 1626474
+    conf: high

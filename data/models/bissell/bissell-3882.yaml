@@ -1,0 +1,102 @@
+kind: model
+tier: A
+id: bissell-3882
+brand: bissell
+name: BISSELL Crosswave Omniforce All In One Multi Surface Cleaner 3882
+model_number:
+  v: '3882'
+  src: bissell-wayback-3882-20250718
+  quote: Model No. 3882
+  conf: high
+  loc: line 25
+type: wet_clean
+subtype: wet_dry_hard_floor
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-3882-20250718
+- bissell-3882-guide-20261229-23
+status: stub
+family: bissell-3882-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: bissell-wayback-3882-20250718
+    loc: lines 57 and 58, model line 65
+    quote: Charge Time 4 Hours
+    conf: high
+  runtime_min:
+    v: '30'
+    unit: min
+    src: bissell-wayback-3882-20250718
+    loc: lines 59 and 60, model line 65
+    quote: Run Time 30 Minutes
+    conf: high
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: bissell-wayback-3882-20250718
+    loc: lines 71 and 72, model line 65
+    quote: Cleaning Path Width 12"
+    conf: high
+  weight_lb:
+    v: '10.6'
+    unit: lb
+    src: bissell-wayback-3882-20250718
+    loc: lines 84 and 85, model line 65
+    quote: Weight 10.6 lbs
+    conf: high
+  dirty_tank_capacity:
+    v: '440'
+    unit: ml
+    src: bissell-wayback-3882-20250718
+    loc: lines 73 and 74, model line 65
+    quote: Dirty Tank Capacity 440 ml (0.44L)
+    conf: high
+  clean_tank_capacity:
+    v: '610'
+    unit: ml
+    src: bissell-wayback-3882-20250718
+    loc: lines 77 and 78, model line 65
+    quote: Clean Tank Capacity 610 ml (0.61L)
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    src: bissell-3882-guide-20261229-23
+    loc: line 396
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+    v: Filter
+    conf: high
+  interval:
+    src: bissell-3882-guide-20261229-23
+    loc: line 397
+    quote: Replace filter every 3 months.
+    v: 3 months
+    conf: high
+maintenance:
+- task: Care for the filter and roller
+  steps:
+  - Wash the filter and screen with warm water and mild detergent. Clean and dry the filter after each use. Replace both the filter and the brush roll every three months.
+  refs:
+  - src: bissell-3882-guide-20261229-23
+    loc: line 388
+    quote: For best results, replace brush roll every 3 months.
+  - src: bissell-3882-guide-20261229-23
+    loc: line 396
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+  - src: bissell-3882-guide-20261229-23
+    loc: line 397
+    quote: Replace filter every 3 months.
+  - src: bissell-3882-guide-20261229-23
+    loc: line 402
+    quote: ' 1. Empty and rinse dirty water     2. Wash filter and screen            3. Press button to release'
+  - src: bissell-3882-guide-20261229-23
+    loc: line 403
+    quote: ' tank (pg 8). Remove filter from    with warm water and mild             brush roll window. Pull brush'
+  - src: bissell-3882-guide-20261229-23
+    loc: line 404
+    quote: ' top of tank by grabbing tabs       detergent. Rinse bottom of           roll tab to remove.'

@@ -1,0 +1,87 @@
+kind: model
+id: kenmore-bu4017
+brand: kenmore
+family: kenmore-bu-series
+name: Kenmore BU4017
+model_number:
+  v: BU4017
+  src: kenmore-bu4017-manual
+  quote: 'Model/Modelo/Modèle: BU4017'
+  conf: high
+  loc: line 11
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-bu4017-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: BU4017'
+  conf: high
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-bu4017-manual
+    loc: line 178
+    quote: ' Foam Filter                                       561060125    561060125'
+    v: '561060125'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: kenmore-bu4017-manual
+    loc: line 179
+    quote: ' HEPA Media Exhaust Filter                         561055118    561055118'
+    v: '561055118'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: bag
+  name: Dust Bag (6-pack)
+  part_number:
+    src: kenmore-bu4017-manual
+    loc: line 182
+    quote: ' Dust Bag (6-pack)                                   IB600        IB600'
+    v: IB600
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA exhaust and foam filter kit
+  part_number:
+    src: kenmore-bu4017-manual
+    loc: line 185
+    quote: ' Filter Kit (HEPA Exhaust + Foam Filter            561060184    561060184'
+    v: '561060184'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use cold water on the foam filter. Rinse, squeeze out the excess water and air-dry for 24 hours.
+  refs:
+  - src: kenmore-bu4017-manual
+    loc: line 869
+    quote: '                     FOAM FILTER CLEANING'
+  - src: kenmore-bu4017-manual
+    loc: line 870
+    quote: 3. Wash the filter in cold water,
+  - src: kenmore-bu4017-manual
+    loc: line 871
+    quote: '   rinse and dry thoroughly by'
+  - src: kenmore-bu4017-manual
+    loc: line 872
+    quote: '   squeezing the excess water'
+  - src: kenmore-bu4017-manual
+    loc: line 873
+    quote: '   out of the filter and allowing to'
+  - src: kenmore-bu4017-manual
+    loc: line 874
+    quote: '   air dry for 24 hours.'
+inherit_from_family: false
+sources:
+- kenmore-bu4017-manual
+status: stub

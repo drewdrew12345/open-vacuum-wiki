@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: shark-lv900
+brand: shark
+name: Shark Cordless Pet Perfect XL Lithium-Ion Handheld Vacuum LV900
+model_number:
+  v: LV900
+  src: shark-id-lv900-20261211
+  loc: line 41
+  quote: 'Model #: LV900'
+  conf: high
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: shark-id-lv900-20261211
+  loc: page title
+  quote: Shark® Cordless Pet Perfect® XL Lithium-Ion Handheld Vacuum (LV900) | Shark®
+  conf: high
+sources:
+- shark-wayback-shark-cordless-pet-perfect-xl-lithium-ion-handheld-vacuum-20190723
+- shark-id-lv900-20261211
+- shark-manual-lv900-lv901-series
+status: stub
+family: shark-lv900-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust cup filter
+  standard_fit:
+    src: shark-manual-lv900-lv901-series
+    loc: line 87
+    quote: '                                                                                         become blocked, turn off the vacuum cleaner. Clear all obstructions                  up or suction is    dust cup filter.'
+    v: dust cup filter
+    conf: high
+maintenance:
+- task: Clean the dust cup filter
+  steps:
+  - Remove the filter and empty the cup. Rinse the filter by hand in cold water. Let it air-dry completely before refitting. Never use a hair dryer or clothes dryer.
+  refs:
+  - src: shark-manual-lv900-lv901-series
+    loc: line 231
+    quote: "                                                                                                                                                                          2\t\a Retirez soigneusement le filtre du récipient à poussière et videz le récipient à poussière."
+  - src: shark-manual-lv900-lv901-series
+    loc: line 233
+    quote: "                        POUR UN USAGE DOMESTIQUE SEULEMENT                                                                                                                3\t\a Rincez le filtre à la main avec de l’eau froide, et laissez-le sécher complètement avant de le"
+  - src: shark-manual-lv900-lv901-series
+    loc: line 234
+    quote: '                                                                                                                                                                              réinstaller. Faites-le sécher à l’air libre seulement. N’UTILISEZ PAS de séchoir à cheveux ou'
+  - src: shark-manual-lv900-lv901-series
+    loc: line 235
+    quote: '                                                                                                                                                                              de sécheuse à linge.'
+- task: Empty the dust cup after each use
+  steps:
+  - Empty the cup every time you vacuum, and whenever debris reaches the max fill line.
+  - Tap the filter over a trash bin between washes to knock loose dust off.
+  refs:
+  - src: shark-id-lv900-20261211
+    loc: line 202, answer to line 201
+    quote: For optimal performance, the dust cup should be emptied each time you vacuum and when the dust cup appears full or debris reaches the Max Fill line.
+  - src: shark-id-lv900-20261211
+    loc: line 174, answer to line 173
+    quote: Between cleanings, tap the filters over a trash bin to remove any excess dust or other particles.
+- task: Let the washed filter dry for 24 hours
+  steps:
+  - Use no soap when you wash the filter. Give it at least 24 hours to air-dry completely.
+  refs:
+  - src: shark-id-lv900-20261211
+    loc: line 183, answer to line 182
+    quote: Do not use soap.
+  - src: shark-id-lv900-20261211
+    loc: line 183, answer to line 182
+    quote: Let air-dry completely (at least 24 hours) before reinstalling.
+specs:
+  weight_lb:
+    v: '2.65'
+    unit: lb
+    src: shark-wayback-shark-cordless-pet-perfect-xl-lithium-ion-handheld-vacuum-20190723
+    loc: line 129, answer to line 128
+    quote: The vacuum weighs 2.65 lbs. without accessories.
+    conf: high
+    note: Without accessories.
+  dimensions:
+    v: 6.35" L X 4.78" W X 15.4" H
+    src: shark-wayback-shark-cordless-pet-perfect-xl-lithium-ion-handheld-vacuum-20190723
+    loc: line 138, answer to line 137
+    quote: 6.35" L X 4.78" W X 15.4" H
+    conf: high
+  dust_cup_capacity:
+    v: '0.56'
+    unit: dry qt
+    src: shark-wayback-shark-cordless-pet-perfect-xl-lithium-ion-handheld-vacuum-20190723
+    loc: line 147, answer to line 146
+    quote: The dust cup holds 0.56 dry quarts up to the Max Fill line.
+    conf: high
+    note: To the max fill line.

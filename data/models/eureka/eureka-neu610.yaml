@@ -1,0 +1,121 @@
+kind: model
+tier: A
+id: eureka-neu610
+brand: eureka
+name: Eureka DashSprint NEU610
+model_number:
+  v: NEU610
+  src: eureka-live-neu610-20261211
+  loc: line 159
+  quote: The Eureka NEU610 includes a pet turbo tool designed to effortlessly remove pet hair from carpets, upholstery, and stairs.
+  conf: high
+type: upright
+region: US
+specs:
+  dimensions:
+    v: 12.4"x12.6"x43.3"
+    src: eureka-auto-neu610
+    loc: lines 197 and 198, model line 149
+    quote: Product Dimensions 12.4"x12.6"x43.3"
+    conf: high
+  weight_lb:
+    v: '12.6'
+    unit: lb
+    src: eureka-auto-neu610
+    loc: lines 199 and 200, model line 149
+    quote: Product Weight 12.6 lbs
+    conf: high
+  dust_cup_capacity:
+    v: '2.2'
+    unit: L
+    src: eureka-auto-neu610
+    loc: lines 207 and 208, model line 149
+    quote: Dust Cup Capacity 2.2L
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: eureka-auto-neu610
+    loc: lines 211 and 212, model line 149
+    quote: Cord Length 25 ft
+    conf: high
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: eureka-auto-neu610
+    loc: lines 213 and 214, model line 149
+    quote: Cleaning Path 12 in
+    conf: high
+listed_attributes:
+- label: Product Name
+  value: DashSprint
+- label: Color
+  value: Black Red
+- label: Power (Voltage Amperage)
+  value: 8 Amps
+- label: Motor Wattage
+  value: 960W
+- label: Bagless
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/neu610
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU610
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu610
+- eureka-live-neu610-20261211
+- eureka-neu610-manual
+status: stub
+family: eureka-neu610-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable foam filter
+  part_number:
+    src: eureka-neu610-manual
+    loc: line 501
+    quote: '                                                                    E0202 (all)'
+    v: E0202
+    conf: high
+- kind: belt
+  name: Drive belt
+  part_number:
+    src: eureka-neu610-manual
+    loc: line 510
+    quote: '                 Belt                                               S3040'
+    v: S3040
+    conf: high
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: eureka-neu610-manual
+    loc: line 504
+    quote: '                 Brushroll                                          E1001'
+    v: E1001
+    conf: high
+maintenance:
+- task: Clean the exhaust filter
+  steps:
+  - Wash the exhaust filter with water every three months. Allow at least 24 hours for drying. Reuse only when completely dry.
+  refs:
+  - src: eureka-neu610-manual
+    loc: line 330
+    quote: '                            How to clean exhaust filter'
+  - src: eureka-neu610-manual
+    loc: line 336
+    quote: '                                                                                          Wash with water every 3'
+  - src: eureka-neu610-manual
+    loc: line 337
+    quote: '                                                  Wipe with cloth over garbage bin,       months, allow at least 24 hours'
+  - src: eureka-neu610-manual
+    loc: line 338
+    quote: '       Push left to un-lock, right to lock.       removing dirt and debris.               to dry and make sure it is dry'
+  - src: eureka-neu610-manual
+    loc: line 339
+    quote: '                                                                                          thoroughly before re-using.'

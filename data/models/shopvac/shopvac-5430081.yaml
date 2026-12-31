@@ -1,0 +1,47 @@
+kind: model
+tier: A
+id: shopvac-5430081
+brand: shopvac
+name: Shop-Vac 1 Gallon Cordless Wet/Dry Vac
+model_number:
+  v: '5430081'
+  src: shopvac-5430081-oem-20261210
+  quote: 'Item: #5430081'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-5430081-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5430081'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430081-oem-20261210
+status: stub
+family: shopvac-5430081-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: shopvac-5430081-oem-20261210
+    loc: line 57, model line 46
+    quote: 'Charging Time: 3 Hours'
+    conf: high
+  runtime_min:
+    v: '15'
+    unit: min
+    src: shopvac-5430081-oem-20261210
+    loc: line 58, model line 46
+    quote: 'Run Time: 15 Minutes'
+    conf: high
+  airflow_cfm:
+    v: '45'
+    unit: CFM
+    src: shopvac-5430081-oem-20261210
+    loc: line 72, model line 46
+    quote: 'Airflow: 45 CFM'
+    conf: high

@@ -1,0 +1,148 @@
+kind: model
+tier: A
+id: bissell-4072l
+brand: bissell
+family: bissell-cleanview
+name: BISSELL CleanView Max Tangle-Free Vacuum 4072L
+model_number:
+  v: 4072L
+  src: bissell-4072l-oem-20261210
+  quote: Model No. 4072L
+  conf: high
+  loc: line 26
+type: upright
+type_basis:
+  v: Upright Vacuums
+  src: bissell-4072l-oem-20261210
+  loc: product data category, model line 26
+  quote: Upright Vacuums
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-4072l-oem-20261210
+    loc: line 126
+    quote: 'Cord length25 ft'
+    conf: high
+    retrieved: '2026-12-10'
+  dust_cup_capacity:
+    v: "1"
+    unit: L
+    src: bissell-4072l-oem-20261210
+    loc: line 128
+    quote: "Tank capacity1L"
+    conf: high
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: bissell-pp-4072l
+    loc: lines 45 and 46, model line 63
+    quote: Power Rating 8 Amps
+    conf: high
+  hose_length_ft:
+    v: '12'
+    unit: ft
+    src: bissell-pp-4072l
+    loc: lines 57 and 58, model line 63
+    quote: Hose Length 12'
+    conf: high
+  cleaning_width_in:
+    v: '12.1'
+    unit: in
+    src: bissell-pp-4072l
+    loc: lines 79 and 80, model line 63
+    quote: Cleaning Path Width 12.1"
+    conf: high
+  weight_lb:
+    v: '13.1'
+    unit: lb
+    src: bissell-pp-4072l
+    loc: lines 103 and 104, model line 63
+    quote: Weight 13.1 lbs
+    conf: high
+attachments:
+- name: Dusting/Brush Crevice Combo Tool
+  standard: true
+  part_number:
+    v: '1624532'
+    src: bissell-4072l-oem-20261210
+    loc: line 116, box line 115, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+    conf: high
+  ref:
+    src: bissell-4072l-oem-20261210
+    loc: line 116, box line 115, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+- name: TURBOERASER® Pet Tool
+  standard: true
+  part_number:
+    v: '1604116'
+    src: bissell-4072l-oem-20261210
+    loc: line 117, box line 115, model line 26
+    quote: TURBOERASER® Pet Tool 1604116
+    conf: high
+  ref:
+    src: bissell-4072l-oem-20261210
+    loc: line 117, box line 115, model line 26
+    quote: TURBOERASER® Pet Tool 1604116
+sources:
+- bissell-pp-4072l
+- bissell-4072-guide
+- bissell-4072l-oem-20261210
+status: stub
+consumables:
+- kind: filter
+  name: Pre-motor foam filter
+  standard_fit:
+    src: bissell-4072-guide
+    loc: line 223
+    quote: ' button and pull out to remove               filter. Remove foam filter from             and rinse well; mild detergent'
+    v: foam filter
+    conf: high
+- kind: filter
+  name: Pleated filter
+  standard_fit:
+    src: bissell-4072-guide
+    loc: line 85
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months.'
+    v: pleated filter
+    conf: high
+  interval:
+    src: bissell-4072-guide
+    loc: line 85
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months.'
+    v: 6 months
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-4072-guide
+    loc: line 268
+    quote: '                                             replace brush roll. Check belt               place. This will stretch the belt.'
+    v: belt
+    conf: high
+maintenance:
+- task: Care for the foam and pleated filters
+  steps:
+  - Hand-wash the foam filter in warm water and rinse it thoroughly. Allow 24 hours for drying.
+  - Do not wash the pleated filter. Replace it every six months.
+  refs:
+  - src: bissell-4072-guide
+    loc: line 85
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months.'
+  - src: bissell-4072-guide
+    loc: line 222
+    quote: ' 1. Press the tank release                   2. Lift release latch to access             3. Hand wash in warm water'
+  - src: bissell-4072-guide
+    loc: line 223
+    quote: ' button and pull out to remove               filter. Remove foam filter from             and rinse well; mild detergent'
+  - src: bissell-4072-guide
+    loc: line 224
+    quote: ' dirt tank.                                  lid.                                        may be used if desired. Let dry'
+  - src: bissell-4072-guide
+    loc: line 225
+    quote: '                                                                                         for 24 hours before reinstalling.'

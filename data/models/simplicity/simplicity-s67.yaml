@@ -1,0 +1,130 @@
+kind: model
+tier: A
+id: simplicity-s67
+brand: simplicity
+name: Simplicity S67 Cordless Stick Vacuum
+model_number:
+  v: S67
+  src: simplicity-s67-pdp-20261211
+  quote: The S67 battery has a run time that lasts up to 35 minutes, based on operating speed, making it one of the best cordless stick vacuums for bigger messes.
+  conf: medium
+  loc: line 56
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: simplicity-s67-pdp-20261211
+  loc: page title
+  quote: Simplicity Vacuums | S67 Cordless Stick Vacuum
+  conf: high
+specs:
+  weight_lb:
+    v: just 6
+    unit: lb
+    src: simplicity-s67-pdp-20261211
+    loc: line 50
+    quote: The S67 Cordless Stick Vacuum delivers powerful, everyday cleaning in a lightweight, go-anywhere design. Weighing just 6 lbs, it easily converts from a full-length stick vacuum to a handheld for quick cleanups, stairs, upholstery, and hard-to-reach areas.
+    conf: high
+  runtime_min:
+    v: up to 35
+    unit: min
+    src: simplicity-s67-pdp-20261211
+    loc: line 56
+    quote: The S67 battery has a run time that lasts up to 35 minutes, based on operating speed, making it one of the best cordless stick vacuums for bigger messes.
+    conf: high
+  filtration:
+    v: HEPA
+    src: simplicity-s67-pdp-20261211
+    loc: line 62
+    quote: The S67 boasts dual point HEPA media filtration.
+    conf: high
+  motor_power_w:
+    v: '350'
+    conf: high
+    src: simplicity-s67-guide-20261230-355
+    loc: line 95
+    quote: '    Motor                                       350 W BLDC'
+    unit: W
+  battery:
+    v: 25.9 V 2000 mAh
+    conf: high
+    src: simplicity-s67-guide-20261230-355
+    loc: line 97
+    quote: '    Battery Type                                25.9 V 2000 mAh'
+  dust_cup_capacity:
+    v: '.4'
+    conf: high
+    src: simplicity-s67-guide-20261230-355
+    loc: line 99
+    quote: '    Dust Cup Capacity                           .4L (1.69 cups)'
+    unit: L
+  charge_time_h:
+    v: 3.5 - 5
+    conf: high
+    src: simplicity-s67-guide-20261230-355
+    loc: line 109
+    quote: '    Battery Recharge Time                       3.5 - 5 Hours'
+    unit: h
+sources:
+- simplicity-parts-diagrams-evacuumsandmore
+- simplicity-vac-sitemap-20261105
+- simplicity-s67-pdp-20261211
+- simplicity-s67-guide-20261230-355
+status: stub
+family: simplicity-s67-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA media filter set
+  part_number:
+    v: SF67
+    conf: high
+    src: simplicity-s67-guide-20261230-355
+    loc: line 579
+    quote: "     • \aSF67 HEPA Media Filter Set"
+parts:
+- name: Battery
+  category: battery
+  part_number:
+    v: C670-0100
+    conf: high
+    src: simplicity-s67-guide-20261230-355
+    loc: line 580
+    quote: "     • \aC670-0100 Battery"
+maintenance:
+- task: Clean filters monthly
+  steps:
+  - Wash the filters monthly. Dry them in a ventilated spot for at least 24 hours, allowing longer in humid conditions. Reinstall only once fully dry.
+  - Replace filters every 6 to 12 months.
+  refs:
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 447
+    quote: '     •    Filters should be washed on a monthly basis and replaced every 6-12 months.'
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 449
+    quote: '     •    Filters must be completely dry before using the vacuum. Allow filters to dry'
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 450
+    quote: '          for at least 24 hours in a dry, ventilated place before reinstalling and using the'
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 451
+    quote: '          vacuum.'
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 453
+    quote: '     •    If surrounding humidity is high, please allow filters to air-dry for a longer period'
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 454
+    quote: '          of time before reinstalling in the vacuum.'
+- task: Prevent brush roll jams
+  steps:
+  - Clean the brush roll every four to five uses to avoid blockages.
+  refs:
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 501
+    quote: shut off if it is blocked or jammed. Clean
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 502
+    quote: the brushroll every 4-5 uses to avoid
+  - src: simplicity-s67-guide-20261230-355
+    loc: line 503
+    quote: blockage or jamming.

@@ -1,0 +1,109 @@
+kind: model
+id: rainbow-srx
+brand: rainbow
+family: rainbow-srx
+name: Rainbow SRX (RHCS2019)
+model_number:
+  v: RHCS2019
+  src: rainbow-srx-manual
+  loc: line 444
+  quote: '     RAINBOW SERIAL NUMBER                                       Model: RHCS2019 [SRX]'
+  conf: high
+type: canister
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: HEPA Neutralizer
+  standard_fit:
+    v: HEPA Neutralizer
+    src: rainbow-srx-manual
+    loc: line 157
+    quote: '                                                                                                          7.   HEPA Neutralizer              Inflator Tool'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the basin after every use
+  steps:
+  - These care steps follow the EU edition of the Rainbow SRX manual. Pour out the dirty water through the intake and dispose of settled debris. Wash by hand with soap and water. Do not use a dishwasher.
+  - Rinse and dry thoroughly. Leave the machine open if the basin dries inside it.
+  refs:
+  - src: rainbow-srx-manual
+    loc: line 271
+    quote: '                     Immediately after using the Rainbow, remove the water basin                               without the separator.'
+  - src: rainbow-srx-manual
+    loc: line 272
+    quote: '                     and pour out the dirty water through the air intake opening.'
+  - src: rainbow-srx-manual
+    loc: line 273
+    quote: '                     Heavier particles will settle to the bottom of the basin as the'
+  - src: rainbow-srx-manual
+    loc: line 274
+    quote: '                     water is poured. Once water is poured, remove the remaining'
+  - src: rainbow-srx-manual
+    loc: line 275
+    quote: '                     heavier debris and dispose. Then wash the water basin with                                 Clearing an obstruction from the hose...'
+  - src: rainbow-srx-manual
+    loc: line 276
+    quote: '                     soap and water. Rinse and dry thoroughly. If water basin is'
+  - src: rainbow-srx-manual
+    loc: line 278
+    quote: '                     stored within Rainbow unit, unit must be left in ‘open’ position to'
+  - src: rainbow-srx-manual
+    loc: line 280
+    quote: '                     allow parts to dry thoroughly.'
+  - src: rainbow-srx-manual
+    loc: line 288
+    quote: '                     scum in the basin. Hand wash only. Not dishwasher safe.'
+- task: Clean the separator frequently
+  steps:
+  - Use the supplied wrench if needed. Brush inside and outside with soapy water and clean and dry the flange.
+  - Dry the separator and immediately put it back. Tighten the nut by hand without forcing it. Never use the cleaner without the separator.
+  refs:
+  - src: rainbow-srx-manual
+    loc: line 262
+    quote: '                     Do not clean too long with one filling of water. Check water                              For best performance, remove and clean the separator frequently.'
+  - src: rainbow-srx-manual
+    loc: line 263
+    quote: '                     during cleaning, and if water becomes too thick with lint and                             If necessary, use the supplied Rainbow Separator Brush/Wrench to'
+  - src: rainbow-srx-manual
+    loc: line 264
+    quote: '                     dirt, empty water basin and add fresh, clean water. For correct                           loosen the nut. Clean the separator inside and out with soap and'
+  - src: rainbow-srx-manual
+    loc: line 265
+    quote: '                     water level, fill to top of post in center of water basin.                                water using the Rainbow Separator Brush. Clean and dry the flange'
+  - src: rainbow-srx-manual
+    loc: line 266
+    quote: '                                                                                                               under the separator. Immediately after cleaning, dry and replace the'
+  - src: rainbow-srx-manual
+    loc: line 267
+    quote: '                                                                                                               separator. Hand-tighten the separator nut. Do not force the separator'
+  - src: rainbow-srx-manual
+    loc: line 268
+    quote: '                                                                                                               onto the threaded shaft.'
+  - src: rainbow-srx-manual
+    loc: line 269
+    quote: '                     Always empty and clean the                                                                  ! WARNING: Always replace the separator immediately'
+  - src: rainbow-srx-manual
+    loc: line 270
+    quote: '                     basin…                                                                                    after cleaning (hand-tighten only). Do not operate the Rainbow'
+  - src: rainbow-srx-manual
+    loc: line 271
+    quote: '                     Immediately after using the Rainbow, remove the water basin                               without the separator.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- rainbow-srx-manual
+- rainbow-history
+status: stub
+todo:
+- 'Unverified: the cited page changed and no single stored line names only this model, so this page is not Tier A.'
+tier: A
+type_basis:
+  v: canister
+  src: rainbow-srx-manual
+  loc: lines 444 and 353
+  quote: '     RAINBOW SERIAL NUMBER                                       Model: RHCS2019 [SRX]'
+  conf: high

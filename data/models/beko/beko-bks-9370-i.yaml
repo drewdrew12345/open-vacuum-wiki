@@ -1,0 +1,171 @@
+kind: model
+tier: A
+id: beko-bks-9370-i
+brand: beko
+name: Beko BKS 9370 I
+model_number:
+  v: BKS 9370 I
+  src: beko-oem-bks-9370-i
+  loc: line 1
+  quote: '                       BKS 9370 I'
+  conf: medium
+type: carpet_cleaner
+type_basis:
+  v: Halı Yıkama Makinesi
+  src: beko-oem-bks-9370-i
+  loc: lines 1 and 6
+  quote: '                       BKS 9370 I'
+  conf: medium
+sources:
+- beko-oem-bks-9370-i
+status: stub
+family: beko-bks-9370-i-family
+inherit_from_family: false
+specs:
+  motor_power_w:
+    v: '1800'
+    unit: W
+    src: beko-oem-bks-9370-i
+    loc: line 122
+    quote: '                                                                 Max. güç             : 1800 W'
+    conf: high
+    note: Maximum power.
+  weight_kg:
+    v: '9.4'
+    unit: kg
+    src: beko-oem-bks-9370-i
+    loc: line 124
+    quote: '                                                                 Net ağırlık          : 9.4 kg'
+    conf: high
+    note: Net weight.
+  voltage_v:
+    v: 220-240
+    unit: V
+    src: beko-oem-bks-9370-i
+    loc: line 126
+    quote: '                                                                 Elektriksel değerler : 220-240 V AC 50/60 Hz'
+    conf: high
+  clean_tank_capacity:
+    v: '4'
+    unit: L
+    src: beko-oem-bks-9370-i
+    loc: line 249
+    quote: azami 4 litre sıvı doldurulabil-mektedir. Tank
+    conf: high
+    note: Maximum clean water fill.
+consumables:
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    v: Motor koruma filtresi
+    src: beko-oem-bks-9370-i
+    loc: line 352
+    quote: '                                                     Motor koruma filtresi her temizlik iﬂleminden'
+    conf: high
+- kind: bag
+  name: Paper dust bag
+  standard_fit:
+    v: Ka€ıt torba
+    src: beko-oem-bks-9370-i
+    loc: line 107
+    quote: 1. Sap                                                          23. Ka€ıt torba
+    conf: high
+maintenance:
+- task: Clean the motor protection filter after each use
+  steps:
+  - Turn off and unplug the cleaner. Disconnect the hose and lift off the motor unit.
+  - Twist off the filter cone cover and pull out the filter. Shake out light dirt after each use.
+  - If the filter is very dirty after wet cleaning, wash it in lukewarm water with mild detergent. Let it dry completely before refitting.
+  - Replace a torn or damaged filter.
+  refs:
+  - src: beko-oem-bks-9370-i
+    loc: line 351
+    quote: '                                                     Motor koruma filtresinin temizlenmesi'
+  - src: beko-oem-bks-9370-i
+    loc: line 352
+    quote: '                                                     Motor koruma filtresi her temizlik iﬂleminden'
+  - src: beko-oem-bks-9370-i
+    loc: line 353
+    quote: Aksesuarları temizlemek için temiz su                sonra temizlenmelidir. Temizlenemeyecek
+  - src: beko-oem-bks-9370-i
+    loc: line 357
+    quote: '                                                     Cihazınızı durdurunuz ve elektrik fiﬂini prizden'
+  - src: beko-oem-bks-9370-i
+    loc: line 358
+    quote: '                                                     çekiniz.'
+  - src: beko-oem-bks-9370-i
+    loc: line 359
+    quote: '                                                     Dıﬂ kazan hortumunu cihazdaki'
+  - src: beko-oem-bks-9370-i
+    loc: line 360
+    quote: '                                                     ba€lantısından çıkartınız.'
+  - src: beko-oem-bks-9370-i
+    loc: line 361
+    quote: '                                                     Motor gövdesini sapından tutarak kazandan'
+  - src: beko-oem-bks-9370-i
+    loc: line 362
+    quote: Dıﬂ kazanı, araba gövdesinden çekerek alınız.        yukarı kaldırınız ve yana koyunuz.(ﬁekil 2)
+  - src: beko-oem-bks-9370-i
+    loc: line 363
+    quote: Dıﬂ kazanı boﬂaltıp temizleyiniz ve kurulayınız.     Filtre konisi kapa€ını çevirip çıkartınız.
+  - src: beko-oem-bks-9370-i
+    loc: line 364
+    quote: (ﬁekil 23)                                           Filtreyi yerinden çekerek alınız. (ﬁekil 25)
+  - src: beko-oem-bks-9370-i
+    loc: line 369
+    quote: Yıkama hortumunu, motor                              E€er filtreniz az kirlenmiﬂse
+  - src: beko-oem-bks-9370-i
+    loc: line 370
+    quote: gövdesinin ön yüzündeki çıkıﬂ                        çırparak temizleyiniz. (her
+  - src: beko-oem-bks-9370-i
+    loc: line 371
+    quote: valfinden, cıkıﬂ valfinin üzerin                      temizlik iﬂleminden sonra)
+  - src: beko-oem-bks-9370-i
+    loc: line 375
+    quote: yukarı kaldırınız ve yana koyunuz. Kazanı            Aﬂırı derecede kirlenmiﬂ
+  - src: beko-oem-bks-9370-i
+    loc: line 376
+    quote: boﬂaltıp kurulayınız.                                filtrenizi (ıslak yerlerin temizli€inden sonra)
+  - src: beko-oem-bks-9370-i
+    loc: line 377
+    quote: '                                                     ılık suda hafif bir temizleme mad-desiyle'
+  - src: beko-oem-bks-9370-i
+    loc: line 378
+    quote: Lütfen dikkat!                                       yıkayabilirsiniz.Filtrenizi yerine takmadan önce
+  - src: beko-oem-bks-9370-i
+    loc: line 379
+    quote: Cihazınızı muhafaza ederken pis kokuların            tamamen kuru oldu€undan emin olunuz!
+  - src: beko-oem-bks-9370-i
+    loc: line 400
+    quote: Hasarlı veya yırtılmıﬂ filtreyi yenisiyle
+  - src: beko-oem-bks-9370-i
+    loc: line 401
+    quote: de€iﬂtiriniz. Motor koruma filtresini yerine
+- task: Check the paper bag when suction drops
+  steps:
+  - Check the hose, suction tubes and air passages for obstructions. If they are clear, change the paper bag. Its pores can clog before the bag is full.
+  refs:
+  - src: beko-oem-bks-9370-i
+    loc: line 386
+    quote: Ka€ıt torbanın de€iﬂtirilmesi
+  - src: beko-oem-bks-9370-i
+    loc: line 387
+    quote: Emme gücü hissedilir derecede azaldı€ında,
+  - src: beko-oem-bks-9370-i
+    loc: line 343
+    quote: Cihazınızı durdurunuz ve elektrik fiﬂini prizden     hortumda, emme borularında ve / veya
+  - src: beko-oem-bks-9370-i
+    loc: line 344
+    quote: çekiniz.                                             di€er hava akıﬂ bölümlerinde herhangi bir
+  - src: beko-oem-bks-9370-i
+    loc: line 345
+    quote: Kabloyu kısa bir ﬂekilde çekiniz, bu sayede          tıkanma yoksa, ka€ıt torba de€iﬂ-tirilmelidir.
+  - src: beko-oem-bks-9370-i
+    loc: line 346
+    quote: kablo freni açılır ve kablo kendili€inden sarılır.   E€er torba dolu de€ilse içindeki pislik türü
+  - src: beko-oem-bks-9370-i
+    loc: line 347
+    quote: Sadece kuru kablo sarılmalıdır! (ﬁekil 22)           gözenekleri tıkadı€ından torbanın de€iﬂmesini
+  - src: beko-oem-bks-9370-i
+    loc: line 348
+    quote: '                                                     gerekli kılıyordur. Yeni ka€ıt torbasını yetkili'

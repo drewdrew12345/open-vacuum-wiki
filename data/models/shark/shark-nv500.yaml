@@ -1,0 +1,100 @@
+kind: model
+id: shark-nv500
+brand: shark
+family: shark-rotator-nv500
+name: Shark Rotator Professional Lift-Away NV500
+model_number:
+  v: NV500
+  src: shark-lowes-622356533027
+  quote: NV500
+  conf: high
+  loc: line 6
+type: upright
+region: US
+variants: []
+specs:
+  voltage_v:
+    src: shark-lowes-622356533027
+    loc: line 47
+    quote: '                               Voltage:    120V, 60Hz'
+    v: '120'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: shark-lowes-622356533027
+    loc: line 48
+    quote: '                               Watts:      1100W'
+    v: '1100'
+    conf: high
+    unit: W
+  rated_current_a:
+    src: shark-lowes-622356533027
+    loc: line 49
+    quote: '                               Amps:       9A'
+    v: '9'
+    conf: high
+    unit: A
+consumables:
+- kind: filter
+  name: Pre-motor foam and felt filter kit
+  part_number:
+    src: shark-lowes-622356533027
+    loc: line 599
+    quote: XFF500
+    v: XFF500
+    conf: high
+- kind: filter
+  name: Post-motor HEPA filter
+  part_number:
+    src: shark-lowes-622356533027
+    loc: line 603
+    quote: XHF500
+    v: XHF500
+    conf: high
+- kind: mop_pad
+  name: Dust-Away Microfiber Pad
+  part_number:
+    v: P200W
+    src: shark-part-p200w-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: P200W'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the filters
+  steps:
+  - Clean the foam and felt filter kit every three months. Clean the HEPA filter once a year.
+  refs:
+  - src: shark-lowes-622356533027
+    loc: line 597
+    quote: Pre-Motor Filter Kit               dust cup off pod.             dust-cup release latch.
+  - src: shark-lowes-622356533027
+    loc: line 598
+    quote: (Foam & Felt)
+  - src: shark-lowes-622356533027
+    loc: line 599
+    quote: XFF500
+  - src: shark-lowes-622356533027
+    loc: line 600
+    quote: Clean every 3 months.
+  - src: shark-lowes-622356533027
+    loc: line 601
+    quote: Post-Motor Filter
+  - src: shark-lowes-622356533027
+    loc: line 602
+    quote: (HEPA)
+  - src: shark-lowes-622356533027
+    loc: line 603
+    quote: XHF500
+  - src: shark-lowes-622356533027
+    loc: line 604
+    quote: Clean once a year.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-p200w-20261230
+- shark-lowes-622356533027
+status: stub
+todo:
+- The guide gives no dust cup capacity or weight.

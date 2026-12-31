@@ -1,0 +1,102 @@
+kind: model
+id: sebo-airbelt-k3-premium
+brand: sebo
+family: sebo-airbelt-k
+name: SEBO AIRBELT K3 Premium
+model_number:
+  v: 90687AM
+  src: sebo-k-manual
+  quote: '      #90687AM   AIRBELT K3 Premium - Red (USA)                           Canister with Handle/Hose'
+  conf: high
+  loc: line 965
+type: canister
+type_basis:
+  v: Canister
+  src: sebo-k-manual
+  quote: '      #90687AM   AIRBELT K3 Premium - Red (USA)                           Canister with Handle/Hose'
+  conf: high
+  loc: line 965
+region: US/CA
+variants:
+- label: Red (USA)
+  number:
+    v: 90687AM
+    src: sebo-k-manual
+    quote: '      #90687AM   AIRBELT K3 Premium - Red (USA)                           Canister with Handle/Hose'
+    conf: high
+    loc: line 965
+  color: null
+  ean: null
+- label: Red (Canada)
+  number:
+    v: 90687FC
+    src: sebo-k-manual
+    quote: '      #90687FC   AIRBELT K3 Premium - Red (Canada)'
+    conf: high
+    loc: line 966
+  color: null
+  ean: null
+- label: Onyx (Black) (USA)
+  number:
+    v: 90688AM
+    src: sebo-k-manual
+    quote: '      #90688AM   AIRBELT K3 Premium - Onyx (Black) (USA)                  #90687AM, #90687FC K3 Premium Red Machine'
+    conf: high
+    loc: line 967
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-k-manual
+- sebo-k-parts
+status: full
+consumables:
+- kind: filter
+  name: Pre-motor microfilter and exhaust filter set
+  part_number:
+    v: 6696AM
+    src: sebo-k-manual
+    loc: line 974
+    quote: '                                                                             6 6696AM    Pre-motor microfilter & exhaust'
+    conf: high
+- kind: bag
+  name: AeraPure filter bag
+  part_number:
+    v: 6629AM
+    src: sebo-k-manual
+    loc: line 978
+    quote: '                                                                             9 6629AM    AeraPure™ filter bag'
+    conf: high
+- kind: bag
+  name: K service box with eight AeraPure bags and both filters
+  part_number:
+    src: sebo-k-manual
+    loc: line 737
+    quote: 'a Pre-motor Microfilter Part #6695AM'
+    v: 6695AM
+    conf: high
+maintenance:
+- task: Change the filters
+  steps:
+  - Change the pre-motor microfilter after 10 to 20 bags. Change the exhaust filter on roughly the same schedule, or sooner if heavily soiled or clogged.
+  refs:
+  - src: sebo-k-manual
+    loc: line 714
+    quote: The exhaust filter (51) needs to be changed when it becomes extremely dirty                49
+  - src: sebo-k-manual
+    loc: line 715
+    quote: or clogged with dust, or after approximately 10 to 20 filter bags have been
+  - src: sebo-k-manual
+    loc: line 716
+    quote: used. To change the exhaust filter, set the canister flat on the floor as shown
+  - src: sebo-k-manual
+    loc: line 725
+    quote: 'After 10 to 20 bags have been used, change the pre-motor microfilter (52).             K Filter Set:'
+specs:
+  sound_dba:
+    v: '63'
+    unit: dBA
+    src: sebo-k-manual
+    loc: line 54
+    quote: '        Sound level             63 dBA                    Technical details may be subject to change.'
+    conf: high

@@ -1,0 +1,84 @@
+kind: model
+tier: B
+id: numatic-cv570
+brand: numatic
+name: Numatic CV570 / CVD570
+model_number:
+  v: CV570
+  src: numatic-auto-cv570
+  loc: JSON-LD
+  quote: 'title: CV570 / CVD570'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: wet_dry
+subtype: portable
+type_basis:
+  v: Professional Wet and Dry Vacuums
+  src: numatic-auto-cv570
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Professional Wet and Dry Vacuums > CVD570'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-cv570
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '18.5'
+    unit: kg
+    src: numatic-auto-cv570
+    loc: spec table
+    quote: 'Weight: 18.5 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 415 mm x 415 mm x 645 mm
+    src: numatic-auto-cv570
+    loc: spec table
+    quote: 'Dimensions: 415 mm x 415 mm x 645 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Wet and Dry Cartridge Filter
+    src: numatic-auto-cv570
+    loc: spec table
+    quote: 'Filter Type: Wet and Dry Cartridge Filter'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 98 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 2 x 1000 W
+- label: Capacity Wet
+  value: 13 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/cvd570/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - CV570
+sources:
+- numatic-auto-cv570
+status: partial

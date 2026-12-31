@@ -1,0 +1,83 @@
+kind: model
+tier: B
+id: eureka-3670h
+brand: eureka
+name: Eureka 3670H Bagged Canister
+model_number:
+  v: 3670H
+  src: eureka-auto-catalogue
+  loc: store record 9612548636962
+  quote: 3670H
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Canister
+  src: eureka-auto-catalogue
+  loc: store record 9612548636962
+  quote: Eureka 3670H Bagged Canister – Allergen-Locked, Anywhere.
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: eureka-auto-3670h
+    loc: lines 208 and 209, model line 149
+    quote: Wattage 1200 watts
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 17.5"L x 9"W x 11.3"H
+    src: eureka-auto-3670h
+    loc: lines 214 and 215, model line 149
+    quote: Product Dimensions 17.5"L x 9"W x 11.3"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.6'
+    unit: lb
+    src: eureka-auto-3670h
+    loc: lines 216 and 217, model line 149
+    quote: Item Weight 8.6 pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Included Components
+  value: Vacuum Bag
+- label: Is Cordless?
+  value: 'No'
+- label: Capacity
+  value: 2.5 Liters
+- label: Hose Length
+  value: 1.7 Feet
+- label: Recommended Uses For Product
+  value: Carpet, Hard Floor
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-bagged-canister-vacuum-cleaner-3670h
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - 3670H
+sources:
+- eureka-auto-3670h
+- eureka-auto-catalogue
+status: partial
+consumables:
+- kind: bag
+  name: Vacuum bag
+  standard_fit:
+    v: Vacuum Bag
+    conf: high
+    src: eureka-auto-3670h
+    loc: line 203
+    quote: Vacuum Bag
+    method: spec_table
+    retrieved: '2026-11-02'

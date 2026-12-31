@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: irobot-x285020
+brand: irobot
+name: iRobot Roomba Max 775 Combo Robot + AutoWash Dock X285020
+model_number:
+  v: 'X285020'
+  src: irobot-live-x285020-20261211
+  loc: line 98
+  quote: 'Item # X285020 x285020'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: irobot-live-x285020-20261211
+  loc: line 98 and title
+  quote: 'Item # X285020 x285020'
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+specs:
+  dimensions:
+    v: 14.7 (L) x 14.4 (W) x 4.1 (H)
+    unit: in
+    src: irobot-auto-x285020
+    loc: line 212, model line 96
+    quote: 'Robot Dimensions (in): 14.7 (L) x 14.4 (W) x 4.1 (H)'
+    conf: high
+  battery:
+    v: 6000 mAH, LFP
+    src: irobot-auto-x285020
+    loc: line 215, model line 96
+    quote: 'Battery Type: 6000 mAH, LFP'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions (in)
+  value: 20.1 (L) x 19.5 (W) x 18.3 (H)
+- label: AutoWash Dock Dimensions (in)
+  value: 17.7 (L) x 16.7 (W) x 17 (H)
+auto:
+  extractor: extract_b/1:irobot_sfcc
+  page_url: https://www.irobot.com/en_US/roomba-max-775-combo-robot-plus-autowash-dock/X285020.html
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - X285020
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-x285020-20261211
+    loc: line 246, answer to line 245
+    quote: 'A: Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contact & brushes, and change the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4862708-20261230
+- irobot-part-4862707-20261230
+- irobot-part-4862706-20261230
+- irobot-part-4861286-20261230
+- irobot-auto-x285020
+- irobot-live-x285020-20261211
+status: stub
+family: irobot-x285020-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dirt disposal bags, three-pack
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 172
+    quote: 'Item # 4861286 4861286'
+    conf: high
+- kind: filter
+  name: Carbon filter, 3 per pack
+  part_number:
+    v: '4862708'
+    src: irobot-part-4862708-20261230
+    loc: line 115, fit name line 147
+    quote: 'Item # 4862708 4862708'
+    conf: high
+parts:
+- name: Replenishment kit (check brush type)
+  category: other
+  part_number:
+    v: '4862706'
+    src: irobot-part-4862706-20261230
+    loc: line 95, fit name line 131
+    quote: 'Item # 4862706 4862706'
+    conf: high
+  notes: iRobot lists one bristle brush in the kit contents but describes two rubber brushes. Check which brushes come with the kit before ordering.
+- name: Anti-tangle edge-sweeping brushes, six-pack
+  category: other
+  part_number:
+    v: '4862707'
+    src: irobot-part-4862707-20261230
+    loc: line 95, fit name line 126
+    quote: 'Item # 4862707 4862707'
+    conf: high

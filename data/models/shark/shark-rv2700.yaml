@@ -1,0 +1,297 @@
+kind: model
+id: shark-rv2700
+brand: shark
+family: shark-nevertouch-robot
+name: Shark Stratos NeverTouch self-cleaning base 2-in-1 robot (RV2700 series)
+model_number:
+  v: RV2700
+  src: shark-rv2700-guide
+  loc: line 14
+  quote: RV2700 Series
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-rv2700-guide
+  loc: lines 14 and 13
+  quote: RV2700 Series
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs:
+  runtime_min:
+    v: '60'
+    unit: min
+    src: shark-rv2700-guide
+    loc: line 1916
+    quote: 'Expected runtime: 60 minutes'
+    conf: high
+  charge_time_h:
+    v: '6'
+    unit: h
+    src: shark-rv2700-guide
+    loc: line 1917
+    quote: 'Expected charging time: 6 hours'
+    conf: high
+  mapping:
+    v: LIDAR
+    src: shark-rv2700-guide
+    loc: line 274
+    quote: '                                                                    LIDAR Module'
+    conf: high
+    note: the guide describes a LiDAR navigation module
+consumables:
+- kind: filter
+  name: Base pre-motor filter
+  type_code: null
+  bag_type: null
+  part_number:
+    v: XMFRV2500S
+    src: shark-rv2700-guide
+    loc: line 891
+    quote: '    Base Pre-Motor Filter                                                XMFRV2500S'
+    conf: high
+  interval: null
+- name: Base post-motor HEPA filter
+  kind: filter
+  part_number:
+    v: XPSFRV2500
+    conf: high
+    src: shark-rv2700-guide
+    loc: line 895
+    quote: '                                                                         XPSFRV2500'
+- name: Robot filter
+  kind: filter
+  part_number:
+    v: XPRFRV2500
+    conf: high
+    src: shark-rv2700-guide
+    loc: line 943
+    quote: '     Filter                                                                   XPRFRV2500'
+- name: Robot mop pad
+  kind: mop_pad
+  part_number:
+    v: PADRV28WDA
+    conf: high
+    src: shark-rv2700-guide
+    loc: line 950
+    quote: '     mop pad. Regardless, it is                                               PADRV28WDA'
+parts:
+- name: Base ramp
+  category: other
+  part_number:
+    v: XDRV28RP1
+    src: shark-rv2700-guide
+    loc: line 899
+    quote: '    Base Ramp                                                            XDRV28RP1'
+    conf: high
+- name: Clean water tank
+  category: other
+  part_number:
+    v: XDRV28XLCW
+    src: shark-rv2700-guide
+    loc: line 912
+    quote: '    Clean Water Tank                                                     XDRV28XLCW'
+    conf: high
+- name: Grey water tank
+  category: other
+  part_number:
+    v: XDRV28XLDW
+    src: shark-rv2700-guide
+    loc: line 917
+    quote: '    Grey Water Tank                                                      XDRV28XLDW'
+    conf: high
+- name: Robot brushroll
+  category: brush_roll
+  part_number:
+    v: 278KKU2800
+    conf: high
+    src: shark-rv2700-guide
+    loc: line 939
+    quote: '     Brushroll                                                                278KKU2800'
+- name: Side brush
+  category: other
+  part_number:
+    v: 820KKU2800WD
+    conf: high
+    src: shark-rv2700-guide
+    loc: line 961
+    quote: '     Side Brush                                      As needed                820KKU2800WD'
+- name: Base dust bin
+  category: other
+  part_number:
+    v: XDRV28XLD1
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv2700-guide
+    loc: line 886
+    quote: '                                                                         XDRV28XLD1'
+- name: Base dust bin
+  category: other
+  part_number:
+    v: XDRV28XLD2
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv2700-guide
+    loc: line 888
+    quote: '                                                                         XDRV28XLD2'
+issues:
+- symptom: Side brush stops / side-brush error
+  causes:
+  - cause: Side brush jammed by debris
+    fix: Switch off, clear hair and debris from around the side brush so it turns freely.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1509
+    quote: '   BATTERY LED (RED)                                         Side brush is stuck. Remove any debris from'
+  - src: shark-rv2700-guide
+    loc: line 1511
+    quote: '   + WIFI LED (RED)                                          around the side brush so it moves freely.'
+- symptom: Brushroll error / brushroll not spinning
+  causes:
+  - cause: Blockage in the brushroll
+    fix: Switch off, open the brushroll door and clear debris so the brushroll spins freely.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1517
+    quote: '                                                             Blockage in brushroll. Remove any debris from'
+  - src: shark-rv2700-guide
+    loc: line 1519
+    quote: '                                                4            around and inside the brushroll so that it can'
+  - src: shark-rv2700-guide
+    loc: line 1521
+    quote: '                                                             spin freely.'
+- symptom: Cliff-sensor error
+  causes:
+  - cause: Dirty cliff sensors
+    fix: Move the robot to a new spot and clean the cliff sensors.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1530
+    quote: '   NOTIFICATION LED (RED)                                    Cliff sensor error. Move your robot to a new'
+  - src: shark-rv2700-guide
+    loc: line 1532
+    quote: '   + WIFI LED (RED)                                          location and clean its cliff sensors.'
+  - src: shark-rv2700-guide
+    loc: line 1338
+    quote: '  IMPORTANT: The robot uses cliff sensors to avoid stairs and other steep drops. Sensors may work less effectively when'
+  - src: shark-rv2700-guide
+    loc: line 1339
+    quote: '  they are dirty. For best results, clean sensors once every 30 days or as needed.'
+- symptom: Dust-bin error
+  causes:
+  - cause: Robot dust bin not seated
+    fix: Reinsert the dust bin until it clicks.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1534
+    quote: '   BATTERY LED (RED)                                         Robot dust bin needs to be reinstalled. Insert'
+  - src: shark-rv2700-guide
+    loc: line 1536
+    quote: '   + RIGHT LED (YELLOW)                                      the dust bin until it clicks in place.'
+maintenance:
+- task: Clean the base pre-motor filters
+  interval: null
+  parts_needed:
+  - XMFRV2500S
+  steps:
+  - Unplug the base. Open the lid and lift out the foam filter, then the felt filter.
+  - Tap off the dust and rinse both filters with cold water only. Do not use soap.
+  - Let both filters air-dry completely for at least 48 hours. Refit the felt filter first, then the foam filter.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1027
+    quote: CLEAN PRE-MOTOR FILTERS ONCE A MONTH
+  - src: shark-rv2700-guide
+    loc: line 1034
+    quote: trash, then rinse with cold water ONLY, as soap may          Reinstall the filer to the base by inserting the bottom
+  - src: shark-rv2700-guide
+    loc: line 1035
+    quote: damage them. Allow filters to air-dry completely for         half first. Push filter until it clicks into place. Then
+  - src: shark-rv2700-guide
+    loc: line 1036
+    quote: at least 48 hours before reinstalling to prevent liquid      reinstall the filter door.
+  - src: shark-rv2700-guide
+    loc: line 1039
+    quote: Reinsert the felt filter first, then the foam filter.
+- task: Clean the base post-motor filter
+  interval: null
+  parts_needed:
+  - XPSFRV2500
+  steps:
+  - Unplug the base. Remove the filter door and pull the tab down to take out the post-motor filter.
+  - Tap the filter clean over a trash can. Water or soap will damage this filter.
+  - Insert the bottom first, press until the filter clicks into place and replace the door.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1342
+    quote: 'CAUTION: Turn off power before performing any maintenance. To turn the base power off, simply unplug it'
+  - src: shark-rv2700-guide
+    loc: line 894
+    quote: '    Base Post-Motor Filter                 Every 6 months,'
+  - src: shark-rv2700-guide
+    loc: line 1028
+    quote: '                                                             Tap the filters'
+  - src: shark-rv2700-guide
+    loc: line 1029
+    quote: To open the filter housing lid, hold the top left edge       clean over the trash. DO NOT use water or soap to
+  - src: shark-rv2700-guide
+    loc: line 1030
+    quote: of the base and pull up on the lid. With the lid open,       clean this filter as this will cause damage. More
+- task: Clean the side brush
+  interval: null
+  parts_needed:
+  - 820KKU2800WD
+  steps:
+  - Hold the Dock button for 5 to 7 seconds to turn off the robot, then remove the water tank.
+  - Remove the side brush. Unwind any hair or string and wipe the brush with a dry cloth.
+  - Snap the brush back onto its peg and turn it by hand to check the fit.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1306
+    quote: CLEAN SIDE BRUSH AS NEEDED.
+  - src: shark-rv2700-guide
+    loc: line 1309
+    quote: "                                                           2. \aCarefully unwind and remove any string or hair"
+  - src: shark-rv2700-guide
+    loc: line 1311
+    quote: "                                                           3. \aGently wipe brush with a dry cloth. To reinstall,"
+  - src: shark-rv2700-guide
+    loc: line 1312
+    quote: '                                                              snap the brush over the peg. Spin the brush'
+- task: Clean sensors and charging contacts
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug the base. Hold the Dock button for 5 to 7 seconds to turn off the robot, then remove the water tank.
+  - Use a dry cloth to dust the sensors on the bottom and sides of the robot and the charging contacts on the base.
+  refs:
+  - src: shark-rv2700-guide
+    loc: line 1322
+    quote: 'CAUTION: Turn off power and remove the robot’s water tank before performing any maintenance. To turn'
+  - src: shark-rv2700-guide
+    loc: line 1323
+    quote: the robot power off, press and hold the DOCK button on the robot for 5-7 seconds.
+  - src: shark-rv2700-guide
+    loc: line 1327
+    quote: '                                                                CLEAN SENSORS AND CHARGING CONTACTS'
+  - src: shark-rv2700-guide
+    loc: line 1331
+    quote: "                                                                • \aWith a dry cloth or cotton swab, gently dust off"
+  - src: shark-rv2700-guide
+    loc: line 1332
+    quote: '                                                                  the sensors located on the bottom and sides of'
+  - src: shark-rv2700-guide
+    loc: line 1352
+    quote: "                                                                • \aWith a dry cloth, gently dust off both charging"
+  - src: shark-rv2700-guide
+    loc: line 1353
+    quote: '                                                                  contacts on the base, removing any dust or debris'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-rv2700-guide
+status: partial
+todo:
+- "The guide gives no battery capacity, bin volume or suction rating."

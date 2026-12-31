@@ -1,0 +1,75 @@
+kind: model
+id: sebo-airbelt-d1-turbo
+brand: sebo
+family: sebo-airbelt-d
+name: SEBO AIRBELT D1 Turbo
+model_number:
+  v: 90604AM
+  src: sebo-d-parts
+  loc: line 4
+  quote: '                                                                                       #90604AM D1 Turbo, #90604FC D1 Turbo'
+  conf: high
+type: canister
+region: US/CA
+variants:
+- label: Black Cherry (USA)
+  number:
+    v: 90604AM
+    src: sebo-d-parts
+    loc: line 4
+    quote: '                                                                                       #90604AM D1 Turbo, #90604FC D1 Turbo'
+    conf: high
+- label: Black Cherry, Lava (Canada)
+  number:
+    v: 90604FC
+    src: sebo-d-parts
+    loc: line 4
+    quote: '                                                                                       #90604AM D1 Turbo, #90604FC D1 Turbo'
+    conf: high
+inherit_from_family: true
+sources:
+- sebo-d-manual
+- sebo-d-parts
+status: partial
+consumables:
+- kind: bag
+  name: AeraPure filter bags
+  part_number:
+    src: sebo-d-parts
+    loc: line 60
+    quote: '                                                                                       50 8120AM       AeraPure™ filter bag'
+    v: 8120AM
+    conf: high
+- kind: filter
+  name: Microfilter box D
+  part_number:
+    src: sebo-d-parts
+    loc: line 61
+    quote: ' 50                                                                           10       51 8191AM       Micro filter box D'
+    v: 8191AM
+    conf: high
+maintenance:
+- task: Respond to the bag or clog light
+  steps:
+  - Switch off and unplug the vacuum. Check for a full bag, a clog or a very dirty filter. Replace a full bag or clear the obstruction.
+  refs:
+  - src: sebo-d-manual
+    loc: line 512
+    quote: When the “BAG FULL OR CLOG” indicator, located on top of the canister (12), turns orange, air-                     Figure 9
+  - src: sebo-d-manual
+    loc: line 513
+    quote: flow is reduced due to a full bag, a clog in the airflow pathway, or an excessively dirty filter. Turn
+  - src: sebo-d-manual
+    loc: line 515
+    quote: the power off, unplug the machine and immediately insert a new bag (see page 12) or remove the                9
+  - src: sebo-d-manual
+    loc: line 516
+    quote: clog (see page 14).
+specs:
+  sound_dba:
+    v: '63'
+    unit: dBA
+    src: sebo-d-manual
+    loc: line 52
+    quote: '        Sound level                    63 dBA'
+    conf: high

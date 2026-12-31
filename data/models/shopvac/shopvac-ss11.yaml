@@ -1,0 +1,74 @@
+kind: model
+id: shopvac-ss11
+brand: shopvac
+family: shopvac-ss-stainless
+name: Shop-Vac SS11 series stainless wet/dry vacuum
+model_number:
+  v: SS11
+  src: shopvac-ss-manual
+  loc: line 32
+  quote: '                                   Series SS11, SS14, SS16'
+  conf: high
+type: wet_dry
+subtype: drum
+region: US
+variants: []
+specs: {}
+consumables: []
+parts: []
+issues: []
+maintenance:
+- task: Clean the reusable dry filter if fitted
+  steps:
+  - Remove the retaining ring and filter. Shake out dirt or rinse with water as needed. Never machine wash or tumble dry.
+  - Let the filter dry fully and fit it over the foam sleeve for dry pickup.
+  refs:
+  - src: shopvac-ss-manual
+    loc: line 251
+    quote: reusable dry filter should always be in position over the foam sleeve for dry
+  - src: shopvac-ss-manual
+    loc: line 253
+    quote: pick up. To remove the filter for cleaning, remove mounting ring and filter from
+  - src: shopvac-ss-manual
+    loc: line 255
+    quote: lid cage (Figure 28). To clean the reusable dry filter, shake off excess dirt and
+  - src: shopvac-ss-manual
+    loc: line 257
+    quote: dust or (depending on the condition of the filter) rinse with water. Allow the filter
+  - src: shopvac-ss-manual
+    loc: line 258
+    quote: to dry completely and reinstall. DO NOT MACHINE WASH OR DRY.                                           using certain attachments.
+- task: Clean the cartridge if fitted
+  steps:
+  - Shake or brush dirt away, or rinse from the inside. Allow about 24 hours for complete drying.
+  - After wet pickup, clean and dry the cartridge before switching to dry debris.
+  refs:
+  - src: shopvac-ss-manual
+    loc: line 262
+    quote: (Not standard with all models)
+  - src: shopvac-ss-manual
+    loc: line 295
+    quote: off the lid cage (Figures 32 & 33). To clean the cartridge                                             The vacuum is equipped with an automatic suction shut-off that operates when picking up
+  - src: shopvac-ss-manual
+    loc: line 296
+    quote: filter shake or brush off excess dirt or rinse (from the inside of the filter) with water, dry com-    liquids. As the level of the liquid rises in the tank, an internal float rises until it seats itself
+  - src: shopvac-ss-manual
+    loc: line 297
+    quote: 'pletely (approximately 24 hours) and reinstall (Figures 34 & 35). NOTE: If the filter has been         against a seal at the intake of the motor, shutting off suction. When this happens, the motor will'
+  - src: shopvac-ss-manual
+    loc: line 298
+    quote: used for wet pick up, it must be cleaned and dried before using for dry pick up.                       develop a higher than normal pitch noise and the suction is drastically reduced. If this occurs,
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-ss-manual
+status: stub
+todo:
+- "The series manual does not give a tank size or peak horsepower for this model."
+tier: A
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-ss-manual
+  loc: lines 32 and 15
+  quote: '                                   Series SS11, SS14, SS16'
+  conf: high

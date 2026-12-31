@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-4045ah
+brand: shopvac
+family: shopvac-4045ah-family
+name: Shop-Vac 4045AH
+model_number:
+  v: 4045AH
+  src: shopvac-4045ah-parts-20261211
+  loc: line 54
+  quote: 'Model Number: 4045AH'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-4045ah-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: 4045AH'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-manualslib-vacuum-cleaner
+- shopvac-4045ah-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-4045ah-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 5 Gallon* 4.5 Peak HP** Wet/Dry Vacuum'
+    v: '5'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-4045ah-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 5 Gallon* 4.5 Peak HP** Wet/Dry Vacuum'
+    v: '4.5'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

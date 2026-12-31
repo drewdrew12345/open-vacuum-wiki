@@ -1,0 +1,359 @@
+kind: fitting_chart
+fittings:
+- id: sebo-felix-hose-connector
+  name: SEBO FELIX hose-to-machine connector
+  system: SEBO FELIX upright
+  gender: null
+  role: hose_to_machine
+  connector_system: 'sebo'
+  connector_type: unknown
+  connector_basis: unverified
+  nominal: null
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - sebo-felix
+  refs: []
+  status: unmeasured
+  notes: No OEM document gives this diameter. Needs a caliper measurement of a genuine part.
+- id: sebo-hose-handle
+  name: SEBO hose handle (hose-to-wand end)
+  system: SEBO upright/canister hose
+  gender: null
+  role: hose_to_wand
+  connector_system: 'sebo'
+  connector_type: unknown
+  connector_basis: unverified
+  nominal: null
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - sebo-airbelt-d
+  - sebo-airbelt-e
+  - sebo-airbelt-k
+  - sebo-automatic-x4-x5
+  - sebo-automatic-x7-x8
+  - sebo-dart
+  - sebo-essential-g
+  - sebo-felix
+  - sebo-mechanical
+  - sebo-softcase-ce12
+  refs: []
+  status: unmeasured
+  notes: No OEM document gives this diameter. Needs a caliper measurement of a genuine part.
+- id: sebo-wand-tool
+  name: SEBO wand-to-tool end
+  system: SEBO accessory system
+  gender: null
+  role: wand_to_tool
+  connector_system: 'sebo'
+  connector_type: unknown
+  connector_basis: unverified
+  nominal: null
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - sebo-airbelt-d
+  - sebo-airbelt-e
+  - sebo-airbelt-k
+  - sebo-automatic-x4-x5
+  - sebo-automatic-x7-x8
+  - sebo-dart
+  - sebo-essential-g
+  - sebo-et-power-heads
+  - sebo-felix
+  - sebo-mechanical
+  - sebo-softcase-ce12
+  refs: []
+  status: unmeasured
+  notes: No OEM document gives this diameter. Needs a caliper measurement of a genuine part.
+- id: miele-wand-tool
+  name: Miele canister wand-to-tool end
+  system: Miele canister accessory system
+  gender: null
+  role: wand_to_tool
+  connector_system: 'miele'
+  connector_type: unknown
+  connector_basis: unverified
+  nominal: null
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - miele-complete-c3
+  - miele-classic-c1
+  - miele-complete-c2
+  - miele-guard-m1
+  - miele-guard-l1
+  refs: []
+  status: unmeasured
+  notes: Placeholder so the chart has a row per core brand; unmeasured.
+- id: kenmore-wand-tool
+  name: Kenmore canister wand-to-tool end
+  system: Kenmore Floorcare canister accessory system
+  gender: null
+  role: wand_to_tool
+  connector_system: 'kenmore'
+  connector_type: unknown
+  connector_basis: unverified
+  nominal: null
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - kenmore-bc-series
+  - kenmore-8-series
+  - kenmore-2-series
+  refs: []
+  status: unmeasured
+  notes: Placeholder so the chart has a row per core brand; unmeasured.
+- id: hose-1-1-4in
+  name: 1-1/4 in hose (small shop-vac / utility)
+  system: shop-vac & portable wet/dry hose standard
+  gender: null
+  role: hose
+  connector_system: '1-1/4in'
+  connector_type: unknown
+  connector_basis: oem_stated
+  nominal:
+    v: 1-1/4
+    unit: in
+    src: dewalt-dcv581h-manual
+    loc: p.11
+    quote: The DCV581H includes a 1-1/4" hose
+    conf: high
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - dewalt-dcv581h
+  - kenmore-kw3030
+  refs: []
+  status: oem_stated
+  notes: 'Also the NuTone 32 ft Low Voltage Utility/Garage hose inside diameter (nutone-cvac-catalog: ''Low Voltage Utility/Garage Hose 32'' 1-1/4"'').'
+- id: hose-1-7-8in
+  name: 1-7/8 in hose (mid shop-vac)
+  system: shop-vac wet/dry hose standard
+  gender: null
+  role: hose
+  connector_system: '1-7/8in'
+  connector_type: unknown
+  connector_basis: oem_stated
+  nominal:
+    v: 1-7/8
+    unit: in
+    src: milwaukee-0930-manual
+    loc: p.3
+    quote: Size....................................................... 1-7/8"
+    conf: high
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - milwaukee-m18-fuel-wet-dry
+  refs: []
+  status: oem_stated
+  notes: Milwaukee 0920-20/0921-20 hose size. Shop-vac accessories are commonly sold in 1-1/4, 1-7/8 and 2-1/2 in families; fit is by nominal size and still needs measurement.
+- id: hose-2-1-2in
+  name: 2-1/2 in hose (large shop-vac)
+  system: shop-vac wet/dry hose standard
+  gender: null
+  role: hose
+  connector_system: '2-1/2in'
+  connector_type: unknown
+  connector_basis: oem_stated
+  nominal:
+    v: 2-1/2
+    unit: in
+    src: milwaukee-0930-manual
+    loc: p.3
+    quote: Size....................................................... 2-1/2"
+    conf: high
+    note: second 'Size' row = 0930-20 column
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - milwaukee-m18-fuel-wet-dry
+  refs: []
+  status: oem_stated
+  notes: Milwaukee 0930-20 hose size.
+- id: central-hose-1-3-8in
+  name: Central-vac hose, 1-3/8 in inside diameter
+  system: central vacuum hose
+  gender: null
+  role: hose
+  connector_system: '1-3/8in'
+  connector_type: unknown
+  connector_basis: oem_stated
+  nominal:
+    v: 1-3/8
+    unit: in
+    src: nutone-cvac-catalog
+    loc: p.19
+    quote: Low Voltage Standard Hose 42' 1-3/8"
+    conf: high
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - nutone-pp-power-units
+  refs: []
+  status: oem_stated
+  notes: NuTone catalog hose table gives inside diameter. Central hose cuffs plug into wall inlets; cuff fit across brands (NuTone/VACUFLO/Beam/Electrolux) not established by any OEM
+    document here.
+- id: central-tubing-2in
+  name: Central-vac in-wall tubing, 2 in
+  system: central vacuum piping
+  gender: null
+  role: tubing
+  connector_system: '2in'
+  connector_type: unknown
+  connector_basis: oem_stated
+  nominal:
+    v: '2'
+    unit: in
+    src: vacuflo-pu-manual
+    loc: p.8
+    quote: inlet valves, 2” PVC tubing
+    conf: high
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - vacuflo-power-units-8773
+  - vacuflo-mx2500
+  refs: []
+  status: oem_stated
+  notes: VACUFLO manuals describe the system as 'a network of inlet valves, 2” PVC tubing'. Power-unit intake/outlet fit to 2 in tubing is the system convention.
+- id: hose-35mm-kenmore-wet-dry
+  name: 35 mm hose (Kenmore wet/dry canister)
+  system: shop-vac & portable wet/dry hose, metric
+  gender: null
+  role: hose
+  connector_system: 35mm
+  connector_type: unknown
+  connector_basis: oem_stated
+  nominal:
+    v: '35'
+    unit: mm
+    src: kenmore-web-kenmore-all-purpose-wet-dry-canister-vacuum-kw3050
+    loc: p.1
+    quote: Hose Diameter 35MM
+    conf: high
+  measured:
+    od_mm: null
+    id_mm: null
+    taper: null
+    lock: null
+    measured_by: null
+    measured_on: null
+    photo: null
+  used_by:
+  - kenmore-kw3050
+  refs: []
+  status: oem_stated
+  notes: Kenmore's product page prints the hose diameter but not whether it is the inside or outside diameter, or the cuff size; needs measurement.
+relations:
+- a: sebo-wand-tool
+  b: miele-wand-tool
+  relation: unknown
+  basis: unverified
+  adapter: null
+  refs: []
+  notes: Cross-brand tool fit not established by any OEM document; fill after measurement.
+- a: sebo-wand-tool
+  b: kenmore-wand-tool
+  relation: unknown
+  basis: unverified
+  adapter: null
+  refs: []
+  notes: Cross-brand tool fit not established by any OEM document; fill after measurement.
+- a: miele-wand-tool
+  b: kenmore-wand-tool
+  relation: unknown
+  basis: unverified
+  adapter: null
+  refs: []
+  notes: Cross-brand tool fit not established by any OEM document; fill after measurement.
+- a: hose-1-1-4in
+  b: hose-1-7-8in
+  relation: adapter
+  basis: unverified
+  adapter: null
+  refs: []
+  notes: 'Different nominal sizes: needs a step adapter; no OEM adapter part sourced.'
+- a: hose-1-7-8in
+  b: hose-2-1-2in
+  relation: adapter
+  basis: unverified
+  adapter: null
+  refs: []
+  notes: 'Different nominal sizes: needs a step adapter; no OEM adapter part sourced.'
+- a: central-hose-1-3-8in
+  b: hose-1-1-4in
+  relation: unknown
+  basis: unverified
+  adapter: null
+  refs: []
+  notes: 'Central-vac tools vs shop-vac tools: wand/tool ends differ by system; not established.'
+- a: central-tubing-2in
+  b: hose-2-1-2in
+  relation: 'no'
+  basis: unverified
+  adapter: null
+  refs: []
+  notes: In-wall tubing is not a hose/accessory end (listed so the topic shows the size ladder).

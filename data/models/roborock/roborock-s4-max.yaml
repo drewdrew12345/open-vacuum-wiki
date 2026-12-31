@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: roborock-s4-max
+brand: roborock
+name: Roborock S4 Max
+model_number:
+  v: S4 Max
+  src: roborock-s4-max-manual-20261218
+  loc: line 1
+  quote: Roborock S4 Max Robot Vacuum
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-s4-max-manual-20261218
+  loc: line 1
+  quote: Roborock S4 Max Robot Vacuum
+  conf: high
+sources:
+- roborock-auto-parts
+- roborock-s4-max-manual-20261218
+status: stub
+family: roborock-s4-max-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_kg:
+    v: 3.3
+    src: roborock-s4-max-manual-20261218
+    loc: line 677
+    quote: '     Weight                             Approx. 3.3kg                          Rated input        100-240VAC'
+    conf: high
+    unit: kg
+    note: Robot weight. The 100-240 VAC figure is the dock input and is not stored.
+  battery:
+    src: roborock-s4-max-manual-20261218
+    loc: line 675
+    quote: '     Battery                            14.4V/5200mAh lithium battery          Rated power        28W'
+    v: 14.4V/5200mAh
+    conf: high
+  charge_time_h:
+    src: roborock-s4-max-manual-20261218
+    loc: line 683
+    quote: '     Charging time                      <6h                                    Charging Battery   14.4V/5200mAh lithium battery'
+    v: <6
+    conf: high
+    unit: h
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: roborock-s4-max-manual-20261218
+    loc: line 549
+    quote: Clean the washable filter                                                  To prevent blockage, only use fresh water without cleaning liquid.
+    v: washable filter
+    conf: high
+maintenance:
+- task: Dry the washed filter
+  steps:
+  - Rinse and tap the filter frame to clear dirt. Allow 24 hours for drying before refitting.
+  refs:
+  - src: roborock-s4-max-manual-20261218
+    loc: line 570
+    quote: 4. Rinse repeatedly and tap the filter frame to remove as much dirt                             Use a soft dry cloth to clean the charging contacts of the charging
+  - src: roborock-s4-max-manual-20261218
+    loc: line 582
+    quote: 5. Leave the filter to dry before reinstalling it.
+  - src: roborock-s4-max-manual-20261218
+    loc: line 584
+    quote: Allow the filter to dry thoroughly before use. 24-hours of drying is recommended.

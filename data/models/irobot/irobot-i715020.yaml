@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: irobot-i715020
+brand: irobot
+name: iRobot Roomba i7 Robot Vacuum I715020
+model_number:
+  v: I715020
+  src: irobot-wb-i715020-20220628162923
+  quote: 'Item # I715020 i715020'
+  conf: medium
+  loc: line 64
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: irobot-wb-i715020-20220628162923
+  loc: line 64 and title
+  quote: 'Item # I715020 i715020'
+  conf: high
+maintenance:
+- task: Rinse the robot bin by hand
+  steps:
+  - Take the filter out first. Rinse the bin by hand in warm water and keep it out of the dishwasher.
+  - Let the bin dry fully before the filter goes back in.
+  refs:
+  - src: irobot-wb-i715020-20220628162923
+    loc: line 144, answer to line 143
+    quote: 'A: No. The washable bin should be rinsed by hand using warm water. Important: Be sure to remove the filter before rinsing the bin. Allow bin to dry completely before reinstalling the filter.'
+sources:
+- irobot-wayback-i715020-20220625
+- irobot-wb-i715020-20220628162923
+status: stub
+family: irobot-i715020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '7.44'
+    unit: lb
+    src: irobot-wayback-i715020-20220625
+    loc: line 128, model line 78
+    quote: 'Robot Weight: 7.44 lbs.'
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: irobot-wayback-i715020-20220625
+    loc: line 130, model line 78
+    quote: 'Battery Type: Lithium Ion'
+    conf: high

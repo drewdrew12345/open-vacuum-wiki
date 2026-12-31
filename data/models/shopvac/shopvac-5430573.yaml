@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: shopvac-5430573
+brand: shopvac
+name: Shop-Vac 12V Handheld Car Vacuum
+model_number:
+  v: '5430573'
+  src: shopvac-5430573-oem-20261210
+  quote: 'Item: #5430573'
+  conf: high
+  loc: line 46
+type: handheld
+type_basis:
+  v: Handheld
+  src: shopvac-5430573-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5430573'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430573-oem-20261210
+status: stub
+family: shopvac-5430573-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '16'
+    unit: ft
+    src: shopvac-5430573-oem-20261210
+    loc: line 55, model line 46
+    quote: 'Cord Length: 16 Feet'
+    conf: high
+consumables:
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: '5430710'
+    src: shopvac-products-json-p1-20261106
+    loc: store record 9483696242942
+    quote: '5430710'
+    conf: high
+  replacement_name:
+    v: Shop-Vac® Filter Replacement Kit for 5430524, 5430525, 5430526, 5430573
+    src: shopvac-products-json-p1-20261106
+    loc: store record 9483696242942
+    quote: Shop-Vac® Filter Replacement Kit for 5430524, 5430525, 5430526, 5430573
+    conf: high

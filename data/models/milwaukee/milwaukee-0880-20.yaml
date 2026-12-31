@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: milwaukee-0880-20
+brand: milwaukee
+name: Milwaukee 0880-20
+model_number:
+  v: 0880-20
+  src: milwaukee-0880-20-manual-20261211
+  quote: '                                                                                                                         Cat. No....................................................... 0880-20'
+  conf: high
+  loc: line 575
+type: wet_dry
+type_basis:
+  v: WET/DRY VACUUM
+  src: milwaukee-0880-20-manual-20261211
+  loc: lines 9 and 10
+  quote: 0880-20
+  conf: high
+sources:
+- milwaukee-amazon-b001ahmq90-20261202
+- milwaukee-0880-20-manual-20261211
+status: stub
+family: milwaukee-0880-20-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 18
+    unit: V
+    src: milwaukee-0880-20-manual-20261211
+    loc: line 576
+    quote: '                                                                                                                         Volts.............................................................. 18 CD'
+    conf: high
+  tank_capacity_gal:
+    v: 2
+    unit: gal
+    src: milwaukee-0880-20-manual-20261211
+    loc: line 99
+    quote: '                                                                                                                                                                                Capacity..............................................2 Gal. (7.5 L)'
+    conf: high
+consumables:
+- kind: filter
+  name: Washable filter
+  part_number:
+    v: 49-90-1900
+    src: milwaukee-0880-20-manual-20261211
+    loc: line 103
+    quote: '                                                                                                                                                                                Washable Filter.................................... 49-90-1900'
+    conf: high
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: 49-90-2015
+    src: milwaukee-0880-20-manual-20261211
+    loc: line 104
+    quote: ' ing such as cigarettes, matches, or hot ashes.           of battery pack may create a risk of fire when used                                                                   Foam Filter........................................... 49-90-2015'
+    conf: high
+maintenance:
+- task: Clean the filter
+  steps:
+  - Remove the battery pack. Tap dirt off the filter or soak it in water. If you wash it, let it dry for 24 hours before using it again.
+  refs:
+  - src: milwaukee-0880-20-manual-20261211
+    loc: line 155
+    quote: 1. Remove the battery pack. Close and latch the                            Wet Pick-Up Operation                  months to one year, depending on use, return the               but not limited to, chucks, brushes, cords, saw shoes, blade clamps,
+  - src: milwaukee-0880-20-manual-20261211
+    loc: line 164
+    quote: 5. To clean the filter, tap clean, or soak in water.                                                              MILWAUKEE service facility for repairs.                        **The warranty period for Job Site Radios, M12™ Power Port, M18™
+  - src: milwaukee-0880-20-manual-20261211
+    loc: line 166
+    quote: '   NOTE: If cleaning with water, let filter dry 24 hours'
+  - src: milwaukee-0880-20-manual-20261211
+    loc: line 168
+    quote: '   before using with vacuum.                                                                                                                                                     FUEL™ 1" D-Handle High Torque Impact Wrenches, Drain Cleaning'

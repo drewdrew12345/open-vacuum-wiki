@@ -1,0 +1,134 @@
+kind: model
+tier: B
+id: numatic-ppt390
+brand: numatic
+name: Numatic PPT390
+model_number:
+  v: PPT390
+  src: numatic-auto-ppt390
+  loc: page title
+  quote: PPT390
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Commercial Dry Vacuums
+  src: numatic-auto-ppt390
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Commercial Dry Vacuums > PPT390'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: maker's category only; 'Commercial Dry Vacuums' does not name a machine type and no cached text
+    for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged
+    in truth audit 17)
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '12.5'
+    unit: m
+    src: numatic-auto-ppt390
+    loc: line 147, model line 128
+    quote: Power Cord      12.5 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '12.6'
+    unit: kg
+    src: numatic-auto-ppt390
+    loc: line 148, model line 128
+    quote: Weight      12.6 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 389 mm x 533 mm x 993 mm
+    src: numatic-auto-ppt390
+    loc: line 151, model line 128
+    quote: Dimensions      389 mm x 533 mm x 993 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-ppt390
+    loc: line 152, model line 128
+    quote: Filter Type      Tritex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 15 L
+- label: Cleaning Range
+  value: 31.4 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/ppt390/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - PPT390
+sources:
+- numatic-auto-ppt390
+status: partial
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-2BH
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-ppt390
+    loc: accessory card 255
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  part_number:
+    v: '604016'
+    quote: '604016'
+    src: numatic-auto-ppt390
+    loc: accessory card 255
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: NVM-2BH HepaFlo Filter Bags
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-ppt390
+    loc: accessory card 255
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-ppt390
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-ppt390
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'

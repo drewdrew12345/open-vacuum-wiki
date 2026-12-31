@@ -1,0 +1,132 @@
+kind: model
+id: tineco-floor-one-s5-pro
+brand: tineco
+family: tineco-floor-one-s5-pro-series
+name: Tineco Floor One S5 Pro series
+model_number:
+  v: FLOOR ONE S5 PRO
+  src: tineco-p4-s5-pro-instruction
+  loc: line 1
+  quote: '    FLOOR ONE S5 PRO SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: hard floor cleaner
+  src: tineco-p4-s5-pro-instruction
+  loc: lines 1 and 154
+  quote: '    FLOOR ONE S5 PRO SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 4000mAh
+    src: tineco-p4-s5-pro-instruction
+    loc: line 770
+    quote: '        Voltage                            21.6V     4000mAh Lion'
+    conf: high
+  motor_power_w:
+    v: '220'
+    unit: W
+    src: tineco-p4-s5-pro-instruction
+    loc: line 772
+    quote: '        Rated Power                        220W'
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: tineco-p4-s5-pro-instruction
+    loc: line 774
+    quote: '        Running Time                       AUTO/SUCTION: ~35 mins MAX: ~28 mins'
+    conf: high
+    note: About 35 minutes in Auto or Suction mode and about 28 minutes in Max mode.
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-s5-pro-instruction
+    loc: line 776
+    quote: EN      Charging Time                      4-5 hrs
+    conf: high
+  clean_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-s5-pro-instruction
+    loc: line 780
+    quote: '        CWT Capacity                       ~0.8L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.7'
+    unit: L
+    src: tineco-p4-s5-pro-instruction
+    loc: line 782
+    quote: '        DWT Capacity                       ~0.7L'
+    conf: high
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    v: Dry Filter
+    conf: high
+    src: tineco-p4-s5-pro-instruction
+    loc: line 322
+    quote: '                                  Dry Filter'
+- kind: floor_detergent
+  name: Floor cleaning solution
+  standard_fit:
+    v: Deodorizing & Cleaning Solution
+    conf: high
+    src: tineco-p4-s5-pro-instruction
+    loc: line 305
+    quote: '                                  Deodorizing & Cleaning Solution'
+    note: Named in the appliance guide. No order number is given.
+parts: []
+issues:
+- symptom: Appliance does not turn on
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Let the appliance cool down before restarting it.
+  refs:
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 806
+    quote: ' The appliance does not turn on      Auto protection for overheating Restart after cooling down'
+maintenance:
+- task: Clean the tank, filters and roller
+  steps:
+  - Clean and dry the dirty water tank, filters, roller and cover after every use. Rinse the dry filter under running water and dry fully before returning it to the lid. Remove hair and dirt from the roller, rinse it and let it dry completely in the holder.
+  refs:
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 139
+    quote: 31. Always clean the Dirty Water Tank after each use to avoid potential blockage, which
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 618
+    quote: '     • For optimal performance and to prevent odors, always clean and dry DWT, filters, brush roller, brush'
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 619
+    quote: '       roller cover completely after each use.'
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 682
+    quote: Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 683
+    quote: must be completely dry before recombining with the lid of the DWT.
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 741
+    quote: Remove the brush roller by grabbing the brush      Using the cleaning tool, remove the hair and
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 742
+    quote: roller tab and pulling out.                        debris wrapped around the roller and rinse with
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 743
+    quote: '                                                   water. Replace the brush roller back into the        EN'
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 744
+    quote: '                                                   accessory holder, and allow it to dry completely'
+  - src: tineco-p4-s5-pro-instruction
+    loc: line 745
+    quote: '                                                   before reinstalling.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-s5-pro-instruction
+status: partial

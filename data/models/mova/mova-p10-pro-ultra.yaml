@@ -1,0 +1,180 @@
+kind: model
+tier: A
+id: mova-p10-pro-ultra
+brand: mova
+name: MOVA P10 Pro Ultra
+model_number:
+  v: P10 Pro Ultra
+  src: mova-us-p10-pro-ultra-20261211
+  quote: P10 Pro Ultra empties dust into the 3.2L dust bag in the base station, minimizing the need for frequent manual emptying.
+  conf: high
+  loc: line 326
+type: robot
+type_basis:
+  v: robot vacuum
+  src: mova-us-p10-pro-ultra-20261211
+  loc: line 386
+  quote: The cleaning app offers interactive and advanced cleanup. You can restrict P10 Pro Ultra from entering home areas you’d not like to be cleaned and set virtual walls to ensure the robot vacuum will not cross invisible lines.
+  conf: high
+specs:
+  suction_pa:
+    v: "13,000"
+    unit: "Pa"
+    src: "mova-us-p10-pro-ultra-20261211"
+    loc: "line 443"
+    quote: "Master your floors with 13,000Pa of powerful suction. The P10 Pro Ultra easily extracts pet hair, kitty litter, and fine dust from carpets and hard floors, ensuring a deep clean that leaves surfaces spotless."
+    conf: "high"
+  battery:
+    v: 5,200mAh
+    src: mova-us-p10-pro-ultra-20261211
+    loc: line 396
+    quote: Boasting an ample 5,200mAh battery, P10 Pro Ultra provides a long-lasting vacuuming and mopping experience. When low on power, the robot vacuum returns to its dock and resumes cleaning. Schedule off-peak charging* to optimize electricity bills.
+    conf: high
+  mapping:
+    v: 4-level maps
+    src: mova-us-p10-pro-ultra-20261211
+    loc: line 380
+    quote: P10 Pro Ultra detects a specific area of each room, including objects like tables, cables, and others. Based on its 4-level maps, P10 Pro Ultra creates a plan for cleaning homes better, with precision and covering more detailed areas.
+    conf: high
+  control_method:
+    v: cleaning app
+    src: mova-us-p10-pro-ultra-20261211
+    loc: line 386
+    quote: The cleaning app offers interactive and advanced cleanup. You can restrict P10 Pro Ultra from entering home areas you’d not like to be cleaned and set virtual walls to ensure the robot vacuum will not cross invisible lines.
+    conf: high
+maintenance:
+- task: Clean the main brush and dust box filter
+  steps:
+  - Clean the main brush and dust box filter every 2 weeks.
+  - Replace the brush every 6 to 12 months and the filter every 3 to 6 months.
+  refs:
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 545
+    quote: '           Main brush                                          Every 6 to 12 months'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 546
+    quote: '                                  Once every 2 weeks                                            Bumper Window'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 547
+    quote: '           Dust box''s filter'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 548
+    quote: '                                                               Every 3 to 6 months                                      Once every month'
+- task: Wash the dust box and filter
+  steps:
+  - Rinse the dust box and filter with clean water only. Let both dry completely before reinstalling them.
+  refs:
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 645
+    quote: '                                                                                          3. Gently tap the basket of the filter to remove the dirt.'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 656
+    quote: '          2. Open the dust box cover, remove the filter, and then empty the dust box as   4. Rinse the dust box and filter with water and dry them completely before'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 657
+    quote: '          shown in the diagram.                                                           reinstalling.'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 666
+    quote: '                                                                                          · Rinse the dust box and filter with clean water only. Do not use any detergent.'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 667
+    quote: '                                                                                          · Use the dust box and filter only when they are completely dry.'
+- task: Change the dust bag and mop pads
+  steps:
+  - Replace the bag every 2 to 4 months. Change the mop pads every 1 to 3 months.
+  refs:
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 557
+    quote: '                                                                                                Dust bag                                             Every 2 to 4 months'
+  - src: mova-p10-pro-ultra-manual-20261230
+    loc: line 560
+    quote: '           Omnidirectional                                                                      Mop pad                                              Every 1 to 3 months'
+sources:
+- mova-p10-pro-ultra-manual-20261230
+- mova-gap-products-json
+- mova-us-p10-pro-ultra-20261211
+- mova-p10-pro-ultra-accessory-20261230
+status: stub
+family: mova-p10-pro-ultra-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001259'
+    src: mova-gap-products-json
+    loc: store record 8789030174956
+    quote: '20010100001259'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Box Filter for P70 Pro Ultra / P50 Pro Ultra / P10 Pro Ultra / P10 Pro Ultra Gen2 / P10 Ultra Robot Vacuum
+    src: mova-gap-products-json
+    loc: store record 8789030174956
+    quote: MOVA Dust Box Filter for P70 Pro Ultra / P50 Pro Ultra / P10 Pro Ultra / P10 Pro Ultra Gen2 / P10 Ultra Robot Vacuum
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  part_number:
+    v: '20010100001273'
+    src: mova-gap-products-json
+    loc: store record 8789184053484, fit list
+    quote: '20010100001273'
+    conf: high
+  replacement_name:
+    v: MOVA Mop Pad (4-Packs)
+    src: mova-gap-products-json
+    loc: store record 8789184053484, fit list
+    quote: MOVA Mop Pad (4-Packs)
+    conf: high
+- kind: bag
+  name: Dust collection bag 3.2L
+  part_number:
+    v: '20010100001198'
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: '20010100001198'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Collection Bag 3.2L*3
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: MOVA Dust Collection Bag 3.2L*3
+    conf: high
+parts:
+- name: Tri-cut detangling roller brush 3.0
+  category: brush_roll
+  part_number:
+    v: '20010100001554'
+    src: mova-gap-products-json
+    loc: store record 9262354858220
+    quote: '20010100001554'
+    conf: high
+  notes: MOVA lists this 3.0 brush for the P10 Pro Ultra and separately names the Gen2 model.
+- name: Auxiliary cleaning kit
+  category: other
+  part_number:
+    v: '20010100001558'
+    src: mova-gap-products-json
+    loc: store record 8934872875244
+    quote: '20010100001558'
+    conf: high
+  notes: This is the order number for the complete cleaning kit. MOVA lists the P10 Pro Ultra and its Gen 2 version.
+- name: Tri-cut detangling roller brush 2.0
+  category: brush_roll
+  part_number:
+    v: '20010100001258'
+    src: mova-gap-products-json
+    loc: store record 8710794477804
+    quote: '20010100001258'
+    conf: high
+  notes: MOVA specifically names the P10 Pro Ultra in the listing for this 2.0 brush.
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001370'
+    src: mova-gap-products-json
+    loc: store record 8934906233068, fit list
+    quote: '20010100001370'
+    conf: high
+  notes: 'Store title: MOVA Side Brush'

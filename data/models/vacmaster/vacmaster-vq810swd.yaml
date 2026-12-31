@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: vacmaster-vq810swd
+brand: vacmaster
+name: Vacmaster VQ810SWD
+model_number:
+  v: VQ810SWD
+  src: vacmaster-vq810swd-oem-20261210
+  quote: '             VQ810SWD'
+  conf: high
+  loc: line 11
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '8'
+    src: vacmaster-vq810swd-oem-20261210
+    loc: line 9
+    quote: '       8 Gallon (30.3 Liter)'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vq810swd-oem-20261210
+    loc: line 361
+    quote: This Wet/Dry Vac has blowing capabilities. To use the blower feature follow the instructions listed.
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-vq810swd-oem-20261210
+status: stub
+family: vacmaster-vq810swd-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Sleeve Filter
+  standard_fit:
+    src: vacmaster-vq810swd-oem-20261210
+    loc: line 197
+    quote: '                                   G      Foam Sleeve Filter.................................1'
+    v: Foam Sleeve Filter
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vq810swd-oem-20261210
+    loc: line 198
+    quote: '                                   H      Cartridge Filter………………………….. 1'
+    v: Cartridge Filter
+    conf: high
+- kind: bag
+  name: Collection Bag
+  standard_fit:
+    src: vacmaster-vq810swd-oem-20261210
+    loc: line 200
+    quote: '                                   J      Collection Bag……….……….………….1'
+    v: Collection Bag
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vq810swd-oem-20261210
+    loc: line 453
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vq810swd-oem-20261210
+    loc: line 454
+    quote: 3. Allow filter to air dry before installing and using again.

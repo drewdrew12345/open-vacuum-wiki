@@ -1,0 +1,131 @@
+kind: model
+id: samsung-vs70h25wft
+brand: samsung
+family: samsung-jet-85s
+name: Samsung Jet 85S Complete VS70H25WFT
+model_number:
+  v: VS70H25WFT
+  src: samsung-uk-support-vs70h25wft
+  loc: p.1
+  quote: VS70H25WFT
+  conf: high
+  note: US listing VS70H25WFT/AA is the same machine with a regional suffix
+aliases:
+- v: VS70H25WFT/EU
+  src: samsung-uk-support-vs70h25wft
+  loc: p.1
+  quote: VS70H25WFT/EU
+  conf: high
+  note: UK/EU suffix printed on Samsung UK's own support page for this machine
+- v: VS70H25WFT/AA
+  src: samsung-us-pdp-vs70h25wft-aa
+  loc: p.1
+  quote: 'VS70H25WFT /  VS70H25WFT/AA'
+  conf: high
+  note: US regional suffix printed on Samsung's own US product page; same machine
+- v: VS70H25***
+  src: samsung-vs70h25-manual
+  loc: p.1
+  quote: VS70H25***
+  conf: high
+  note: series code printed in the manufacturer's EU English user manual
+type: stick
+type_basis:
+  v: Cordless Stick Vacuum
+  src: samsung-us-pdp-vs70h25wft-aa
+  loc: p.1
+  quote: 'Buy the Jet™ 85S Complete Lightweight Cordless Stick Vacuum with 250AW Suction Power from Samsung in Teal Green. Find reviews and features.","brand":{"@type":"Brand","name":"Samsung"},"sku":"VS70H25WFT/AA'
+  conf: high
+  note: JSON-LD Product description and sku on Samsung's own US product page
+region: UK
+variants: []
+specs:
+  motor_power_w:
+    v: '770'
+    unit: W
+    src: samsung-vs70h25-manual
+    loc: p.37
+    quote: 'Based on a handy vacuum cleaner: 770 W'
+    conf: high
+    note: handy-mode figure as printed
+  battery:
+    v: Li-ion 25.2 V, 2200 mAh, 7 cell
+    src: samsung-vs70h25-manual
+    loc: p.37
+    quote: Li-ion 25.2 V, 2200 mAh, 7 cell
+    conf: high
+  weight_kg:
+    v: '2.63'
+    unit: kg
+    src: samsung-vs70h25-manual
+    loc: p.37
+    quote: 2.63 kg (Jet Dual Brush+)
+    conf: high
+    note: Jet Dual Brush+ as printed
+  dimensions:
+    v: Width 250 mm x Depth 202 mm x Height 1130 mm
+    src: samsung-vs70h25-manual
+    loc: p.37
+    quote: Width 250 mm x Depth 202 mm x Height 1130 mm
+    conf: high
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: samsung-vs70h25-manual
+    loc: p.37
+    quote: 3.5 hours
+    conf: high
+  runtime_min:
+    v: '60'
+    unit: min
+    src: samsung-vs70h25-manual
+    loc: p.37
+    quote: 'MIN: Approx. 60 min.'
+    conf: high
+    note: MIN mode with Combination Tool / Extension Crevice Tool, as printed; Jet Dual Brush+ MIN is 34 min
+consumables: []
+parts:
+- name: Battery (VS70H25 series)
+  category: battery
+  part_number:
+    v: VCA-SBTD95
+    src: samsung-vs70h25-manual
+    loc: p.10
+    quote: name (VCA-SBTD95) and the genuine
+    conf: high
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: samsung-vs70h25-manual
+    loc: p.35
+    quote: Check the battery level and charge the battery.
+- symptom: Poor pick-up / low suction
+  causes:
+  - cause: Dirty filter
+    fix: Clean or replace the filter.
+  refs:
+  - src: samsung-vs70h25-manual
+    loc: p.36
+    quote: Check whether the filter is dirty. If it is, clean the filter.
+maintenance:
+- task: Wash the Fine Dust Filter
+  steps:
+  - Twist the Fine Dust Filter off and tap dust out of it.
+  - Rinse it in running water about once a month.
+  - Dry it in the shade for more than 24 hours before refitting.
+  refs:
+  - src: samsung-vs70h25-manual
+    loc: p.25
+    quote: Wash the filter with running water once a month to maintain the best performance of the filter.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- samsung-vs70h25-manual
+- samsung-uk-support-vs70h25wft
+- samsung-us-pdp-vs70h25wft-aa
+- samsung-auto-vs70h25wft-aa
+status: partial
+todo: []

@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: karcher-1-008-022-0
+brand: karcher
+name: Kärcher Cadet 7 1.008-022.0
+model_number:
+  v: 1.008-022.0
+  src: karcher-pi-10080220-20261210
+  loc: p.3
+  quote: 1.008-022.0           Cadet 7, seven gallon carpet extractor
+  conf: high
+type: carpet_cleaner
+specs:
+  tank_capacity_gal:
+    v: '7'
+    unit: gal
+    src: karcher-pi-10080220-20261210
+    loc: p.3
+    quote: 1.008-022.0           Cadet 7, seven gallon carpet extractor
+    conf: medium
+    derived: numeral for the printed word seven
+  voltage_v:
+    v: '120'
+    unit: V
+    src: karcher-ca-10080220
+    loc: line 143, model line 135
+    quote: Voltage (V)       120
+    conf: high
+  dirty_tank_capacity:
+    v: '26.5'
+    unit: L
+    src: karcher-ca-10080220
+    loc: line 147, model line 135
+    quote: Dirty water container capacity (l)       26.5
+    conf: high
+  cord_length_ft:
+    v: '15.2'
+    unit: m
+    src: karcher-ca-10080220
+    loc: line 151, model line 135
+    quote: Cable length (m)       15.2
+    conf: high
+  dimensions:
+    v: 1040 x 444 x 864
+    unit: mm
+    src: karcher-ca-10080220
+    loc: line 153, model line 135
+    quote: Dimensions (L × W × H) (mm)       1040 x 444 x 864
+    conf: high
+sources:
+- karcher-ca-10080220
+- karcher-pi-10080220-20261210
+status: stub
+type_basis:
+  quote: 1.008-022.0           Cadet 7, seven gallon carpet extractor
+  src: karcher-pi-10080220-20261210
+  loc: p.3
+  v: carpet extractor
+  conf: high
+family: karcher-sheet-10080220
+consumables:
+- kind: filter
+  name: Air Quality MicroFilter kit
+  part_number:
+    src: karcher-pi-10080220-20261210
+    loc: line 73
+    quote:    9.840-551.0       Air Quality MicroFilter™ Kit for CLP12/ADM8/CDT7 Includes 2 Filters and Stainless Steel Bracket
+    v: 9.840-551.0
+    conf: high
+- kind: filter
+  name: Air Quality MicroFilter refill
+  part_number:
+    src: karcher-pi-10080220-20261210
+    loc: line 74
+    quote:    8.623-611.0       One Air Quality MicroFilter™ Refill for CLP12/ADM8/CDT7
+    v: 8.623-611.0
+    conf: high

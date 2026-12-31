@@ -1,0 +1,57 @@
+kind: model
+tier: A
+id: vacmaster-voc1210pf
+brand: vacmaster
+name: Vacmaster 12g Wet/Dry Vac
+model_number:
+  v: VOC1210PF
+  src: vacmaster-voc1210pf-oem-20261210
+  quote: '                VOC1210PF'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-voc1210pf-oem-20261210
+status: stub
+family: vacmaster-voc1210pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    src: vacmaster-voc1210pf-oem-20261210
+    loc: line 551
+    quote: ' 14        VCFF         Cartridge filter                  1'
+    v: VCFF
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-voc1210pf-oem-20261210
+    loc: line 553
+    quote: ' 16        VFF51        Foam Wet Filter                   1'
+    v: VFF51
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-voc1210pf-oem-20261210
+    loc: line 498
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-voc1210pf-oem-20261210
+    loc: line 499
+    quote: 3. Allow filter to air dry before installing and using again.
+specs:
+  tank_capacity_gal:
+    v: '12'
+    unit: gal
+    src: vacmaster-voc1210pf-oem-20261210
+    loc: line 10
+    quote: '                 12 Gallon'
+    conf: high
+    note: Nominal tank size.

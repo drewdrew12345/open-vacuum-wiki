@@ -1,0 +1,120 @@
+kind: model
+tier: A
+id: ecovacs-deebot-t30c
+brand: ecovacs
+family: ecovacs-deebot-t30c
+name: ECOVACS DEEBOT T30C
+model_number:
+  v: DEEBOT T30C
+  src: ecovacs-us-deebot-t30c-20261121
+  loc: p.1
+  quote: DEEBOT T30C Robot Vacuum & Mop for Pet Hair (Strong Suction, Tangle-Free, Auto-Empty)
+  conf: high
+  note: marketing name on a body line of the US shop page
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot Vacuum & Mop
+  src: ecovacs-us-deebot-t30c-20261121
+  loc: page title
+  quote: DEEBOT T30C Robot Vacuum & Mop for Pet Hair (Strong Suction, Tangle-Free, Auto-Empty) - ECOVACS US
+  conf: high
+  note: the page's own title names this robot and this form
+region: US
+aliases:
+- v: DLX71
+  src: ecovacs-manual-us-t30c
+  loc: line 1000
+  quote: ' Model                                                                                                    DLX71'
+  conf: high
+  note: regulatory model code on this line of the US instruction manual; the manual does not print the marketing name
+variants: []
+specs:
+  suction_pa:
+    v: '20000'
+    src: ecovacs-us-deebot-t30c-20261121
+    loc: lines 192 and 193, heading line 191, page title
+    quote: vacuum level（MAX）（Pa） 20000
+    conf: high
+    note: from the parameter table on ECOVACS's page for this robot
+    unit: Pa
+  battery:
+    v: 5200mAh
+    src: ecovacs-us-deebot-t30c-20261121
+    loc: line 107
+    quote: Equipped with a powerful 5200mAh battery, DEEBOT T30C delivers up to 180 minutes on a single charge of uninterrupted cleaning, covering large areas and ensuring your home is spotless with fewer charging breaks.
+    conf: high
+    note: same sentence as the runtime; the parameter table on this page prints 5200
+  runtime_min:
+    v: '180'
+    src: ecovacs-us-deebot-t30c-20261121
+    loc: line 107
+    quote: Equipped with a powerful 5200mAh battery, DEEBOT T30C delivers up to 180 minutes on a single charge of uninterrupted cleaning, covering large areas and ensuring your home is spotless with fewer charging breaks.
+    conf: high
+    unit: min
+    note: the sentence says up to 180 minutes; a separate footnote gives a quiet-mode figure and is not stored
+  charge_time_h:
+    v: '4.5'
+    src: ecovacs-us-deebot-t30c-20261121
+    loc: lines 208 and 209, heading line 191, page title
+    quote: charging time(H) 4.5
+    conf: high
+    note: from the parameter table on ECOVACS's page for this robot
+    unit: h
+consumables:
+- kind: bag
+  name: Dust bag
+  replacement_name:
+    v: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 88, fits line 89
+    quote: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- kind: filter
+  name: Filter
+  replacement_name:
+    v: Antibacterial Filter for T50 PRO OMNI/T50 OMNI/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 96, fits line 97
+    quote: Antibacterial Filter for T50 PRO OMNI/T50 OMNI/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- kind: mop_pad
+  name: Mopping pad
+  replacement_name:
+    v: Antibacterial Mop for T50 Family/T30 Family/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 108, fits line 109
+    quote: Antibacterial Mop for T50 Family/T30 Family/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+parts:
+- category: brush_roll
+  name: Main brush
+  replacement_name:
+    v: Anti-Tangle Main Brush for X8 PRO OMNI/T80 OMNI/T50 PRO OMNI/T50 OMNI/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 92, fits line 93
+    quote: Anti-Tangle Main Brush for X8 PRO OMNI/T80 OMNI/T50 PRO OMNI/T50 OMNI/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- category: other
+  name: Side brush
+  replacement_name:
+    v: ARClean Anti-Tangle Side Brush for T80 OMNI/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 104, fits line 105
+    quote: ARClean Anti-Tangle Side Brush for T80 OMNI/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-us-deebot-t30c-20261121
+- ecovacs-manual-us-t30c
+- ecovacs-help-us-deebot-t30c
+status: partial
+todo: []

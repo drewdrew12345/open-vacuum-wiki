@@ -1,0 +1,83 @@
+kind: model
+tier: B
+id: eureka-nec490bl
+brand: eureka
+name: Eureka Stylus Elite NEC490 Cordless Stick Vacuum With Self-Emptying Station NEC490BL
+model_number:
+  v: NEC490BL
+  src: eureka-auto-catalogue
+  loc: product Eureka Stylus Elite NEC490 Cordless Stick Vacuum With Self-Emptying Station
+  quote: 'sku: NEC490BL'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: eureka-auto-catalogue
+  loc: product Eureka Stylus Elite NEC490 Cordless Stick Vacuum With Self-Emptying Station
+  quote: 'title: Eureka Stylus Elite NEC490 Cordless Stick Vacuum With Self-Emptying Station'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+variants:
+- label: Purple
+  number:
+    v: NEC490SE
+    src: eureka-auto-catalogue
+    loc: product Eureka Stylus Elite NEC490 Cordless Stick Vacuum With Self-Emptying Station
+    quote: 'sku: NEC490SE'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+specs:
+  battery:
+    v: 29.6V
+    src: eureka-auto-nec490bl
+    loc: spec table
+    quote: 'Battery Voltage: 29.6V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: 'page also lists Battery Capacity: 8*2500mAh, Removable'
+  runtime_min:
+    v: '15'
+    unit: min
+    src: eureka-auto-nec490bl
+    loc: spec table
+    quote: 'Run Time: 15/30/60min'
+    conf: low
+    note: 'Doubtful: the page lists three run times, 15/30/60 min. 15 min is only the shortest.'
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Motor Power
+  value: 350W
+- label: Charging Time
+  value: 4–6h
+- label: LED Display Panel
+  value: 'Yes'
+- label: Dust Full Indication
+  value: 'Yes'
+- label: Dustbin Capacity
+  value: 0.6L
+- label: Separation
+  value: Single Cyclone
+- label: Nozzle
+  value: EBT19
+- label: Dust Collection Capacity
+  value: Dust Bag - 3L
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/stylus-elite-nec490
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEC490BL
+  - NEC490SE
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nec490bl
+status: stub

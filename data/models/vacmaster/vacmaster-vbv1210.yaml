@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: vacmaster-vbv1210
+brand: vacmaster
+name: Vacmaster 12-Gallon* 5 Peak HP† Wet/Dry Vacuum with Detachable Blower
+model_number:
+  v: VBV1210
+  src: vacmaster-vbv1210-oem-20261210
+  quote: '                       VBV1210'
+  conf: high
+  loc: line 13
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 125
+  quote: VBV1210 | 12g Wet/Dry Vac w/Detachable Blower
+  conf: high
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vbv1210-oem-20261210
+status: stub
+family: vacmaster-vbv1210-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Sleeve Filter
+  standard_fit:
+    src: vacmaster-vbv1210-oem-20261210
+    loc: line 192
+    quote: '                    G        Foam Sleeve Filter……..……...........1'
+    v: Foam Sleeve Filter
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vbv1210-oem-20261210
+    loc: line 197
+    quote: '                    L        Cartridge Filter…………………….….1'
+    v: Cartridge Filter
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 448
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 449
+    quote: 3. Allow filter to air dry before installing and using again.
+- task: Check the blower intake after use
+  steps:
+  - Unplug the unit before removing the power head. Clear debris from the underside of the blower.
+  - To clean the intake pad, take out the four screws and lift off the shield. Wash the foam pad in soapy water, let it dry and check its condition. Align the pad with the screw tabs and refit the shield with all four screws.
+  refs:
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 386
+    quote: After using the blower, examine the bottom of the blower for debris and blockages and remove if found. To
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 387
+    quote: 'clean the foam pad of the intake:'
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 390
+    quote: '  WARNING! ALWAYS DISCONNECT THE PLUG FROM THE POWER OUTLET BEFORE'
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 391
+    quote: '  REMOVING THE POWER HEAD FROM THE CONTAINER.'
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 393
+    quote: 1. Verify that the power cord is disconnected from the outlet. (fig.1)
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 394
+    quote: 2. Remove the four screws holding the intake shield and lift off the shield. (fig.2)
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 395
+    quote: 3. Remove the foam pad from the blower and clean the foam pad with soapy water and allow to dry. (fig. 3)
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 396
+    quote: 4. Check the foam pad for reuse. If you need to replace the foam pad consult the parts list of the manual.
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 397
+    quote: 5. Replace the foam pad on to the blower aligning the wholes to the screw tabs. (fig. 4)
+  - src: vacmaster-vbv1210-oem-20261210
+    loc: line 398
+    quote: 6. Reinstall the intake shield and the four screws. (fig. 5)
+specs:
+  tank_capacity_gal:
+    v: '12'
+    unit: gal
+    src: vacmaster-vbv1210-oem-20261210
+    loc: line 11
+    quote: '                      12 Gallon'
+    conf: high
+    note: Nominal tank size.

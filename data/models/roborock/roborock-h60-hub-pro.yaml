@@ -1,0 +1,85 @@
+kind: model
+tier: A
+id: roborock-h60-hub-pro
+brand: roborock
+name: Roborock H60 Hub Pro Cordless Stick Vacuum Cleaner
+model_number:
+  v: H60 Hub Pro
+  src: roborock-live-h60-hub-pro-20261211
+  loc: line 320
+  quote: The Roborock H60 Hub Pro features a 5-stage filtration syystem that captures up to 99.95% of microdust particles as small as 0.3 microns, releasing cleaner air into your home.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: roborock-live-h60-hub-pro-20261211
+  loc: page title
+  quote: Roborock H60 Hub Pro Cordless Stick Vacuum Cleaner | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '3.92'
+    unit: lb
+    src: roborock-auto-h60-hub-pro
+    loc: line 371, model line 224
+    quote: 'Net Weight: 3.92 lbs'
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: roborock-auto-h60-hub-pro
+    loc: line 373, model line 224
+    quote: 'Charging Time: 3 Hours'
+    conf: high
+listed_attributes:
+- label: Retail Packaging Dimensions
+  value: 36.9 × 15.1 × 14.5 inches
+- label: Filter Efficiency
+  value: 99.95%
+- label: Suction Power
+  value: 170 AW
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-h60-hub-pro
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - H60 Hub Pro
+sources:
+- roborock-auto-catalogue
+- roborock-auto-h60-hub-pro
+- roborock-live-h60-hub-pro-20261211
+status: stub
+family: roborock-h60-hub-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Disposable dust bags, 3-pack
+  part_number:
+    v: RR-CD0-H60HubUltra-M03
+    src: roborock-auto-catalogue
+    loc: store record 8016143351926
+    quote: RR-CD0-H60HubUltra-M03
+    conf: high
+  replacement_name:
+    v: Roborock 3 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner
+    src: roborock-auto-catalogue
+    loc: store record 8016143351926
+    quote: Roborock 3 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner
+    conf: high
+- kind: bag
+  name: Disposable dust bags, 12-pack
+  part_number:
+    v: RR-CD0-H60HubPro-M12
+    src: roborock-auto-catalogue
+    loc: store record 8016147972214
+    quote: RR-CD0-H60HubPro-M12
+    conf: high
+  replacement_name:
+    v: Roborock 12 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner
+    src: roborock-auto-catalogue
+    loc: store record 8016147972214
+    quote: Roborock 12 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner
+    conf: high

@@ -1,0 +1,269 @@
+kind: model
+id: roborock-f25-ace-combo
+brand: roborock
+family: roborock-f25-ace-combo
+name: Roborock F25 ACE Combo
+model_number:
+  v: WD5M6A
+  src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+  loc: line 149
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD5M6A'
+  conf: high
+  note: regulatory model printed on the same line as the machine type
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry Vacuum Cleaner
+  src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+  loc: line 149
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD5M6A'
+  conf: high
+  note: machine type printed on the same line as this model
+region: US
+aliases:
+- v: F25 ACE Combo
+  src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+  loc: line 1
+  quote: Roborock F25 ACE Combo
+  conf: high
+  note: cover name of this manual
+variants: []
+specs:
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 529
+    quote: '      motorized mini-brush.                                       21.6 VDC/6 A'
+    conf: high
+    note: The value sits in the right-hand column of the page, under Detachable Suction Unit (lines 524–534).
+  battery:
+    v: 21.6 V/4000 mAh lithium-ion
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 532
+    quote: '                                                                  21.6 V/4000 mAh (TYP)'
+    conf: high
+    note: The value sits in the right-hand column of the page, under Detachable Suction Unit (lines 524–534).
+consumables:
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock washable filter replacement
+    src: amazon-replacement-roborock-f25-filter-20261229
+    loc: line 212
+    quote: 'Compatible Model: This roborock washable filter replacement is compatible with Roborock F25/ F25 LT/ F25 RT/ F25 ACE/ F25 ALT/ F25 ACE Combo and F25 Combo Cordless Wet Dry Vacuum Cleaner.'
+    conf: high
+    note: Roborock lists F25 ACE Combo by name. The US manual names F25 ACE Combo on line 1 and identifies the vacuum as WD5M6A on line 149.
+parts: []
+issues:
+- symptom: Weak suction
+  causes:
+  - cause: Full dustbin or clogged filter
+    fix: Turn off the vacuum, unplug the charging dock and disconnect the removable suction unit. Follow the manual to clean the dustbin and filter. Never rinse the dustbin or main unit.
+  - cause: Blocked cleaning head
+    fix: Turn off the vacuum, unplug the charging dock and disconnect the removable suction unit. Follow the manual to clear debris from the cleaning head.
+  notes: The brush can start unexpectedly. Keep the power off and keep fingers away from openings and moving parts.
+  refs:
+  - quote: Reduced suction force.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 604
+  - quote: '                                            • The dustbin is full or a filter is clogged. Use after cleaning the dustbin and the filter.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 603
+  - quote: '                                            • The cleaning head is clogged. Remove any stuck objects from it.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 605
+  - quote: • Brush may start unexpectedly. To reduce the risk of injury from moving parts, keep the power off before cleaning or servicing.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 61
+  - quote: • Keep hair, loose clothing, fingers, and all parts of body away from openings and moving parts.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 62
+  - quote: • The product must be powered off or stopped running,
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 458
+  - quote: '  and the charging dock unplugged before you clean or'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 459
+  - quote: '  maintain them.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 460
+  - quote: • Turn off all controls before unplugging.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 91
+  - quote: • El cepillo puede ponerse en funcionamiento de manera inesperada. Para reducir el riesgo de que se produzcan lesiones por piezas móviles,
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 1354
+  - quote: '  desconecte la unidad de succión extraíble antes del mantenimiento.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 1355
+  - quote: 'Note: Do not rinse the main unit or dustbin to avoid'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 515
+  - quote: damaging the electrical parts inside.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 516
+- symptom: Won’t start and the LED display stays dark
+  causes:
+  - cause: Low battery
+    fix: Charge the vacuum on its specified dock before trying again.
+  notes: The US WD5M6A uses the MDS14LRR charging dock. Charge indoors on a dry surface between 4°C and 40°C. Handle the cord, plug and terminals only with dry hands.
+  refs:
+  - quote: The LED display does not light up and the
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 570
+  - quote: '                                            • Low battery level. Charge it before use.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 571
+  - quote: vacuum cleaner cannot start.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 572
+  - quote: '                                                               Dock Charger Model: MDS14LRR'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 151
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 68
+  - quote: '  when used with another battery pack.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 69
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 48
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 58
+  - quote: '  Battery pack charging temperature                                                          4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 123
+- symptom: Cannot connect to Wi-Fi
+  causes:
+  - cause: Weak signal
+    fix: Move the vacuum to a spot with better Wi-Fi reception.
+  - cause: Wi-Fi is disabled
+    fix: Reset Wi-Fi on the vacuum and try again.
+  - cause: Connection error
+    fix: Reset Wi-Fi on the vacuum, install the latest version of the app and try again.
+  notes: If the connection fails unexpectedly, contact Roborock customer service for help checking the router settings.
+  refs:
+  - quote: Unable to connect to WiFi.                  • Abnormal WiFi connection. Reset the WiFi, download the latest app version and retry.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 592
+  - quote: '                                            • WiFi disabled. Reset the WiFi and try again.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 590
+  - quote: '                                            • Poor WiFi signal. Make sure that the vacuum cleaner is placed in an area with better WiFi.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 591
+  - quote: '                                            • Unable to connect to WiFi abruptly. There may be an error with your router settings.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 593
+  - quote: '                                              Contact Roborock customer service for help with troubleshooting.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 594
+- symptom: Cleaning solution produces too much foam
+  causes:
+  - cause: Too much cleaning solution
+    fix: Check how much solution you used. Add compatible solution only through the cleaning solution refill port (A1-12). Close the cap after filling.
+  - cause: An unsuitable cleaning product
+    fix: Use only cleaning solutions Roborock recommends for the F25 ACE Combo. Keep disinfectant out of the clean tank and off the floor.
+  refs:
+  - quote: Cleaning creates a lot of foam.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 578
+  - quote: '                                            • Do not add any disinfectant to the clean tank or spray it on the floor. Only use cleaning'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 576
+  - quote: '                                              solutions recommended by Roborock in the clean tank. Otherwise, it may cause damage'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 577
+  - quote: '                                              to the product.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 579
+  - quote: '                                            • Do not over-add the recommended cleaning solution.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 580
+  - quote: A1-11—Clean Tank Refill Port
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 245
+  - quote: A1-12—Cleaning Solution Refill Port
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 247
+  - quote: C1-3—Open the cap of the cleaning solution
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 313
+  - quote: '     refill port, add compatible cleaning'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 315
+  - quote: '     solution, and then close the cap.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 317
+maintenance:
+- task: Leave holiday mode
+  steps:
+  - In holiday mode the LED dims and cleaning stops. Wi-Fi remote control also stops. Take the wet and dry vacuum off the dock and hold the Power button for 10 seconds.
+  - Turn off all controls. With dry hands, grasp the plug to disconnect the power cord, then plug it back in.
+  refs:
+  - quote: In holiday mode the device will switch to Low Power mode to minimize power consumption. This includes dimming of the LED indicator, and
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 630
+  - quote: the stopping of all non-charging related functions including cleaning, remote control over WiFi, and more.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 631
+  - quote: 'To deactivate holiday mode, you need two steps:'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 635
+  - quote: 1. Remove the wet and dry vacuum cleaner from the charging dock and press and hold the Power button for 10 seconds.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 636
+  - quote: 2. Unplug the power cord and reconnect.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 637
+  - quote: • Turn off all controls before unplugging.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 91
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 57
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 58
+- task: Plan battery charging for long storage
+  steps:
+  - For the US WD5M6A, use only the MDS14LRR dock. Charge indoors on a dry surface at 4°C to 40°C. Handle the cord and plug with dry hands.
+  - Before a long break, charge the cleaner fully and switch it off. Follow the manual’s storage instructions and choose a cool, dry place.
+  - Set a reminder to recharge at least once every three months while the cleaner is in storage. This helps prevent deep discharge.
+  refs:
+  - quote: • If left unused for a long period, please store the cleaner in a cool and dry place afer having it fully charged and switched oﬀ, charge it at
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 118
+  - quote: '  least every three months to avoid the battery being over discharged.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 119
+  - quote: '                                                               Dock Charger Model: MDS14LRR'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 151
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 68
+  - quote: '  when used with another battery pack.'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 69
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 48
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 58
+  - quote: '  Battery pack charging temperature                                                          4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-oem-f25-ace-combo-wd5m6a-20261121
+    loc: line 123
+inherit_from_family: false
+accuracy: sourced
+sources:
+- roborock-oem-f25-ace-combo-wd5m6a-20261121
+- roborock-auto-parts
+- amazon-replacement-roborock-f25-filter-20261229
+status: partial
+todo: []
+tier: A

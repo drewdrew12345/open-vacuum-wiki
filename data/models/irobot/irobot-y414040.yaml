@@ -1,0 +1,89 @@
+kind: model
+tier: A
+id: irobot-y414040
+brand: irobot
+family: irobot-y414040
+name: iRobot Roomba 115 Combo Robot Y414040
+model_number:
+  v: Y414040
+  src: irobot-de-y414040-20261230
+  loc: line 72
+  quote: Artikelnr. Y414040 y414040
+  conf: high
+type: robot
+type_basis:
+  v: Combo Roboter
+  src: irobot-de-y414040-20261230
+  loc: line 70, iRobot article 72
+  quote: Roomba® 115 Combo Roboter – Schwarz
+  conf: high
+  note: "Black version."
+region: DE
+aliases:
+- v: Y414240
+  src: irobot-de-y414240-20261230
+  loc: line 72, iRobot article 72
+  quote: Artikelnr. Y414240 y414240
+  conf: high
+  note: "The black and white versions have different item numbers."
+specs:
+  weight_kg:
+    v: '2,15'
+    src: irobot-de-y414040-20261230
+    loc: line 175, iRobot article 72
+    quote: 'Gewicht des Roboters (kg): 2,15'
+    conf: high
+    unit: kg
+    note: "Robot only."
+  dimensions:
+    v: 29,8 (L) x 30,3 (B) x 7,89 (H)
+    src: irobot-de-y414040-20261230
+    loc: line 176, iRobot article 72
+    quote: 'Abmessungen des Roboters (cm): 29,8 (L) x 30,3 (B) x 7,89 (H)'
+    conf: high
+    note: "Robot length × width × height in centimetres."
+  battery:
+    v: Lithium-Ionen
+    src: irobot-de-y414040-20261230
+    loc: line 177, iRobot article 72
+    quote: 'Akkutyp: Lithium-Ionen'
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- irobot-de-y414040-20261121
+- irobot-de-y414240-20261121
+- irobot-de-y414040-20261118
+- irobot-de-y414240-20261118
+- irobot-de-y414040-20261230
+- irobot-de-y414240-20261230
+- irobot-part-4860281-20261230
+- irobot-part-4860282-20261230
+- irobot-part-4860284-20261230
+status: partial
+consumables:
+- kind: filter
+  name: Filter, 3 per pack
+  part_number:
+    v: '4860281'
+    src: irobot-part-4860281-20261230
+    loc: line 115, fit name line 142
+    quote: 'Item # 4860281 4860281'
+    conf: high
+- kind: mop_pad
+  name: Mop pads, 3 per pack
+  part_number:
+    v: '4860282'
+    src: irobot-part-4860282-20261230
+    loc: line 115, fit name line 140
+    quote: 'Item # 4860282 4860282'
+    conf: high
+parts:
+- name: Multi-surface bristle brush
+  category: brush_roll
+  part_number:
+    v: '4860284'
+    src: irobot-part-4860284-20261230
+    loc: line 115, fit name line 142
+    quote: 'Item # 4860284 4860284'
+    conf: high

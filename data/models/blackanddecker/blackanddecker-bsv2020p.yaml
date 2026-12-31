@@ -1,0 +1,133 @@
+kind: model
+tier: B
+id: blackanddecker-bsv2020p
+brand: blackanddecker
+name: BLACK+DECKER POWERSERIES Extreme Cordless Pet Hair Stick Vacuum Cleaner, Purple BSV2020P
+model_number:
+  v: BSV2020P
+  src: blackanddecker-auto-bsv2020p
+  loc: line 279
+  quote: BSV2020P
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: blackanddecker-auto-bsv2020p
+  loc: line 362
+  quote: (1) BSV2020P Stick Vacuum. (1) Washable Filter (BSVF1) + Pre-Filter. (1) Removable Battery. (1) 3In1 Multiway Charger + Wall Mount. (1) Crevice Attachment With Flip Out Brush. (1) Low Profile Pet Accessory. (1) Accessory Holder.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bsv2020p
+    loc: lines 311 and 312, model line 288
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '10.8'
+    unit: lb
+    src: blackanddecker-auto-bsv2020p
+    loc: lines 333 and 334, model line 288
+    quote: 'Weight: 10.8 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '55'
+    unit: min
+    src: blackanddecker-auto-bsv2020p
+    loc: lines 349 and 350, model line 288
+    quote: 'Run Time: 55 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Up to 55 minutes in standard mode using the hand vacuum without accessories.
+  dust_cup_capacity:
+    v: '750'
+    unit: ml
+    src: blackanddecker-auto-bsv2020p
+    loc: lines 353 and 354, model line 288
+    quote: 'Dustbin Capacity: 750 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '20'
+    unit: V
+    src: blackanddecker-auto-bsv2020p
+    loc: lines 337 and 338, model line 288
+    quote: 'Voltage: 20 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Initial maximum without a load. Nominal battery voltage is 18 V.
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: BSVF1
+    src: blackanddecker-auto-bsv2020p
+    loc: line 352
+    quote: BSVF1
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Battery Qty
+  value: '1'
+- label: Battery Amp Hours
+  value: 2 Ah
+- label: Charger Included
+  value: 'Yes'
+- label: Charger Type
+  value: Wall Mountable Charging Base
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911646710
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 27.9 IN
+- label: Length
+  value: 12.4 IN
+- label: Width
+  value: 6.3 IN
+- label: Watt Hours
+  value: '40'
+- label: Crevice Tools
+  value: 'Yes'
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris, Pet Hair
+- label: Anti-tangle Bar
+  value: 'Yes'
+- label: Upholstery Brush
+  value: 'Yes'
+- label: Converts To Handheld
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bsv2020p
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BSV2020P
+sources:
+- blackanddecker-auto-bsv2020p
+- blackanddecker-auto-catalogue
+status: partial

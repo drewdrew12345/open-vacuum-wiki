@@ -1,0 +1,113 @@
+kind: model
+tier: A
+id: midea-mvc-s8-plus
+brand: midea
+name: Midea MVC-S8+
+model_number:
+  v: MVC-S8+
+  src: midea-mvc-s8-plus-manual-20261218
+  loc: line 1
+  quote: MVC-S8+
+  conf: high
+type: robot
+type_basis:
+  v: ROBOT
+  src: midea-mvc-s8-plus-manual-20261218
+  loc: lines 1 and 2
+  quote: MVC-S8+
+  conf: high
+sources:
+- midea-manualslib-vacuum-cleaner
+- midea-mvc-s8-plus-manual-20261218
+status: stub
+family: midea-mvc-s8-plus-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  battery:
+    v: Li-ion, DC 14.4 V, 5200 mAh
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 135
+    quote: '                                                                       (Battery pack type: Li-ion, DC 14.4 V, 5200 mAh)'
+    conf: high
+    note: Battery pack of the robot. The host voltage, power, and watt-hour rows share a line with another column, so they are not stored.
+  voltage_v:
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 193
+    quote: '    18. After extended periods of storage, it may be necessary to            3. Host Rated Voltage: 14.4 V'
+    v: '14.4'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 194
+    quote: '        charge and discharge the batteries several times to obtain           4. Host Rated Power: 55 W'
+    v: '55'
+    conf: high
+    unit: W
+  battery_wh:
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 210
+    quote: '        retain sufficient power before storage.  throughout   the EU.        10.Battery Capacity: 5200mAh 74.88Wh'
+    v: '74.88'
+    conf: high
+    unit: Wh
+consumables:
+- kind: filter
+  name: Filter assembly
+  standard_fit:
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 703
+    quote: '                               Filter assembly   Dust box   Filter cotton Filter assembly'
+    v: Filter assembly
+    conf: high
+- kind: filter
+  name: Filter cotton
+  standard_fit:
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 703
+    quote: '                               Filter assembly   Dust box   Filter cotton Filter assembly'
+    v: Filter cotton
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  standard_fit:
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 724
+    quote: '                                                                                                       Mop Cloth'
+    v: Mop Cloth
+    conf: high
+- kind: bag
+  name: Dust collector station bag
+  standard_fit:
+    src: midea-mvc-s8-plus-manual-20261218
+    loc: line 838
+    quote: '     Replacement of dust bag for the dust collector station (monthly replacement recommended)'
+    v: dust bag
+    conf: high
+maintenance:
+- task: Clean the dust box filters
+  steps:
+  - Let the dust box, filter assembly and filter cotton dry completely before reinstalling them. Close the rear cover and check the fit.
+  refs:
+  - src: midea-mvc-s8-plus-manual-20261218
+    loc: line 689
+    quote: '                                                              dust box, filter'
+  - src: midea-mvc-s8-plus-manual-20261218
+    loc: line 690
+    quote: '                                                           assembly, and filter'
+  - src: midea-mvc-s8-plus-manual-20261218
+    loc: line 691
+    quote: '                                                        cotton; after cleaning and'
+  - src: midea-mvc-s8-plus-manual-20261218
+    loc: line 692
+    quote: '                                                       drying completely, re-install'
+  - src: midea-mvc-s8-plus-manual-20261218
+    loc: line 693
+    quote: '                                                     them, and close the rear cover,'
+  - src: midea-mvc-s8-plus-manual-20261218
+    loc: line 694
+    quote: '                                                    check whether it is installed in'
+  - src: midea-mvc-s8-plus-manual-20261218
+    loc: line 695
+    quote: '                                                                   place;                           5. Clean dust from the dust collection port of the dust box.'

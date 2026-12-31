@@ -1,0 +1,169 @@
+kind: model
+id: lindhaus-lw38-carpet-cleaner
+brand: lindhaus
+family: lindhaus-lw38-cc
+name: Lindhaus LW38 Carpet Cleaner
+model_number:
+  v: LW38 Carpet Cleaner
+  src: lindhaus-lw38-carpet-cleaner-oem-20261210
+  quote: LW38 Carpet Cleaner is an advanced professional solution for deep cleaning of carpet and synthetic fiber carpets.
+  conf: high
+  loc: line 107
+  note: Line on the manufacturer page that names this model.
+type: carpet_cleaner
+subtype: roller
+use_surface:
+- carpet
+- rugs
+- upholstery
+- stairs
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- lindhaus-us-lw38-carpet-cleaner
+- lindhaus-us-lw38-carpet-cleaner-20261209
+- lindhaus-lw38-carpet-cleaner-oem-20261210
+- lindhaus-lw38-carpet-cleaner-guide-20261230-651
+status: stub
+todo:
+- 'Detergent dosing: 26 ml Lindhaus Textile (see chemical page lindhaus-textile). No heater mentioned: water-rinse (injection/extraction) with heat unknown, not hot-water extraction.'
+- 'Unverified: no single stored line names only this model, so this page is not Tier A.'
+tier: A
+type_basis:
+  v: Carpet Cleaner
+  src: lindhaus-lw38-carpet-cleaner-oem-20261210
+  loc: line 107
+  quote: LW38 Carpet Cleaner is an advanced professional solution for deep cleaning of carpet and synthetic fiber carpets.
+  conf: high
+  note: The same line names the machine form.
+specs:
+  cord_length_ft:
+    v: '41'
+    unit: ft
+    src: lindhaus-us-lw38-carpet-cleaner
+    loc: line 121, model line 95
+    quote: Power cord length     41 ft
+    conf: high
+  airflow_cfm:
+    v: '89.3'
+    unit: CFM
+    src: lindhaus-us-lw38-carpet-cleaner
+    loc: line 123, model line 95
+    quote: Air flow     89.3 CFM
+    conf: high
+  sound_dba:
+    v: '70'
+    unit: dB(A)
+    src: lindhaus-us-lw38-carpet-cleaner
+    loc: line 128, model line 95
+    quote: Noise level     70 dB(A)
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter
+  replacement_name:
+    v: Exhaust filter
+    conf: high
+    src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 758
+    quote: LW 7    Front bumper 38                LW 57   Exhaust filter                     LW 96    Side wheel                   Grey SOFT brush roller (standard)
+- kind: filter
+  name: Pump protection filters, pack of 10
+  replacement_name:
+    v: Filter prot. Pump (10pcs.)
+    conf: high
+    src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 765
+    quote: LW 20   Filter prot. Pump (10pcs.)     LW 64   Internal tube with gasket          LW 103   Screw 3,5x13 IX (20pcs.)
+- kind: filter
+  name: Motor filter
+  replacement_name:
+    v: Motor filter
+    conf: high
+    src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 770
+    quote: LW 27   Motor filter                   LW 69   Latch kit filter hous.             LW 108   Screw 3,5x22 (20pcs.)
+maintenance:
+- task: Wash and rinse the tanks
+  steps:
+  - Unplug the machine. Release the front and rear levers to separate the tank from the filter housing.
+  - Use room-temperature water and a nonabrasive sponge inside the tank. Rinse both the clean and dirty water compartments well.
+  refs:
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 511
+    quote: '  ALWAYS DISCONNECT                       STACCARE SEMPRE LA                        DAS NETZKABEL IMMER                        DEBRANCHER TOUJOURS                        DESCONECTE SIEMPRE EL'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 512
+    quote: '   THE POWER CORD                         SPINA DALLA PRESA DI                      AUS DER STECKDOSE                                 LE CABLE                            CABLE ANTES DE LLEVAR'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 513
+    quote: '  BEFORE PERFORMING                        CORRENTE PRIMA DI                        ZIEHEN, WENN DIE                           D’ALIMENTATION AVANT                         A CABO CUALQUIER'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 514
+    quote: '     ANY MACHINE                           ESEGUIRE QUALSIASI                       MASCHINE WEGGERÄUMT                            TOUT TRAVAUX                              MANTENIMIENTO'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 515
+    quote: '     MAINTENANCE.                            MANUTENZIONE.                          ODER GEWARTET WIRD.                             D’ENTRETIEN.'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 539
+    quote: Unhook the front and rear levers      Sganciare le leve davanti e dietro e          Haken Sie den vorderen und hinteren        Relâchez les leviers à l’avant et à        Suelte las palancas delante y detrás y
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 540
+    quote: and separate the tank from the        separare il serbatio dal portafiltro.         Hebel aus und trennen Sie den Tank         l’arrière et séparez le réservoir du       separe el tanque del portafiltros.
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 541
+    quote: filterhousing.                                                                      vom Filtergehäuse.                         porte-filtre.
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 545
+    quote: Wash the inside of the tank with      Lavare l’interno del serbatioio con           Das Innere des Tanks mit                   Laver l’intérieur du réservoir à l’eau     Limpiar el interior del depósito con
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 546
+    quote: room temperature water and a non      acqua a temperatura ambiente e                Raumtemperatur-Wasser und mit Hilfe        à température ambiante à l’aide            agua a temperatura ambiental con
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 547
+    quote: abrasive sponge.                      l’aiuto di una spugna non abrasiva.           eines scheuerfreien Schwamms               d’une éponge non abrasive.                 una esponja no abrasiva.
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 549
+    quote: Rinse well both the clean water       Risciacquare bene entrambi i serbatoi         Den Reinwasser- und den                    Rincer bien les deux réservoirs d’eau      Enjuague bien ambos depósitos de
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 550
+    quote: and the dirty water tank.             di acqua pulita e di recupero.                Schmutzwasserbehälter gut ausspülen.       propre et de récupération.                 agua limpia y de recuperación.
+- task: Wash the suction nozzle after each use
+  steps:
+  - Remove the water tank and take off the suction nozzle. Wash the nozzle in cold water after each use. Wipe the top cover and nozzle area with a damp, nonabrasive sponge.
+  - Check for wear if the machine no longer dries well.
+  refs:
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 582
+    quote: '     Disassemble and wash the suction      macchina.                                   Geräts.                                   d’aspiration après chaque utilisation    succión después de cada uso de la'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 583
+    quote: '     nozzle after each use of the                                                                                                de la machine.                           máquina.'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 584
+    quote: '     machine.                              La bocchetta è sottoposta ad usura per      Die Düse unterliegt einem Verschleiß,'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 591
+    quote: '     A nozzle that is too worn does        Bocchetta troppo usurata non                Eine zu abgenutzte Düse garantiert        Une suceur trop usée ne garantit       Una boquilla demasiado'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 592
+    quote: '     not guarantee good drying.            garantisce una buona asciugatura.           keine gute Trocknung.                     pas un bon séchage.                    desgastada no garantiza un buen'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 595
+    quote: '     After remouving the water tank,       Dopo aver smontato serbatoio, togliete      Nachdem der Tank abmontiert wurde,        Après avoir démonter le réservoir,     Después de desmontar el depósito,'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 596
+    quote: '     remove the suction nozzle and         la bocchetta aspirante e lavartela con      die Saugdüsengruppe entfernen und         enlever les suceur aspirant et les     quiten las boquillas de aspiración y'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 597
+    quote: '     wash it with cold water, using a      acqua fredda corrente. Pulite bene la       unter fliessendem kalten Wasser           laver à l’eau courante. Laver bien la  límpienlas con agua fría corriente.'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 598
+    quote: '     humid non abrasive sponge clean       copertura superiore e tutta la zona         auswaschen. Reinigen Sie die obere        couverture supérieure et toute la zone Limpien bien la cobertura superior y'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 599
+    quote: '     well the upper cover and the whole    bocchette con una spugna umida non          Abdeckung und die ganze Düsenzone         suceur avec une éponge humide non toda la zona boquillas con una'
+  - src: lindhaus-lw38-carpet-cleaner-guide-20261230-651
+    loc: line 600
+    quote: '     nozzle area.                          abrasiva.                                   mit einem feuchten, scheuerfreien         abrasive.                              esponja húmeda no abrasiva.'

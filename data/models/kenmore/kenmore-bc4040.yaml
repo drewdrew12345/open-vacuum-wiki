@@ -1,0 +1,86 @@
+kind: model
+id: kenmore-bc4040
+brand: kenmore
+family: kenmore-bc-series
+name: Kenmore BC4040
+model_number:
+  v: BC4040
+  src: kenmore-bc4040-manual
+  quote: 'Model/Modelo/Modèle: BC4040'
+  conf: high
+  loc: line 11
+type: canister
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: Belt (US)
+  part_number:
+    src: kenmore-bc4040-manual
+    loc: line 180
+    quote: ' Belt                                  53013                -'
+    v: '53013'
+    conf: high
+- kind: bag
+  name: Dust Bag (2-pack) (US)
+  part_number:
+    src: kenmore-bc4040-manual
+    loc: line 181
+    quote: ' Dust Bag (2-pack)                     53291                -'
+    v: '53291'
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack) (US)
+  part_number:
+    src: kenmore-bc4040-manual
+    loc: line 182
+    quote: ' Dust Bag (6-pack)                     53292             63292'
+    v: '53292'
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack) (Canada)
+  part_number:
+    src: kenmore-bc4040-manual
+    loc: line 182
+    quote: ' Dust Bag (6-pack)                     53292             63292'
+    v: '63292'
+    conf: high
+- kind: filter
+  name: HEPA Media Exhaust Filter (US)
+  part_number:
+    src: kenmore-bc4040-manual
+    loc: line 183
+    quote: ' HEPA Media Exhaust Filter           591040103              -'
+    v: '591040103'
+    conf: high
+- kind: filter
+  name: Motor Safety Filter (US)
+  part_number:
+    src: kenmore-bc4040-manual
+    loc: line 184
+    quote: ' Motor Safety Filter                   81002                -'
+    v: '81002'
+    conf: high
+parts:
+- category: brush_roll
+  name: PowerMate® Brushroll Assembly (US)
+  part_number:
+    src: kenmore-bc4040-manual
+    loc: line 185
+    quote: ' PowerMate® Brushroll Assembly       591005159              -'
+    v: '591005159'
+    conf: high
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-bc4040-manual
+    loc: line 706
+    quote: '                                                      NEVER REUSE A DUST BAG. Very fine'
+inherit_from_family: false
+sources:
+- kenmore-bc4040-manual
+status: stub

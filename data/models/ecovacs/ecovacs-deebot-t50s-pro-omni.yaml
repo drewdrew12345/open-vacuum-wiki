@@ -1,0 +1,121 @@
+kind: model
+tier: A
+id: ecovacs-deebot-t50s-pro-omni
+brand: ecovacs
+name: ECOVACS DEEBOT T50S PRO OMNI
+model_number:
+  v: DEEBOT T50S PRO OMNI
+  src: ecovacs-wayback-id-us-deebot-t50s-pro-omni-20260611
+  quote: The DEEBOT T50S PRO OMNI's high-speed motor and straight-through Product design deliver Maximum 25000Pa of powerful suction, efficiently removing dust and dirt from carpets and floors for a deep, thorough clean.
+  conf: high
+  loc: line 71
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: ecovacs-wayback-id-us-deebot-t50s-pro-omni-20260611
+  loc: page title
+  quote: DEEBOT T50S PRO OMNI Robot Vacuum and Mop(25,000 Pa,TruEdge 2.0, AIVI 3D) - ECOVACS US
+  conf: high
+sources:
+- ecovacs-wayback-us-t50s-pro-omni-20260606
+- ecovacs-wayback-id-us-deebot-t50s-pro-omni-20260611
+- ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+status: stub
+family: ecovacs-deebot-t50s-pro-omni-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  suction_pa:
+    v: 25000
+    unit: Pa
+    src: ecovacs-wayback-id-us-deebot-t50s-pro-omni-20260611
+    loc: line 71
+    quote: The DEEBOT T50S PRO OMNI's high-speed motor and straight-through Product design deliver Maximum 25000Pa of powerful suction, efficiently removing dust and dirt from carpets and floors for a deep, thorough clean.
+    conf: medium
+consumables:
+- kind: mop_pad
+  name: Washable mop pad
+  standard_fit:
+    v: Washable Mopping Pad
+    conf: high
+    src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 339
+    quote: '                                                                                                                                                                Washable Mopping Pad                   /                  Every 1-2 months'
+  interval:
+    v: 1-2 months
+    conf: high
+    src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 339
+    quote: '                                                                                                                                                                Washable Mopping Pad                   /                  Every 1-2 months'
+- kind: bag
+  name: Station dust bag
+  standard_fit:
+    v: Dust Bag
+    conf: high
+    src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 341
+    quote: 2. Starting Cleaning                                                                                                                                                   Dust Bag                        /                  When App prompts
+- kind: filter
+  name: Dust bin filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 347
+    quote: '                                                                                              and hold                                                                   Filter                Every 1 week               Every 3-6 months    2. Open the filter net and remove the filter.'
+  interval:
+    v: 3-6 months
+    conf: high
+    src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 347
+    quote: '                                                                                              and hold                                                                   Filter                Every 1 week               Every 3-6 months    2. Open the filter net and remove the filter.'
+maintenance:
+- task: Wash the bin and filter
+  steps:
+  - The US guide calls for weekly filter cleaning. Rinse the bin and filter with clean water, then shake off the drops. Do not scrub the filter with a brush or by hand.
+  - Wait until the filter is fully dry before reuse. Replace it every 3–6 months.
+  refs:
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 347
+    quote: '                                                                                              and hold                                                                   Filter                Every 1 week               Every 3-6 months    2. Open the filter net and remove the filter.'
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 378
+    quote: 4. Rinse the dust bin and filter with water and                          3 Main Brush and Side Brush             4. Install Comb Teeth, Main Brush and Main Brush Cover                       4 Other Components
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 379
+    quote: shake off the water droplets.
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 389
+    quote: • Rinse with clean water as shown in the figure.
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 390
+    quote: • Do not brush or scrub the filter element by hand.                      2. Take out and clean the main brush.
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 409
+    quote: 'Note: Please ensure the filter element is completely dry before use.'
+- task: Service the brushes
+  steps:
+  - Clean the side brush every two weeks and replace it every 3–6 months. Clean the main brush weekly and replace it every 6–12 months.
+  refs:
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 343
+    quote: • During sweeping and mopping, DEEBOT can recognize the floor                 the button on DEEBOT for 3 s, to allow DEEBOT to dock for charg-                        Side Brush              Every 2 weeks               Every 3-6 months
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 345
+    quote: ' carpet, without requiring manual disassembly of the mopping pad or                                                                                                   Main Brush               Every 1 week               Every 6-12 months'
+- task: Maintain the station
+  steps:
+  - Clean the dirty water tank and dust collection compartment monthly. Clean the fresh water tank every three months. Change the dust bag when prompted by the app.
+  refs:
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 341
+    quote: 2. Starting Cleaning                                                                                                                                                   Dust Bag                        /                  When App prompts
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 362
+    quote: '                                                                                                                                                                   Clean Water Tank           Every 3 months                      /           3. Clean the dust from both sides of the filter net.'
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 364
+    quote: '                                                                                                                                                                    Dirty Water Tank          Every 1 month                       /'
+  - src: ecovacs-deebot-t50s-pro-omni-guide-20261230-226
+    loc: line 366
+    quote: '                                                                                                                                                                 Dust Collection Cabin        Every 1 month                       /'

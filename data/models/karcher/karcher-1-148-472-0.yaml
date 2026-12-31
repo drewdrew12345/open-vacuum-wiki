@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: karcher-1-148-472-0
+brand: karcher
+name: Kärcher NT 50/1 Mwf 1.148-472.0
+model_number:
+  v: 1.148-472.0
+  src: karcher-pi-11484720-20261211
+  loc: line 8
+  quote: Order no.                                      1.148-472.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaners
+  src: karcher-pi-11484720-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                      1.148-472.0
+  conf: high
+family: karcher-1-148-472-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-11484720
+- karcher-pi-11484720-20261211
+specs:
+  voltage_v:
+    v: '230'
+    unit: V
+    src: karcher-pi-11484720-20261211
+    loc: line 21
+    quote: 'Voltage                           V            230                                  Bend: Plastic'
+    conf: high
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: karcher-pi-11484720-20261211
+    loc: line 26
+    quote: 'Rated input power                 W            1200                                 Wet/dry floor nozzle material: Aluminium'
+    conf: high
+  airflow_ls:
+    v: '74'
+    unit: l/s
+    src: karcher-pi-11484720-20261211
+    loc: line 23
+    quote: 'Air flow                          l/s          74                                   Suction tubes length: 550 mm'
+    conf: high
+  sound_dba:
+    v: '67'
+    unit: dBA
+    src: karcher-pi-11484720-20261211
+    loc: line 30
+    quote: Sound pressure level              dB(A)        67
+    conf: high
+  weight_kg:
+    v: '28'
+    unit: kg
+    src: karcher-pi-11484720-20261211
+    loc: line 33
+    quote: Weight without accessories        kg           28
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 640 × 370 × 1045
+    unit: mm
+    src: karcher-pi-11484720-20261211
+    loc: line 37
+    quote: Dimensions (L × W × H)            mm           640 × 370 × 1045
+    conf: high
+  sealed_pressure:
+    src: karcher-pi-11484720-20261211
+    loc: line 24
+    quote: 'Vacuum                            mbar         273                                  Suction tubes material: Stainless steel'
+    v: '273'
+    conf: high
+    unit: mbar
+  tank_capacity_gal:
+    v: '50'
+    unit: L
+    src: karcher-int-11484720
+    loc: line 149, model line 119
+    quote: Container capacity (l)       50
+    conf: high
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: karcher-int-11484720
+    loc: line 153, model line 119
+    quote: Cable length (m)       10
+    conf: high
+status: stub
+consumables:
+- kind: filter
+  name: Coarse dirt filter
+  part_number:
+    src: karcher-pi-11484720-20261211
+    loc: line 79
+    quote: NT 50/1 K and NT 50/1 Mwf coarse dirt filter,       1 2.885-925.0   Special coarse dirt filter for the NT 50/1 K and NT 50/1 Mwf wet and dry vacuum cleaners from         
+    v: 2.885-925.0
+    conf: high
+- kind: filter
+  name: Wood cartridge filter
+  part_number:
+    src: karcher-pi-11484720-20261211
+    loc: line 87
+    quote: Wood cartridge filter, NT 30/1, NT 40/1, NT         3 2.414-000.0   Wood cartridge filter made from textile material with PTFE coating and a brown label. For safely      
+    v: 2.414-000.0
+    conf: high
+- kind: filter
+  name: Wet & Dry flat pleated PES filter
+  part_number:
+    src: karcher-pi-11484720-20261211
+    loc: line 150
+    quote: Wet & Dry flat pleated filter, PES fibre        16 6.907-662.0    Wet & Dry flat pleated filter made from PES fibre material with PTFE coating with a blue label.      
+    v: 6.907-662.0
+    conf: high

@@ -1,0 +1,51 @@
+kind: model
+tier: B
+id: oreck-cc1600
+brand: oreck
+name: 'Oreck CC1600'
+model_number:
+  v: CC1600
+  src: oreck-user-guides-20261211
+  loc: line 124
+  quote: 'Ultimate Handheld Vacuum CC1600'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+type: handheld
+type_basis:
+  v: 'Handheld Vacuum'
+  src: oreck-user-guides-20261211
+  loc: line 124
+  quote: 'Ultimate Handheld Vacuum CC1600'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+auto:
+  extractor: manuals-index/1
+  page_url: https://oreck.com/pages/product-user-guides
+  retrieved: '2026-12-11'
+  confidence: high
+sources:
+- oreck-auto-parts
+- oreck-user-guides-20261211
+- oreck-auto-catalogue
+status: stub
+consumables:
+- kind: bag
+  name: Bags
+  part_number:
+    v: AK14312
+    src: oreck-auto-catalogue
+    loc: store record 8466558648482, fit list
+    quote: AK14312
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: BAGS, ODOR FIGHTER BB 12PK KH
+    src: oreck-auto-catalogue
+    loc: store record 8466558648482, fit list
+    quote: BAGS, ODOR FIGHTER BB 12PK KH
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'

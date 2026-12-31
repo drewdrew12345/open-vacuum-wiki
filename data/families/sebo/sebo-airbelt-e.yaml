@@ -1,0 +1,232 @@
+kind: family
+id: sebo-airbelt-e
+brand: sebo
+name: SEBO AIRBELT E
+type: canister
+years: null
+summary: Compact canister. E1 Kombi has a combination floor nozzle, E2 a turbo head, E3 the ET-1 power head (see SEBO ET-1/ET-2).
+models:
+- sebo-airbelt-e1-kombi
+- sebo-airbelt-e2-turbo
+- sebo-airbelt-e3-premium
+covered_model_numbers:
+- v: 91602AM
+  src: sebo-e-parts
+  loc: p.1
+  quote: '#91602AM AIRBELT E1 Kombi - Arctic White (USA)'
+  conf: high
+- v: 91620AM
+  src: sebo-e-parts
+  loc: p.1
+  quote: '#91620AM AIRBELT E2 Turbo - Dark Blue (USA)'
+  conf: high
+- v: 91646AM
+  src: sebo-e-parts
+  loc: p.2
+  quote: '#91646AM AIRBELT E3 Premium - Arctic White (USA)'
+  conf: high
+specs:
+  motor_power_w:
+    v: 1200
+    unit: W
+    src: sebo-e-manual
+    loc: p.2
+    quote: Vacuum motor 1200 watts
+    conf: high
+  bag_capacity:
+    v: '.92'
+    unit: gal
+    src: sebo-e-manual
+    loc: p.2
+    quote: Filter bag capacity .92 gallons
+    conf: high
+  weight_lb:
+    v: 11.4
+    unit: lb
+    src: sebo-e-manual
+    loc: p.2
+    quote: Body weight 11.4 lbs
+    conf: high
+  cord_length_ft:
+    v: 25
+    unit: ft
+    src: sebo-e-manual
+    loc: p.2
+    quote: Cord length 25 feet
+    conf: high
+  operating_radius_ft:
+    v: 37
+    unit: ft
+    src: sebo-e-manual
+    loc: p.2
+    quote: Range 37 feet
+    conf: high
+consumables:
+- kind: bag
+  name: AeraPure filter bags E
+  type_code: null
+  bag_type: sebo-e-bag
+  part_number:
+    v: 8300AM
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8300AM AeraPure™ filter bags E
+    conf: high
+  interval: null
+- kind: filter
+  name: Pre-motor microfilter box E
+  type_code: null
+  bag_type: null
+  part_number:
+    v: 8322AM
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8322AM Microfilter box E - pre-motor
+    conf: high
+  interval:
+    v: 10 to 20 filter bags
+    src: sebo-e-manual
+    loc: p.13
+    quote: clogged with dust, or after approximately 10 to 20 filter bags have been used. To change
+    conf: high
+parts:
+- name: Vac motor 120 V
+  category: motor
+  part_number:
+    v: 8243ER
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8243ER Vac motor 120 V
+    conf: high
+- name: Cord rewind unit
+  category: cord
+  part_number:
+    v: 665633ER
+    src: sebo-e-parts
+    loc: p.1
+    quote: 665633ER Cord rewind unit, AM plug
+    conf: high
+- name: Printed circuit board
+  category: electrical
+  part_number:
+    v: 8292ER
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8292ER Printed circuit board
+    conf: high
+- name: Hose cpl. incl. handle
+  category: hose
+  part_number:
+    v: '8310'
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8310 Hose cpl. incl. handle
+    conf: high
+- name: Hose E1 and E2, without handle
+  category: hose
+  part_number:
+    v: '8314'
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8314 Hose E1 and E2, without handle
+    conf: high
+- name: AeraPure filter bags E
+  category: bag
+  part_number:
+    v: 8300AM
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8300AM AeraPure™ filter bags E
+    conf: high
+- name: Microfilter box E - pre-motor
+  category: filter
+  part_number:
+    v: 8322AM
+    src: sebo-e-parts
+    loc: p.1
+    quote: 8322AM Microfilter box E - pre-motor
+    conf: high
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: sebo-hose-handle
+  wand_to_tool: sebo-wand-tool
+  power_nozzle_connection: null
+  notes: OEM documents give no hose/wand diameters; cross-brand fit is unverified until measured.
+issues:
+- symptom: Won't turn on
+  causes:
+  - cause: Telescopic tube not inserted properly (the switch circuit runs through it)
+    fix: Re-insert the tube fully into the hose handle.
+  - cause: Dead outlet or worn cord
+    fix: Try another outlet; replace the cord if worn.
+  refs:
+  - src: sebo-e-manual
+    loc: p.16
+    quote: Does not turn on 1. Telescopic tube not inserted properly.
+- symptom: Bag-full/clog light on, machine may shut off
+  causes:
+  - cause: Full bag
+    fix: Fit a new bag. Check the indicator at full power only; it misreads at low power.
+  - cause: Clog in hose, tube, head or bag inlet
+    fix: Clear the clog, starting with the hose.
+  - cause: Dirty exhaust or pre-motor filter
+    fix: Replace the filter(s).
+  refs:
+  - src: sebo-e-manual
+    loc: p.16
+    quote: 1. Bag full. 1. Replace filter bag.
+  - src: sebo-e-manual
+    loc: p.13
+    quote: works correctly only at full power
+maintenance:
+- task: Change the bag
+  interval: null
+  parts_needed:
+  - 8300AM
+  steps:
+  - Lift the bag release catch and open the cover.
+  - Cap the bag, tilt the green collar up and lift it out.
+  - Slide a new bag's plate in vertically so the U-shaped spring sits in the collar slot, then tilt it back. The cover won't close if it's wrong.
+  refs:
+  - src: sebo-e-manual
+    loc: p.13
+    quote: Changing the Filter Bag - Figures 20, 21 & 22
+- task: Replace the pre-motor filter
+  interval:
+    v: 10 to 20 filter bags
+    src: sebo-e-manual
+    loc: p.13
+    quote: clogged with dust, or after approximately 10 to 20 filter bags have been used. To change
+    conf: high
+  parts_needed:
+  - E Filter Set
+  steps:
+  - Remove the bag.
+  - Pull the filter out and up by its bottom tab, then lift it out horizontally.
+  - Insert the new one horizontally and swing it down until the tab locks.
+  refs:
+  - src: sebo-e-manual
+    loc: p.13
+    quote: Changing the Pre-motor Filter - Figure 23
+- task: Replace the exhaust microfilter
+  interval:
+    v: 10 to 20 bags
+    src: sebo-e-manual
+    loc: p.13
+    quote: After 10 to 20 bags have been used, change the exhaust microfilter (49). To remove the
+    conf: high
+  parts_needed:
+  - E Filter Set
+  steps:
+  - Squeeze the cover release buttons and pull the cover off.
+  - Press the red latches inward and pull the filter out.
+  - Fit the new filter red tab down until the latches click; tuck the fabric in; refit the cover.
+  refs:
+  - src: sebo-e-manual
+    loc: p.13
+    quote: Changing the Exhaust Microfilter - Figures 24, 25 & 26
+sources:
+- sebo-e-manual
+- sebo-e-parts
+status: full

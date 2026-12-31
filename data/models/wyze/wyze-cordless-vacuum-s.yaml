@@ -1,0 +1,93 @@
+kind: model
+id: wyze-cordless-vacuum-s
+brand: wyze
+family: wyze-cordless-sticks
+name: Wyze Cordless Vacuum S
+model_number:
+  v: Cordless Vacuum S
+  src: wyze-cordless-vacuum-s-page
+  loc: p.1
+  quote: 'Wyze Cordless Vacuum S | Portable, Lightweight Stick Vac'
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vac
+  src: wyze-cordless-vacuum-s-page
+  loc: p.1
+  quote: 'Wyze Cordless Vacuum S | Portable, Lightweight Stick Vac'
+  conf: high
+  note: storefront title names a stick vac; the page also describes handheld use after the tube is removed, so the wiki type stays stick
+region: US
+aliases:
+- v: WCVV2CD
+  src: wyze-catalog-products-json-p1
+  loc: p.1
+  quote: '"sku":"WCVV2CD"'
+  conf: medium
+  note: store variant SKU in wyze.com products.json
+specs:
+  weight_lb:
+    v: '2.8'
+    unit: lb
+    src: wyze-cordless-vacuum-s-page
+    loc: p.1
+    quote: 'Main unit: 2.8 lbs'
+    conf: high
+    note: main unit only, as printed
+  runtime_min:
+    v: '40'
+    unit: min
+    src: wyze-cordless-vacuum-s-page
+    loc: p.1
+    quote: 'ECO Mode: 40 minutes'
+    conf: high
+    note: ECO mode, as printed
+  charge_time_h:
+    v: 4-6
+    unit: h
+    src: wyze-cordless-vacuum-s-page
+    loc: p.1
+    quote: 4-6 hours to 100%
+    conf: high
+    note: printed range, as on the page
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: wyze-cordless-vacuum-s-page
+    loc: p.1
+    quote: DC 21.6 V
+    conf: high
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: wyze-cordless-vacuum-s-page
+    loc: p.1
+    quote: 300 W
+    conf: high
+  battery:
+    v: 2,000mAh*6
+    src: wyze-cordless-vacuum-s-page
+    loc: p.1
+    quote: 2,000mAh*6
+    conf: high
+cleaning_methods:
+- method: dry_vacuum
+  via: native
+  basis: oem_term
+  oem_term: vacuum
+  claim:
+    v: vacuum
+    src: wyze-cordless-vacuum-s-page
+    loc: p.1
+    quote: Wyze Cordless Vacuum S
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- wyze-cordless-vacuum-s-page
+- wyze-catalog-products-json-p1
+- wyze-support-cordless-compare
+status: partial
+todo:
+- Device Details list a 0.7 L dust cup while the on-page FAQ says 0.55 L; neither volume is recorded.
+- Device Details list 65 dBA in Turbo Mode while the FAQ says about <80 dBA; sound is omitted.

@@ -1,0 +1,107 @@
+kind: model
+tier: A
+id: irobot-y454040
+brand: irobot
+family: irobot-y454040
+name: iRobot Roomba 115 Combo Robot + AutoEmpty Dock Y454040
+model_number:
+  v: Y454040
+  src: irobot-de-y454040-20261230
+  loc: line 72
+  quote: Artikelnr. Y454040 y454040
+  conf: high
+type: robot
+type_basis:
+  v: Combo Roboter
+  src: irobot-de-y454040-20261230
+  loc: line 70, iRobot article 72
+  quote: Roomba® 115 Combo Roboter + AutoEmpty™ Dock – Schwarz
+  conf: high
+  note: "Black version."
+region: DE
+aliases:
+- v: Y454240
+  src: irobot-de-y454240-20261230
+  loc: line 72, iRobot article 72
+  quote: Artikelnr. Y454240 y454240
+  conf: high
+  note: "The black and white versions have different item numbers."
+specs:
+  weight_kg:
+    v: '2,16'
+    src: irobot-de-y454040-20261230
+    loc: line 179, iRobot article 72
+    quote: 'Gewicht des Roboters (kg): 2,16'
+    conf: high
+    unit: kg
+    note: "Robot only, without the dock."
+  dimensions:
+    v: 24,5 (L) x 24,5 (B) x 9,2 (H)
+    src: irobot-de-y454040-20261230
+    loc: line 180, iRobot article 72
+    quote: 'Abmessungen des Roboters (cm): 24,5 (L) x 24,5 (B) x 9,2 (H)'
+    conf: high
+    note: "Robot length × width × height in centimetres."
+  battery:
+    v: Lithium-Ionen
+    src: irobot-de-y454040-20261230
+    loc: line 181, iRobot article 72
+    quote: 'Akkutyp: Lithium-Ionen'
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- irobot-de-y454040-20261121
+- irobot-de-y454240-20261121
+- irobot-de-y454040-20261118
+- irobot-de-y454240-20261118
+- irobot-de-y454040-20261230
+- irobot-de-y454240-20261230
+- irobot-part-4860281-20261230
+- irobot-part-4860282-20261230
+- irobot-part-4860283-20261230
+- irobot-part-4860284-20261230
+- irobot-part-4861286-20261230
+status: partial
+consumables:
+- kind: filter
+  name: Filter, 3 per pack
+  part_number:
+    v: '4860281'
+    src: irobot-part-4860281-20261230
+    loc: line 115, fit name line 141
+    quote: 'Item # 4860281 4860281'
+    conf: high
+- kind: mop_pad
+  name: Mop pads, 3 per pack
+  part_number:
+    v: '4860282'
+    src: irobot-part-4860282-20261230
+    loc: line 115, fit name line 141
+    quote: 'Item # 4860282 4860282'
+    conf: high
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 151
+    quote: 'Item # 4861286 4861286'
+    conf: high
+parts:
+- name: Edge-sweeping side brush, 3 per pack
+  category: other
+  part_number:
+    v: '4860283'
+    src: irobot-part-4860283-20261230
+    loc: line 93, fit name line 122
+    quote: 'Item # 4860283 4860283'
+    conf: high
+- name: Multi-surface bristle brush
+  category: brush_roll
+  part_number:
+    v: '4860284'
+    src: irobot-part-4860284-20261230
+    loc: line 115, fit name line 141
+    quote: 'Item # 4860284 4860284'
+    conf: high

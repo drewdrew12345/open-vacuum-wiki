@@ -1,0 +1,1683 @@
+# Oreck family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: oreck
+note: 'Family checklist for Oreck (brand id oreck; David Oreck / Oreck Corporation, acquired by TTI Floor Care 2013). Coverage 1
+  (2026-11-05): oreck.com Shopify products.json, Vacuums and More parts-diagrams index, Appliance Factory Parts all-models,
+  Manua.ls vacuum/steam/brooms indexes, Wayback CDX of oreck.com/products, CPSC recall titles. Coverage 2 (2026-11-06): recaptured
+  oreck.com products.json (74 products, no new live machine SKUs beyond coverage 1), Vacuums and More parts-diagrams index (new
+  printable SKUs not on coverage 1), Vacuums and More Oreck Vacuums collection (BK95520PC), Manua.ls indexes (no new SKUs),
+  Wayback CDX (same bytes as coverage 1), CPSC (same bytes), Amazon.com search listing titles. Appliance Factory Parts returned
+  HTTP 403 this run (not bypassed). Every new row is Tier C: model number/name as printed; a type only where the cited wording
+  names upright / canister / handheld / backpack / stick / steam / carpet cleaner / wet-dry / floor scrubber / sweeper / power
+  head; never a retailer or index spec; no family/electrical inheritance. BB* rows that a parts index labels ''Upright'' are left
+  type unknown. Air purifiers, bags, filters, belts, pads, formulas and bundles are excluded. Prefer exact printable SKUs over
+  bare series; aliases of an already-filed SKU are not duplicated.   Coverage 3 (2026-11-07) plus 2026-11-09 evidence repair: recaptured oreck.com products.json
+  (74 page-1 products; existing page-2 body is the 15-byte JSON {"products":[]}), Vacuums and More parts-diagrams index
+  (nine mixed schematic-index labels retained as unresolved research candidates, not canonical machines; TEK 100 rebound to
+  an IA catalogue title only), Vacuums and More Oreck Vacuums collection (LEED upright empty sku in the existing child body, not added),
+  Manua.ls brand index (air purifiers / already-filed names), Wayback CDX of oreck.com/oreck-* and magnesium* (reconditioned RU*
+  and Power Team combo slugs remain unresolved source-label hypotheses, not bundles/aliases), Internet Archive search JSON titles
+  (catalogue-title discovery only), Amazon listing titles (already-filed machines; UK30205PC still title-absent). ManualsLib /
+  Appliance Factory Parts / eReplacementParts / RepairClinic / manuals.plus HTTP 403 in the existing fetch_log2 (not bypassed).
+  Wikipedia still has no model numbers. Existing CPSC RecallTitle=Oreck body sha256 matches coverage 1 oreck-cpsc-recalls.
+  No Magnessium/Magnesium family claim; no alias/spec/hardware inheritance from names or adjacency.'
+sources:
+  oreck-products-json-20261105:
+    kind: maker_document
+    era: current
+    url: https://oreck.com/products.json?limit=250&page=1
+  oreck-parts-diagrams-evacuumsandmore:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-oreck
+  oreck-afp-allmodels:
+    kind: parts_diagram
+    era: both
+    url: https://www.appliancefactoryparts.com/vacuumcleaners/brands/oreck/allmodels.html
+  oreck-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/oreck
+  oreck-manua-ls-steam-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/steam-cleaners/oreck
+  oreck-manua-ls-brooms:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/brooms/oreck
+  oreck-wayback-cdx-products:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.oreck.com/products/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=5000
+  oreck-cpsc-recalls:
+    kind: regulatory
+    era: both
+    url: https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=Oreck
+  oreck-wikipedia:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Oreck_Corporation
+  oreck-products-json-20261106:
+    kind: maker_document
+    era: current
+    url: https://oreck.com/products.json?limit=250&page=1
+  oreck-parts-diagrams-evacuumsandmore-20261106:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-oreck
+  oreck-vam-oreck-vacuums-20261106:
+    kind: retailer_listing
+    era: current
+    url: https://evacuumsandmore.com/collections/oreck-vacuums
+  oreck-manua-ls-vacuum-cleaners-20261106:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/oreck
+  oreck-manua-ls-steam-cleaners-20261106:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/steam-cleaners/oreck
+  oreck-manua-ls-brooms-20261106:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/brooms/oreck
+  oreck-amazon-search-vacuum-20261106:
+    kind: retailer_listing
+    era: both
+    url: https://www.amazon.com/s?k=oreck+vacuum
+  oreck-products-json-20261107:
+    kind: maker_document
+    era: current
+    url: https://oreck.com/products.json?limit=250&page=1
+  oreck-parts-diagrams-evacuumsandmore-20261107:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-oreck
+  oreck-vam-oreck-vacuums-20261107:
+    kind: retailer_listing
+    era: current
+    url: https://evacuumsandmore.com/collections/oreck-vacuums
+  oreck-ia-search-vacuum-20261107:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/advancedsearch.php?q=oreck+AND+(vacuum+OR+cleaner+OR+orbiter)&fl[]=identifier&fl[]=title&fl[]=year&output=json&rows=100
+  oreck-wayback-cdx-oreck-xl-20261107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.oreck.com/oreck-*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  oreck-wayback-cdx-magnesium-20261107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.oreck.com/magnesium*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=1000
+  oreck-manua-ls-oreck-brand-20261107:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/oreck
+  oreck-amazon-search-vacuum-20261107:
+    kind: retailer_listing
+    era: both
+    url: https://www.amazon.com/s?k=oreck+vacuum
+  oreck-wikipedia-20261107:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Oreck_Corporation
+families:
+- family: Appliance Factory Parts model list
+  models:
+  - model: 100C
+    name: Oreck 100C
+    src: oreck-afp-allmodels
+  - model: 2000HH
+    name: Oreck 2000HH
+    src: oreck-afp-allmodels
+  - model: 2000RH
+    name: Oreck 2000RH
+    src: oreck-afp-allmodels
+  - model: 2000RS
+    name: Oreck 2000RS
+    src: oreck-afp-allmodels
+  - model: 200RHB
+    name: Oreck 200RHB
+    src: oreck-afp-allmodels
+  - model: 2100HH
+    name: Oreck 2100HH
+    src: oreck-afp-allmodels
+  - model: 2100RH
+    name: Oreck 2100RH
+    src: oreck-afp-allmodels
+  - model: 2100RS
+    name: Oreck 2100RS
+    src: oreck-afp-allmodels
+  - model: 2200RS
+    name: Oreck 2200RS
+    src: oreck-afp-allmodels
+  - model: 2300RS
+    name: Oreck 2300RS
+    src: oreck-afp-allmodels
+  - model: 23T
+    name: Oreck 23T
+    src: oreck-afp-allmodels
+  - model: 23TS
+    name: Oreck 23TS
+    src: oreck-afp-allmodels
+  - model: 2400RS
+    name: Oreck 2400RS
+    src: oreck-afp-allmodels
+  - model: 2500RH
+    name: Oreck 2500RH
+    src: oreck-afp-allmodels
+  - model: 2600HH
+    name: Oreck 2600HH
+    src: oreck-afp-allmodels
+  - model: 2700HH
+    name: Oreck 2700HH
+    src: oreck-afp-allmodels
+  - model: 2800H2B
+    name: Oreck 2800H2B
+    src: oreck-afp-allmodels
+  - model: 2800H2W
+    name: Oreck 2800H2W
+    src: oreck-afp-allmodels
+  - model: 3600HH
+    name: Oreck 3600HH
+    src: oreck-afp-allmodels
+  - model: 3600RH
+    name: Oreck 3600RH
+    src: oreck-afp-allmodels
+  - model: 3610HH
+    name: Oreck 3610HH
+    src: oreck-afp-allmodels
+  - model: 3800H2B
+    name: Oreck 3800H2B
+    src: oreck-afp-allmodels
+  - model: 3900H2B
+    name: Oreck 3900H2B
+    src: oreck-afp-allmodels
+  - model: 3910H2B
+    name: Oreck 3910H2B
+    src: oreck-afp-allmodels
+  - model: 4070H2L
+    name: Oreck 4070H2L
+    src: oreck-afp-allmodels
+  - model: 4080H2B
+    name: Oreck 4080H2B
+    src: oreck-afp-allmodels
+  - model: 4080H2R
+    name: Oreck 4080H2R
+    src: oreck-afp-allmodels
+  - model: 4080H2Y
+    name: Oreck 4080H2Y
+    src: oreck-afp-allmodels
+  - model: 4090H2B
+    name: Oreck 4090H2B
+    src: oreck-afp-allmodels
+  - model: 4090H2G
+    name: Oreck 4090H2G
+    src: oreck-afp-allmodels
+  - model: 4090H2P
+    name: Oreck 4090H2P
+    src: oreck-afp-allmodels
+  - model: 4090H2T
+    name: Oreck 4090H2T
+    src: oreck-afp-allmodels
+  - model: 4120H2B
+    name: Oreck 4120H2B
+    src: oreck-afp-allmodels
+  - model: 4120H2P
+    name: Oreck 4120H2P
+    src: oreck-afp-allmodels
+  - model: 4120H2R
+    name: Oreck 4120H2R
+    src: oreck-afp-allmodels
+  - model: 447628-002
+    name: Oreck 447628-002
+    src: oreck-afp-allmodels
+  - model: 4490HH
+    name: Oreck 4490HH
+    src: oreck-afp-allmodels
+  - model: '5000'
+    name: Oreck 5000
+    src: oreck-afp-allmodels
+  - model: '5300'
+    name: Oreck 5300
+    src: oreck-afp-allmodels
+  - model: '5323'
+    name: Oreck 5323
+    src: oreck-afp-allmodels
+  - model: '5325'
+    name: Oreck 5325
+    src: oreck-afp-allmodels
+  - model: '5327'
+    name: Oreck 5327
+    src: oreck-afp-allmodels
+  - model: 8300G
+    name: Oreck 8300G
+    src: oreck-afp-allmodels
+  - model: '888'
+    name: Oreck 888
+    src: oreck-afp-allmodels
+  - model: 888G
+    name: Oreck 888G
+    src: oreck-afp-allmodels
+  - model: 9100C
+    name: Oreck 9100C
+    src: oreck-afp-allmodels
+  - model: '9200'
+    name: Oreck 9200
+    src: oreck-afp-allmodels
+  - model: '9300'
+    name: Oreck 9300
+    src: oreck-afp-allmodels
+  - model: 9300C
+    name: Oreck 9300C
+    src: oreck-afp-allmodels
+  - model: 9300G
+    name: Oreck 9300G
+    src: oreck-afp-allmodels
+  - model: '9400'
+    name: Oreck 9400
+    src: oreck-afp-allmodels
+  - model: '9800'
+    name: Oreck 9800
+    src: oreck-afp-allmodels
+  - model: '988'
+    name: Oreck 988
+    src: oreck-afp-allmodels
+  - model: 988G
+    name: Oreck 988G
+    src: oreck-afp-allmodels
+  - model: APU255
+    name: Oreck APU255
+    src: oreck-afp-allmodels
+  - model: BB280D
+    name: Oreck BB280D
+    src: oreck-afp-allmodels
+  - model: BB880
+    name: Oreck BB880
+    src: oreck-afp-allmodels
+  - model: BF-2175
+    name: 'Oreck Big Foot #BF-2175'
+    src: oreck-afp-allmodels
+  - model: BR2000
+    name: Oreck BR2000
+    src: oreck-afp-allmodels
+  - model: BR2200
+    name: Oreck BR2200
+    src: oreck-afp-allmodels
+  - model: DS1600HY
+    name: Oreck DS1600HY
+    src: oreck-afp-allmodels
+  - model: DS1600RY
+    name: Oreck DS1600RY
+    src: oreck-afp-allmodels
+  - model: DS1605HY
+    name: Oreck DS1605HY
+    src: oreck-afp-allmodels
+  - model: DS1607HY
+    name: Oreck DS1607HY
+    src: oreck-afp-allmodels
+  - model: DTX1100
+    name: Oreck DTX1100
+    src: oreck-afp-allmodels
+  - model: ECB600
+    name: Oreck ECB600
+    src: oreck-afp-allmodels
+  - model: GN23TX
+    name: Oreck GN23TX
+    src: oreck-afp-allmodels
+  - model: HALO100
+    name: Oreck HALO100
+    src: oreck-afp-allmodels
+  - model: JL23TS
+    name: Oreck JL23TS
+    src: oreck-afp-allmodels
+  - model: LB8005
+    name: Oreck LB8005
+    src: oreck-afp-allmodels
+  - model: M800Q
+    name: Oreck M800Q
+    src: oreck-afp-allmodels
+  - model: M900Q
+    name: Oreck M900Q
+    src: oreck-afp-allmodels
+  - model: OB600MW
+    name: Oreck OB600MW
+    src: oreck-afp-allmodels
+  - model: ORB550BD
+    name: Oreck ORB550BD
+    src: oreck-afp-allmodels
+  - model: ORB550MW
+    name: Oreck ORB550MW
+    src: oreck-afp-allmodels
+  - model: ORB555MC
+    name: Oreck ORB555MC
+    src: oreck-afp-allmodels
+  - model: ORB556MC
+    name: Oreck ORB556MC
+    src: oreck-afp-allmodels
+  - model: ORB557MC
+    name: Oreck ORB557MC
+    src: oreck-afp-allmodels
+  - model: ORB600
+    name: Oreck ORB600
+    src: oreck-afp-allmodels
+  - model: ORB700
+    name: Oreck ORB700
+    src: oreck-afp-allmodels
+  - model: PB250
+    name: Oreck PB250 Power Brush
+    src: oreck-afp-allmodels
+  - model: PB250LA
+    name: Oreck PB250LA
+    src: oreck-afp-allmodels
+  - model: PR2400
+    name: Oreck PR2400
+    src: oreck-afp-allmodels
+  - model: PR2400PI
+    name: Oreck PR2400PI
+    src: oreck-afp-allmodels
+  - model: PR2500
+    name: Oreck PR2500
+    src: oreck-afp-allmodels
+  - model: PR2600
+    name: Oreck PR2600
+    src: oreck-afp-allmodels
+  - model: PR3000
+    name: Oreck PR3000
+    src: oreck-afp-allmodels
+  - model: PR3000PI
+    name: Oreck PR3000PI
+    src: oreck-afp-allmodels
+  - model: PR3200
+    name: Oreck PR3200
+    src: oreck-afp-allmodels
+  - model: PR4500BL
+    name: Oreck PR4500BL
+    src: oreck-afp-allmodels
+  - model: PR4500FR
+    name: Oreck PR4500FR
+    src: oreck-afp-allmodels
+  - model: PR6000
+    name: Oreck PR6000
+    src: oreck-afp-allmodels
+  - model: PR6000AU
+    name: Oreck PR6000AU
+    src: oreck-afp-allmodels
+  - model: PT101
+    name: 'Oreck Wet/ Dry #PT101 Canister'
+    src: oreck-afp-allmodels
+  - model: PT151
+    name: 'Oreck Wet/ Dry #PT151 Canister'
+    src: oreck-afp-allmodels
+  - model: PT57-357
+    name: 'Oreck Wet/ Dry #PT57-357 Canister'
+    src: oreck-afp-allmodels
+  - model: QS110L
+    name: Oreck QS110L
+    src: oreck-afp-allmodels
+  - model: QS115L
+    name: Oreck QS115L
+    src: oreck-afp-allmodels
+  - model: S5323
+    name: Oreck S5323
+    src: oreck-afp-allmodels
+  - model: S5325
+    name: Oreck S5325
+    src: oreck-afp-allmodels
+  - model: S5327
+    name: Oreck S5327
+    src: oreck-afp-allmodels
+  - model: U2510RHPKLQ
+    name: Oreck U2510RHPKLQ
+    src: oreck-afp-allmodels
+  - model: U2640RH
+    name: Oreck U2640RH
+    src: oreck-afp-allmodels
+  - model: U3700HH
+    name: Oreck U3700HH
+    src: oreck-afp-allmodels
+  - model: U3700HH4
+    name: Oreck U3700HH4
+    src: oreck-afp-allmodels
+  - model: U3700HHA
+    name: Oreck U3700HHA
+    src: oreck-afp-allmodels
+  - model: U3710HH
+    name: Oreck U3710HH
+    src: oreck-afp-allmodels
+  - model: U4090H2
+    name: Oreck U4090H2
+    src: oreck-afp-allmodels
+  - model: U4200H24
+    name: Oreck U4200H24
+    src: oreck-afp-allmodels
+  - model: U4300H2BS
+    name: Oreck U4300H2BS
+    src: oreck-afp-allmodels
+  - model: U7000ECB4
+    name: Oreck U7000ECB4
+    src: oreck-afp-allmodels
+  - model: U7000ECPPD
+    name: Oreck U7000ECPPD
+    src: oreck-afp-allmodels
+  - model: U7000ECR4
+    name: Oreck U7000ECR4
+    src: oreck-afp-allmodels
+  - model: U7060EC4
+    name: Oreck U7060EC4
+    src: oreck-afp-allmodels
+  - model: U7200ECB3
+    name: Oreck U7200ECB3
+    src: oreck-afp-allmodels
+  - model: U7211ECPQ
+    name: Oreck U7211ECPQ
+    src: oreck-afp-allmodels
+  - model: V1500
+    name: 'Oreck Celoc Canister #V1500'
+    src: oreck-afp-allmodels
+  - model: XL100
+    name: Oreck XL100
+    src: oreck-afp-allmodels
+  - model: XL200
+    name: Oreck XL200
+    src: oreck-afp-allmodels
+  - model: XL2000RH
+    name: Oreck XL2000RH
+    src: oreck-afp-allmodels
+  - model: XL2000RHB
+    name: Oreck XL2000RHB
+    src: oreck-afp-allmodels
+  - model: XL200SG
+    name: Oreck XL200SG
+    src: oreck-afp-allmodels
+  - model: XL2090RHM
+    name: Oreck XL2090RHM
+    src: oreck-afp-allmodels
+  - model: XL21-450ECB
+    name: Oreck XL21-450ECB
+    src: oreck-afp-allmodels
+  - model: XL21-600
+    name: Oreck XL21-600
+    src: oreck-afp-allmodels
+  - model: XL21-600ECCX
+    name: Oreck XL21-600ECCX
+    src: oreck-afp-allmodels
+  - model: XL21-700
+    name: Oreck XL21-700
+    src: oreck-afp-allmodels
+  - model: XL21-700ECPS
+    name: Oreck XL21-700ECPS
+    src: oreck-afp-allmodels
+  - model: XL2100RH
+    name: Oreck XL2100RH
+    src: oreck-afp-allmodels
+  - model: XL2250RS
+    name: Oreck XL2250RS
+    src: oreck-afp-allmodels
+  - model: XL2310RD
+    name: Oreck XL2310RD
+    src: oreck-afp-allmodels
+  - model: XL2310RSF
+    name: Oreck XL2310RSF
+    src: oreck-afp-allmodels
+  - model: XL2320RH
+    name: Oreck XL2320RH
+    src: oreck-afp-allmodels
+  - model: XL2400RS
+    name: Oreck XL2400RS
+    src: oreck-afp-allmodels
+  - model: XL2450RH
+    name: Oreck XL2450RH
+    src: oreck-afp-allmodels
+  - model: XL2540RH
+    name: Oreck XL2540RH
+    src: oreck-afp-allmodels
+  - model: XL2600HH
+    name: Oreck XL2600HH
+    src: oreck-afp-allmodels
+  - model: XL2610HH
+    name: Oreck XL2610HH
+    src: oreck-afp-allmodels
+  - model: XL2700HH
+    name: Oreck XL2700HH
+    src: oreck-afp-allmodels
+  - model: XL2700RH
+    name: Oreck XL2700RH
+    src: oreck-afp-allmodels
+  - model: XL2800
+    name: Oreck XL2800
+    src: oreck-afp-allmodels
+  - model: XL2800h2
+    name: Oreck XL2800h2
+    src: oreck-afp-allmodels
+  - model: XL3600HH
+    name: Oreck XL3600HH
+    src: oreck-afp-allmodels
+  - model: XL3800H2
+    name: Oreck XL3800H2
+    src: oreck-afp-allmodels
+  - model: XL5300
+    name: Oreck XL5300
+    src: oreck-afp-allmodels
+  - model: XL8000
+    name: Oreck XL8000
+    src: oreck-afp-allmodels
+  - model: XL9100
+    name: Oreck XL9100
+    src: oreck-afp-allmodels
+  - model: XL9200SG
+    name: Oreck XL9200SG
+    src: oreck-afp-allmodels
+  - model: XL9400SG
+    name: Oreck XL9400SG
+    src: oreck-afp-allmodels
+  - model: XLPRO6Z
+    name: Oreck XLPRO6Z
+    src: oreck-afp-allmodels
+  - model: XLS465
+    name: Oreck XLS465
+    src: oreck-afp-allmodels
+  - model: XLS465Q
+    name: Oreck XLS465Q
+    src: oreck-afp-allmodels
+  - model: XLS700Q
+    name: Oreck XLS700Q
+    src: oreck-afp-allmodels
+- family: CPSC recalls
+  models:
+  - model: Discover
+    name: Oreck Discover Upright Vacuums
+    src: oreck-cpsc-recalls
+  - model: ZipVac
+    name: Oreck ZipVac Hand Held Rechargeable Vacuum
+    src: oreck-cpsc-recalls
+- family: Current range (oreck.com)
+  models:
+  - model: BB1200DB
+    name: Oreck Compact Canister Vacuum BB1200DB
+    src: oreck-products-json-20261105
+  - model: ORB600MW
+    name: Oreck Orbiter Multi-Purpose Floor Machine ORB600MW
+    src: oreck-products-json-20261105
+  - model: ORB700MB
+    name: Oreck Orbiter Ultra Multi-Purpose Floor Machine ORB700MB
+    src: oreck-products-json-20261105
+  - model: UK30100PC
+    name: Oreck Elevate Control Vacuum UK30100PC
+    src: oreck-products-json-20261105
+  - model: UK30200PC
+    name: Oreck Elevate Command Vacuum UK30200PC
+    src: oreck-products-json-20261105
+  - model: UK30300PC
+    name: Oreck Elevate Conquer Vacuum UK30300PC
+    src: oreck-products-json-20261105
+  - model: UK30305PC
+    name: Oreck HEPA Swivel Upright Bagged Vacuum Cleaner UK30305PC
+    src: oreck-products-json-20261105
+  - model: UK30500VPC
+    name: Oreck Discover Upright Vacuum UK30500VPC
+    src: oreck-products-json-20261105
+  - model: XL2100RHS
+    name: Oreck Commercial XL Upright XL2100RHS
+    src: oreck-products-json-20261105
+- family: Manua.ls brooms
+  models:
+  - model: AV701
+    name: Oreck CordFree ElectrikBroom AV701
+    src: oreck-manua-ls-brooms
+- family: Manua.ls steam cleaners
+  models:
+  - model: Steam 75
+    name: Oreck Steam 75
+    src: oreck-manua-ls-steam-cleaners
+  - model: Steam-On Steam 50
+    name: Oreck Steam-On Steam 50
+    src: oreck-manua-ls-steam-cleaners
+  - model: XLS70
+    name: Oreck RinseAMatic XLS70
+    src: oreck-manua-ls-steam-cleaners
+- family: Manua.ls vacuum cleaners
+  models:
+  - model: Backpack XLPRO 10
+    name: Oreck Backpack XLPRO 10
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: BB1200
+    name: Oreck BB1200
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: BB870
+    name: Oreck XL Compact BB870
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: BK51702
+    name: Oreck POD BK51702
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: BK51702PC
+    name: Oreck POD BK51702PC
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: BK51703
+    name: Oreck POD BK51703
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: BK95519
+    name: Oreck Elevate BK95519
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: CC1400
+    name: Oreck Edge CC1400
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: David Aviator
+    name: Oreck David Aviator
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: DTX1400
+    name: Oreck Dutchtech DTX1400
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: Elevate Command
+    name: Oreck Elevate Command
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: FK40100PC
+    name: Oreck SurfaceScrub FK40100PC
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: Forever Series Gold
+    name: Oreck Forever Series Gold
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: LB8000
+    name: Oreck Lowboy LB8000
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: LW1500RS
+    name: Oreck Magnesium RS LW1500RS
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: M800
+    name: Oreck Steamer M800
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: Magnesium
+    name: Oreck Magnesium
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: Orbiter 550
+    name: Oreck Orbiter 550
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: Platinum Plus
+    name: Oreck Platinum Plus
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U2000R-1
+    name: Oreck U2000R-1
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U2000RB-1
+    name: Oreck U2000RB-1
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U2000RB2L-1
+    name: Oreck U2000RB2L-1
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U2250
+    name: Oreck XL Classic U2250
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U3640HH
+    name: Oreck XL Outlook Vacuum U3640HH
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U3700
+    name: Oreck XL Deluxe U3700
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U3770COST2
+    name: Oreck XL Deluxe Costco U3770COST2
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U3771
+    name: Oreck XL Silver Vacuum U3771
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U3774HHBSQ
+    name: Oreck David Founders Series U3774HHBSQ
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U4080H2
+    name: Oreck Ultra U4080H2
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U4140
+    name: Oreck XL ProPlus1 U4140
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U4150
+    name: Oreck XL Gold U4150
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U4300
+    name: Oreck Graphite U4300
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U7000
+    name: Oreck XL Platinum U7000
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: U7211
+    name: Oreck Axis U7211
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: UK3721QPC
+    name: Oreck Axis Upright UK3721QPC
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: VersaVac
+    name: Oreck VersaVac
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: XJ-100
+    name: Oreck XJ-100
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: XJ-350
+    name: Oreck XJ-350
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: XL Auto
+    name: Oreck XL Auto
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: XL Professional
+    name: Oreck XL Professional
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: XL21
+    name: Oreck XL21
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: XL2100HH
+    name: Oreck XL2100HH
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: XL21700EC
+    name: Oreck XL21700EC
+    src: oreck-manua-ls-vacuum-cleaners
+  - model: ZIP100
+    name: Oreck Zip Vac Ultra ZIP100
+    src: oreck-manua-ls-vacuum-cleaners
+- family: Parts diagrams (Vacuums and More)
+  models:
+  - model: '1500'
+    name: Oreck 1500
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: APU225
+    name: Oreck APU225 Electric Broom
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: AV701B
+    name: Oreck AV701B Rechargeable ElectricBroom
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB1000
+    name: Oreck BB1000
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB1100DB
+    name: Oreck BB1100DB Housekeeper Ultimate Compact
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB1100DC
+    name: Oreck BB1100DC Housekeeper Ultimate Compact
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB2000
+    name: Oreck BB2000 Little Hero Canister Backpack
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB850AD
+    name: Oreck BB850AD Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB850AS
+    name: Oreck BB850AS Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB850AW
+    name: Oreck BB850AW Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870A7
+    name: Oreck BB870A7 Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870A8
+    name: Oreck BB870A8 Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AD
+    name: Oreck BB870AD Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870ADP
+    name: Oreck BB870ADP Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AG
+    name: Oreck BB870AG Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AGQB
+    name: Oreck BB870AGQB Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AQ
+    name: Oreck BB870AQ Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AS
+    name: Oreck BB870AS Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AUS
+    name: Oreck BB870AUS Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AW
+    name: Oreck BB870AW Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AWB
+    name: Oreck BB870AWB Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870AWQ
+    name: Oreck BB870AWQ Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB870ZD
+    name: Oreck BB870ZD
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB880-AB
+    name: Oreck BB880-AB Housekeeper Portable Compact
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB880AD
+    name: Oreck BB880AD / BB900DGR
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB880AW
+    name: Oreck BB880AW Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB900-DGR
+    name: Oreck 5 XL PRO BB900-DGR
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB900DGB
+    name: Oreck BB900DGB Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BB900SM
+    name: Oreck BB900SM Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BF-2175G
+    name: Oreck BF-2175G Big Foot 17"
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BR225
+    name: Oreck BR225 ElectrikBroom
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BU10000
+    name: Oreck BU10000 Touch
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BU10010
+    name: Oreck BU10010 Touch
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: BU2000
+    name: Oreck BU2000 Little Hero
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CAP-175
+    name: Oreck CAP-175 XL Wet-Dry
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CC1400A
+    name: Oreck CC1400A Edge Compact
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CC1400B
+    name: Oreck CC1400B Edge Compact
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CC1500B
+    name: Oreck CC1500B Edge Compact
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CC1600
+    name: Oreck CC1600 Ultimate Handheld
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CC1605
+    name: Oreck CC1605 Ultimate Compact
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CK91010
+    name: Oreck CK91010 M-PWR-20V HydroVac Cordless Commercial Scrubber
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: CK92010
+    name: Oreck CK92010 M-PWR 20V SlingVac Multi-Purpose Commercial Vacuum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: DMS2000
+    name: Oreck DMS2000 Sanapathic Vapor
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: DP460
+    name: Oreck DP460 Electric Broom
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: DS1700HY
+    name: Oreck DS1700HY XL Pro
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: DTX1200
+    name: Oreck DTX1200
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: DTX1300
+    name: Oreck DTX1300
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: FC1000
+    name: Oreck FC1000 Quest Pro
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: FK50100
+    name: Oreck FK50100 Revitalize Carpet Cleaner
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: FK50100PC
+    name: Oreck FK50100PC Revitalize Carpet Cleaner
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: FK50110
+    name: Oreck FK50110 Revitalize Carpet Cleaner
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: FK50110PC
+    name: Oreck FK50110PC Revitalize Carpet Cleaner
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: HB650
+    name: Oreck HB650
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: HB651
+    name: Oreck HB651
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: IM76
+    name: Oreck IM76 Power Nozzle
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: IM88
+    name: Oreck IM88
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: IM98
+    name: Oreck IM98
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: LW100
+    name: Oreck LW100 Magnesium SP
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: LW1500
+    name: Oreck LW1500 Magnesium RS
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: M900
+    name: Oreck M900 XL Shield Power Scrubber
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: MC1000
+    name: Oreck MC1000 Quest
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: OR-BPAK1
+    name: Oreck OR-BPAK1
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: OR1001
+    name: Oreck OR1001 Commercial Backpack (10 Quart)
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: OR1006
+    name: Oreck OR1006/OR1001
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: ORB300
+    name: Oreck ORB300 Orbitor
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: ORB400
+    name: Oreck ORB400 Orbitor
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: ORB480
+    name: Oreck ORB480 Orbitor
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: ORB550MC
+    name: Oreck ORB550MC Orbitor
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: ORB550MD
+    name: Oreck ORB550MD Orbitor
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PB25
+    name: Oreck PB25 Power Brush
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PR7000
+    name: Oreck PR7000 Sweep N Go
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PR8000
+    name: Oreck PR8000 Sweep N Go
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PRO12
+    name: Oreck PRO12
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PRO14
+    name: Oreck PRO14 and PRO 18
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PRO18
+    name: Oreck PRO14 and PRO 18
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PT357-B
+    name: Oreck PT357-B
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: PT57B
+    name: Oreck PT57B XL Wet-Dry
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: RU2240HHS
+    name: Oreck RU2240HHS Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SCR100
+    name: Oreck SCR100 Multi-Purpose Scrubber
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SK30075PC
+    name: Oreck SK30075PC Canister W/Quiet Claim
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SK30080PC
+    name: Oreck SK30080PC Venture Pro
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SK30085PC
+    name: Oreck SK30085PC Venture
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SK30090PC
+    name: Oreck SK30090PC VenturePro
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: STEAM100
+    name: Oreck STEAM100 Steam-It
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: STEAM150
+    name: Oreck STEAM150 Grab It and Steam-It
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SV200
+    name: Oreck SV200 Mastercraft SV-20
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SV240
+    name: Oreck SV240 Mastercraft SV-24
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SV280
+    name: Oreck SV280 Mastercraft SV-28
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SVG201
+    name: Oreck SVG201 Mastercraft SVG-20
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SVG241
+    name: Oreck SVG241 Mastercraft SVG-24
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: SVG281
+    name: Oreck SVG281 Mastercraft SVG-28
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2000
+    name: Oreck U2000
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2000E
+    name: Oreck U2000E Restaurateur
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2000EB
+    name: Oreck U2000EB Restaurateur
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2000HH
+    name: Oreck U2000HH Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2160HHTARG
+    name: Oreck U2160HHTARG
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2170HH
+    name: Oreck U2170HH XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2200HHS
+    name: Oreck U2200HHS XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2200RD
+    name: Oreck U2200RD XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2250RS
+    name: Oreck U2250RS XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2251RS
+    name: Oreck U2251RS XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2310RD
+    name: Oreck U2310RD XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2310RSF
+    name: Oreck U2310RSF XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2330RD
+    name: Oreck U2330RD XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2420RSQ
+    name: Oreck U2420RSQ XL Hotel
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2440900
+    name: Oreck U2440900 NanoLite
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2510RH
+    name: Oreck U2510RH XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2520RH
+    name: Oreck U2520RH XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2530RH
+    name: Oreck U2530RH XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2540RH
+    name: Oreck U2540RH XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2630HHG
+    name: Oreck U2630HHG XL Select
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2630HHR
+    name: Oreck U2630HHR XL Select
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2650HHB
+    name: Oreck U2650HHB XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2650HHR
+    name: Oreck U2650HHR XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2650HHW
+    name: Oreck U2650HHW XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U2740RD
+    name: Oreck U2740RD XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3120HH
+    name: Oreck U3120HH XL Lightweight
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3140HH
+    name: Oreck U3140HH XL Signature
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3620HH
+    name: Oreck U3620HH XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3640RH
+    name: Oreck U3640RH XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3720HG
+    name: Oreck U3720HG XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3720HR
+    name: Oreck U3720HR XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3760HH
+    name: Oreck U3760HH XL Instellashield
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3761HH
+    name: Oreck U3761HH XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3770HH
+    name: Oreck U3770HH XL Silver
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3771HH
+    name: Oreck U3771HH XL Silver
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3772HHB
+    name: Oreck U3772HHB XL Silver
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3772HHG
+    name: Oreck U3772HHG XL Silver
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3772HHT
+    name: Oreck U3772HHT XL Silver
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3774HHBS
+    name: Oreck U3774HHBS Legacy
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3774HHMS
+    name: Oreck U3774HHMS Legacy
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3780HH
+    name: Oreck U3780HH XL Silver
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3800HH
+    name: Oreck U3800HH XL Element Pro
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3980H2B
+    name: Oreck U3980H2B XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U3990H2B
+    name: Oreck U3990H2B XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4070H2L
+    name: Oreck U4070H2L XL2
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4080H2B
+    name: Oreck U4080H2B XL2 Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4080H2R
+    name: Oreck U4080H2R XL2 Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4080H2Y
+    name: Oreck U4080H2Y XL2 Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4090H2B
+    name: Oreck U4090H2B XL2 Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4090H2G
+    name: Oreck U4090H2G XL2 Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4090H2P
+    name: Oreck U4090H2P XL2 Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4090H2T
+    name: Oreck U4090H2T XL2 Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4120H2B
+    name: Oreck U4120H2B Intellashield XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4120H2P
+    name: Oreck U4120H2P Intellashield XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4120H2R
+    name: Oreck U4120H2R Intellashield XL
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4140HH
+    name: Oreck U4140HH XL2
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4150H2P
+    name: Oreck U4150H2P Intellashield XL Gold
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4150H2R
+    name: Oreck U4150H2R Intellashield XL Gold
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4151H2G
+    name: Oreck U4151H2G Intellashield XL Gold
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4160HH
+    name: Oreck U4160HH XL Signature Plus
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4170HH
+    name: Oreck U4170HH XL Premier Deluxe
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4180HHC
+    name: Oreck U4180HHC XL2 Signature Plus 2
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4180HHT
+    name: Oreck U4180HHT XL Signature Plus
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U4490HH
+    name: Oreck U4490HH XL2
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7000ECB
+    name: Oreck U7000ECB XL Platinum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7000ECP
+    name: Oreck U7000ECP XL Platinum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7000ECR
+    name: Oreck U7000ECR XL Platinum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7010ECS
+    name: Oreck U7010ECS XL Insight
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7020ECBS
+    name: Oreck U7020ECBS XL Gold
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7030ECBS
+    name: Oreck U7030ECBS Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7050ECB
+    name: Oreck U7050ECB XL Insight
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7060ECS
+    name: Oreck U7060ECS XL Gold
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7070ECS
+    name: Oreck U7070ECS Forever Series Gold
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7100ECB
+    name: Oreck U7100ECB XL Platinum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7200ECB
+    name: Oreck U7200ECB XL Platinum Pilot Axis
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7210ECB
+    name: Oreck U7210ECB XL Pilot
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7210ECR
+    name: Oreck U7210ECR XL Pilot
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7211ECB
+    name: Oreck U7211ECB XL Platinum Pilot Axis
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7211ECP
+    name: Oreck U7211ECP XL Platinum Pilot Axis
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7211ECR
+    name: Oreck U7211ECR XL Platinum Pilot Axis
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7212ECS
+    name: Oreck U7212ECS XL Platinum Pilot Axis
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7220ECS
+    name: Oreck U7220ECS XL Pilot
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7230ECS
+    name: Oreck U7230ECS XL Platinum Pilot
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7240ECS
+    name: Oreck U7240ECS XL Pilot Forever
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7241ECS
+    name: Oreck U7241ECS XL Pilot 2 Signature
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7250ECS
+    name: Oreck U7250ECS XL Signature
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7300ECB
+    name: Oreck U7300ECB XL Pilot Axis
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U7330ECBS
+    name: Oreck U7330ECBS XL Pilot
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U8000
+    name: Oreck U8000 XL Edge
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U8100S
+    name: Oreck U8100S XL Edge
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U8200S
+    name: Oreck U8200S U8210S XL Edge
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U8210S
+    name: Oreck U8200S U8210S XL Edge
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: U8311900
+    name: Oreck U8311900 Wind Tunnel 2
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UK2200
+    name: Oreck UK2200 Limited Edition XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UK30100
+    name: Oreck UK30100 Control
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UK30200
+    name: Oreck UK30200 Command
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UK30300
+    name: Oreck UK30300 Conquer
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UK30500
+    name: Oreck UK30500
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UK31500QPC
+    name: Oreck UK31500QPC Magnesium RS
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UK31600QPC
+    name: Oreck UK31600QPC Magnesium RS
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: UPro14T
+    name: Oreck UPro14T XL Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: V300
+    name: Oreck V300 DriSteem Canister Vapor
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: V3500
+    name: Oreck V3500 XL Celoc
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL-5901
+    name: Oreck XL-5901 Power Nozzle
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL100C
+    name: Oreck XL100C
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2070RH
+    name: Oreck XL2070RH XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-700ECB
+    name: Oreck XL21-700ECB XL21 Platinum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-700ECC
+    name: Oreck XL21-700ECC XL21
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-700ECP
+    name: Oreck XL21-700ECP XL21 Platinum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-700ECT
+    name: Oreck XL21-700ECT XL21
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-750ECB
+    name: Oreck XL21-750ECB XL21
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-750ECT
+    name: Oreck XL21-750ECT XL21
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-780EYB
+    name: Oreck XL21-780EYB XL21
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21-780EYM
+    name: Oreck XL21-780EYM XL21
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21600ECB
+    name: Oreck XL21600ECB Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL21600ECC
+    name: Oreck XL21600ECC Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2205RH
+    name: Oreck XL2205RH
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2260RS
+    name: Oreck XL2260RS Lightweight Simply Amazing
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2300RS
+    name: Oreck XL2300RS Lightweight Simply Amazing
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2310RS
+    name: Oreck XL2310RS XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2330HS
+    name: Oreck XL2330HS XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2330RS
+    name: Oreck XL2330RS XL Classic Commercial
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2800H2US
+    name: Oreck XL2800H2US XL Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2800H2W
+    name: Oreck XL2800H2W XL Xtended Life
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL2800HAY
+    name: Oreck XL2800HAY XL Classic
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL3500
+    name: Oreck XL3500 XL Celoc
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL3640HH
+    name: Oreck XL3640HH XL Outlook
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL4000
+    name: Oreck XL4000
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL5000
+    name: Oreck XL5000
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL7-605EYB
+    name: Oreck XL7-605EYB XL7
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL7-705ECB
+    name: Oreck XL7-705ECB XL7
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL7-705ECTPK
+    name: Oreck XL7-705ECTPK XL7
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL8300
+    name: Oreck XL8300
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL888
+    name: Oreck XL888
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9000D
+    name: Oreck XL9000D Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9000W
+    name: Oreck XL9000W Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9100C
+    name: Oreck XL9100C Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9100HG
+    name: Oreck XL9100HG Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9200
+    name: Oreck XL9200 Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9300
+    name: Oreck XL9300 Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9300C
+    name: Oreck XL9300C Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9300G
+    name: Oreck XL9300G Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9300H
+    name: Oreck XL9300H Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9300MM
+    name: Oreck XL9300MM Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9300MS
+    name: Oreck XL9300MS Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9300S
+    name: Oreck XL9300S Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9400
+    name: Oreck XL9400
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL9800
+    name: Oreck XL9800 Upright
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL988
+    name: Oreck XL988
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XL988G
+    name: Oreck XL988G
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XLAUTO2
+    name: Oreck XLAUTO2 XL Auto Car Vacuum
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XLPRO06A
+    name: Oreck XLPRO06A/XLPRO10A
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XLPRO10A
+    name: Oreck XLPRO06A/XLPRO10A
+    src: oreck-parts-diagrams-evacuumsandmore
+  - model: XLS700
+    name: Oreck XLS700 Rinse-A-Matic Steemer
+    src: oreck-parts-diagrams-evacuumsandmore
+- family: Wayback CDX oreck.com products
+  models:
+  - model: U2000R
+    name: Oreck U2000R
+    src: oreck-wayback-cdx-products
+  - model: U2000RB
+    name: Oreck U2000RB
+    src: oreck-wayback-cdx-products
+  - model: U2000RB2L
+    name: Oreck U2000RB2L
+    src: oreck-wayback-cdx-products
+- family: Coverage 2 Vacuums and More parts diagrams (2026-11-06 recapture)
+  models:
+  - model: 6 Compacto
+    name: Oreck 6 Compacto Canister
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: 9 Compacto
+    name: Oreck 9 Compacto Canister
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: BB880ADR
+    name: Oreck BB880ADR
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: BB1000DB
+    name: Oreck BB1000DB
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: BB1000DC
+    name: Oreck BB1000DC
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: BB1100DBSQ
+    name: Oreck BB1100DBSQ
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: BB1200DBB
+    name: Oreck BB1200DBB
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: LB8500
+    name: Oreck LB8500
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: ORB600B
+    name: Oreck ORB600B
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: SWSTEAM
+    name: Oreck SWSTEAM
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: VCSTEAM
+    name: Oreck VCSTEAM
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: U2000E2
+    name: Oreck U2000E2
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: U2000H
+    name: Oreck U2000H
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: U2000H2
+    name: Oreck U2000H2
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: U2000RBBW
+    name: Oreck U2000RBBW
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: U2000RSB
+    name: Oreck U2000RSB
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: U2160HH
+    name: Oreck U2160HH
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2000HH
+    name: Oreck XL2000HH
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2000RS
+    name: Oreck XL2000RS
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2100RS
+    name: Oreck XL2100RS
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2200RS
+    name: Oreck XL2200RS
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2500HH
+    name: Oreck XL2500HH
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2500RH
+    name: Oreck XL2500RH
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2700RHY
+    name: Oreck XL2700RHY
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+  - model: XL2800H2B
+    name: Oreck XL2800H2B
+    src: oreck-parts-diagrams-evacuumsandmore-20261106
+- family: Coverage 2 Vacuums and More Oreck Vacuums collection
+  models:
+  - model: BK95520PC
+    name: Oreck Elevate Cordless Electric Vacuum Cleaner BK95520PC
+    src: oreck-vam-oreck-vacuums-20261106
+- family: Coverage 2 skipped / unconfirmed
+  models: []
+  unconfirmed:
+  - Appliance Factory Parts all-models.html returned HTTP 403 this run (not bypassed); coverage 1 AFP rows remain.
+  - Amazon.com listing slug UK30205PC appears only in href text, not in listing-title html_to_text; not added.
+  - Grab-It & Steam-It (Manua.ls steam index) is a combined name without a distinct SKU; Steam-It STEAM100 already filed.
+  - ORB600BONUS / ORB700BONUS are Orbiter bundles of existing ORB600MW / ORB700MB; not duplicated.
+  - AIR108 / AIRPB / AIRPBSUK / AIRPCB / AIRPCS / AIRPS / AIRTB are air purifiers, excluded.
+  - Bare series names without a printable SKU (Elevate, Discover, Magnesium, Platinum Plus, XL Professional, XL Auto, Forever Series Gold, David Aviator) stay on existing name/SKU pages.
+  - oreck.com bags, filters, belts, pads, formulas, cloths, Orbiter accessories, and Air Response purifiers excluded.
+  - Wayback CDX accessory slugs (bags, filters, hoses, brushrolls) excluded; CDX machine SKUs already filed (same bytes as coverage 1).
+  - ManualsLib still skipped (Cloudflare challenge in coverage 1; not retried as a listed source this run).
+  - Wikipedia Oreck Corporation still has no model numbers.
+- family: Coverage 3 Vacuums and More parts diagrams (2026-11-07 recapture)
+  models: []
+  unconfirmed:
+  - 'ORB550: mixed parts-index label "Oreck ORB550" href /pages/schematics/oreck-orb550-parts-diagram only; no whole-unit body. Distinctness vs existing ORB550BD/MC/MD/MW unresolved; device class not inferred from neighbors or prefix. Unresolved research candidate, not a canonical machine.'
+  - 'U3840HHS: mixed parts-index label "Oreck U3840HHS" href /pages/schematics/oreck-u3840hhs-parts-diagram only; no whole-unit offering/body in existing captures. Unresolved research candidate, not a canonical machine.'
+  - 'U7050: mixed parts-index label "Oreck U7050" href /pages/schematics/oreck-u7050-parts-diagram only, adjacent to already-filed U7050ECB; distinctness unresolved. Not equated, not split, not a canonical machine.'
+  - 'U7100: mixed parts-index label "Oreck U7100" href /pages/schematics/oreck-u7100-parts-diagram only, adjacent to already-filed U7100ECB; distinctness unresolved. Not equated, not split, not a canonical machine.'
+  - 'U7200: mixed parts-index label "Oreck U7200" href /pages/schematics/oreck-u7200-parts-diagram only, adjacent to already-filed U7200ECB / U7200ECB3; distinctness unresolved. Not equated, not split, not a canonical machine.'
+  - 'U7211ECG: mixed parts-index label "Oreck U7211ECG" href /pages/schematics/oreck-u7211ecg-parts-diagram only; sibling of already-filed U7211 / U7211ECB / U7211ECP / U7211ECR. No whole-unit body; distinctness unresolved. Not a canonical machine.'
+  - 'U7212ECB: mixed parts-index label "Oreck U7212ECB" href /pages/schematics/oreck-u7212ecb-parts-diagram only; sibling of already-filed U7212ECS. No whole-unit body; distinctness unresolved. Not a canonical machine.'
+  - 'U7300: mixed parts-index label "Oreck U7300" href /pages/schematics/oreck-u7300-parts-diagram only, adjacent to already-filed U7300ECB; distinctness unresolved. Not equated, not split, not a canonical machine.'
+  - 'XL2000RSB: mixed parts-index label "Oreck XL2000RSB" href /pages/schematics/oreck-xl2000rsb-parts-diagram only, adjacent to already-filed XL2000RS; trailing-B distinctness unresolved. Not equated, not split, not a canonical machine.'
+  - 'TEK100 SPEED SWEEP parts-index label "Oreck TEK100 SPEED SWEEP" href /pages/schematics/oreck-tek100-speed-sweep-parts-diagram is not the identity citation; TEK 100 is filed only from the IA search-item title (catalogue-title discovery). SPEED SWEEP / neighbors are not type or device-class proof.'
+- family: Coverage 3 Internet Archive manual titles
+  models:
+  - model: BB1005
+    name: Oreck BB1005
+    src: oreck-ia-search-vacuum-20261107
+  - model: UPRO12T
+    name: Oreck UPRO12T
+    src: oreck-ia-search-vacuum-20261107
+  - model: XL3600RH
+    name: Oreck XL3600RH
+    src: oreck-ia-search-vacuum-20261107
+  - model: XL5-105HH
+    name: Oreck XL5-105HH
+    src: oreck-ia-search-vacuum-20261107
+  - model: U2555RH
+    name: Oreck U2555RH
+    src: oreck-ia-search-vacuum-20261107
+  - model: DTX 1200A
+    name: Oreck DTX 1200A
+    src: oreck-ia-search-vacuum-20261107
+  - model: XL2000HHE
+    name: Oreck XL2000HHE
+    src: oreck-ia-search-vacuum-20261107
+  - model: XL2090RSM
+    name: Oreck XL2090RSM
+    src: oreck-ia-search-vacuum-20261107
+  - model: XL3900H2
+    name: Oreck XL3900H2
+    src: oreck-ia-search-vacuum-20261107
+  - model: TEK 100
+    name: Oreck TEK 100
+    src: oreck-ia-search-vacuum-20261107
+- family: Coverage 3 skipped / unconfirmed
+  models: []
+  unconfirmed:
+  - 'oreck.com products.json recapture: 74 page-1 product objects; existing page-2 body is the 15-byte JSON {"products":[]} (sha256 86d8b086af0fc30d06856e218fcfdb6b803f91b45f50b1b753d8deac627fc054); no new live whole-vacuum machine SKUs. Bags/filters/belts/pads/formulas/air purifiers/Orbiter accessories excluded.'
+  - 'Vacuums and More collection child body https://evacuumsandmore.com/products/oreck-commercial-leed-compliant-upright titles "Oreck Commercial LEED-Compliant Upright"; existing JSON sku fields are empty string or null; not added.'
+  - AIR12B / AIR12GU / AIR16 / AIR108 / AIR109 on the parts-diagrams recapture carry PURIFIER or AirInstinct labels for some codes; conservative air-purifier deferral, not a full device-scope certificate for every code.
+  - 'ORB600BONUS / ORB700BONUS are separate mixed-index labels from ORB600MW / ORB700MB. Unresolved source-label/bundle hypothesis; not duplicated and not aliased. No captured body proves they are bundles or the same machines/components as ORB600MW / ORB700MB.'
+  - 'V3500CELOC / XL3500CELOC are distinct concatenated parts-index labels beside V3500 XL Celoc / XL3500. Unresolved equivalence hypothesis; not added and not aliased. Concatenated names are not exact-model proof.'
+  - SV-20 / SV-24 / SV-28 / SVG-20 / SVG-24 / SVG-28 are Mastercraft size labels printed on the same captured heading as already-filed SV200 / SV240 / SV280 / SVG201 / SVG241 / SVG281; source-label association only, not width/spec/rebadge/hardware equivalence.
+  - 'IM90 IRONMAN is a mixed-index label. Adjacency to IM88/IM98 Ironman schematic titles does not establish steam iron vs vacuum. Unresolved device-scope hypothesis; not added.'
+  - Heatwise HW1500W (Manua.ls brand index) is named in a mixed brand index; marketing words alone are not a certified physical function. Conservative heater deferral; not added.
+  - Factory-reconditioned RU7211 / RU7211ECPQ / RORB400 / RORB600 / RORB700 / RXL21ANY observed as reconditioned/CDX descriptors only; not body/hardware identity or alias proof. Conservative not-filing.
+  - 'LW100COM / LW150RSCOM observed only as Wayback magnesium Power Team URL slugs (e.g. /magnesium-sp-power-team-vacuum/LW100COM.html, /magnesium-rs-powerteam/LW150RSCOM.html). Unresolved bundle/variant hypothesis versus existing LW100 / LW1500RS; no captured product-body or component proof. No Magnessium/Magnesium family claim and no alias/spec/hardware inheritance.'
+  - UK30100COM / UK30170 are named on the existing Elevate Control OEM manual as MODELS of UK30100; recorded manual association only, not identity collapse. Not filed as separate pages. Old raw manual not rehashed in coverage 3.
+  - UK30205PC still absent from Amazon listing-title text (href-only in coverage 2); not added. Bounded to this captured listing-title scope, not global SKU absence.
+  - CH95519 appears only on a belt listing (Belt, Flat Corded - CH95519) in the OEM JSON, not as a whole-vacuum title; not added.
+  - IA titles XL20R7RH / XL36R7HH / 2005HH / 76011-01REVC / PA-0513-DU / 40108-01 / 22082-01 / QS110 / U2251 deferred (possible OCR/manual-rev/truncated of already-filed SKUs, or not proven whole vacuums). Uncertainty preserved; no equivalence asserted.
+  - 'IA catalogue-title stubs XL3600RH / DTX 1200A / XL2000HHE remain title-discovery only. Prefix/suffix overlap with already-filed 3600RH / DTX1200 / XL2000HH (and XL200) is unresolved; not aliased and not claimed as unique hardware.'
+  - ManualsLib brand index HTTP 403 in existing fetch_log2 (not bypassed).
+  - Appliance Factory Parts all-models.html HTTP 403 in existing fetch_log2 (not bypassed); coverage 1 AFP rows remain.
+  - eReplacementParts / RepairClinic / manuals.plus HTTP 403 in existing fetch_log2 (not bypassed).
+  - Wikipedia Oreck Corporation recapture is the David Oreck redirect/history pointer; registered title acknowledges the redirect. No new machine identity derived.
+  - Existing CPSC RecallTitle=Oreck body sha256 deb587e69a33aad38458eebb24c233db85598f83e934d56960e0d74a38007e4e matches registered oreck-cpsc-recalls (coverage 1). No new recall identity added.

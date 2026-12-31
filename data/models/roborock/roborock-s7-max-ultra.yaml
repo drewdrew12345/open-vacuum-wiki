@@ -1,0 +1,107 @@
+kind: model
+tier: B
+id: roborock-s7-max-ultra
+brand: roborock
+name: Roborock S7 Max Ultra
+model_number:
+  v: S7 Max Ultra
+  src: roborock-auto-parts
+  loc: store record 6865330929782
+  quote: Roborock S7 Max Ultra Robot Vacuum with RockDock® Ultra
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-auto-parts
+  loc: store record 6865330929782
+  quote: Roborock S7 Max Ultra Robot Vacuum with RockDock® Ultra
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '10'
+    unit: lb
+    src: roborock-auto-s7-max-ultra
+    loc: line 427, model line 376
+    quote: 'Robot Weight: 10 lbs.'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5200mAh Lithium Ion
+    src: roborock-auto-s7-max-ultra
+    loc: line 429, model line 376
+    quote: 'Battery Type: 5200mAh Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail box Dimensions
+  value: 20.3×20×17.4 inches
+- label: Box Weight
+  value: 38.4 lbs.
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-s7-max-ultra
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - S7 Max Ultra
+sources:
+- roborock-auto-parts
+- roborock-auto-s7-max-ultra
+- roborock-auto-catalogue
+status: stub
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: RR-CDYCX0-Q5-06
+    src: roborock-auto-catalogue
+    loc: store record 6706531762294
+    quote: RR-CDYCX0-Q5-06
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    src: roborock-auto-catalogue
+    loc: store record 6706531762294
+    quote: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  interval:
+    v: up to 7 weeks
+    src: roborock-auto-s7-max-ultra
+    loc: line 437
+    quote: 'A:  The dustbag volume is 2.5L which can hold debris up to 7 weeks, depending on the actual environment and run time. You can replace the dustbag every 7 weeks.'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Bag life depends on the cleaning environment and how long the vacuum runs.
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock Washable Filter (x2) for Roborock S7/S8/S8+/S8 Pro Ultra/S7 Max Ultra
+    src: roborock-auto-catalogue
+    loc: store record 6623256117366
+    quote: Roborock Washable Filter (x2) for Roborock S7/S8/S8+/S8 Pro Ultra/S7 Max Ultra
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    src: roborock-gap-products-json
+    loc: store record 6565164089462
+    quote: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'

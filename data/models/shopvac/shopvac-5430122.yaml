@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: shopvac-5430122
+brand: shopvac
+name: Shop-Vac 20V 2.5 Gallon Cordless Wet/Dry Vacuum
+model_number:
+  v: '5430122'
+  src: shopvac-5430122-oem-20261210
+  quote: 'Item: #5430122'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-5430122-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5430122'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430122-oem-20261210
+- shopvac-5430122-guide-20261230-243
+status: stub
+family: shopvac-5430122-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: High performance cartridge filter
+  part_number:
+    v: '5430237'
+    src: shopvac-products-json-p1-20261106
+    loc: store record 9121707196670
+    quote: '5430237'
+    conf: high
+  replacement_name:
+    v: Shop-Vac® High Performance Cartridge Filter (Replacement for 5430122)
+    src: shopvac-products-json-p1-20261106
+    loc: store record 9121707196670
+    quote: Shop-Vac® High Performance Cartridge Filter (Replacement for 5430122)
+    conf: high
+maintenance:
+- task: Clean before storage
+  steps:
+  - Empty the container. Use warm water and mild soap on the container, hose, nozzles and attachments. Let them dry completely before storing the vacuum.
+  refs:
+  - src: shopvac-5430122-guide-20261230-243
+    loc: line 636
+    quote: STORAGE
+  - src: shopvac-5430122-guide-20261230-243
+    loc: line 639
+    quote: Clean the outside of the collection container with warm water and mild soap.
+  - src: shopvac-5430122-guide-20261230-243
+    loc: line 641
+    quote: Empty and clean the collection container, flexible hose, nozzles, and attachments with warm water and mild soap and allow them to
+  - src: shopvac-5430122-guide-20261230-243
+    loc: line 642
+    quote: completely dry before storage.
+specs:
+  battery:
+    v: '4.0'
+    unit: Ah
+    src: shopvac-5430122-oem-20261210
+    loc: line 63
+    quote: 4.0Ah Battery
+    conf: high
+  suction_kpa:
+    v: '17'
+    unit: kPa
+    src: shopvac-5430122-oem-20261210
+    loc: line 69
+    quote: 'KPA: 17'
+    conf: high
+  voltage_v:
+    v: '20'
+    unit: V
+    src: shopvac-5430122-oem-20261210
+    loc: line 70
+    quote: 'Volts: 20'
+    conf: high

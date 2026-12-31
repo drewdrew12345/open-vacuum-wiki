@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: irobot-y351020
+brand: irobot
+name: iRobot Roomba 104 Combo robot + AutoEmpty dock Y351020
+model_number:
+  v: Y351020
+  src: irobot-live-y351020-20261211
+  quote: 'Item # Y351020 y351020'
+  conf: medium
+  loc: line 90
+type: robot
+type_basis:
+  v: robot
+  src: irobot-live-y351020-20261211
+  loc: line 90 and title
+  quote: 'Item # Y351020 y351020'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin when it needs it. Clear the brushes now and then and wipe the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-y351020-20261211
+    loc: line 191, answer to line 190
+    quote: To keep your robot operating smoothly, you'll perform basic care and maintenance including wiping out the bin as needed, wiping down charging contacts, occasional brush-cleaning and changing the filter every 3-6 months.
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4861286-20261230
+- irobot-part-4850896-20261230
+- irobot-wayback-y351020-20251016
+- irobot-live-y351020-20261211
+status: stub
+family: irobot-y351020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '6.45'
+    unit: lb
+    src: irobot-live-y351020-20261211
+    loc: line 176, model line 90
+    quote: 'Robot Weight (lb): 6.45'
+    conf: high
+  dimensions:
+    v: 13.23 (L) x 13.19 (W) x 4.09 (H)
+    unit: in
+    src: irobot-live-y351020-20261211
+    loc: line 177, model line 90
+    quote: 'Robot Dimensions (in): 13.23 (L) x 13.19 (W) x 4.09 (H)'
+    conf: high
+  battery:
+    v: 3000 mAh LFP
+    src: irobot-live-y351020-20261211
+    loc: line 178, model line 90
+    quote: 'Battery Type: 3000 mAh LFP'
+    conf: high
+consumables:
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 149
+    quote: 'Item # 4861286 4861286'
+    conf: high
+parts:
+- name: Battery
+  category: battery
+  part_number:
+    v: '4850896'
+    src: irobot-part-4850896-20261230
+    loc: line 94, fit name line 134
+    quote: 'Item # 4850896 4850896'
+    conf: high

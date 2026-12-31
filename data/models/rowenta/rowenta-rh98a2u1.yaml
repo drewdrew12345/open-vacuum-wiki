@@ -1,0 +1,153 @@
+kind: model
+tier: A
+id: rowenta-rh98a2u1
+brand: rowenta
+name: Rowenta X-Force Flex 12.60 RH98A2U1
+model_number:
+  v: RH98A2U1
+  conf: high
+  quote: 'Model Number  RH98A2U1'
+  src: rowentausa-rh98a2u1-20261211
+  loc: line 63
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: rowentausa-rh98a2u1-20261211
+  loc: line 63 and title
+  quote: Model Number  RH98A2U1
+  conf: high
+sources:
+- rowentausa-x-force-flex-12-60
+- rowentausa-rh98a2u1-20261211
+- rowenta-rh98a2u1-guide-20261230-669
+status: stub
+family: rowenta-rh98a2u1-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '6.99'
+    unit: lb
+    src: rowentausa-x-force-flex-12-60
+    loc: line 71, model line 68
+    quote: Weight  6.99 lbs
+    conf: high
+  sound_dba:
+    v: '82'
+    unit: dB(A)
+    src: rowentausa-x-force-flex-12-60
+    loc: line 79, model line 68
+    quote: Noise Level  82 dB(A)
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: rowentausa-x-force-flex-12-60
+    loc: line 100, model line 68
+    quote: Charging Time  3 h
+    conf: high
+  dimensions:
+    v: 15.0 x 4.9 x 11.6 inches
+    src: rowentausa-x-force-flex-12-60
+    loc: line 70, model line 68
+    quote: Dimensions  15.0 x 4.9 x 11.6 inches
+    conf: low
+    note: 'Doubtful: the longest side is only 15.0 in, too short for a standing stick vacuum. It was probably measured folded, without the wand or in its box.'
+parts:
+- name: Removable battery
+  category: battery
+  part_number:
+    v: ZR0097U5
+    conf: high
+    src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 83
+    quote: "- \aFor RH98A2U1, for use only with ZR0097U5 battery pack                              identical replacement parts. This will ensure that the safety of the                          during use"
+consumables:
+- kind: filter
+  name: Easy Wash filter
+  part_number:
+    v: ZR009007
+    conf: high
+    src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 262
+    quote: '                                                                                                                                                                                              ZR009007'
+    note: "Item 1 in the parts diagram."
+- kind: filter
+  name: Fine particle filter
+  part_number:
+    v: ZR009008
+    conf: high
+    src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 259
+    quote: '                                                                                                                                                                                                                                                 ZR009008'
+    note: "Item 5 in the parts diagram."
+maintenance:
+- task: Clean the dust container and separator weekly
+  steps:
+  - Clean the bin and separator each week. Let them dry completely before putting them back.
+  refs:
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 295
+    quote: "   \aDust container - XL dust container, up to 0.9L, designed for large                 aparato y tus accesorios."
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 296
+    quote: '    surfaces & less emptying. Easy to access, empty & clean.'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 444
+    quote: CLEAN 1X/WEEK - NETTOYER 1X/SEMAINE - LIMPIAR 1X/SEMANA                                                                        CLEAN 1X/WEEK -
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 467
+    quote: "                                                     EN - \aLet it dry completly"
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 468
+    quote: '                                                           before reinstalling'
+- task: Wash the Easy Wash filter weekly
+  steps:
+  - Wash the Easy Wash filter once a week and give it 24 hours to dry. Refit only when fully dry. Replace it twice a year.
+  refs:
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 262
+    quote: '                                                                                                                                                                                              ZR009007'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 274
+    quote: "    \aEasy Wash filter - Added layer of filtration to enhance the                   FR \aFiltre à particules fines - Capture les particules fines et libère de l’air"
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 275
+    quote: '   performance of your cordless vacuum cleaner. An extra filter is                     purifié.'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 444
+    quote: CLEAN 1X/WEEK - NETTOYER 1X/SEMAINE - LIMPIAR 1X/SEMANA                                                                        CLEAN 1X/WEEK -
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 445
+    quote: '                                                                                                            24h'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 455
+    quote: '                                                                                         NEW      REPLACE 2X/YEAR -'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 475
+    quote: '                                                                                                EN - Let it dry completly before reinstalling'
+- task: Wash the fine particle filter twice a year
+  steps:
+  - Wash the round fine particle filter twice a year. Let it dry completely for 24 hours before refitting it. Replace it once a year.
+  refs:
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 259
+    quote: '                                                                                                                                                                                                                                                 ZR009008'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 312
+    quote: "    \aFine particles filter - Captures fine particles and releases purified"
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 313
+    quote: '    air.'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 462
+    quote: '                                                                                                                               WASH 2X/YEAR -'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 463
+    quote: '                                                                                                            24h'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 471
+    quote: '                                                           réinstallation          NEW            REPLACE 1X/YEAR -'
+  - src: rowenta-rh98a2u1-guide-20261230-669
+    loc: line 475
+    quote: '                                                                                                EN - Let it dry completly before reinstalling'

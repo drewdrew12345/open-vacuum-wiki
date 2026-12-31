@@ -1,0 +1,73 @@
+kind: model
+id: vacuflo-fc550
+brand: vacuflo
+family: vacuflo-power-units-8773
+name: VACUFLO FC550 central vacuum power unit
+model_number:
+  v: FC550
+  src: vacuflo-pu-manual
+  quote: '    FC550           77125                       N/A'
+  conf: high
+  loc: line 45
+type: central
+subtype: power_unit
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: 7 in filter
+  part_number:
+    src: vacuflo-pu-manual
+    loc: line 314
+    quote: '     7" Filter - 8106-01, 10" Filters - 8107-01, 8107-01-HEPA'
+    v: 8106-01
+    conf: high
+- kind: filter
+  name: 10 in filter
+  part_number:
+    src: vacuflo-pu-manual
+    loc: line 314
+    quote: '     7" Filter - 8106-01, 10" Filters - 8107-01, 8107-01-HEPA'
+    v: 8107-01
+    conf: high
+- kind: filter
+  name: 10 in HEPA filter
+  part_number:
+    src: vacuflo-pu-manual
+    loc: line 314
+    quote: '     7" Filter - 8106-01, 10" Filters - 8107-01, 8107-01-HEPA'
+    v: 8107-01-HEPA
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Service the canister filter
+  steps:
+  - Tap the removed filter gently inside the dirt canister to dislodge loose dirt. Replace it at least once a year.
+  refs:
+  - src: vacuflo-pu-manual
+    loc: line 291
+    quote: '             For Filtered Cyclonic™ Models: FC300, FC550, FC650 & FC1550'
+  - src: vacuflo-pu-manual
+    loc: line 309
+    quote: 4. Remove the filter and gently tap it on the inside of the dirt canister to
+  - src: vacuflo-pu-manual
+    loc: line 310
+    quote: '   remove the loose dirt and debris. The filter should be replaced at least once'
+  - src: vacuflo-pu-manual
+    loc: line 311
+    quote: '   a year. If it is time to replace it, models FC300, FC550 and FC650 can use any'
+  - src: vacuflo-pu-manual
+    loc: line 312
+    quote: '   of the 7” or 10” filters and model FC1550 can use either 10” filter available.'
+  - src: vacuflo-pu-manual
+    loc: line 314
+    quote: '     7" Filter - 8106-01, 10" Filters - 8107-01, 8107-01-HEPA'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vacuflo-pu-manual
+status: stub
+todo:
+- Operating manual has no performance table (air watts/CFM/lift); specs left null.

@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: dewalt-dcv517b
+brand: dewalt
+name: DeWALT DCV517B
+model_number:
+  v: DCV517B
+  conf: high
+  quote: '                                                                                                        DCV517B                  77837946                   20V MAX* 1/2 Gallon Wet/Dry Portable Vacuum (Tool Only)'
+  src: dewalt-msc-2019-rebate-20261224
+  loc: line 89
+type: wet_dry
+type_basis:
+  v: Wet/Dry
+  conf: high
+  quote: '                                                                                                        DCV517B                  77837946                   20V MAX* 1/2 Gallon Wet/Dry Portable Vacuum (Tool Only)'
+  src: dewalt-msc-2019-rebate-20261224
+  loc: line 89
+specs:
+  tank_capacity_gal:
+    v: 1/2
+    unit: gal
+    src: dewalt-msc-2019-rebate-20261224
+    loc: line 89
+    quote: '                                                                                                        DCV517B                  77837946                   20V MAX* 1/2 Gallon Wet/Dry Portable Vacuum (Tool Only)'
+    conf: high
+    note: The DEWALT tool list gives the nominal size of the bare vacuum.
+sources:
+- dewalt-dcv517b-20261128
+- dewalt-msc-2019-rebate-20261224
+- dewalt-dcv517b-guide-20261229-10
+status: stub
+family: dewalt-dcv517b-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Wet/dry filter
+  standard_fit:
+    src: dewalt-dcv517b-guide-20261229-10
+    loc: line 468
+    quote: '                                                                          3. Twist the wet/dry filter (I) off the power head.'
+    v: wet/dry filter
+    conf: high
+- kind: filter
+  name: Secondary filter
+  standard_fit:
+    src: dewalt-dcv517b-guide-20261229-10
+    loc: line 469
+    quote: "                                                                         \t\t  NOTE: The secondary filter (J) must remain in the unit at all times."
+    v: secondary filter
+    conf: high
+maintenance:
+- task: Clean the wet/dry filter
+  steps:
+  - Switch off and remove the battery. Undo the rear latch, lift the power head off the tank and twist off the wet/dry filter. Tap out dust over a waste bin. Rinse under running water if needed. Do not use a brush or compressed air.
+  - Twist the wet/dry filter back into place. Keep the secondary filter in its holder except when cleaning it. Refit the power head and secure the rear latch.
+  refs:
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 464
+    quote: '                                                                          1. Turn machine off and remove the'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 465
+    quote: '                                                                             battery pack.'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 466
+    quote: '                                                                          2. Release the rear latch (E) and remove'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 467
+    quote: '                                                     E                       the power head (K) from the tank.'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 468
+    quote: '                                                                          3. Twist the wet/dry filter (I) off the power head.'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 469
+    quote: "                                                                         \t\t  NOTE: The secondary filter (J) must remain in the unit at all times."
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 470
+    quote: '                                                                             However, if necessary, the secondary filter may be removed from'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 471
+    quote: '                                                                             its holder for cleaning.'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 472
+    quote: '                                                                          4. Clean filter(s) by shaking off excess dust, tapping into a waste'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 473
+    quote: '                                                   F                         receptacle, then rinsing under running water. Depending on the'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 474
+    quote: '                                                                             condition of the filter(s), a water wash is not always required. Do'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 476
+    quote: '                                                                             not use a brush to clean filter(s). Do not use compressed air to'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 478
+    quote: '                                                                             clean filter(s).'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 480
+    quote: ' 6. Replace power head onto the tank (F) and latch securely.              5. Reinstall the wet/dry filter (I) by twisting to secure onto'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 481
+    quote: '                                                                             power head.'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 482
+    quote: "                                                                         \t\t  NOTE: If previously removed, reinstall the secondary filter (J) into"
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 483
+    quote: '                                                                             its holder.'
+  - src: dewalt-dcv517b-guide-20261229-10
+    loc: line 484
+    quote: '                                                                          6. Replace power head onto the tank and secure rear latch.'

@@ -1,0 +1,147 @@
+kind: model
+tier: A
+id: eureka-nen110a
+brand: eureka
+name: Eureka WhirlWind NEN110A
+model_number:
+  v: NEN110A
+  src: eureka-auto-catalogue
+  loc: store record 9547348017442
+  quote: NEN110A
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: canister vacuum
+  src: eureka-auto-nen110a
+  loc: lines 199 and 182
+  quote: Eureka WhirlWind NEN110A
+  conf: high
+  retrieved: '2026-11-02'
+  note: The NEN110 series guide calls this a canister vacuum.
+region: US
+specs:
+  sound_dba:
+    v: '82'
+    unit: dB
+    src: eureka-auto-nen110a
+    loc: lines 204 and 205, model line 199
+    quote: Noise Level 82 dB
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  motor_power_w:
+    v: '1800'
+    unit: W
+    src: eureka-auto-nen110a
+    loc: lines 210 and 211, model line 199
+    quote: Wattage 1800 watts
+    conf: low
+    note: 'Doubtful: 1800 W at 8 A needs a 220 V supply, but this is a US model. The description on the same page says 960 watts, which matches 8 A at 120 V. Staples lists 960 W too.'
+    method: spec_table
+    retrieved: '2026-11-02'
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: eureka-auto-nen110a
+    loc: lines 212 and 213, model line 199
+    quote: Amperage 8 Amps
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '220'
+    unit: V
+    src: eureka-auto-nen110a
+    loc: lines 214 and 215, model line 199
+    quote: Voltage 220 Volts
+    conf: low
+    note: 'Doubtful: this is a US model and US outlets supply 120 V. Quill lists it as 120 V.'
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.2'
+    unit: lb
+    src: eureka-auto-nen110a
+    loc: lines 218 and 219, model line 199
+    quote: Item Weight 8.2 Pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  hose_length_ft:
+    v: '9'
+    unit: ft
+    src: eureka-auto-nen110a
+    loc: lines 200 and 201, model line 199
+    quote: Hose Length 9 Feet
+    conf: high
+listed_attributes:
+- label: Number of Wheels
+  value: '3'
+- label: Motor Horsepower
+  value: 1.28 Horsepower
+- label: Capacity
+  value: 2.5 Liters
+- label: Item Dimensions
+  value: 14.17"L x 12.2"W x 9.65"H
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/whirlwind-bagless-canister-2-5l-vacuum-cleaner-nen110a
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEN110A
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nen110a
+- eureka-p4-nen110a
+status: partial
+inherit_from_family: false
+family: eureka-nen110-series
+consumables:
+- kind: filter
+  name: Filter frame with inlet filter
+  part_number:
+    src: eureka-p4-nen110a
+    loc: line 328
+    quote: '                                                     1       NEN0101      Filter frame and inlet filter'
+    v: NEN0101
+    conf: high
+- kind: filter
+  name: Outlet sponge filter
+  part_number:
+    src: eureka-p4-nen110a
+    loc: line 334
+    quote: '                                                     6       NEN0106      Outlet Sponge filter'
+    v: NEN0106
+    conf: high
+maintenance:
+- task: Clean the sponge filter
+  steps:
+  - Switch off and unplug the vacuum. Clean the sponge filter monthly or more often with frequent use. Remove it from its housing and wash with water alone. Leave it out for 24 hours and refit only when fully dry.
+  refs:
+  - src: eureka-p4-nen110a
+    loc: line 72
+    quote: '  plugged in. Turn off the switch and unplug'
+  - src: eureka-p4-nen110a
+    loc: line 73
+    quote: '  the electrical cord when not in use and before            • This vacuum cleaner creates suction. Keep'
+  - src: eureka-p4-nen110a
+    loc: line 74
+    quote: '  servicing.'
+  - src: eureka-p4-nen110a
+    loc: line 244
+    quote: Sponge filters require cleaning on a monthly basis (or more depending on use frequency).
+  - src: eureka-p4-nen110a
+    loc: line 263
+    quote: 4. Take the sponge filter out of the filter housing.
+  - src: eureka-p4-nen110a
+    loc: line 269
+    quote: 5. Wash the filter under water (max. 40 degree).
+  - src: eureka-p4-nen110a
+    loc: line 274
+    quote: DO NOT USE DETERGENTS to clean any part.
+  - src: eureka-p4-nen110a
+    loc: line 275
+    quote: Leave it out to dry for 24 hours or until fully dry before placing it back in the vacuum cleaner.

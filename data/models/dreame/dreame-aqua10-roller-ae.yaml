@@ -1,0 +1,157 @@
+kind: model
+tier: B
+id: dreame-aqua10-roller-ae
+brand: dreame
+name: Dreame Aqua10 Roller AE Robot Vacuum
+model_number:
+  v: Aqua10 Roller AE
+  src: dreame-auto-aqua10-roller-ae
+  loc: line 25
+  quote: Aqua10 Roller AE
+  conf: medium
+  note: "Product name. The regulatory model code is unconfirmed."
+  method: spec_table
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-aqua10-roller-ae
+  loc: line 709
+  quote: 'Choice: Dreame Aqua10 Roller AE Robot Vacuum'
+  conf: medium
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '11.24'
+    unit: lb
+    src: dreame-auto-aqua10-roller-ae
+    loc: line 935, model line 932
+    quote: Robot Vacuum Weight       11.24 lbs (5.1kg)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '30000'
+    unit: Pa
+    src: dreame-auto-aqua10-roller-ae
+    loc: line 937, model line 932
+    quote: Maximum Suction       30,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-aqua10-roller-ae
+    loc: line 942, model line 932
+    quote: Battery Capacity (mAh)       5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Dreame Aqua10 Roller AE
+- label: Robot Vacuum Dimsensons
+  value: 13.78 x 13.78 x 4.72in (350 x 350 x 120mm)
+- label: Base Station Dimensions
+  value: 17.32 x 16.54 x 19.8in (420 x 440 x 505mm)
+- label: Base Station Weight
+  value: 22.93 lbs (10.4kg)
+- label: Main Brush Type
+  value: HyperStream Detangling DuoBrush
+- label: Obstacle Crossing Height
+  value: 1.57in/4cm (double-layer step), 0.87in/2.2cm(single-layer step)
+- label: Side Brush Extending
+  value: ✓
+- label: Mop Extending
+  value: ✓
+- label: Hot Air Drying
+  value: ✓
+- label: Auto Solution Refilling
+  value: ✓ (purchased separately)
+- label: Auto-Empty
+  value: ✓ (100 days)
+- label: Navigation & Obstacle Avoidance
+  value: LDS + Dual-Laser 3D Structured Light
+- label: Clean/Used Water Tank Capacity
+  value: 4.0L/3.5L
+- label: Dust Box Capacity
+  value: 220ml
+- label: Clean/Used Water Box
+  value: 100ml/140ml
+- label: Matter Connectivity
+  value: ✓
+- label: Voice Control
+  value: Third-Party
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/aqua10-roller-ae-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Aqua10 Roller AE
+sources:
+- dreame-auto-aqua10-roller-ae
+- dreame-auto-catalogue
+status: partial
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001863'
+    src: dreame-auto-catalogue
+    loc: store record 14909643981172, fit list
+    quote: '20010100001863'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Dust Box Filter (Aqua10 Series)
+    src: dreame-auto-catalogue
+    loc: store record 14909643981172, fit list
+    quote: Dreame Dust Box Filter (Aqua10 Series)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: mop_pad
+  name: Roller mop
+  part_number:
+    v: '20010100001862'
+    src: dreame-gap-products-json
+    loc: store record 14878484267380, fit list
+    quote: '20010100001862'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Roller Mop (Aqua Series)
+    src: dreame-gap-products-json
+    loc: store record 14878484267380, fit list
+    quote: Dreame Roller Mop (Aqua Series)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Auto-lifting side brush 1.0
+  category: other
+  part_number:
+    v: '20010100001070'
+    src: dreame-gap-products-json
+    loc: store record 14694376505716, fit list
+    quote: '20010100001070'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 1.0'
+- name: Hyperstream detangling duobrush 1.0
+  category: brush_roll
+  part_number:
+    v: '20010100001362'
+    src: dreame-gap-products-json
+    loc: store record 14664281129332, fit list
+    quote: '20010100001362'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 1.0'

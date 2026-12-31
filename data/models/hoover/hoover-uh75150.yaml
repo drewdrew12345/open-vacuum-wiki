@@ -1,0 +1,69 @@
+kind: model
+id: hoover-uh75150
+brand: hoover
+family: hoover-uh75150
+name: Hoover bagless upright UH75150
+model_number:
+  v: UH75150
+  src: hoover-uh75150-manual
+  quote: '                                                                                                                                                                                                                                                                      MODEL: UH75150'
+  conf: high
+  loc: line 227
+type: upright
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Rinsable filter
+  part_number:
+    src: hoover-uh75150-manual
+    loc: line 188
+    quote: '                                                                                                      PART #AH44200                                         CAUTION:       To reduce the risk of WARNING: To reduce the risk of'
+    v: AH44200
+    conf: high
+- kind: belt
+  name: Drive belt
+  part_number:
+    src: hoover-uh75150-manual
+    loc: line 197
+    quote: '                                                     1                                                                                                      BELT ROLL PART #AH20080                             recommend checking the nozzle, tube, hose'
+    v: AH20080
+    conf: high
+parts:
+- name: Helix 2-row brush roll
+  category: brush_roll
+  part_number:
+    v: '440014833'
+    src: hoover-web-helix-2-row-brush-roll
+    loc: line 324
+    quote: '440014833'
+    conf: high
+- name: 2.5 L dirt cup
+  category: other
+  part_number:
+    v: '440014837'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6898276204695, fit list
+    quote: '440014837'
+    conf: high
+  notes: 'Store title: 2.5 L Dirt Cup'
+issues: []
+maintenance:
+- task: Clean the rinsable filter
+  steps:
+  - Use water alone to rinse this filter. Leave it to air-dry for at least 24 hours.
+  refs:
+  - src: hoover-uh75150-manual
+    loc: line 230
+    quote: '                                                     can be added for additional reach.               Rinse filter with water only until the filter'
+  - src: hoover-uh75150-manual
+    loc: line 273
+    quote: '                                                                                                      Allow the filter to air dry for at least 24 hours.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-uh75150-manual
+status: stub
+todo:
+- "The short guide gives no wattage or weight."

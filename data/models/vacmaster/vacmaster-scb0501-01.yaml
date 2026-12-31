@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: vacmaster-scb0501-01
+brand: vacmaster
+name: Vacmaster EasyClean Up | Compact Carpet Spot Cleaner
+model_number:
+  v: SCB0501-01
+  src: vacmaster-scb0501-01-oem-20261210
+  quote: SCB0501-01
+  conf: high
+  loc: line 239
+type: carpet_cleaner
+subtype: portable_spot
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p1
+- vacmaster-scb0501-01-oem-20261210
+- vacmaster-scb0501-01-guide-20261230-312
+status: stub
+family: vacmaster-scb0501-01-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '5'
+    unit: m
+    src: vacmaster-scb0501-01-oem-20261210
+    loc: lines 252 and 253, model line 239
+    quote: Cord Length 5m
+    conf: high
+  weight_kg:
+    v: '3.5'
+    unit: kg
+    src: vacmaster-scb0501-01-oem-20261210
+    loc: lines 256 and 257, model line 239
+    quote: Weight 3.5kg
+    conf: high
+  voltage_v:
+    v: 220-240
+    conf: high
+    src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 483
+    quote: '       Motor                                                                       220-240V~50Hz'
+    unit: V
+  clean_tank_capacity:
+    v: 1.6L
+    conf: high
+    src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 487
+    quote: '       Clean Capacity                                                                          1.6L'
+maintenance:
+- task: Rinse the tank and clean the inlet grill
+  steps:
+  - After each use, rinse the dirty water tank with fresh water and let it air-dry. With the tank out, clear any debris from the filter grill.
+  refs:
+  - src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 296
+    quote: cleaner functioning properly, rinse the dirty water tank with clean water after each use and leave to
+  - src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 297
+    quote: air dry before refitting.
+  - src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 347
+    quote: '     4. Cleaning The Filter Grill'
+  - src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 348
+    quote: '     1) Remove the dirty water tank from the side of the unit.'
+  - src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 349
+    quote: '     2) Remove any dirt and debris from the filter grill ( ⑥ ) as shown (Fig. 22).'
+- task: Rinse the tough stain nozzle
+  steps:
+  - Rinse the tough stain nozzle with clean water after each use. Allow the pieces to dry before reassembly.
+  refs:
+  - src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 330
+    quote: '     It is recommended to clean the tough stain nozzle with water after each use.'
+  - src: vacmaster-scb0501-01-guide-20261230-312
+    loc: line 333
+    quote: '     3) Rinse thoroughly with clean water. Allow the parts to dry before reinstalling.'

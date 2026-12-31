@@ -1,0 +1,113 @@
+kind: model
+tier: A
+id: bissell-3508
+brand: bissell
+name: BISSELL Cleanview Compact Upright Vacuum 3508
+model_number:
+  v: '3508'
+  src: bissell-wayback-3508-20251009
+  quote: Model No. 3508
+  conf: high
+  loc: line 24
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: bissell-wayback-3508-20251009
+  loc: line 24 and title
+  quote: Model No. 3508
+  conf: high
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-3508-20251009
+- bissell-3508-guide-20261229-0
+specs:
+  weight_lb:
+    v: '7.5'
+    unit: lb
+    src: bissell-wayback-3508-20251009
+    loc: lines 98 and 99, model line 60
+    quote: Weight 7.5 lbs
+    conf: high
+  motor_current_a:
+    v: '6.2'
+    unit: A
+    src: bissell-wayback-3508-20251009
+    loc: lines 44 and 45, model line 60
+    quote: Power Rating 6.2 Amps
+    conf: high
+  cord_length_ft:
+    v: '23'
+    unit: ft
+    src: bissell-wayback-3508-20251009
+    loc: lines 42 and 43, model line 60
+    quote: Power Cord Length 23'
+    conf: high
+  hose_length_ft:
+    v: '4.5'
+    unit: ft
+    src: bissell-wayback-3508-20251009
+    loc: lines 54 and 55, model line 60
+    quote: Hose Length 4.5'
+    conf: high
+  cleaning_width_in:
+    v: '10'
+    unit: in
+    src: bissell-wayback-3508-20251009
+    loc: lines 74 and 75, model line 60
+    quote: Cleaning Path Width 10"
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-wayback-3508-20251009
+    loc: lines 78 and 79, model line 60
+    quote: Dirty Tank Capacity 1.0 L
+    conf: high
+status: partial
+family: bissell-3508-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dirt tank filter
+  standard_fit:
+    src: bissell-3508-guide-20261229-0
+    loc: line 374
+    quote: '  Grasp the filter and pull to remove.                     lid. The white mesh side should be put'
+    v: filter
+    conf: high
+- kind: belt
+  name: Drive belt
+  standard_fit:
+    src: bissell-3508-guide-20261229-0
+    loc: line 439
+    quote: '  Replacing the Drive Belt'
+    v: Drive Belt
+    conf: high
+maintenance:
+- task: Wash the dirt tank filter
+  steps:
+  - Hand-wash the filter in warm water. Rinse it well and let it air-dry completely. Replace it if it is still very dirty, torn or damaged.
+  - Insert the white mesh side first so the black foam faces out.
+  refs:
+  - src: bissell-3508-guide-20261229-0
+    loc: line 374
+    quote: '  Grasp the filter and pull to remove.                     lid. The white mesh side should be put'
+  - src: bissell-3508-guide-20261229-0
+    loc: line 375
+    quote: '  The filter can be washed by hand-warm                    in first with the black foam side still'
+  - src: bissell-3508-guide-20261229-0
+    loc: line 376
+    quote: '  water. Mild detergent may be used.                       visible. Align the locating details on the'
+  - src: bissell-3508-guide-20261229-0
+    loc: line 377
+    quote: '  Rinse well, then air dry completely                      filter with the locating features in the'
+  - src: bissell-3508-guide-20261229-0
+    loc: line 378
+    quote: '  before returning to dirt tank lid.                       tank lid.'
+  - src: bissell-3508-guide-20261229-0
+    loc: line 381
+    quote: '  NOTE: If the filter is still excessively dirty, damaged or torn, it will need to be'
+  - src: bissell-3508-guide-20261229-0
+    loc: line 382
+    quote: '  replaced.'

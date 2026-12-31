@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: mova-e30-pro
+brand: mova
+name: MOVA E30 Pro
+model_number:
+  v: E30 Pro
+  src: mova-us-e30-pro-20261211
+  quote: E30 Pro quickly scans and understands your home, while LDS Laser Navigation delivers precise path planning - ensuring smarter, more efficient cleaning.
+  conf: high
+  loc: line 330
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: mova-us-e30-pro-20261211
+  loc: page title
+  quote: MOVA E30 Pro Robot Vacuum & Mop | MOVA US
+  conf: high
+specs:
+  battery:
+    v: "5,200mAh"
+    src: "mova-us-e30-pro-20261211"
+    loc: "line 334"
+    quote: "E30 Pro boasts an ample 5,200mAh battery, allowing for consistent continuous cleaning. Paired with 30% faster charging, you can get to cleaning faster than ever."
+    conf: "high"
+sources:
+- mova-gap-products-json
+- mova-us-e30-pro-20261211
+status: stub
+family: mova-e30-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Mop pad
+  part_number:
+    v: '20010100001832'
+    src: mova-gap-products-json
+    loc: store record 9137721442540
+    quote: '20010100001832'
+    conf: high
+  replacement_name:
+    v: MOVA Mop Pad for E30Pro/E30ProPlus
+    src: mova-gap-products-json
+    loc: store record 9137721442540
+    quote: MOVA Mop Pad for E30Pro/E30ProPlus
+    conf: high
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001199'
+    src: mova-gap-products-json
+    loc: store record 9137666162924
+    quote: '20010100001199'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Box Filter for S10/S20Ultra/E30Pro/E30ProPlus Robot Vacuum
+    src: mova-gap-products-json
+    loc: store record 9137666162924
+    quote: MOVA Dust Box Filter for S10/S20Ultra/E30Pro/E30ProPlus Robot Vacuum
+    conf: high
+parts:
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001370'
+    src: mova-gap-products-json
+    loc: store record 8934906233068, fit list
+    quote: '20010100001370'
+    conf: high
+  notes: 'Store title: MOVA Side Brush'

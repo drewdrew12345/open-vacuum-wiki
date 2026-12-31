@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: vacmaster-vsd1801
+brand: vacmaster
+name: Vacmaster 18V Swivel-Stick™ Cordless 2-in-1 Stick & Hand Vacuum
+model_number:
+  v: VSD1801
+  src: vacmaster-vsd1801-oem-20261210
+  quote: '           MODEL NO. / MODELO N.O VSD1801'
+  conf: high
+  loc: p.1
+type: stick
+type_basis:
+  v: Stick Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 162
+  quote: VSD1801 | 18v Swivel-Stick Vac
+  conf: high
+specs:
+  voltage_v:
+    v: '18'
+    unit: V
+    src: vacmaster-vsd1801-oem-20261210
+    loc: p.6
+    quote: 'Voltage: 18VDC'
+    conf: high
+    note: Rated voltage of the stick. The charger input is a different figure.
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-vsd1801-oem-20261210
+status: stub
+family: vacmaster-vsd1801-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    v: '561042108'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371632595223
+    quote: '561042108'
+    conf: high
+  replacement_name:
+    v: Vacmaster HEPA Filter for VSD1801 Cordless Stick Vacuum, 561042108
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371632595223
+    quote: Vacmaster HEPA Filter for VSD1801 Cordless Stick Vacuum, 561042108
+    conf: high
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: vacmaster-vsd1801-oem-20261210
+    loc: line 226
+    quote: '          Brushroll               561042104'
+    v: '561042104'
+    conf: high
+maintenance:
+- task: Clean the filter and basket
+  steps:
+  - Hand-wash them in lukewarm water when needed. Allow 24 hours for air drying.
+  refs:
+  - src: vacmaster-vsd1801-oem-20261210
+    loc: line 433
+    quote: 5. After repeated use, it may be necessary to wash the filter basket and filter, hand
+  - src: vacmaster-vsd1801-oem-20261210
+    loc: line 434
+    quote: '   wash in lukewarm water. After washing, set aside and allow to air dry for 24'
+  - src: vacmaster-vsd1801-oem-20261210
+    loc: line 435
+    quote: '   hours.'

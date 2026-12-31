@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: bosch-bks4003
+brand: bosch
+name: Bosch BKS4003
+model_number:
+  v: BKS4003
+  src: bosch-bks4003-spec-it-20261211
+  loc: line 2
+  quote: BKS4003                                      pratica proprio quando ne hai bisogno.
+  conf: high
+type: stick
+type_basis:
+  v: scopa elettrica
+  src: bosch-bks4003-spec-it-20261211
+  loc: lines 2 and 1
+  quote: BKS4003                                      pratica proprio quando ne hai bisogno.
+  conf: high
+specs:
+  voltage_v:
+    v: '6'
+    src: bosch-bks4003-spec-it-20261211
+    loc: line 15
+    quote: '                                             Tensione (V) :                                                 6'
+    conf: high
+    unit: V
+    note: Voltage in the technical data.
+  runtime_min:
+    v: '10'
+    src: bosch-bks4003-spec-it-20261211
+    loc: line 5
+    quote: '                                             ●   Durata di funzionamento: ﬁno a 10 minuti di autonomia'
+    conf: high
+    unit: min
+  dust_cup_capacity:
+    v: '300'
+    src: bosch-bks4003-spec-it-20261211
+    loc: line 42
+    quote: '- Capacità contenitore per la polvere: 300 ml.'
+    conf: high
+    unit: ml
+  battery:
+    v: NiMh
+    src: bosch-bks4003-spec-it-20261211
+    loc: line 54
+    quote: '- Batterie NiMh ecologiche'
+    conf: high
+  weight_kg:
+    src: bosch-bks4003-spec-it-20261211
+    loc: line 4
+    quote: '                                                 praticamente ovunque vista l''estrema leggerezza: solo 1,0 kg'
+    v: 1,0
+    conf: high
+    unit: kg
+sources:
+- bosch-manua-ls-vacuum-cleaners-p5
+- bosch-bks4003-spec-it-20261211
+status: stub
+family: bosch-bks4003-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bks4003-spec-it-20261211
+    loc: line 43
+    quote: '- Filtro lavabile'
+    v: Filtro lavabile
+    conf: high

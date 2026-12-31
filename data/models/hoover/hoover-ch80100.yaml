@@ -1,0 +1,56 @@
+kind: model
+tier: A
+id: hoover-ch80100
+brand: hoover
+name: Hoover Orbital Floor Cleaner CH80100
+model_number:
+  v: CH80100
+  conf: high
+  quote: CH80100
+  src: hoover-us-ch80100-20261211
+  loc: line 331
+type: floor_scrubber
+subtype: compact
+region: US
+listed_attributes:
+- label: Motor Warranty
+  value: 1 Year Commercial
+- label: Handle Material
+  value: Metal
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/commercial-orbital-floor-cleaner
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - CH80100
+sources:
+- hoover-auto-catalogue
+- hoover-auto-ch80100
+- hoover-us-ch80100-20261211
+status: stub
+family: hoover-ch80100-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '40'
+    unit: ft
+    src: hoover-auto-ch80100
+    loc: line 365, model line 334
+    quote: Cord Length40 Ft
+    conf: high
+  weight_lb:
+    v: '33'
+    unit: lb
+    src: hoover-auto-ch80100
+    loc: line 369, model line 334
+    quote: Product Weight33 Lbs
+    conf: high
+  motor_current_a:
+    v: '4'
+    unit: A
+    src: hoover-auto-ch80100
+    loc: line 366, model line 334
+    quote: Motor Amps4 Amps
+    conf: high

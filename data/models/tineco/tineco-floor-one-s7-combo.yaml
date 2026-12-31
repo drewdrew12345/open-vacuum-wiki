@@ -1,0 +1,135 @@
+kind: model
+id: tineco-floor-one-s7-combo
+brand: tineco
+family: tineco-floor-one-s7-combo-series
+name: Tineco Floor One S7 Combo series
+model_number:
+  v: FLOOR ONE S7 COMBO
+  src: tineco-p4-cl2220-floor-one-s7-combo
+  loc: line 1
+  quote: ' FLOOR ONE S7 COMBO SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Smart Cordless Floor Washer
+  src: tineco-p4-cl2220-floor-one-s7-combo
+  loc: lines 1 and 2
+  quote: ' FLOOR ONE S7 COMBO SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 3900mAh
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 273
+    quote: '        Voltage                        25.2V     3900mAh Lion'
+    conf: high
+  motor_power_w:
+    v: '250'
+    unit: W
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 275
+    quote: '        Rated Power                    250W'
+    conf: high
+  clean_tank_capacity:
+    v: '0.85'
+    unit: L
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 283
+    quote: '        CWT Capacity                   ~0.85L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.72'
+    unit: L
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 285
+    quote: '        DWT Capacity                   ~0.72L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 273
+    quote: '        Voltage                        25.2V     3900mAh Lion'
+    v: '25.2'
+    conf: high
+    unit: V
+  charge_time_h:
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 279
+    quote: '        Charging Time                  4~5 hrs'
+    v: 4~5
+    conf: high
+    unit: h
+  runtime_min:
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 277
+    quote: '        Running Time                   Floor Washer: 28~40 mins/Vacuum Cleaner: 25~65 mins'
+    v: 'Floor Washer: 28~40 mins/Vacuum Cleaner: 25~65 mins'
+    conf: high
+    unit: min
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 413
+    quote: '                                 Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 414
+    quote: '                                 Dry filter and filter net can block large particles and debris,'
+    v: filter net
+    conf: high
+- kind: filter
+  name: Vacuum mesh filter
+  standard_fit:
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 973
+    quote: Mesh Filter
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Vacuum HEPA filter
+  standard_fit:
+    src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 1000
+    quote: HEPA Filter
+    v: HEPA Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Care for the dry filter and roller
+  steps:
+  - After each use, clean and dry the dirty water tank, filters, brush roller and cover.
+  - Lift the dry filter out by the recesses at its sides. Rinse under running water and let it dry completely before fitting it to the tank lid.
+  - Replace the brush roller every eight months.
+  refs:
+  - src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 848
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, filters, brush roller,
+  - src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 849
+    quote: '       brush roller cover completely after each use.'
+  - src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 887
+    quote: '                                       Grasp recessed area on each side of the dry filter and pull'
+  - src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 888
+    quote: '                                       upward. Rinse under running water and must be completely      EN'
+  - src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 889
+    quote: '                                       dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2220-floor-one-s7-combo
+    loc: line 959
+    quote: '     • To maintain optimal performance, replace the brush roller every 8 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2220-floor-one-s7-combo
+status: partial

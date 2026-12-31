@@ -1,0 +1,76 @@
+kind: model
+id: dewalt-dcv581h
+brand: dewalt
+family: dewalt-dcv581h
+name: DeWALT DCV581H 20V MAX corded/cordless wet-dry vacuum
+model_number:
+  v: DCV581H
+  src: dewalt-dcv581h-manual
+  loc: line 8
+  quote: DCV581H
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: dewalt-dcv581h-manual
+  loc: lines 8 and 9
+  quote: DCV581H
+  conf: high
+subtype: cordless_tool
+region: US
+variants: []
+specs:
+  hose_diameter:
+    v: 1-1/4
+    src: dewalt-dcv581h-manual
+    loc: line 703
+    quote: The DCV581H includes a 1-1/4" hose, crevice tool (stored in            help you obtain more efficient warranty service in case
+    conf: high
+    unit: in
+  power_configuration:
+    v: Corded/Cordless
+    src: dewalt-dcv581h-manual
+    loc: line 9
+    quote: 20 V Max* Li-Ion 2-Gallon Corded/Cordless Wet/Dry Vacuum
+    conf: high
+consumables:
+- kind: filter
+  name: Wet/dry vacuum replacement filter
+  part_number:
+    v: DCV5801H
+    src: dewalt-dcv581h-parts-pf21c-20261229
+    loc: line 32
+    quote: The DCV5801H Wet Dry Vacuum Replacement Filter fits DCV580 & DCV581H wet-dry vacuums and traps 99.99% of Dust at 1 Micron. Wash and reuse filter.
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Empty the tank and clean the filter
+  steps:
+  - Turn off the vacuum, unplug it and remove the battery pack. Empty the tank, then tap loose dust from the filter into a bin. Rinse under running water if necessary. Do not brush the filter.
+  refs:
+  - src: dewalt-dcv581h-manual
+    loc: line 605
+    quote: ' 1. Turn machine off. Unplug it from any power source, and'
+  - src: dewalt-dcv581h-manual
+    loc: line 606
+    quote: '    remove the battery pack.'
+  - src: dewalt-dcv581h-manual
+    loc: line 609
+    quote: '    the tank.                                                      3. Clean the filter by shaking off excess dust, tapping into'
+  - src: dewalt-dcv581h-manual
+    loc: line 610
+    quote: ' 3. Empty contents of tank into suitable container.                   a waste receptacle, then rinsing under running water.'
+  - src: dewalt-dcv581h-manual
+    loc: line 611
+    quote: '                                                                      Depending on the condition of the filter, a water wash is'
+  - src: dewalt-dcv581h-manual
+    loc: line 613
+    quote: '                                                                      not always required. Do not use a brush to clean filter.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dewalt-dcv581h-manual
+- dewalt-dcv581h-parts-pf21c-20261229
+status: stub
+todo: []

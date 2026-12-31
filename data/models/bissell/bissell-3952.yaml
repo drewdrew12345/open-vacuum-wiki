@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: bissell-3952
+brand: bissell
+name: BISSELL Turboclean Upright Carpet Cleaner 3952
+model_number:
+  v: '3952'
+  conf: high
+  quote: Model No. 3952
+  src: bissell-wb-3952-20250824145541
+  loc: line 24
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-3952-20250824145541
+  loc: page title
+  quote: TurboClean™ Upright Carpet Cleaner 3952 | BISSELL
+  conf: high
+subtype: upright_extractor
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3952-20250824145541
+specs:
+  weight_lb:
+    v: '13'
+    unit: lb
+    src: bissell-wb-3952-20250824145541
+    loc: lines 80 and 81, model line 59
+    quote: Weight 13 lbs
+    conf: high
+  motor_current_a:
+    v: '5.2'
+    unit: A
+    src: bissell-wb-3952-20250824145541
+    loc: lines 49 and 50, model line 59
+    quote: Power Rating 5.2 Amps
+    conf: high
+  clean_tank_capacity:
+    v: '2.36'
+    unit: L
+    src: bissell-wb-3952-20250824145541
+    loc: lines 73 and 74, model line 59
+    quote: Clean Tank Capacity 2.36 L
+    conf: high
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: bissell-wb-3952-20250824145541
+    loc: lines 47 and 48, model line 59
+    quote: Power Cord Length 20'
+    conf: high
+  cleaning_width_in:
+    v: '7.5'
+    unit: in
+    src: bissell-wb-3952-20250824145541
+    loc: lines 67 and 68, model line 59
+    quote: Cleaning Path Width 7.5"
+    conf: high
+  dirty_tank_capacity:
+    v: '1.3'
+    unit: L
+    src: bissell-wb-3952-20250824145541
+    loc: lines 69 and 70, model line 59
+    quote: Dirty Tank Capacity 1.3 L
+    conf: high
+status: partial
+family: bissell-3952-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Rinse the removable components
+  steps:
+  - Rinse the removable nozzle and the clean and recovery tanks.
+  refs:
+  - src: bissell-wb-3952-20250824145541
+    loc: line 41
+    quote: Removable nozzle and large capacity clean recovery tanks can be rinsed and cleaned quickly allowing you to get back to cleaning with ease.

@@ -1,0 +1,217 @@
+kind: model
+id: miele-classic-c1-home-care-powerline-sbcn0
+brand: miele
+family: miele-classic-c1
+name: Miele Classic C1 Home Care PowerLine - SBCN0
+model_number:
+  v: SBCN0
+  src: miele-fs-10367690-20261206
+  loc: line 14
+  quote: '                                        Product type                                       SBCN0'
+  conf: high
+type: canister
+type_basis:
+  v: canister vacuum cleaners
+  src: miele-fs-10367690-20261206
+  loc: lines 8 and 2
+  quote: '                                                                                           PowerLine – SBCN0'
+  conf: high
+region: US
+variants:
+- label: Mango red
+  number:
+    v: '10367690'
+    src: miele-fs-10367690-20261206
+    loc: line 9
+    quote: '                                        Manufacturer material number                       10367690'
+    conf: high
+  ean:
+    v: '4002515697160'
+    src: miele-fs-10367690-20261206
+    loc: line 4
+    quote: '                                        EAN: 4002515697160 / Material number: 10367690 /'
+    conf: high
+specs:
+  motor_power_w:
+    v: '1200'
+    src: miele-fs-10367690-20261206
+    loc: line 40
+    quote: '                                        Power                                              1200'
+    conf: high
+  weight_lb:
+    v: '21'
+    src: miele-fs-10367690-20261206
+    loc: line 44
+    quote: '                                        Weight in lbs (kg)                                 21 (9.1)'
+    conf: high
+    unit: lb
+  weight_kg:
+    v: '9.1'
+    src: miele-fs-10367690-20261206
+    loc: line 44
+    quote: '                                        Weight in lbs (kg)                                 21 (9.1)'
+    conf: high
+    unit: kg
+  filtration:
+    v: 'AirClean filter'
+    src: miele-fs-10367690-20261206
+    loc: line 34
+    quote: '                                        Exhaust filter                                     AirClean filter'
+    conf: high
+consumables:
+- kind: bag
+  name: Filter bag
+  bag_type: miele-gn
+  type_code:
+    v: HyClean GN
+    src: miele-fs-10367690-20261206
+    loc: line 31
+    quote: '  Stainless steel telescopic tube       FilterBag type                                     HyClean GN'
+    conf: high
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    v: AirClean filter
+    src: miele-fs-10367690-20261206
+    loc: line 34
+    quote: '                                        Exhaust filter                                     AirClean filter'
+    conf: high
+- kind: filter
+  name: HEPA AirClean 30 exhaust filter (optional)
+  part_number:
+    src: miele-c1-manual
+    loc: line 828
+    quote: For dusting books, shelves, etc.            (SF-HA 30)
+    v: SF-HA 30
+    conf: high
+- kind: filter
+  name: Active AirClean 30 exhaust filter (optional)
+  part_number:
+    src: miele-c1-manual
+    loc: line 858
+    quote: (SF-AA 30)
+    v: SF-AA 30
+    conf: high
+parts: []
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10367690-20261206
+    loc: line 46
+    quote: '                                        Upholstery nozzle                                  •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10367690-20261206
+    loc: line 47
+    quote: '                                        Crevice nozzle                                     •'
+- name: Dust brush
+  standard: true
+  ref:
+    src: miele-fs-10367690-20261206
+    loc: line 49
+    quote: '                                        Dust brush                                         •'
+- name: Extra-long, flexible crevice nozzle SFD 20
+  standard: true
+  ref:
+    src: miele-fs-10367690-20261206
+    loc: line 48
+    quote: '                                        Extra-long, flexible crevice nozzle SFD 20         •'
+- name: Flexible universal brush SUB 10
+  standard: true
+  ref:
+    src: miele-fs-10367690-20261206
+    loc: line 51
+    quote: '                                        Flexible universal brush SUB 10                    •'
+- name: Floorhead SBD 365-3
+  standard: true
+  ref:
+    src: miele-fs-10367690-20261206
+    loc: line 52
+    quote: '                                        Floorhead SBD 365-3                                •'
+- name: SEB 228 electrobrush
+  standard: true
+  ref:
+    src: miele-fs-10367690-20261206
+    loc: line 53
+    quote: '                                        SEB 228 electrobrush                               •'
+inherit_from_family: true
+sources:
+- miele-fs-10367690
+- miele-c1-manual
+- miele-fs-10367690-20261206
+status: partial
+todo:
+- The Classic C1 manual covers SBCN0 and SBAN0.
+- Miele’s figures in pounds and kilograms do not agree exactly. The weight shown is the one Miele gives in pounds.
+maintenance:
+- task: Change the bag and motor protection filter
+  steps:
+  - Replace the bag when the indicator turns red. Discard used bags. Fit a fresh motor protection filter when you open a new pack of bags.
+  refs:
+  - src: miele-c1-manual
+    loc: line 599
+    quote: Change the FilterBag when the color             Press both release buttons at the side
+  - src: miele-c1-manual
+    loc: line 600
+    quote: marker in the FilterBag change indicator         of the hose connector, and lift the
+  - src: miele-c1-manual
+    loc: line 601
+    quote: turns red.                                       hose from the socket (Fig. 01).
+  - src: miele-c1-manual
+    loc: line 604
+    quote: Dispose of the FilterBag when it is full.        the lid as far as it will go (Fig. 08).
+  - src: miele-c1-manual
+    loc: line 605
+    quote: Do not attempt to re-use the FilterBag.        The FilterBag has a flap which closes
+  - src: miele-c1-manual
+    loc: line 632
+    quote: terBag is “full” even when it is not. The      Replace the motor protection filter
+  - src: miele-c1-manual
+    loc: line 633
+    quote: FilterBag must be replaced if this is the      whenever you start a new packet of Fil-
+  - src: miele-c1-manual
+    loc: line 634
+    quote: case.                                          terBags.
+- task: Switch from AirClean to Active AirClean or HEPA AirClean
+  steps:
+  - Use one exhaust filter at a time. When replacing the basic AirClean filter with Active AirClean 30 or HEPA AirClean 30, remove the entire filter grille before installing the new filter.
+  - Activate the new filter’s TimeStrip indicator.
+  refs:
+  - src: miele-c1-manual
+    loc: line 681
+    quote:  Close the dust compartment lid.           a AirClean
+  - src: miele-c1-manual
+    loc: line 682
+    quote: '                                            b Active AirClean 30 (black)'
+  - src: miele-c1-manual
+    loc: line 684
+    quote: HEPA AirClean 30 Exhaust Filter             c HEPA AirClean 30 (white)
+  - src: miele-c1-manual
+    loc: line 686
+    quote: '                                             Do not use more than one exhaust'
+  - src: miele-c1-manual
+    loc: line 687
+    quote: ' Do not use more than one exhaust            filter at a time.'
+  - src: miele-c1-manual
+    loc: line 697
+    quote: 1. If you wish to replace exhaust filter a
+  - src: miele-c1-manual
+    loc: line 698
+    quote: '   with filter b or c, you must completely      Risk of electric shock from volt-'
+  - src: miele-c1-manual
+    loc: line 699
+    quote: '   remove the filter grille before you in-     age.'
+  - src: miele-c1-manual
+    loc: line 700
+    quote: '   stall the new exhaust filter.               The supply voltage is applied to the'
+  - src: miele-c1-manual
+    loc: line 702
+    quote: '  You must also activate the'
+  - src: miele-c1-manual
+    loc: line 703
+    quote: '  TimeStrip® exhaust filter change in-         Before cleaning, unplug the appliance'
+  - src: miele-c1-manual
+    loc: line 705
+    quote: '  dicator (Fig. 10).'

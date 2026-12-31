@@ -1,0 +1,66 @@
+kind: model
+tier: A
+id: beko-vrt6221
+brand: beko
+name: Beko VRT6221
+model_number:
+  v: VRT6221
+  src: beko-oem-vrt6221-20261121
+  quote: VRT6221
+  conf: high
+  loc: line 8
+type: stick
+sources:
+- beko-oem-vrt6221-20261121
+specs:
+  motor_power_w:
+    v: '220'
+    unit: W
+    src: beko-oem-vrt6221-20261121
+    loc: line 277
+    quote: 'Rated input power               : 220W'
+    conf: high
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: beko-oem-vrt6221-20261121
+    loc: line 285
+    quote: 'Charging time                   : 4-5 hours'
+    conf: high
+  battery:
+    src: beko-oem-vrt6221-20261121
+    loc: line 284
+    quote: 'Battery pack volume             : 2000mAH'
+    v: '2000'
+    conf: high
+    unit: mAh
+status: stub
+type_basis:
+  quote: VRT6221
+  src: beko-oem-vrt6221-20261121
+  loc: lines 8 and 1
+  v: Cordless Stick
+  conf: high
+family: beko-vrt6221-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: MIF filter
+  standard_fit:
+    src: beko-oem-vrt6221-20261121
+    loc: line 727
+    quote: '                                               5. Clean or wash and dry MIF filter (replaced in'
+    v: MIF filter
+    conf: high
+maintenance:
+- task: Clean the MIF filter
+  steps:
+  - Dry the MIF filter after washing it. Replace it if needed.
+  refs:
+  - src: beko-oem-vrt6221-20261121
+    loc: line 727
+    quote: '                                               5. Clean or wash and dry MIF filter (replaced in'
+  - src: beko-oem-vrt6221-20261121
+    loc: line 728
+    quote: '                                                  necessary condition);'

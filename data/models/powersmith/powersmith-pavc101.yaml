@@ -1,0 +1,91 @@
+kind: model
+tier: A
+id: powersmith-pavc101
+brand: powersmith
+name: PowerSmith PAVC101
+model_number:
+  v: PAVC101
+  src: powersmith-pavc101-om-20261211
+  loc: line 172
+  quote: 'Model #:---------------------------------PAVC101'
+  conf: high
+type: ash_vacuum
+type_basis:
+  v: ASH VACUUM
+  src: powersmith-pavc101-om-20261211
+  loc: line 1
+  quote: ASH VACUUM                                                                  PAVC101
+  conf: high
+sources:
+- powersmith-amazon-b0060eua32-20261202
+- powersmith-pavc101-om-20261211
+status: stub
+family: powersmith-pavc101-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 120
+    unit: V
+    src: powersmith-pavc101-om-20261211
+    loc: line 173
+    quote: Rated Voltage:---------------------120V AC, 60Hz
+    conf: high
+  motor_current_a:
+    v: 10
+    unit: A
+    src: powersmith-pavc101-om-20261211
+    loc: line 174
+    quote: Rated Input Power:------------------------10 Amp
+    conf: high
+  cord_length_ft:
+    v: 6
+    unit: ft
+    src: powersmith-pavc101-om-20261211
+    loc: line 176
+    quote: Power Cord Length:-------------------------6 Foot
+    conf: high
+  sound_dba:
+    v: 79
+    unit: dB
+    src: powersmith-pavc101-om-20261211
+    loc: line 177
+    quote: Noise Level:---------------------------------79 dB
+    conf: high
+  weight_lb:
+    v: 9
+    unit: lb
+    src: powersmith-pavc101-om-20261211
+    loc: line 178
+    quote: Net Weight:-----------------------------------9 lb.
+    conf: high
+  weight_kg:
+    v: 4
+    unit: kg
+    src: powersmith-pavc101-om-20261211
+    loc: line 706
+    quote: Poids net :--------------------------------------4 kg
+    conf: high
+consumables:
+- kind: filter
+  name: Ash vacuum filter
+  part_number:
+    v: PAAC301
+    src: powersmith-pavc101-om-20261211
+    loc: line 488
+    quote: Ash Vacuum Filter PAAC301.
+    conf: high
+maintenance:
+- task: Hand-wash the ash filter
+  steps:
+  - If needed, hand-wash the filter in cool water with mild detergent. Gently squeeze out excess water and let it air-dry fully before use. Do not use a washer or dryer.
+  refs:
+  - src: powersmith-pavc101-om-20261211
+    loc: line 430
+    quote: '  3. NOTE: If necessary, the ﬁlter may be hand washed with cool water & mild detergent, then gently'
+  - src: powersmith-pavc101-om-20261211
+    loc: line 431
+    quote: '     hand wring to remove excess water and set aside to air dry. Be sure the ﬁlter is dry before use.'
+  - src: powersmith-pavc101-om-20261211
+    loc: line 432
+    quote: '     DO NOT machine wash/dry the filter!'

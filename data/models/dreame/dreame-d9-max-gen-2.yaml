@@ -1,0 +1,123 @@
+kind: model
+tier: B
+id: dreame-d9-max-gen-2
+brand: dreame
+name: Dreame D9 Max Gen 2 Robot Vacuum
+model_number:
+  v: D9 Max Gen 2
+  src: dreame-auto-d9-max-gen-2
+  loc: line 666
+  quote: D9 Max Gen 2 + Free Side Brush ×1
+  conf: medium
+  note: "Product name. The regulatory model code is unconfirmed."
+  method: spec_table
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: robot
+  src: dreame-auto-d9-max-gen-2
+  loc: line 726
+  quote: Create virtual boundaries in the app to ensure the robot vacuum never crosses them. These invisible barriers help D9 Max Gen 2 avoid potentially hazardous areas like bathrooms.
+  conf: medium
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 350 x 350 x 96.8mm
+    src: dreame-auto-d9-max-gen-2
+    loc: line 746, model line 731
+    quote: Robot Vacuum Dimensions   350 x 350 x 96.8mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '3.21'
+    unit: kg
+    src: dreame-auto-d9-max-gen-2
+    loc: line 748, model line 731
+    quote: Robot Vacuum Weight   3.21kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '6000'
+    unit: Pa
+    src: dreame-auto-d9-max-gen-2
+    loc: line 750, model line 731
+    quote: Maximum Suction   6,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-d9-max-gen-2
+    loc: line 751, model line 731
+    quote: Battery Capacity   5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Charging Dock Dimensions
+  value: 130 x 126 x 93.21mm
+- label: Charging Dock Weight
+  value: 0.38kg
+- label: Main Brush Type
+  value: Rubber Brush (Floating)
+- label: Mops Type
+  value: Detachable Mop Pad
+- label: Water Tank Storage
+  value: 235ml
+- label: Dust Box Storage
+  value: 570ml
+- label: Auto Mop Removal
+  value: ×
+- label: Mop Lifting
+  value: ×
+- label: LED Illumination
+  value: ×
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/d9-max-gen2-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - D9 Max Gen 2
+sources:
+- dreame-auto-catalogue
+- dreame-auto-d9-max-gen-2
+status: partial
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001039'
+    src: dreame-auto-catalogue
+    loc: store record 15171992748404
+    quote: '20010100001039'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame D9 Max Gen 2 Accessory Cleaning Kit'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000876'
+    src: dreame-gap-products-json
+    loc: store record 14781776920948
+    quote: '20010100000876'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: D9 Max Gen 2 Side Brush'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Rubber Brush'

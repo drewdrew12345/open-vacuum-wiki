@@ -1,0 +1,130 @@
+kind: model
+tier: A
+id: narwal-s20-pro
+brand: narwal
+name: Narwal S20 Pro Wet Dry Vacuum
+model_number:
+  v: S20 Pro
+  src: narwal-auto-parts
+  loc: store record 8028011004085
+  quote: Narwal S20 Pro Wet Dry Vacuum
+  conf: medium
+  note: model name as printed in the product title; the store SKU is an internal code and the regulatory model number is not on the page
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry
+  src: narwal-auto-parts
+  loc: store record 8028011004085
+  quote: Narwal S20 Pro Wet Dry Vacuum
+  conf: medium
+  note: wiki type mapped from the manufacturer's own category and the product name
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '9.41'
+    unit: lb
+    src: narwal-auto-s20-pro
+    loc: lines 194 and 195, model line 100
+    quote: Weight 9.41 lbs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 10.04 x 10.75 x 46.14 inches
+    src: narwal-auto-s20-pro
+    loc: lines 196 and 197, model line 100
+    quote: Dimensions 10.04 x 10.75 x 46.14 inches
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  clean_tank_capacity:
+    v: '790'
+    unit: ml
+    src: narwal-auto-s20-pro
+    loc: lines 198 and 199, model line 100
+    quote: Clean Water Tank Capacity 790ml
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 4000 mAh
+    src: narwal-auto-s20-pro
+    loc: lines 202 and 203, model line 100
+    quote: Battery Capacity 4000 mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: narwal-auto-s20-pro
+    loc: lines 204 and 205, model line 100
+    quote: Charging Time ≤ 3.5 h
+    conf: high
+    note: the page prints '≤' before the figure, so this is an upper bound (at most this long)
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Packaging Weight
+  value: 16.18 lbs
+- label: Waste Water Tank Capacity
+  value: 670ml
+- label: Basement Weight
+  value: 1.32 lbs
+- label: Base Dimensions
+  value: 11.81x 10.67 x 8.86 inches
+- label: Color
+  value: Space Gray
+- label: Material
+  value: Plastic, Metal
+- label: Waterproof Level
+  value: IPX2
+- label: Power supply
+  value: AC 100-240V
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.narwal.com/products/s20-pro-wet-dry-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - S20 Pro
+sources:
+- narwal-auto-parts
+- narwal-auto-catalogue
+- narwal-auto-s20-pro
+- narwal-s20-pro-accessory-20261230
+status: partial
+family: narwal-s20-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Included filter
+  standard_fit:
+    src: narwal-auto-s20-pro
+    loc: line 250
+    quote: Main unit × 1 (including roller brush × 1, filter × 1)
+    v: filter
+    conf: high
+maintenance:
+- task: Clean the antibacterial replacement filter
+  steps:
+  - If you use Narwal’s antibacterial filter, clean it after each use. Take it out of the dirty water tank and open the top cover. Rinse away the dirt or use a soft brush.
+  refs:
+  - src: narwal-s20-pro-accessory-20261230
+    loc: line 124
+    quote: It is recommended to clean the filter after each use. Remove it from the dirty water tank, open the top cover, and rinse or use a soft brush to remove dirt.
+parts:
+- name: Roller brush
+  category: brush_roll
+  replacement_name:
+    v: Roller Brush for S20 Pro
+    src: narwal-auto-catalogue
+    loc: store record 8033239761077
+    quote: Roller Brush for S20 Pro
+    conf: high

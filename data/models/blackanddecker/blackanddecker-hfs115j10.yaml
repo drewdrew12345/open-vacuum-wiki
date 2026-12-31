@@ -1,0 +1,89 @@
+kind: model
+tier: A
+id: blackanddecker-hfs115j10
+brand: blackanddecker
+name: BLACK+DECKER 50 Minute Powered Floor Sweeper, Self Standing, Charger Included HFS115J10
+model_number:
+  v: HFS115J10
+  src: blackanddecker-live-hfs115j10-20261211
+  loc: line 287
+  quote: The BLACK+DECKER® HFS115J10 Floor Sweeper is lightweight and cordless with 50 mins of power. It swivels, lies flat, and empties easily.
+  conf: high
+type: sweeper
+type_basis:
+  v: Floor Sweeper
+  src: blackanddecker-live-hfs115j10-20261211
+  loc: line 287
+  quote: The BLACK+DECKER® HFS115J10 Floor Sweeper is lightweight and cordless with 50 mins of power. It swivels, lies flat, and empties easily.
+  conf: high
+region: US
+specs:
+  runtime_min:
+    v: 50
+    unit: min
+    src: blackanddecker-live-hfs115j10-20261211
+    loc: line 287
+    quote: The BLACK+DECKER® HFS115J10 Floor Sweeper is lightweight and cordless with 50 mins of power. It swivels, lies flat, and empties easily.
+    conf: medium
+  weight_lb:
+    v: '3.1'
+    unit: lb
+    src: blackanddecker-auto-hfs115j10
+    loc: lines 321 and 322, model line 282
+    quote: 'Weight: 3.1 LB'
+    conf: high
+  dust_cup_capacity:
+    v: '150'
+    unit: ml
+    src: blackanddecker-auto-hfs115j10
+    loc: lines 329 and 330, model line 282
+    quote: 'Dustbin Capacity: 150 ml'
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: blackanddecker-auto-hfs115j10
+    loc: lines 303 and 304, model line 282
+    quote: 'Battery Type: Lithium Ion'
+    conf: high
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Battery Qty
+  value: '1'
+- label: Charger Included
+  value: 'Yes'
+- label: Charger Type
+  value: Jack Plug
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911510837
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 9.3 IN
+- label: Length
+  value: 15.8 IN
+- label: Width
+  value: 4.4 IN
+- label: Best For
+  value: Dirt / Debris
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/hfs115j10
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HFS115J10
+sources:
+- blackanddecker-auto-catalogue
+- blackanddecker-auto-hfs115j10
+- blackanddecker-live-hfs115j10-20261211
+status: stub
+family: blackanddecker-hfs115j10-family
+inherit_from_family: false
+accuracy: sourced

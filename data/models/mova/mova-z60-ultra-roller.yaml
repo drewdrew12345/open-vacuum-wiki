@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: mova-z60-ultra-roller
+brand: mova
+name: MOVA Z60 Ultra Roller
+model_number:
+  v: Z60 Ultra Roller
+  src: mova-us-z60-ultra-roller-20261211
+  quote: With Dual-Laser 3D Structured Light +RGB AI+Side-Edge Laser+LED— Z60 Ultra Roller sees what often goes unseen. From under-cabinet to narrow hallways, it navigates through tricky corners, slipping in with its ultra-slim 96mm* body for blind spot cleaning.
+  conf: high
+  loc: line 375
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: mova-us-z60-ultra-roller-20261211
+  loc: line 352 and title
+  quote: Powered by TurboForce 9 high-speed motor, Z60 Ultra Roller Complete features 28,000Pa* powerful suction that easily captures hair, dust, and up to 99%* of large debris.
+  conf: high
+specs:
+  suction_pa:
+    v: "28,000"
+    unit: "Pa"
+    src: "mova-us-z60-ultra-roller-20261211"
+    loc: "line 352"
+    quote: "Powered by TurboForce 9 high-speed motor, Z60 Ultra Roller Complete features 28,000Pa* powerful suction that easily captures hair, dust, and up to 99%* of large debris."
+    conf: "high"
+sources:
+- mova-gap-products-json
+- mova-us-z60-ultra-roller-20261211
+status: stub
+family: mova-z60-ultra-roller-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: floor_detergent
+  name: Pet odor floor cleaner
+  part_number:
+    v: '20010100001753'
+    src: mova-gap-products-json
+    loc: store record 8992970932460, fit list
+    quote: '20010100001753'
+    conf: high
+  replacement_name:
+    v: MOVA Pet Odor Floor Cleaner
+    src: mova-gap-products-json
+    loc: store record 8992970932460, fit list
+    quote: MOVA Pet Odor Floor Cleaner
+    conf: high
+- kind: bag
+  name: Dust collection bag 3.2L
+  part_number:
+    v: '20010100001198'
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: '20010100001198'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Collection Bag 3.2L*3
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: MOVA Dust Collection Bag 3.2L*3
+    conf: high
+parts:
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001370'
+    src: mova-gap-products-json
+    loc: store record 8934906233068, fit list
+    quote: '20010100001370'
+    conf: high
+  notes: 'Store title: MOVA Side Brush'

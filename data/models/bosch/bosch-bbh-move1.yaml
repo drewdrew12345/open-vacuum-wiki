@@ -1,0 +1,63 @@
+kind: model
+tier: A
+id: bosch-bbh-move1
+brand: bosch
+name: Bosch BBH MOVE1
+model_number:
+  v: BBHMOVE1
+  src: bosch-bbhmove1-spec-fr-20261218
+  loc: line 33
+  quote: BBHMOVE1
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbhmove1-spec-fr-20261218
+  loc: lines 33 and 42
+  quote: BBHMOVE1
+  conf: high
+specs:
+  runtime_min:
+    v: '15'
+    src: bosch-bbhmove1-spec-fr-20261218
+    loc: line 54
+    quote: '- Jusqu’à 15 min d’autonomie'
+    conf: high
+    unit: min
+  weight_kg:
+    v: '3.2'
+    src: bosch-bbhmove1-spec-fr-20261218
+    loc: line 55
+    quote: '- Poids 3.2 kg'
+    conf: high
+    note: "Net weight."
+    unit: kg
+  dust_cup_capacity:
+    v: '300'
+    src: bosch-bbhmove1-spec-fr-20261218
+    loc: line 47
+    quote: '- Capacité du bac: 300 ml'
+    conf: high
+    unit: ml
+  battery:
+    src: bosch-bbhmove1-spec-fr-20261218
+    loc: line 11
+    quote: '                                            ●   Batteries Ni-Mh longue durée et rechargeables'
+    v: Ni-Mh
+    conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p13
+- bosch-bbhmove1-spec-fr-20261218
+status: stub
+family: bosch-bbh-move1-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bbhmove1-spec-fr-20261218
+    loc: line 50
+    quote: '- Filtre lavable'
+    v: Filtre lavable
+    conf: high

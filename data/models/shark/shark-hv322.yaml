@@ -1,0 +1,100 @@
+kind: model
+tier: A
+id: shark-hv322
+brand: shark
+name: Shark HV322
+model_number:
+  v: HV322
+  src: shark-hv322-product-20261218
+  loc: line 319
+  quote: 'Model: HV322'
+  conf: high
+  retrieved: '2026-12-18'
+type: stick
+type_basis:
+  v: stick vacuum
+  src: shark-hv322-product-20261218
+  loc: lines 319 and 320
+  quote: 'Model: HV322'
+  conf: high
+  retrieved: '2026-12-18'
+family: shark-hv322-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+sources:
+- shark-part-p200w-20261230
+- shark-part-1084ftv320-20261230
+- shark-hv322-product-20261218
+status: partial
+specs:
+  weight_lb:
+    v: 12.96
+    src: shark-hv322-product-20261218
+    loc: line 384
+    quote: 'Weight:  12.96 lbs'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Weight listed for this vacuum.
+    unit: lb
+  dimensions:
+    v: 11.89 in L x 7.87 in W x 29.65 in H
+    src: shark-hv322-product-20261218
+    loc: line 387
+    quote: 'Product Dimensions:  11.89 in L x 7.87 in W x 29.65 in H'
+    conf: low
+    retrieved: '2026-12-18'
+    note: 'Doubtful: the longest side is only 29.6 in, too short for a standing stick vacuum. It was probably measured folded, without the wand or in its box.'
+  voltage_v:
+    v: 120
+    src: shark-hv322-product-20261218
+    loc: line 389
+    quote: 'Voltage:  120 volts'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Supply voltage listed for this vacuum.
+    unit: V
+  motor_power_w:
+    v: 500
+    src: shark-hv322-product-20261218
+    loc: line 390
+    quote: 'Wattage:  500 watts'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Wattage listed for this vacuum.
+    unit: W
+  motor_current_a:
+    v: 4.2
+    src: shark-hv322-product-20261218
+    loc: line 391
+    quote: 'Amperage:  4.2 amps'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Amperage listed for this vacuum.
+    unit: A
+  cord_length_ft:
+    v: 25
+    src: shark-hv322-product-20261218
+    loc: line 386
+    quote: 'Cord Length:  25 ft'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Cord length listed for this corded stick vacuum.
+    unit: ft
+consumables:
+- kind: filter
+  name: Post-Motor Filter
+  part_number:
+    v: 1084FTV320
+    src: shark-part-1084ftv320-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 1084FTV320'
+    conf: high
+- kind: mop_pad
+  name: Dust-Away Microfiber Pad
+  part_number:
+    v: P200W
+    src: shark-part-p200w-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: P200W'
+    conf: high

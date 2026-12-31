@@ -1,0 +1,140 @@
+kind: model
+id: sebo-essential-g5
+brand: sebo
+family: sebo-essential-g
+name: SEBO Essential G5
+model_number:
+  v: 90407AM
+  src: sebo-g-parts
+  quote: '  #90407AM G5 - Light Gray/Gray Black'
+  conf: high
+  loc: line 346
+type: upright
+subtype: commercial
+region: US/CA
+variants:
+- label: Light Gray/Gray Black
+  number:
+    v: 90407AM
+    src: sebo-g-parts
+    quote: '  #90407AM G5 - Light Gray/Gray Black'
+    conf: high
+    loc: line 346
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-g-manual
+- sebo-g-parts
+status: full
+consumables:
+- kind: bag
+  name: Filter bag pack
+  part_number:
+    src: sebo-g-parts
+    loc: line 51
+    quote: '           39                                               46 5093AM Ultra filter bag'
+    v: 5093AM
+    conf: high
+- kind: filter
+  name: Pre-motor microfilter
+  part_number:
+    src: sebo-g-parts
+    loc: line 50
+    quote: 38                                             63           45 5036AM Pre-motor microfilter
+    v: 5036AM
+    conf: high
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    src: sebo-g-parts
+    loc: line 351
+    quote: '                                                                                101 2846       Exhaust filter'
+    v: '2846'
+    conf: high
+- kind: belt
+  name: Belt 2MR-310-6
+  part_number:
+    src: sebo-g-parts
+    loc: line 416
+    quote: '                    131                                                         160 5463       Belt 2MR-310-6'
+    v: '5463'
+    conf: high
+- kind: belt
+  name: Belt 219 3M HTD
+  part_number:
+    src: sebo-g-parts
+    loc: line 417
+    quote: 139                 178                                                  162    161 5110       Belt 219 3M HTD-II-6
+    v: '5110'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-g-parts
+    loc: line 373
+    quote: '                                                                         149    123 2838AM     Brush roller'
+    v: 2838AM
+    conf: high
+maintenance:
+- task: Replace the filter bag
+  steps:
+  - Slide the old plate out of the holder and seal the used bag with the cap. Press the new plate firmly into the holder and lock the cover.
+  refs:
+  - src: sebo-g-manual
+    loc: line 502
+    quote: filter bag sealing plate (29), slide the plate from the hold-
+  - src: sebo-g-manual
+    loc: line 503
+    quote: er (30) and push the cap on to seal the bag. Slide the seal-
+  - src: sebo-g-manual
+    loc: line 504
+    quote: ing plate (29) of a new bag into the holder and push it in        AeraPure™ Filter Bag
+  - src: sebo-g-manual
+    loc: line 505
+    quote: 'firmly. Re-insert cover into the bag housing, push it for-           Part #5093AM        Figure 9'
+  - src: sebo-g-manual
+    loc: line 506
+    quote: ward, then lock it in place by pushing down the cover
+  - src: sebo-g-manual
+    loc: line 507
+    quote: release flap. You may find it convenient to store the bag
+specs:
+  water_lift_in:
+    v: '92.5'
+    unit: in
+    src: sebo-g-manual
+    loc: line 45
+    quote: '    Water lift (at motor)   92.5 in. H2O'
+    conf: high
+    note: Measured at the motor.
+  airflow_cfm:
+    v: '103.8'
+    unit: CFM
+    src: sebo-g-manual
+    loc: line 46
+    quote: '    Airflow (at motor)      103.8 CFM                                                              Main switch in handle'
+    conf: high
+    note: Measured at the motor.
+  bag_capacity:
+    v: '1.4'
+    unit: gal
+    src: sebo-g-manual
+    loc: line 50
+    quote: '    Filter bag capacity     1.4 gal.                                                                                                                 M'
+    conf: high
+  sound_dba:
+    v: '69'
+    unit: dBA
+    src: sebo-g-manual
+    loc: line 53
+    quote: '    Sound level             69 dBA'
+    conf: high
+  cord_length_ft:
+    v: '40'
+    unit: ft
+    src: sebo-g-manual
+    loc: line 70
+    quote: '    Cord length             40 feet'
+    conf: high

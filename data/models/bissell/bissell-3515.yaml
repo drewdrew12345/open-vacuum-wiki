@@ -1,0 +1,126 @@
+kind: model
+tier: A
+id: bissell-3515
+brand: bissell
+name: BISSELL Crosswave Hydrosteam Plus Multi Surface Wet Dry Vac 3515
+model_number:
+  v: '3515'
+  conf: high
+  quote: Model No. 3515
+  src: bissell-wb-3515-20250514021935
+  loc: line 17
+type: wet_clean
+type_basis:
+  v: Wet Dry Vac
+  src: bissell-wb-3515-20250514021935
+  loc: page title and line 31
+  quote: CrossWave® HydroSteam® Plus Multi-Surface Wet Dry Vac 3515
+  conf: high
+subtype: wet_dry_hard_floor
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3515-20250514021935
+- bissell-35151-guide-20261229-12
+status: stub
+family: bissell-3515-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wb-3515-20250514021935
+    loc: lines 44 and 45, model line 54
+    quote: Power Cord Length 25'
+    conf: high
+  dirty_tank_capacity:
+    v: '17'
+    unit: oz
+    src: bissell-wb-3515-20250514021935
+    loc: lines 60 and 61, model line 54
+    quote: Dirty Tank Capacity 17 oz.
+    conf: high
+  clean_tank_capacity:
+    v: '28'
+    unit: oz
+    src: bissell-wb-3515-20250514021935
+    loc: lines 64 and 65, model line 54
+    quote: Clean Tank Capacity 28 oz.
+    conf: high
+  weight_lb:
+    v: '12.5'
+    unit: lb
+    src: bissell-wb-3515-20250514021935
+    loc: lines 71 and 72, model line 54
+    quote: Weight 12.5 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Tank lid filter
+  standard_fit:
+    v: filter
+    conf: high
+    src: bissell-35151-guide-20261229-12
+    loc: line 370
+    quote: ' 4. Remove filter from lid. Open               5. Wash filter in warm water                  6. Rinse the bottom of the tank'
+  interval:
+    v: every 3 months
+    conf: high
+    src: bissell-35151-guide-20261229-12
+    loc: line 373
+    quote: '                                               Replace every 3 months.'
+maintenance:
+- task: Clean the filter after every use
+  steps:
+  - Turn off and unplug. Lift the filter from the lid, open the screen and clear debris. Wash with mild detergent in warm water.
+  - Rinse the underside of the tank cover. Air dry parts for 24 hours before reassembly. Replace the filter every three months.
+  refs:
+  - src: bissell-35151-guide-20261229-12
+    loc: line 352
+    quote: '      WARNING                     To reduce the risk of fire, electric shock or injury, turn power OFF and disconnect plug from'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 353
+    quote: ' electrical outlet before performing maintenance or troubleshooting.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 370
+    quote: ' 4. Remove filter from lid. Open               5. Wash filter in warm water                  6. Rinse the bottom of the tank'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 371
+    quote: ' screen and remove debris.                     and mild detergent. Clean                     cover to remove wet debris.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 372
+    quote: '                                               and dry filter after each use.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 373
+    quote: '                                               Replace every 3 months.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 378
+    quote: ' 7. Let parts air dry for 24                   8. Reinstall brush roll following             9. Insert bottom of tank first.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 379
+    quote: ' hours before next use.                        steps on page 3. Reinstall filter,            Pivot top toward the machine'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 380
+    quote: '                                               strainer, and tank lid.                       until it clicks.'
+- task: Dry the brush roll and wipe the tray
+  steps:
+  - Remove the roll by its tab. Wipe dirt and water from the tray without rinsing it under the faucet. Wipe the steam nozzle. Allow 24 hours to dry.
+  refs:
+  - src: bissell-35151-guide-20261229-12
+    loc: line 361
+    quote: ' 1. Remove brush roll following                2. Remove machine from tray                   3. Empty dirty water tank and'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 362
+    quote: ' steps on page 3. Pull brush roll              and wipe excess water or dirt.                strainer following steps on'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 363
+    quote: ' tab and place in tray to dry.                 Do NOT rinse under faucet.                    page 6.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 365
+    quote: ' Wipe steam nozzle with cloth.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 378
+    quote: ' 7. Let parts air dry for 24                   8. Reinstall brush roll following             9. Insert bottom of tank first.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 379
+    quote: ' hours before next use.                        steps on page 3. Reinstall filter,            Pivot top toward the machine'

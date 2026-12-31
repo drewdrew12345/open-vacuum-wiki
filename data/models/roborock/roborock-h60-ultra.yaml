@@ -1,0 +1,56 @@
+kind: model
+tier: A
+id: roborock-h60-ultra
+brand: roborock
+name: Roborock H60 Ultra Cordless Stick Vacuum Cleaner
+model_number:
+  v: H60 Ultra
+  src: roborock-live-h60-ultra-20261211
+  loc: line 312
+  quote: Powered by a powerful 210AW maximum suction, the Roborock H60 Ultra swiftly removes dirt, dust, and cdebris from carpets and hard floors. TÜV Rheinland-certified1, its performance delivers a deep, meticulous clean every time.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: roborock-live-h60-ultra-20261211
+  loc: page title
+  quote: Roborock H60 Ultra Cordless Stick Vacuum Cleaner | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '3.7'
+    unit: lb
+    src: roborock-auto-h60-ultra
+    loc: line 374, model line 224
+    quote: 'Net weight: 3.7 lbs'
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: roborock-live-h60-ultra-20261211
+    loc: line 358, model line 228
+    quote: 'Charging time: 4 hours'
+    conf: high
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 29.6 × 12.3 × 7.1 inches
+- label: Filter efficiency
+  value: 99.95%
+- label: Suction power
+  value: 210 AW
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-h60-ultra
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - H60 Ultra
+sources:
+- roborock-auto-catalogue
+- roborock-auto-h60-ultra
+- roborock-live-h60-ultra-20261211
+status: stub
+family: roborock-h60-ultra-family
+inherit_from_family: false
+accuracy: sourced

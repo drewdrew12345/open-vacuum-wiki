@@ -1,0 +1,89 @@
+kind: model
+id: eureka-nec410bk
+brand: eureka
+family: eureka-nec410-series
+name: Eureka ReactiClean 410, Cordless Vacuum Cleaner Lightweight NEC410BK
+model_number:
+  v: NEC410
+  src: eureka-p4-16175000a41625-nec410-user-manual-20250326
+  loc: p.16
+  quote: Product Model          NEC410
+  conf: high
+type: stick
+type_basis:
+  v: cordless stick
+  src: eureka-blog-reacticlean-410-review
+  loc: p.1
+  quote: The 410 is the cordless stick we make for the person who doesn't need the spec-sheet leader.
+  conf: medium
+  derived: explicit join of blog 'the 410' to SKU NEC410BK via eureka-web-reacticlean-410; the review links /products/eureka-reacticlean-410-cordless-vacuum-cleaner-lightweight and that page's only Shopify sku is NEC410BK
+  note: Indirect OEM marketing type. Product title is Cordless Vacuum Cleaner Lightweight and does not print stick. Owner's manual prints only VACUUM CLEANER.
+region: US
+variants: []
+aliases:
+- v: NEC410BK
+  src: eureka-web-reacticlean-410
+  loc: p.1
+  quote: '"sku":"NEC410BK"'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-06'
+  note: only SKU on Eureka's US ReactiClean 410 product page, the URL the review article links
+specs:
+  motor_power_w:
+    v: '200'
+    unit: W
+    src: eureka-p4-16175000a41625-nec410-user-manual-20250326
+    loc: p.16
+    quote: Power 200W
+    conf: high
+  charge_time_h:
+    v: 3-5
+    unit: h
+    src: eureka-p4-16175000a41625-nec410-user-manual-20250326
+    loc: p.16
+    quote: Charging time 3-5 h
+    conf: high
+  battery:
+    v: 25.9V
+    src: eureka-p4-16175000a41625-nec410-user-manual-20250326
+    loc: p.16
+    quote: Voltage 25.9V
+    conf: high
+consumables: []
+parts: []
+issues:
+- symptom: Poor pick-up / low suction
+  causes:
+  - cause: Blockage in the airflow path
+    fix: Clear the hose, wand, inlet and nozzle.
+  refs:
+  - src: eureka-p4-16175000a41625-nec410-user-manual-20250326
+    loc: p.14
+    quote: wand or clogged filters. lf these conditions are found, fix
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: eureka-p4-16175000a41625-nec410-user-manual-20250326
+    loc: p.14
+    quote: battery is low
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.14).
+  refs:
+  - src: eureka-p4-16175000a41625-nec410-user-manual-20250326
+    loc: p.14
+    quote: in case of motor overheating. lf the vacuum
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-p4-16175000a41625-nec410-user-manual-20250326
+- eureka-blog-reacticlean-410-review
+- eureka-web-reacticlean-410
+status: partial
+todo:
+- Built from Eureka's own owner's manual (linked from its product page); only facts printed in the manual are listed.

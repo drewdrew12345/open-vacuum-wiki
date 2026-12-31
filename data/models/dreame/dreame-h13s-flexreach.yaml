@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: dreame-h13s-flexreach
+brand: dreame
+family: dreame-h13s-flexreach-family
+name: "Dreame H13S Flexreach"
+model_number:
+  v: "H13S Flexreach"
+  src: dreame-manual-h13s-flexreach-20261218
+  loc: "line 1"
+  quote: "                                                                                    H13S FlexReach"
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Wet and Dry Vacuum"
+  src: dreame-manual-h13s-flexreach-20261218
+  loc: "lines 1 and 2"
+  quote: "                                                                                    H13S FlexReach"
+  conf: high
+sources:
+- dreame-manual-h13s-flexreach-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    src: dreame-manual-h13s-flexreach-20261218
+    loc: line 326
+    quote: '      is more than 20%.                                                                                   • Replacing the filter every 3 to 6 months is recommended.'
+    v: filter
+    conf: high
+  interval:
+    src: dreame-manual-h13s-flexreach-20261218
+    loc: line 326
+    quote: '      is more than 20%.                                                                                   • Replacing the filter every 3 to 6 months is recommended.'
+    v: 3 to 6 months
+    conf: high
+maintenance:
+- task: Maintain the filter and roller
+  steps:
+  - If the filter gets dirty, rinse it in clean water and dry it fully before use. Replace both the filter and roller brush every three to six months.
+  refs:
+  - src: dreame-manual-h13s-flexreach-20261218
+    loc: line 325
+    quote: '      Note: Self-cleaning can be enabled only when the appliance is being charged and the battery level   • If the filter is dirty, rinse it with clean water and dry it completely before use.'
+  - src: dreame-manual-h13s-flexreach-20261218
+    loc: line 326
+    quote: '      is more than 20%.                                                                                   • Replacing the filter every 3 to 6 months is recommended.'
+  - src: dreame-manual-h13s-flexreach-20261218
+    loc: line 343
+    quote: '                                                                                                  3. Replacing the roller brush every 3 to 6       4. Use a coin to turn the locking knobs on the'
+  - src: dreame-manual-h13s-flexreach-20261218
+    loc: line 344
+    quote: '                                                                                                  months is recommended. Remove the roller         roller brush cover to detach it.'
+specs:
+  voltage_v:
+    src: dreame-manual-h13s-flexreach-20261218
+    loc: line 456
+    quote: '        Error Icon     Possible Cause           Solution                                                    Rated Voltage              21.6 V               Charging Voltage             27 V'
+    v: '21.6'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: dreame-manual-h13s-flexreach-20261218
+    loc: line 454
+    quote: '                                                                                                                Model                  HHR44C                 Rated Power                 400 W'
+    v: '400'
+    conf: high
+    unit: W

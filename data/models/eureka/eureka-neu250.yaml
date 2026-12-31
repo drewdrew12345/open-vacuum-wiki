@@ -1,0 +1,75 @@
+kind: model
+tier: B
+id: eureka-neu250
+brand: eureka
+name: Eureka MaxSwivel NEU250
+model_number:
+  v: NEU250
+  src: eureka-auto-neu250
+  loc: spec table
+  quote: 'Model Number: NEU250'
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-catalogue
+  loc: product MaxSwivel NEU250 – Upright Vacuum with 360° Swivel & Pet Tool
+  quote: 'title: MaxSwivel NEU250 – Upright Vacuum with 360° Swivel & Pet Tool'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  dimensions:
+    v: 12.3‘’x12.4‘’x41.9‘’
+    src: eureka-auto-neu250
+    loc: spec table
+    quote: 'Product Dimensions: 12.3‘’x12.4‘’x41.9‘’'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '10'
+    unit: lb
+    src: eureka-auto-neu250
+    loc: spec table
+    quote: 'Product Weight: 10 lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: eureka-auto-neu250
+    loc: spec table
+    quote: 'Cord Length: 20 ft'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: MaxSwivel
+- label: Color
+  value: Black-Blue
+- label: Warranty
+  value: 2 Year Limited
+- label: Power (Voltage Amperage)
+  value: 8 Amps
+- label: Motor Wattage
+  value: 960W
+- label: Bagless
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/maxswivel
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU250
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu250
+status: partial

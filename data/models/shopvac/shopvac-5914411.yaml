@@ -1,0 +1,103 @@
+kind: model
+tier: A
+id: shopvac-5914411
+brand: shopvac
+name: Shop-Vac 4 Gallon 5.5 Peak HP Wet/Dry Vacuum with SVX2 Motor Technology
+model_number:
+  v: '5914411'
+  src: shopvac-5914411-oem-20261210
+  quote: 'Item: #5914411'
+  conf: high
+  loc: line 46
+type: wet_dry
+sources:
+- shopvac-products-json
+- shopvac-5914411-oem-20261210
+- shopvac-5914411-guide-20261230-266
+status: stub
+family: shopvac-5914411-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge filter
+  standard_fit:
+    v: Cartridge filter
+    conf: high
+    src: shopvac-5914411-guide-20261230-266
+    loc: line 65
+    quote: '    Cartridge filter'
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    v: Foam sleeve
+    conf: high
+    src: shopvac-5914411-guide-20261230-266
+    loc: line 69
+    quote: '    Foam sleeve'
+- kind: bag
+  name: High efficiency filter bag
+  standard_fit:
+    v: High efficiency filter bag
+    conf: high
+    src: shopvac-5914411-guide-20261230-266
+    loc: line 68
+    quote: '    High efficiency filter bag'
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Shake or brush off excess dirt. Alternatively, rinse from the inside out with water. Allow about 24 hours for the filter to dry completely.
+  refs:
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 408
+    quote: '                           37. To clean the cartridge         FIGURE 30'
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 409
+    quote: '                           filter shake or brush off'
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 410
+    quote: '                           excess dirt or rinse (from                                    43. Slide deflector with'
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 411
+    quote: '                           the inside of the filter)                                     collector bag attached into'
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 412
+    quote: '                           with water, dry completely                                    retainer guide.'
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 413
+    quote: '                           (approximately 24 hours)                                      FIGURE 31.'
+- task: Empty before storage
+  steps:
+  - Empty the tank and clean it before putting the vacuum away.
+  refs:
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 497
+    quote: '                    WASTE FROM                                              62. Before storing your vacuum'
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 498
+    quote: '                    THE TANK                                                cleaner the tank should be'
+  - src: shopvac-5914411-guide-20261230-266
+    loc: line 499
+    quote: '                                                                            emptied and cleaned. The'
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: shopvac-5914411-oem-20261210
+    loc: line 56, model line 46
+    quote: 'Cord Length: 20 Feet'
+    conf: high
+  motor_current_a:
+    v: '11.6'
+    unit: A
+    src: shopvac-5914411-oem-20261210
+    loc: line 79, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 11.6 Amps'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shopvac-5914411-oem-20261210
+    loc: line 79, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 11.6 Amps'
+    conf: high

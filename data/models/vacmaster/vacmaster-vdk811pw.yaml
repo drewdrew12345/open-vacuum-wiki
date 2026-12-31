@@ -1,0 +1,142 @@
+kind: model
+tier: A
+id: vacmaster-vdk811pw
+brand: vacmaster
+name: Vacmaster Professional 8-Gallon* 4.5 Peak HP† Wet/Dry Vacuum With Self-Cleaning Filter System
+model_number:
+  v: VDK811PW
+  src: vacmaster-vdk811pw-oem-20261210
+  quote: '                                   VDK811PW 0201'
+  conf: high
+  loc: line 15
+type: wet_dry
+type_basis:
+  v: wet/dry vac
+  src: vacmaster-vdk811pw-us-product-20261229
+  loc: line 153
+  quote: Introducing the Vacmaster Professional® VDK811PW 0201, a powerful 8 gallon wet/dry vac designed to tackle the toughest cleanup tasks with ease and precision.
+  conf: high
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '8'
+    unit: gal
+    src: vacmaster-vdk811pw-oem-20261210
+    loc: line 13
+    quote: '                              8 Gallon/ 8 Galones / 30 L'
+    conf: high
+    note: "Nominal tank capacity, also given as 30 L."
+  motor_current_a:
+    v: '11.5'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 173
+    quote: 'Motor: 11.5Amp, 120V~60Hz'
+    conf: high
+    unit: A
+  voltage_v:
+    v: '120'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 173
+    quote: 'Motor: 11.5Amp, 120V~60Hz'
+    conf: high
+    unit: V
+  peak_hp:
+    v: '4.5'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 174
+    quote: 'Peak HP: 4.5†'
+    conf: high
+    unit: HP
+    note: Laboratory peak rating. Operating horsepower is lower.
+  airflow_cfm:
+    v: '95'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 176
+    quote: 'CFM: 95‡'
+    conf: high
+    unit: CFM
+    note: Measured at the end of the included hose.
+  water_lift_in:
+    v: '84'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 177
+    quote: 'Water Lift (in): 84‡'
+    conf: high
+    unit: in
+    note: Measured at the end of the included hose.
+  hose_diameter:
+    v: 1-7/8
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 179
+    quote: 'Hose Diameter (in): 1-7/8'
+    conf: high
+    unit: in
+  hose_length_ft:
+    v: '7'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 180
+    quote: 'Hose Length (ft): 7'
+    conf: high
+    unit: ft
+  cord_length_ft:
+    v: '10'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 181
+    quote: 'Power Cord Length (ft): 10'
+    conf: high
+    unit: ft
+  weight_lb:
+    v: '19'
+    src: vacmaster-vdk811pw-us-product-20261229
+    loc: line 182
+    quote: 'Tool Weight (lbs): 19'
+    conf: high
+    unit: lb
+    note: Tool weight.
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vdk811pw-oem-20261210
+- vacmaster-vdk811pw-us-product-20261229
+status: stub
+family: vacmaster-vdk811pw-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '551254103'
+    src: vacmaster-vdk811pw-oem-20261210
+    loc: line 760
+    quote: ' 6     551254103                Cartridge Filter         1'
+    conf: high
+    note: "For the VDK811PW 0201 version."
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: '551002118'
+    src: vacmaster-vdk811pw-oem-20261210
+    loc: line 775
+    quote: 21     551002118               Foam Wet Filter           1
+    conf: high
+    note: "For the VDK811PW 0201 version."
+- kind: bag
+  name: Dust collection bag
+  part_number:
+    v: '551767105'
+    src: vacmaster-vdk811pw-oem-20261210
+    loc: line 776
+    quote: 22     551767105              Dust Collection Bag        1
+    conf: high
+    note: "For the VDK811PW 0201 version."
+maintenance:
+- task: Empty the tank before storage
+  steps:
+  - Unplug the vacuum. Empty the collection tank and clean it inside and out. Dry both surfaces before storage.
+  refs:
+  - src: vacmaster-vdk811pw-oem-20261210
+    loc: line 541
+    quote: off and remove plug from power supply. Empty the collection tank, clean and dry the inside and
+  - src: vacmaster-vdk811pw-oem-20261210
+    loc: line 542
+    quote: outside before storage.

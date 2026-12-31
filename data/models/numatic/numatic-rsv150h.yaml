@@ -1,0 +1,93 @@
+kind: model
+tier: A
+id: numatic-rsv150h
+brand: numatic
+name: Numatic RSV150H
+model_number:
+  v: RSV150H
+  src: numatic-live-rsv150h-20261211
+  loc: line 130
+  quote: Compact, comfortable and convenient, the RSV150H goes wherever you go, making it the perfect cleaning solution for tight and awkward cleaning. Combined with our most advanced, certified HEPA13 filtration, providing high-efficiency filtration down to 0.3 microns at 99.97% efficiency.
+  conf: high
+type: backpack
+region: UK/EU
+specs:
+  filtration:
+    v: HEPA
+    src: numatic-rsv150-manual
+    loc: line 2
+    quote: RSV150H (HEPA)                                                   numatic.com
+    conf: high
+listed_attributes:
+- label: Cleaning Range
+  value: 36.4 m
+- label: Airflow
+  value: 31.2 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Capacity
+  value: 5 L
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+- label: Weight Without Accessories
+  value: 5.8 kg
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/rsv150h/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - RSV150H
+sources:
+- numatic-auto-rsv150h
+- numatic-rsv150-manual
+- numatic-live-rsv150h-20261211
+status: stub
+family: numatic-rsv150h-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HepaFlo dust bags (10-pack)
+  part_number:
+    src: numatic-rsv150-manual
+    loc: line 151
+    quote: 604011                                  NVM-1AH Dust bags (Pack of 10)
+    v: '604011'
+    conf: high
+  type_code:
+    src: numatic-rsv150-manual
+    loc: line 151
+    quote: 604011                                  NVM-1AH Dust bags (Pack of 10)
+    v: NVM-1AH
+    conf: high
+- kind: filter
+  name: H13 cartridge filter
+  part_number:
+    src: numatic-rsv150-manual
+    loc: line 155
+    quote: 901647                                        H13 Cartridge filter
+    v: '901647'
+    conf: high
+maintenance:
+- task: Check the bag and filters
+  steps:
+  - Check daily that the bag and filter are in place. Check the bag frequently and make sure the filters are clean.
+  refs:
+  - src: numatic-rsv150-manual
+    loc: line 181
+    quote: 1      Company Name & Address                                             Daily
+  - src: numatic-rsv150-manual
+    loc: line 186
+    quote: 3      Voltage / Alternating Current                                      Ensure the bag and filter are
+  - src: numatic-rsv150-manual
+    loc: line 187
+    quote: '                                                                          fitted.'
+  - src: numatic-rsv150-manual
+    loc: line 190
+    quote: '                                                                          Check dust bag frequently.'
+  - src: numatic-rsv150-manual
+    loc: line 191
+    quote: 6      Weight                                                             Check filters are clean.

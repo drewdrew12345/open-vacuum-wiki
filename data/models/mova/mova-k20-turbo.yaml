@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: mova-k20-turbo
+brand: mova
+name: MOVA K20 Turbo
+model_number:
+  v: K20 Turbo
+  src: mova-us-k20-turbo-20261211
+  quote: K20 Turbo enables simultaneous vacuuming and mopping without the restriction of cords. It adeptly tackles diverse messes, both wet and dry, on wooden floors and tile floors, streamlining the cleaning process for enhanced efficiency.
+  conf: high
+  loc: line 313
+type: wet_clean
+subtype: wet_dry_hard_floor
+specs:
+  weight_lb:
+    v: "less than 8.82"
+    unit: "lb"
+    src: "mova-us-k20-turbo-20261211"
+    loc: "line 333"
+    quote: "K20 Turbo weighs less than 8.82lbs*, facilitating ease of use for individuals with limited strength, including older people and children. Its lightweight design also ensures effortless maneuverability when transitioning from cleaning downstairs to upstairs."
+    conf: "high"
+sources:
+- mova-gap-products-json
+- mova-us-k20-turbo-20261211
+status: stub
+family: mova-k20-turbo-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '20010100001476'
+    src: mova-gap-products-json
+    loc: store record 9054473715948
+    quote: '20010100001476'
+    conf: high
+  replacement_name:
+    v: MOVA Filter for M10/ K20Turbo
+    src: mova-gap-products-json
+    loc: store record 9054473715948
+    quote: MOVA Filter for M10/ K20Turbo
+    conf: high

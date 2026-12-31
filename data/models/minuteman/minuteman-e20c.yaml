@@ -1,0 +1,54 @@
+kind: model
+id: minuteman-e20c
+brand: minuteman
+family: minuteman-e-series
+name: Minuteman E20 traction-drive cylindrical scrubber (E20C)
+model_number:
+  v: E20C
+  src: minuteman-e20c-manual
+  loc: p.3
+  quote: 'Models Beginning with: E20C'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Walk-Behind Scrubber
+  src: minuteman-e20c-manual
+  loc: p.1
+  quote: User Manual E20 Walk-Behind Scrubber
+  conf: high
+  note: machine type as printed on the manual cover
+subtype: walk_behind
+region: US
+variants: []
+specs: {}
+consumables: []
+parts: []
+issues:
+- symptom: Machine does not operate
+  causes:
+  - cause: Tripped control power circuit breaker
+    fix: Reset the circuit breaker (buttons at the bottom of the back panel).
+  refs:
+  - src: minuteman-e20c-manual
+    loc: p.35
+    quote: Tripped Control Power circuit breaker Reset circuit breaker
+  - src: minuteman-e20c-manual
+    loc: p.13
+    quote: Circuit Breakers The circuit breakers are located at the bottom of the back panel of the machine.
+maintenance:
+- task: Clean / replace the squeegee
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Cleaning the Squeegee” section (p.23) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: minuteman-e20c-manual
+    loc: p.23
+    quote: Cleaning the Squeegee
+inherit_from_family: false
+accuracy: sourced
+sources:
+- minuteman-e20c-manual
+status: stub
+todo:
+- Spec table is printed as a values column separate from its labels column; values cannot be quoted next to their labels, so left null.

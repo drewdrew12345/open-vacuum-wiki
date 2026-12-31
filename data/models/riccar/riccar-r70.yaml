@@ -1,0 +1,223 @@
+kind: model
+tier: A
+id: riccar-r70
+brand: riccar
+name: Riccar Multi-Clean Deluxe Smart Mop & Vacuum R70
+model_number:
+  v: R70
+  src: riccar-auto-r70
+  loc: line 67
+  quote: R70
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: riccar-auto-r70
+  loc: lines 67 and 101
+  quote: R70
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+  derived: The machine type on line 101 applies to the model on line 67 of this single-model document.
+  note: Riccar lists Stick under Vacuum Type and describes a wet mop with a handheld vacuum.
+region: US
+specs:
+  runtime_min:
+    v: 20-29
+    unit: min
+    src: riccar-auto-r70
+    loc: line 96
+    quote: Battery Runtime   20-29 minutes
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 21.6V, 5000mAh Li-ion battery
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 69
+    quote: '    Battery Type                DC 21.6V, 5000mAh Li-ion battery'
+  charge_time_h:
+    v: '5'
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 77
+    quote: '    Charging Time               5 hours'
+    unit: h
+  dust_cup_capacity:
+    v: '.2'
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 97
+    quote: '    Dust Cup Capacity           .85 cups / .2 liters'
+    unit: L
+    note: Dry vacuum dust cup.
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Floor Type
+  value: Hard Floor, Multi-Surface, Bare Floor, Hardwood, Vinyl
+- label: Headlight
+  value: 'No'
+- label: Power
+  value: Battery
+- label: Tools and Attachments
+  value: Crevice Tool, Dusting Brush, Wand
+- label: Vacuum Type
+  value: Stick
+- label: Warranty
+  value: 1 Year
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/multi-clean-deluxe-smart-mop
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R70
+sources:
+- riccar-auto-r70
+- riccar-r70-guide-20261230-354
+status: stub
+consumables:
+- kind: floor_detergent
+  name: Cleaning solution
+  replacement_name:
+    v: R70 Cleaning Solution
+    conf: high
+    src: riccar-auto-r70
+    loc: line 109
+    quote: R70 Cleaning Solution
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Listed in the compatibility section of the product page.
+- kind: filter
+  name: Dry filter set
+  part_number:
+    v: RF70
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 1701
+    quote: '     •   Genuine Dry Filter Set: RF70'
+- kind: filter
+  name: Wet sponge filter
+  part_number:
+    v: RF70-W
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 1703
+    quote: '     •   Genuine Wet Sponge Filter: RF70-W'
+parts:
+- name: Wet brush roll replacement set
+  category: brush_roll
+  part_number:
+    v: R70WBR
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 1699
+    quote: '     •   Wet Brushroll Replacement Set: R70WBR'
+- name: Dry vacuum brush roll
+  category: brush_roll
+  part_number:
+    v: R70DBR
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 1707
+    quote: '     •   Dry Vacuum Brushroll Replacement: R70DBR'
+- name: Pet fur and upholstery brush roll
+  category: brush_roll
+  part_number:
+    v: R70PBR
+    conf: high
+    src: riccar-r70-guide-20261230-354
+    loc: line 1709
+    quote: '     •   Pet Fur & Upholstery Brushroll Replacment: R70PBR'
+maintenance:
+- task: Clean the dirty tank after self-cleaning
+  steps:
+  - After the cycle, turn off the machine and remove the dirty tank immediately. Do not leave dirty water in it.
+  - Clear and rinse the debris filter and sponge. Avoid pinching the filter seal. Let the parts dry completely before reassembling the tank.
+  refs:
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1187
+    quote: '     •    The dirty water tank must be cleaned out after the self-cleaning cycle is'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1188
+    quote: '          complete. Do not leave dirty water in the tank. Clean immediately after use.'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1130
+    quote: '     Turn off the Smart Mop. Press the                                         Dirty Water'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1131
+    quote: '     dirty water tank release latch and                                        Tank Cover'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1132
+    quote: '     remove the dirty water tank from'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1155
+    quote: '     Remove all visible debris from the               Filter Seal'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1156
+    quote: '     plastic debris filter and rinse clean..'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1160
+    quote: '     To clean the sponge filter from the'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1161
+    quote: '     dirty water tank cover gently pull'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1162
+    quote: '     upward on the filter. Remove the                             Cleaning'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1163
+    quote: '     filter sponge and rinse of any debris                        Brush'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1164
+    quote: '     stuck to the filter.'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1168
+    quote: '     Rinse all parts with clean water until'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1169
+    quote: '     all debris is removed.'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1178
+    quote: '     Allow all parts to completely dry                                           Dirty Water'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1179
+    quote: '     before reinstalling. Reassemble the                                         Tank'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1180
+    quote: '     dirty water tank and place back on'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1181
+    quote: '     the main body.'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1192
+    quote: '     •    Do not fold or pinch the filter seal on the plastic debris filter.'
+- task: Check the dry brush roll and filters
+  steps:
+  - Clean the dry nozzle brush roll every four to five uses to prevent jams. Replace filters as recommended and at least once a year.
+  refs:
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1539
+    quote: Cleaning the Dry Nozzle Brushroll
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1540
+    quote: Periodically check the brushroll for hair and debris. The brushroll will quit
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1541
+    quote: working if it is blocked or jammed. Clean brushroll every 4-5 uses to avoid
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1542
+    quote: blockage or jamming. Brushrolls will occasionally need to be replaced.
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1716
+    quote: '     •   Change filters as recommended or at least annually to maximize cleaning'
+  - src: riccar-r70-guide-20261230-354
+    loc: line 1717
+    quote: '         performance.'
+family: riccar-r70-family
+inherit_from_family: false
+accuracy: sourced

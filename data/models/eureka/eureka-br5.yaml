@@ -1,0 +1,60 @@
+kind: model
+tier: A
+id: eureka-br5
+brand: eureka
+family: eureka-br5-family
+name: Eureka BR5 Slim
+model_number:
+  v: BR5
+  src: eureka-uk-br5-pdp-20261211
+  loc: line 36
+  quote: Eureka BR5 Cordless Vacuum Cleaner, Lightweight Wireless Vacuum, 18 Kpa Strong Suction Power, 250 W Brushless Motor, 2-in-1 Dusting Brush Stick Vacuum for Hard Floors, Carpets
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: eureka-uk-br5-pdp-20261211
+  loc: line 36
+  quote: Eureka BR5 Cordless Vacuum Cleaner, Lightweight Wireless Vacuum, 18 Kpa Strong Suction Power, 250 W Brushless Motor, 2-in-1 Dusting Brush Stick Vacuum for Hard Floors, Carpets
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-wayback-uk-br5-pdp-20230204-obs-20261106
+- eureka-uk-br5-pdp-20261211
+specs:
+  motor_power_w:
+    v: '250'
+    unit: W
+    src: eureka-uk-br5-pdp-20261211
+    loc: line 36
+    quote: Eureka BR5 Cordless Vacuum Cleaner, Lightweight Wireless Vacuum, 18 Kpa Strong Suction Power, 250 W Brushless Motor, 2-in-1 Dusting Brush Stick Vacuum for Hard Floors, Carpets
+    conf: high
+  filtration:
+    v: 4-stage cyclone
+    conf: medium
+    quote: 4-stage cyclone filtration system. eliminates secondary air pollution, catches particles
+    src: eureka-uk-br5-pdp-20261211
+    loc: line 44
+  voltage_v:
+    v: "22.2"
+    unit: V
+    src: eureka-uk-br5-pdp-20261211
+    loc: line 76
+    quote: "22.2V"
+    conf: high
+  dust_cup_capacity:
+    v: '0.32'
+    unit: L
+    src: eureka-wayback-uk-br5-pdp-20230204-obs-20261106
+    loc: lines 79 and 80, model line 66
+    quote: Dust Cup Capacity 0.32L
+    conf: high
+  weight_kg:
+    v: '2.4'
+    unit: kg
+    src: eureka-wayback-uk-br5-pdp-20230204-obs-20261106
+    loc: lines 68 and 69, model line 66
+    quote: Product Weight 2.4kg
+    conf: high
+status: stub

@@ -1,0 +1,134 @@
+kind: model
+id: bissell-big-green-86t3
+brand: bissell
+family: bissell-big-green-86t3-family
+name: BISSELL Big Green Deep Cleaning Machine (86T3 series)
+model_number:
+  v: 86T3
+  conf: high
+  quote: Model No. 86T3
+  src: bissell-wb-86t3-20250812213536
+  loc: line 24
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-86t3-20250812213536
+  loc: page title
+  quote: Big Green® Machine Upright Carpet Cleaner 86T3 | BISSELL®
+  conf: high
+subtype: upright_extractor
+use_surface:
+- carpet
+- upholstery
+- stairs
+region: US
+variants: []
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wb-86t3-20250812213536
+    loc: lines 50 and 51, model line 66
+    quote: Power Cord Length 25'
+    conf: high
+  motor_current_a:
+    v: '12'
+    unit: A
+    src: bissell-wb-86t3-20250812213536
+    loc: lines 52 and 53, model line 66
+    quote: Power Rating 12 amps
+    conf: high
+  hose_length_ft:
+    v: '9'
+    unit: ft
+    src: bissell-wb-86t3-20250812213536
+    loc: lines 60 and 61, model line 66
+    quote: Hose Length 9'
+    conf: high
+  cleaning_width_in:
+    v: '10.5'
+    unit: in
+    src: bissell-wb-86t3-20250812213536
+    loc: lines 74 and 75, model line 66
+    quote: Cleaning Path Width 10.5"
+    conf: high
+  clean_tank_capacity:
+    v: '1.75'
+    unit: gal
+    src: bissell-wb-86t3-20250812213536
+    loc: lines 78 and 79, model line 66
+    quote: Clean Tank Capacity 1.75 gallons
+    conf: high
+consumables:
+- kind: belt
+  name: Belt
+  part_number:
+    v: 203-7460
+    src: bissell-86t3-guide-us
+    loc: line 621
+    quote: ' 203-7459        Brush endcap                   203-7460   Belt'
+    conf: high
+- kind: belt
+  name: Big Green belt
+  part_number:
+    v: '2037460'
+    src: bissell-part-2037460-20261230
+    loc: line 24, part data series 86T3
+    quote: Model No. 2037460
+    conf: high
+parts:
+- name: Brush
+  category: brush_roll
+  part_number:
+    v: 203-7458
+    src: bissell-86t3-guide-us
+    loc: line 616
+    quote: ' 203-7457        Nozzle assembly                203-7458   Brush'
+    conf: high
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: 203-7443
+    src: bissell-86t3-guide-us
+    loc: line 602
+    quote: ' 203-7443        Hose assembly                  203-7451   Float'
+    conf: high
+issues: []
+maintenance:
+- task: Empty both tanks
+  steps:
+  - After cleaning, empty and rinse the clean and dirty water tanks. Dry both before the next use.
+  refs:
+  - src: bissell-86t3-guide-us
+    loc: line 417
+    quote: Once your cleaning is complete, make sure both
+  - src: bissell-86t3-guide-us
+    loc: line 418
+    quote: the dirty and clean water tanks are emptied,
+  - src: bissell-86t3-guide-us
+    loc: line 419
+    quote: rinsed out and dried before the next use.
+inherit_from_family: false
+accuracy: sourced
+attachments:
+- name: 6" Tough Stain Tool
+  standard: true
+  part_number:
+    v: '2036654'
+    src: bissell-wb-86t3-20250812213536
+    loc: line 99, box line 98, model line 24
+    quote: 6" Tough Stain Tool 2036654
+    conf: high
+  ref:
+    src: bissell-wb-86t3-20250812213536
+    loc: line 99, box line 98, model line 24
+    quote: 6" Tough Stain Tool 2036654
+sources:
+- bissell-part-2037460-20261230
+- bissell-86t3-guide-us
+- bissell-wb-86t3-20250812213536
+status: stub
+todo:
+- The guide calls for clean, hot tap water. It does not say whether the machine has a heater.
+- The cleaning method for this model is unconfirmed.
+tier: A

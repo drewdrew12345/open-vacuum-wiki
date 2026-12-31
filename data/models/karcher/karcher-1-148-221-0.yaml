@@ -1,0 +1,151 @@
+kind: model
+tier: A
+id: karcher-1-148-221-0
+brand: karcher
+name: Kärcher NT 30/1 Ap L 1.148-221.0
+model_number:
+  v: 1.148-221.0
+  src: karcher-pi-11482210-20261211
+  loc: line 8
+  quote: Order no.                                        1.148-221.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-11482210-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                        1.148-221.0
+  conf: high
+family: karcher-1-148-221-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-11482210
+- karcher-pi-11482210-20261211
+- karcher-accessory-28891340-de-20261230
+- karcher-accessory-28893120-de-20261230
+- karcher-accessory-54070050-de-20261230
+status: stub
+consumables:
+- kind: filter
+  name: Dry flat pleated filter
+  part_number:
+    src: karcher-pi-11482210-20261211
+    loc: line 73
+    quote: Dry flat pleated filter                             1 6.904-367.0   Dry flat pleated filter made from cellulose fibre material with a label. Suitable for vacuuming fine   
+    v: 6.904-367.0
+    conf: high
+- kind: filter
+  name: Ultimate flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-11482210-20261211
+    loc: line 76
+    quote: Ultimate flat pleated filter                        2 6.907-455.0   Ultimate flat pleated filter made from PES/PTFE fibre material with a black label. For the toughest    
+    v: 6.907-455.0
+    conf: high
+- kind: filter
+  name: Wet and dry PES flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-11482210-20261211
+    loc: line 78
+    quote: Wet & Dry flat pleated filter, PES fibre            3 6.907-662.0   Wet & Dry flat pleated filter made from PES fibre material with PTFE coating with a blue label.        
+    v: 6.907-662.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags (5-pack) (optional)
+  part_number:
+    src: karcher-pi-11482210-20261211
+    loc: line 165
+    quote: Fleece filter bags, 5 Piece(s), NT 30/1              25 2.889-154.0   Tear-resistant 3-layer fleece filter bags of dust class M, suitable for Kärcher wet and dry vacuum   
+    v: 2.889-154.0
+    conf: high
+- kind: filter
+  name: Membrane filter (optional)
+  part_number:
+    src: karcher-pi-11482210-20261211
+    loc: line 174
+    quote: Membrane filter, NT 30/1, NT 40/1, NT 50/1           26 2.889-281.0   Additional membrane filter made from non-woven fabric for machines in the Tact and Ap range. To 
+    v: 2.889-281.0
+    conf: high
+maintenance:
+- task: Care for the optional membrane filter
+  steps:
+  - If you use the optional 2.889-281.0 membrane filter, pull it over the container. You can wash and reuse this filter.
+  refs:
+  - src: karcher-pi-11482210-20261211
+    loc: line 174
+    quote: Membrane filter, NT 30/1, NT 40/1, NT 50/1           26 2.889-281.0   Additional membrane filter made from non-woven fabric for machines in the Tact and Ap range. To 
+  - src: karcher-pi-11482210-20261211
+    loc: line 175
+    quote: '                                                                      be pulled directly over the container, it enables vacuuming without a filter bag. Can be washed and'
+  - src: karcher-pi-11482210-20261211
+    loc: line 176
+    quote: '                                                                      reused.'
+specs:
+  airflow_ls:
+    v: '74'
+    unit: l/s
+    src: karcher-int-11482210
+    loc: line 137, model line 119
+    quote: Air flow (l/s)       74
+    conf: high
+  tank_capacity_gal:
+    v: '30'
+    unit: L
+    src: karcher-int-11482210
+    loc: line 139, model line 119
+    quote: Container capacity (l)       30
+    conf: high
+  cord_length_ft:
+    v: 7.5
+    unit: m
+    src: karcher-int-11482210
+    loc: line 143, model line 119
+    quote: Cable length (m)       7,5
+    conf: high
+  sound_dba:
+    v: '70'
+    unit: dB(A)
+    src: karcher-int-11482210
+    loc: line 144, model line 119
+    quote: Sound pressure level (dB(A))       70
+    conf: high
+  weight_kg:
+    v: 11.8
+    unit: kg
+    src: karcher-int-11482210
+    loc: line 146, model line 119
+    quote: Weight without accessories (kg)       11,8
+    conf: high
+  dimensions:
+    v: 525 x 370 x 560
+    unit: mm
+    src: karcher-int-11482210
+    loc: line 148, model line 119
+    quote: Dimensions (L × W × H) (mm)       525 x 370 x 560
+    conf: high
+parts:
+- name: Clip 2.0 and bayonet 2.0 suction hose, DN 35, 2.5 m
+  category: hose
+  part_number:
+    v: 2.889-134.0
+    src: karcher-accessory-28891340-de-20261230
+    loc: line 48, device list 1.148-221.0
+    quote: 'Bestellnummer: 2.889-134.0'
+    conf: high
+- name: New to old clip adapter, DN 35
+  category: attachment
+  part_number:
+    v: 2.889-312.0
+    src: karcher-accessory-28893120-de-20261230
+    loc: line 48, device list 1.148-221.0
+    quote: 'Bestellnummer: 2.889-312.0'
+    conf: high
+- name: Clip to cone adapter, DN 35
+  category: attachment
+  part_number:
+    v: 5.407-005.0
+    src: karcher-accessory-54070050-de-20261230
+    loc: line 48, device list 1.148-221.0
+    quote: 'Bestellnummer: 5.407-005.0'
+    conf: high

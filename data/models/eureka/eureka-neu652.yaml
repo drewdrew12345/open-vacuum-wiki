@@ -1,0 +1,81 @@
+kind: model
+id: eureka-neu652
+brand: eureka
+family: eureka-neu652-series
+name: Eureka FlexReach NEU652
+model_number:
+  v: NEU652
+  src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+  quote: ' oduct Model       NEU652        Rating Voltage       120V~'
+  conf: high
+  loc: line 100
+type: upright
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    quote: ' oduct Model       NEU652        Rating Voltage       120V~'
+    conf: high
+    loc: line 100
+  dust_cup_capacity:
+    v: '2'
+    unit: L
+    src: eureka-web-flexreach-neu652
+    loc: lines 222 and 223, model line 221
+    quote: Dust Cup Capacity 2L
+    conf: high
+  hose_length_ft:
+    v: '9.84'
+    unit: ft
+    src: eureka-web-flexreach-neu652
+    loc: lines 228 and 229, model line 221
+    quote: Hose length 9.84ft
+    conf: high
+consumables:
+- kind: filter
+  name: Dust Cup Filter
+  standard_fit:
+    src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    loc: line 279
+    quote: '    Cleaning the Dust Cup Filter'
+    v: Dust Cup Filter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    loc: line 281
+    quote: 3 months, rinse filter and dry THOROUGHLY.                        02 Remove the HEPA filter.
+    v: HEPA filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the HEPA filter
+  steps:
+  - Remove the HEPA filter and clear debris over a bin. Use tap water on the assembly and allow 24 hours for it to dry completely before refitting.
+  refs:
+  - src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    loc: line 281
+    quote: 3 months, rinse filter and dry THOROUGHLY.                        02 Remove the HEPA filter.
+  - src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    loc: line 286
+    quote: 03 Place the HEPA filter on the trash can to remove any
+  - src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    loc: line 287
+    quote: '   dust and debris.'
+  - src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    loc: line 288
+    quote: '                                                          05 Dry the HEPA filter completely for 24 hours.'
+  - src: eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+    loc: line 297
+    quote: 04 Use tap water to clean the HEPA assembly.              06 Reinstall the HEPA filter.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-p4-16175000a41975-eureka-v24u01a1296na-neu652
+- eureka-web-flexreach-neu652
+status: stub

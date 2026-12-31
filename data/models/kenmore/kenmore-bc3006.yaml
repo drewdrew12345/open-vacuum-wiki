@@ -1,0 +1,207 @@
+kind: model
+tier: A
+id: kenmore-bc3006
+brand: kenmore
+name: Kenmore BC3006
+model_number:
+  v: BC3006
+  src: kenmore-bc3006-oem-20261210
+  loc: line 132
+  quote: BC3006
+  conf: high
+type: canister
+sources:
+- kenmore-floorcare-bc3006
+- kenmore-bc3006-oem-20261210
+- kenmore-bc3006-guide-20261229-14
+status: stub
+family: kenmore-bc3006-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA dust bags, six-pack (US)
+  part_number:
+    v: '53292'
+    src: kenmore-floorcare-bc3006
+    loc: line 157
+    quote: 'This model uses bag #53292, which may be purchased here.'
+    conf: high
+- kind: filter
+  name: HEPA media exhaust filter (conflicting number from Kenmore’s FAQ)
+  part_number:
+    v: '52731'
+    src: kenmore-floorcare-bc3006
+    loc: line 159
+    quote: 'This model uses HEPA media exhaust filter #52731, which may be purchased here.'
+    conf: high
+    note: The manual gives 591040103 instead. Match the number on your old filter before ordering.
+- kind: filter
+  name: HEPA media exhaust filter (conflicting number from the US and Canadian manual)
+  part_number:
+    src: kenmore-bc3006-guide-20261229-14
+    loc: line 205
+    quote: HEPA Media Exhaust Filter        591040103    591040103
+    v: '591040103'
+    conf: high
+    note: The FAQ gives 52731 instead. Match the number on your old filter before ordering.
+- kind: bag
+  name: Dust bags, US two-pack
+  part_number:
+    src: kenmore-bc3006-guide-20261229-14
+    loc: line 203
+    quote: Dust Bag (2-pack)                  53291           -
+    v: '53291'
+    conf: high
+- kind: filter
+  name: Motor safety filter
+  part_number:
+    src: kenmore-bc3006-guide-20261229-14
+    loc: line 206
+    quote: Motor Safety Filter                81002        81002
+    v: '81002'
+    conf: high
+- kind: bag
+  name: Dust bags, six-pack (Canada)
+  part_number:
+    src: kenmore-bc3006-guide-20261229-14
+    loc: line 204
+    quote: Dust Bag (6-pack)                  53292        63292
+    v: '63292'
+    conf: high
+specs:
+  cord_length_ft:
+    v: '24'
+    unit: ft
+    src: kenmore-bc3006-oem-20261210
+    loc: line 145
+    quote: 'AUTO CORD REWIND: No more manually winding up cords, 24ft cord automatically retracts with the push of a button'
+    conf: high
+maintenance:
+- task: Wash the motor safety filter
+  steps:
+  - Switch off and unplug the vacuum. With the hood closed, press the hose latch and remove the hose. Squeeze the hood release, lift the hood and pull out the bag. The mount will flip forward. Lift the rubber retainer and pull out the motor safety filter.
+  - If dirty, wash the filter in warm soapy water and rinse it. Keep it out of the dishwasher. Let it dry completely.
+  - Slide the dry filter under the ribs in the bag compartment and tuck it fully under the rubber retainer.
+  - Always fit a new bag. Rotate the mount down and slide the cardboard tab into the slots without bending it. Push down until it locks and the holes line up. Tuck the bag clear of the hood. Close and latch the hood, align the hose tab with the notch and push until it clicks.
+  refs:
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 832
+    quote: Turn off and unplug vacuum
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 833
+    quote: cleaner from electrical outlet.              Rubber
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 351
+    quote: 'HOSE                                      To remove: Do not open hood'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 352
+    quote: '                                          before removing hose. With hood'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 353
+    quote: 'To install: Line up the hose latch        closed, press the hose latch tab'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 354
+    quote: tab and notch in canister hood            in to release and remove hose.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 355
+    quote: and insert hose into canister until
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 356
+    quote: it snaps into place.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 765
+    quote: For best cleaning results, the dust       3. Squeeze the hood release
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 766
+    quote: bag should be changed often. The             button, then lift canister hood.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 779
+    quote: ' 4. Pull bag out of the bag mount.'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 780
+    quote: 'NOTE: The bag mount will flip'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 781
+    quote: forward after removing bag.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 828
+    quote: '                                         2. Lift the rubber retainer and'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 829
+    quote: '     WARNING                                pull out motor safety filter as'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 840
+    quote: '                                         3. Wash filter in warm soapy'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 841
+    quote: MOTOR SAFETY FILTER                         water, rinse, then dry. Do not
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 842
+    quote: '                                            clean in dishwasher or install'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 843
+    quote: Check motor safety filter                   while damp.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 844
+    quote: occasionally and clean when dirty.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 845
+    quote: '                                         4. Slide the filter back into place'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 846
+    quote: 'NOTE: See REPLACEMENT PARTS                 under the ribs in the bag'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 847
+    quote: for part number and purchase                cavity. Tuck filter in so that
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 848
+    quote: details (page 6).                           it fits completely under the
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 849
+    quote: '                                            rubber retainer.'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 803
+    quote: Filter                                      NEVER REUSE A DUST BAG.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 812
+    quote: 'NOTE: DO NOT bend or crease                 often when vacuuming these'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 813
+    quote: the middle of the cardboard                 materials.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 814
+    quote: when installing the bag into the
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 815
+    quote: bag mount slots.
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 816
+    quote: 6. Rotate bag mount down
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 817
+    quote: '  and install bag into slots per'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 818
+    quote: '  illustration, pushing down until'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 819
+    quote: '  the cardboard tab locks into'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 820
+    quote: '  position and the holes align.'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 790
+    quote: Mount                                   7. Tuck the bag securely into the
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 791
+    quote: '                                            bag cavity so that none of the'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 792
+    quote: '                                            bag will be pinched by the'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 793
+    quote: '                                            hood.'
+  - src: kenmore-bc3006-guide-20261229-14
+    loc: line 794
+    quote: '                                        8. Close and latch canister hood.'

@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: shark-iy143h
+brand: shark
+name: Shark Pet Cordless Stick Vacuum Cleaner IY143H
+model_number:
+  v: IY143H
+  src: shark-iy143h-20261210
+  quote: 'Model:  IY143H'
+  conf: high
+  loc: line 344
+type: stick
+family: shark-iy143h-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-xsbt620-20261230
+- shark-part-xhf161h-20261230
+- shark-part-617fj140-20261230
+- shark-bestbuy-search-shark-rocket
+- shark-iy143h-20261210
+specs:
+  weight_lb:
+    v: '7.08'
+    unit: lb
+    src: shark-iy143h-20261210
+    loc: line 346
+    quote: 'Weight:  7.08 lbs'
+    conf: high
+  motor_power_w:
+    v: '52'
+    unit: W
+    src: shark-iy143h-20261210
+    loc: line 358
+    quote: 'Wattage:  52 watts'
+    conf: high
+  motor_current_a:
+    v: '1'
+    unit: A
+    src: shark-iy143h-20261210
+    loc: line 360
+    quote: 'Amperage:  1 amps'
+    conf: low
+    note: 'Doubtful: 52 W at 21.6 V is about 2.4 A, so 1 A cannot be the current at the listed wattage.'
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: shark-iy143h-20261210
+    loc: line 357
+    quote: 'Voltage:  21.6 volts'
+    conf: high
+  dust_cup_capacity:
+    v: '0.7'
+    unit: qt
+    src: shark-iy143h-20261210
+    loc: line 353
+    quote: 'Dust Cup Capacity:  0.7 qt'
+    conf: high
+  cleaning_width_in:
+    v: '8.4'
+    unit: in
+    src: shark-iy143h-20261210
+    loc: line 350
+    quote: 'Cleaning Path Width:  8.4 in'
+    conf: high
+  dimensions:
+    v: 11.22 in L x 11.02 in W x 43.31 in H
+    src: shark-iy143h-20261210
+    loc: line 351
+    quote: 'Product Dimensions:  11.22 in L x 11.02 in W x 43.31 in H'
+    conf: high
+  filtration:
+    v: HEPA Filter
+    src: shark-iy143h-20261210
+    loc: line 352
+    quote: 'Filter Type:  HEPA Filter'
+    conf: high
+status: partial
+consumables:
+- kind: filter
+  name: Pre-Motor Foam and Felt Filter Kit
+  part_number:
+    v: 617FJ140
+    src: shark-part-617fj140-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: 617FJ140'
+    conf: high
+- kind: filter
+  name: HEPA Post-Motor Filter
+  part_number:
+    v: XHF161H
+    src: shark-part-xhf161h-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XHF161H'
+    conf: high
+parts:
+- name: Lithium-Ion Removable Battery
+  category: battery
+  part_number:
+    v: XSBT620
+    src: shark-part-xsbt620-20261230
+    loc: line 2, fit list line 17
+    quote: 'Model: XSBT620'
+    conf: high

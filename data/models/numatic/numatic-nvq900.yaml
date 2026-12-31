@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: numatic-nvq900
+brand: numatic
+name: Numatic NVQ900 / NVDQ900
+model_number:
+  v: NVQ900
+  src: numatic-live-nvq900-20261211
+  loc: line 130
+  quote: The NVQ900 is equipped with our TwinFlo 2-stage industrial motor providing unrivalled performance standards. Its manoeuvrability makes it ideal for numerous trades where it must frequently be moved from place to place while still requiring a large capacity.
+  conf: high
+type: canister
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-nvq900
+    loc: line 150, heading line 148, page title
+    quote: Power Cord      10 m
+    conf: high
+  airflow_ls:
+    v: '48'
+    unit: l/s
+    src: numatic-auto-nvq900
+    loc: line 153, heading line 148, page title
+    quote: Airflow      48 l/s
+    conf: high
+  dimensions:
+    v: 490 mm x 800 mm x 880 mm
+    src: numatic-auto-nvq900
+    loc: line 154, heading line 148, page title
+    quote: Dimensions      490 mm x 800 mm x 880 mm
+    conf: high
+listed_attributes:
+- label: Capacity
+  value: 40 L
+- label: Cleaning Range
+  value: 26.8 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 960 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/nvq900/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NVQ900
+sources:
+- numatic-auto-nvq900
+- numatic-live-nvq900-20261211
+status: stub
+family: numatic-nvq900-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: 2-Stage Filter
+  part_number:
+    v: '604138'
+    quote: '604138'
+    src: numatic-auto-nvq900
+    loc: accessory card 267
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 2-Stage Filter
+    quote: 2-Stage Filter
+    src: numatic-auto-nvq900
+    loc: accessory card 267
+    conf: high
+    note: "Available accessory."
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-4BH
+    quote: NVM-4BH HepaFlo Filter Bags
+    src: numatic-auto-nvq900
+    loc: accessory card 6877
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604019'
+    quote: '604019'
+    src: numatic-auto-nvq900
+    loc: accessory card 6877
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-4BH HepaFlo Filter Bags
+    quote: NVM-4BH HepaFlo Filter Bags
+    src: numatic-auto-nvq900
+    loc: accessory card 6877
+    conf: high
+    note: "Available accessory."

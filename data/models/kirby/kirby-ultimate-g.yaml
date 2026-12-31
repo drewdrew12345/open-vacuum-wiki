@@ -1,0 +1,84 @@
+kind: model
+id: kirby-ultimate-g
+brand: kirby
+family: kirby-g-series
+name: Kirby Ultimate G (G7D)
+model_number:
+  v: G7D
+  src: kirby-ultimate-g-manual
+  loc: p.3
+  quote: The Ultimate G series™ Model G7D is Listed
+  conf: high
+  note: Related to G7 (Vacuums R-Us / thorium.rocks description of Ultimate G); distinctness unresolved, not an alias.
+type: upright
+type_basis:
+  v: Upright Cleaner
+  src: kirby-ultimate-g-manual
+  loc: p.13
+  quote: Using your Ultimate G as an Upright Cleaner
+  conf: medium
+  note: "'Upright & Portable Cleaner' section of the owner's manual; the unit also converts to a portable cleaner and a canister cleaner (Part 3)"
+region: US
+years:
+  v: 2002-2006
+  src: kirby-owner-manuals
+  loc: p.1
+  quote: 'Ultimate G series Launched: 2002-2006'
+  conf: high
+  note: Sales period as listed on Kirby's owner-manual index ("Launched").
+variants: []
+specs: {}
+consumables: []
+parts: []
+issues:
+- symptom: Motor does not run when switched on
+  causes:
+  - cause: No power at the outlet, or the cord plug is not fully seated in the machine
+    fix: Check the outlet, fuse or breaker and push the plug fully home.
+  - cause: No nozzle or attachment fitted to the front of the machine
+    fix: Mount the power nozzle, hose coupling or another accessory; the motor will not start without one.
+  - cause: Bag assembly, hose or shampoo tank not clicked onto the exhaust port
+    fix: Refit it until it clicks firmly into place.
+  refs:
+  - src: kirby-ultimate-g-manual
+    loc: p.52
+    quote: WHAT SHOULD I DO IF THE MOTOR DOES NOT RUN WHEN I TURN
+- symptom: Poor pick-up of lint or dirt on carpet
+  causes:
+  - cause: Brush roll not turning because the belt is slipping, broken or off the shaft
+    fix: Refit or replace the belt.
+  - cause: Worn bristles
+    fix: Adjust the brush roll height or replace the brush roll.
+  - cause: Full bag or clogged fill tube
+    fix: Change the bag and clear the fill tube.
+  refs:
+  - src: kirby-ultimate-g-manual
+    loc: p.52
+    quote: If the Brush Roll is not turning freely, the belt is slipping, broken or not on the
+- symptom: Smell of burning rubber
+  causes:
+  - cause: Brush roll stalled by thread wound round its ends
+    fix: Remove the brush roll and clear it so it spins freely.
+  - cause: Belt only partly engaged
+    fix: Turn the belt lifter until its arrows line up fully.
+  refs:
+  - src: kirby-ultimate-g-manual
+    loc: p.53
+    quote: I SMELL BURNING RUBBER WHEN I USE MY
+maintenance:
+- task: Replace the power nozzle belt
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Changing the Power Nozzle Belt” section gives the steps and figures for the Ultimate G; they are not reproduced here.
+  refs:
+  - src: kirby-ultimate-g-manual
+    loc: p.47
+    quote: CHANGING THE POWER NOZZLE BELT
+inherit_from_family: false
+accuracy: sourced
+sources:
+- kirby-ultimate-g-manual
+- kirby-owner-manuals
+status: partial
+todo: []

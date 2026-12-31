@@ -1,0 +1,132 @@
+kind: model
+tier: A
+id: bissell-33862
+brand: bissell
+name: BISSELL SpotClean Turbo + Antibac
+model_number:
+  v: '33862'
+  conf: high
+  quote: Model Number 33862
+  src: bissell-au-33862-20261211
+  loc: line 104
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-33862-20261211
+- bissell-33862-guide-20261230-55
+- bissell-au-products-p2
+- bissell-au-products-p3
+specs:
+  water_tank_capacity:
+    v: '2.8'
+    unit: L
+    src: bissell-au-33862-20261211
+    loc: line 105
+    quote: 'Water Tank Capacity 2.8L'
+    conf: high
+  motor_power_w:
+    v: '750'
+    unit: W
+    src: bissell-au-33862-20261211
+    loc: lines 483 and 484, model line 480
+    quote: Wattage 750w
+    conf: high
+  clean_tank_capacity:
+    v: '2.8'
+    unit: L
+    src: bissell-au-33862-20261211
+    loc: lines 489 and 490, model line 480
+    quote: Water Tank Capacity 2.8L
+    conf: high
+  cord_length_ft:
+    v: '6.7'
+    unit: m
+    src: bissell-au-33862-20261211
+    loc: lines 485 and 486, model line 480
+    quote: Power Cord Length 6.7 m
+    conf: high
+  weight_kg:
+    v: '5.8'
+    unit: kg
+    src: bissell-au-33862-20261211
+    loc: lines 487 and 488, model line 480
+    quote: Weight 5.8kg
+    conf: high
+status: stub
+region: AU
+family: bissell-33862-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Red filter below the tank
+  standard_fit:
+    v: red filter
+    conf: high
+    src: bissell-33862-guide-20261230-55
+    loc: line 223
+    quote: ' remove any debris.                          lock back into place.                         debris from the red filter.'
+maintenance:
+- task: Empty the dirty tank at FULL
+  steps:
+  - Lift out the tank, take off the lid and empty it. Rinse out debris, replace the lid and move the handle forward to lock it. Clear the red filter before refitting.
+  refs:
+  - src: bissell-33862-guide-20261230-55
+    loc: line 208
+    quote: ' 1. Empty dirty water tank                   2. Remove dirty water tank                    3. Unlock by rotating the                Reduced/'
+  - src: bissell-33862-guide-20261230-55
+    loc: line 210
+    quote: ' when water reaches the                      and carry to disposal area.                   handle up and over the back of           no spray'
+  - src: bissell-33862-guide-20261230-55
+    loc: line 211
+    quote: ' “FULL” line                                                                               the tank.                                                Pump may have lost prime.                               Hold end of hose below water level in tank'
+  - src: bissell-33862-guide-20261230-55
+    loc: line 221
+    quote: ' 4. Remove lid and pour out                  5. Replace the tank lid and                   6. Before placing tank back'
+  - src: bissell-33862-guide-20261230-55
+    loc: line 222
+    quote: ' dirty water. Rinse out tank to              rotate the handle forward to                  into the machine, remove any'
+  - src: bissell-33862-guide-20261230-55
+    loc: line 223
+    quote: ' remove any debris.                          lock back into place.                         debris from the red filter.'
+- task: Rinse the tools
+  steps:
+  - Detach the tools from the hose. Use the nozzle release to reach trapped dirt. Rinse under running water and leave to dry.
+  refs:
+  - src: bissell-33862-guide-20261230-55
+    loc: line 228
+    quote: ' 7. Remove tool from end of                  8. Remove and rinse the tools                 9. Wrap and secure the flex'
+  - src: bissell-33862-guide-20261230-55
+    loc: line 229
+    quote: ' hose. Press the tool nozzle                 under clean, running water.                   hose and power cord.'
+  - src: bissell-33862-guide-20261230-55
+    loc: line 230
+    quote: ' release button to clean further.            Allow tools to dry.'
+parts:
+- name: Dirt tank gaskets
+  category: seal
+  part_number:
+    v: '2037918'
+    src: bissell-au-products-p2
+    loc: store record 8171149230324, fit list
+    quote: '2037918'
+    conf: high
+  notes: 'Store title: Dirt Tank Gaskets for SpotClean Turbo & CleanView Lift-Off'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1636056'
+    src: bissell-au-products-p2
+    loc: store record 7010943238293, fit list
+    quote: '1636056'
+    conf: high
+  notes: 'Store title: Hose Assembly for SpotClean Turbo'
+- name: Dirty tank assembly
+  category: recovery_tank
+  part_number:
+    v: '1623029'
+    src: bissell-au-products-p3
+    loc: store record 6196586578069, fit list
+    quote: '1623029'
+    conf: high
+  notes: 'Store title: Dirty Tank Assembly for SpotClean Turbo'

@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: irobot-n186020
+brand: irobot
+family: irobot-n186020
+name: iRobot Roomba Plus 507 Combo robot + AutoWash dock N186020
+model_number:
+  v: N186020
+  src: irobot-us-n186020-20261120-20261209
+  quote: 'Item # N186020 n186020'
+  conf: high
+  loc: line 98
+type: robot
+type_basis:
+  v: robot
+  src: irobot-us-n186020-20261120-20261209
+  loc: line 98 and title
+  quote: 'Item # N186020 n186020'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '9.44'
+    unit: lb
+    src: irobot-us-n186020-20261120
+    loc: line 210, model line 99
+    quote: 'Robot Weight (lb): 9.44'
+    conf: high
+  dimensions:
+    v: 14.1 x 13.8 x 4.2
+    unit: in
+    src: irobot-us-n186020-20261120
+    loc: line 211, model line 99
+    quote: 'Robot Dimensions (in): 14.1 x 13.8 x 4.2'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-us-n186020-20261120
+    loc: line 212, model line 99
+    quote: 'Battery Type: Lithium-ion'
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-us-n186020-20261120-20261209
+    loc: line 235, answer to line 234
+    quote: 'Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contacts & brushes, and change the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4861286-20261230
+- irobot-us-n186020-20261120
+- irobot-auto-n186020
+- irobot-us-n186020-20261120-20261209
+status: stub
+consumables:
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 168
+    quote: 'Item # 4861286 4861286'
+    conf: high

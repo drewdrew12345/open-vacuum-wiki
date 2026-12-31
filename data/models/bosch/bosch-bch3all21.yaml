@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: bosch-bch3all21
+brand: bosch
+name: Bosch BCH3ALL21 Serie 4 Akku-Staubsauger Flexxo 21.6V Braun
+model_number:
+  v: BCH3ALL21
+  src: bosch-bch3all21-spec-fr-20261211
+  loc: line 57
+  quote: BCH3ALL21
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bch3all21-spec-fr-20261211
+  loc: lines 57 and 11
+  quote: BCH3ALL21
+  conf: high
+sources:
+- bosch-de-bch3all21
+- bosch-bch3all21-spec-fr-20261211
+status: stub
+family: bosch-bch3all21-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '21.6'
+    unit: V
+    conf: high
+    quote: '- Voltage : 21.6 V'
+    src: bosch-bch3all21-spec-fr-20261211
+    loc: line 67
+  sound_dba:
+    v: '82'
+    unit: dB
+    conf: high
+    quote: '                                                                                 Niveau sonore: .........................................................82 dB(A) re 1 pW'
+    src: bosch-bch3all21-spec-fr-20261211
+    loc: line 32
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '50'
+    unit: min
+    conf: high
+    quote: '                                                                                 Autonomie maximale2: ..............................................................50 min'
+    src: bosch-bch3all21-spec-fr-20261211
+    loc: line 34
+    note: Maximum run time applies only without a powered accessory attached.
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bch3all21-spec-fr-20261211
+    loc: line 80
+  battery:
+    src: bosch-bch3all21-spec-fr-20261211
+    loc: line 19
+    quote: '                                                                                 Type de batterie: ........................................................................ Li-Ion'
+    v: Li-Ion
+    conf: high
+  charge_time_h:
+    src: bosch-bch3all21-spec-fr-20261211
+    loc: line 81
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h
+  weight_kg:
+    v: '3'
+    unit: kg
+    src: bosch-de-bch3all21
+    loc: lines 59 and 60, model line 41
+    quote: Gew. betriebsbereit gemessen 3.0 kg
+    conf: high
+  dimensions:
+    v: 1150x265x180 mm
+    src: bosch-de-bch3all21
+    loc: lines 85 and 86, model line 41
+    quote: Abmessungen des Gerätes (H x B x T) 1150x265x180 mm
+    conf: high

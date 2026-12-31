@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: shopvac-5989305
+brand: shopvac
+name: Shop-Vac 5 Gallon 4.5 Peak HP Stainless Steel Wet/Dry Vacuum
+model_number:
+  v: '5989305'
+  src: shopvac-5989305-20261204
+  loc: line 46
+  quote: 'Item: #5989305'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-5989305-20261204
+  loc: line 46, title and line 61
+  quote: 'Item: #5989305'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5989305-20261204
+status: stub
+family: shopvac-5989305-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '6'
+    unit: ft
+    src: shopvac-5989305-20261204
+    loc: line 58, model line 46
+    quote: 'Cord Length: 6 Feet'
+    conf: high
+  motor_current_a:
+    v: '9.9'
+    unit: A
+    src: shopvac-5989305-20261204
+    loc: line 77, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 9.9 Amps'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shopvac-5989305-20261204
+    loc: line 77, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 9.9 Amps'
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  standard_fit:
+    src: shopvac-5989305-20261204
+    loc: line 71
+    quote: Cartridge Filter
+    v: Cartridge Filter
+    conf: high
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    src: shopvac-5989305-20261204
+    loc: line 72
+    quote: Foam Sleeve
+    v: Foam Sleeve
+    conf: high
+- kind: bag
+  name: Disposable bag (5–8 gallons)
+  standard_fit:
+    src: shopvac-5989305-20261204
+    loc: line 73
+    quote: 5-8 Gallon Disposable Filter Bag
+    v: 5-8 Gallon Disposable Filter Bag
+    conf: high

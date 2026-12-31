@@ -1,0 +1,165 @@
+kind: model
+tier: A
+id: eufy-robot-vacuum-omni-e25
+brand: eufy
+family: eufy-robot-vacuum-omni-e25
+name: eufy Robot Vacuum Omni E25
+model_number:
+  v: E25
+  src: eufy-e25-guide-20261224
+  loc: line 10
+  quote: eufy Robot Vacuum Omni E25 User Guide (T2353)
+  conf: high
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: robot
+  src: eufy-e25-guide-20261224
+  loc: line 10
+  quote: eufy Robot Vacuum Omni E25 User Guide (T2353)
+  conf: high
+aliases:
+- v: T2353
+  conf: high
+  quote: eufy Robot Vacuum Omni E25 User Guide (T2353)
+  src: eufy-e25-guide-20261224
+  loc: line 10
+sources:
+- eufy-wayback-us-t2353111-20260618
+- eufy-e25-manual-20261222
+- eufy-e25-guide-20261224
+- eufy-us-robot-buying-guide-20261224
+- eufy-e25-e28-obstacles-20261224
+- eufy-e25-setup-20261227
+- eufy-e25-runtime-20261227
+- amazon-replacement-eufy-e25-filter-20261229
+- amazon-replacement-eufy-omni-dust-bags-20261229
+status: partial
+inherit_from_family: false
+accuracy: sourced
+specs:
+  robot_brush_features:
+    v: DuoSpiral brushes
+    conf: high
+    quote: DuoSpiral brushes on E25, E28, E35, and S2 reduce wrap, while C20 uses a Pro-Detangle Comb. The brush design matters because less wrapped hair means fewer interruptions between scheduled runs.
+    src: eufy-us-robot-buying-guide-20261224
+    loc: line 279
+  suction_pa:
+    v: 20000
+    unit: Pa
+    conf: high
+    note: Suction rating from eufy's US buying guide.
+    quote: 'Omni E25 is the everyday option for homes with carpets and hard floors: its 20,000 Pa suction and roller mop handle routine floor cleaning without moving into flagship features.'
+    src: eufy-us-robot-buying-guide-20261224
+    loc: line 297
+  mopping:
+    v: roller mop
+    conf: high
+    quote: 'Omni E25 is the everyday option for homes with carpets and hard floors: its 20,000 Pa suction and roller mop handle routine floor cleaning without moving into flagship features.'
+    src: eufy-us-robot-buying-guide-20261224
+    loc: line 297
+  mop_cleaning:
+    v: HydroJet Deep Cleaning
+    conf: high
+    note: The robot uses two scrapers and a dual water reservoir to clean the mop as it runs.
+    quote: 'HydroJet Deep Cleaning: Equipped with a Dual Water Reservoir and a dual-scraper structure, E25 cleans the mop in real-time, ensuring it stays fresh throughout the cleaning session.'
+    src: eufy-e25-setup-20261227
+    loc: line 13
+  vacuum_only_wood_tile_min:
+    v: approximately 124 to 218
+    unit: min
+    conf: high
+    note: Runtime varies with the suction setting. This range applies to wood or tile in vacuum-only mode.
+    quote: 'In "Vacuum Only" mode, the E25/E28 robot can clean wooden or tile flooring for approximately 124 to 218 minutes. The runtime varies based on the suction setting:'
+    src: eufy-e25-runtime-20261227
+    loc: line 12
+  vacuum_mop_standard_water_min:
+    v: approximately 114 to 145
+    unit: min
+    conf: high
+    note: Runtime varies with the suction setting. This range applies when vacuuming and mopping at standard water output.
+    quote: 'In "Vacuum and Mop" mode with standard water output configuration, the E25/E28 robot is capable of running for approximately 114 to 145 minutes. The runtime varies based on the suction setting:'
+    src: eufy-e25-runtime-20261227
+    loc: line 16
+issues:
+- symptom: The robot misses small obstacles
+  causes:
+  - cause: Cables and small toys can escape detection
+    fix: Pick them up before starting a cleaning run.
+  refs:
+  - quote: 'If your E25/E28 robot exhibits diminished obstacle avoidance performance, please try the following troubleshooting steps:'
+    src: eufy-e25-e28-obstacles-20261224
+    loc: line 10
+  - quote: For small objects such as cables and tiny toys, the robot may occasionally fail to detect them. Please remove these items from the floor before the robot starts a new cleaning session.
+    src: eufy-e25-e28-obstacles-20261224
+    loc: line 12
+- symptom: The robot gets stuck around furniture
+  causes:
+  - cause: Clutter leaves too little room to move
+    fix: Clear obstacles from narrow passages.
+  - cause: The space beneath a table or sofa is close to the height of the robot
+    fix: Mark the area under the furniture as a No-go Zone in the app.
+  refs:
+  - quote: 'If your E25/E28 robot frequently gets stuck, please try the following troubleshooting steps:'
+    src: eufy-e25-e28-obstacles-20261224
+    loc: line 14
+  - quote: The robot might become stuck due to a cluttered furniture layout or confined spaces. Please ensure that all obstacles in the area are removed.
+    src: eufy-e25-e28-obstacles-20261224
+    loc: line 18
+  - quote: If the robot gets stuck under furniture with a height similar to itself, such as tables or couches, it is recommended to block off those areas by using the No-go Zone feature in the app.
+    src: eufy-e25-e28-obstacles-20261224
+    loc: line 19
+consumables:
+- kind: filter
+  name: Replacement filter
+  replacement_name:
+    v: eufy Replacement Filter for Robovac
+    src: amazon-replacement-eufy-e25-filter-20261229
+    loc: line 211
+    quote: eufy Replacement Filter for Robovac, Efficient Filtration, Durable, Repeatable Cleaning, Compatible with E25 and E28
+    conf: high
+    note: Fits both the E25 and E28.
+- kind: bag
+  name: Dust bags
+  replacement_name:
+    v: eufy Dust Bag, 3 pieces, 3L
+    src: amazon-replacement-eufy-omni-dust-bags-20261229
+    loc: line 211
+    quote: eufy Dust Bag, 3 pieces, 3L, Leak-Proof, Effective Filtration, Safe, Compatible with E35, C30, C28, E25 and E28
+    conf: high
+    note: Pack of three 3 L bags for the E25.
+maintenance:
+- task: Clean the dustbin and filter
+  steps:
+  - Each week, empty the bin and tap dust off the filter. Rinse both with water and let them air-dry fully. Avoid hot water, brushes and detergent. Replace the filter every three to six months.
+  refs:
+  - src: eufy-e25-manual-20261222
+    loc: line 418
+    quote: '  Components                         Cleaning Frequency                  Replacement Frequency'
+  - src: eufy-e25-manual-20261222
+    loc: line 421
+    quote: '  Dustbin                            Once a week                         -'
+  - src: eufy-e25-manual-20261222
+    loc: line 448
+    quote: '  Filter                             Once a week                         Every 3-6 months'
+  - src: eufy-e25-manual-20261222
+    loc: line 476
+    quote: ❷ Pull the release latch to open the cover. Take out the filter.
+  - src: eufy-e25-manual-20261222
+    loc: line 477
+    quote: ❸ Empty the dustbin.
+  - src: eufy-e25-manual-20261222
+    loc: line 478
+    quote: ❹ Tap the filter to remove dust.
+  - src: eufy-e25-manual-20261222
+    loc: line 479
+    quote: ❺ Rinse the Dustbin and filter thoroughly with water.
+  - src: eufy-e25-manual-20261222
+    loc: line 480
+    quote: ❻ Air-dry the Dustbin and filter completely before next use.
+  - src: eufy-e25-manual-20261222
+    loc: line 495
+    quote: '      • Do not use the filter if it is not completely dry, otherwise it may affect the cleaning performance.'
+  - src: eufy-e25-manual-20261222
+    loc: line 496
+    quote: '      • Do not use a brush, hot water, or any detergent to clean the filter.'

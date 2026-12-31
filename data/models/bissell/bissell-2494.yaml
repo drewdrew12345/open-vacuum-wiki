@@ -1,0 +1,73 @@
+kind: model
+tier: A
+id: bissell-2494
+brand: bissell
+name: BISSELL PowerClean Rewind Pet Vacuum Cleaner 2494
+model_number:
+  v: '2494'
+  src: bissell-us-guide-2494-20261211
+  loc: p.1
+  quote: 2494 SERIES
+  conf: high
+type: upright
+sources:
+- bissell-wayback-cdx-product-urls
+- bissell-us-guide-2494-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: 2494 SERIES
+  src: bissell-us-guide-2494-20261211
+  loc: lines 3 and 2
+family: bissell-2494-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  type_code:
+    src: bissell-us-guide-2494-20261211
+    loc: line 353
+    quote: ' NOTE: Replace this filter every 3 to 6 months. Search BISSELL.com for Style 1214.'
+    v: '1214'
+    conf: high
+  interval:
+    src: bissell-us-guide-2494-20261211
+    loc: line 353
+    quote: ' NOTE: Replace this filter every 3 to 6 months. Search BISSELL.com for Style 1214.'
+    v: 3 to 6 months
+    conf: high
+- kind: filter
+  name: Post-motor filter
+  type_code:
+    src: bissell-us-guide-2494-20261211
+    loc: line 377
+    quote: ' NOTE: Replace this filter every 3 to 6 months. Search BISSELL.com for Style 1526.'
+    v: '1526'
+    conf: high
+  interval:
+    src: bissell-us-guide-2494-20261211
+    loc: line 377
+    quote: ' NOTE: Replace this filter every 3 to 6 months. Search BISSELL.com for Style 1526.'
+    v: 3 to 6 months
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-us-guide-2494-20261211
+    loc: line 414
+    quote: ' six (6) Phillips-head screws to remove                 replace brush roll. Check belt for wear'
+    v: belt
+    conf: high
+maintenance:
+- task: Maintain the pleated filter
+  steps:
+  - Tap the filter gently against the side of a bin to remove dust. Do not wash it with water or detergent.
+  refs:
+  - src: bissell-us-guide-2494-20261211
+    loc: line 379
+    quote: ' NOTE: The pleated post-motor filter may NOT be washed with water or detergent. If dust'
+  - src: bissell-us-guide-2494-20261211
+    loc: line 380
+    quote: ' and/or debris accumulates on filter, gently tap the filter on the side of a garbage container.'

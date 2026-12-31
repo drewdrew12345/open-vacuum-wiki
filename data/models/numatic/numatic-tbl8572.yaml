@@ -1,0 +1,124 @@
+kind: model
+tier: A
+id: numatic-tbl8572
+brand: numatic
+name: Numatic TBL8572
+model_number:
+  v: TBL8572
+  src: numatic-tbl8572-exp-20261218
+  loc: line 3
+  quote: '  TBL8572 (100ah/150ah) / Telematics Exploded Spares'
+  conf: high
+  retrieved: '2026-12-18'
+type: floor_scrubber
+type_basis:
+  v: Scrubber Dryer
+  src: numatic-tbl8572-exp-20261218
+  loc: lines 3 and 4
+  quote: '  TBL8572 (100ah/150ah) / Telematics Exploded Spares'
+  conf: high
+  retrieved: '2026-12-18'
+region: UK
+inherit_from_family: false
+accuracy: sourced
+sources:
+- numatic-tbl8572-exp-20261218
+- numatic-tbl8572-page-repairobs
+status: stub
+family: numatic-tbl8572-family
+parts:
+- category: battery
+  name: NX1K LFP battery
+  part_number:
+    src: numatic-tbl8572-exp-20261218
+    loc: line 53
+    quote: '    1                         NX1K LFP BATTERY TYPE (LI-ION) (100AH X 2) (150AH X 3)                                  911948'
+    v: '911948'
+    conf: high
+- name: 360mm PadLoc Drive Board
+  category: pad_driver
+  part_number:
+    v: '606400'
+    quote: '606400'
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 288
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 360mm PadLoc Drive Board
+    quote: 360mm PadLoc Drive Board
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 288
+    conf: high
+    note: "Available accessory."
+- name: 370mm Polyscrub Brush
+  category: other
+  part_number:
+    v: '903449'
+    quote: '903449'
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 7038
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 370mm Polyscrub Brush
+    quote: 370mm Polyscrub Brush
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 7038
+    conf: high
+    note: "Available accessory."
+- name: 370mm Nyloscrub Brush
+  category: other
+  part_number:
+    v: '903994'
+    quote: '903994'
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 7043
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 370mm Nyloscrub Brush
+    quote: 370mm Nyloscrub Brush
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 7043
+    conf: high
+    note: "Available accessory."
+- name: 370mm Ten-Tec Brush
+  category: other
+  part_number:
+    v: '918293'
+    quote: '918293'
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 7510
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 370mm Ten-Tec Brush
+    quote: 370mm Ten-Tec Brush
+    src: numatic-tbl8572-page-repairobs
+    loc: accessory card 7510
+    conf: high
+    note: "Available accessory."
+consumables:
+- kind: filter
+  name: Filter basket with lid
+  part_number:
+    src: numatic-tbl8572-exp-20261218
+    loc: line 54
+    quote: '    2                                          FILTER BASKET WITH LID                                                 903283'
+    v: '903283'
+    conf: high
+specs:
+  battery:
+    src: numatic-tbl8572-exp-20261218
+    loc: line 53
+    quote: '    1                         NX1K LFP BATTERY TYPE (LI-ION) (100AH X 2) (150AH X 3)                                  911948'
+    v: LFP
+    conf: high
+  brush_rpm:
+    src: numatic-tbl8572-exp-20261218
+    loc: line 10
+    quote: Speed  100              rpm
+    v: '100'
+    conf: high
+    unit: rpm

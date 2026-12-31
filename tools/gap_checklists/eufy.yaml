@@ -1,0 +1,667 @@
+# eufy family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: eufy
+note: Third-party family checklist for eufy (Anker) RoboVac / eufy Clean robot vacuums, HomeVac stick and handheld vacuums, MACH / WetVac wet cleaners, and eufy Clean XF / XFi
+  portable carpet and upholstery cleaners (us.eufy.com robots.txt disallows /products.json and the live store lists only current machines). Built 2026-11-04 from eufy's own
+  support centre (service.eufy.com product pages and their manual titles) and Wayback Machine copies of us.eufy.com and eufylife.com product pages (2018-2026). Coverage 2
+  (2026-11-10) rechecks regional OEM stores, Wayback CDX, service.eufy.com product-description slugs, Manua.ls, fccid.io, Amazon titles, Wikipedia, CPSC, and manuals.co.uk
+  (ManualsLib HTTP 403, jp.eufy.com robots 599 — not bypassed). Adds historic RoboVac R550C, RoboVac 11c Pet Edition, and RoboVac G15 as Tier C discovery rows (Manua.ls
+  product-name quotes; T-numbers only where the listing prints them; no specs). Coverage 3 (2026-11-18 ET) adds eufy Clean XF (T2531) and eufy Clean XFi (T2530) as Tier C stubs
+  from the live AU OEM formula page (type) plus the Manua.ls XFi listing (T-numbers); regional T-codes mapped onto existing machines; T2880 RoboVac E15 is a lawn mower (out of
+  scope). fcc.gov robots 403, fccid.io/ManualsLib/manuals.plus/support.eufy.com HostBlocked — not bypassed. Every row is a Tier C page (model name and, where worded, machine
+  type; aliases are eufy T-number model codes printed next to the name; never a spec). Colour variants are folded into one model; bundles, accessories, the Pet Grooming Vacuum
+  N930, robot lawn mowers, cameras, locks and other non-vacuum products are excluded.
+sources:
+  eufy-11s-manual-jp:
+    kind: maker_document
+    era: current
+    url: https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000001744/en_US/000001744.pdf
+  eufy-manua-ls-robovac-r550c:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/eufy/robovac-r550c/manual
+  eufy-manua-ls-robovac-11c-pet-edition:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/eufy/robovac-11c-pet-edition/manual
+  eufy-manua-ls-robovac-g15:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/eufy/robovac-g15/manual
+  eufy-manua-ls-clean-xfi:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/eufy/clean-xfi/manual
+  eufy-au-clean-xfi-formula-20261118:
+    kind: maker_document
+    era: current
+    url: https://au.eufy.com/products/eufy-clean-carpet-and-upholstery-cleaning-formula
+  eufy-fccid-2aokb-t2107:
+    kind: regulatory
+    era: historic
+    url: https://fccid.io/2AOKBT2107
+  eufy-support-anker-eufy-robot-vacuum-omni-c30:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a08e200000YKUhVAAX
+  eufy-support-anker-eufy-robot-vacuum-omni-c30-edge:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a08e200000YKSUPAA5
+  eufy-support-anker-eufy-robot-vacuum-omni-e35:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a08e200000TRmizAAD
+  eufy-support-anker-eufy-robot-vacuum-omni-s2-pro:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a08e200000dRvwcAAC
+  eufy-support-eufy-clean-g50:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000GjBSMAA3
+  eufy-support-eufy-clean-g50-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000GjBSRAA3
+  eufy-support-eufy-clean-l50:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g0000050caAAAQ
+  eufy-support-eufy-clean-l50-ses:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g0000050caFAAQ
+  eufy-support-eufy-clean-l60:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000EghPyAAJ
+  eufy-support-eufy-clean-l60-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000Gj2soAAB
+  eufy-support-eufy-clean-l60-hybrid-ses:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000Gj2stAAB
+  eufy-support-eufy-clean-l60-ses:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000GiufvAAB
+  eufy-support-eufy-clean-x10-pro-omni:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000BdaluAAB
+  eufy-support-eufy-clean-x8-pro:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g0000050aApAAI
+  eufy-support-eufy-clean-x8-pro-ses:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g0000050aAkAAI
+  eufy-support-eufy-clean-x9-pro:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004zzTWAAY
+  eufy-support-eufy-omni-x12-pro:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a08e200000OtSt8AAF
+  eufy-support-eufy-robot-vacuum-omni-c28:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a08e200000AO5onAAD
+  eufy-support-eufy-s1-pro:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g00000GjKGLAA3
+  eufy-support-homevac-h11:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4vAAC
+  eufy-support-homevac-h11-pure:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4wAAC
+  eufy-support-homevac-h15:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004x2rjAAA
+  eufy-support-robovac-11s-max:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4TAAS
+  eufy-support-robovac-11s-plus:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4bAAC
+  eufy-support-robovac-12:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4dAAC
+  eufy-support-robovac-15c:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4cAAC
+  eufy-support-robovac-15c-max:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4UAAS
+  eufy-support-robovac-15t:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4ZAAS
+  eufy-support-robovac-25c:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4SAAS
+  eufy-support-robovac-25c-max:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4YAAS
+  eufy-support-robovac-30:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4RAAS
+  eufy-support-robovac-30c:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4QAAS
+  eufy-support-robovac-30c-max:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4VAAS
+  eufy-support-robovac-35c:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4aAAC
+  eufy-support-robovac-g10-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4nAAC
+  eufy-support-robovac-g20:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000PFJsAAO
+  eufy-support-robovac-g20-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000PFJxAAO
+  eufy-support-robovac-g30:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4oAAC
+  eufy-support-robovac-g30-edge:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4pAAC
+  eufy-support-robovac-g30-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4rAAC
+  eufy-support-robovac-g30-verge:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4qAAC
+  eufy-support-robovac-g32-pro:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004x4NtAAI
+  eufy-support-robovac-g35-plus:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004xt89AAA
+  eufy-support-robovac-g40:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004zdw6AAA
+  eufy-support-robovac-g40-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004zdwLAAQ
+  eufy-support-robovac-g40-hybrid-plus:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004xt8JAAQ
+  eufy-support-robovac-g40-plus:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004xt8EAAQ
+  eufy-support-robovac-l35-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004xFg6AAE
+  eufy-support-robovac-l35-hybrid-plus:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004xFkwAAE
+  eufy-support-robovac-l70-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4sAAC
+  eufy-support-robovac-lr20:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004xt84AAA
+  eufy-support-robovac-lr30-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004x2lKAAQ
+  eufy-support-robovac-lr30-hybrid-plus:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000004xD5bAAE
+  eufy-support-robovac-r450:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4eAAC
+  eufy-support-robovac-r500:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4fAAC
+  eufy-support-robovac-x8:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Nm4tAAC
+  eufy-support-robovac-x8-hybrid:
+    kind: maker_document
+    era: current
+    url: https://service.eufy.com/product-description/a085g000000Npi7AAC
+  eufy-wayback-eufylife-homevac-s11-infinity-t2501112-20200430:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20200430063018/https://www.eufylife.com/products/variant/homevac-s11-infinity/T2501112
+  eufy-wayback-eufylife-robovac-11-20170420:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20170420235435/https://www.eufylife.com/products/robovac-11
+  eufy-wayback-eufylife-robovac-11c-vacuum-cleaner-20171107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20171107131541/https://www.eufylife.com/products/robovac-11c-vacuum-cleaner
+  eufy-wayback-us-t2070111-20250317:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250317220543/https://us.eufy.com/products/t2070111
+  eufy-wayback-us-t2071111-20241128:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241128084837/https://us.eufy.com/products/t2071111
+  eufy-wayback-us-t2081111-20260107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260107054744/https://us.eufy.com/products/t2081111
+  eufy-wayback-us-t2272113-20240108:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20240108184101/https://us.eufy.com/products/t2272113
+  eufy-wayback-us-t2273113-20231103:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20231103194838/https://us.eufy.com/products/t2273113
+  eufy-wayback-us-t2280111-20241128:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241128073112/https://us.eufy.com/products/t2280111
+  eufy-wayback-us-t2292111-20250317:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250317220547/https://us.eufy.com/products/t2292111
+  eufy-wayback-us-t2352111-20260618:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260618211403/https://us.eufy.com/products/t2352111
+  eufy-wayback-us-t2353111-20260618:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260618211400/https://us.eufy.com/products/t2353111
+  eufy-wayback-us-t2501111-20230607:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230607084512/https://us.eufy.com/collections/cordless-handstick/products/t2501111
+  eufy-wayback-us-t2501z13-20220815:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220815001912/https://us.eufy.com/collections/homevac/products/t2501z13
+  eufy-wayback-us-t2503-20221202:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20221202193408/https://us.eufy.com/collections/cordless-handstick/products/t2503
+  eufy-wayback-us-t2522122-20231210:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20231210094509/https://us.eufy.com/products/t2522122
+  eufy-wayback-us-t2522j13-20230130:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230130154922/https://us.eufy.com/collections/cordless-handheld/products/t2522j13
+  eufy-wayback-us-t2550111-20221206:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20221206170524/https://us.eufy.com/collections/appliances/products/t2550111
+  eufy-wayback-us-t2730111-20221102:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20221102035113/https://us.eufy.com/collections/appliances/products/t2730111
+  eufy-wayback-us-t2750111-20230331:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230331003107/https://us.eufy.com/products/t2750111
+  eufy-wayback-us-t2770111-20230311:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230311012930/https://us.eufy.com/products/t2770111
+families:
+- family: RoboVac 11 / 12 / 15 / 20 / 25 / 30 / 35 (bounce) series
+  status: historic
+  models:
+  - model: RoboVac 11S
+    name: eufy RoboVac 11S (T2108)
+    src: eufy-11s-manual-jp
+  - model: RoboVac 11
+    name: eufy RoboVac 11
+    src: eufy-wayback-eufylife-robovac-11-20170420
+  - model: RoboVac 11+
+    name: eufy RoboVac 11+
+    src: eufy-wayback-eufylife-robovac-11c-vacuum-cleaner-20171107
+  - model: RoboVac 11c
+    name: eufy RoboVac 11c
+    src: eufy-wayback-eufylife-robovac-11c-vacuum-cleaner-20171107
+  - model: RoboVac 11c Pet Edition
+    name: eufy RoboVac 11c Pet Edition
+    src: eufy-manua-ls-robovac-11c-pet-edition
+  - model: RoboVac 11S Plus
+    name: eufy RoboVac 11S Plus
+    src: eufy-support-robovac-11s-plus
+  - model: RoboVac 11S Max
+    name: eufy RoboVac 11S Max
+    src: eufy-support-robovac-11s-max
+  - model: RoboVac 12
+    name: eufy RoboVac 12
+    src: eufy-support-robovac-12
+  - model: RoboVac 15C
+    name: eufy RoboVac 15C
+    src: eufy-support-robovac-15c
+  - model: RoboVac 15C Max
+    name: eufy RoboVac 15C Max
+    src: eufy-support-robovac-15c-max
+  - model: RoboVac 15T
+    name: eufy RoboVac 15T
+    src: eufy-support-robovac-15t
+  - model: RoboVac 20
+    name: eufy RoboVac 20
+    src: eufy-wayback-eufylife-robovac-11-20170420
+  - model: RoboVac 25C
+    name: eufy RoboVac 25C
+    src: eufy-support-robovac-25c
+  - model: RoboVac 25C Max
+    name: eufy RoboVac 25C Max
+    src: eufy-support-robovac-25c-max
+  - model: RoboVac 30
+    name: eufy RoboVac 30
+    src: eufy-support-robovac-30
+  - model: RoboVac 30C
+    name: eufy RoboVac 30C
+    src: eufy-support-robovac-30c
+  - model: RoboVac 30C Max
+    name: eufy RoboVac 30C Max
+    src: eufy-support-robovac-30c-max
+  - model: RoboVac 35C
+    name: eufy RoboVac 35C
+    src: eufy-support-robovac-35c
+  unconfirmed:
+  - RoboVac 10 (service.eufy.com product-description slug; live SPA body prints no product name; not added)
+  - RoboVac 11c+ (FCC ID 2AOKB-T2107 lists it with 11c Pet Edition and 11+; distinctness unresolved; not aliased)
+- family: RoboVac R series
+  status: historic
+  models:
+  - model: RoboVac R450
+    name: eufy RoboVac R450
+    src: eufy-support-robovac-r450
+  - model: RoboVac R500
+    name: eufy RoboVac R500
+    src: eufy-support-robovac-r500
+  - model: RoboVac R550C
+    name: eufy RoboVac R550C
+    src: eufy-manua-ls-robovac-r550c
+  unconfirmed: []
+- family: RoboVac / eufy Clean G series
+  status: both
+  models:
+  - model: RoboVac G10 Hybrid
+    name: eufy RoboVac G10 Hybrid
+    src: eufy-support-robovac-g10-hybrid
+  - model: RoboVac G15
+    name: eufy RoboVac G15
+    src: eufy-manua-ls-robovac-g15
+  - model: RoboVac G20
+    name: eufy RoboVac G20
+    src: eufy-support-robovac-g20
+  - model: RoboVac G20 Hybrid
+    name: eufy RoboVac G20 Hybrid
+    src: eufy-support-robovac-g20-hybrid
+  - model: RoboVac G32 Pro
+    name: eufy RoboVac G32 Pro
+    src: eufy-support-robovac-g32-pro
+  - model: RoboVac G30
+    name: eufy RoboVac G30
+    src: eufy-support-robovac-g30
+  - model: RoboVac G30 Edge
+    name: eufy RoboVac G30 Edge
+    src: eufy-support-robovac-g30-edge
+  - model: RoboVac G30 Verge
+    name: eufy RoboVac G30 Verge
+    src: eufy-support-robovac-g30-verge
+  - model: RoboVac G30 Hybrid
+    name: eufy RoboVac G30 Hybrid
+    src: eufy-support-robovac-g30-hybrid
+  - model: eufy Clean G30 SES
+    name: eufy Clean G30 SES
+    src: eufy-wayback-us-t2272113-20240108
+  - model: eufy Clean G30 Hybrid+
+    name: eufy Clean G30 Hybrid+
+    src: eufy-wayback-us-t2273113-20231103
+  - model: RoboVac G35+
+    name: eufy RoboVac G35+
+    src: eufy-support-robovac-g35-plus
+  - model: RoboVac G40
+    name: eufy RoboVac G40
+    src: eufy-support-robovac-g40
+  - model: RoboVac G40 Hybrid
+    name: eufy RoboVac G40 Hybrid
+    src: eufy-support-robovac-g40-hybrid
+  - model: RoboVac G40+
+    name: eufy RoboVac G40+
+    src: eufy-support-robovac-g40-plus
+  - model: RoboVac G40 Hybrid+
+    name: eufy RoboVac G40 Hybrid+
+    src: eufy-support-robovac-g40-hybrid-plus
+  - model: eufy Clean G50
+    name: eufy Clean G50
+    src: eufy-support-eufy-clean-g50
+  - model: eufy Clean G50 Hybrid
+    name: eufy Clean G50 Hybrid
+    src: eufy-support-eufy-clean-g50-hybrid
+  unconfirmed:
+  - RoboVac G10 (Manua.ls listing reprints T2150/T2151 G10 Hybrid manual cover; not distinct)
+  - eufy G50 Hybrid (Manua.ls near-name of existing Clean G50 Hybrid; not aliased)
+- family: RoboVac / eufy Clean L / LR series
+  status: both
+  models:
+  - model: RoboVac LR20
+    name: eufy RoboVac LR20
+    src: eufy-support-robovac-lr20
+  - model: RoboVac LR30 Hybrid
+    name: eufy RoboVac LR30 Hybrid
+    src: eufy-support-robovac-lr30-hybrid
+  - model: RoboVac LR30 Hybrid+
+    name: eufy RoboVac LR30 Hybrid+
+    src: eufy-support-robovac-lr30-hybrid-plus
+  - model: RoboVac L35 Hybrid
+    name: eufy RoboVac L35 Hybrid
+    src: eufy-support-robovac-l35-hybrid
+  - model: RoboVac L35 Hybrid+
+    name: eufy RoboVac L35 Hybrid+
+    src: eufy-support-robovac-l35-hybrid-plus
+  - model: eufy Clean L50
+    name: eufy Clean L50
+    src: eufy-support-eufy-clean-l50
+  - model: eufy Clean L50 SES
+    name: eufy Clean L50 SES
+    src: eufy-support-eufy-clean-l50-ses
+  - model: eufy Clean L60
+    name: eufy Clean L60
+    src: eufy-support-eufy-clean-l60
+  - model: eufy Clean L60 SES
+    name: eufy Clean L60 SES
+    src: eufy-support-eufy-clean-l60-ses
+  - model: eufy Clean L60 Hybrid
+    name: eufy Clean L60 Hybrid
+    src: eufy-support-eufy-clean-l60-hybrid
+  - model: eufy Clean L60 Hybrid SES
+    name: eufy Clean L60 Hybrid SES
+    src: eufy-support-eufy-clean-l60-hybrid-ses
+  - model: RoboVac L70 Hybrid
+    name: eufy RoboVac L70 Hybrid
+    src: eufy-support-robovac-l70-hybrid
+  unconfirmed:
+  - eufy Clean L30 Hybrid+ (Wayback id_ us.eufy.com/products/t2181j11 HTML title; product name on the same snapshot is eufy Clean LR30 Hybrid+; not added)
+  - eufy L60 (Manua.ls near-name of existing Clean L60; not aliased)
+- family: RoboVac / eufy Clean X series
+  status: both
+  models:
+  - model: RoboVac X8
+    name: eufy RoboVac X8
+    src: eufy-support-robovac-x8
+  - model: RoboVac X8 Hybrid
+    name: eufy RoboVac X8 Hybrid
+    src: eufy-support-robovac-x8-hybrid
+  - model: eufy Clean X8 Pro
+    name: eufy Clean X8 Pro
+    src: eufy-support-eufy-clean-x8-pro
+  - model: eufy Clean X8 Pro SES
+    name: eufy Clean X8 Pro SES
+    src: eufy-support-eufy-clean-x8-pro-ses
+  - model: eufy Clean X9 Pro
+    name: eufy Clean X9 Pro
+    src: eufy-support-eufy-clean-x9-pro
+  - model: eufy Omni X12 Pro
+    name: eufy Omni X12 Pro
+    src: eufy-support-eufy-omni-x12-pro
+  - model: eufy Clean X10 Pro Omni
+    name: eufy Clean X10 Pro Omni
+    src: eufy-support-eufy-clean-x10-pro-omni
+  unconfirmed:
+  - RoboVac X8 Pro / eufy X8 Pro (Manua.ls near-names of existing Clean X8 Pro; not aliased)
+  - Clean X10 Pro (Manua.ls near-name of existing Clean X10 Pro Omni; not aliased)
+- family: eufy Robot Vacuum Omni / S / C / E series
+  status: current
+  models:
+  - model: eufy Robot Vacuum Omni C30
+    name: eufy Robot Vacuum Omni C30
+    src: eufy-support-anker-eufy-robot-vacuum-omni-c30
+  - model: eufy Robot Vacuum Omni C30 Edge
+    name: eufy Robot Vacuum Omni C30 Edge
+    src: eufy-support-anker-eufy-robot-vacuum-omni-c30-edge
+  - model: eufy Robot Vacuum 3-in-1 E20
+    name: eufy Robot Vacuum 3-in-1 E20
+    src: eufy-wayback-us-t2070111-20250317
+  - model: eufy Robot Vacuum Omni S1
+    name: eufy Robot Vacuum Omni S1
+    src: eufy-wayback-us-t2071111-20241128
+  - model: eufy S1 Pro
+    name: eufy S1 Pro
+    src: eufy-support-eufy-s1-pro
+  - model: eufy Robot Vacuum Omni S2
+    name: eufy Robot Vacuum Omni S2
+    src: eufy-wayback-us-t2081111-20260107
+  - model: eufy Robot Vacuum Omni C20
+    name: eufy Robot Vacuum Omni C20
+    src: eufy-wayback-us-t2280111-20241128
+  - model: eufy Auto-Empty C10
+    name: eufy Auto-Empty C10
+    src: eufy-wayback-us-t2292111-20250317
+  - model: eufy Robot Vacuum Omni E25
+    name: eufy Robot Vacuum Omni E25
+    src: eufy-wayback-us-t2353111-20260618
+  - model: eufy Robot Vacuum Omni E28
+    name: eufy Robot Vacuum Omni E28
+    src: eufy-wayback-us-t2352111-20260618
+  - model: Omni C28
+    name: eufy Robot Vacuum Omni C28
+    src: eufy-support-eufy-robot-vacuum-omni-c28
+  - model: Omni E35
+    name: eufy Robot Vacuum Omni E35
+    src: eufy-support-anker-eufy-robot-vacuum-omni-e35
+  - model: Omni S2 Pro
+    name: eufy Robot Vacuum Omni S2 Pro
+    src: eufy-support-anker-eufy-robot-vacuum-omni-s2-pro
+  unconfirmed:
+  - eufy S1 (support-centre page name; unclear whether a separate machine from Omni S1 / S1 Pro; not added)
+  - RoboVac E20 (Manua.ls near-name of existing 3-in-1 E20; not aliased)
+  - eufy C10 (Manua.ls near-name of existing Auto-Empty C10; not aliased)
+- family: HomeVac stick and handheld vacuums
+  status: both
+  models:
+  - model: HomeVac Duo
+    name: eufy HomeVac Duo
+    src: eufy-wayback-eufylife-robovac-11c-vacuum-cleaner-20171107
+  - model: HomeVac S11 Go
+    name: eufy HomeVac S11 Go
+    src: eufy-wayback-us-t2501111-20230607
+  - model: HomeVac S11 Infinity
+    name: eufy HomeVac S11 Infinity
+    src: eufy-wayback-eufylife-homevac-s11-infinity-t2501112-20200430
+  - model: HomeVac S11 Reach
+    name: eufy HomeVac S11 Reach
+    src: eufy-wayback-us-t2501z13-20220815
+  - model: HomeVac S11 Lite
+    name: eufy HomeVac S11 Lite
+    src: eufy-wayback-us-t2503-20221202
+  - model: HomeVac H11
+    name: eufy HomeVac H11
+    src: eufy-support-homevac-h11
+  - model: HomeVac H11 Pure
+    name: eufy HomeVac H11 Pure
+    src: eufy-support-homevac-h11-pure
+  - model: HomeVac H30 Mate
+    name: eufy HomeVac H30 Mate
+    src: eufy-wayback-us-t2522122-20231210
+  - model: HomeVac H30 Infinity
+    name: eufy HomeVac H30 Infinity
+    src: eufy-wayback-us-t2522j13-20230130
+  - model: eufy Clean H20
+    name: eufy Clean H20
+    src: eufy-wayback-us-t2550111-20221206
+  - model: HomeVac H15
+    name: eufy HomeVac H15
+    src: eufy-support-homevac-h15
+  unconfirmed:
+  - HomeVac (T2401; generic name only, no model designation printed; not added)
+  - HomeVac H30 Venture (only inside a combined 'H30 Venture/Mate/Infinity' manual title; not added)
+  - HomeVac H30 series (support-centre grouping page, not a machine; not added)
+  - HomeVac H20 (service.eufy.com prints T2550; existing eufy Clean H20 is t2550111; not aliased)
+  - HomeVac H30 (Manua.ls generic series page; Mate/Infinity already filed)
+- family: MACH and WetVac wet cleaners
+  status: current
+  models:
+  - model: MACH V1
+    name: eufy MACH V1
+    src: eufy-wayback-us-t2750111-20230331
+  - model: MACH V1 Ultra
+    name: eufy MACH V1 Ultra
+    src: eufy-wayback-us-t2770111-20230311
+  - model: WetVac W31
+    name: eufy WetVac W31
+    src: eufy-wayback-us-t2730111-20221102
+  unconfirmed: []
+- family: eufy Clean XF / XFi portable carpet and upholstery cleaners
+  status: both
+  models:
+  - model: eufy Clean XFi
+    name: eufy Clean XFi
+    src: eufy-manua-ls-clean-xfi
+  - model: eufy Clean XF
+    name: eufy Clean XF
+    src: eufy-au-clean-xfi-formula-20261118
+  unconfirmed: []

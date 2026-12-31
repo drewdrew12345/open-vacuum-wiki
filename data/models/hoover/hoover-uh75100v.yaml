@@ -1,0 +1,104 @@
+kind: model
+id: hoover-uh75100v
+brand: hoover
+family: hoover-uh75100-series
+name: Hoover High Performance Swivel Upright Vacuum UH75100V
+model_number:
+  v: UH75100
+  src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+  loc: p.1
+  quote: 'MODEL: UH75100'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: hoover-web-high-performance-swivel-upright-vacuum-vn
+  loc: p.1
+  quote: Hoover High Performance Swivel Upright Vacuum | UH75100V
+  conf: high
+  note: "page title of Hoover's own product page for SKU UH75100V; the owner's manual prints 'MODEL: UH75100' and no machine type"
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: Belt
+  type_code: null
+  bag_type: null
+  part_number:
+    v: AH20080
+    src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: 'BELT PART #AH20080'
+    conf: high
+  interval: null
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '440014833'
+    src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: 'BRUSH ROLL PART #440014833'
+    conf: high
+issues:
+- symptom: Poor pick-up / low suction
+  causes:
+  - cause: Blockage in the airflow path
+    fix: Clear the hose, wand, inlet and nozzle.
+  refs:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: You may have a clogged filter or a clog in the system.
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.2).
+  refs:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: overheating. When the thermal protector
+- symptom: Brushroll doesn't turn
+  causes:
+  - cause: Brushroll jammed, stopped or not engaged
+    fix: Clear hair and debris from the brushroll, then check the belt.
+  refs:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: My brush roll is not spinning
+maintenance:
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Emptying the dirt cup” section (p.2) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: EMPTYING THE DIRT CUP
+- task: Replace the belt
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “To replace belt” section (p.2) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: TO REPLACE BELT
+- task: Clear clogs
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “removing clogs” section (p.2) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+    loc: p.2
+    quote: removing clogs
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-p4-uh75100-hp-swivel-manual-engfren-lowres-ro
+- hoover-web-high-performance-swivel-upright-vacuum-vn
+status: partial
+todo:
+- Built from Hoover's own owner's manual (linked from its product page); only facts printed in the manual are listed.

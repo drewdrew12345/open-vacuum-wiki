@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: levoit-vortexiq
+brand: levoit
+name: Levoit VortexIQ
+model_number:
+  v: VortexIQ
+  conf: high
+  src: levoit-vortexiq-heading-20261229
+  loc: page title
+  quote: Levoit VortexIQ® Cordless Stick Vacuum
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: levoit-vortexiq-heading-20261229
+  loc: page title
+  quote: Levoit VortexIQ® Cordless Stick Vacuum | Lightweight Handling
+  conf: high
+sources:
+- levoit-gap-products-json
+- levoit-vortexiq-heading-20261229
+status: stub
+accuracy: sourced
+family: levoit-vortexiq-family
+specs:
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: levoit-vortexiq-heading-20261229
+    loc: line 296
+    quote: The Levoit VortexIQ fully charges in approximately 3 hours. For optimal battery performance and health, fully charge the battery pack before its initial use and recharge it after each cleaning session.
+    conf: high
+    note: Approximate time for a full charge.
+  battery:
+    v: removable battery pack
+    src: levoit-vortexiq-heading-20261229
+    loc: line 298
+    quote: 'Yes, the Levoit VortexIQ features a removable battery pack with dual charging options:'
+    conf: high
+    note: The pack can charge on the vacuum or separately.
+maintenance:
+- task: Charge the battery
+  steps:
+  - Fully charge the battery before the first use and recharge it after each cleaning session.
+  - Use the wall dock with the pack installed, or remove the pack and plug the charger into the battery.
+  refs:
+  - src: levoit-vortexiq-heading-20261229
+    loc: line 296
+    quote: The Levoit VortexIQ fully charges in approximately 3 hours. For optimal battery performance and health, fully charge the battery pack before its initial use and recharge it after each cleaning session.
+  - src: levoit-vortexiq-heading-20261229
+    loc: line 298
+    quote: 'Yes, the Levoit VortexIQ features a removable battery pack with dual charging options:'
+  - src: levoit-vortexiq-heading-20261229
+    loc: line 299
+    quote: '- On the Vacuum: place the entire vacuum unit onto the wall-mounted charging dock.'
+  - src: levoit-vortexiq-heading-20261229
+    loc: line 300
+    quote: '- Separately: remove the battery pack from the vacuum body and connect it directly to the charger on any convenient surface.'

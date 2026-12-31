@@ -1,0 +1,98 @@
+kind: model
+tier: A
+id: bissell-1979k
+brand: bissell
+name: BISSELL PowerFresh V
+model_number:
+  v: 1979K
+  conf: high
+  quote: Model Number 1979K
+  src: bissell-au-1979k-20261211
+  loc: line 128
+type: steam_mop
+sources:
+- bissell-au-products-p3
+- bissell-au-1979k-20261211
+- bissell-1979k-guide-20261230-31
+specs:
+  motor_power_w:
+    v: '1500'
+    unit: W
+    src: bissell-au-1979k-20261211
+    loc: line 129
+    quote: 'Wattage 1500w'
+    conf: high
+  clean_tank_capacity:
+    v: '561'
+    unit: ml
+    src: bissell-au-1979k-20261211
+    loc: lines 177 and 178, model line 168
+    quote: Water tank capacity 561ml
+    conf: high
+  cord_length_ft:
+    v: '7.62'
+    unit: m
+    src: bissell-au-1979k-20261211
+    loc: lines 173 and 174, model line 168
+    quote: Power cord length 7.62m
+    conf: high
+  weight_kg:
+    v: '2.81'
+    unit: kg
+    src: bissell-au-1979k-20261211
+    loc: lines 175 and 176, model line 168
+    quote: Weight 2.81kg
+    conf: high
+status: stub
+region: AU
+family: bissell-1979k-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Mop pads for powerfresh v steam mop
+  part_number:
+    v: '1883'
+    src: bissell-au-products-p3
+    loc: store record 4395153621044, fit list
+    quote: '1883'
+    conf: high
+  replacement_name:
+    v: Mop Pads For PowerFresh V Steam Mop
+    src: bissell-au-products-p3
+    loc: store record 4395153621044, fit list
+    quote: Mop Pads For PowerFresh V Steam Mop
+    conf: high
+maintenance:
+- task: Wash the steam mop pad
+  steps:
+  - Switch off and unplug. The base and pad may still be hot. Use the release tab to lift the pad away.
+  - Machine wash warm with liquid detergent. Skip bleach and softener. Air dry for best results.
+  refs:
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 416
+    quote: '          Turn off and unplug the machine from the grounded'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 417
+    quote: '          outlet. Carefully remove mop pad using the Quick Grip'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 418
+    quote: '          Release Tab from the mop head.                                Mop pads can be machine'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 419
+    quote: '                                                                        washed in warm water.'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 420
+    quote: '                                                                        Use only non-bleach liquid'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 422
+    quote: '            WARNING                                                     detergents. Do not use'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 423
+    quote: '                                                                        fabric softeners or bleach.'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 424
+    quote: '                                                                        For best results, air dry.'
+  - src: bissell-1979k-guide-20261230-31
+    loc: line 425
+    quote: '     Mop pad and lower assembly may be hot.'

@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: beko-vrr-60314-vw
+brand: beko
+name: Beko VRR 60314 VW
+model_number:
+  v: VRR 60314 VW
+  src: beko-vrr-60314-vw-manual-20261218
+  loc: line 7
+  quote: '     VRR 60314 VW'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: beko-vrr-60314-vw-manual-20261218
+  loc: lines 7 and 1
+  quote: '     VRR 60314 VW'
+  conf: high
+sources:
+- beko-manua-ls-robot
+- beko-vrr-60314-vw-manual-20261218
+status: stub
+family: beko-vrr-60314-vw-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  battery:
+    v: 'Li-ion: 14.4V / 2.6 Ah'
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 431
+    quote: '    ton / Sending to Charging     Battery                  Li-ion: 14.4V / 2.6 Ah'
+    conf: high
+    note: Robot battery. Adapter 100-240 V is a different row and is not stored.
+  charge_time_h:
+    v: 4.5-5.5
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 432
+    quote: '    Stand button                  Charging period:         4.5-5.5 hours'
+    conf: high
+    unit: h
+    note: Charging period printed as 4.5-5.5 hours.
+  bin_capacity:
+    v: 0.4
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 436
+    quote: 6. Charging pins                  Dust container capacity  0.4 L
+    conf: high
+    unit: L
+    note: Dust container capacity.
+  water_tank_capacity:
+    v: 0.3
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 437
+    quote: 7. Fall prevention sensor         Water tank capacity      0.3 L
+    conf: high
+    unit: L
+    note: Water tank capacity.
+  voltage_v:
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 431
+    quote: '    ton / Sending to Charging     Battery                  Li-ion: 14.4V / 2.6 Ah'
+    v: '14.4'
+    conf: high
+    unit: V
+    note: Battery voltage.
+  runtime_min:
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 433
+    quote: 4. Recharge Sensor                                         Up to 150 minutes
+    v: '150'
+    conf: high
+    unit: min
+    note: Up to 150 minutes in mute mode.
+consumables:
+- kind: filter
+  name: EPA filter
+  standard_fit:
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 459
+    quote: 21. EPA filter                    20 cm distance between the appliance and the
+    v: EPA filter
+    conf: high
+- kind: mop_pad
+  name: Mopping cloth
+  standard_fit:
+    src: beko-vrr-60314-vw-manual-20261218
+    loc: line 462
+    quote: 24. Mopping cloth                 tween the appliance and the person.
+    v: Mopping cloth
+    conf: high
+maintenance:
+- task: Clean the EPA filter
+  steps:
+  - Brush the EPA filter after each cleaning session.
+  refs:
+  - src: beko-vrr-60314-vw-manual-20261218
+    loc: line 836
+    quote: '          To achieve the maximum performance with EPA filter, clean it with a brush after'
+  - src: beko-vrr-60314-vw-manual-20261218
+    loc: line 837
+    quote: '          each cleaning.'

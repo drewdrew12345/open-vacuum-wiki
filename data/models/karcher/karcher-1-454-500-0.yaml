@@ -1,0 +1,160 @@
+kind: model
+tier: A
+id: karcher-1-454-500-0
+brand: karcher
+name: Kärcher KIRA CV 50 1.454-500.0
+model_number:
+  v: 1.454-500.0
+  src: karcher-pi-14545000-20261211
+  loc: line 8
+  quote: Order no.                                      1.454-500.0
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: robotic vacuum cleaner
+  src: karcher-pi-14545000-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                      1.454-500.0
+  conf: high
+family: karcher-1-454-500-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-14545000
+- karcher-pi-14545000-20261211
+- karcher-accessory-24450330-de-20261230
+specs:
+  voltage_v:
+    v: '36'
+    unit: V
+    src: karcher-pi-14545000-20261211
+    loc: line 20
+    quote: 'Voltage                             V          36                      Roller brush quantity: 1 Piece(s)'
+    conf: high
+  motor_power_w:
+    v: '230'
+    unit: W
+    src: karcher-pi-14545000-20261211
+    loc: line 37
+    quote: Rated input power                   W          230
+    conf: high
+  sound_dba:
+    v: '57'
+    unit: dBA
+    src: karcher-pi-14545000-20261211
+    loc: line 23
+    quote: Sound pressure level                dB(A)      57
+    conf: high
+  weight_kg:
+    v: '15.4'
+    unit: kg
+    src: karcher-pi-14545000-20261211
+    loc: line 60
+    quote: Weight without accessories          kg         15.4
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 578 × 578 × 300
+    unit: mm
+    src: karcher-pi-14545000-20261211
+    loc: line 64
+    quote: ' Dimensions (L × W × H)             mm         578 × 578 × 300'
+    conf: high
+  airflow_ls:
+    v: '16'
+    unit: l/s
+    src: karcher-int-14545000
+    loc: line 152, model line 118
+    quote: Air flow (l/s)       16
+    conf: high
+  dust_cup_capacity:
+    v: 4.5
+    unit: L
+    src: karcher-int-14545000
+    loc: line 161, model line 118
+    quote: Container capacity (l)       4,5
+    conf: high
+status: stub
+consumables:
+- kind: filter
+  name: Washable EPA filter (supplied)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 120
+    quote: EPA filter                                          1 6.414-631.0   Washable EPA filter for BR 45/22 scrubber dryer and DS 6 spray extraction cleaner from Kärcher.     
+    v: 6.414-631.0
+    conf: high
+- kind: filter
+  name: HEPA H13 filter (optional)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 174
+    quote: Accessories filter HEPA H13 KIRA CV 50   16 2.889-425.0                                                                                                     
+    v: 2.889-425.0
+    conf: high
+parts:
+- category: other
+  name: Side brushes (pair) (supplied)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 123
+    quote: Side brush KIRA CV 50                               2 2.889-428.0   Set of 2 side brushes for KIRA CV 50 robot vacuum cleaner.                                          
+    v: 2.889-428.0
+    conf: high
+- category: brush_roll
+  name: Universal roller brush (supplied)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 124
+    quote: Roller brush KIRA CV 50                             3 2.889-429.0   Roller brush, universal, for KIRA CV 50 (350 mm).                                                   
+    v: 2.889-429.0
+    conf: high
+- category: brush_roll
+  name: Carpet roller brush (optional)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 127
+    quote: 'Roller brush full bristles KIRA CV 50               6 2.889-436.0   Specially developed for use on carpets: the roller brush has a working width of 350 mm and is       '
+    v: 2.889-436.0
+    conf: high
+- category: battery
+  name: Battery Power+ 36/40 (optional)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 133
+    quote: 'Battery Power+ 36/40                                8 2.445-108.0   4 Ah capacity for extended battery runtime: The Battery Power+ 36 V lithium-ion battery features    '
+    v: 2.445-108.0
+    conf: high
+- category: battery
+  name: Battery Power+ 36/80 (optional)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 135
+    quote: 'Battery Power+ 36/80                                9 2.445-110.0   8 Ah capacity for extended battery runtime: The Battery Power+ 36 V lithium-ion battery features    '
+    v: 2.445-110.0
+    conf: high
+- category: battery
+  name: Battery Power+ 36/75 (optional)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 137
+    quote: Battery Power+ 36/75                               10 2.445-043.0   A capacity of 7.5 Ah guarantees long runtimes for the Battery Power+ 36 V lithium-ion battery.      
+    v: 2.445-043.0
+    conf: high
+- category: battery
+  name: Battery Power+ 36/60 (optional)
+  part_number:
+    src: karcher-pi-14545000-20261211
+    loc: line 139
+    quote: Battery Power+ 36/60                               11 2.042-022.0   Extremely powerful Battery Power+ 36 V lithium-ion battery with a capacity of 6.0 Ah for a long     
+    v: 2.042-022.0
+    conf: high
+- name: Battery Power fast charger, 36 V
+  category: electrical
+  part_number:
+    v: 2.445-033.0
+    src: karcher-accessory-24450330-de-20261230
+    loc: line 59, device list 1.454-500.0
+    quote: 'Bestellnummer: 2.445-033.0'
+    conf: high

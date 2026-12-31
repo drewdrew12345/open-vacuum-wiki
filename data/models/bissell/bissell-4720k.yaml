@@ -1,0 +1,126 @@
+kind: model
+tier: A
+id: bissell-4720k
+brand: bissell
+name: BISSELL SpotClean™ Auto
+model_number:
+  v: 4720K
+  conf: high
+  quote: Model Number 4720K
+  src: bissell-au-4720k-20261211
+  loc: line 94
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-4720k-20261211
+- bissell-4720k-guide-20261230-88
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-4720k-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Clean tank
+  category: solution_tank
+  part_number:
+    v: '1621603'
+    src: bissell-au-products-p3
+    loc: store record 6962822152341, fit list
+    quote: '1621603'
+    conf: high
+  notes: 'Store title: Clean Tank for SpotClean with Switch Power Button'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1636058'
+    src: bissell-au-products-p2
+    loc: store record 5428946894997, fit list
+    quote: '1636058'
+    conf: high
+  notes: 'Store title: SpotClean Hose Assembly'
+specs:
+  voltage_v:
+    v: 220-240
+    conf: high
+    src: bissell-4720k-guide-20261230-88
+    loc: line 70
+    quote: '    FOR OPERATION ON A 220-240 VOLT A.C. 50-60 HZ POWER'
+    unit: V
+maintenance:
+- task: Remove and empty the dirty tank
+  steps:
+  - Pull the top of the tank to the right and lift the plug by its tab. Empty carefully as some water can drain through the float stack.
+  - Close the plug and make sure the tank is secure when you put it back.
+  refs:
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 329
+    quote: '     To remove the Dirty Water Tank simply                      Pull tab to remove plug from tank.'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 330
+    quote: '     pull the top of the tank to the right.'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 338
+    quote: '      Carefully empty Dirty Water Tank, as                   Close the tank plug and return tank to'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 339
+    quote: '      some water may potentially enter/                      unit. Ensure tank is secure before use.'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 340
+    quote: '      drain from center Float Stack.'
+- task: Clean the float stack
+  steps:
+  - Turn off and unplug. Turn the float assembly counterclockwise to remove it.
+  - Rinse away all debris and air dry. Check that the float is in place before returning the assembly to the tank.
+  refs:
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 367
+    quote: To reduce the risk electric shock, turn power OFF and disconnect from electrical outlet before performing
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 368
+    quote: maintenance or troubleshooting.
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 372
+    quote: '                                                                                  Remove the'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 373
+    quote: '                          The Float Stack                                         Float Stack Cap'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 374
+    quote: '                          can be removed                                          and Float Stack'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 375
+    quote: '                          from the Dirty                                          from the Dirty'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 376
+    quote: '                          Water Tank for                                          Water Tank.'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 377
+    quote: '                          cleaning. Turn it'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 378
+    quote: '                          counter-clockwise'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 379
+    quote: '                          to remove it.'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 385
+    quote: '                       Rinse with water'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 386
+    quote: '                       until all debris is'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 387
+    quote: '                       removed and let air'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 388
+    quote: '                       dry.'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 393
+    quote: '                                                       Return the Float Stack to the Dirty Water'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 394
+    quote: '                                                       Tank. Ensure float is installed before'
+  - src: bissell-4720k-guide-20261230-88
+    loc: line 395
+    quote: '                                                       returning it to the Dirty Water Tank.'

@@ -1,0 +1,45 @@
+kind: model
+tier: A
+id: stihl-sea-60
+brand: stihl
+family: stihl-sea-60-family
+name: STIHL SEA 60
+model_number:
+  v: SEA 60
+  src: stihl-sea-60-page
+  loc: line 196
+  quote: The SEA 60 wet/dry vac features high suction for powerful and dependable cleaning performance users can rely on.
+  conf: high
+  note: Printed model token in the cited sentence.
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: stihl-sea-60-page
+  loc: lines 157 and 196
+  quote: SEA 60 Set
+  conf: high
+  note: Same sentence names the machine form.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- stihl-sea-60-page
+status: stub
+specs:
+  voltage_v:
+    v: '36'
+    conf: high
+    unit: V
+    note: Rated voltage. The same sheet lists a max. voltage of 40 V, which is not stored.
+    quote: Rated voltage    36 V
+    src: stihl-sea-60-page
+    loc: line 174
+parts:
+- category: battery
+  name: Recommended battery
+  part_number:
+    v: AK 20
+    conf: high
+    src: stihl-sea-60-page
+    loc: line 178
+    quote: Recommended battery    AK 20
+    note: STIHL also lists this battery in the SEA 60 set.

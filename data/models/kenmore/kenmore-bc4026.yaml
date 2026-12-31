@@ -1,0 +1,148 @@
+kind: model
+id: kenmore-bc4026
+brand: kenmore
+family: kenmore-bc-series
+name: Kenmore BC4026
+model_number:
+  v: BC4026
+  src: kenmore-bc4026-manual
+  quote: 'Model/Modelo: BC4026'
+  conf: high
+  loc: line 14
+type: canister
+type_basis:
+  v: Canister Vacuum
+  src: kenmore-web-pet-friendly-bagged-canister-vacuum
+  loc: line 106 and title
+  quote: BC4026
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '26'
+    unit: ft
+    src: kenmore-web-pet-friendly-bagged-canister-vacuum
+    loc: line 155, model line 124
+    quote: Cord Length (ft.)            26ft
+    conf: high
+  weight_lb:
+    v: '24'
+    unit: lb
+    src: kenmore-web-pet-friendly-bagged-canister-vacuum
+    loc: line 182, model line 124
+    quote: Item Weight (lbs.)            24
+    conf: high
+consumables:
+- kind: belt
+  name: Belt
+  part_number:
+    v: '53013'
+    src: kenmore-bc4026-manual
+    loc: line 201
+    quote: Belt                                  53013
+    conf: high
+- kind: bag
+  name: Dust Bag (2-pack)
+  part_number:
+    v: '53291'
+    src: kenmore-bc4026-manual
+    loc: line 202
+    quote: Dust Bag (2-pack)                     53291
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack)
+  part_number:
+    v: '53292'
+    src: kenmore-bc4026-manual
+    loc: line 203
+    quote: Dust Bag (6-pack)                     53292
+    conf: high
+- kind: filter
+  name: Exhaust Filter
+  part_number:
+    v: '52731'
+    src: kenmore-bc4026-manual
+    loc: line 204
+    quote: Exhaust Filter                        52731
+    conf: high
+- kind: filter
+  name: Motor Safety Filter
+  part_number:
+    v: '81002'
+    src: kenmore-bc4026-manual
+    loc: line 205
+    quote: Motor Safety Filter                   81002
+    conf: high
+parts:
+- name: PowerMate Brushroll Assembly
+  category: brush_roll
+  part_number:
+    v: '591005128'
+    src: kenmore-bc4026-manual
+    loc: line 206
+    quote: PowerMate Brushroll Assembly®        591005128
+    conf: high
+issues: []
+maintenance:
+- task: Change the bag and service both filters
+  steps:
+  - Use a fresh bag each time. Change it more often when picking up fine dust, which can clog the bag before it fills.
+  - When the motor safety filter is dirty, wash it by hand with warm soapy water. Rinse it and let it dry fully before refitting. Keep it out of the dishwasher.
+  - Replace the exhaust filter when dirt covers the surface evenly. Do not wash it.
+  refs:
+  - src: kenmore-bc4026-manual
+    loc: line 751
+    quote: '                                                     NEVER REUSE A DUST BAG. Very ﬁne'
+  - src: kenmore-bc4026-manual
+    loc: line 752
+    quote: '                                                     materials, such as carpet freshener, face'
+  - src: kenmore-bc4026-manual
+    loc: line 753
+    quote: '                                                     powder, ﬁne dust, plaster, soot, new'
+  - src: kenmore-bc4026-manual
+    loc: line 754
+    quote: '                                                     carpet lint, etc. can clog the bag and'
+  - src: kenmore-bc4026-manual
+    loc: line 755
+    quote: '                                                     cause it to burst before it is full, which'
+  - src: kenmore-bc4026-manual
+    loc: line 756
+    quote: 5. Check the motor safety ﬁlter and clean            may damage the vacuum cleaner motor.
+  - src: kenmore-bc4026-manual
+    loc: line 757
+    quote: or, if necessary, replace. See MOTOR                 Change bag more often when vacuuming
+  - src: kenmore-bc4026-manual
+    loc: line 758
+    quote: SAFETY FILTER CLEANING (page 18).                    these materials.
+  - src: kenmore-bc4026-manual
+    loc: line 776
+    quote: Check motor safety ﬁlter occasionally and           3. Wash ﬁlter in warm soapy water, rinse,
+  - src: kenmore-bc4026-manual
+    loc: line 777
+    quote: clean when dirty.                                   then dry. Do not clean in dishwasher or
+  - src: kenmore-bc4026-manual
+    loc: line 778
+    quote: '                                                    install while damp.'
+  - src: kenmore-bc4026-manual
+    loc: line 803
+    quote: The exhaust ﬁlter cartridge must be
+  - src: kenmore-bc4026-manual
+    loc: line 804
+    quote: replaced when dirty. Replace the ﬁlter
+  - src: kenmore-bc4026-manual
+    loc: line 805
+    quote: when the entire surface area is covered
+  - src: kenmore-bc4026-manual
+    loc: line 806
+    quote: evenly. The ﬁlter CANNOT be washed as
+  - src: kenmore-bc4026-manual
+    loc: line 807
+    quote: it will lose its dust trapping ability.
+inherit_from_family: false
+sources:
+- kenmore-bc4026-manual
+- kenmore-web-pet-friendly-bagged-canister-vacuum
+status: stub
+todo:
+- "Kenmore’s table lists 52730. The manual and FAQ identify the exhaust filter as 52731."

@@ -1,0 +1,108 @@
+kind: model
+tier: A
+id: bissell-4196k
+brand: bissell
+name: BISSELL Powerclean Dualbrush Cordless Stick Vacuum 4196K
+model_number:
+  v: 4196K
+  src: bissell-wayback-4196k-20261121
+  quote: 4196K
+  conf: high
+  loc: line 26
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: bissell-wayback-4196k-20261121
+  loc: page title
+  quote: PowerClean® DualBrush 4196K | BISSELL® Cordless Stick Vacuum
+  conf: high
+specs:
+  weight_lb:
+    v: '8'
+    unit: lb
+    src: bissell-wayback-4196k-20261121
+    loc: line 102
+    quote: 'Weight8 lbs'
+    conf: high
+    retrieved: '2026-12-04'
+  voltage_v:
+    v: '25.2'
+    unit: V
+    src: bissell-wayback-4196k-20261121
+    loc: lines 47 and 48, model line 63
+    quote: Power Rating 25.2V
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: bissell-wayback-4196k-20261121
+    loc: lines 55 and 56, model line 63
+    quote: Charge Time 3 Hours
+    conf: high
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: bissell-wayback-4196k-20261121
+    loc: lines 76 and 77, model line 63
+    quote: Dirty Tank Capacity .4L
+    conf: high
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-4196k-20261121
+- bissell-guide-81-a0cc3183f1-20261230
+status: stub
+family: bissell-4196k-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 343
+    quote: Pre-Motor Filter
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-motor filter
+  standard_fit:
+    src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 361
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 362
+    quote: For optimal performance, replace the filter every 3 months.
+    v: 3 months
+    conf: high
+maintenance:
+- task: Clean both filters
+  steps:
+  - Rinse the pre-motor filter with warm water and let it air-dry completely. Wipe the post-motor filter with a dry cloth. Replace the post-motor filter every three months.
+  refs:
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 343
+    quote: Pre-Motor Filter
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 348
+    quote: ' 1. Power OFF. Remove dirt            2. Pull pre-motor filter down      3. Remove pre-motor filter'
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 354
+    quote: ' 4. Rinse under warm water.           5. Let air dry completely          6. Install the foam filter, foam'
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 355
+    quote: '                                      before installing. Note: A         side down, back into the filter'
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 361
+    quote: Post-Motor Filter
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 362
+    quote: For optimal performance, replace the filter every 3 months.
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 376
+    quote: ' 4. Wipe post-motor filter with a     5. Install filter into hand        6. Install pre-motor filter and'
+  - src: bissell-guide-81-a0cc3183f1-20261230
+    loc: line 377
+    quote: ' dry cloth to clean off any debris.   vacuum and rotate until it locks   dirt tank.'

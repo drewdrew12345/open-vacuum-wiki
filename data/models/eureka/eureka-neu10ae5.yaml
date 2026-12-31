@@ -1,0 +1,116 @@
+kind: model
+tier: B
+id: eureka-neu10ae5
+brand: eureka
+name: Eureka AirSpeed NEU10AE5
+model_number:
+  v: NEU10AE5
+  src: eureka-auto-catalogue
+  loc: store record 9550805729570
+  quote: NEU10AE5
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-catalogue
+  loc: store record 9550805729570
+  quote: AirSpeed NEU10AE5 – Ultra-Light Upright Vacuum with Compact Power
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 12.2"L x 10.63"W x 26.38"H
+    src: eureka-auto-neu10ae5
+    loc: lines 202 and 203, model line 149
+    quote: Product Dimensions 12.2"L x 10.63"W x 26.38"H
+    conf: low
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: 'Doubtful: the longest side is only 26.4 in, too short for a standing upright. It was probably measured folded, without the wand or in its box.'
+  weight_lb:
+    v: '7.7'
+    unit: lb
+    src: eureka-auto-neu10ae5
+    loc: lines 204 and 205, model line 149
+    quote: Product Weight 7.7 pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  motor_power_w:
+    v: '720'
+    unit: W
+    src: eureka-auto-neu10ae5
+    loc: lines 208 and 209, model line 149
+    quote: Wattage 720 watts
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: eureka-auto-neu10ae5
+    loc: lines 210 and 211, model line 149
+    quote: Cord Length 25 ft.
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cleaning_width_in:
+    v: '10.5'
+    unit: in
+    src: eureka-auto-neu10ae5
+    loc: lines 212 and 213, model line 149
+    quote: Cleaning Path 10.5"
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  sound_dba:
+    v: '82'
+    unit: dB
+    src: eureka-auto-neu10ae5
+    loc: lines 214 and 215, model line 149
+    quote: Lowest Noise 82 dB
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  motor_current_a:
+    v: '3.6'
+    unit: A
+    src: eureka-auto-neu10ae5
+    loc: lines 216 and 217, model line 149
+    quote: Amperage 3.6 Amps
+    conf: low
+    note: 'Doubtful: Eureka lists 720 W and 3.6 A. At 120 V, 3.6 A would allow only 432 W.'
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 1.7 Liters
+- label: Cordless
+  value: 'No'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/airspeed-ultra-lightweight-compact-bagless-upright-vacuum-cleaner-neu10ae5
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU10AE5
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu10ae5
+status: partial
+consumables:
+- kind: filter
+  name: Washable bin filter
+  standard_fit:
+    v: washable filter
+    conf: high
+    src: eureka-auto-neu10ae5
+    loc: line 193
+    quote: Contains one washable filter which can be rinsed and left to dry for no maintenance costs
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "Bin filter included."

@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: irobot-i355020
+brand: irobot
+name: iRobot Roomba i3+ EVO Self-Emptying Robot Vacuum I355020
+model_number:
+  v: I355020
+  src: irobot-us-i355020-20261211
+  loc: line 82
+  quote: 'Item # I355020 i355020'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: irobot-us-i355020-20261211
+  loc: line 82 and title
+  quote: 'Item # I355020 i355020'
+  conf: high
+maintenance:
+- task: Rinse the robot bin by hand
+  steps:
+  - Take the filter out first. Rinse the bin by hand in warm water and keep it out of the dishwasher.
+  - Let the bin dry fully before the filter goes back in.
+  refs:
+  - src: irobot-us-i355020-20261211
+    loc: line 178, answer to line 177
+    quote: 'A: No. The washable bin should be rinsed by hand using warm water. Important: Be sure to remove the filter before rinsing the bin. Allow bin to dry completely before reinstalling the filter.'
+sources:
+- irobot-wayback-i355020-20241108
+- irobot-us-i355020-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: irobot-i355020-family
+specs:
+  weight_lb:
+    v: '7.44'
+    unit: lb
+    src: irobot-wayback-i355020-20241108
+    loc: line 131, model line 72
+    quote: 'Robot Weight: 7.44 lbs.'
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: irobot-wayback-i355020-20241108
+    loc: line 133, model line 72
+    quote: 'Battery Type: Lithium Ion'
+    conf: high

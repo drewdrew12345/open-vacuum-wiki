@@ -1,0 +1,135 @@
+kind: model
+tier: A
+id: mcculloch-mc1275
+brand: mcculloch
+name: McCulloch MC1275
+model_number:
+  v: MC1275
+  conf: high
+  note: The model number also appears on the cover of the McCulloch steam canister guide.
+  quote: '    Enjoy your new MC1275 Heavy-Duty Steam Cleaner!'
+  src: mcculloch-mc1275-top-innovations-20261224
+  loc: line 44
+type: steam_mop
+type_basis:
+  v: Heavy-Duty Steam Cleaner
+  conf: high
+  quote: '    Enjoy your new MC1275 Heavy-Duty Steam Cleaner!'
+  src: mcculloch-mc1275-top-innovations-20261224
+  loc: line 44
+sources:
+- mcculloch-mc1275-guide-20261224
+- mcculloch-mc1275-top-innovations-20261224
+status: partial
+family: mcculloch-mc1275-family
+inherit_from_family: false
+accuracy: sourced
+subtype: steam_cleaner
+specs:
+  water_tank_capacity:
+    v: 48
+    unit: oz
+    conf: high
+    note: Maximum water fill of 1,420 ml in the Top Innovations manual.
+    quote: '   more times, to have up to a maximum of 48 oz. (1,420 ml.) of water. See chart for a'
+    src: mcculloch-mc1275-top-innovations-20261224
+    loc: line 311
+  heat_up_time:
+    v: 2-8
+    unit: minutes
+    conf: high
+    note: Time until the steam ready light goes out in the Top Innovations manual. This varies with the amount of water.
+    quote: ' 3. Steam Ready Light will deactivate in 2-8 minutes (depending on how much water is in'
+    src: mcculloch-mc1275-top-innovations-20261224
+    loc: line 346
+  steam_indicator:
+    v: Steam Ready Light
+    conf: high
+    quote: '    • The Steam Ready Light (2) indicates when the unit is ready to begin steaming.'
+    src: mcculloch-mc1275-top-innovations-20261224
+    loc: line 174
+  accessory_storage:
+    v: Storage Compartment
+    conf: high
+    quote: '    • The Storage Compartment (3) is used for storing small accessories, and houses the Water'
+    src: mcculloch-mc1275-top-innovations-20261224
+    loc: line 175
+    note: The Top Innovations manual describes a compartment for small accessories.
+  steam_lock:
+    v: Steam Lock Switch
+    conf: high
+    quote: '    • The Steam Lock Switch (6) is pushed forward to lock the Steam Button down and provide'
+    src: mcculloch-mc1275-top-innovations-20261224
+    loc: line 183
+    note: The switch holds the steam button down.
+  power_plug:
+    v: grounded (3-prong) electrical plug
+    conf: high
+    quote: '    CAUTION: This unit uses a grounded (3-prong) electrical plug. Use only in'
+    src: mcculloch-mc1275-top-innovations-20261224
+    loc: line 340
+    note: Plug type in the Top Innovations manual.
+parts:
+- name: Carry handle
+  category: other
+  notes: Listed in the Multi-Use Steam Canister guide, page 5.
+  part_number:
+    v: A275-016
+    conf: high
+    note: The part number is printed directly under Carry Handle in the upper left of the illustrated parts list.
+    quote: '    A275-016'
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 136
+attachments:
+- name: Jet nozzle
+  ref:
+    quote: • The Jet Nozzle focuses the flow of steam from the Steam Nozzle, and serves as the
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 168
+- name: Extension wands
+  ref:
+    quote: • The Extension Wands connect to the Main Nozzle. Used with mop attachment or for
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 170
+- name: Squeegee
+  ref:
+    quote: • The Squeegee connects to either the Main Nozzle or Extension Wands, and can be
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 178
+- name: Triangle brush
+  ref:
+    quote: • The Triangle Brush connects to the Main Nozzle or Extension Wands, and is designed
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 180
+- name: Nylon utility brushes
+  ref:
+    quote: • The assorted Nylon Utility Brushes connect to the Steam Jet Nozzle, providing extra
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 182
+- name: Brass utility brush
+  ref:
+    quote: • The Brass Utility Brush connects to the Steam Jet Nozzle and is designed for
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 184
+- name: Scrub pad
+  ref:
+    quote: • The Scrub Pad connects to the Steam Jet Nozzle and is designed to scrub tough dirt
+    src: mcculloch-mc1275-guide-20261224
+    loc: line 187
+maintenance:
+- task: Wash the microfiber pads
+  steps:
+  - Wash the pads separately with liquid detergent to keep lint off them. Skip bleach and fabric softener. Air-dry if possible, or use a low-heat or air-only dryer setting.
+  refs:
+  - src: mcculloch-mc1275-guide-20261224
+    loc: line 265
+    quote: '    NOTE: Microfiber Pads are machine washable. To avoid picking up lint, washing'
+  - src: mcculloch-mc1275-guide-20261224
+    loc: line 266
+    quote: '    separately from other fabrics is recommended. Only use liquid detergent. Avoid'
+  - src: mcculloch-mc1275-guide-20261224
+    loc: line 267
+    quote: '    using any fabric softeners or bleach. Air drying is recommended; machine drying'
+  - src: mcculloch-mc1275-guide-20261224
+    loc: line 268
+    quote: '    on a low heat or air dry setting is acceptable as well.'

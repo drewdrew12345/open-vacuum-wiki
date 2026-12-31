@@ -1,0 +1,202 @@
+kind: model
+id: bissell-42946
+brand: bissell
+family: bissell-pet-hair-eraser
+name: BISSELL Pet Hair Eraser DualBrush Upright Vacuum 42946
+model_number:
+  v: '42946'
+  src: bissell-pp-42946
+  loc: p.1
+  quote: ID 42946
+  conf: high
+type: upright
+type_basis:
+  v: 'UPRIGHT VACUUM'
+  src: bissell-4294-guide
+  loc: p.1
+  quote: 'UPRIGHT VACUUM'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: US
+variants:
+- label: Midnight with Titanium Accents
+  number:
+    v: '42946'
+    src: bissell-pp-42946
+    loc: p.1
+    quote: ID 42946
+    conf: high
+  color:
+    v: Midnight with Titanium Accents
+    src: bissell-pp-42946
+    loc: p.1
+    quote: Color Midnight with Titanium Accents
+    conf: high
+specs:
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: bissell-pp-42946
+    loc: p.1
+    quote: Power Cord Length 30'
+    conf: high
+  filtration:
+    v: SmartSeal Allergen System + HEPA
+    src: bissell-pp-42946
+    loc: p.1
+    quote: Filter Type SmartSeal Allergen System + HEPA
+    conf: high
+  dust_cup_capacity:
+    v: '1.25'
+    unit: L
+    src: bissell-pp-42946
+    loc: p.1
+    quote: Dirty Tank Capacity 1.25L
+    conf: high
+  weight_lb:
+    v: '17'
+    unit: lb
+    src: bissell-pp-42946
+    loc: p.1
+    quote: Weight 17 lbs
+    conf: high
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: bissell-pp-42946
+    loc: p.1
+    quote: Hose Length 7'
+    conf: high
+  cleaning_width_in:
+    v: '9.8'
+    unit: in
+    src: bissell-pp-42946
+    loc: p.1
+    quote: Cleaning Path Width 9.8"
+    conf: high
+consumables:
+- kind: filter
+  name: Post-motor filter (not washable; clean monthly)
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval:
+    v: every 6 months
+    src: bissell-4294-guide
+    loc: p.7
+    quote: For optimal performance, clean your post-motor filter every month. Replace filter every 6 months.
+    conf: high
+  standard_fit: null
+parts: []
+issues:
+- symptom: Suction stops while the lights and brush roll keep running
+  causes:
+  - cause: The internal thermal protector has tripped (overheating from a full tank, dirty filters or a clog)
+    fix: Switch off and unplug, fix the cause, then wait about 30 minutes for it to reset.
+  refs:
+  - src: bissell-4294-guide
+    loc: p.10
+    quote: There is an internal thermal protector in your vacuum
+  - src: bissell-4294-guide
+    loc: p.10
+    quote: When the motor cools for approximately 30 minutes, the thermal protector automatically resets
+- symptom: Vacuum does not pick up dirt
+  causes:
+  - cause: Dirty filters
+    fix: Wash the pre-motor filter, let it dry fully and clean or renew the post-motor filter.
+  - cause: A clog somewhere in the air path
+    fix: Check the foot, wand and hose one at a time and clear them.
+  - cause: Dirt tank not seated
+    fix: Take the tank off and refit it until it clicks.
+  - cause: Dirt tank full
+    fix: Empty it.
+  refs:
+  - src: bissell-4294-guide
+    loc: p.11
+    quote: Filters are dirty.
+  - src: bissell-4294-guide
+    loc: p.11
+    quote: There is a clog in the vacuum.
+  - src: bissell-4294-guide
+    loc: p.11
+    quote: Dirt tank is not seated correctly.
+  - src: bissell-4294-guide
+    loc: p.11
+    quote: Dirt tank full.
+- symptom: Brush roll does not turn
+  causes:
+  - cause: Drive belt broken or worn
+    fix: Fit a new tangle-free brush roll.
+  - cause: Vacuum still locked upright
+    fix: Recline the handle and switch on.
+  refs:
+  - src: bissell-4294-guide
+    loc: p.11
+    quote: Broken or worn belt drive.
+  - src: bissell-4294-guide
+    loc: p.11
+    quote: Vacuum is locked in upright
+maintenance:
+- task: Empty the dirt tank and wash the cyclone
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug, lift the tank off and release the bottom over a bin.
+  - Now and then twist the cyclone out and wash it by hand in warm water with a little mild detergent.
+  - Allow a full day of drying before it goes back in.
+  refs:
+  - src: bissell-4294-guide
+    loc: p.1
+    quote: Emptying the Dirt Tank
+  - src: bissell-4294-guide
+    loc: p.5
+    quote: water and mild detergent.
+  - src: bissell-4294-guide
+    loc: p.5
+    quote: Let dry for 24 hours or
+- task: Wash the pre-motor foam filter
+  interval: null
+  parts_needed: []
+  steps:
+  - Take the foam filter out from under the tank lid.
+  - Hand-wash it in warm water (mild detergent is optional) and rinse.
+  - Let it dry for 24 hours; a damp filter must not be refitted.
+  refs:
+  - src: bissell-4294-guide
+    loc: p.7
+    quote: Wash filter in warm water;
+  - src: bissell-4294-guide
+    loc: p.7
+    quote: 4. Let dry for 24 hours or
+- task: Replace the brush roll and belt
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug, turn the vacuum over and take out the seven (7) Phillips screws holding the base plate.
+  - Spin the brush roll by hand to check it, and look over the belt for cracks or cuts; swap either if worn.
+  - Refit, then put the screws back.
+  refs:
+  - src: bissell-4294-guide
+    loc: p.1
+    quote: Maintaining the Brush Rolls and Belt
+  - src: bissell-4294-guide
+    loc: p.9
+    quote: seven (7) Phillips-head screws
+- task: Clear a clog
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug, then check the hose, wand and foot in turn and remove whatever is stuck before reassembling.
+  refs:
+  - src: bissell-4294-guide
+    loc: p.1
+    quote: Clearing a Clog
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-pp-42946
+- bissell-4294-guide
+status: partial
+todo:
+- Specs from BISSELL's US product page https://www.bissell.com/en-us/product/pet-hair-eraser-dualbrush-upright-vacuum-42946.html (saved 2026-11-02).
+- The linked user guide covers the '4294 series' and does not print 42946 itself.

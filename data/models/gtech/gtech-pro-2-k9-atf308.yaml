@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: gtech-pro-2-k9-atf308
+brand: gtech
+name: Gtech Pro 2 K9 ATF308
+model_number:
+  v: ATF308
+  conf: high
+  quote: Pro 2 K9 ATF308 Manual
+  src: gtech-wb-atf308-20210805144541
+  loc: line 241
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: gtech-wb-atf308-20210805144541
+  loc: line 241 and title
+  quote: Pro 2 K9 ATF308 Manual
+  conf: high
+sources:
+- gtech-web-pro2-k9
+- gtech-wb-atf308-20210805144541
+status: stub
+family: gtech-pro-2-k9-atf308-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '22'
+    unit: V
+    src: gtech-web-pro2-k9
+    loc: line 274, model line 272
+    quote: Battery Voltage     22V
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: gtech-web-pro2-k9
+    loc: line 277, model line 272
+    quote: Charging Time     4 Hours
+    conf: high
+  weight_kg:
+    v: '2.8'
+    unit: kg
+    src: gtech-web-pro2-k9
+    loc: line 279, model line 272
+    quote: Weight     2.8kg
+    conf: high
+  battery:
+    v: Rechargeable Lithium-ion
+    src: gtech-web-pro2-k9
+    loc: line 275, model line 272
+    quote: Battery Type     Rechargeable Lithium-ion
+    conf: high
+consumables:
+- kind: bag
+  name: Three-layer filter bag
+  standard_fit:
+    src: gtech-wb-atf308-20210805144541
+    loc: line 194
+    quote: Triple layered filter bag
+    v: Triple layered filter bag
+    conf: high

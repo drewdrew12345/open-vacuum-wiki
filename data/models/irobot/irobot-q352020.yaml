@@ -1,0 +1,103 @@
+kind: model
+tier: A
+id: irobot-q352020
+brand: irobot
+name: iRobot Roomba 105 Vac Robot + AutoEmpty Dock Q352020
+model_number:
+  v: 'Q352020'
+  src: irobot-live-q352020-20261211
+  loc: line 98
+  quote: 'Item # Q352020 q352020'
+  conf: high
+type: robot
+type_basis:
+  v: robot
+  src: irobot-live-q352020-20261211
+  loc: line 98 and title
+  quote: 'Item # Q352020 q352020'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '6.24'
+    unit: lb
+    src: irobot-auto-q352020
+    loc: line 199, model line 96
+    quote: 'Robot Weight (lb): 6.24'
+    conf: high
+  dimensions:
+    v: 13.23 (L) x 13.19 (W) x 4.09 (H)
+    unit: in
+    src: irobot-auto-q352020
+    loc: line 200, model line 96
+    quote: 'Robot Dimensions (in): 13.23 (L) x 13.19 (W) x 4.09 (H)'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions (in)
+  value: 14.76 (L) x 14.13 (W) x 15.31 (H)
+auto:
+  extractor: extract_b/1:irobot_sfcc
+  page_url: https://www.irobot.com/en_US/roomba-105-vac-robot-plus-autoempty-dock/Q352020.html
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - Q352020
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin when it needs it. Clear the brushes now and then and wipe the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-q352020-20261211
+    loc: line 219, answer to line 218
+    quote: 'A: To keep your robot operating smoothly, you''ll perform basic care and maintenance including wiping out the bin as needed, wiping down charging contacts, occasional brush-cleaning and changing the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4861286-20261230
+- irobot-part-4850896-20261230
+- irobot-part-4849966-20261230
+- irobot-part-4849960-20261230
+- irobot-auto-q352020
+- irobot-live-q352020-20261211
+status: stub
+family: irobot-q352020-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 148
+    quote: 'Item # 4861286 4861286'
+    conf: high
+parts:
+- name: Multi-surface bristle brush
+  category: brush_roll
+  part_number:
+    v: '4849960'
+    src: irobot-part-4849960-20261230
+    loc: line 78, fit name line 105
+    quote: 'Item # 4849960 4849960'
+    conf: high
+- name: Replenishment kit
+  category: other
+  part_number:
+    v: '4849966'
+    src: irobot-part-4849966-20261230
+    loc: line 78, fit name line 110
+    quote: 'Item # 4849966 4849966'
+    conf: high
+- name: Battery
+  category: battery
+  part_number:
+    v: '4850896'
+    src: irobot-part-4850896-20261230
+    loc: line 94, fit name line 131
+    quote: 'Item # 4850896 4850896'
+    conf: high

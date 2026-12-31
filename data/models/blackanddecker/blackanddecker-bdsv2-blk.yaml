@@ -1,0 +1,70 @@
+kind: model
+tier: B
+id: blackanddecker-bdsv2-blk
+brand: blackanddecker
+name: BLACK+DECKER Powerseries+ Corded 3 in 1 Stick Vacuum BDSV2-BLK
+model_number:
+  v: BDSV2-BLK
+  src: blackanddecker-auto-bdsv2-blk
+  loc: line 278
+  quote: BDSV2-BLK
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: blackanddecker-auto-bdsv2-blk
+  loc: line 278 and title
+  quote: BDSV2-BLK
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '7.3'
+    unit: lb
+    src: blackanddecker-auto-bdsv2-blk
+    loc: lines 305 and 306, model line 280
+    quote: 'Weight: 7.3 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '700'
+    unit: ml
+    src: blackanddecker-auto-bdsv2-blk
+    loc: lines 313 and 314, model line 280
+    quote: 'Dustbin Capacity: 700 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cordless Vs Corded
+  value: Corded
+- label: GTIN
+  value: '850038846930'
+- label: Height
+  value: 45.0 IN
+- label: Length
+  value: 9.5 IN
+- label: Width
+  value: 8.0 IN
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Warranty
+  value: 1 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bdsv2-blk
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BDSV2-BLK
+sources:
+- blackanddecker-auto-bdsv2-blk
+- blackanddecker-auto-catalogue
+status: stub

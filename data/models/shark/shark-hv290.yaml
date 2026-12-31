@@ -1,0 +1,123 @@
+kind: model
+tier: A
+id: shark-hv290
+brand: shark
+name: Shark HV290
+model_number:
+  v: HV290
+  src: shark-manual-hv290-series
+  loc: line 8
+  quote: HV290
+  conf: medium
+type: handheld
+sources:
+- shark-browser-support-handheld-vacuums-20261104
+- shark-manual-hv290-series
+status: stub
+type_basis:
+  v: Hand Vac
+  src: shark-manual-hv290-series
+  loc: lines 8 and 1
+  quote: HV290
+  conf: high
+family: shark-hv290-family
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: XFFV300
+    src: shark-manual-hv290-series
+    loc: line 237
+    quote: '                                                                               XFFV300'
+    conf: high
+    note: Shark lists this code for the foam and felt kit and again for the post-motor filter.
+maintenance:
+- task: Clean the pre-motor filters monthly
+  steps:
+  - Lift the top latch, take out the filters and tap off dust. If needed, rinse with water alone.
+  - Air dry fully. Fit the felt piece first with the foam above it.
+  refs:
+  - src: shark-manual-hv290-series
+    loc: line 234
+    quote: 'NOTE: Empty dust cup when debris                                               Pre-Motor Filter Kit             Lift the latch on the top of the'
+  - src: shark-manual-hv290-series
+    loc: line 235
+    quote: reaches the MAX fill line.                                                     (Foam & Felt)                    handheld vacuum to open the filter
+  - src: shark-manual-hv290-series
+    loc: line 236
+    quote: '                                                                                                                cover. Take out filters and tap loose'
+  - src: shark-manual-hv290-series
+    loc: line 237
+    quote: '                                                                               XFFV300'
+  - src: shark-manual-hv290-series
+    loc: line 238
+    quote: '                                                                                                                dirt off them. If more cleaning is'
+  - src: shark-manual-hv290-series
+    loc: line 239
+    quote: '                                                                               Clean once a month.              needed, rinse filters with water only'
+  - src: shark-manual-hv290-series
+    loc: line 240
+    quote: '                                                                               Post-Motor Filter                and let them air-dry completely.'
+  - src: shark-manual-hv290-series
+    loc: line 241
+    quote: '                                                                               XFFV300                          To reinstall them, insert the felt'
+  - src: shark-manual-hv290-series
+    loc: line 242
+    quote: '                                                                               Clean once a year.               filter first, place the foam filter on'
+  - src: shark-manual-hv290-series
+    loc: line 243
+    quote: '                                                                                                                top of it, and close the filter cover.'
+- task: Clean the post-motor filter yearly
+  steps:
+  - Remove the filter below the handle and rinse with water alone. Let it air dry fully before refitting and snapping the cover shut.
+  refs:
+  - src: shark-manual-hv290-series
+    loc: line 240
+    quote: '                                                                               Post-Motor Filter                and let them air-dry completely.'
+  - src: shark-manual-hv290-series
+    loc: line 241
+    quote: '                                                                               XFFV300                          To reinstall them, insert the felt'
+  - src: shark-manual-hv290-series
+    loc: line 242
+    quote: '                                                                               Clean once a year.               filter first, place the foam filter on'
+  - src: shark-manual-hv290-series
+    loc: line 258
+    quote: '                                                                                                             2 Post-Motor:'
+  - src: shark-manual-hv290-series
+    loc: line 260
+    quote: '                                                                                                               below the handle. Remove the filter,'
+  - src: shark-manual-hv290-series
+    loc: line 261
+    quote: '                                                                                                               rinse it with water only, and let it'
+  - src: shark-manual-hv290-series
+    loc: line 262
+    quote: '                                                                                                               air-dry completely. Replace the'
+  - src: shark-manual-hv290-series
+    loc: line 263
+    quote: '                                                                                                               filter, then close the cover, pressing'
+  - src: shark-manual-hv290-series
+    loc: line 264
+    quote: '                                                                                                               it until it clicks into place.'
+- task: Empty at the MAX mark
+  steps:
+  - Hold the cup over a bin and push the front empty button.
+  refs:
+  - src: shark-manual-hv290-series
+    loc: line 234
+    quote: 'NOTE: Empty dust cup when debris                                               Pre-Motor Filter Kit             Lift the latch on the top of the'
+  - src: shark-manual-hv290-series
+    loc: line 235
+    quote: reaches the MAX fill line.                                                     (Foam & Felt)                    handheld vacuum to open the filter
+  - src: shark-manual-hv290-series
+    loc: line 244
+    quote: '                                   EMPTYING THE DUST CUP'
+  - src: shark-manual-hv290-series
+    loc: line 245
+    quote: "                                   1\t\aPosition the handheld vacuum so the"
+  - src: shark-manual-hv290-series
+    loc: line 246
+    quote: '                                      dust cup is over a trash bin and press'
+  - src: shark-manual-hv290-series
+    loc: line 247
+    quote: '                                      the “Empty” button on the front. The'

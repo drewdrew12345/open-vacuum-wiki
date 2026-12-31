@@ -1,0 +1,122 @@
+kind: model
+tier: A
+id: hoover-uh77200v
+brand: hoover
+name: Hoover WindTunnel All-Terrain Dual Brush Roll UH77200V
+model_number:
+  v: UH77200V
+  conf: high
+  quote: UH77200V
+  src: hoover-us-uh77200v-20261211
+  loc: line 330
+type: upright
+region: US
+listed_attributes:
+- label: Direct Path Technology
+  value: 'Yes'
+- label: Perfect for Pets
+  value: 'Yes'
+- label: WindTunnel Technology
+  value: 'Yes'
+- label: Cyclonic Action
+  value: Multi-Cyclonic
+- label: Multi-Floor On/Off
+  value: 'Yes'
+- label: Primary Filter Life
+  value: 12 Months
+- label: Scatter Guard
+  value: 'Yes'
+- label: Headlight
+  value: 'Yes'
+- label: Ready to Use Hose
+  value: 'Yes'
+- label: Steerable
+  value: 'Yes'
+- label: Wand
+  value: 'Yes'
+- label: Brush Speed
+  value: Two - Speed
+- label: Brushroll Window
+  value: 'Yes'
+- label: Detachable Handle
+  value: 'Yes'
+- label: Removable Brushes
+  value: 'Yes'
+- label: Swivel Head
+  value: 'Yes'
+- label: Quick Release Cord
+  value: 'Yes'
+- label: Bagless
+  value: 'Yes'
+- label: Dirt Cup
+  value: Bottom Release
+- label: Storage
+  value: Self-Standing
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/windtunnel-all-terrain-with-led-crevice-tool
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UH77200V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-uh77200v
+- hoover-us-uh77200v-20261211
+- hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+status: stub
+family: hoover-uh77200v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: hoover-auto-uh77200v
+    loc: line 377, model line 333
+    quote: Cleaning Path12 In
+    conf: high
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: hoover-auto-uh77200v
+    loc: line 395, model line 333
+    quote: Cord Length30 Ft
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    src: hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+    loc: line 230
+    quote: ' Additional Filter                                                     440015877                                                           UH77200V'
+    v: '440015877'
+    conf: high
+- kind: filter
+  name: Rinsable filter
+  part_number:
+    src: hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+    loc: line 178
+    quote: 'PART #440015878                                                                                            TIP                                                      obstructions. Clear obstructions if present.'
+    v: '440015878'
+    conf: high
+maintenance:
+- task: Rinse the pre-motor filter
+  steps:
+  - Every two to three months, rinse the pre-motor filter with water alone. Gently squeeze out the excess water. Let the filter air-dry for at least 24 hours.
+  refs:
+  - src: hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+    loc: line 175
+    quote: filter back onto the vacuum.                         Rinse filter with water only until the filter is                                                            3. Inspect the nozzle inlet, hose connector,
+  - src: hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+    loc: line 176
+    quote: '                                                     clean and the water runs through clear. Gently                                                                 hose, dirt cup inlet, cyclonic filter'
+  - src: hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+    loc: line 177
+    quote: CLEANING THE RINSABLE FILTER                         squeeze the filter to remove excess water.                                                                     rinsable filter and exhaust filter for any
+  - src: hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+    loc: line 188
+    quote: '                                                     Allow the filter to air dry for at least 24 hours.                                                         vate after following the above steps, your'
+  - src: hoover-p4-961152300-r1-wt-alltrrn-mnl-lo
+    loc: line 213
+    quote: '                                        3. Your filter may be dirty. Pre-motor filters should be rinsed every 2-3 months. Refer to the Maintenance section for directions on how to clean filters.'

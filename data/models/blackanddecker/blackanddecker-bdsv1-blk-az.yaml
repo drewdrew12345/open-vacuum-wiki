@@ -1,0 +1,81 @@
+kind: model
+tier: B
+id: blackanddecker-bdsv1-blk-az
+brand: blackanddecker
+name: BLACK+DECKER POWERSERIES Lite 3-in-1 Stick Vacuum, HEPA, Powerful, Black BDSV1-BLK-AZ
+model_number:
+  v: BDSV1-BLK-AZ
+  src: blackanddecker-auto-bdsv1-blk-az
+  loc: line 278
+  quote: BDSV1-BLK-AZ
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: blackanddecker-auto-bdsv1-blk-az
+  loc: line 318
+  quote: (1) BDSV1-BLK-AZ Stick Vacuum
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '3.9'
+    unit: lb
+    src: blackanddecker-auto-bdsv1-blk-az
+    loc: lines 305 and 306, model line 280
+    quote: 'Weight: 3.9 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '500'
+    unit: ml
+    src: blackanddecker-auto-bdsv1-blk-az
+    loc: lines 315 and 316, model line 280
+    quote: 'Dustbin Capacity: 500 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '120'
+    unit: V
+    src: blackanddecker-auto-bdsv1-blk-az
+    loc: lines 309 and 310, model line 280
+    quote: 'Voltage: 120V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'No'
+- label: Cordless Vs Corded
+  value: Corded
+- label: GTIN
+  value: '850059643037'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 41.5 IN
+- label: Length
+  value: 9.5 IN
+- label: Width
+  value: 6.0 IN
+- label: Best For
+  value: Hard Floor
+- label: Replacement Filter
+  value: HEPA Filter
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bdsv1-blk-az
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BDSV1-BLK-AZ
+sources:
+- blackanddecker-auto-bdsv1-blk-az
+- blackanddecker-auto-catalogue
+status: stub

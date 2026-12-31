@@ -1,0 +1,36 @@
+kind: model
+tier: A
+id: rugdoctor-pro-deep
+brand: rugdoctor
+name: Rug Doctor Pro Deep
+model_number:
+  v: Pro Deep
+  conf: high
+  note: Pro Deep is the product name. The manual covers several model numbers, so this entry leaves the variant unspecified.
+  quote: '    Designed with convenience and effectiveness in mind, the Pro Deep Carpet Cleaner helps you'
+  src: rugdoctor-pro-deep-manual-20261224
+  loc: line 42
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  conf: high
+  quote: '    Designed with convenience and effectiveness in mind, the Pro Deep Carpet Cleaner helps you'
+  src: rugdoctor-pro-deep-manual-20261224
+  loc: line 42
+sources:
+- rugdoctor-pro-deep-manual-20261224
+status: stub
+family: rugdoctor-pro-deep-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Empty the tanks
+  steps:
+  - Empty both the clean and dirty tanks immediately after each use.
+  refs:
+  - src: rugdoctor-pro-deep-manual-20261224
+    loc: line 168
+    quote: '  › DO NOT leave water in clean or dirty water tank when not in use. Immediately empty clean and dirty water'
+  - src: rugdoctor-pro-deep-manual-20261224
+    loc: line 169
+    quote: '    tank after each use.'

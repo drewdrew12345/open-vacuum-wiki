@@ -1,0 +1,121 @@
+kind: model
+tier: A
+id: bissell-4015
+brand: bissell
+name: BISSELL Little Green Mini Cordless Portable Carpet Cleaner 4015
+model_number:
+  src: bissell-wb-us-guide-4014-20261106
+  loc: line 6
+  quote: MODELS 4014, 4015, 4154
+  v: '4015'
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wayback-4015-20260723
+  loc: line 25 and title
+  quote: '4015'
+  conf: high
+subtype: portable_spot
+attachments:
+- name: 4" Tough Stain Tool
+  standard: true
+  part_number:
+    v: '1644632'
+    src: bissell-wayback-4015-20260723
+    loc: line 85, box line 84, model line 25
+    quote: 4" Tough Stain Tool 1644632
+    conf: high
+  ref:
+    src: bissell-wayback-4015-20260723
+    loc: line 85, box line 84, model line 25
+    quote: 4" Tough Stain Tool 1644632
+- name: HydroRinse™ Self-Cleaning Tool Black
+  standard: true
+  part_number:
+    v: '1649570'
+    src: bissell-wayback-4015-20260723
+    loc: line 86, box line 84, model line 25
+    quote: HydroRinse™ Self-Cleaning Tool Black 1649570
+    conf: high
+  ref:
+    src: bissell-wayback-4015-20260723
+    loc: line 86, box line 84, model line 25
+    quote: HydroRinse™ Self-Cleaning Tool Black 1649570
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-4015-20260723
+- bissell-wb-us-guide-4014-20261106
+status: stub
+family: bissell-4015-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  hose_length_ft:
+    v: '4'
+    unit: ft
+    src: bissell-wayback-4015-20260723
+    loc: lines 47 and 48, model line 57
+    quote: Hose Length 4'
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: bissell-wayback-4015-20260723
+    loc: lines 49 and 50, model line 57
+    quote: Charge Time 4 hours
+    conf: high
+  dirty_tank_capacity:
+    v: '13.5'
+    unit: oz
+    src: bissell-wayback-4015-20260723
+    loc: lines 65 and 66, model line 57
+    quote: Dirty Tank Capacity 13.5 oz
+    conf: high
+  clean_tank_capacity:
+    v: '16'
+    unit: oz
+    src: bissell-wayback-4015-20260723
+    loc: lines 67 and 68, model line 57
+    quote: Clean Tank Capacity 16 oz
+    conf: high
+  weight_lb:
+    v: '7'
+    unit: lb
+    src: bissell-wayback-4015-20260723
+    loc: lines 79 and 80, model line 57
+    quote: Weight 7 lbs
+    conf: high
+  runtime_min:
+    v: '20'
+    unit: min
+    src: bissell-wayback-4015-20260723
+    loc: lines 51 and 52, model line 57
+    quote: Run Time Up to 20 minutes
+    conf: high
+maintenance:
+- task: Rinse the tank and hose
+  steps:
+  - Rinse the dirty water tank with warm water. After each use, attach the HydroRinse tool and hold the hose upright. Run the machine and press the trigger for 30 seconds.
+  refs:
+  - src: bissell-wb-us-guide-4014-20261106
+    loc: line 247
+    quote: ' 4. Pour out dirty water and      5. Lower tank back on to machine until it clicks into place and'
+  - src: bissell-wb-us-guide-4014-20261106
+    loc: line 248
+    quote: ' rinse tank with warm water.      lower dirty water tank latch into place.'
+  - src: bissell-wb-us-guide-4014-20261106
+    loc: line 254
+    quote: Use HydroRinse tool to clean out your hose after each use.
+  - src: bissell-wb-us-guide-4014-20261106
+    loc: line 259
+    quote: ' 1. Attach tool to end of hose    2. Hold hose and tool in an'
+  - src: bissell-wb-us-guide-4014-20261106
+    loc: line 260
+    quote: ' grip until it clicks.            upright position with machine'
+  - src: bissell-wb-us-guide-4014-20261106
+    loc: line 261
+    quote: '                                  ON. Hold down trigger for 30'
+  - src: bissell-wb-us-guide-4014-20261106
+    loc: line 262
+    quote: '                                  seconds. Be sure to empty'

@@ -1,0 +1,157 @@
+kind: model
+tier: A
+id: sanitaire-sc7500a
+brand: sanitaire
+name: Sanitaire QUICKBOOST Cordless Upright Vacuum SC7500A
+model_number:
+  v: SC7500A
+  src: sanitaire-sc7500a-guide-20261230-552
+  quote: before conducting maintenance. When using an electrical      model SC7500A
+  conf: medium
+  loc: line 270
+  note: The manufacturer identifies the vacuum in the charger declaration on page 5. Lines 269–270 read Charger for Sanitaire® model SC7500A. The charger itself is SC51A at line 1395.
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: sanitaire-sc7500a-pdp-20261211
+  loc: page title
+  quote: QUICKBOOST™ Cordless Upright Vacuum SC7500A — Sanitaire Commercial
+  conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-manua-ls-brand
+- sanitaire-sc7500a-pdp-20261211
+- sanitaire-sc7500a-guide-20261230-552
+status: stub
+family: sanitaire-sc7500a-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Style CU allergen bags, five-pack
+  part_number:
+    v: '2772'
+    conf: high
+    src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 1383
+    quote: '                                      Sacs anti-allergènes de première qualité de type CU (5 sacs)             2772'
+- kind: belt
+  name: Style C belts, two-pack
+  part_number:
+    v: '2778'
+    conf: high
+    src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 1389
+    quote: '                                      Courroie de type C (2 courroies)                                         2778'
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '1619104'
+    conf: high
+    src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 1411
+    quote: '                                      Cepillo de rodillo                                                     1619104'
+- name: Squeegee
+  category: squeegee
+  part_number:
+    v: '1619107'
+    conf: high
+    src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 1405
+    quote: '                                      Racloir                                                                1619107'
+- name: Battery pack SC50A
+  category: battery
+  part_number:
+    v: SC50A
+    conf: high
+    src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 1400
+    quote: '                                      Bloc-pile                                                         SC50A / SC50B'
+- name: Battery pack SC50B
+  category: battery
+  part_number:
+    v: SC50B
+    conf: high
+    src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 1400
+    quote: '                                      Bloc-pile                                                         SC50A / SC50B'
+maintenance:
+- task: Change the bag at two-thirds full
+  steps:
+  - Replace the bag when it reaches two-thirds full. Snap the lower edge of the green collar into the retainer, then push the tab up until it clicks.
+  refs:
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 375
+    quote: • Change vacuum bags when the
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 376
+    quote: '  bags are 2/3 full to maximize               • Changez les sacs de l’aspirateur lorsque         cuando tengan las 2/3 partes llenas a fin'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 377
+    quote: '  cleaning performance.                         les sacs sont pleins au 2/3 afin de              de optimizar el funcionamiento de'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 841
+    quote: • To install a new bag, slide the
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 842
+    quote: '  bottom of the green bag collar into'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 843
+    quote: '  the bag retainer until it “snaps”                            Snap!'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 844
+    quote: '  into place (Fig. 3).'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 846
+    quote: • Push the bag tab upward until it
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 847
+    quote: '  “snaps” into place on the vacuum (Fig. 4).'
+- task: Inspect the drive belt
+  steps:
+  - Turn the vacuum off and remove its battery before service. Check the belt regularly and replace it if stretched, cracked or slipping excessively.
+  refs:
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 942
+    quote: '   injury from moving parts, turn the vacuum'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 943
+    quote: '   cleaner OFF and remove the battery before'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 944
+    quote: '   servicing or cleaning the vacuum.'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 945
+    quote: '   NOTE: To ensure maximum cleaning'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 946
+    quote: '   efficiency, the belt should be checked'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 947
+    quote: '   regularly to be sure it is in good condition.'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 948
+    quote: '   Check to see if the belt is stretched,'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 949
+    quote: '   cracked, or if excessive slipping is'
+  - src: sanitaire-sc7500a-guide-20261230-552
+    loc: line 950
+    quote: '   occurring. Replace if needed.'
+specs:
+  charge_time_h:
+    v: '2.5'
+    unit: h
+    src: sanitaire-sc7500a-pdp-20261211
+    loc: line 209, heading line 206, page title
+    quote: Charge Time 2.5 hours
+    conf: high
+  cleaning_width_in:
+    v: '13'
+    unit: in
+    src: sanitaire-sc7500a-pdp-20261211
+    loc: line 217, heading line 206, page title
+    quote: Cleaning Width 13"
+    conf: high

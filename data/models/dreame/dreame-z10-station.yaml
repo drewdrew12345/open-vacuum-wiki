@@ -1,0 +1,160 @@
+kind: model
+tier: B
+id: dreame-z10-station
+brand: dreame
+name: Dreame Z10 Station Cordless Stick Vacuum
+model_number:
+  v: Z10 Station
+  src: dreame-gap-products-json
+  loc: store record 8731409285325
+  quote: Dreame Z10 Station Cordless Stick Vacuum
+  conf: medium
+  note: "Product name. The regulatory model code is unconfirmed."
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Cordless
+  src: dreame-gap-products-json
+  loc: store record 8731409285325
+  quote: Dreame Z10 Station Cordless Stick Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 7× 2,900mAh
+    src: dreame-auto-z10-station
+    loc: line 806, model line 802
+    quote: Battery Capacity  7× 2,900mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '65'
+    unit: min
+    src: dreame-auto-z10-station
+    loc: line 807, model line 802
+    quote: Maximum Runtime 65 minutes
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: dreame-auto-z10-station
+    loc: line 810, model line 802
+    quote: Charging Time Approximately 3.5 hours
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '0.5'
+    unit: L
+    src: dreame-auto-z10-station
+    loc: line 812, model line 802
+    quote: Dust Cup Capacity 0.5L
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Z10 Station Cordless Vacuum Cleaner with Auto Empty
+- label: Vacuum Cleaner Rated Power
+  value: 481W
+- label: Dust-Removal Hub Rated Power
+  value: 1050W
+- label: Suction Power
+  value: 150AW
+- label: Vacuum Weight (Handhold Part)
+  value: 1.67kg
+- label: Dust-removal Hub Weight
+  value: 5.27kg
+- label: Dust Bag Capacity
+  value: 2.5L
+- label: Filtration Efficiency
+  value: 99.9%
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/z10-station-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Z10 Station
+sources:
+- dreame-gap-products-json
+- dreame-auto-catalogue
+- dreame-auto-z10-station
+status: partial
+consumables:
+- kind: bag
+  name: Dust bags
+  part_number:
+    v: '20010100000831'
+    src: dreame-gap-products-json
+    loc: store record 8884719485133
+    quote: '20010100000831'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Z10 Station Dust Bags (6-pack)
+    src: dreame-gap-products-json
+    loc: store record 8884719485133
+    quote: Dreame Z10 Station Dust Bags (6-pack)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: '20010100000835'
+    src: dreame-gap-products-json
+    loc: store record 8908341969101
+    quote: '20010100000835'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Z10 Station Filter Kit
+    src: dreame-gap-products-json
+    loc: store record 8908341969101
+    quote: Dreame Z10 Station Filter Kit
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Battery pack
+  category: battery
+  part_number:
+    v: '20010100000834'
+    src: dreame-gap-products-json
+    loc: store record 8888181948621
+    quote: '20010100000834'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Z10 Station Battery Pack'
+- name: Multi-surface brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100000833'
+    src: dreame-gap-products-json
+    loc: store record 8908362678477
+    quote: '20010100000833'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Z10 Station Multi-Surface Brush Roller'
+- name: Soft brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100000832'
+    src: dreame-gap-products-json
+    loc: store record 8908360614093
+    quote: '20010100000832'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Z10 Station Soft Brush Roller'

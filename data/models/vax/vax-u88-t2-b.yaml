@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: vax-u88-t2-b
+brand: vax
+name: Vax U88-T2-B
+model_number:
+  v: U88-T2-B
+  src: vax-lib-u88-t2-b-20261120
+  loc: line 5
+  quote: U88-T2-B
+  conf: high
+  retrieved: '2026-12-18'
+  note: Model code printed on the user-guide cover.
+type: upright
+type_basis:
+  v: upright
+  src: vax-lib-u88-t2-b-20261120
+  loc: lines 5 and 3
+  quote: U88-T2-B
+  conf: high
+  retrieved: '2026-12-18'
+  note: The user-guide cover calls this machine a bagless upright.
+sources:
+- vax-lib-u88-t2-b-20261120
+status: stub
+family: vax-u88-t2-b-family
+inherit_from_family: false
+accuracy: sourced
+region: UK
+specs:
+  voltage_v:
+    v: 220-240
+    unit: V
+    src: vax-lib-u88-t2-b-20261120
+    loc: line 405
+    quote: ' Voltage:         220-240V ~50Hz'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Mains voltage printed for this vacuum.
+  cord_length_ft:
+    v: 7.5
+    unit: m
+    src: vax-lib-u88-t2-b-20261120
+    loc: line 410
+    quote: ' Cord length:     7.5m (approx)'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Cord length printed for this vacuum.
+  dust_cup_capacity:
+    src: vax-lib-u88-t2-b-20261120
+    loc: line 407
+    quote: ' Capacity:        3L (approx)'
+    v: '3'
+    conf: high
+    unit: L
+    note: Approximate capacity.
+  filtration:
+    src: vax-lib-u88-t2-b-20261120
+    loc: line 408
+    quote: ' Filters:         Pleated paper HEPA filter'
+    v: Pleated paper HEPA filter
+    conf: high
+consumables:
+- kind: filter
+  name: Type 4 HEPA filter kit
+  part_number:
+    src: vax-lib-u88-t2-b-20261120
+    loc: line 401
+    quote: ' HEPA filter kit (Type 4): 1-9-126184-00'
+    v: 1-9-126184-00
+    conf: high
+- kind: belt
+  name: Type 1 belt kit
+  part_number:
+    src: vax-lib-u88-t2-b-20261120
+    loc: line 402
+    quote: ' Belt kit (Type 1): 1-1-130669-01'
+    v: 1-1-130669-01
+    conf: high
+maintenance:
+- task: Clean the HEPA filter
+  steps:
+  - Tap off loose dust. If you wash the filter under the tap, let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vax-lib-u88-t2-b-20261120
+    loc: line 255
+    quote: '                                 Firmly tap clean the HEPA filter until no more dust is observed falling out. The HEPA'
+  - src: vax-lib-u88-t2-b-20261120
+    loc: line 256
+    quote: '             Tap!                filter may be washed by running it under the tap. We recommend washing it once a'
+  - src: vax-lib-u88-t2-b-20261120
+    loc: line 257
+    quote: '                                 month or when suction appears reduced. Always allow to air dry for 24 hours before'
+  - src: vax-lib-u88-t2-b-20261120
+    loc: line 258
+    quote: '                                 replacing into the vacuum.'

@@ -1,0 +1,91 @@
+kind: model
+tier: B
+id: numatic-rsb150nxh
+brand: numatic
+name: Numatic RSB150NXH
+model_number:
+  v: RSB150NXH
+  src: numatic-auto-rsb150nxh
+  loc: JSON-LD
+  quote: 'title: RSB150NXH'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: backpack
+type_basis:
+  v: Rucksack Vacuum
+  src: numatic-rsb150nx-manual
+  loc: p.1
+  quote: NUMATIC RUCKSACK VACUUM - BATTERY POWERED /
+  conf: high
+  note: machine type as printed on the cover of the RSB150NX / RSB150H NX World instruction manual (Numatic
+    CDN); wiki type backpack = maker's 'rucksack vacuum'
+region: UK/EU
+specs:
+  dimensions:
+    v: 330 mm x 330 mm x 570 mm
+    src: numatic-auto-rsb150nxh
+    loc: spec table
+    quote: 'Dimensions: 330 mm x 330 mm x 570 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-rsb150nxh
+    loc: spec table
+    quote: 'Filter Type: Tritex'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '80'
+    unit: min
+    src: numatic-auto-rsb150nxh
+    loc: spec table
+    quote: 'Runtime: Lo 80 mins / Hi 50 mins'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Lo figure ('Lo 80 mins / Hi 50 mins')
+  weight_kg:
+    v: '8.6'
+    unit: kg
+    src: numatic-auto-rsb150nxh
+    loc: spec table
+    quote: 'Weight: 8.6 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  charge_time_h:
+    v: '2'
+    unit: h
+    src: numatic-auto-rsb150nxh
+    loc: spec table
+    quote: 'Recharge Time: 80% = 1 Hour / 100% = 2 Hour'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: to 100% ('80% = 1 Hour / 100% = 2 Hour')
+listed_attributes:
+- label: Power
+  value: 36 V
+- label: Suction
+  value: 1896 mm
+- label: Capacity
+  value: 5 L
+- label: Vacuum Motor
+  value: 1 x 350 W
+- label: Weight Without Accessories
+  value: 7.3 kg
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/rsb150nxh/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - RSB150NXH
+sources:
+- numatic-auto-rsb150nxh
+- numatic-rsb150nx-manual
+status: partial

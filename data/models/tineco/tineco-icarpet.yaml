@@ -1,0 +1,70 @@
+kind: model
+id: tineco-icarpet
+brand: tineco
+family: tineco-icarpet-series
+name: Tineco iCARPET series
+model_number:
+  v: iCARPET
+  src: tineco-us-icarpet-20261210
+  loc: line 87
+  quote: Featuring HeatedWash and PowerDry technology, Tineco iCarpet dramatically reduces dry time - area is completely dry and ready to use in just 5 passes
+  conf: high
+type: carpet_cleaner
+subtype: upright_extractor
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 173
+    quote: '                        Mesh Filter'
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Sponge Filter
+  standard_fit:
+    src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 452
+    quote: '                                                             20   Sponge Filter'
+    v: Sponge Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the dirty tank and filters
+  steps:
+  - Empty the dirty tank and rinse its interior, lid, float and mesh filter. Remove and wash the sponge filter after each use.
+  refs:
+  - src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 609
+    quote: '     3.Pull up the tank lid and mesh filter to empty              Fig.D-12'
+  - src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 610
+    quote: '       the DWT. Use the cleaning tool to remove                 5.Clean the the bristle after each use with the'
+  - src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 611
+    quote: '       remaining debris. Rinse the inside of the DWT              cleaning tool.'
+  - src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 612
+    quote: '       & tank lid & floater & mesh filter and place back          Fig.D-13'
+  - src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 619
+    quote: '     Sponge Filter                                                accessory brush.'
+  - src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 620
+    quote: '     1.Remove the DWT, take the filter out and wash               Fig.D-15'
+  - src: tineco-p4-cl2043a-01-a-02-icarpet
+    loc: line 622
+    quote: '       it after each use.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2043a-01-a-02-icarpet
+- tineco-us-icarpet-20261210
+status: stub
+todo:
+- "Specifications for this exact model are unconfirmed."
+cleaning_methods: []

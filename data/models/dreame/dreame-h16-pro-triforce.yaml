@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: dreame-h16-pro-triforce
+brand: dreame
+family: dreame-h16-pro-triforce-family
+name: "Dreame H16 Pro TriForce"
+model_number:
+  v: "H16 Pro TriForce"
+  src: dreame-manual-h16-pro-triforce-20261218
+  loc: "line 1"
+  quote: "H16 Pro TriForce"
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Wet and Dry Vacuum"
+  src: dreame-manual-h16-pro-triforce-20261218
+  loc: "lines 1 and 2"
+  quote: "H16 Pro TriForce"
+  conf: high
+sources:
+- dreame-manual-h16-pro-triforce-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    src: dreame-manual-h16-pro-triforce-20261218
+    loc: line 534
+    quote: '       remove the filter, and rinse   floating dust on the filter   filter, reinstall it into the'
+    v: filter
+    conf: high
+maintenance:
+- task: Clean the tank filter
+  steps:
+  - Tap the filter gently to clear dust. If dirty, rinse it with water. Dry it completely before putting it back in the used water tank lid.
+  refs:
+  - src: dreame-manual-h16-pro-triforce-20261218
+    loc: line 533
+    quote: '       1. Pour dirty water out,       2. Gently knock off the       3. After fully drying the'
+  - src: dreame-manual-h16-pro-triforce-20261218
+    loc: line 534
+    quote: '       remove the filter, and rinse   floating dust on the filter   filter, reinstall it into the'
+  - src: dreame-manual-h16-pro-triforce-20261218
+    loc: line 535
+    quote: '       tank and tank cover with       surface. When the filter is   used water tank cover.'
+  - src: dreame-manual-h16-pro-triforce-20261218
+    loc: line 536
+    quote: '       clean water.                   dirty and needs washing,      Insert used water tank'
+  - src: dreame-manual-h16-pro-triforce-20261218
+    loc: line 537
+    quote: '                                      rinse it with water.          cover into the tank.'

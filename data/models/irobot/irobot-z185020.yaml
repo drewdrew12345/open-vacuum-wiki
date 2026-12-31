@@ -1,0 +1,75 @@
+kind: model
+tier: A
+id: irobot-z185020
+brand: irobot
+family: irobot-z185020
+name: iRobot Roomba Max 875 Combo robot + AutoWash dock Z185020
+model_number:
+  v: Z185020
+  src: irobot-us-z185020-20261120-20261209
+  quote: 'Item # Z185020 z185020'
+  conf: high
+  loc: line 98
+type: robot
+type_basis:
+  v: robot
+  src: irobot-us-z185020-20261120
+  loc: line 113 and title
+  quote: 'Item # Z185020 z185020'
+  conf: high
+region: US
+specs:
+  dimensions:
+    v: 14.17 (L) x 14.02 (W) x 3.93 (H)
+    unit: in
+    src: irobot-us-z185020-20261120
+    loc: line 231, model line 113
+    quote: 'Robot Dimensions (in): 14.17 (L) x 14.02 (W) x 3.93 (H)'
+    conf: high
+  battery:
+    v: 5000mAh NCM
+    src: irobot-us-z185020-20261120
+    loc: line 232, model line 113
+    quote: 'Battery Type: 5000mAh NCM'
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-us-z185020-20261120-20261209
+    loc: line 242, answer to line 241
+    quote: 'A: Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contacts & brushes, and change the filter, brushes, and mop roller every 3-6 months.'
+- task: Replace the filter, brushes and mop roller
+  steps:
+  - Fit a new filter, brushes and mop roller every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4861293-20261230
+- irobot-part-4860283-20261230
+- irobot-us-z185020-20261120
+- irobot-wayback-z185020-20260903
+- irobot-us-z185020-20261120-20261209
+status: stub
+consumables:
+- kind: filter
+  name: Filter, 3 per pack
+  part_number:
+    v: '4861293'
+    src: irobot-part-4861293-20261230
+    loc: line 95, fit name line 129
+    quote: 'Item # 4861293 4861293'
+    conf: high
+parts:
+- name: Edge-sweeping side brush, 3 per pack
+  category: other
+  part_number:
+    v: '4860283'
+    src: irobot-part-4860283-20261230
+    loc: line 93, fit name line 126
+    quote: 'Item # 4860283 4860283'
+    conf: high

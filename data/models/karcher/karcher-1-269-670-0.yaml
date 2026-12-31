@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: karcher-1-269-670-0
+brand: karcher
+name: Kärcher RCV 2 1.269-670.0
+model_number:
+  v: 1.269-670.0
+  src: karcher-at-12696700-20261211
+  quote: 'Artikelnummer: 1.269-670.0'
+  conf: medium
+  loc: line 58
+type: robot
+sources:
+- karcher-int-12696700
+- karcher-at-12696700-20261211
+- karcher-accessory-22696700-at-20261230
+- karcher-accessory-22696710-at-20261230
+- karcher-accessory-22696720-at-20261230
+- karcher-accessory-22696730-at-20261230
+status: stub
+family: karcher-1-269-670-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '330'
+    unit: min
+    src: karcher-int-12696700
+    loc: line 155, model line 118
+    quote: Battery charging time (min)       330
+    conf: high
+  battery:
+    v: Lithium-ion battery
+    src: karcher-int-12696700
+    loc: line 156, model line 118
+    quote: Battery type       Lithium-ion battery
+    conf: high
+  suction_pa:
+    v: '4000'
+    unit: Pa
+    src: karcher-int-12696700
+    loc: line 162, model line 118
+    quote: Suction Power (Pa)       4000
+    conf: high
+consumables:
+- kind: mop_pad
+  name: Mopping cloths, 2 per pack
+  part_number:
+    v: 2.269-670.0
+    src: karcher-accessory-22696700-at-20261230
+    loc: line 55, device list 1.269-670.0
+    quote: 'Artikelnummer: 2.269-670.0'
+    conf: high
+- kind: filter
+  name: Filter inserts, 2 per pack
+  part_number:
+    v: 2.269-673.0
+    src: karcher-accessory-22696730-at-20261230
+    loc: line 55, device list 1.269-670.0
+    quote: 'Artikelnummer: 2.269-673.0'
+    conf: high
+parts:
+- name: Main brush
+  category: other
+  part_number:
+    v: 2.269-671.0
+    src: karcher-accessory-22696710-at-20261230
+    loc: line 55, device list 1.269-670.0
+    quote: 'Artikelnummer: 2.269-671.0'
+    conf: high
+- name: Side brushes, 2 per pack
+  category: other
+  part_number:
+    v: 2.269-672.0
+    src: karcher-accessory-22696720-at-20261230
+    loc: line 55, device list 1.269-670.0
+    quote: 'Artikelnummer: 2.269-672.0'
+    conf: high

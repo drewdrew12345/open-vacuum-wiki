@@ -1,0 +1,55 @@
+kind: model
+tier: A
+id: roborock-h60-pro
+brand: roborock
+name: Roborock H60 Pro Cordless Stick Vacuum Cleaner
+model_number:
+  v: H60 Pro
+  src: roborock-live-h60-pro-20261211
+  loc: line 318
+  quote: Powered by a maximum suction of 170AW1, the Roborock H60 Pro effortlessly lifts dirt, dust, and debris from both carpets and hard floors. TÜV Rheinland-certified2 for performance, it delivers a deep, thorough clean every time.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: roborock-live-h60-pro-20261211
+  loc: page title
+  quote: Roborock H60 Pro Cordless Stick Vacuum Cleaner | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '7.72'
+    unit: lb
+    src: roborock-auto-h60-pro
+    loc: line 374, heading line 371, store record 7811801677942
+    quote: 'Product Weight: 7.72 lbs'
+    conf: high
+  battery:
+    v: 2500 mAh × 8
+    src: roborock-auto-h60-pro
+    loc: line 376, heading line 371, store record 7811801677942
+    quote: 'Battery Type: 2500 mAh × 8'
+    conf: high
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 29.65 × 12.32 × 7.09 inches
+- label: Box Weight
+  value: 13.23 ± 0.66 lbs
+- label: Vacuum Dimensions
+  value: 9.84 × 11.54 × 45.12 inches
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-h60-pro
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - H60 Pro
+sources:
+- roborock-auto-catalogue
+- roborock-auto-h60-pro
+- roborock-live-h60-pro-20261211
+status: stub
+family: roborock-h60-pro-family
+inherit_from_family: false
+accuracy: sourced

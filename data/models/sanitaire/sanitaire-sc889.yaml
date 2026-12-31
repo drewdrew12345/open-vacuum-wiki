@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: sanitaire-sc889
+brand: sanitaire
+name: Sanitaire Quiet Clean SC889
+model_number:
+  v: SC889
+  src: sanitaire-ug-sc889-20261211
+  loc: line 8
+  quote: Series SC889
+  conf: high
+  note: Model number as printed on this line of the OEM document.
+type: upright
+sources:
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-ug-sc889-20261211
+status: stub
+type_basis:
+  v: upright
+  src: sanitaire-ug-sc889-20261211
+  loc: lines 8 and 558
+  quote: Series SC889
+  conf: high
+  note: The model line and the form line are on this model's own sheet.
+family: sanitaire-sc889-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Belt pack, two belts
+  part_number:
+    src: sanitaire-ug-sc889-20261211
+    loc: line 1291
+    quote: '                                      Courroie (2 courroies)                                                   67100'
+    v: '67100'
+    conf: high
+- kind: bag
+  name: Style ST premium allergen bags, five per pack
+  part_number:
+    src: sanitaire-ug-sc889-20261211
+    loc: line 1296
+    quote: '                                      Sacs anti-allergènes de première qualité de type ST (5 sacs)            63213B'
+    v: 63213B
+    conf: high
+parts:
+- category: other
+  name: Replaceable brush strips
+  part_number:
+    src: sanitaire-ug-sc889-20261211
+    loc: line 1301
+    quote: '                                      Bande de poils de brossage remplaçable                                  52282A'
+    v: 52282A
+    conf: high
+- category: brush_roll
+  name: VibraGroomer II brush roll
+  part_number:
+    src: sanitaire-ug-sc889-20261211
+    loc: line 1306
+    quote: '                                      Cylindre brosseur – VibraGroomer II (VGII)                              53270A'
+    v: 53270A
+    conf: high
+specs:
+  voltage_v:
+    src: sanitaire-ug-sc889-20261211
+    loc: line 238
+    quote: 120-volt circuit and has a grounding plug                semblable à celle qui est illustrée sur la              120 V nominales y tiene un enchufe para
+    v: '120'
+    conf: high
+    unit: V
+maintenance:
+- task: Inspect the belt
+  steps:
+  - Check the belt for wear and replace it when worn.
+  refs:
+  - src: sanitaire-ug-sc889-20261211
+    loc: line 397
+    quote: '                                                      BEFORE EACH USE                         MODELS WITH DUST CUP                        BELT CONDITION                                   MOTEUR BRUYANT'
+  - src: sanitaire-ug-sc889-20261211
+    loc: line 398
+    quote: '                                                  Empty cloth / disposable dust                  Empty dust cup before                   Check belt for signs                           Si vous entendez des sons'
+  - src: sanitaire-ug-sc889-20261211
+    loc: line 399
+    quote: '                                                      bag if 2/3 or more full.                     and after each use.                   of wear and replace.                      inhabituels ou si vous constatez de'

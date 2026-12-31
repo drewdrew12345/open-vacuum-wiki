@@ -1,0 +1,152 @@
+kind: model
+tier: B
+id: numatic-jvp180
+brand: numatic
+name: Numatic James JVP180
+model_number:
+  v: JVP180
+  src: numatic-auto-jvp180
+  loc: page title
+  quote: James JVP180
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Hi-Line
+  src: numatic-auto-jvp180
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > HomeCare > Hi-Line > James'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Hi-Line' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-jvp180
+    loc: line 146, heading line 144, page title
+    quote: Power Cord      10 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '6'
+    unit: kg
+    src: numatic-auto-jvp180
+    loc: line 147, heading line 144, page title
+    quote: Weight      6 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 340 mm x 365 mm x 360 mm
+    src: numatic-auto-jvp180
+    loc: line 150, heading line 144, page title
+    quote: Dimensions      340 mm x 365 mm x 360 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-jvp180
+    loc: line 151, heading line 144, page title
+    quote: Filter Type      Tritex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 8 L
+- label: Cleaning Range
+  value: 26.4 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/james-jvp180/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - JVP180
+sources:
+- numatic-auto-jvp180
+status: partial
+consumables:
+- kind: filter
+  name: 12" TriTex Filter
+  part_number:
+    v: '604165'
+    quote: '604165'
+    src: numatic-auto-jvp180
+    loc: accessory card 241
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: 12″ TriTex Filter
+    quote: 12″ TriTex Filter
+    src: numatic-auto-jvp180
+    loc: accessory card 241
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-jvp180
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-jvp180
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1CH
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-jvp180
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  part_number:
+    v: '604015'
+    quote: '604015'
+    src: numatic-auto-jvp180
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: NVM-1CH HepaFlo Filter Bags
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-jvp180
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'

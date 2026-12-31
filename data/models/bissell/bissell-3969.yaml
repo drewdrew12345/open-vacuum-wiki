@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: bissell-3969
+brand: bissell
+name: BISSELL Little Green Proheat Pet Portable Carpet Cleaner 3969
+model_number:
+  v: '3969'
+  src: bissell-3969-oem-20261210
+  loc: line 26
+  quote: Model No. 3969
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-3969-oem-20261210
+  loc: page title
+  quote: Little Green® ProHeat® Pet Portable Carpet Cleaner 3969
+  conf: high
+subtype: portable_spot
+sources:
+- bissell-auto-sitemap
+- bissell-3969-oem-20261210
+- bissell-guide-79-d3f43870d4-20261230
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: bissell-3969-family
+specs:
+  cord_length_ft:
+    v: '15'
+    unit: ft
+    src: bissell-3969-oem-20261210
+    loc: lines 45 and 46, model line 55
+    quote: Power Cord Length 15'
+    conf: high
+  hose_length_ft:
+    v: '4.8'
+    unit: ft
+    src: bissell-3969-oem-20261210
+    loc: lines 49 and 50, model line 55
+    quote: Hose Length 4.8'
+    conf: high
+  dirty_tank_capacity:
+    v: '27'
+    unit: oz
+    src: bissell-3969-oem-20261210
+    loc: lines 63 and 64, model line 55
+    quote: Dirty Tank Capacity 27 oz.
+    conf: high
+  clean_tank_capacity:
+    v: '32'
+    unit: oz
+    src: bissell-3969-oem-20261210
+    loc: lines 65 and 66, model line 55
+    quote: Clean Tank Capacity 32 oz.
+    conf: high
+  weight_lb:
+    v: '9.7'
+    unit: lb
+    src: bissell-3969-oem-20261210
+    loc: lines 77 and 78, model line 55
+    quote: Weight 9.7 lbs
+    conf: high
+maintenance:
+- task: Empty the dirty water tank
+  steps:
+  - At the MAX line, tilt the tank out and lift the lid. Pour out the wastewater, rinse the tank and refit the lid.
+  refs:
+  - src: bissell-guide-79-d3f43870d4-20261230
+    loc: line 275
+    quote: ' 1. Empty dirty water tank        2. Tilt and pull away dirty   3. Pull up on dirty tank lid to'
+  - src: bissell-guide-79-d3f43870d4-20261230
+    loc: line 276
+    quote: ' when “MAX” full line is          water tank to remove from     remove.'
+  - src: bissell-guide-79-d3f43870d4-20261230
+    loc: line 277
+    quote: ' reached. Do not allow water      machine.'
+  - src: bissell-guide-79-d3f43870d4-20261230
+    loc: line 288
+    quote: ' 4. Pour out dirty water and      5. Reinstall tank lid.        6. To reinstall tank, tilt and'
+  - src: bissell-guide-79-d3f43870d4-20261230
+    loc: line 289
+    quote: ' rinse tank.                                                    rotate tank back into place.'

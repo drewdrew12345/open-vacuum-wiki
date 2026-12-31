@@ -1,0 +1,193 @@
+brand: vorwerk
+note: 'Family checklist for Vorwerk Kobold / Folletto (brand id vorwerk). Built 2026-11-05 from Vorwerk''s
+  own Kobold Zeitstrahl 1930-heute PDF and Presseinformation (vorwerk.com; robots.txt allows the identified
+  crawler), the Vorwerk Group Kobold/Folletto timeline and history pages (vorwerk-group.com), the Manua.ls
+  Vorwerk and Kobold manual indexes (VT300, VC100), and Wikipedia for discovery cross-check. Folletto
+  is the Italian name for the same Kobold machines (one row per machine). Accessories (ET/EB/PB/MP/MR/FD/TD/CD/VTF
+  electric brushes, polishers, nozzles), the VG100 window cleaner, Thermomix, and the VK7 Titanium Limited
+  Edition colourway are skipped. ManualsLib returned HTTP 404 for /brand/vorwerk.html (skipped, not bypassed).
+  Every new row is Tier C (number/name only). Types only where a contiguous quote names the machine: Bodenstaubsauger
+  -> canister (VK 240), Saugroboter / robot vacuum cleaner -> robot (VR200, VR7), Saugwischer -> wet_clean
+  (SP600, SP7), cordless handheld vacuum cleaner -> handheld (VM7). Corded Kobold Handstaubsauger that
+  take an electric-brush tube/wand stay unknown (the maintainer: handheld = exclusively handheld with no wand);
+  existing VK150/VK200/VK7 pages are left unchanged.'
+sources:
+  vorwerk-kobold-zeitstrahl:
+    kind: maker_document
+    era: both
+    url: https://www.vorwerk.com/de/de/c/dam-home/newsroom/downloads/kobold/Kobold-Zeitstrahl-1930-heute.pdf
+  vorwerk-kobold:
+    kind: maker_document
+    era: both
+    url: https://www.vorwerk-group.com/en/culinary-cleaning/kobold-folletto
+  vorwerk-kobold-pr:
+    kind: maker_document
+    era: both
+    url: https://www.vorwerk.com/de/de/c/dam-home/newsroom/downloads/kobold/Presseinformation_Kobold_Erfolgsgeschichte.pdf
+  vorwerk-history:
+    kind: maker_document
+    era: both
+    url: https://www.vorwerk-group.com/en/who-we-are/our-history
+  manua-ls-vorwerk:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/vorwerk
+  manua-ls-kobold:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/kobold
+  wp-vorwerk:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Vorwerk_(company)
+families:
+- family: Early Kobold (1930-1950s)
+  models:
+  - model: Model 30
+    name: Vorwerk Kobold Model 30
+    src: vorwerk-kobold
+  - model: Kobold 32
+    name: Vorwerk Kobold 32
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 33
+    name: Vorwerk Kobold 33
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 35
+    name: Vorwerk Kobold 35
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 38
+    name: Vorwerk Kobold 38
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 52
+    name: Vorwerk Kobold 52
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 53
+    name: Vorwerk Kobold 53
+    src: vorwerk-kobold-zeitstrahl
+- family: Numbered Kobold (1958-1990s)
+  models:
+  - model: Kobold 114
+    name: Vorwerk Kobold 114
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 116
+    name: Vorwerk Kobold 116
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 117
+    name: Vorwerk Kobold 117
+    src: vorwerk-kobold-zeitstrahl
+  - model: VK118
+    name: Vorwerk Kobold VK118
+    src: vorwerk-kobold
+  - model: Kobold 119
+    name: Vorwerk Kobold 119
+    src: vorwerk-kobold-zeitstrahl
+  - model: VK120
+    name: Vorwerk Kobold VK120
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 121
+    name: Vorwerk Kobold 121
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 122
+    name: Vorwerk Kobold 122
+    src: vorwerk-kobold-zeitstrahl
+  - model: VK130
+    name: Vorwerk Kobold VK130
+    src: vorwerk-kobold
+  - model: Kobold 131
+    name: Vorwerk Kobold 131
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 135
+    name: Vorwerk Kobold 135
+    src: vorwerk-kobold-zeitstrahl
+  - model: Kobold 136
+    name: Vorwerk Kobold 136
+    src: vorwerk-kobold-zeitstrahl
+- family: VK Handstaubsauger
+  models:
+  - model: VK140
+    name: Vorwerk Kobold VK140
+    src: vorwerk-kobold-zeitstrahl
+  - model: VK150
+    name: Vorwerk Kobold VK150
+    src: vorwerk-kobold-zeitstrahl
+  - model: VK200
+    name: Vorwerk Kobold VK200
+    src: vorwerk-kobold
+  - model: VK7
+    name: Vorwerk Kobold VK7
+    src: vorwerk-kobold
+- family: Tiger / Bodenstaubsauger
+  models:
+  - model: VK 240
+    name: Vorwerk Kobold VK 240
+    src: vorwerk-kobold-zeitstrahl
+    type: canister
+  - model: Tiger 250
+    name: Vorwerk Kobold Tiger 250
+    src: vorwerk-kobold-zeitstrahl
+  - model: Tiger 251
+    name: Vorwerk Kobold Tiger 251
+    src: vorwerk-kobold-zeitstrahl
+  - model: Tiger 252
+    name: Vorwerk Kobold Tiger 252
+    src: vorwerk-kobold-zeitstrahl
+  - model: Tiger 260
+    name: Vorwerk Kobold Tiger 260
+    src: vorwerk-kobold-zeitstrahl
+- family: Cordless VB / VC / VM / VT
+  models:
+  - model: VB100
+    name: Vorwerk Kobold VB100
+    src: vorwerk-kobold
+  - model: VC100
+    name: Vorwerk Kobold VC100
+    src: manua-ls-kobold
+  - model: VM7
+    name: Vorwerk Kobold VM7
+    src: vorwerk-kobold
+    type: handheld
+  - model: VT270
+    name: Vorwerk Kobold VT270
+    src: vorwerk-kobold-zeitstrahl
+  - model: VT300
+    name: Vorwerk Kobold VT300
+    src: manua-ls-vorwerk
+- family: VR robots
+  models:
+  - model: VR100
+    name: Vorwerk Kobold VR100
+    src: vorwerk-kobold-zeitstrahl
+  - model: VR200
+    name: Vorwerk Kobold VR200
+    src: vorwerk-kobold-zeitstrahl
+    type: robot
+  - model: VR300
+    name: Vorwerk Kobold VR300
+    src: vorwerk-kobold-zeitstrahl
+  - model: VR7
+    name: Vorwerk Kobold VR7
+    src: vorwerk-kobold
+    type: robot
+- family: SP Saugwischer
+  models:
+  - model: SP520
+    name: Vorwerk Kobold SP520
+    src: vorwerk-kobold-zeitstrahl
+  - model: SP530
+    name: Vorwerk Kobold SP530
+    src: vorwerk-kobold-zeitstrahl
+  - model: SP600
+    name: Vorwerk Kobold SP600
+    src: vorwerk-kobold-zeitstrahl
+    type: wet_clean
+  - model: SP7
+    name: Vorwerk Kobold SP7
+    src: vorwerk-kobold-zeitstrahl
+    type: wet_clean
+skipped:
+- ET / EB / PB / MP / MR / FD / TD / CD / VTF / PL / VF / PBB / SPB / airumo accessories and consumables
+  (not vacuum machines)
+- VG100 Fensterreiniger (window cleaner; out of vacuum-machine scope for coverage 1)
+- Thermomix kitchen appliances (not vacuums)
+- VK7 Titanium Limited Edition (colourway of VK7; grouped under VK7)
+- ManualsLib brand/vorwerk.html HTTP 404 (skipped, not bypassed)

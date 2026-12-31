@@ -1,0 +1,100 @@
+kind: model
+id: eufy-clean-l60-hybrid
+brand: eufy
+family: eufy-clean-l60-hybrid
+name: eufy Clean L60 Hybrid
+model_number:
+  v: L60 Hybrid
+  src: eufy-clean-l60-hybrid-manual-en
+  loc: line 1
+  quote: 1. About Your L60 Hybrid
+  conf: high
+type: robot
+subtype: robot_vacuum
+aliases:
+- v: T2268
+  src: eufy-clean-l60-hybrid-manual-en
+  loc: line 639
+  quote: '                                  of RoboVac: 2.4GHz for L60 Hybrid (T2268)'
+  conf: high
+specs:
+  battery:
+    v: '2500'
+    unit: mAh
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 676
+    quote: '                                                                     14.4VDC, Rated Capacity: 2500 mAh, 36Wh /'
+    conf: high
+    note: Rated battery capacity.
+  battery_wh:
+    v: '36'
+    unit: Wh
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 676
+    quote: '                                                                     14.4VDC, Rated Capacity: 2500 mAh, 36Wh /'
+    conf: high
+  bin_capacity:
+    v: '350'
+    unit: ml
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 682
+    quote: '                                         Dust Box Capacity           350ml'
+    conf: high
+  wifi_band:
+    v: '2.4'
+    unit: GHz
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 639
+    quote: '                                  of RoboVac: 2.4GHz for L60 Hybrid (T2268)'
+    conf: high
+  mapping:
+    v: Quick mapping
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 358
+    quote: Quick mapping helps RoboVac to learn the correct learning path and the environment of your home easily. A floor
+    conf: high
+sources:
+- eufy-clean-l60-hybrid-manual-en
+status: stub
+tier: A
+consumables:
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 460
+    quote: '  Filter                                Once a week                            Every 3 months'
+    v: Filter
+    conf: high
+  interval:
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 460
+    quote: '  Filter                                Once a week                            Every 3 months'
+    v: 3 months
+    conf: high
+- kind: mop_pad
+  name: Mopping Cloth
+  standard_fit:
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 457
+    quote: '  Mopping Cloth                         After each use'
+    v: Mopping Cloth
+    conf: high
+  interval:
+    src: eufy-clean-l60-hybrid-manual-en
+    loc: line 456
+    quote: '                                                                               Every 3-6 months'
+    v: 3-6 months
+    conf: high
+    note: Sooner if visibly worn.
+maintenance:
+- task: Maintain the filter and rolling brush
+  steps:
+  - Clean the filter weekly and replace it every three months. Clean the rolling brush weekly and replace it every six to twelve months.
+  refs:
+  - src: eufy-clean-l60-hybrid-manual-en
+    loc: line 460
+    quote: '  Filter                                Once a week                            Every 3 months'
+  - src: eufy-clean-l60-hybrid-manual-en
+    loc: line 469
+    quote: '  Rolling Brush                         Once a week                            Every 6-12 months'

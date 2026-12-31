@@ -1,0 +1,81 @@
+kind: model
+tier: A
+id: hoover-c2401v
+brand: hoover
+name: Hoover Commercial Shoulder Vac Pro Backpack Vacuum C2401V
+model_number:
+  v: C2401V
+  conf: high
+  quote: C2401V
+  src: hoover-us-c2401v-20261211
+  loc: line 331
+type: backpack
+type_basis:
+  v: Backpack Vacuum
+  src: hoover-us-c2401v-20261211
+  loc: line 331 and title
+  quote: C2401V
+  conf: high
+region: US
+listed_attributes:
+- label: Sealed Allergen System
+  value: HEPA
+- label: Tools Included
+  value: Crevice Tool,Dusting Brush,Upholstery Tool
+- label: Accessories Included
+  value: Hard Floor Straight Suction Nozzle
+- label: Motor Warranty
+  value: 2 Year(s)
+- label: Safety Rated
+  value: UL
+- label: Wand
+  value: 'Yes'
+- label: Wand Type
+  value: Metal
+- label: Removable Nozzle
+  value: 'Yes'
+- label: Wand Style
+  value: Telescopic
+- label: Sound Level
+  value: Quiet
+- label: Lightweight
+  value: 'Yes'
+- label: Color
+  value: Black
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/shoulder-vac-pro-commercial-backpack
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - C2401V
+sources:
+- hoover-auto-c2401v
+- hoover-auto-catalogue
+- hoover-us-c2401v-20261211
+status: stub
+family: hoover-c2401v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: hoover-auto-c2401v
+    loc: line 374, model line 334
+    quote: Hose Length5 Ft
+    conf: high
+  weight_lb:
+    v: '9.2'
+    unit: lb
+    src: hoover-auto-c2401v
+    loc: line 378, model line 334
+    quote: Product Weight9.2 Lbs
+    conf: high
+  motor_current_a:
+    v: '8.5'
+    unit: A
+    src: hoover-auto-c2401v
+    loc: line 375, model line 334
+    quote: Motor Amps8.5 Amps
+    conf: high

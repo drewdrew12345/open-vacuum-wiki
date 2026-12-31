@@ -1,0 +1,368 @@
+kind: model
+tier: A
+id: vorwerk-vr7
+brand: vorwerk
+family: vorwerk-vr7-family
+name: Vorwerk Kobold VR7
+model_number:
+  v: VR7
+  src: vorwerk-de-vr7-20261211
+  quote: 'Mehrzonenreinigung: Lege individuelle Reinigungszonen deiner Räume fest oder zeichne Zonen ein, die der VR7 umfahren soll.'
+  conf: high
+  note: model number as printed on the maker's product page
+  loc: line 165
+type: robot
+type_basis:
+  v: Robot
+  src: vorwerk-vr7-guide-20261230-676
+  loc: line 2938
+  quote: '                                abrufbar unter Gerätenamen des VR7 „Vorwerk Robot“ im'
+  conf: high
+region: DE
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vorwerk-kobold
+- vorwerk-de-vr7-20261211
+- vorwerk-vr7-guide-20261230-676
+status: stub
+specs:
+  weight_kg:
+    v: '5'
+    conf: high
+    src: vorwerk-vr7-guide-20261230-676
+    loc: line 2915
+    quote: Gewicht                       ca. 5 kg
+    unit: kg
+    note: Approximate robot weight.
+  sound_dba:
+    v: '72'
+    conf: high
+    src: vorwerk-vr7-guide-20261230-676
+    loc: line 2916
+    quote: Schallleistungspegel          72 dB(A) re 1 pW (auf einem Teppich)
+    unit: dB(A)
+    note: Sound power on carpet, referenced to 1 pW.
+consumables:
+- kind: filter
+  name: Dust bin filter
+  standard_fit:
+    v: Filter des Saugroboters
+    conf: high
+    src: vorwerk-vr7-guide-20261230-676
+    loc: line 193
+    quote: '    16 Absaugöffnung                            22 Filter des Saugroboters'
+- kind: filter
+  name: Robot motor protection filter
+  standard_fit:
+    v: Motorschutzfilter
+    conf: high
+    src: vorwerk-vr7-guide-20261230-676
+    loc: line 194
+    quote: '    17 Bürstenabdeckung                         23 Motorschutzfilter'
+maintenance:
+- task: Empty the dust bin and refit the filter
+  steps:
+  - Press the release in the handhold and lift the bin with its cover. Pull the filter out by its green tab and empty the bin over a wastebasket.
+  - Hook in the right side of the filter first. Snap the left side with the green tab into place. Return the bin to the robot and press the lid fully closed.
+  refs:
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2035
+    quote: '    1. Öffnen Sie den Staubbehälter, indem Sie in die Griffmulde'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2036
+    quote: '       fassen und mit der Hand die Entriegelungstaste drücken (1).'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2037
+    quote: '    2. Entnehmen Sie den Staubbehälter (2) aus dem Saugroboter,'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2038
+    quote: '       indem Sie ihn samt Abdeckung (3) abnehmen.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2039
+    quote: '    3. Entnehmen Sie den Filter (4), indem Sie ihn an der grünen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2040
+    quote: '       Nase des Filterrahmens aus dem Staubbehälter'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2041
+    quote: '       herausziehen. [} 52]'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2042
+    quote: '    4. Entleeren Sie den Staubbehälter über einem Abfallbehälter.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2191
+    quote: '                1. Setzen Sie den Filter (1) in den Staubbehälter (2) ein.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2192
+    quote: '                   Haken Sie den Filter auf der rechten Seite in den'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2193
+    quote: '                   Staubbehälter ein. Rasten Sie danach die linke Seite des'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2194
+    quote: '            1      Filters mit der grünen Nase in den Staubbehälter ein.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2196
+    quote: '                2. Setzen Sie den Staubbehälter (2) mit Filter in den'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2197
+    quote: '                   Saugroboter ein.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2199
+    quote: '                3. Drücken Sie die Abdeckung (3) nach unten, bis sie vollständig'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2200
+    quote: '                   verschlossen ist.'
+- task: Vacuum the bin filter and replace it at least yearly
+  steps:
+  - Pull the filter out by the green tab and vacuum both sides regularly.
+  - Replace it at least once a year or sooner if the filter is damaged, loses its shape or cleaning performance drops.
+  refs:
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2068
+    quote: '                 17.2.4 Filter reinigen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2069
+    quote: '                 Reinigen Sie den Filter in regelmäßigen Abständen.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2070
+    quote: '                 1. Entnehmen Sie den Filter (1), indem Sie ihn an der grünen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2071
+    quote: '             1      Nase (2) des Filterrahmens aus dem Staubbehälter'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2072
+    quote: '                    herausziehen.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2077
+    quote: '                 2. Saugen Sie den Filter von beiden Seiten mit einem'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2078
+    quote: '     3              konventionellen Staubsauger ab (3).'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2083
+    quote: '                 17.2.5 Filter austauschen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2084
+    quote: '                 1. Führen Sie regelmäßige Sichtkontrollen am Filter durch. Falls'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2085
+    quote: '                    der Filter verformt oder beschädigt ist, tauschen Sie diesen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2086
+    quote: '                    aus.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2087
+    quote: '                 2. Tauschen Sie den Filter bei nachlassender'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2088
+    quote: '                    Reinigungsleistung, jedoch mindestens einmal jährlich, aus.'
+- task: Clean the separate motor protection filter
+  steps:
+  - Remove the bin filter first. Press down on the motor filter handles, pull the filter forward and lift it out.
+  - Vacuum both faces or rinse this filter under cold running water. After rinsing, let it dry fully in a warm place for at least 24 hours before refitting. Replace the filter if it is damaged or very dirty.
+  refs:
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2143
+    quote: '                1. Entnehmen Sie den Filter [} 51].'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2144
+    quote: '                2. Fassen Sie den Motorschutzfilter an den Griffen (1) an und'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2145
+    quote: '                   drücken Sie ihn nach unten (2).'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2146
+    quote: '                3. Ziehen Sie den Motorschutzfilter nach vorne (3).'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2147
+    quote: '                4. Ziehen Sie den nach vorne geklappten Motorschutzfilter'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2148
+    quote: '                   nach oben heraus (4).'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2153
+    quote: ' A                 Reinigen Sie den Motorschutzfilter, indem Sie den'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2154
+    quote: '                   Motorschutzfilter von beiden Seiten mit einem Staubsauger'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2155
+    quote: '                   absaugen.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2156
+    quote: '                   Option B'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2157
+    quote: '                   Alternativ können Sie den Motorschutzfilter unter kaltem'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2158
+    quote: ' B                 fließendem Wasser auswaschen. Lassen Sie den'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2159
+    quote: '                   Motorschutzfilter an einem warmen Ort mindestens 24'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2160
+    quote: '                   Stunden vollständig trocknen, bevor Sie ihn wieder in den'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2161
+    quote: '                   Saugroboter einsetzen.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2183
+    quote: '                1. Falls der Motorschutzfilter beschädigt oder extrem'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2184
+    quote: '                   verschmutzt ist, setzen Sie einen neuen ein.'
+- task: Remove hair from the brushes
+  steps:
+  - Stop the robot and turn it over on a soft, level, stable surface. Pull the side brush straight up with both hands and clear the brush and shaft.
+  - Press down on the wheels and slide the cover catches forward. Lift off the cover. Lift the right end of the roller and pull the left end off the axle.
+  - Remove the yellow end cap carefully so the bearing stays in place. Clear hair and lint. Never soak the roller or put it in the dishwasher.
+  - Reverse the removal steps. Fit the cover front first, then press the back into place by the wheels. Check all catches before pressing the side brush back onto its shaft.
+  refs:
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 1984
+    quote: '      • Beenden Sie den Reinigungsbetrieb und legen Sie das Gerät auf dessen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 1985
+    quote: '        Oberseite auf einen stabilen, ebenen Untergrund, bevor Sie mit der'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 1986
+    quote: '        Wartung der Bürsten beginnen.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 1994
+    quote: '      • Reinigen Sie die Rundbürste niemals nass. Verwenden Sie bei Bedarf ein'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 1995
+    quote: '        trockenes oder ggf. nebelfeuchtes Tuch. Die Rundbürste ist weder'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 1996
+    quote: '        spülmaschinen- noch wasserfest.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2206
+    quote: '                1. Legen Sie den Saugroboter umgekehrt auf eine weiche'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2207
+    quote: 1       2          Oberfläche.
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2208
+    quote: '                2. Ziehen Sie die Seitenbürste (1) an den grünen Bürsten (2) mit'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2209
+    quote: '                   zwei Händen nach oben von der Antriebsachse ab.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2210
+    quote: '                3. Entfernen Sie Staub und Schmutz von der Seitenbürste.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2211
+    quote: '                4. Entfernen Sie Flusen, Haare und anderen Schmutz von der'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2212
+    quote: '                   Antriebsachse.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2218
+    quote: '                  6. Stellen Sie sicher, dass die Bürstenabdeckung montiert ist,'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2219
+    quote: '                     bevor Sie die Seitenbürste wieder montieren.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2220
+    quote: '                  7. Drücken Sie die Seitenbürste wieder auf die Antriebsachse in'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2221
+    quote: '                     Position, um sie zu montieren.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2223
+    quote: '                  17.2.10 Rundbürste reinigen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2224
+    quote: '                  Reinigen Sie die Rundbürste, wenn sich Fäden oder Haare darum'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2226
+    quote: '                  gewickelt haben.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2231
+    quote: '                  3. Drücken Sie die Antriebsräder (2) nach unten und drücken Sie'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2232
+    quote: '                     gleichzeitig mit zwei Fingern die Verschlussriegel (3) an'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2233
+    quote: '                     beiden Seiten der Bürstenabdeckung nach vorn, um die'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2234
+    quote: '                     Bürstenabdeckung zu entriegeln.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2236
+    quote: '                  4. Entfernen Sie die Bürstenabdeckung (4). Saugen Sie die'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2237
+    quote: '                     Bürstenabdeckung ab, wenn sie verschmutzt ist.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2238
+    quote: ' 6            5   5. Heben Sie zuerst die rechte Seite der Rundbürste aus dem'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2239
+    quote: '                     Bürstenkanal (5) und ziehen Sie anschließend die linke Seite'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2240
+    quote: '                     von der Achse (6) ab, um die Rundbürste zu entfernen.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2243
+    quote: ' 7                7. Entfernen Sie die gelbe Schutzkappe mit dem metallischen'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2244
+    quote: '                     Aufsatz (7) am linken Ende der Rundbürste. Achten Sie'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2245
+    quote: '                     darauf, dass sich das innenliegende Lager (8) nicht löst.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2247
+    quote: '                  8. Entfernen Sie Flusen, Haare und anderen Schmutz von der'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2248
+    quote: '                     Rundbürste.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2249
+    quote: '                  9. Um die Rundbürste wieder einzusetzen, gehen Sie wie oben'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2250
+    quote: '                     beschrieben in umgekehrter Weise vor.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2251
+    quote: '                  10.Um die Bürstenabdeckung wieder einzusetzen, setzen Sie'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2253
+    quote: '                     diese zuerst vorne (10) ein und dann hinten (9) an den'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2254
+    quote: '                     Rädern.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2255
+    quote: '                  11.Achten Sie darauf, dass alle Verschlussriegel (9 und 10) beim'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2256
+    quote: '                     Einsetzen der Bürstenabdeckung einrasten.'
+- task: Wipe the floor sensors at least every 20 runs
+  steps:
+  - Clean the underside sensors with a cotton swab or a soft, clean cloth after at most 20 cleaning runs. Clean sooner if needed. Keep sharp objects away.
+  refs:
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2279
+    quote: '        • Reinigen Sie die Bodensensoren regelmäßig nach Bedarf – jedoch'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2280
+    quote: '          spätestens nach 20 Reinigungsfahrten.'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2282
+    quote: '                    1. Reinigen Sie die Bodensensoren (1) auf der Unterseite des'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2283
+    quote: '                       Saugroboters mit einem Wattestäbchen oder einem'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2284
+    quote: '                       weichen, sauberen Tuch, niemals jedoch mit spitzen oder'
+  - src: vorwerk-vr7-guide-20261230-676
+    loc: line 2285
+    quote: '                       scharfen Gegenständen.'

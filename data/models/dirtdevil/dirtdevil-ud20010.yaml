@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: dirtdevil-ud20010
+brand: dirtdevil
+name: Dirt Devil Extreme Cyclonic Upright Vacuum UD20010
+model_number:
+  v: 'UD20010'
+  src: dirtdevil-live-ud20010-20261211
+  loc: line 86
+  quote: 'Model #:UD20010'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: dirtdevil-live-ud20010-20261211
+  loc: line 86 and title
+  quote: 'Model #:UD20010'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '9.8'
+    unit: lb
+    src: dirtdevil-auto-ud20010
+    loc: line 121, model line 97
+    quote: Cord Length 20 Ft   Weight 9.8 Lbs
+    conf: high
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: dirtdevil-auto-ud20010
+    loc: line 121, model line 97
+    quote: Cord Length 20 Ft   Weight 9.8 Lbs
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/extreme-cyclonic-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UD20010
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-ud20010
+- dirtdevil-live-ud20010-20261211
+status: stub
+family: dirtdevil-ud20010-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: F43 filter assembly
+  part_number:
+    v: 2PY1105000
+    src: dirtdevil-auto-catalogue
+    loc: store record 7409866277030, fit list
+    quote: 2PY1105000
+    conf: high
+  replacement_name:
+    v: F43 Filter Assembly
+    src: dirtdevil-auto-catalogue
+    loc: store record 7409866277030, fit list
+    quote: F43 Filter Assembly
+    conf: high
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: 1PY1106000
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095982330022, fit list
+    quote: 1PY1106000
+    conf: high
+  replacement_name:
+    v: Foam Filter
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095982330022, fit list
+    quote: Foam Filter
+    conf: high
+- kind: belt
+  name: Style 15 belt
+  part_number:
+    v: 1SN0220001
+    src: dirtdevil-auto-parts-p2-20261102
+    loc: store record 6095982821542, fit list
+    quote: 1SN0220001
+    conf: high
+  replacement_name:
+    v: Belt Style 15
+    src: dirtdevil-auto-parts-p2-20261102
+    loc: store record 6095982821542, fit list
+    quote: Belt Style 15
+    conf: high

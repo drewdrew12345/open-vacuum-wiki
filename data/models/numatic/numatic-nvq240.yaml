@@ -1,0 +1,134 @@
+kind: model
+tier: B
+id: numatic-nvq240
+brand: numatic
+name: Numatic NVQ240
+model_number:
+  v: NVQ240
+  src: numatic-auto-nvq240
+  loc: page title
+  quote: NVQ240
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Industrial Dry Vacuums
+  src: numatic-auto-nvq240
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Industrial Dry Vacuums > NVQ240'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: maker's category only; 'Industrial Dry Vacuums' does not name a machine type and no cached text
+    for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged
+    in truth audit 17)
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-nvq240
+    loc: line 146, model line 128
+    quote: Power Cord      10 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '9.65'
+    unit: kg
+    src: numatic-auto-nvq240
+    loc: line 147, model line 128
+    quote: Weight      9.65 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 360 mm x 370 mm x 415 mm
+    src: numatic-auto-nvq240
+    loc: line 150, model line 128
+    quote: Dimensions      360 mm x 370 mm x 415 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-nvq240
+    loc: line 151, model line 128
+    quote: Filter Type      Tritex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 9 L
+- label: Cleaning Range
+  value: 26.4 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 780 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/nvq240/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NVQ240
+sources:
+- numatic-auto-nvq240
+status: partial
+consumables:
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-nvq240
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-nvq240
+    loc: accessory card 6851
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1CH
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-nvq240
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  part_number:
+    v: '604015'
+    quote: '604015'
+    src: numatic-auto-nvq240
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: NVM-1CH HepaFlo Filter Bags
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-nvq240
+    loc: accessory card 6880
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'

@@ -1,0 +1,114 @@
+kind: model
+id: eufy-clean-l60-ses
+brand: eufy
+family: eufy-clean-l60-ses
+name: eufy Clean L60 SES
+model_number:
+  v: L60 SES
+  src: eufy-clean-l60-ses-manual-en
+  loc: line 1
+  quote: 1. About Your L60 SES (T2277)
+  conf: high
+type: robot
+subtype: robot_vacuum
+aliases:
+- v: T2277
+  src: eufy-clean-l60-ses-manual-en
+  loc: line 1
+  quote: 1. About Your L60 SES (T2277)
+  conf: high
+specs:
+  battery:
+    v: '2600'
+    unit: mAh
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 714
+    quote: '                                       Battery                    2600mAh'
+    conf: high
+  bin_capacity:
+    v: '260'
+    unit: ml
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 719
+    quote: '                                       Dustbin Capacity           260ml'
+    conf: high
+  mapping:
+    v: Quick mapping
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 367
+    quote: Quick mapping helps RoboVac to learn the correct learning path and the environment of your home easily. A floor
+    conf: high
+  threshold_crossing_mm:
+    v: '20'
+    unit: mm
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 729
+    quote: '                                       Climbing Height            20mm'
+    conf: high
+  dimensions:
+    v: 326*102*332
+    unit: mm
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 734
+    quote: '                                       Product Size               326*102*332mm'
+    conf: high
+    note: "Robot only. The dimensions follow the order eufy gives, without labels for the axes."
+  suction_pa:
+    v: 5,000
+    unit: Pa
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 699
+    quote: '                                       Suction Power              5,000Pa'
+    conf: high
+  wifi_band:
+    v: 2.4G/5G
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 704
+    quote: '                                       Wi-Fi Connection           2.4G/5G'
+    conf: high
+    note: Wi-Fi bands.
+  control_method:
+    v: Alexa, Google assistant
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 709
+    quote: '                                       Voice Control              Alexa, Google assistant'
+    conf: high
+    note: Voice control.
+sources:
+- eufy-clean-l60-ses-manual-en
+status: stub
+tier: A
+consumables:
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 464
+    quote: '                  Filter                          Once a week                         Every 3 months'
+    v: Filter
+    conf: high
+  interval:
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 464
+    quote: '                  Filter                          Once a week                         Every 3 months'
+    v: 3 months
+    conf: high
+- kind: bag
+  name: Disposable Dust Bag
+  standard_fit:
+    src: eufy-clean-l60-ses-manual-en
+    loc: line 123
+    quote: ❷   Disposable Dust Bag
+    v: Disposable Dust Bag
+    conf: high
+maintenance:
+- task: Maintain the filter and rolling brush
+  steps:
+  - Clean the filter weekly and replace it every three months. Clean the rolling brush weekly and replace it every six to twelve months.
+  refs:
+  - src: eufy-clean-l60-ses-manual-en
+    loc: line 464
+    quote: '                  Filter                          Once a week                         Every 3 months'
+  - src: eufy-clean-l60-ses-manual-en
+    loc: line 476
+    quote: '              Rolling Brush                       Once a week                        Every 6-12 months'

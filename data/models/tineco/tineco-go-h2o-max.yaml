@@ -1,0 +1,134 @@
+kind: model
+id: tineco-go-h2o-max
+brand: tineco
+family: tineco-go-h2o-max-series
+name: Tineco GO H2O MAX
+model_number:
+  v: GO H2O MAX
+  src: tineco-p4-cl2378-go-h2o-max
+  quote: GO H2O MAX
+  conf: high
+  loc: line 205
+type: wet_clean
+type_basis:
+  v: Floor Washer
+  src: tineco-p4-cl2378-go-h2o-max
+  loc: lines 205 and 2
+  quote: GO H2O MAX
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '140'
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 275
+    quote: '        Rated Power                                140W'
+    conf: high
+    unit: W
+  voltage_v:
+    v: '25.2'
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 273
+    quote: '        Voltage                                    25.2V    2500mAh Li-ion'
+    conf: high
+    unit: V
+  battery:
+    v: '2500'
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 273
+    quote: '        Voltage                                    25.2V    2500mAh Li-ion'
+    conf: high
+    unit: mAh
+  runtime_min:
+    v: '30'
+    conf: high
+    unit: min
+    note: "Approximate run time."
+    quote: '        Running Time                               ~30 mins'
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 277
+  charge_time_h:
+    v: '5'
+    conf: high
+    unit: h
+    quote: '        Charging Time                              5 hrs'
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 279
+  clean_tank_capacity:
+    v: '1.0'
+    conf: high
+    unit: L
+    quote: '        CWT Capacity                               1.0L'
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 283
+  dirty_tank_capacity:
+    v: '0.8'
+    conf: high
+    unit: L
+    quote: '        DWT Capacity                               0.8L'
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 285
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 361
+    quote: '                                       Dry filter and filter net can block large particles and'
+    v: Dry filter
+    conf: high
+  interval:
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 365
+    quote: '                                       * Replace every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 361
+    quote: '                                       Dry filter and filter net can block large particles and'
+    v: filter net
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: charger KL-WA260060-J
+    src: tineco-p4-cl2378-go-h2o-max
+    loc: line 289
+    quote: '     • For use only with charger KL-WA260060-J.'
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues: []
+maintenance:
+- task: Clean the dry filter and replace the roller
+  steps:
+  - Lift out the filter by the recesses at the sides. Rinse it and let it dry completely before refitting it to the dirty tank lid. Replace the filter every six months and the roller every six to eight months.
+  refs:
+  - src: tineco-p4-cl2378-go-h2o-max
+    loc: line 363
+    quote: '                                       * Please install the dry filter before use, or it may lead to weak'
+  - src: tineco-p4-cl2378-go-h2o-max
+    loc: line 365
+    quote: '                                       * Replace every 6 months.'
+  - src: tineco-p4-cl2378-go-h2o-max
+    loc: line 370
+    quote: '                                       Brush Roller'
+  - src: tineco-p4-cl2378-go-h2o-max
+    loc: line 374
+    quote: '                                       *Replace every 6~8 months.'
+  - src: tineco-p4-cl2378-go-h2o-max
+    loc: line 598
+    quote: '     • Grasp recessed area on each side of the dry filter and pull out. Then pull out the floater. Rinse'
+  - src: tineco-p4-cl2378-go-h2o-max
+    loc: line 599
+    quote: '       under running water and must be completely dry before recombining with the lid of the DWT.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2378-go-h2o-max
+status: stub

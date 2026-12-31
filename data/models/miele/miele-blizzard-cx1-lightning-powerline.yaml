@@ -1,0 +1,139 @@
+kind: model
+id: miele-blizzard-cx1-lightning-powerline
+brand: miele
+family: miele-blizzard-cx1-unassigned
+name: Miele Blizzard CX1 Lightning PowerLine
+model_number:
+  v: SKCE0
+  src: miele-fs-10796540-20261206
+  loc: line 14
+  quote: '                                       Product type                                       SKCE0'
+  conf: high
+type: canister
+type_basis:
+  v: canister vacuum cleaners
+  src: miele-fs-10796540-20261206
+  loc: lines 14 and 2
+  quote: '                                       Product type                                       SKCE0'
+  conf: high
+region: US/CA
+variants:
+- label: Obsidian Black
+  number:
+    v: '10796540'
+    src: miele-fs-10796540-20261206
+    loc: line 9
+    quote: '                                       Manufacturer material number                       10796540'
+    conf: high
+  ean:
+    v: '4002515949610'
+    src: miele-fs-10796540-20261206
+    loc: line 4
+    quote: '                                       EAN: 4002515949610 / Material number: 10796540 /'
+    conf: high
+specs:
+  motor_power_w:
+    v: '1200'
+    src: miele-fs-10796540-20261206
+    loc: line 49
+    quote: '                                       Power                                              1200'
+    conf: high
+  weight_lb:
+    v: '19'
+    src: miele-fs-10796540-20261206
+    loc: line 53
+    quote: '                                       Weight in lbs (kg)                                 19 (8.6)'
+    conf: high
+    unit: lb
+  weight_kg:
+    v: '8.6'
+    src: miele-fs-10796540-20261206
+    loc: line 53
+    quote: '                                       Weight in lbs (kg)                                 19 (8.6)'
+    conf: high
+    unit: kg
+  cord_length_ft:
+    v: '21'
+    src: miele-fs-10796540-20261206
+    loc: line 41
+    quote: '                                       Cord length in ft (m)                              21 (6.5)'
+    conf: high
+    unit: ft
+  operating_radius_ft:
+    v: '32'
+    src: miele-fs-10796540-20261206
+    loc: line 40
+    quote: '                                       Operating radius in ft (m)                         32 (10)'
+    conf: high
+    unit: ft
+  dust_cup_capacity:
+    v: '0.07'
+    src: miele-fs-10796540-20261206
+    loc: line 45
+    quote: '                                       Dustbag volume in cu. ft. (l)                      0.07 (2.0)'
+    conf: high
+    unit: cu. ft.
+  filtration:
+    v: HEPA lifetime filter
+    src: miele-fs-10796540-20261206
+    loc: line 44
+    quote: '                                       Exhaust filter                                     HEPA lifetime filter'
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    v: HEPA lifetime filter
+    src: miele-fs-10796540-20261206
+    loc: line 44
+    quote: '                                       Exhaust filter                                     HEPA lifetime filter'
+    conf: high
+parts: []
+inherit_from_family: true
+sources:
+- miele-fs-10796540
+- miele-oi-10609775
+- miele-fs-10796540-20261206
+status: partial
+maintenance:
+- task: Empty the bin and clean the filters
+  steps:
+  - Empty the dust container before it reaches MAX. Rinse the pre-filter and filter frame under cold running water without soap and dry carefully.
+  - Rinse only the outside of the fine dust filter under cold running water. Do not clean the inside or use soap, brushes or sharp objects. Leave the filter to dry for at least 24 hours before refitting.
+  refs:
+  - src: miele-oi-10609775
+    loc: line 520
+    quote:  Empty the dust container before the        der cold running water.
+  - src: miele-oi-10609775
+    loc: line 521
+    quote: '  dust has reached the max marking on        Do not use detergent!'
+  - src: miele-oi-10609775
+    loc: line 522
+    quote: '  the dust container.'
+  - src: miele-oi-10609775
+    loc: line 220
+    quote: ' - Fine dust filter: do not clean the inside of the fine dust fil-'
+  - src: miele-oi-10609775
+    loc: line 221
+    quote: '   ter. Rinse the outside under running cold water. Do not'
+  - src: miele-oi-10609775
+    loc: line 222
+    quote: '   use soap. Do not use any sharp or pointed objects and'
+  - src: miele-oi-10609775
+    loc: line 226
+    quote: '   do not brush the fine dust filter. After cleaning, leave the'
+  - src: miele-oi-10609775
+    loc: line 227
+    quote: '   fine dust filter to dry for a minimum of 24 hours before'
+  - src: miele-oi-10609775
+    loc: line 228
+    quote: '   placing it back in the fine dust container.'
+  - src: miele-oi-10609775
+    loc: line 229
+    quote: ' - Pre-filter / filter frame: clean these parts under running'
+  - src: miele-oi-10609775
+    loc: line 230
+    quote: '   cold water. Do not use soap. Do not use any sharp or'
+  - src: miele-oi-10609775
+    loc: line 231
+    quote: '   pointed objects. Dry these parts carefully after cleaning.'

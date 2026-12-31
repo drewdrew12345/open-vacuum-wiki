@@ -1,0 +1,132 @@
+kind: model
+tier: A
+id: karcher-1-667-291-0
+brand: karcher
+name: 'Kärcher NT 65/2 Ap 1.667-291.0'
+model_number:
+  v: 'NT 65/2 Ap'
+  src: karcher-pi-16672910-en-20261211
+  loc: 'line 2'
+  quote: 'The NT 65/2 Ap is a powerful, 2-motor wet and dry vac for professional applications. The suction power remains nearly constant'
+  conf: high
+aliases:
+- v: 1.667-291.0
+  src: karcher-pi-16672910-en-20261211
+  loc: line 17
+  quote: '                                                                                                                                      NT 65/2 Ap , 1.667-291.0, 2026-11-27'
+  conf: high
+type: wet_dry
+type_basis:
+  v: 'wet and dry'
+  src: karcher-pi-16672910-en-20261211
+  loc: 'line 2'
+  quote: 'The NT 65/2 Ap is a powerful, 2-motor wet and dry vac for professional applications. The suction power remains nearly constant'
+  conf: high
+family: karcher-1-667-291-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-16672910
+- karcher-pi-16672910-en-20261211
+status: stub
+consumables:
+- kind: filter
+  name: Dry flat pleated filter
+  part_number:
+    src: karcher-pi-16672910-en-20261211
+    loc: line 75
+    quote: Dry flat pleated filter, label, suitable for NT      1 6.904-283.0   Dry flat pleated filter made from cellulose fibre material with a label. Suitable for NT 65/2 Ap      
+    v: 6.904-283.0
+    conf: high
+- kind: filter
+  name: Wet and dry PES flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-16672910-en-20261211
+    loc: line 80
+    quote: Wet & Dry flat pleated filter, PES fibre             3 6.904-284.0   Wet & Dry flat pleated filter made from PES fibre material with PTFE coating with a blue label.       
+    v: 6.904-284.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags (5-pack, optional)
+  part_number:
+    src: karcher-pi-16672910-en-20261211
+    loc: line 333
+    quote: Fleece filter bags, 5 Piece(s), NT 65, NT 70, NT   63 2.885-753.0   Tear-resistant fleece filter bags of dust class M, suitable for Kärcher wet and dry vacuum cleaners.   
+    v: 2.885-753.0
+    conf: high
+- kind: filter
+  name: Membrane filter (optional)
+  part_number:
+    src: karcher-pi-16672910-en-20261211
+    loc: line 353
+    quote: Membrane filter, NT 65, NT 70, NT 72, NT 75,       68 6.904-282.0   Polyester needle fleece membrane/fabric filter – BIA-C -, washable up to 40°C, metal fibres for        
+    v: 6.904-282.0
+    conf: high
+- kind: bag
+  name: Paper filter bags (5-pack, optional)
+  part_number:
+    src: karcher-pi-16672910-en-20261211
+    loc: line 336
+    quote: Paper filter bags, 5 Piece(s), NT 48, NT 65, NT    64 6.904-285.0   Premium 3-layer paper filter bags of dust class M, suitable for Kärcher wet and dry vacuum             
+    v: 6.904-285.0
+    conf: high
+- kind: filter
+  name: HEPA-14 flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-16672910-en-20261211
+    loc: line 340
+    quote: 'HEPA-14 (H14) flat pleated filter, dust class H,   65 6.904-364.0   For wet and dry vacuum cleaners: HEPA-14 (H14) flat pleated filter made of high-quality glass fibre '
+    v: 6.904-364.0
+    conf: high
+- kind: bag
+  name: Wet filter bag (optional)
+  part_number:
+    src: karcher-pi-16672910-en-20261211
+    loc: line 343
+    quote: Wet filter bag                                     66 6.904-252.0   Approved for dust class L, general cleaning, wet and dry, tear-resistant.                              
+    v: 6.904-252.0
+    conf: high
+maintenance:
+- task: Wash the membrane filter
+  steps:
+  - If using the optional membrane filter 6.904-282.0, keep the wash temperature at or below 40 °C.
+  refs:
+  - src: karcher-pi-16672910-en-20261211
+    loc: line 353
+    quote: Membrane filter, NT 65, NT 70, NT 72, NT 75,       68 6.904-282.0   Polyester needle fleece membrane/fabric filter – BIA-C -, washable up to 40°C, metal fibres for        
+specs:
+  tank_capacity_gal:
+    v: '65'
+    unit: L
+    src: karcher-int-16672910
+    loc: line 146, model line 120
+    quote: Container capacity (l)       65
+    conf: high
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: karcher-int-16672910
+    loc: line 150, model line 120
+    quote: Cable length (m)       10
+    conf: high
+  sound_dba:
+    v: '73'
+    unit: dB(A)
+    src: karcher-int-16672910
+    loc: line 151, model line 120
+    quote: Sound pressure level (dB(A))       73
+    conf: high
+  weight_kg:
+    v: '20'
+    unit: kg
+    src: karcher-int-16672910
+    loc: line 153, model line 120
+    quote: Weight without accessories (kg)       20
+    conf: high
+  dimensions:
+    v: 600 x 480 x 920
+    unit: mm
+    src: karcher-int-16672910
+    loc: line 154, model line 120
+    quote: Dimensions (L × W × H) (mm)       600 x 480 x 920
+    conf: high

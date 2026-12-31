@@ -1,0 +1,71 @@
+kind: model
+id: dyson-v8
+brand: dyson
+family: dyson-v8
+name: Dyson V8 cordless
+model_number:
+  v: V8
+  src: dyson-v8-manual
+  loc: line 2
+  quote: '                         Dyson V8 logo'
+  conf: high
+type: stick
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Washable filter A
+  standard_fit:
+    src: dyson-v8-manual
+    loc: line 415
+    quote: Washing filter A
+    v: filter A
+    conf: high
+- kind: filter
+  name: Washable filter B
+  standard_fit:
+    src: dyson-v8-manual
+    loc: line 460
+    quote: Washing filter B
+    v: filter B
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash and dry both filters
+  steps:
+  - Run water into the open end of filter A until it runs clear. For filter B, turn it under cold running water to rinse the inside until clear.
+  - Allow at least 24 hours for both filters to dry somewhere warm with good ventilation.
+  refs:
+  - src: dyson-v8-manual
+    loc: line 415
+    quote: Washing filter A
+  - src: dyson-v8-manual
+    loc: line 426
+    quote: Hold the open end of the filter under a running tap, until the water runs clear.
+  - src: dyson-v8-manual
+    loc: line 438
+    quote: Leave your filter to dry for at least 24 hours in a well-ventilated, warm place.
+  - src: dyson-v8-manual
+    loc: line 460
+    quote: Washing filter B
+  - src: dyson-v8-manual
+    loc: line 473
+    quote: Wash the inside of the filter under cold, running water, rotating the filter to
+  - src: dyson-v8-manual
+    loc: line 474
+    quote: make sure all the inside is clean.
+  - src: dyson-v8-manual
+    loc: line 476
+    quote: Repeat until the water runs clear.
+  - src: dyson-v8-manual
+    loc: line 493
+    quote: Leave your filter to dry for at least 24 hours in a well-ventilated, warm place.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dyson-v8-manual
+status: stub
+todo:
+- '''V8'' is Dyson''s series name. The manual text does not print a regulatory model number (its header carries a template code ''SV12 JN.00000''); the source URL folder says sv25 but that is not quoted text, so no SV number is recorded.'

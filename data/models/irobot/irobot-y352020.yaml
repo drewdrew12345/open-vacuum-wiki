@@ -1,0 +1,60 @@
+kind: model
+tier: A
+id: irobot-y352020
+brand: irobot
+name: iRobot Roomba 105X Combo Robot Vacuum & Mop + AutoEmpty Dock Y352020
+model_number:
+  v: Y352020
+  src: irobot-wb-y352020-20260421174540
+  quote: 'Item # Y352020 y352020'
+  conf: medium
+  loc: line 81
+type: robot
+type_basis:
+  v: robot
+  src: irobot-wb-y352020-20260421174540
+  loc: line 81 and title
+  quote: 'Item # Y352020 y352020'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin when it needs it. Clear the brushes now and then and wipe the charging contacts.
+  refs:
+  - &id001
+    src: irobot-wb-y352020-20260421174540
+    loc: line 198, answer to line 197
+    quote: To keep your robot operating smoothly, you'll perform basic care and maintenance including wiping out the bin as needed, wiping down charging contacts, occasional brush-cleaning and changing the filter every 3-6 months.
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-wayback-y352020-20260413
+- irobot-wb-y352020-20260421174540
+status: stub
+family: irobot-y352020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '6.45'
+    unit: lb
+    src: irobot-wayback-y352020-20260413
+    loc: line 178, model line 81
+    quote: 'Robot Weight (lb): 6.45'
+    conf: high
+  dimensions:
+    v: 13.23 (L) x 13.19 (W) x 4.09 (H)
+    unit: in
+    src: irobot-wayback-y352020-20260413
+    loc: line 179, model line 81
+    quote: 'Robot Dimensions (in): 13.23 (L) x 13.19 (W) x 4.09 (H)'
+    conf: high
+  battery:
+    v: 3000 mAh LFP
+    src: irobot-wayback-y352020-20260413
+    loc: line 180, model line 81
+    quote: 'Battery Type: 3000 mAh LFP'
+    conf: high

@@ -1,0 +1,119 @@
+kind: model
+tier: A
+id: bissell-3313u
+brand: bissell
+name: BISSELL Powerforce Helix Upright Vacuum 3313U
+model_number:
+  v: 3313U
+  conf: high
+  quote: Model No. 3313U
+  src: bissell-wb-3313u-20250515195637
+  loc: line 17
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: bissell-wb-3313u-20250515195637
+  loc: line 17 and title
+  quote: Model No. 3313U
+  conf: high
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3313u-20250515195637
+- bissell-guide-59-af2e78945c-20261230
+status: stub
+family: bissell-3313u-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '23'
+    unit: ft
+    src: bissell-wb-3313u-20250515195637
+    loc: lines 21 and 22, model line 39
+    quote: Power Cord Length 23'
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: bissell-wb-3313u-20250515195637
+    loc: lines 33 and 34, model line 39
+    quote: Hose Length 5'
+    conf: high
+  cleaning_width_in:
+    v: '13'
+    unit: in
+    src: bissell-wb-3313u-20250515195637
+    loc: lines 55 and 56, model line 39
+    quote: Cleaning Path Width 13"
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-wb-3313u-20250515195637
+    loc: lines 61 and 62, model line 39
+    quote: Dirty Tank Capacity 1 L
+    conf: high
+  weight_lb:
+    v: '12'
+    unit: lb
+    src: bissell-wb-3313u-20250515195637
+    loc: lines 79 and 80, model line 39
+    quote: Weight 12 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Washable pre-motor filter
+  standard_fit:
+    src: bissell-guide-59-af2e78945c-20261230
+    loc: line 30
+    quote: 3. Washable Pre-Motor Filter      11. Power Switch Pedal                         4
+    v: Washable Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Washable post-motor filter
+  standard_fit:
+    src: bissell-guide-59-af2e78945c-20261230
+    loc: line 34
+    quote: ' 6. Washable Post-Motor Filter'
+    v: Washable Post-Motor Filter
+    conf: high
+- kind: belt
+  name: Drive belt
+  standard_fit:
+    src: bissell-guide-59-af2e78945c-20261230
+    loc: line 179
+    quote: 2. Lift brush roll straight out. Inspect belt and           towards bottom. If necessary, remove screw from
+    v: belt
+    conf: high
+maintenance:
+- task: Wash both filters
+  steps:
+  - Use warm water for the pre-motor filter in the tank lid. Clean the post-motor filter with mild detergent, rinse and squeeze out the water. Dry both completely before refitting.
+  refs:
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 157
+    quote: ' 1. Remove dirt tank by              2. With dirt tank removed,                           3. Clean filters with mild'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 158
+    quote: ' pressing release button and         press filter cover release                           detergent, rinsing and'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 159
+    quote: ' lift tank away from vacuum.         button to access post-motor                          squeezing to remove water.'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 160
+    quote: '                                     filter.                                              Allow filters to dry completely'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 161
+    quote: '                                                                                          before reinserting.'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 166
+    quote: ' 4. To access pre-motor filter,      5. Remove pre-motor filter                           6. Remove separator from tank'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 167
+    quote: ' lift release latch on front         from tank lid. Clean with                            by twisting counterclockwise.'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 168
+    quote: ' of tank to lift lid.                warm water and allow to dry                          Pull out through the bottom.'
+  - src: bissell-guide-59-af2e78945c-20261230
+    loc: line 169
+    quote: '                                     completely before reinserting.                       Rinse and dry with a cloth.'

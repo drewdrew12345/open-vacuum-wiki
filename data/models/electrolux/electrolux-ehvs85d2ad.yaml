@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: electrolux-ehvs85d2ad
+brand: electrolux
+name: Electrolux EHVS85D2AD
+model_number:
+  v: 'EHVS85D2AD'
+  src: electrolux-ehvs85d2ad-spec-20261218
+  loc: 'line 3'
+  quote: '                                                               Available Products: EHVS85D2AD'
+  conf: high
+  note: 'Model code as printed under Available Products on the Electrolux specification sheet.'
+type: wet_dry
+type_basis:
+  v: 'Wet & Dry'
+  src: electrolux-ehvs85d2ad-spec-20261218
+  loc: 'lines 3 and 2'
+  quote: '                                                               Available Products: EHVS85D2AD'
+  conf: high
+  note: 'The sheet names EHVS85D2AD and calls the machine wet and dry.'
+sources:
+- electrolux-manualslib-vc
+- electrolux-ehvs85d2ad-spec-20261218
+status: stub
+family: electrolux-ehvs85d2ad-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 21.6
+    unit: V
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 55
+    quote: Voltage Rating                                           21.6 V
+    conf: high
+    note: Voltage rating printed on this line.
+  dust_cup_capacity:
+    v: 0.3
+    unit: L
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 35
+    quote: Pet Nozzle Rating Label                                  No                       Dust Bin Capacity                                  0.3 L
+    conf: high
+    note: Dust bin capacity printed on this line.
+  battery:
+    v: Li-Ion
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 51
+    quote: Battery Type                                             Li-Ion
+    conf: high
+    note: Battery type printed on this line.
+  charge_time_h:
+    v: 4.5
+    unit: h
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 54
+    quote: Recharge Time                                            4.5 Hours
+    conf: high
+    note: Recharge time printed on this line.
+  width_in:
+    v: 8 1/2
+    unit: in
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 30
+    quote: Multi-Surface Bristle Nozzle                             Yes                      Width                                              8 1/2"
+    conf: high
+    note: Width printed on this line, in inches.
+  runtime_min:
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 21
+    quote: Mesh Cone                                                Yes                      Max Run Time                                       80 Minutes
+    v: '80'
+    conf: high
+    unit: min
+    note: Maximum for the handheld unit at minimum power.
+  height_in:
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 29
+    quote: Additional Battery                                       No                       Height                                             43"
+    v: '43'
+    conf: high
+    unit: in
+  depth_in:
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 31
+    quote: PowerPro Bristle Nozzle                                  No                       Depth                                              11"
+    v: '11'
+    conf: high
+    unit: in
+consumables:
+- kind: filter
+  name: Two-layer foam filter
+  standard_fit:
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 20
+    quote: 2-Layer Foam Filter Included                             Yes                      Auto Power Level                                   Yes
+    v: 2-Layer Foam Filter
+    conf: high
+- kind: filter
+  name: Multi-layer pre-filter
+  standard_fit:
+    src: electrolux-ehvs85d2ad-spec-20261218
+    loc: line 24
+    quote: Multi-Layer Pre-Filter Included                          Yes                                                                         power mode
+    v: Multi-Layer Pre-Filter
+    conf: high

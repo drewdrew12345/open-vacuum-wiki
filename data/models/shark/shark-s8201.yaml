@@ -1,0 +1,91 @@
+kind: model
+tier: C
+id: shark-s8201
+brand: shark
+name: Shark Steam & Scrub Automatic Steam Mop S8201
+model_number:
+  v: S8201
+  src: shark-browser-product-s8201-20261105
+  loc: product heading (Model line)
+  quote: 'Model: S8201'
+  conf: high
+  note: model number as printed under the product heading on Shark's own product page (saved HTML)
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: shark-browser-product-s8201-20261105
+  loc: product heading
+  quote: Shark® Steam & Scrub Automatic Steam Mop
+  conf: high
+  note: wiki type mapped from Shark's own product name
+variants:
+- label: Rotator White with Beats Brass
+  number:
+    v: S8201
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Model: S8201'
+    conf: high
+  color:
+    v: Rotator White with Beats Brass
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Color: Rotator White with Beats Brass'
+    conf: high
+specs:
+  weight_lb:
+    v: '8.91'
+    unit: lb
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Weight: 8.91 lbs'
+    conf: high
+  cleaning_width_in:
+    v: '14.5'
+    unit: in
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Cleaning Path Width: 14.5 in'
+    conf: high
+  cord_length_ft:
+    v: '18.6'
+    unit: ft
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Cord Length: 18.6 ft'
+    conf: high
+    note: 'page also prints Cord Length: 223.2 in (223.2/12 = 18.6); values agree, ft form kept'
+  dimensions:
+    v: 8.39 in L x 7.2 in W x 31.3 in H
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Product Dimensions: 8.39 in L x 7.2 in W x 31.3 in H'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Voltage: 120 volts'
+    conf: high
+  motor_power_w:
+    v: '1120'
+    unit: W
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Wattage: 1,120 watts'
+    conf: high
+    derived: comma stripped from printed 1,120
+  motor_current_a:
+    v: '9.3'
+    unit: A
+    src: shark-browser-product-s8201-20261105
+    loc: Product Details specs
+    quote: 'Amperage: 9.3 amps'
+    conf: high
+sources:
+- shark-browser-page-s8201-20261105
+- shark-browser-product-s8201-20261105
+status: partial
+todo:
+- "Product page prints 99.9% bacteria removal; Shark steam-mop category marketing has used 99.99%. Specs use the product-page text only."

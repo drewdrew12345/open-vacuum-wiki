@@ -1,0 +1,42 @@
+kind: model
+tier: A
+id: roborock-qrevo
+brand: roborock
+name: Roborock Qrevo Saugroboter mit Multifunktions-Dockingstation
+model_number:
+  v: Qrevo
+  src: roborock-qrevo-oem-20261210
+  loc: line 414
+  quote: Der Roborock Qrevo entdeckt und vermeidet intelligent potenzielle Gefahren. Du kannst deine Sachen also auf dem Boden liegen lassen. So einfach!
+  conf: high
+type: robot
+region: DE
+sources:
+- roborock-de-qrevo
+- roborock-qrevo-oem-20261210
+status: stub
+family: roborock-qrevo-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  mopping:
+    v: Mop pads rotate inward at 200 rpm
+    src: roborock-qrevo-oem-20261210
+    loc: line 437
+    quote: 'A:  Der Roborock Qrevo verfügt über das neue Hochgeschwindigkeits-Wischsystem. Die Wischmodule drehen sich mit 200 Umdrehungen pro Minute nach innen und sorgen für konstanten Druck auf den Boden, was eine gründlichere Reinigung und Wischleistung ermöglicht.'
+    conf: high
+    derived: Translated from German. The speed is the rotation rate of the mop pads.
+  control_method:
+    v: App
+    src: roborock-qrevo-oem-20261210
+    loc: line 439
+    quote: 'A:  Ja, der Roborock Qrevo ist mit einem elektrischen Wassertank ausgestattet. Sie können den Wasserfluss in der App je nach Bodenbeschaffenheit anpassen.'
+    conf: high
+    note: The app adjusts water flow to suit the floor.
+  dock:
+    v: Warm-air drying for the mops and cleaning tank
+    src: roborock-qrevo-oem-20261210
+    loc: line 443
+    quote: 'A:  Ja, der Roborock Qrevo verfügt über ein integriertes Trocknungsmodul, das warme Luft liefert, um sowohl die Mopps als auch den Reinigungstank zu trocknen. Die Wischmodule rotieren dabei regelmäßig, um eine gleichmäßige Trocknung zu gewährleisten.'
+    conf: high
+    derived: Translated from the German description of the drying module.

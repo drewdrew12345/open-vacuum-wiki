@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: sanitaire-sc7100a
+brand: sanitaire
+name: Sanitaire TRACER Cordless Vacuum SC7100A
+model_number:
+  v: SC7100A
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+  loc: line 9
+  quote: '       SC7100A'
+  conf: high
+type: upright
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-manua-ls-brand
+- sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+status: stub
+type_basis:
+  v: upright
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+  loc: lines 9 and 149
+  quote: '       SC7100A'
+  conf: high
+accuracy: sourced
+inherit_from_family: false
+family: sanitaire-sc7100a-family
+parts:
+- category: battery
+  name: Battery pack
+  part_number:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+    loc: line 154
+    quote: '        • Use only battery pack 132A0002               • Do not use water, solvents, or polishes'
+    v: 132A0002
+    conf: high
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+    loc: line 192
+    quote: '               Washable filter'
+    v: Washable filter
+    conf: high
+specs:
+  charge_time_h:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+    loc: line 301
+    quote: '       the battery.                               in 4.5 hours. The state of charge'
+    v: '4.5'
+    conf: high
+    unit: h
+    note: From a flat battery.
+maintenance:
+- task: Clean the filters
+  steps:
+  - Clean the filters at least weekly and more frequently if conditions require it.
+  refs:
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+    loc: line 362
+    quote: '       NOTE: Clean the filters at least once a week. More frequent filter cleaning'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-1622520-rev1-sc71
+    loc: line 363
+    quote: '       may be necessary depending on your usage and environment.'

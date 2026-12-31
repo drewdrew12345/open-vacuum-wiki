@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: narwal-flow-2
+brand: narwal
+name: Narwal Flow 2 Robot Vacuum & Mop
+model_number:
+  v: Flow 2
+  src: narwal-flow-2-oem-20261211
+  quote: Flow 2 White
+  conf: high
+  loc: line 310
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: narwal-flow-2-oem-20261211
+  loc: page title
+  quote: Narwal Flow 2 Robot Vacuum with FlowWash Mopping System – Narwal Robotics
+  conf: high
+subtype: robot_vacuum_mop
+sources:
+- narwal-auto-catalogue
+- narwal-flow-2-oem-20261211
+status: stub
+family: narwal-flow-2-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Multifunctional dock replaceable HEPA filter
+  replacement_name:
+    v: Narwal Robot Vacuum and Mop Multifunctional Dock Replaceable HEPA Filter - for Flow 2/Freo 20 Edge
+    src: narwal-auto-catalogue
+    loc: store record 10374517784757
+    quote: Narwal Robot Vacuum and Mop Multifunctional Dock Replaceable HEPA Filter - for Flow 2/Freo 20 Edge
+    conf: high
+- kind: floor_detergent
+  name: Floor cleaner
+  replacement_name:
+    v: Floor Cleaner for Flow/Flow 2/Freo 20/Freo 20 Edge
+    src: narwal-auto-catalogue
+    loc: store record 10216680849589, fit list
+    quote: Floor Cleaner for Flow/Flow 2/Freo 20/Freo 20 Edge
+    conf: high
+    note: The fit list in the product description names this model.
+parts:
+- name: Anti-tangle side brush
+  category: other
+  replacement_name:
+    v: Anti-Tangle Side Brush for Flow 2/Freo 20/Freo 20 Edge/Freo Z10 Turbo
+    src: narwal-auto-catalogue
+    loc: store record 10583038591157
+    quote: Anti-Tangle Side Brush for Flow 2/Freo 20/Freo 20 Edge/Freo Z10 Turbo
+    conf: high
+specs:
+  mopping:
+    v: rolling track mop
+    src: narwal-flow-2-oem-20261211
+    loc: line 203
+    quote: Featuring a rolling track mop, Flow 2 uses flowing water to refresh the mop in real-time, rolling away dirt while cleaning itself. 140 °F hot water further intensifies the breakdown of tough stains across all floor types.
+    conf: high
+    note: The mop rinses itself as it runs.

@@ -1,0 +1,205 @@
+# Wyze family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: wyze
+note: 'Family checklist for Wyze Labs floor-care vacuums. Coverage 2 (2026-11-05) re-read
+  wyze.com products.json (limit=250, two pages), the live product sitemap, the vacuum collection,
+  live store product pages, Wyze Support Help Center JSON (More Products sections for Robot /
+  Cordless / Handheld Getting Started + FAQ), a 2022-05-18 Wayback snapshot of the unpublished
+  first-generation Cordless Vacuum page, Amazon search-result titles, and Manua.ls /wyze.
+  Coverage 3 (2026-11-07) is a historic/OOS/discontinued discovery pass on main f43e51d6: live
+  products.json p1–p2, live /collections/vacuum and collection products.json, product sitemap,
+  all 12 Wyze Support vacuum section article lists plus Cordless Vacuum S QSG JSON, Wayback id_
+  copies of the vacuum collection (2022-04-01 and 2023-07-12), CDX prefixes wyze-cord* / wyze-hand*
+  (wyze-robot* CDX HTTP 503 then 599, not retried around), Vacuums R-Us brand=wyze API, Amazon
+  search recapture, Wikipedia Wyze, Best Buy search, Manua.ls /wyze (homepage redirect, no manuals).
+  ManualsLib vacuum index HTTP 403 this run (not bypassed). manuals.plus HTTP 403 (not bypassed).
+  fccid.io HTTP 403 (not bypassed). www.fcc.gov robots.txt HTTP 403 (host blocked). CPSC /Recalls?*
+  robots-disallowed (bare /Recalls allowed; title search not used). Storefront titles are marketing
+  names; SKUs (WVCR200SW / WVCR200S, WCLVAC, WCVV2CD, WYZEHHV) remain aliases on the four machine
+  pages, not extra stubs. No fifth whole-machine vacuum appeared in live catalog, historic collection
+  snapshots, support section titles, CDX cordless/handheld prefixes, Vacuums R-Us, Amazon whole-machine
+  titles, or Wikipedia. Accessories, parts, refurbished-as-separate listings, and the handheld spring
+  bundle excluded. Diminishing returns: Wyze sold four vacuums (Robot, Cordless first generation,
+  Cordless S, Handheld); Robot and Handheld are EOL/OOS on the maker store; Cordless S remains current.'
+sources:
+  wyze-amazon-search-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=wyze+vacuum
+  wyze-amazon-search-vacuum-20261107:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=wyze+vacuum
+  wyze-catalog-products-json-p1:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products.json?limit=250&page=1
+  wyze-catalog-products-json-p1-20261107:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products.json?limit=250&page=1
+  wyze-catalog-products-json-p2:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products.json?limit=250&page=2
+  wyze-catalog-products-json-p2-20261107:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products.json?limit=250&page=2
+  wyze-collection-vacuum-20261107:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/collections/vacuum
+  wyze-collection-vacuum-products-json-20261107:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/collections/vacuum/products.json
+  wyze-cordless-vacuum-s-page:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products/wyze-cordless-vacuum-s
+  wyze-cordless-vacuum-wayback-20220518:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220518190132/https://www.wyze.com/products/wyze-cordless-vacuum
+  wyze-handheld-vacuum-page:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products/wyze-handheld-vacuum
+  wyze-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/wyze/vacuum-cleaner.html
+  wyze-product-cordless-vacuum-first-gen:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products/refurbished-wyze-cordless-vacuum
+  wyze-product-robot-vacuum:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products/wyze-robot-vacuum
+  wyze-products-json:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products.json
+  wyze-robot-vacuum-page:
+    kind: maker_document
+    era: current
+    url: https://wyze.com/products/wyze-robot-vacuum
+  wyze-support-cordless-compare:
+    kind: maker_document
+    era: current
+    url: https://support.wyze.com/api/v2/help_center/en-us/articles/17203856360219.json
+  wyze-support-cordless-getting-started-20261107:
+    kind: maker_document
+    era: current
+    url: https://support.wyze.com/api/v2/help_center/en-us/sections/360013800331/articles.json
+  wyze-support-cordless-s-qsg-20261107:
+    kind: maker_document
+    era: current
+    url: https://support.wyze.com/api/v2/help_center/en-us/articles/22780368539419.json
+  wyze-support-robot-tech-specs:
+    kind: maker_document
+    era: current
+    url: https://support.wyze.com/api/v2/help_center/en-us/articles/360051906632.json
+  wyze-vacuumsrus-api-20261107:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=wyze&per_page=100&page=1
+  wyze-wayback-collection-vacuum-20220401:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220401202429id_/https://www.wyze.com/collections/vacuum
+  wyze-wayback-collection-vacuum-20230712:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230712151351id_/https://www.wyze.com/collections/vacuum
+  wyze-wikipedia-20261107:
+    kind: encyclopedia
+    era: both
+    url: https://en.wikipedia.org/wiki/Wyze
+families:
+- family: Robot Vacuum
+  models:
+  - model: Robot Vacuum
+    name: Wyze Robot Vacuum
+    src:
+    - wyze-catalog-products-json-p1
+    - wyze-catalog-products-json-p1-20261107
+    - wyze-robot-vacuum-page
+    - wyze-product-robot-vacuum
+    - wyze-support-robot-tech-specs
+    - wyze-collection-vacuum-20261107
+    - wyze-collection-vacuum-products-json-20261107
+    - wyze-wayback-collection-vacuum-20220401
+    - wyze-wayback-collection-vacuum-20230712
+  unconfirmed:
+  - SKU / variant codes WVCR200SW (current store variant) and WVCR200S (refurbished listing's
+    brand-new variant) are aliases on wyze-robot-vacuum, not separate machines. WVCR200S-RF
+    is the refurbished SKU of the same robot. Walmart listings historically priced WVCR200SW
+    and WVCR200S differently; OEM store treats them as the same Robot Vacuum name. Not split.
+  - Enthusiast / FCC-adjacent internal codes CRL-200S and WYZECRL20S are reported for the same
+    WVCR200S robot (not quoted from an OEM page this run). Not added as a fifth stub; not aliased
+    from a non-OEM source onto the Tier A page.
+- family: Cordless stick vacuums
+  models:
+  - model: Cordless Vacuum S
+    name: Wyze Cordless Vacuum S
+    src:
+    - wyze-catalog-products-json-p1
+    - wyze-catalog-products-json-p1-20261107
+    - wyze-cordless-vacuum-s-page
+    - wyze-support-cordless-compare
+    - wyze-support-cordless-getting-started-20261107
+    - wyze-support-cordless-s-qsg-20261107
+    - wyze-amazon-search-vacuum
+    - wyze-amazon-search-vacuum-20261107
+    - wyze-collection-vacuum-20261107
+    - wyze-collection-vacuum-products-json-20261107
+    - wyze-vacuumsrus-api-20261107
+  - model: Cordless Vacuum
+    name: Wyze Cordless Vacuum (First Generation)
+    src:
+    - wyze-cordless-vacuum-wayback-20220518
+    - wyze-product-cordless-vacuum-first-gen
+    - wyze-support-cordless-compare
+    - wyze-manualslib-vacuum-cleaner
+    - wyze-wayback-collection-vacuum-20220401
+    - wyze-wayback-collection-vacuum-20230712
+    - wyze-catalog-products-json-p1-20261107
+    - wyze-vacuumsrus-api-20261107
+  unconfirmed:
+  - SKU WCVV2CD (Cordless Vacuum S) and WCLVAC (first-generation Cordless Vacuum on the 2022
+    store page; WCLVAC-RF is the current refurbished SKU) are aliases, not extra stubs.
+    Amazon listing title 'Wyze Cordless Stick Vacuum' is treated as a marketing alias of these
+    two sticks, not a third machine. Vacuums R-Us API names cordless vacuum s / WCLVAC / WCVV2CD
+    only (WCLVAC slug points at a Cordless Vacuum S parts list; retailer mix, not a new machine).
+- family: Handheld Vacuum
+  models:
+  - model: Handheld Vacuum
+    name: Wyze Handheld Vacuum
+    src:
+    - wyze-catalog-products-json-p2
+    - wyze-catalog-products-json-p2-20261107
+    - wyze-handheld-vacuum-page
+    - wyze-wayback-collection-vacuum-20220401
+    - wyze-wayback-collection-vacuum-20230712
+  unconfirmed:
+  - SKU WYZEHHV / WYZEHHV-BUNDLE appear in wyze.com products.json variants; WYZEHHV is an
+    alias on wyze-handheld-vacuum. The bundle is the same handheld plus a filter, not a
+    separate machine. Saved products.json tags the product end-of-life (EOL); both variants
+    unavailable. Handheld store-page HTML was not recaptured this run.
+  - Historic handle wyze-handheld-vacuum-spring-bundle (Wayback 2022-03-30) is a bundle of the
+    same handheld, not a distinct vacuum.
+excluded:
+- Refurbished listings of the same four machines (not separate models).
+- Replacement parts and accessories (chargers, batteries, filters, brushes, tubes, pads, dustbins, kits, charging station WRVCS, mopping pad WRVVP).
+- Non-vacuum Wyze products (cameras, locks, scales, lighting, routers, air purifiers, etc.).
+- Manua.ls /wyze redirected to the Manua.ls homepage this run with no Wyze vacuum manuals.
+- Wayback CDX wildcard /products/*vacuum* returned empty []; wyze-cord* / wyze-hand* prefixes showed only the known machines plus accessories. Cordless archive lookup (CDX prefix wyze-cord*, limit=100) returned exactly 100 rows and may be truncated. wyze-robot* prefix CDX HTTP 503 then 599 (not retried around).
+- FCC / fcc.gov robots.txt answered 403 this run; fccid.io HTTP 403 (not bypassed). FCC IDs 2AUIU-WVCR200S (known robot, model WVCR200S) and 2AUIUWVODB1A (BASE STATION, Cam Outdoor v2 dock, not a vacuum) were reported via web search, not captured this run.
+- CPSC /Recalls?* robots-disallowed; title search not used.
+- manuals.plus HTTP 403 (not bypassed). ManualsLib vacuum index HTTP 403 this run (prior WCLVAC name kept as a historic note).
+- support.wyze.com HTML was not requested (prior 403); Help Center JSON API under /api/v2/help_center/ was allowed and used for names. Twelve vacuum sections name only Robot Vacuum, Cordless Vacuum, and Handheld Vacuum (Cordless Vacuum S appears as articles under Cordless Vacuum Getting Started).
+- Wikipedia Wyze page has no vacuum model names this run.
+- Best Buy search page did not print a distinct Wyze vacuum model number in the captured HTML.
+- No emails, registrations, or outreach.

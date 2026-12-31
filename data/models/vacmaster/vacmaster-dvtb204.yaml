@@ -1,0 +1,75 @@
+kind: model
+tier: A
+id: vacmaster-dvtb204
+brand: vacmaster
+name: Vacmaster 4g 20v Wet/Dry Vac
+model_number:
+  v: DVTB204
+  src: vacmaster-dvtb204-oem-20261210
+  quote: '              DVTB204 0201'
+  conf: high
+  loc: p.1
+type: wet_dry
+subtype: portable
+specs:
+  voltage_v:
+    v: '20'
+    unit: V
+    src: vacmaster-dvtb204-oem-20261210
+    loc: p.1
+    quote: '                                        20V Cordless'
+    conf: high
+    note: "Battery pack voltage."
+  blower:
+    src: vacmaster-dvtb204-oem-20261210
+    loc: line 361
+    quote: 3. This wet/dry vacuum has blowing capabilities. To use as a blower, connect the hose to the
+    v: blowing capabilities
+    conf: high
+  power_configuration:
+    src: vacmaster-dvtb204-oem-20261210
+    loc: line 1
+    quote: '                                        20V Cordless'
+    v: Cordless
+    conf: high
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-dvtb204-oem-20261210
+status: stub
+family: vacmaster-dvtb204-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter Assembly
+  part_number:
+    src: vacmaster-dvtb204-oem-20261210
+    loc: line 719
+    quote: ' 3       551346102             Cartridge Filter Assembly            1'
+    v: '551346102'
+    conf: high
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    src: vacmaster-dvtb204-oem-20261210
+    loc: line 727
+    quote: 10       551350111                       Battery                    1
+    v: '551350111'
+    conf: high
+    note: Battery order number from the replacement list.
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Brush or rinse off debris. Let a wet filter air-dry for 24 hours before putting it back.
+  refs:
+  - src: vacmaster-dvtb204-oem-20261210
+    loc: line 636
+    quote: 3. Clean the cartridge filter by brushing or rinsing off the debris (Fig. 33).
+  - src: vacmaster-dvtb204-oem-20261210
+    loc: line 638
+    quote: 5. Wet filters should be removed and allowed to air dry for 24 hours before installing onto the filter
+  - src: vacmaster-dvtb204-oem-20261210
+    loc: line 639
+    quote: '   cage.'

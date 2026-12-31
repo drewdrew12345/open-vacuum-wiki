@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: bosch-bxs93sbuc
+brand: bosch
+name: Bosch BXS93SBUC Cordless vacuum cleaner Unlimited 9 Black
+model_number:
+  v: BXS93SBUC
+  conf: high
+  quote: '           BXS93SBUC                               Comfort & Convenience                                                    Warranties'
+  src: bosch-us-spec-bxs93sbuc-20261211
+  loc: line 22
+type: stick
+region: US
+listed_attributes:
+- label: Type
+  value: Unlimited
+- label: Filtration system
+  value: Bagless
+- label: Color
+  value: Black
+- label: Number of batteries
+  value: '2'
+- label: Charging time
+  value: 00:51 h
+- label: Battery cell type
+  value: Accu Li-Ion
+- label: 10 years motor guarantee
+  value: 'Yes'
+- label: Performance levels
+  value: '3'
+- label: Auto mode
+  value: 'Yes'
+- label: Quick charger
+  value: 'Yes'
+- label: Battery capacity
+  value: 3.00 Ah
+- label: '2 in 1: handheld and handstick in one appliance'
+  value: 'No'
+- label: Carpet brush
+  value: electric
+- label: Optical charging indicator
+  value: 'Yes'
+- label: Intellig. Performance Control
+  value: 'No'
+auto:
+  extractor: extract_b/1:bosch_jsonld
+  page_url: https://www.bosch-home.com/us/en/product/vacuum-cleaners/cordless-vacuum-cleaners/unlimited/unlimited9/BXS93SBUC
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BXS93SBUC
+sources:
+- bosch-auto-bxs93sbuc
+- bosch-us-spec-bxs93sbuc-20261211
+status: stub
+family: bosch-bxs93sbuc-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '120'
+    unit: min
+    src: bosch-auto-bxs93sbuc
+    loc: lines 60 and 61, model line 42
+    quote: Maximum runtime 120 min
+    conf: high
+  voltage_v:
+    v: '18'
+    unit: V
+    src: bosch-auto-bxs93sbuc
+    loc: lines 64 and 65, model line 42
+    quote: Voltage 18.0 V
+    conf: high
+  dimensions:
+    v: 1300x250x216 mm
+    src: bosch-auto-bxs93sbuc
+    loc: lines 94 and 95, model line 42
+    quote: Dimensions 1300x250x216 mm
+    conf: high
+parts:
+- category: battery
+  name: Compatible 3 Ah battery
+  part_number:
+    src: bosch-us-spec-bxs93sbuc-20261211
+    loc: line 42
+    quote: '                                                                                                                            3 Ah Battery                           BHZUB3AHUC'
+    v: BHZUB3AHUC
+    conf: high
+- category: battery
+  name: Compatible 4 Ah battery
+  part_number:
+    src: bosch-us-spec-bxs93sbuc-20261211
+    loc: line 44
+    quote: ' removes over 99.9% dust1                                                              Precise Brush,                       4 Ah Battery                           BHZUB4AHUC'
+    v: BHZUB4AHUC
+    conf: high

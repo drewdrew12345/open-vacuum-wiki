@@ -1,0 +1,57 @@
+kind: model
+id: kenmore-dc5071
+brand: kenmore
+family: kenmore-dc-series
+name: Kenmore DC5071
+model_number:
+  v: DC5071
+  src: kenmore-dc5071-manual
+  quote: 'Model/Modelo/Modèle: DC5071'
+  conf: high
+  loc: line 15
+type: canister
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-dc5071-manual
+    loc: line 226
+    quote: Foam Filter                     591047105    591047105
+    v: '591047105'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-dc5071-manual
+    loc: line 227
+    quote: Felt Filter                     591047106    591047106
+    v: '591047106'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: kenmore-dc5071-manual
+    loc: line 228
+    quote: HEPA Media Exhaust Filter       591047102    591047102
+    v: '591047102'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-dc5071-manual
+    loc: line 905
+    quote: empty dust cup after every use.
+inherit_from_family: false
+sources:
+- kenmore-dc5071-manual
+status: stub

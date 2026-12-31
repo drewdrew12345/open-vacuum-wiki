@@ -1,0 +1,73 @@
+kind: model
+id: kenmore-cs2011
+brand: kenmore
+family: kenmore-cs-series
+name: Kenmore CS2011
+model_number:
+  v: CS2011
+  src: kenmore-cs2011-manual
+  quote: 'Model/Modelo/Modèle: CS2011'
+  conf: high
+  loc: line 11
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-cs2011-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: CS2011'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  dust_cup_capacity:
+    src: kenmore-cs2011-manual
+    loc: line 213
+    quote: '                             0.85L)'
+    v: '0.85'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-cs2011-manual
+    loc: line 195
+    quote: '  Foam Filter         571043105    571043105'
+    v: '571043105'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-cs2011-manual
+    loc: line 196
+    quote: '  Felt Filter         571043104    571043104'
+    v: '571043104'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Exhaust Filter
+  part_number:
+    src: kenmore-cs2011-manual
+    loc: line 197
+    quote: '  Exhaust Filter      571043102    571043102'
+    v: '571043102'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-cs2011-manual
+    loc: line 560
+    quote: For best performance, empty the
+  - src: kenmore-cs2011-manual
+    loc: line 561
+    quote: dust cup after every use. Never
+inherit_from_family: false
+sources:
+- kenmore-cs2011-manual
+status: stub

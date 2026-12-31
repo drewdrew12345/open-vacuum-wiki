@@ -1,0 +1,90 @@
+kind: model
+tier: C
+id: shark-s1000
+brand: shark
+name: Shark Steam Mop S1000
+model_number:
+  v: S1000
+  src: shark-browser-product-s1000-20261105
+  loc: product heading (Model line)
+  quote: 'Model: S1000'
+  conf: high
+  note: model number as printed under the product heading on Shark's own product page (saved HTML)
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: shark-browser-product-s1000-20261105
+  loc: product heading
+  quote: Shark® Steam Mop
+  conf: high
+  note: wiki type mapped from Shark's own product name
+variants:
+- label: White/Seafoam
+  number:
+    v: S1000
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Model: S1000'
+    conf: high
+  color:
+    v: White/Seafoam
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Color: White/Seafoam'
+    conf: high
+specs:
+  weight_lb:
+    v: '4.94'
+    unit: lb
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Weight: 4.94 lbs'
+    conf: high
+  cleaning_width_in:
+    v: '11'
+    unit: in
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Cleaning Path Width: 11 in'
+    conf: high
+  cord_length_ft:
+    v: '18'
+    unit: ft
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Cord Length: 18 ft'
+    conf: high
+  dimensions:
+    v: 17.2 in L x 12.32 in W x 29.72 in H
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Product Dimensions: 17.2 in L x 12.32 in W x 29.72 in H'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Voltage: 120 volts'
+    conf: high
+  motor_power_w:
+    v: '1050'
+    unit: W
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Wattage: 1,050 watts'
+    conf: high
+    derived: comma stripped from printed 1,050
+  motor_current_a:
+    v: '8.8'
+    unit: A
+    src: shark-browser-product-s1000-20261105
+    loc: Product Details specs
+    quote: 'Amperage: 8.8 amps'
+    conf: high
+sources:
+- shark-browser-page-s1000-20261105
+- shark-browser-product-s1000-20261105
+status: partial
+todo:
+- "Product page prints 99.9% bacteria removal; Shark steam-mop category marketing has used 99.99%. Specs use the product-page text only."

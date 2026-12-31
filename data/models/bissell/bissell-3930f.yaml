@@ -1,0 +1,121 @@
+kind: model
+tier: A
+id: bissell-3930f
+brand: bissell
+name: BISSELL Crosswave Omniforce Edge All In One Multi Surface Cleaner 3930F
+model_number:
+  v: 3930F
+  conf: high
+  quote: Model No. 3930F
+  src: bissell-wb-3930f-20250327171900
+  loc: line 17
+type: wet_clean
+type_basis:
+  v: Wet Dry Vac
+  src: bissell-wb-3930f-20250327171900
+  loc: line 17, title and line 43
+  quote: Model No. 3930F
+  conf: high
+subtype: wet_dry_hard_floor
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3930f-20250327171900
+- bissell-wb-us-guide-3933-20261106
+status: stub
+family: bissell-3930f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '25'
+    unit: V
+    src: bissell-wb-3930f-20250327171900
+    loc: lines 46 and 47, model line 58
+    quote: Power Rating 25V
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: bissell-wb-3930f-20250327171900
+    loc: lines 50 and 51, model line 58
+    quote: Charge Time 4 hours
+    conf: high
+  runtime_min:
+    v: '30'
+    unit: min
+    src: bissell-wb-3930f-20250327171900
+    loc: lines 52 and 53, model line 58
+    quote: Run Time 30 minutes
+    conf: high
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: bissell-wb-3930f-20250327171900
+    loc: lines 66 and 67, model line 58
+    quote: Cleaning Path Width 12"
+    conf: high
+  dirty_tank_capacity:
+    v: '450'
+    unit: ml
+    src: bissell-wb-3930f-20250327171900
+    loc: lines 68 and 69, model line 58
+    quote: Dirty Tank Capacity 450ml
+    conf: high
+  clean_tank_capacity:
+    v: '620'
+    unit: ml
+    src: bissell-wb-3930f-20250327171900
+    loc: lines 72 and 73, model line 58
+    quote: Clean Tank Capacity 620ml
+    conf: high
+  weight_lb:
+    v: '10.6'
+    unit: lb
+    src: bissell-wb-3930f-20250327171900
+    loc: lines 79 and 80, model line 58
+    quote: Weight 10.6 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    src: bissell-wb-us-guide-3933-20261106
+    loc: line 404
+    quote: Replace filter every 3 months.
+    v: filter
+    conf: high
+  interval:
+    src: bissell-wb-us-guide-3933-20261106
+    loc: line 404
+    quote: Replace filter every 3 months.
+    v: 3 months
+    conf: high
+maintenance:
+- task: Wash the dirty tank filter
+  steps:
+  - Wash the filter and screen with warm water and mild detergent after each use. Let the parts dry for 24 hours before reassembling. Replace the filter every three months.
+  refs:
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 403
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 404
+    quote: Replace filter every 3 months.
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 409
+    quote: ' 1. Empty and rinse dirty tank      2. Wash filter and screen            3. Press button to release'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 410
+    quote: ' and tank lid (pg 8). Remove        with warm water and mild             brush roll window. Pull brush'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 411
+    quote: ' filter from top of tank by         detergent. Rinse bottom of           roll tab to remove.'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 419
+    quote: ' 4. Hand wash brush roll and        5. Remove machine from dock          6. Leave all parts out to'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 420
+    quote: ' window with water and mild         to wipe out tray. Do not rinse       dry for 24 hours before'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 421
+    quote: ' detergent.                         tray under faucet to avoid           reassembling.'

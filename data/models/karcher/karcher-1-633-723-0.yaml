@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: karcher-1-633-723-0
+brand: karcher
+name: Kärcher WV 2 Universal 1.633-723.0
+model_number:
+  v: '1.633-723.0'
+  src: karcher-live-1-633-723-0-20261211
+  loc: line 45
+  quote: 'Order number: 1.633-723.0'
+  conf: high
+type: handheld
+subtype: window_vac
+region: US
+specs: {}
+listed_attributes:
+- label: Dirty water container capacity ( oz )
+  value: '4.05'
+- label: Battery charging time ( min )
+  value: '170'
+- label: Battery type
+  value: Lithium ion battery
+- label: Performance per battery charge ( ft² )
+  value: approx. 1130
+- label: Phase ( Ph )
+  value: '1'
+- label: Voltage ( V )
+  value: 100 - 240
+- label: Color
+  value: white
+- label: Weight incl. packaging ( lb )
+  value: '3.5'
+- label: Dimensions (L x W x H) ( in )
+  value: 5.2 x 11 x 11.4
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/home-and-garden/products/wv-2-universal-p16337230
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.633-723.0
+  - WV 2 Universal
+sources:
+- karcher-auto-1-633-723-0
+- karcher-live-1-633-723-0-20261211
+- karcher-accessory-26330050-us-20261230
+- karcher-accessory-26331440-us-20261230
+- karcher-accessory-26336030-us-20261230
+- karcher-accessory-26336040-us-20261230
+- karcher-accessory-26336050-us-20261230
+status: stub
+family: karcher-1-633-723-0-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: squeegee_blade
+  name: Squeegee blades, 280 mm
+  part_number:
+    v: 2.633-005.0
+    src: karcher-accessory-26330050-us-20261230
+    loc: line 43, device list 1.633-723.0
+    quote: 'Order number: 2.633-005.0'
+    conf: high
+- kind: squeegee_blade
+  name: Window squeegee blades, 280 mm
+  part_number:
+    v: 2.633-603.0
+    src: karcher-accessory-26336030-us-20261230
+    loc: line 43, device list 1.633-723.0
+    quote: 'Order number: 2.633-603.0'
+    conf: high
+- kind: squeegee_blade
+  name: Window squeegee blades, 170 mm
+  part_number:
+    v: 2.633-604.0
+    src: karcher-accessory-26336040-us-20261230
+    loc: line 43, device list 1.633-723.0
+    quote: 'Order number: 2.633-604.0'
+    conf: high
+parts:
+- name: Window vacuum extension kit
+  category: wand
+  part_number:
+    v: 2.633-144.0
+    src: karcher-accessory-26331440-us-20261230
+    loc: line 43, device list 1.633-723.0
+    quote: 'Order number: 2.633-144.0'
+    conf: high
+- name: Narrow window nozzle
+  category: attachment
+  part_number:
+    v: 2.633-605.0
+    src: karcher-accessory-26336050-us-20261230
+    loc: line 43, device list 1.633-723.0
+    quote: 'Order number: 2.633-605.0'
+    conf: high

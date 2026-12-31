@@ -1,0 +1,129 @@
+kind: model
+id: tineco-floor-one-s7-stretch-steam
+brand: tineco
+family: tineco-floor-one-s7-stretch-steam-series
+name: Tineco Floor One S7 Stretch Steam series
+model_number:
+  v: FLOOR ONE S7 STRETCH STEAM
+  src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+  loc: line 1
+  quote: '    FLOOR ONE S7 STRETCH STEAM SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Smart Cordless Steam Floor Washer
+  src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE S7 STRETCH STEAM SERIES'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 6250mAh
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 276
+    quote: '   Voltage                           25.2V    6250mAh Li-ion'
+    conf: high
+  motor_power_w:
+    v: '285'
+    unit: W
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 278
+    quote: '   Rated Power                       285W'
+    conf: high
+  runtime_min:
+    v: '80'
+    unit: min
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 280
+    quote: '   Running Time                      ≈80 mins'
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 282
+    quote: '   Charging Time                     4 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '0.88'
+    unit: L
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 286
+    quote: '   CWT Capacity                      ≈0.88L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.7'
+    unit: L
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 288
+    quote: '   DWT Capacity                      ≈0.7L (Lay-flat status: 0.6L)'
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 276
+    quote: '   Voltage                           25.2V    6250mAh Li-ion'
+    v: '25.2'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 400
+    quote: '                                     Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 401
+    quote: '                                     Dry filter and filter net can block large particles and debris, ensure'
+    v: filter net
+    conf: high
+parts:
+- name: Dirty water tank
+  category: recovery_tank
+  part_number:
+    v: 9FWWD060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 10383473213602, fit list
+    quote: 9FWWD060000
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Tineco Dirty Water Tank for FLOOR ONE SWITCH S7 STRETCH / S7 STRETCH ULTRA / S7 STRETCH STEAM (DWT'
+issues: []
+maintenance:
+- task: Care for the dry filter and roller
+  steps:
+  - Clean and dry both tanks, filters and brush roller after each use.
+  - Lift the dry filter out by the recesses at its sides. Rinse under running water and let it dry completely before fitting it to the tank lid.
+  - Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 714
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, CWT, filters, brush
+  - src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 715
+    quote: '       roller completely after each use.'
+  - src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 763
+    quote: • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and
+  - src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 764
+    quote: '  must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2533-floor-one-s7-stretch-steam
+    loc: line 839
+    quote: • To maintain optimal performance, replace the brush roller every 6 months.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2533-floor-one-s7-stretch-steam
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

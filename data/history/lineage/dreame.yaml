@@ -1,0 +1,60 @@
+kind: lineage_set
+id: lineage-dreame
+brand: dreame
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: dreame-d10-plus
+  to: dreame
+  rel: brand_of
+  evidence:
+  - src: dreame-d10-plus-manual
+    loc: p.1
+    quote: is the abbreviation of Dreame Technology Co., Ltd. and its subsidiaries
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dreame-d10-plus
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: dreame-d10-plus-manual
+    loc: p.1
+    quote: investigar en tecnologás. Auto-Empty Robot Vacuum and Mop User Manual For
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (dreame-d10-plus-manual); type robot'
+- from: dreame-l10s-ultra
+  to: dreame
+  rel: brand_of
+  evidence:
+  - src: dreame-l10s-ultra-manual
+    loc: p.1
+    quote: is the abbreviation of Dreame Technology Co., Ltd. and its subsidiaries
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dreame-l10s-ultra
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: dreame-l10s-ultra-manual
+    loc: p.1
+    quote: L10s Ultra Gen 2 Robot Vacuum and Mop with Auto-Empty and
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (dreame-l10s-ultra-manual); type robot'
+- from: dreame-l10s-ultra-gen2
+  to: dreame
+  rel: brand_of
+  evidence:
+  - src: dreame-l10s-ultra-manual
+    loc: p.1
+    quote: is the abbreviation of Dreame Technology Co., Ltd. and its subsidiaries
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dreame-l10s-ultra-gen2
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: dreame-l10s-ultra-manual
+    loc: p.14
+    quote: The battery is low. Recharge the robot on the
+  conf: medium
+  basis: 'feature /\brobot/: keyword in a verified claim on this page; type robot'

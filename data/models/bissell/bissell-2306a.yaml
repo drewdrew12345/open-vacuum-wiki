@@ -1,0 +1,114 @@
+kind: model
+id: bissell-2306a
+brand: bissell
+family: bissell-crosswave
+name: BISSELL CrossWave Pet Pro Multi-Surface Wet Dry Vac 2306A
+model_number:
+  v: 2306A
+  src: bissell-pp-2306a-20261209
+  quote: 2306A
+  conf: high
+  loc: line 26
+type: wet_clean
+type_basis:
+  v: Wet Dry Vac
+  src: bissell-pp-2306a
+  loc: line 26, title and line 31
+  quote: 2306A
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-pp-2306a
+    loc: lines 46 and 47, model line 60
+    quote: Power Cord Length 25'
+    conf: high
+  motor_current_a:
+    v: '4.4'
+    unit: A
+    src: bissell-pp-2306a
+    loc: lines 48 and 49, model line 60
+    quote: Power Rating 4.4 amps
+    conf: high
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: bissell-pp-2306a
+    loc: lines 68 and 69, model line 60
+    quote: Cleaning Path Width 12"
+    conf: high
+  dirty_tank_capacity:
+    v: '14.5'
+    unit: oz
+    src: bissell-pp-2306a
+    loc: lines 70 and 71, model line 60
+    quote: Dirty Tank Capacity 14.5 OZ
+    conf: high
+  weight_lb:
+    v: '11.5'
+    unit: lb
+    src: bissell-pp-2306a
+    loc: lines 81 and 82, model line 60
+    quote: Weight 11.5 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Filter
+  standard_fit:
+    src: bissell-pp-2306a-20261209
+    loc: line 36
+    quote: Enjoy a fresh clean every time thanks to the Antimicrobial² FreshStart™ Filter and FreshStart™ Multi-Surface Brush Roll, which work together to prevent and minimize odors and help maintain machine freshness.
+    v: FreshStart™ Filter
+    conf: high
+  interval:
+    src: bissell-2306-guide
+    loc: line 299
+    quote: performance. Replace the filter every 3 months.
+    v: 3 months
+    conf: high
+    note: BISSELL links the CrossWave Premier 2306 series guide to the Pet Pro 2306A. Its three-month interval is for the dirty water tank filter.
+parts: []
+issues: []
+maintenance:
+- task: Clean the tank filter
+  steps:
+  - Unplug the machine. Wash the filter and screen with warm water and mild detergent after each use. Let the parts dry before reassembly. Replace the filter every three months.
+  refs:
+  - src: bissell-2306-guide
+    loc: line 56
+    quote: • Do not leave appliance when it is plugged in. Unplug from outlet when                flammable dust, or other explosive or toxic vapors.
+  - src: bissell-2306-guide
+    loc: line 57
+    quote: '  not in use and before servicing.                                                   • Do not use to pick up toxic material (chlorine bleach, ammonia, drain'
+  - src: bissell-2306-guide
+    loc: line 298
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and'
+  - src: bissell-2306-guide
+    loc: line 299
+    quote: performance. Replace the filter every 3 months.
+  - src: bissell-2306-guide
+    loc: line 304
+    quote: ' 1. Remove and empty the dirty                 2. Hold the top of the tank                   3. Wash filter and screen'
+  - src: bissell-2306-guide
+    loc: line 305
+    quote: ' water tank following steps 1-3                near the sides of the filter and              with warm water and mild'
+  - src: bissell-2306-guide
+    loc: line 306
+    quote: ' on page 6.                                    pull up to remove.                            detergent.'
+  - src: bissell-2306-guide
+    loc: line 318
+    quote: ' 7. Wipe out the brush roll                    8. Leave all parts out to dry'
+  - src: bissell-2306-guide
+    loc: line 319
+    quote: ' chamber.                                      before reassembling.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-pp-2306a
+- bissell-2306-guide
+- bissell-pp-2306a-20261209
+status: stub

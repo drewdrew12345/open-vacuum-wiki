@@ -1,0 +1,131 @@
+brand: rainbow
+note: >-
+  Family checklist for Rainbow / Rexair (brand id rainbow). Built 2026-11-05 from the maker's own
+  rainbowsystem.com Our History page (current SRX launch and company timeline), the Wikipedia Rexair
+  US model table, the RainVac Rainbow Vacuum Models History enthusiast table (US serial ranges and
+  version names), the Manua.ls Rainbow manuals index and the ManualsLib Rainbow Vacuum Cleaner manuals
+  index (product names only), and the CPSC Rexair SRX recall page. Every new row is Tier C (name/number
+  only; a type only where a quote names it). Existing wiki pages for D through SRX were left unchanged.
+  Attachments (AquaMate, RainbowMate, RainJet, MiniJet, power nozzles) and the RainMate air cleaner are
+  listed as unconfirmed accessory rows, not as main-unit gaps. ManualsLib returned HTTP 200 this run
+  (not 403); CPSC recall HTML was readable. Retailer specs were not used.
+sources:
+  rainbow-history:
+    kind: maker_document
+    era: both
+    url: https://www.rainbowsystem.com/pages/our-history
+  wp-rexair:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Rainbow_vacuum_cleaner
+  wp-rexair-llc:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Rexair
+  rainvac-rainbow-wiki:
+    kind: review_site
+    era: both
+    url: https://www.rainvac.com/rainbow-vacuum-wiki
+  manua-ls-rainbow:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/rainbow
+  manualslib-rainbow-vc:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/rainbow/vacuum-cleaner.html
+  cpsc-20138:
+    kind: regulatory
+    era: current
+    url: https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=20138
+  cpsc-rainbow-srx-recall-page:
+    kind: regulatory
+    era: current
+    url: https://www.cpsc.gov/Recalls/2020/Rexair-Recalls-to-Repair-Rainbow-SRX-Vacuums-Due-to-Fire-and-Burn-Hazards
+  rainbow-srx-manual:
+    kind: maker_document
+    era: current
+    url: https://rainbowsystem.com/uploads/manuals/R17419%20SRX_Owner_Manual_ENGLISH-EU.pdf
+families:
+- family: Pre-Rainbow Rexair (Series A through C)
+  models:
+  - model: Series A
+    name: Rexair Series A
+    src: rainvac-rainbow-wiki
+  - model: Model 3
+    name: Rexair Model 3 (wartime)
+    src: rainvac-rainbow-wiki
+  - model: B Black Diamond
+    name: Rexair Model B Black Diamond
+    src: rainvac-rainbow-wiki
+  - model: Model C
+    name: Rexair Model C
+    src: rainvac-rainbow-wiki
+- family: D series
+  models:
+  - model: D Chrome
+    name: Rainbow D Chrome
+    src: rainvac-rainbow-wiki
+  - model: D2
+    name: Rainbow D2 (existing page rainbow-d2)
+    src: wp-rexair-llc
+  - model: D2A
+    name: Rainbow D2A (existing page rainbow-d2a)
+    src: wp-rexair-llc
+  - model: D3A
+    name: Rainbow D3A (existing page rainbow-d3a)
+    src: wp-rexair-llc
+  - model: D3C
+    name: Rainbow D3C (existing page rainbow-d3c)
+    src: wp-rexair-llc
+  - model: D4C
+    name: Rainbow D4C (existing page rainbow-d4c)
+    src: wp-rexair-llc
+  - model: D4C SE
+    name: Rainbow D4C SE (existing page rainbow-d4c-se)
+    src: rainvac-rainbow-wiki
+  - model: D4B
+    name: Rainbow D4B (Canada)
+    src: rainvac-rainbow-wiki
+  unconfirmed:
+  - D Gold / Rainbow D (existing page rainbow-d; single-letter model_number D skipped by gap_report key length)
+- family: E-2 e SERIES
+  models:
+  - model: E-2
+    name: Rainbow E-2 e SERIES (existing page rainbow-e-series)
+    src: wp-rexair-llc
+- family: E2 Type 12
+  models:
+  - model: E2 Stripes
+    name: Rainbow E2 Type 12 Stripes (first E2)
+    src: rainvac-rainbow-wiki
+  - model: E2 Gold
+    name: Rainbow E2 Gold (existing page rainbow-e2-gold)
+    src: rainvac-rainbow-wiki
+  - model: E2 Silver
+    name: Rainbow E2 Silver (existing page rainbow-e2-silver)
+    src: rainvac-rainbow-wiki
+  - model: E2 Black
+    name: Rainbow E2 Black (existing page rainbow-e2-black)
+    src: rainvac-rainbow-wiki
+  - model: e2-73db
+    name: Rainbow e2-73db
+    src: manualslib-rainbow-vc
+  - model: e2-73dbA
+    name: Rainbow e2-73dbA
+    src: manualslib-rainbow-vc
+- family: SRX
+  models:
+  - model: RHCS2019
+    name: Rainbow SRX (RHCS2019) (existing page rainbow-srx)
+    src: rainbow-srx-manual
+  - model: RHCS19
+    name: Rainbow SRX RHCS19 (existing page rainbow-recall-rhcs19)
+    src: cpsc-20138
+  - model: SRX
+    name: Rainbow SRX
+    src: manua-ls-rainbow
+  unconfirmed:
+  - PN3 / PN-12 / PN-2E power nozzles (attachments)
+  - AquaMate / RainbowMate / RainJet / MiniJet (attachments)
+  - RainMate (air cleaner accessory, not a vacuum main unit)

@@ -1,0 +1,59 @@
+kind: model
+tier: A
+id: bissell-3571
+brand: bissell
+name: BISSELL Readyclean A3 Robotic Mop 3571
+model_number:
+  v: '3571'
+  conf: high
+  quote: Model No. 3571
+  src: bissell-wb-3571-20250322162308
+  loc: line 17
+type: robot
+type_basis:
+  v: Robotic Mop
+  src: bissell-wb-3571-20250322162308
+  loc: page title
+  quote: ReadyClean® A3 3571 | BISSELL Robotic Mop
+  conf: high
+sources:
+- bissell-part-3627-20261231
+- bissell-part-3628-20261231
+- bissell-auto-sitemap
+- bissell-wb-3571-20250322162308
+status: stub
+family: bissell-3571-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '6.6'
+    unit: lb
+    src: bissell-wb-3571-20250322162308
+    loc: lines 42 and 43, model line 31
+    quote: Weight 6.6 lbs
+    conf: high
+  runtime_min:
+    v: '200'
+    unit: min
+    src: bissell-wb-3571-20250322162308
+    loc: lines 25 and 26, model line 31
+    quote: Run Time Up To 200 Minutes
+    conf: high
+consumables:
+- kind: mop_pad
+  name: ReadyClean A3 disposable mop pads (20-pack)
+  part_number:
+    v: '3628'
+    src: bissell-part-3628-20261231
+    loc: line 24, part data series 3571
+    quote: Model No. 3628
+    conf: high
+- kind: mop_pad
+  name: ReadyClean A3 disposable mop pads (50-pack)
+  part_number:
+    v: '3627'
+    src: bissell-part-3627-20261231
+    loc: line 24, part data series 3571
+    quote: Model No. 3627
+    conf: high

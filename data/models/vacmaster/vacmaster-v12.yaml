@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: vacmaster-v12
+brand: vacmaster
+name: Vacmaster V12 Robot Vac
+model_number:
+  v: V12
+  src: vacmaster-v12-oem-20261210
+  quote: 'Model: V12'
+  conf: high
+  loc: line 181
+type: robot
+type_basis:
+  v: Robot Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 159
+  quote: V12 | Robot Vac
+  conf: high
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-v12-oem-20261210
+specs:
+  motor_power_w:
+    v: '28'
+    unit: W
+    src: vacmaster-v12-oem-20261210
+    loc: line 180
+    quote: 'Rated Power: 28W'
+    conf: high
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: vacmaster-v12-oem-20261210
+    loc: line 179
+    quote: 'Rated Voltage: 14.4VDC'
+    conf: high
+    note: Rated voltage of the robot. The charger output listed later is a separate supply.
+  battery:
+    src: vacmaster-v12-oem-20261210
+    loc: line 189
+    quote: 'Type: 14.4V rechargeable Lithium-Ion 2500mAh'
+    v: 14.4V rechargeable Lithium-Ion 2500mAh
+    conf: high
+  charge_time_h:
+    src: vacmaster-v12-oem-20261210
+    loc: line 472
+    quote: will illuminate steadily. Charging time is approximately 5 hours.
+    v: '5'
+    conf: high
+    unit: h
+    note: Approximate charging time.
+status: stub
+family: vacmaster-v12-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: High Efficiency Filter
+  part_number:
+    src: vacmaster-v12-oem-20261210
+    loc: line 326
+    quote: '              High Efficiency Filter                       611002101'
+    v: '611002101'
+    conf: high
+  interval:
+    src: vacmaster-v12-oem-20261210
+    loc: line 684
+    quote: '                     Once every week          Every 2 months'
+    v: Every 2 months
+    conf: high
+    note: Clean weekly. Replacement frequency depends on use.
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: vacmaster-v12-oem-20261210
+    loc: line 331
+    quote: '                     Brushroll                             611002105'
+    v: '611002105'
+    conf: high
+- category: battery
+  name: Battery
+  part_number:
+    src: vacmaster-v12-oem-20261210
+    loc: line 336
+    quote: '                       Battery                             611002120'
+    v: '611002120'
+    conf: high
+- category: other
+  name: Left side brush
+  part_number:
+    src: vacmaster-v12-oem-20261210
+    loc: line 328
+    quote: '               Side Brushes (L/R)                     611002106 / 611002107'
+    v: '611002106'
+    conf: high
+- category: other
+  name: Right side brush
+  part_number:
+    src: vacmaster-v12-oem-20261210
+    loc: line 328
+    quote: '               Side Brushes (L/R)                     611002106 / 611002107'
+    v: '611002107'
+    conf: high
+maintenance:
+- task: Clean the filter basket
+  steps:
+  - Wash the basket with water only. Let it air-dry before refitting it.
+  refs:
+  - src: vacmaster-v12-oem-20261210
+    loc: line 734
+    quote: 5. Your filter basket is washable. Clean with water only and leave to air dry before
+  - src: vacmaster-v12-oem-20261210
+    loc: line 735
+    quote: '   re-installing in robot.'

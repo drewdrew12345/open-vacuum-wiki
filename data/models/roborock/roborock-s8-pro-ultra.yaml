@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: roborock-s8-pro-ultra
+brand: roborock
+name: Roborock S8 Pro Ultra Saugroboter mit RockDock Ultra
+model_number:
+  v: S8 Pro Ultra
+  src: roborock-s8-pro-ultra-oem-20261210
+  loc: line 364
+  quote: '*Basierend auf internen Roborock-Tests, die auf Hartböden mit vollem Reinwassertank in der Station des S8 Pro Ultra durchgeführt wurden.'
+  conf: high
+type: robot
+region: DE
+sources:
+- roborock-de-s8-pro-ultra
+- roborock-s8-pro-ultra-oem-20261210
+status: stub
+family: roborock-s8-pro-ultra-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: RR-CDYCX0-Q5-06
+    src: roborock-auto-catalogue
+    loc: store record 6706531762294
+    quote: RR-CDYCX0-Q5-06
+    conf: high
+  replacement_name:
+    v: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    src: roborock-auto-catalogue
+    loc: store record 6706531762294
+    quote: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    conf: high
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock Washable Filter (x2) for Roborock S7/S8/S8+/S8 Pro Ultra/S7 Max Ultra
+    src: roborock-auto-catalogue
+    loc: store record 6623256117366
+    quote: Roborock Washable Filter (x2) for Roborock S7/S8/S8+/S8 Pro Ultra/S7 Max Ultra
+    conf: high

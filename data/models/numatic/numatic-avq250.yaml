@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: numatic-avq250
+brand: numatic
+name: Numatic AVQ250
+model_number:
+  v: AVQ250
+  src: numatic-live-avq250-20261211
+  loc: line 130
+  quote: Designed to clean aircrafts and clean them well with 4-wheel mobility and stability, the AVQ250 is built to last with tough construction and an exacting 400Hz standard of operation, suitable for most aircraft power supply systems.
+  conf: high
+type: canister
+region: UK/EU
+specs:
+  weight_kg:
+    v: '10.62'
+    unit: kg
+    src: numatic-auto-avq250
+    loc: line 148, model line 128
+    quote: Weight      10.62 kg
+    conf: high
+  airflow_ls:
+    v: '47'
+    unit: l/s
+    src: numatic-auto-avq250
+    loc: line 150, model line 128
+    quote: Airflow      47 l/s
+    conf: high
+  cord_length_ft:
+    v: '18.2'
+    unit: m
+    src: numatic-auto-avq250
+    loc: line 147, model line 128
+    quote: Power Cord      18.2 m
+    conf: high
+  dimensions:
+    v: 340 mm x 340 mm x 395 mm
+    src: numatic-auto-avq250
+    loc: line 151, model line 128
+    quote: Dimensions      340 mm x 340 mm x 395 mm
+    conf: high
+listed_attributes:
+- label: Capacity
+  value: 9 L
+- label: Cleaning Range
+  value: 43.2 m
+- label: Power
+  value: 110V AC 400Hz
+- label: Suction
+  value: 2500 mm
+- label: Vacuum Motor
+  value: 1 x 960 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/avq250/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - AVQ250
+sources:
+- numatic-auto-avq250
+- numatic-live-avq250-20261211
+status: stub
+family: numatic-avq250-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-avq250
+    loc: accessory card 6851
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-avq250
+    loc: accessory card 6851
+    conf: high
+    note: "Available accessory."
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1CH
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-avq250
+    loc: accessory card 6880
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604015'
+    quote: '604015'
+    src: numatic-auto-avq250
+    loc: accessory card 6880
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-1CH HepaFlo Filter Bags
+    quote: NVM-1CH HepaFlo Filter Bags
+    src: numatic-auto-avq250
+    loc: accessory card 6880
+    conf: high
+    note: "Available accessory."

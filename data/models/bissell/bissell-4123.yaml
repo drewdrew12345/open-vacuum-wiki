@@ -1,0 +1,133 @@
+kind: model
+tier: A
+id: bissell-4123
+brand: bissell
+name: BISSELL Revolution Hydrosteam Upright Carpet & Upholstery Cleaner 4123
+model_number:
+  v: '4123'
+  conf: high
+  quote: Model No. 4123
+  src: bissell-wb-4123-20250711091722
+  loc: line 24
+type: carpet_cleaner
+type_basis:
+  v: Carpet & Upholstery Cleaner
+  src: bissell-wb-4123-20250711091722
+  loc: page title
+  quote: Revolution® HydroSteam® 4123 | BISSELL® Upright Carpet & Upholstery Cleaner
+  conf: high
+subtype: upright_extractor
+sources:
+- bissell-auto-sitemap
+- bissell-wb-4123-20250711091722
+- bissell-wb-us-guide-4120-20261106
+status: stub
+family: bissell-4123-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: bissell-wb-4123-20250711091722
+    loc: lines 44 and 45, model line 58
+    quote: Power Cord Length 20'
+    conf: high
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: bissell-wb-4123-20250711091722
+    loc: lines 52 and 53, model line 58
+    quote: Hose Length 7'
+    conf: high
+  cleaning_width_in:
+    v: '11'
+    unit: in
+    src: bissell-wb-4123-20250711091722
+    loc: lines 66 and 67, model line 58
+    quote: Cleaning Path Width 11"
+    conf: high
+  dirty_tank_capacity:
+    v: '1'
+    unit: gal
+    src: bissell-wb-4123-20250711091722
+    loc: lines 70 and 71, model line 58
+    quote: Dirty Tank Capacity 1 Gallon
+    conf: high
+  clean_tank_capacity:
+    v: '1'
+    unit: gal
+    src: bissell-wb-4123-20250711091722
+    loc: lines 74 and 75, model line 58
+    quote: Clean Tank Capacity 1 Gallon
+    conf: high
+  weight_lb:
+    v: '20'
+    unit: lb
+    src: bissell-wb-4123-20250711091722
+    loc: lines 86 and 87, model line 58
+    quote: Weight 20 lbs
+    conf: high
+consumables:
+- kind: belt
+  name: Flat belt
+  standard_fit:
+    v: flat belt
+    conf: high
+    src: bissell-wb-us-guide-4120-20261106
+    loc: line 440
+    quote: 4. Pull brush roll assembly                 5. Remove flat belt from motor              6. Place cogged belt around
+- kind: belt
+  name: Cogged belt
+  standard_fit:
+    v: cogged belt
+    conf: high
+    src: bissell-wb-us-guide-4120-20261106
+    loc: line 441
+    quote: upward. Remove cogged belt                  shaft and red pulley. If belt is            cogged motor shaft and
+maintenance:
+- task: Clean the nozzle and debris tray
+  steps:
+  - Disconnect power and let the hot nozzle cool. Lift it off, slide the tray out, empty it and rinse it.
+  - Open the hose door and rinse the nozzle with warm water. Clear debris with the cleanout tool. Avoid the dishwasher and washing machine.
+  - Wipe the brush chamber and steam bar. Align the nozzle arrows with the tray notches. Let the nozzle dry before refitting it.
+  refs:
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 78
+    quote: • Turn OFF all controls before plugging or unplugging appliance.                       • Unplug before cleaning or servicing.
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 390
+    quote: Nozzle may be HOT. Let machine cool before touching.
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 395
+    quote: ' 1. Pull the nozzle upward and               2. Pull Catch and Clean tray                3. Empty debris in the'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 396
+    quote: ' away from the machine.                      straight out.                               garbage, rinse clean and then'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 397
+    quote: '                                                                                         set aside.'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 402
+    quote: ' 4. Open hose door. Rinse                    5. If brush roll chamber is                 6. Insert Catch and Clean Tray'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 403
+    quote: ' nozzle with warm water.                     dirty, clean with a cloth. Then             into the nozzle by aligning the'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 404
+    quote: ' Remove debris with clean                    tip the machine back and wipe               arrows on the nozzle with the'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 405
+    quote: ' out tool. Note: Parts are not               off the steam bar.                          notches on the tray.'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 406
+    quote: ' dishwasher or automatic'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 407
+    quote: ' washing machine safe.'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 412
+    quote: ' 7. Let nozzle dry before'
+  - src: bissell-wb-us-guide-4120-20261106
+    loc: line 413
+    quote: ' reassembling. Reinstall nozzle'

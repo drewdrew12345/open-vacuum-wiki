@@ -1,0 +1,11 @@
+lefant:
+  label: Lefant
+  type_map:
+  - re: robot
+    type: robot
+  sources:
+  - kind: shopify
+    base: https://lefant.com
+    ptypes: ^(?:Robot Vacuum Cleaner|\u771f\u7a7a\u5438\u5c18\u5668)$
+    exclude: accessor|filter|brush|bag|refurb
+    model_re: \b((?:[A-Z]{1,2}\d{1,3}[A-Z]?)(?:\s+(?:PRO\+?|Pro\+?|Plus|OMNI|Ultra))*)(?![A-Za-z0-9])

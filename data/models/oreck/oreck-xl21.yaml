@@ -1,0 +1,63 @@
+kind: model
+id: oreck-xl21
+brand: oreck
+family: oreck-xl-upright
+name: Oreck XL21 upright
+model_number:
+  v: XL21
+  src: oreck-xl21600-manual
+  loc: line 22
+  quote: '                                                                                                     XL21'
+  conf: high
+type: upright
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: Belts 3 pack
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: oreck-xl21600-manual
+    loc: line 163
+    quote: '             2.   Belts, 3 Pack                                                           0300604                    flammable, explosive or toxic vapors are given off by oil'
+    v: '0300604'
+    conf: high
+- kind: bag
+  name: Saniseal hypo-allergenic bags, eight per pack
+  part_number:
+    src: oreck-xl21600-manual
+    loc: line 161
+    quote: '                  Hypo-Allergenic                                                         CCPK8DW'
+    v: CCPK8DW
+    conf: high
+- kind: filter
+  name: Motor filter
+  standard_fit:
+    src: oreck-xl21600-manual
+    loc: line 326
+    quote: '                                                                                       27                EVERY MONTH, AND MOTOR FILTER EVERY 2 MONTHS.'
+    v: MOTOR FILTER
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Replace the belt and motor filter
+  steps:
+  - Change the belt every six months and the motor filter every two months.
+  refs:
+  - src: oreck-xl21600-manual
+    loc: line 325
+    quote: '                                                                                                      6. REPLACE THE BELT EVERY 6 MONTHS, SCENT CARTRIDGE'
+  - src: oreck-xl21600-manual
+    loc: line 326
+    quote: '                                                                                       27                EVERY MONTH, AND MOTOR FILTER EVERY 2 MONTHS.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- oreck-xl21600-manual
+status: stub
+todo:
+- "The XL21-600 guide names the cleaner as XL21. Check the full model code before ordering parts."

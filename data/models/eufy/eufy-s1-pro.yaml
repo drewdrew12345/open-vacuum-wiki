@@ -1,0 +1,139 @@
+kind: model
+tier: A
+id: eufy-s1-pro
+brand: eufy
+family: eufy-s1-pro
+name: eufy S1 Pro
+model_number:
+  v: S1 Pro
+  src: eufy-s1-pro-manual-en
+  loc: line 3
+  quote: 3. Preparing Your S1 Pro
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robot Vacuum
+  src: eufy-s1-pro-eu-doc-en
+  loc: line 15
+  quote: Name of the Product                 eufy Robot Vacuum Omni S 1 Pro
+  conf: high
+specs:
+  voltage_v:
+    v: '21.6'
+    src: eufy-s1-pro-manual-en
+    loc: line 1165
+    quote: '           Battery             4600mAh,21.6v'
+    conf: high
+    unit: V
+  battery:
+    v: '4600'
+    src: eufy-s1-pro-manual-en
+    loc: line 1165
+    quote: '           Battery             4600mAh,21.6v'
+    conf: high
+    unit: mAh
+  charge_time_h:
+    v: '3.6'
+    src: eufy-s1-pro-manual-en
+    loc: line 1182
+    quote: '           Charging Time       3.6h (15%-100%)'
+    conf: high
+    unit: h
+  weight_kg:
+    v: '5.135'
+    src: eufy-s1-pro-manual-en
+    loc: line 1161
+    quote: '           Weight              5.135kg'
+    conf: high
+    unit: kg
+  dimensions:
+    v: 347*325*96
+    unit: mm
+    src: eufy-s1-pro-manual-en
+    loc: line 1157
+    quote: '           Dimensions          347*325*96mm'
+    conf: high
+  motor_power_w:
+    v: '61.7'
+    unit: W
+    src: eufy-s1-pro-manual-en
+    loc: line 1173
+    quote: '                               Max 61.7W'
+    conf: high
+  runtime_min:
+    v: '277'
+    unit: min
+    src: eufy-s1-pro-manual-en
+    loc: line 1177
+    quote: '                               Vacuum-Only Mode: Up to 277 minutes'
+    conf: high
+sources:
+- eufy-s1-pro-manual-en
+- eufy-s1-pro-eu-doc-en
+status: stub
+aliases:
+- v: T2080
+  src: eufy-s1-pro-eu-doc-en
+  loc: line 17
+  quote: Model No.                           T2080
+  conf: high
+consumables:
+- kind: filter
+  name: Pre-Filter
+  standard_fit:
+    src: eufy-s1-pro-manual-en
+    loc: line 165
+    quote: '                                ❸       ❸   Pre-Filter'
+    v: Pre-Filter
+    conf: high
+- kind: filter
+  name: High-Performance Filter
+  standard_fit:
+    src: eufy-s1-pro-manual-en
+    loc: line 570
+    quote: '                    High-Performance Filter        Every 60 hours                      Every 3 months'
+    v: High-Performance Filter
+    conf: high
+  interval:
+    src: eufy-s1-pro-manual-en
+    loc: line 570
+    quote: '                    High-Performance Filter        Every 60 hours                      Every 3 months'
+    v: 3 months
+    conf: high
+- kind: filter
+  name: Dirty Water Reservoir Filter
+  standard_fit:
+    src: eufy-s1-pro-manual-en
+    loc: line 587
+    quote: '                    Dirty Water Reservoir Filter   Every 360 hours                     -'
+    v: Dirty Water Reservoir Filter
+    conf: high
+- kind: bag
+  name: Dust Bag
+  standard_fit:
+    src: eufy-s1-pro-manual-en
+    loc: line 596
+    quote: '                    Dust Bag                       -                                   Replace as needed'
+    v: Dust Bag
+    conf: high
+  interval:
+    src: eufy-s1-pro-manual-en
+    loc: line 596
+    quote: '                    Dust Bag                       -                                   Replace as needed'
+    v: Replace as needed
+    conf: high
+maintenance:
+- task: Service the mop and filters
+  steps:
+  - Clean the rolling mop and high-performance filter every 60 hours of use. Replace the high-performance filter every three months. Clean the dirty water reservoir filter every 360 hours.
+  refs:
+  - src: eufy-s1-pro-manual-en
+    loc: line 566
+    quote: '                    Rolling Mop                    Every 60 hours'
+  - src: eufy-s1-pro-manual-en
+    loc: line 570
+    quote: '                    High-Performance Filter        Every 60 hours                      Every 3 months'
+  - src: eufy-s1-pro-manual-en
+    loc: line 587
+    quote: '                    Dirty Water Reservoir Filter   Every 360 hours                     -'

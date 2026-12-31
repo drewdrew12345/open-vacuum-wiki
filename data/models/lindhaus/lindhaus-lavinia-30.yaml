@@ -1,0 +1,204 @@
+kind: model
+tier: A
+id: lindhaus-lavinia-30
+brand: lindhaus
+name: Lindhaus Lavinia 30
+model_number:
+  v: Lavinia 30
+  src: lindhaus-live-lavinia-30-20261211
+  loc: line 97
+  quote: Lavinia 30 is a compact and handy Lindhaus scrubber-dryer, perfect for domestic spaces or small commercial establishments. It offers washing, drying and deep cleaning of carpets, rugs and hard surfaces with low power consumption and lightweight body.
+  conf: high
+type: floor_scrubber
+specs:
+  cleaning_path:
+    v: '11.02'
+    unit: in
+    src: lindhaus-live-lavinia-30-20261211
+    loc: line 113
+    quote: 'Working width - vacuum     11.02 in'
+    conf: high
+  motor_power_w:
+    v: '900'
+    unit: W
+    src: lindhaus-live-lavinia-30-20261211
+    loc: line 106
+    quote: 'Input power     900 W'
+    conf: high
+  brush_motor_w:
+    v: '250'
+    unit: W
+    src: lindhaus-live-lavinia-30-20261211
+    loc: line 109
+    quote: 'Rotafil top-performance brush motor     250 W'
+    conf: high
+  airflow_cfm:
+    v: '91'
+    unit: CFM
+    src: lindhaus-live-lavinia-30-20261211
+    loc: line 108
+    quote: 'Air flow     91 CFM'
+    conf: high
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: lindhaus-gap-lavinia
+    loc: line 122, model line 95
+    quote: Power cord length     32.8 ft
+    conf: high
+  sound_dba:
+    v: '70'
+    unit: dB(A)
+    src: lindhaus-gap-lavinia
+    loc: line 123, model line 95
+    quote: Noise level     70 dB(A)
+    conf: high
+listed_attributes:
+- label: Brush roller rotation speed
+  value: 1500 rpm
+- label: Electronic overload control
+  value: Standard
+- label: Cylindrical brush roller D / L
+  value: 72/255 in
+- label: Solution tank capacity
+  value: 0.69 gal
+- label: Recovery tank capacity
+  value: 0.69 gal
+- label: Working capacity
+  value: 10.8 ft²/h
+- label: Water dosing
+  value: Pump
+- label: Working time per tank
+  value: 9 min
+- label: Base height
+  value: 5.5 in
+- label: Total weight
+  value: 22.49 lbs
+- label: Weight on handle
+  value: 2.9 lbs
+- label: Protection class
+  value: IPX 4
+- label: Upholstery washing kit
+  value: Optional
+- label: Window cleaning kit
+  value: Optional
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/lavinia/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - Lavinia 30
+sources:
+- lindhaus-gap-lavinia
+- lindhaus-live-lavinia-30-20261211
+- lindhaus-lavinia-30-guide-20261230-634
+status: partial
+family: lindhaus-lavinia-30-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Exhaust filter
+  replacement_name:
+    v: Exhaust filter
+    conf: high
+    src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 942
+    quote: LW 9    Conveyor support                 LW 57   Exhaust filter                     LW 101   Screw 2,9x19 (20pcs.)
+- kind: filter
+  name: Pump protection filters, pack of 10
+  replacement_name:
+    v: Filter prot. Pump (10pcs.)
+    conf: high
+    src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 955
+    quote: LW 20   Filter prot. Pump (10pcs.)       LW 68   Filter housing complete            LW 112   Screw 3,9x13 (20pcs.)               Rullo nero INTERMEDIO (standard su LW 30 – LW 38)
+- kind: filter
+  name: Motor filter
+  replacement_name:
+    v: Motor filter
+    conf: high
+    src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 962
+    quote: LW 27   Motor filter                     LW 75   Vacuum switch                      LW 119   Kit connection tube                 Rullo rosso DURO (optional)
+maintenance:
+- task: Wash and rinse the tanks
+  steps:
+  - Unplug the machine. Release the front and rear levers to separate the tank from the filter housing.
+  - Use room-temperature water and a nonabrasive sponge inside the tank. Rinse both the clean and dirty water compartments well.
+  refs:
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 743
+    quote: '  ALWAYS DISCONNECT                       STACCARE SEMPRE LA                        DAS NETZKABEL IMMER                        DEBRANCHER TOUJOURS                        DESCONECTE SIEMPRE EL'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 744
+    quote: '   THE POWER CORD                         SPINA DALLA PRESA DI                      AUS DER STECKDOSE                                 LE CABLE                            CABLE ANTES DE LLEVAR'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 745
+    quote: '  BEFORE PERFORMING                        CORRENTE PRIMA DI                        ZIEHEN, WENN DIE                           D’ALIMENTATION AVANT                         A CABO CUALQUIER'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 746
+    quote: '     ANY MACHINE                           ESEGUIRE QUALSIASI                       MASCHINE WEGGERÄUMT                            TOUT TRAVAUX                              MANTENIMIENTO'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 747
+    quote: '     MAINTENANCE.                            MANUTENZIONE.                          ODER GEWARTET WIRD.                             D’ENTRETIEN.'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 771
+    quote: Unhook the lever front and behind     Sganciare le leve davanti e dietro il         Den Hebel hinter dem Filtergehäuse         Décrocher les deux levier devant et        Desenganchar las dos palancas
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 772
+    quote: the filterhousing and separate the    portafiltro e separare il serbatio dal        abhaken und den Tank vom                   derrière le porte-filtre et séparer le     delqante y detrás del porta filtro y
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 773
+    quote: tank from the filterhousing.          portafiltro stesso.                           Filtergehäuse trennen.                     réservoir du porte-filtre.                 separar el depósito del porta filtro
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 778
+    quote: Wash the inside of the tank with      Lavare l’interno del serbatioio con           Das Innere des Tanks mit                   Laver l’intérieur du réservoir à l’eau
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 779
+    quote: room temperature water and a non      acqua a temperatura ambiente e                Raumtemperatur-Wasser und mit Hilfe        à température ambiante à l’aide            Limpiar el interior del depósito con
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 780
+    quote: abrasive sponge.                      l’aiuto di una spugna non abrasiva.           eines scheuerfreien Schwamms               d’une éponge non abrasive.                 agua a temperatura ambiental con
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 782
+    quote: Rinse well both the clean water       Risciacquare bene entrambi i serbatoi         Den Reinwasser- und den                    Rincer bien les deux réservoirs d’eau
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 783
+    quote: and the dirty water tank.             di acqua pulita e di recupero.                Schmutzwasserbehälter gut ausspülen.       propre et de récupération.                 Enjuague bien ambos depósitos de
+- task: Wash the suction nozzle after each use
+  steps:
+  - Remove the water tank and take off the suction nozzle. Wash the nozzle in cold water after each use. Wipe the top cover and nozzle area with a damp, nonabrasive sponge.
+  - Check for wear if the machine no longer dries well.
+  refs:
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 817
+    quote: '     Remove and wash the suction            Smontare e lavare le bocchette              Nach jedem Maschinengebrauch die           Démonter et laver les suceurs            Desmontar y lavar las boquillas'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 818
+    quote: '     nozzle after every machine usage.      aspiranti dopo ogni utilizzo della          Saugdüsen abmontieren und                  aspirants après chaque utilisation de    aspirantes después de cada'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 825
+    quote: '     Too worn out nozzles do not            Bocchette troppo usurate non                Zu abgenützte Saugdüsen                    Les suceurs trop usés ne                 Las boquillas demasiado sometidas'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 826
+    quote: '     guarantee a good drying.               garantiscono una buona                      garantieren keine gute Trocknung.          garantissent pas un bon séchage..        a desgaste no garantizan un buen'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 830
+    quote: '     After remouving the water tank,        Dopo aver smontato serbatoio, toglieteNachdem der Tank abmontiert wurde,               Après avoir démonter le réservoir,       Después de desmontar el depósito,'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 831
+    quote: '     remove the the suction nozzles         le bocchette aspiranti e lavartele condie Saugdüsengruppe entfernen und                enlever les suceurs aspirants et les     quiten las boquillas de aspiración y'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 832
+    quote: '     and wash it with cold water, using     acqua fredda corrente. Pulite bene la unter fliessendem kalten Wasser                  laver à l’eau courante. Laver bien la    límpienlas con agua fría corriente.'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 833
+    quote: '     a humid non abrasive sponge clean      copertura superiore e tutta la zona   auswaschen. Reinigen Sie die obere               couverture supérieure et toute la zone   Limpien bien la cobertura superior y'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 834
+    quote: '     well the upper cover and the whole     bocchette con una spugna umida non    Abdeckung und die ganze Düsenzone                suceurs avec une éponge humide non       toda la zona boquillas con una'
+  - src: lindhaus-lavinia-30-guide-20261230-634
+    loc: line 835
+    quote: '     nozzle area.                           abrasiva.                             mit einem feuchten, scheuerfreien                abrasive.                                esponja húmeda no abrasiva.'

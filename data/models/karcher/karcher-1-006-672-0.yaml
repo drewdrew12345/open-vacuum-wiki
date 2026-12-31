@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: karcher-1-006-672-0
+brand: karcher
+name: Kärcher Puzzi 50/35 C 1.006-672.0
+model_number:
+  v: '1.006-672.0'
+  src: karcher-live-1-006-672-0-20261211
+  loc: line 44
+  quote: 'Order number: 1.006-672.0'
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet extractor
+  src: karcher-live-1-006-672-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 1.006-672.0'
+  conf: high
+region: US
+specs:
+  airflow_cfm:
+    v: '73'
+    unit: CFM
+    src: karcher-auto-1-006-672-0
+    loc: line 49, model line 44
+    quote: Air flow (cfm)     73
+    conf: high
+  dimensions:
+    v: 30 x 22 x 43
+    unit: in
+    src: karcher-auto-1-006-672-0
+    loc: line 55, model line 44
+    quote: Dimensions (L x W x H) (in)     30 x 22 x 43
+    conf: high
+listed_attributes:
+- label: Area performance ( ft²/hr )
+  value: '1000'
+- label: Waterlift ( in )
+  value: '107'
+- label: Spray pressure/ram pressure ( bar )
+  value: '35'
+- label: Fresh / waste water tank ( gal )
+  value: 13 / 11
+- label: Color
+  value: anthracite
+- label: Weight (with accessories) ( lb )
+  value: '115'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/puzzi-50-35-c-p10066720
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - 1.006-672.0
+  - Puzzi 50/35 C
+sources:
+- karcher-auto-1-006-672-0
+- karcher-live-1-006-672-0-20261211
+status: stub
+family: karcher-1-006-672-0-family
+inherit_from_family: false
+accuracy: sourced

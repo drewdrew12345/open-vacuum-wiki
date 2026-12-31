@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: bissell-1132
+brand: bissell
+name: BISSELL Symphony All In One Vacuum & Sanitizing Steam Mop 1132
+model_number:
+  v: '1132'
+  src: bissell-ca-guide-1132a-20261211
+  loc: p.1
+  quote: 1132 SERIES
+  conf: high
+type: steam_mop
+sources:
+- bissell-wayback-cdx-product-urls
+- bissell-ca-guide-1132a-20261211
+status: stub
+type_basis:
+  v: steam mop
+  conf: high
+  quote: 1132 SERIES
+  src: bissell-ca-guide-1132a-20261211
+  loc: lines 3 and 166
+family: bissell-1132-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Soft Mop Pad
+  standard_fit:
+    src: bissell-ca-guide-1132a-20261211
+    loc: line 114
+    quote: '       Handle                    Body                        Mop Foot                         Soft Mop Pad                      Scrubby Mop Pad'
+    v: Soft Mop Pad
+    conf: high
+- kind: mop_pad
+  name: Scrubby Mop Pad
+  standard_fit:
+    src: bissell-ca-guide-1132a-20261211
+    loc: line 114
+    quote: '       Handle                    Body                        Mop Foot                         Soft Mop Pad                      Scrubby Mop Pad'
+    v: Scrubby Mop Pad
+    conf: high
+- kind: filter
+  name: Black foam filter
+  standard_fit:
+    src: bissell-ca-guide-1132a-20261211
+    loc: line 254
+    quote: '                                     Remove black foam filter from'
+    v: black foam filter
+    conf: high
+- kind: filter
+  name: White pleated filter
+  standard_fit:
+    src: bissell-ca-guide-1132a-20261211
+    loc: line 256
+    quote: '                                     under white pleated filter.'
+    v: white pleated filter
+    conf: high
+maintenance:
+- task: Service the foam and pleated filters
+  steps:
+  - Clean the filters after use. Hand-wash the foam filter in warm water with mild detergent, rinse well and air-dry.
+  - Do not wash the pleated filter. Replace it every six months.
+  refs:
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 242
+    quote: Clean filters after each use to ensure optimal vacuum operation. Replace the pleated filter every 6
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 243
+    quote: months.
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 248
+    quote: ' 1. Remove dirt tank from            2. To separate foam and           3. Hand wash the foam filter'
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 249
+    quote: ' machine. Pull out filter            pleated filters, hold bottom of   gently in warm water and mild'
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 250
+    quote: ' assembly. Tap filter assembly       filter assembly with one hand     detergent. Rinse thoroughly'
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 251
+    quote: ' to remove visible dirt.             and use other hand to pull        and air dry.'
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 253
+    quote: '                                                                       The pleated filter is not'
+  - src: bissell-ca-guide-1132a-20261211
+    loc: line 255
+    quote: '                                                                       washable.'

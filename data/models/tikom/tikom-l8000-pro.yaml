@@ -1,0 +1,366 @@
+kind: model
+tier: A
+id: tikom-l8000-pro
+brand: tikom
+name: Tikom L8000 PRO
+model_number:
+  v: L8000 PRO
+  conf: high
+  quote: '                               Model No                 L8000 Pro'
+  src: tikom-l8000-pro-manual-20261224
+  loc: line 3077
+type: robot
+type_basis:
+  v: robot
+  conf: high
+  quote: '                               Model No                 L8000 Pro'
+  src: tikom-l8000-pro-manual-20261224
+  loc: lines 3077 and 130
+sources:
+- tikom-download-center-20261224
+- tikom-l8000-pro-manual-20261224
+status: partial
+family: tikom-l8000-pro-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  high_pile_rug_avoid_above_mm:
+    v: 20
+    unit: mm
+    conf: high
+    note: Tikom advises against cleaning high-pile rugs thicker than 0.78 in. This warning concerns rug thickness only.
+    quote: 10. Avoid cleaning high-pile rugs thicker than 0.78 in / 20 mm, as they may cause
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 703
+  threshold_crossing_mm:
+    v: 15
+    unit: mm
+    conf: high
+    note: Tikom gives a limit of 0.6 in. Check both sides of the doorway before cleaning.
+    quote: 8. Since the robot can cross thresholds up to 0.6 in / 15 mm high, if any room's outer
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 687
+  robot_body_diameter_in:
+    v: 12.73
+    unit: in
+    conf: high
+    quote: '                                                 12.73 in / 323.50 mm'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 3101
+  robot_body_height_mm:
+    v: 93.62
+    unit: mm
+    conf: high
+    note: Robot height, 3.68 in.
+    quote: '                                                 3.68 in / 93.62 mm'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 3104
+  charge_time_h:
+    v: 6 to 6.5
+    unit: h
+    conf: high
+    note: Time to a full charge.
+    quote: '  1The robot requires 6 to 6.5 hours to fully charge.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 614
+  scheduled_cleaning:
+    v: true
+    conf: high
+    quote: ' After setting schedule cleaning time, robot will clean when the schedule time is up and'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1657
+  selective_room_cleaning:
+    v: true
+    conf: high
+    quote: 2. Choose rooms on the map in your preferred cleaning order.
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1612
+    note: You can choose the order in which the robot cleans the rooms.
+  virtual_wall_limit:
+    v: 20
+    conf: high
+    quote: ' Note: The maximum number of "Virtual Walls" that can be set is 20.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1495
+  suction_levels:
+    v: Eco / Standard / Max
+    conf: high
+    quote: ' Eco / Standard / Max.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1573
+  water_tank_capacity:
+    v: 300
+    unit: ml
+    conf: high
+    quote: '                           Water Tank Capacity           300 ml'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 3085
+  bin_capacity:
+    v: 450
+    unit: ml
+    conf: high
+    quote: '                            Dust Bin Capacity            450 ml'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 3083
+  battery:
+    v: DC 14.4V 2600mAh
+    conf: high
+    quote: '                                 Battery           DC 14.4V 2600mAh'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 3086
+  control_method:
+    v: Tuya Smart App
+    conf: high
+    quote: 'Step 1: Open the Tuya Smart App, go to the robot''s page, and tap the top-right Pen icon;'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1721
+  dock:
+    v: Charging Station
+    conf: high
+    quote: ' Once cleaning is complete or battery is low, robot will return to Charging Station'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1122
+  mapping:
+    v: Laser Lidar
+    conf: high
+    quote: '                               Navigation              Laser Lidar'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 3079
+  cliff_sensors:
+    v: Anti-drop Sensor
+    conf: high
+    quote: '      Anti-drop Sensor'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 319
+    note: On the underside of the robot.
+consumables:
+- kind: filter
+  name: Dust bin filter
+  standard_fit:
+    v: HEPA Filter
+    conf: high
+    quote: '                                                                     HEPA Filter'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 371
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    v: Mopping Cloth
+    conf: high
+    quote: '                                                                     Mopping Cloth'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 386
+maintenance:
+- task: Wash the dust bin and water tank while keeping the filter dry
+  steps:
+  - Unplug the charging station from the wall before cleaning the robot.
+  - Take out the dust bin and water tank. Open the rubber inlet cover to drain the remaining water. Press the bin cover release to empty dirt into the trash.
+  - Open the filter cover, remove the HEPA filter and tap it gently to dislodge dust.
+  - Keep water off the HEPA filter. Washing it can damage the filter and reduce suction.
+  - Rinse the dust bin with clean water and no detergent. Wash the water tank with clean water. Let both air-dry completely before reassembly.
+  refs:
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 137
+    quote: '   The Power Adapter of Charging Station must be removed from the socket before'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 138
+    quote: '   cleaning robot or maintaining robot.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2169
+    quote: '    1. Take out the Dust Bin and                    2. Open the rubber cover of the'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2170
+    quote: '       Water Tank from the Robot.                      Water Inlet and empty any remaining'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2171
+    quote: '                                                       water from the water tank.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2176
+    quote: '    3. Press the Release Button on the              4. Open the filter cover of the dust bin,'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2177
+    quote: '       Dust Bin Cover to open the                      then remove the HEPA filter.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2178
+    quote: '       Dust Bin and empty the dust into'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2179
+    quote: '       a trash bin.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2191
+    quote: '    5. Gently tap the HEPA filter to remove         6. Rinse the dust bin with clean water,'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2192
+    quote: '       any dust that has accumulated on it.            without using any detergent.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2193
+    quote: '    Note: Do not wash the HEPA filter with water.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2213
+    quote: '  2   You can wash the Dust Bin & Water Tank with clean water.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2214
+    quote: '      Ensure they are completely air-dried before reassembling.'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2215
+    quote: '  3   Avoid washing the HEPA Filter with water, as this may damage the filter and'
+  - src: tikom-l8000-pro-manual-20261224
+    loc: line 2216
+    quote: '      reduce suction power.'
+issues:
+- symptom: The app says the robot cannot reach the selected room and will recharge
+  causes:
+  - cause: A closed door may block the route
+    fix: Check the path to the room and open any doors the robot needs to pass through.
+  - cause: A restricted zone may block the route
+    fix: Check the restricted zones on the map for one across the path to the room.
+  notes: If the problem continues, contact Tikom support.
+  refs:
+  - quote: My app page displays the message "Unable to reach the target point, start
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1625
+  - quote: recharging" when I choose to Select Room cleaning.
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1626
+  - quote: '  1   It''s possible that the route to that room is obstructed by a door, so please open'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1628
+  - quote: '      any closed doors along the path to that room.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1629
+  - quote: '  2   Please check your restricted zone settings, as there may be a restricted zone set'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1630
+  - quote: '      up along the route to the target room. Alternatively, the route may be too'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1631
+  - quote: '  3   If the issue persists, please contact support.us@tikom.com for further assistance.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1636
+- symptom: The robot pauses for a low battery and does not resume cleaning
+  causes:
+  - cause: Resume Cleaning is off or the battery has not charged above 80%
+    fix: Check Resume Cleaning in the Tuya Smart app. The robot returns to the station below 15% and needs more than 80% charge to resume.
+  - cause: The restart falls within Do Not Disturb hours
+    fix: Check the quiet hours in Settings. Turning on Resume Cleaning also enables Do Not Disturb, which can block the restart.
+  refs:
+  - quote: ' If “Resume Cleaning” function is active in Tuya Smart APP, once robot battery level'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1126
+  - quote: ' is charged above 80%, robot will continue cleaning from the place where robot'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1127
+  - quote: ' pauses cleaning to recharging because of low power last time.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1128
+  - quote: ' When robot’s Do-Not-Disturb mode function is active, some other functions can not'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1664
+  - quote: ' be active, such as “Resume Cleaning”, “Voice” and “Dust Collection”.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1665
+  - quote: ' Do-Not-Disturb mode could be disable in “Settings” page.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1666
+  - quote: ' During cleaning, if the robot''s battery falls below 15%, it will stop cleaning and return'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1679
+  - quote: ' to the Charging Station.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1680
+  - quote: ' If the "Resume Cleaning" option is set, once the robot''s battery level reaches above'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1682
+  - quote: ' 80%, it will continue cleaning from where it stopped due to low power during the last'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1683
+  - quote: ' cleaning session.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1684
+  - quote: However, this feature will be disabled if the Do-Not-Disturb Mode is activated, and
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1691
+  - quote: the "Resume Cleaning" time falls within the Do-Not-Disturb period.
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1692
+  - quote: ' When the "Resume Cleaning" function is turned on, in our robot program, the'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1695
+  - quote: '"Do-Not-Disturb" mode is also automatically turned on at the same time, in order to'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1696
+  - quote: ' avoid disturbing the user when the robot resumes cleaning at night.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1697
+- symptom: The robot gets louder on carpet
+  causes:
+  - cause: Carpet Boost automatically raises suction to Max on carpet
+    fix: For less noise, disable Carpet Boost in the app. With the feature on, the robot returns to its default suction setting on hard floors.
+  refs:
+  - quote: ' 3.6.12 Carpet Boost'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1668
+  - quote: ' When this function is enabled in the app, the robot automatically increases the suction'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1669
+  - quote: ' power to Max when on carpet to provide a deeper clean.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1670
+  - quote: ' On hard surfaces, the robot will revert to the default suction power setting to conserve'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1671
+  - quote: ' energy.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1672
+  - quote: ' This feature helps reduce the overall cleaning time but may result in increased noise'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1673
+  - quote: ' levels. If you prefer shorter cleaning times or lower noise levels, you can disable this'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1674
+  - quote: ' function in the app.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 1675
+- symptom: The robot gets stuck under furniture
+  causes:
+  - cause: A gap of 65 to 95 mm under a sofa or cabinet can trap the robot
+    fix: Measure from the floor to the underside of the furniture. If the gap is in this range, set a No-Go Zone or a Virtual Wall to keep the robot out.
+  refs:
+  - quote: ' 5. The bottom clearance of the furniture should be less than 2.56 in (65 mm) or greater'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 665
+  - quote: '    than 3.74 in (95 mm) from the ground. Clearances within this range may cause the'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 666
+  - quote: '    robot to get stuck, such as under sofas, cabinets, or other furniture. Please set such'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 667
+  - quote: '    areas as "No-Go Zones" or configure "Virtual Walls" using the instructions on page 37,'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 668
+  - quote: '    to prevent the robot from becoming trapped.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 669
+- symptom: The robot enters a room but cannot get back out
+  causes:
+  - cause: The threshold may be higher on the way out
+    fix: Check the threshold from both sides. If it is below 15 mm outside the room but above 15 mm inside, use a No-Go Zone or a Virtual Wall to prevent the robot from entering.
+  refs:
+  - quote: 8. Since the robot can cross thresholds up to 0.6 in / 15 mm high, if any room's outer
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 687
+  - quote: '   threshold is less than 0.6 in / 15 mm, but the threshold measured from the inside of'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 688
+  - quote: '   the room is higher than 0.6 in / 15 mm due to height differences, the robot may enter'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 689
+  - quote: '   but not exit the room, potentially becoming trapped. In such cases, set up a'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 690
+  - quote: '   "No-Go Zone" or "Virtual Wall" for this room as instructed on page 37 to prevent'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 691
+  - quote: '   the robot from being trapped in this room.'
+    src: tikom-l8000-pro-manual-20261224
+    loc: line 692

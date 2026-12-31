@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: bissell-2067f
+brand: bissell
+name: BISSELL Little Green | 2067F
+model_number:
+  v: 2067F
+  conf: high
+  quote: Model Number 2067F
+  src: bissell-au-2067f-20261211
+  loc: line 95
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-2067f-20261211
+- bissell-2067f-guide-20261230-34
+- bissell-au-products-p3
+status: stub
+region: AU
+family: bissell-2067f-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Empty the tank and rinse the tool
+  steps:
+  - Switch off and unplug. Empty and rinse the dirty tank after each use or at the fill line.
+  - Press the tool lock and pull straight off without twisting. Rinse the detached tool under clean running water.
+  refs:
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 243
+    quote: ' 1. Turn Power Switch to OFF                 2. Empty and rinse the Dirty                 3. Disconnect the cleaning'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 244
+    quote: ' position. Unplug power cable                Water Tank after each use, OR                tool from the spray trigger by'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 245
+    quote: ' from outlet.                                when dirty water reaches the                 pushing down on button lock'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 246
+    quote: '                                             fill line. To remove the tank,               and pulling straight off (DO'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 247
+    quote: '                                             lift up the Dirty Water Tank                 NOT twist tools to remove'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 248
+    quote: '                                             retainer lever.                              them).'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 253
+    quote: ' 4. Once removed from the                    5. To flush the tools and hose               6. Wipe all surfaces with a soft'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 254
+    quote: ' spray trigger, all tools can be             before storage, suction up a                 cloth.'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 255
+    quote: ' cleaned by rinsing under clean              bowl of clean water to ensure'
+  - src: bissell-2067f-guide-20261230-34
+    loc: line 256
+    quote: ' running water. Check spray                  all debris are removed.'
+parts:
+- name: Solution tank with cap and insert
+  category: solution_tank
+  part_number:
+    v: '1632499'
+    src: bissell-au-products-p3
+    loc: store record 4453323276340, fit list
+    quote: '1632499'
+    conf: high
+  notes: 'Store title: Solution Tank with Cap & Insert for Little Green'
+- name: Collection tank duckbill gasket
+  category: seal
+  part_number:
+    v: '2035045'
+    src: bissell-au-products-p3
+    loc: store record 4453321605172, fit list
+    quote: '2035045'
+    conf: high
+  notes: 'Store title: Collection Tank Duck Bill Gasket for Little Green'

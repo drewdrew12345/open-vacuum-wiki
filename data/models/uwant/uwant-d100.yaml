@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: uwant-d100
+brand: uwant
+name: UWANT D100
+model_number:
+  v: "D100"
+  src: uwant-d100-manual-20261218
+  loc: line 1
+  quote: "D100 Cordless Wet Dry Vacuum Cleaner"
+  conf: high
+  retrieved: '2026-12-18'
+  note: "Model number as printed on the user-manual cover."
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Wet Dry"
+  src: uwant-d100-manual-20261218
+  loc: line 1
+  quote: "D100 Cordless Wet Dry Vacuum Cleaner"
+  conf: high
+  retrieved: '2026-12-18'
+  note: "The manual cover names this machine a cordless wet dry vacuum cleaner."
+sources:
+- uwant-d100-manual-20261218
+- uwant-store-replacements-20261230
+status: stub
+family: uwant-d100-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: uwant-d100-manual-20261218
+    loc: line 382
+    quote: '                          • Clean the drain basket assembly and HEPA;'
+    v: HEPA
+    conf: high
+- kind: filter
+  name: Roller brush and filter
+  replacement_name:
+    v: UWANT Roller Brush and Filter Replacement for D100/D600/D800
+    src: uwant-store-replacements-20261230
+    loc: store record 8422610600091
+    quote: UWANT Roller Brush and Filter Replacement for D100/D600/D800
+    conf: high
+specs:
+  voltage_v:
+    src: uwant-d100-manual-20261218
+    loc: line 450
+    quote: '                           Cordless Wet Dry               Rated voltage                   22.2V'
+    v: '22.2'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: uwant-d100-manual-20261218
+    loc: line 452
+    quote: '                           Vacuum Cleaner                  Rated power                      230W'
+    v: '230'
+    conf: high
+    unit: W
+    note: Rated vacuum power.
+  power_configuration:
+    src: uwant-d100-manual-20261218
+    loc: line 450
+    quote: '                           Cordless Wet Dry               Rated voltage                   22.2V'
+    v: Cordless
+    conf: high
+maintenance:
+- task: Clean the drain basket and filter
+  steps:
+  - Clean the drain basket assembly and HEPA filter. Let the cover and filter dry before reassembly.
+  refs:
+  - src: uwant-d100-manual-20261218
+    loc: line 382
+    quote: '                          • Clean the drain basket assembly and HEPA;'
+  - src: uwant-d100-manual-20261218
+    loc: line 383
+    quote: '                          • After the drain basket assembly cover and HEPA is'
+  - src: uwant-d100-manual-20261218
+    loc: line 384
+    quote: '                            dry, please assemble them and put them back'

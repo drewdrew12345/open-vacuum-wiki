@@ -1,0 +1,32 @@
+kind: model
+tier: A
+id: switchbot-s10
+brand: switchbot
+name: "SwitchBot S10 Floor Cleaning Robot"
+model_number:
+  v: "S10"
+  src: switchbot-s10-oem-20261211
+  quote: "With strong suction power, ideal for pet households, the S10 robot vacuum adjusts cleaning modes for thorough coverage, lifting the mop on carpets for enhanced suction."
+  conf: high
+  loc: line 447
+type: robot
+type_basis:
+  v: "robot vacuum"
+  src: switchbot-s10-oem-20261211
+  quote: "With strong suction power, ideal for pet households, the S10 robot vacuum adjusts cleaning modes for thorough coverage, lifting the mop on carpets for enhanced suction."
+  conf: high
+  loc: line 447
+subtype: robot_vacuum_mop
+sources:
+- switchbot-s10-oem-20261211
+status: stub
+family: switchbot-s10-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  control_method:
+    v: Alexa, Google Home, or the app
+    src: switchbot-s10-oem-20261211
+    loc: line 449
+    quote: Control the S10 via Alexa, Google Home, or the app for customized cleaning schedules, virtual walls setup, and integration into the SwitchBot Ecosystem for enhanced home automation.
+    conf: high

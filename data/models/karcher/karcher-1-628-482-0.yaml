@@ -1,0 +1,128 @@
+kind: model
+tier: A
+id: karcher-1-628-482-0
+brand: karcher
+name: Kärcher KWD 5 S V-25/5/22 1.628-482.0
+model_number:
+  v: 1.628-482.0
+  src: karcher-pi-16284820-20261211
+  loc: line 13
+  quote: Order no.                                        1.628-482.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry
+  src: karcher-pi-16284820-20261211
+  loc: lines 13 and 2
+  quote: Order no.                                        1.628-482.0
+  conf: high
+family: karcher-1-628-482-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-hu-kwd-5-20261110
+- karcher-pi-16284820-20261211
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-16284820-20261211
+    loc: line 39
+    quote: Voltage                             V            220 – 240
+    conf: high
+  motor_power_w:
+    v: '1100'
+    unit: W
+    src: karcher-pi-16284820-20261211
+    loc: line 25
+    quote: 'Rated input power                   W            1100                                   Suction hose type: With curved handle'
+    conf: high
+  sound_dba:
+    v: '73'
+    unit: dBA
+    src: karcher-pi-16284820-20261211
+    loc: line 41
+    quote: 'Sound pressure level                dB(A)        73                                     Flat pleated filter: Cellulose'
+    conf: high
+  weight_kg:
+    v: '8.5'
+    unit: kg
+    src: karcher-pi-16284820-20261211
+    loc: line 43
+    quote: Weight without accessories          kg           8.5                                    Filter cleaning function
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 418 × 382 × 646
+    unit: mm
+    src: karcher-pi-16284820-20261211
+    loc: line 45
+    quote: Dimensions (L × W × H)              mm           418 × 382 × 646                        Power control
+    conf: high
+  sealed_pressure:
+    src: karcher-pi-16284820-20261211
+    loc: line 27
+    quote: Vacuum                              mbar         max. 260                               Removable handle with electrostatic protection
+    v: '260'
+    conf: high
+    unit: mbar
+    note: Maximum vacuum.
+  airflow_ls:
+    src: karcher-pi-16284820-20261211
+    loc: line 28
+    quote: 'Air flow                            l/s          max. 70                                Quantity of suction tubes: 2 Piece(s)'
+    v: '70'
+    conf: high
+    unit: L/s
+    note: Maximum.
+status: stub
+consumables:
+- kind: filter
+  name: KFI 4410 flat pleated filter
+  part_number:
+    src: karcher-pi-16284820-20261211
+    loc: line 94
+    quote: Flat pleated filter KFI 4410                        1 2.863-005.0   Flat pleated filter for vacuuming fine and coarse dirt and liquids without having to change the        
+    v: 2.863-005.0
+    conf: high
+- kind: bag
+  name: KFI 487 fleece filter bags
+  part_number:
+    src: karcher-pi-16284820-20261211
+    loc: line 96
+    quote: Fleece filter bags KFI 487                          2 2.863-006.0   The tear-resistant KFI 487 fleece filter bags are suitable for vacuuming dry and damp dirt. Suitable 
+    v: 2.863-006.0
+    conf: high
+- kind: filter
+  name: KFI 4440 renovation flat pleated filter
+  part_number:
+    src: karcher-pi-16284820-20261211
+    loc: line 98
+    quote: Flat-pleated filter Renovation KFI 4440             3 2.863-354.0   Special flat pleated filters for vacuuming fine dust generated during renovation work and when         
+    v: 2.863-354.0
+    conf: high
+- kind: bag
+  name: KFI 489 renovation fleece filter bags
+  part_number:
+    src: karcher-pi-16284820-20261211
+    loc: line 100
+    quote: Fleece filter bags Renovation KFI 489               4 2.863-355.0   Special fleece filter bag for vacuuming fine dust generated during renovation work and when using 
+    v: 2.863-355.0
+    conf: high
+maintenance:
+- task: Clear the filter
+  steps:
+  - Press the filter cleaning button to pulse air through the filter and knock dirt into the container.
+  refs:
+  - src: karcher-pi-16284820-20261211
+    loc: line 61
+    quote: Outstanding filter cleaning                        Patented filter removal technology                       Hose storage on the device head
+  - src: karcher-pi-16284820-20261211
+    loc: line 63
+    quote: ■ At the push of a button, targeted pulse air      ■ Quick and easy removal of the filter from the         ■ The suction hose can be stored in a space-saving
+  - src: karcher-pi-16284820-20261211
+    loc: line 65
+    quote: ' streams move the dirt from the filter into the     filter box – without contact with dirt.                  manner by hanging it on the device head.'
+  - src: karcher-pi-16284820-20261211
+    loc: line 66
+    quote: ' container, clearing the filter for further use.   ■ For wet and dry vacuuming without filter              ■ Intuitive securing mechanisms for left- and'

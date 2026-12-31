@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: dewalt-dxv09p
+brand: dewalt
+family: dewalt-dxv09p-family
+name: DEWALT DXV09P
+model_number:
+  v: DXV09P
+  conf: high
+  quote: DXV09P DeWALT 9 Gallon Poly Wet/Dry Vac   $119.00
+  src: alton-dewalt-wet-dry-catalog-20261224
+  loc: line 71
+type: wet_dry
+type_basis:
+  v: Wet/Dry
+  conf: high
+  quote: DXV09P DeWALT 9 Gallon Poly Wet/Dry Vac   $119.00
+  src: alton-dewalt-wet-dry-catalog-20261224
+  loc: line 71
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dewalt-dxv09p-20261128
+- alton-dewalt-wet-dry-catalog-20261224
+- dewalt-dxv09p-parts-part70-20261229
+status: stub
+specs:
+  tank_capacity_gal:
+    v: '9'
+    src: alton-dewalt-wet-dry-catalog-20261224
+    loc: line 71
+    quote: DXV09P DeWALT 9 Gallon Poly Wet/Dry Vac   $119.00
+    conf: high
+    unit: gal
+consumables:
+- kind: bag
+  name: Disposable filter bag
+  part_number:
+    v: DXVA19-4101
+    src: dewalt-dxv09p-parts-part70-20261229
+    loc: line 79
+    quote: '                                                    F      Disposable filter bag          DXVA19-4101     1'
+    conf: high
+- kind: filter
+  name: Filter
+  part_number:
+    v: DXVC6910
+    src: dewalt-dxv09p-parts-part70-20261229
+    loc: line 83
+    quote: '                                                                                 Filter   DXVC6910        1'
+    conf: high
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Shake or brush away dirt, or rinse the filter from the inside with water. Let it dry completely before reinstalling it, about 24 hours.
+  refs:
+  - src: dewalt-dxv09p-parts-part70-20261229
+    loc: line 238
+    quote: '          DRY PICK-UP                                                                     4. To clean the cartridge filter, shake or brush off excess dirt or'
+  - src: dewalt-dxv09p-parts-part70-20261229
+    loc: line 239
+    quote: '          1. The filter must always be in correct position to reduce the risk                rinse (from the inside of the filter) with water, dry completely'
+  - src: dewalt-dxv09p-parts-part70-20261229
+    loc: line 240
+    quote: '             of leaks and possible damage to vac. Make sure that the filter                  (approximately 24 hours) and re-install.'

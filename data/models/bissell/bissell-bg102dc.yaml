@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: bissell-bg102dc
+brand: bissell
+name: Bissell Commercial BG102DC Upright Vacuum
+model_number:
+  v: BG102DC
+  src: bissell-comm-bg102dc-spec-20261121
+  loc: p.1
+  quote: '      Model:                      BG102DC'
+  conf: high
+type: upright
+region: US
+sources:
+- bissell-comm-bg102dc-spec-20261121
+- bissell-comm-bg102dc-page-20261121
+- bissell-comm-col-upright
+- bissell-comm-bg102dc-page-20261127
+status: partial
+family: bissell-commercial-upright
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: 'Model: BG102DC Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 17.5 lbs. Power Cord: 50 feet Dirt Cup: Yes Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 011120164701'
+  src: bissell-comm-bg102dc-page-20261127
+  loc: line 160 and title
+  v: Upright Vacuum
+  conf: high
+specs:
+  motor_power_w:
+    quote: 'Model: BG102DC Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 17.5 lbs. Power Cord: 50 feet Dirt Cup: Yes Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 011120164701'
+    src: bissell-comm-bg102dc-page-20261127
+    loc: line 160
+    v: '870'
+    conf: high
+    unit: W
+  width_in:
+    quote: 'Model: BG102DC Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 17.5 lbs. Power Cord: 50 feet Dirt Cup: Yes Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 011120164701'
+    src: bissell-comm-bg102dc-page-20261127
+    loc: line 160
+    v: '16'
+    conf: high
+    unit: in
+  weight_lb:
+    quote: 'Model: BG102DC Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 17.5 lbs. Power Cord: 50 feet Dirt Cup: Yes Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 011120164701'
+    src: bissell-comm-bg102dc-page-20261127
+    loc: line 160
+    v: '17.5'
+    conf: high
+    unit: lb
+  cord_length_ft:
+    quote: 'Model: BG102DC Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 17.5 lbs. Power Cord: 50 feet Dirt Cup: Yes Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 011120164701'
+    src: bissell-comm-bg102dc-page-20261127
+    loc: line 160
+    v: '50'
+    conf: high
+    unit: ft
+consumables:
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-comm-bg102dc-spec-20261121
+    loc: line 32
+    quote: '      Brush Drive:                Belt'
+    v: belt
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    v: BGOR-23
+    src: bissell-comm-bg102dc-page-20261127
+    loc: line 190
+    quote: Belt BGOR-23
+    conf: high
+parts:
+- name: 16" Brush Roller Assembly
+  category: brush_roll
+  part_number:
+    v: '2038334'
+    src: bissell-comm-bg102dc-page-20261127
+    loc: line 205
+    quote: 16" Brush Roller Assembly 2038334
+    conf: high

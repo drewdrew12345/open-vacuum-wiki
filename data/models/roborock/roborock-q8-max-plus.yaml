@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: roborock-q8-max-plus
+brand: roborock
+name: Roborock Q8 Max+
+model_number:
+  v: Q8 Max+
+  src: roborock-live-q8-max-plus-20261211
+  loc: line 371
+  quote: Q8 Max+ can vacuum and mop simultaneously to capture fine dust that vacuuming alone might miss. With 30 water flow levels, you can adjust the flow to meet your specific cleaning needs.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: roborock-live-q8-max-plus-20261211
+  loc: page title
+  quote: Roborock Q8 Max+ Robot Vacuum and Mop with Auto-Empty Dock | Roborock US Official Store
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+specs:
+  suction_pa:
+    v: '5500'
+    unit: Pa
+    src: roborock-live-q8-max-plus-20261211
+    loc: line 360
+    quote: 'HyperForce® suction power has been upgraded to 5,500 Pa, allowing Q8 Max+ to easily remove dirt and pet hair from different types of floors, leaving you with a spotless living space every time.'
+    conf: high
+  battery:
+    v: '5200'
+    unit: mAh
+    src: roborock-live-q8-max-plus-20261211
+    loc: line 375
+    quote: 'Driven by a powerful 5200mAh battery, Q8 Max+ can clean non-stop for up to 4 hours, ensuring prolonged cleaning sessions without interruptions.'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions
+  value: 19.2*15*14.5 inches
+- label: Box Weight
+  value: 27.12 lbs
+- label: Robot Weight
+  value: Robot&Auto-Empty Dock：17.9 lbs
+- label: Robot Dimensions
+  value: Robot&Dock Size：13.8 x 17.3 x 17.6 inches
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-q8-max-plus-robot-vacuum-and-mop-with-auto-empty-dock
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Q8 Max+
+sources:
+- roborock-auto-q8-max-plus
+- roborock-auto-catalogue
+- roborock-live-q8-max-plus-20261211
+status: stub
+family: roborock-q8-max-plus-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dust bags (6-pack)
+  replacement_name:
+    v: Roborock Dust Bag*6 pcs
+    src: roborock-live-q8-max-plus-20261211
+    loc: line 267
+    quote: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    conf: high
+    note: The replacement listing explicitly includes Q8 Max+.

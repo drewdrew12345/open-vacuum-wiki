@@ -1,0 +1,55 @@
+kind: history_event
+id: electrolux-trilobite-2001
+date:
+  start: '2001-11-07'
+  end: null
+  precision: day
+date_status: confirmed
+date_claims:
+- v: '2001'
+  src: elux-trilobite-pr
+  loc: p.1
+  quote: Wed, Nov 07, 2001
+  conf: high
+- v: '2001'
+  src: elux-2000-2009
+  loc: p.1
+  quote: 2001 Launching Trilobite and divesting absorption fridges
+  conf: high
+type: product
+subtype: launch
+title: Electrolux Trilobite goes on sale
+description: Built in Västervik, Sweden, the Trilobite is sold first in Sweden; Electrolux calls it the world's first automatic vacuum cleaner.
+manufacturers:
+- electrolux
+tech:
+- robot-vacuum
+claims:
+- v: first automatic vacuum cleaner
+  src: elux-trilobite-pr
+  loc: p.1
+  quote: The Trilobite is the first automatic vacuum cleaner in the world.
+  conf: high
+- v: "V\xE4stervik"
+  src: elux-trilobite-pr
+  loc: p.1
+  quote: It is manufactured at the Electrolux plant in Västervik, Sweden.
+  conf: high
+disputes:
+- point: Which was the first robot vacuum
+  claims:
+  - v: first automatic vacuum cleaner in the world
+    src: elux-trilobite-pr
+    loc: p.1
+    quote: The Trilobite is the first automatic vacuum cleaner in the world.
+    conf: high
+  - v: First Automatic Floor Cleaner In The U.S.
+    src: irobot-roomba-2002
+    loc: p.1
+    quote: The First Automatic Floor Cleaner In The U.S.
+    conf: high
+  note: Both are the makers' own claims. Electrolux claims a world first (sale from Nov 2001, prototype 1997); iRobot claims only a US first (Sept 2002). Not contradictory as worded.
+sources:
+- elux-2000-2009
+- elux-trilobite-pr
+- irobot-roomba-2002

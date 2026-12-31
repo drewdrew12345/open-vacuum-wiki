@@ -1,0 +1,87 @@
+kind: model
+tier: C
+id: miele-dynamic-u1-jazz
+brand: miele
+name: Miele Dynamic U1 Jazz - SHCE0
+model_number:
+  v: Dynamic U1 Jazz
+  src: miele-fs-10015350-20261118
+  loc: p.1
+  quote: Dynamic U1 Jazz - SHCE0
+  conf: high
+  note: 'Shared Product type SHCE0 is a body code, not a unique model number. Exact sheet line: "Product type                                            SHCE0".'
+type: unknown
+region: US
+variants:
+- label: Canary yellow
+  number:
+    v: '10015350'
+    src: miele-fs-10015350-20261118
+    loc: line 8
+    quote: '                           Manufacturer material number                            10015350'
+    conf: high
+  color:
+    v: Canary yellow
+    src: miele-fs-10015350-20261118
+    loc: line 15
+    quote: '                           Color                                                   Canary yellow'
+    conf: high
+  ean:
+    v: '4002515536643'
+    src: miele-fs-10015350-20261118
+    loc: line 9
+    quote: '                           EAN number                                              4002515536643'
+    conf: high
+consumables:
+- kind: bag
+  name: U
+  type_code:
+    v: U
+    src: miele-fs-10015350-20261118
+    loc: line 31
+    quote: '                           FilterBag type                                          U'
+    conf: high
+  bag_type: miele-u
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: HEPA AirClean filter
+    src: miele-fs-10015350-20261118
+    loc: line 34
+    quote: '                           Exhaust filter                                          HEPA AirClean filter'
+    conf: high
+parts:
+- name: Extra-long crevice nozzle
+  category: attachment
+  part_number:
+    v: SFD 10
+    src: miele-fs-10015350-20261118
+    loc: line 48
+    quote: '                           Extra-long crevice nozzle SFD 10                        •'
+    conf: high
+  notes: standard accessory (data sheet)
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015350-20261118
+    loc: line 47
+    quote: '                           Upholstery nozzle                                       •'
+- name: Dusting brush with natural bristles
+  standard: true
+  ref:
+    src: miele-fs-10015350-20261118
+    loc: line 49
+    quote: '                           Dusting brush with natural bristles                     •'
+inherit_from_family: false
+sources:
+- miele-fs-10015350
+- miele-fs-10015350-20261118
+- miele-dynamic-u1-manual
+status: partial

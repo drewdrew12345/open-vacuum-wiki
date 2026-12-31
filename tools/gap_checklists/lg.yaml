@@ -1,0 +1,4099 @@
+# LG family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+# Coverage 2 (2026-11-06): extra historic/regional SKUs from Wayback CDX of lg.com/{uk,ie,it,sg,my,ph,tw,jp,za,nz} vacuum-cleaners (and UK/IE/IT home-appliances/vacuum-cleaners JSP catalogues), Manua.ls vacuum index p.1-6, and manuals.co.uk LG vacuum index. ManualsLib and Appliance Factory Parts returned HTTP 403 this run (not bypassed). Bare-series unconfirmed rows unchanged. Coverage 3 (2026-11-10 ET): live OEM product pages from lg.com/{de,fr,es,mx,th} sitemaps via tools/add_model.py. Type only from contiguous title wording. Wayback */vacuum-cleaners/* CDX empty or HTTP 599/503 for several locales (not bypassed). kr/ie sitemaps HTTP 404. Channel suffixes and near-keys held as distinctness unresolved, not an alias. Coverage 4 (2026-11-13 ET): live OEM product pages from lg.com/{hk,nl,se,ar,cl,co} via tools/add_model.py. Type only from contiguous title wording. A9T-FMS204 microwave bundle skipped.
+brand: lg
+note: 'Family checklist for LG (brand id `lg`). Built 2026-11-05 from the LG US sitemap.xml (vacuum-cleaners URLs; robots.txt allows), Wayback CDX indexes of lg.com/us, /uk,
+  /au, /ca_en and /in vacuum-cleaners/ URLs (model slugs), the Manua.ls LG vacuum (?p=1-6) and robot vacuum indexes, the ManualsLib LG vacuum-cleaner index (names/series only),
+  and the Appliance Factory Parts LG all-models index. Every new row is Tier C: model number/name as printed; a type only where the cited wording names robot / Hom-Bot / RoboKing
+  / stick / handstick / canister / upright; never a retailer or index spec. Families group rows by LG series code only; a page''s type stays unknown unless its quote names
+  it. The 36 existing LG pages count as present and are unchanged. Excluded: series rows ("V-C32 N Series", wildcard codes), manual/part numbers (MFL*, EAC*, AGB*), Goldstar
+  / Elite Rewind / Passion / Turbo / Sweefty / CYKING names on ManualsLib (not LG-coded or other brands), numeric AFP rows 21195/21295/21325 (Kenmore numbers), LG air-conditioner
+  manuals in the Manua.ls index. Blocked/empty: Amazon search (no listing titles returned), Best Buy (timeout), CPSC recalls API (no LG vacuum recalls), FCC grantee BEJ page
+  (no vacuum/robot entries in listing), Wikipedia LG Electronics (history only, no model numbers). Coverage 3 (2026-11-10 ET; store folder lg-coverage-2026-11-10/ is a UTC stamp): live OEM product pages from lg.com/{de,fr,es,mx,th} sitemaps (www.lg.com; robots allowed; VacuumWikiBot/0.1) added as Tier C stubs via tools/add_model.py. Type only from contiguous title wording (Aspirateur balai / Aspirador escoba = stick; HomBot / HOM-BOT / aspirateur… robot / Aspiradora Robot / หุ่นยนต์ดูดฝุ่น = robot; Aspirateur traineau / แบบถังเก็บฝุ่น = canister). JSON-LD mpn used only when the hyphenated SKU is absent from the title. A9K-CORE1G/CORE2S/CORE3S kept distinct from existing A9K-CORE1S. Colour/channel suffixes and near-keys held as distinctness unresolved, not an alias. Wayback CDX of */vacuum-cleaners/* was empty or HTTP 599/503 for several locales (not bypassed). kr/ie sitemaps HTTP 404. Retailer specs never used. Coverage 4 (2026-11-13 ET; store folder lg-coverage-4-2026-11-13/ is a UTC stamp): live OEM product pages from lg.com/{hk,nl,se,ar,cl,co} via tools/add_model.py c --offline. Type only from contiguous title wording (Handstick = stick; robotdammsugare = robot; Aspiradora de arrastre = canister). A9T-FMS204 microwave bundle skipped. Colour/channel suffixes and near-keys held as distinctness unresolved, not an alias. Retailer specs never used. Promotion (2026-11-18 ET; store folder lg-promotion-2026-11-18/ is a UTC stamp): 128 live www.lg.com C pages tried. 0 C→B (add_model.py b --promote extracted 0 pairs). 5 stay C→A where one html_to_text body line names the model code and the form (A9K-CORE1G, VR1013RG, VR1027R, VR1028WD, VR1129RB). 23 returned to Tier C type unknown: 22 type lines were only in title or og:title, and the A9K-PRO1B heading prints A9KPRO1B with no body line that also names A9K-PRO1B. Historic numbers with no live OEM page skipped for Tier B.'
+sources:
+  lg-afp-allmodels:
+    kind: parts_diagram
+    era: both
+    url: https://www.appliancefactoryparts.com/vacuumcleaners/brands/lg/allmodels.html
+  lg-manua-ls-robot-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/lg
+  lg-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/lg
+  lg-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/lg/vacuum-cleaner.html
+  lg-us-sitemap-vacuum-cleaners:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/us/sitemap.xml
+  lg-wayback-cdx-au-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/au/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-ca-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/ca_en/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-in-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/in/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-uk-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/uk/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-us-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/us/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-manua-ls-vacuum-cleaners-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/lg
+  lg-manua-ls-vacuum-cleaners-p2:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/lg?p=2
+  lg-manua-ls-vacuum-cleaners-p3:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/lg?p=3
+  lg-manua-ls-vacuum-cleaners-p4:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/lg?p=4
+  lg-manuals-co-uk-vc-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/lg
+  lg-wayback-cdx-it-home-appliances-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/it/home-appliances/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-jp-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/jp/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-my-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/my/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-nz-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/nz/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-ph-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/ph/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-sg-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/sg/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-tw-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/tw/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-uk-home-appliances-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/uk/home-appliances/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-wayback-cdx-za-vacuum-cleaners:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/za/vacuum-cleaners/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  lg-gap-a9t-ultra1c:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/a9t-ultra1c/
+  lg-gap-vrd710rrc:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/vrd710rrc/
+  lg-gap-vr9624pr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/vr9624pr/
+  lg-gap-hombotl77bk:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/hombotl77bk/
+  lg-gap-vrh950mspcm:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/vrh950mspcm/
+  lg-gap-vre610bkc:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/vre610bkc/
+  lg-gap-vre705rrc:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/vre705rrc/
+  lg-gap-vr34406lv:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/vr34406lv/
+  lg-gap-vr63455lv:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/de/staubsauger/vr63455lv/
+  lg-gap-a9k-core2s:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/a9k-core2s/
+  lg-gap-a9k-pro2g:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/a9k-pro2g/
+  lg-gap-a9t-ultra2c:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/a9t-ultra2c/
+  lg-gap-a9k-core3s:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/a9k-core3s/
+  lg-gap-vk8506nhac:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/aspiradoras-kompressor/vk8506nhac/
+  lg-gap-vc5506nhtb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/aspiradoras-kompressor/vc5506nhtb/
+  lg-gap-vc5506nhtcr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/aspiradoras-kompressor/vc5506nhtcr/
+  lg-gap-vk8506nhag:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/es/aspiradoras/aspiradoras-kompressor/vk8506nhag/
+  lg-gap-a9k-core1g-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/a9k-core1g-cordzero-a9-kompressor/
+  lg-gap-a9k-pro1b-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/a9k-pro1b-cordzero-a9-kompressor/
+  lg-gap-a9k-slim1r-aspirateur-balais-cordzero-a9-kompres:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/a9k-slim1r-aspirateur-balais-cordzero-a9-kompresor/
+  lg-gap-lg-a9k-dmax-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9k-dmax-cordzero-a9-kompressor/
+  lg-gap-lg-a9k-prime1g-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9k-prime1g-cordzero-a9-kompressor/
+  lg-gap-lg-a9k-pro2n-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9k-pro2n-cordzero-a9-kompressor/
+  lg-gap-lg-a9k-prime1s-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9k-prime1s-cordzero-a9-kompressor/
+  lg-gap-lg-a9k-lite1c-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9k-lite1c-cordzero-a9-kompressor/
+  lg-gap-lg-a9k-ultra2c-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9k-ultra2c-cordzero-a9-kompressor/
+  lg-gap-lg-a9k-slim2n-cordzero-a9-kompressor:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9k-slim2n-cordzero-a9-kompressor/
+  lg-gap-lg-a9t-prime1c-aspirateurs:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/lg-a9t-prime1c-aspirateurs/
+  lg-gap-vc2320bo:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc2320bo/
+  lg-gap-vc2321ro:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc2321ro/
+  lg-gap-vc4212r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc4212r/
+  lg-gap-vc4315s:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc4315s/
+  lg-gap-vc5402cl:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc5402cl/
+  lg-gap-vc5402cv:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc5402cv/
+  lg-gap-vc5404pf:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc5404pf/
+  lg-gap-vc5405cv:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc5405cv/
+  lg-gap-vc9002r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9002r/
+  lg-gap-vc9050v:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9050v/
+  lg-gap-vc9062cv:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9062cv/
+  lg-gap-vc9065fs:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9065fs/
+  lg-gap-vc9067r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9067r/
+  lg-gap-vc9073mr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9073mr/
+  lg-gap-vc9083cl:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9083cl/
+  lg-gap-vc9083ex:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9083ex/
+  lg-gap-vc9086r4:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9086r4/
+  lg-gap-vc9093s:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9093s/
+  lg-gap-vc9097r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9097r/
+  lg-gap-vc9098nt:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9098nt/
+  lg-gap-vc9176ph:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9176ph/
+  lg-gap-vc9178rh:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9178rh/
+  lg-gap-vc9190dt:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9190dt/
+  lg-gap-vc9202cv:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9202cv/
+  lg-gap-vc9203r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9203r/
+  lg-gap-vc9204fs:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9204fs/
+  lg-gap-vc9205fs4:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9205fs4/
+  lg-gap-vc9206dt:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9206dt/
+  lg-gap-vc9208ex:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9208ex/
+  lg-gap-vc9227fm:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9227fm/
+  lg-gap-vc9401fh:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9401fh/
+  lg-gap-vc9430sh:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vc9430sh/
+  lg-gap-vhb511bdb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vhb511bdb/
+  lg-gap-vhb511cdb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vhb511cdb/
+  lg-gap-vhb511ldb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vhb511ldb/
+  lg-gap-vhb511rdb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vhb511rdb/
+  lg-gap-vhb511sdb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vhb511sdb/
+  lg-gap-vr1012bs:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1012bs/
+  lg-gap-vr1012w:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1012w/
+  lg-gap-vr1013rg:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1013rg/
+  lg-gap-vr1015v:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1015v/
+  lg-gap-vr1027r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1027r/
+  lg-gap-vr1028wd:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1028wd/
+  lg-gap-vr1126ts:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1126ts/
+  lg-gap-vr1128sil:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1128sil/
+  lg-gap-vr1129rb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1129rb/
+  lg-gap-vr1227r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1227r/
+  lg-gap-vr1229b:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1229b/
+  lg-gap-vr1320b:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr1320b/
+  lg-gap-vr6413sb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr6413sb/
+  lg-gap-vr7412rb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr7412rb/
+  lg-gap-vr7423bg:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr7423bg/
+  lg-gap-vr7426rr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr7426rr/
+  lg-gap-vr7428sp:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr7428sp/
+  lg-gap-vr8604ob:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr8604ob/
+  lg-gap-vr8604pr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr8604pr/
+  lg-gap-vr9622pr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr9622pr/
+  lg-gap-vr9627pg:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vr9627pg/
+  lg-gap-vwa514sa:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vwa514sa/
+  lg-gap-vwr514sa:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vwr514sa/
+  lg-gap-vws513sa:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/fr/aspirateurs/vws513sa/
+  lg-gap-vc2216b:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/mx/aspiradoras/vc2216b/
+  lg-gap-vc2216r:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/mx/aspiradoras/vc2216r/
+  lg-gap-vc2216v:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/mx/aspiradoras/vc2216v/
+  lg-gap-vc3013ae:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/mx/aspiradoras/vc3013ae/
+  lg-gap-vc4014b:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/mx/aspiradoras/vc4014b/
+  lg-gap-r5-plus:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/mx/aspiradoras/r5-plus/
+  lg-gap-vc3318nnty:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/th/vacuum-cleaner/dust-collector/vc3318nnty/
+  lg-gap-vc3314gnt:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/th/vacuum-cleaner/dust-collector/vc3314gnt/
+  lg-gap-r5t-max:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/th/vacuum-cleaner/robot-vacuum-cleaners/r5t-max/
+  lg-wayback-cdx-ae-vacuum-cleaners-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/ae/vacuum-cleaners/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000
+  lg-wayback-cdx-fr-electromenager-aspirateurs-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=www.lg.com/fr/electromenager/aspirateurs/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000
+  lg-gap-a938sa:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a938sa/
+  lg-gap-a958sa:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a958sa/
+  lg-gap-a958ia:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a958ia/
+  lg-gap-a978va:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a978va/
+  lg-gap-a9l-ultra:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9l-ultra/
+  lg-gap-a9l-max:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9l-max/
+  lg-gap-a9l-core:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9l-core/
+  lg-gap-a9ct-ultra:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9ct-ultra/
+  lg-gap-a9ct-core:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9ct-core/
+  lg-gap-a9ct-max:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9ct-max/
+  lg-gap-a9ct-air:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9ct-air/
+  lg-gap-a9kultimate:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9kultimate/
+  lg-gap-a9cx-combi:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/hk/vacuum-cleaner/a9cx-combi/
+  lg-gap-vr8601rr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/nl/stofzuigers/vr8601rr/
+  lg-gap-vs8405scw:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/nl/stofzuigers/vs8405scw/
+  lg-gap-vsr6600ob:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/nl/stofzuigers/vsr6600ob/
+  lg-gap-vr6270lvob:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/se/dammsugare/vr6270lvob/
+  lg-gap-lg-v-c3020nhty:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/ar/aspiradoras/lg-V-C3020NHTY
+  lg-gap-lg-v-c4916nnd-cyking:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/ar/aspiradoras/lg-V-C4916NND-cyking
+  lg-gap-lg-vc1016nst:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/ar/aspiradoras/lg-VC1016NST
+  lg-gap-vc5417nht:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/cl/aspiradoras/arrastre/vc5417nht/
+  lg-gap-vc73179nhts:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/cl/aspiradoras/arrastre/vc73179nhts/
+  lg-gap-v-cb554stvb:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/co/aspiradoras/v-cb554stvb/
+  lg-gap-vc3316y:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/co/aspiradoras/vc3316y/
+  lg-gap-vk7916nha:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/co/aspiradoras/vk7916nha/
+  lg-gap-vc4216nr:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/co/aspiradoras/vc4216nr/
+  lg-gap-vc4917nnty:
+    kind: maker_document
+    era: current
+    url: https://www.lg.com/co/aspiradoras/vc4917nnty/
+families:
+- family: CordZero cordless sticks (A9 / A9K / A9N / A9T / A9X / A90-A94 / C5 / C1 / VS84 handsticks)
+  models:
+  - model: A900BM
+    name: LG A900BM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A905RM
+    name: LG A905RM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A907GMS
+    name: LG A907GMS
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: A908VMR
+    name: LG A908VMR
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A912PM
+    name: LG A912PM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A913BM
+    name: LG A913BM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A916BM
+    name: LG A916BM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-wayback-cdx-ca-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A923KGMP
+    name: LG A923KGMP
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A925KSM
+    name: LG A925KSM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A926KSM
+    name: LG A926KSM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A927KVMS
+    name: LG A927KVMS
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+  - model: A929KVM
+    name: LG A929KVM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-wayback-cdx-ca-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A938KBGS
+    name: LG A938KBGS
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A939KBGS
+    name: LG A939KBGS
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A941KTMP
+    name: LG A941KTMP
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: C5323B0
+    name: LG C5323B0
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: C5323GW
+    name: LG C5323GW
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+  - model: VS84003SB
+    name: LG VS84003SB
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+  - model: VS8417SCW
+    name: LG VS8417SCW
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+  - model: VS8600SWM
+    name: LG VS8600SWM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+  - model: A906SM
+    name: LG A906SM
+    src:
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-wayback-cdx-ca-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A927KGMS
+    name: LG A927KGMS
+    src:
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-wayback-cdx-ca-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: A931KWM
+    name: LG A931KWM
+    src:
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-afp-allmodels
+  - model: A937KGMS
+    name: LG A937KGMS
+    src:
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-wayback-cdx-ca-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A949KTMS
+    name: LG A949KTMS
+    src:
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9-LITE
+    name: LG A9-LITE
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9ADVANCED
+    name: LG A9ADVANCED
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9ESSENTIAL
+    name: LG A9ESSENTIAL
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9K-AQUA
+    name: LG A9K-AQUA
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9K-CORE
+    name: LG A9K-CORE
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9K-EVOLVE
+    name: LG A9K-EVOLVE
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9K-PRO
+    name: LG A9K-PRO
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9K-ULTRA
+    name: LG A9K-ULTRA
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9MASTER2X
+    name: LG A9MASTER2X
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9MULTI
+    name: LG A9MULTI
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9MULTI2X
+    name: LG A9MULTI2X
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9N-FLEX
+    name: LG A9N-FLEX
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9N-MULTI
+    name: LG A9N-MULTI
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9N-MULTI-M
+    name: LG A9N-MULTI-M
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9N-PRIME
+    name: LG A9N-PRIME
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9N-PRIME-M
+    name: LG A9N-PRIME-M
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9N-SOLO
+    name: LG A9N-SOLO
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9N-SOLO-M
+    name: LG A9N-SOLO-M
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9N-TWIN
+    name: LG A9N-TWIN
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9N-WHITE
+    name: LG A9N-WHITE
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9NEOMASTER
+    name: LG A9NEOMASTER
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9NEOMAX
+    name: LG A9NEOMAX
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9NEOMULTI
+    name: LG A9NEOMULTI
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9PETNBED
+    name: LG A9PETNBED
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9PETNBED2X
+    name: LG A9PETNBED2X
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9PRO
+    name: LG A9PRO
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9SINGLE
+    name: LG A9SINGLE
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9T-AUTO
+    name: LG A9T-AUTO
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9T-AUTO-D
+    name: LG A9T-AUTO-D
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9T-LITE
+    name: LG A9T-LITE
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9T-MAX
+    name: LG A9T-MAX
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9T-MAX-D
+    name: LG A9T-MAX-D
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: A9T-MAXMT
+    name: LG A9T-MAXMT
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9T-ULTRA
+    name: LG A9T-ULTRA
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9ULTIMATE
+    name: LG A9ULTIMATE
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9X-ULTRA
+    name: LG A9X-ULTRA
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: C1-GB
+    name: LG C1-GB
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: C1-GR
+    name: LG C1-GR
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: C1-GW
+    name: LG C1-GW
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: VS8401SCW
+    name: LG VS8401SCW
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-wayback-cdx-in-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VS8402SCW
+    name: LG VS8402SCW
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VS8403SCWL
+    name: LG VS8403SCWL
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VS8404SCW
+    name: LG VS8404SCW
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VS8400SCW
+    name: LG VS8400SCW
+    src:
+    - lg-wayback-cdx-in-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: A9 SLIM
+    name: LG CordZero A9 SLIM
+    src: lg-manua-ls-vacuum-cleaners
+  - model: A9K-CORE1S
+    name: LG A9K-CORE1S
+    src: lg-manua-ls-vacuum-cleaners
+  - model: A9K-PRO1G
+    name: LG CordZero A9K-PRO1G
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9K-ULTRA1B
+    name: LG CordZero A9K-ULTRA1B
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9L-AQUA
+    name: LG CordZero A9L-AQUA
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9L-MULTI
+    name: LG CordZero A9L-MULTI
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9L-PRIME
+    name: LG CordZero A9L-PRIME
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: A9L-RAPTOR
+    name: LG CordZero A9L-RAPTOR
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: VS8403SCW
+    name: LG VS8403SCW
+    src: lg-manua-ls-vacuum-cleaners
+  - model: A9-ACE
+    name: LG A9-ACE
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9-SWIFT
+    name: LG A9-SWIFT
+    src: lg-manualslib-vacuum-cleaner
+  - model: A917GMS
+    name: LG CordZero A917GMS
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9C-AIR1E
+    name: LG A9C-AIR1E
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9C-SLIM1C
+    name: LG A9C-SLIM1C
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9K-ULTRA1V
+    name: LG A9K-ULTRA1V
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9KEXTRA
+    name: LG CordZero A9KEXTRA
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9KMASTER
+    name: LG CordZero A9KMASTER
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9L-TITAN
+    name: LG A9L-TITAN
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9L-TOWER
+    name: LG A9L-TOWER
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9LSLIM
+    name: LG A9LSLIM
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9N-LITE
+    name: LG A9N-LITE
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9T-CORE
+    name: LG A9T-CORE
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9T-MAXBG
+    name: LG A9T-MAXBG
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9T-STEAM
+    name: LG A9T-STEAM
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9TX-PRIMEG
+    name: LG A9TX-PRIMEG
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9X-AUTO
+    name: LG A9X-AUTO
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9X-AUTO2
+    name: LG A9X-AUTO2
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9X-ULTRA2
+    name: LG A9X-ULTRA2
+    src: lg-manualslib-vacuum-cleaner
+  - model: A9X-ULTRA2G
+    name: LG A9X-ULTRA2G
+    src: lg-manualslib-vacuum-cleaner
+  - model: A7-LITE
+    name: LG A7-LITE
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A7-LITEMOP
+    name: LG A7-LITEMOP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9BED
+    name: LG A9BED
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: A9BED2X
+    name: LG A9BED2X
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: A9BED2XC
+    name: LG A9BED2XC
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: A9CX-ELITE
+    name: LG A9CX-ELITE
+    src: lg-wayback-cdx-nz-vacuum-cleaners
+  - model: A9K-COMOP3
+    name: LG A9K-COMOP3
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-COREMOP
+    name: LG A9K-COREMOP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-LEGEND
+    name: LG A9K-LEGEND
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-LEGEND3
+    name: LG A9K-LEGEND3
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-LITE
+    name: LG A9K-LITE
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-MAX
+    name: LG A9K-MAX
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: A9K-MAX2
+    name: LG A9K-MAX2
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-MAXLITE
+    name: LG A9K-MAXLITE
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-MAXMOP3
+    name: LG A9K-MAXMOP3
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-MOP
+    name: LG A9K-MOP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-MOP2
+    name: LG A9K-MOP2
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-MOP3
+    name: LG A9K-MOP3
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-PRIME
+    name: LG A9K-PRIME
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-PRO1
+    name: LG A9K-PRO1
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-SOLO
+    name: LG A9K-SOLO
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9K-ULTRA3
+    name: LG A9K-ULTRA3
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9MASTER
+    name: LG A9MASTER
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: A9N-CORE
+    name: LG A9N-CORE
+    src: lg-wayback-cdx-ph-vacuum-cleaners
+  - model: A9N-COREMOP
+    name: LG A9N-COREMOP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9N-LITEMOP
+    name: LG A9N-LITEMOP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9N-MAX
+    name: LG A9N-MAX
+    src: lg-wayback-cdx-ph-vacuum-cleaners
+  - model: A9N-MAX1
+    name: LG A9N-MAX1
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9P-COREMOP
+    name: LG A9P-COREMOP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9T-RMAX
+    name: LG A9T-RMAX
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: A9T-STEAMW
+    name: LG A9T-STEAMW
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9X-MAX
+    name: LG A9X-MAX
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: A9X-STEAM
+    name: LG A9X-STEAM
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VS8603SWM
+    name: LG VS8603SWM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VS8605SWM
+    name: LG VS8605SWM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VS8606SWM
+    name: LG VS8606SWM
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VS8707SWM
+    name: LG VS8707SWM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VS8708SWM
+    name: LG VS8708SWM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: A9T-ULTRA1C
+    name: LG A9T-ULTRA1C
+    src: lg-gap-a9t-ultra1c
+  - model: A9K-CORE2S
+    name: LG A9K-CORE2S
+    src: lg-gap-a9k-core2s
+  - model: A9K-PRO2G
+    name: LG A9K-PRO2G
+    src: lg-gap-a9k-pro2g
+  - model: A9T-ULTRA2C
+    name: LG A9T-ULTRA2C
+    src: lg-gap-a9t-ultra2c
+  - model: A9K-CORE3S
+    name: LG A9K-CORE3S
+    src: lg-gap-a9k-core3s
+  - model: A9K-CORE1G
+    name: LG A9K-CORE1G
+    src: lg-gap-a9k-core1g-cordzero-a9-kompressor
+  - model: A9K-PRO1B
+    name: LG A9K-PRO1B
+    src: lg-gap-a9k-pro1b-cordzero-a9-kompressor
+  - model: A9K-SLIM1R
+    name: LG A9K-SLIM1R
+    src: lg-gap-a9k-slim1r-aspirateur-balais-cordzero-a9-kompres
+  - model: A9K-DMAX
+    name: LG A9K-DMAX
+    src: lg-gap-lg-a9k-dmax-cordzero-a9-kompressor
+  - model: A9K-PRIME1G
+    name: LG A9K-PRIME1G
+    src: lg-gap-lg-a9k-prime1g-cordzero-a9-kompressor
+  - model: A9K-PRO2N
+    name: LG A9K-PRO2N
+    src: lg-gap-lg-a9k-pro2n-cordzero-a9-kompressor
+  - model: A9K-PRIME1S
+    name: LG A9K-PRIME1S
+    src: lg-gap-lg-a9k-prime1s-cordzero-a9-kompressor
+  - model: A9K-LITE1C
+    name: LG A9K-LITE1C
+    src: lg-gap-lg-a9k-lite1c-cordzero-a9-kompressor
+  - model: A9K-ULTRA2C
+    name: LG A9K-ULTRA2C
+    src: lg-gap-lg-a9k-ultra2c-cordzero-a9-kompressor
+  - model: A9K-SLIM2N
+    name: LG A9K-SLIM2N
+    src: lg-gap-lg-a9k-slim2n-cordzero-a9-kompressor
+  - model: A9T-PRIME1C
+    name: LG A9T-PRIME1C
+    src: lg-gap-lg-a9t-prime1c-aspirateurs
+  - model: A938SA
+    name: LG A938SA
+    src: lg-gap-a938sa
+  - model: A958SA
+    name: LG A958SA
+    src: lg-gap-a958sa
+  - model: A958IA
+    name: LG A958IA
+    src: lg-gap-a958ia
+  - model: A978VA
+    name: LG A978VA
+    src: lg-gap-a978va
+  - model: A9L-ULTRA
+    name: LG A9L-ULTRA
+    src: lg-gap-a9l-ultra
+  - model: A9L-MAX
+    name: LG A9L-MAX
+    src: lg-gap-a9l-max
+  - model: A9L-CORE
+    name: LG A9L-CORE
+    src: lg-gap-a9l-core
+  - model: A9CT-ULTRA
+    name: LG A9CT-ULTRA
+    src: lg-gap-a9ct-ultra
+  - model: A9CT-CORE
+    name: LG A9CT-CORE
+    src: lg-gap-a9ct-core
+  - model: A9CT-MAX
+    name: LG A9CT-MAX
+    src: lg-gap-a9ct-max
+  - model: A9CT-AIR
+    name: LG A9CT-AIR
+    src: lg-gap-a9ct-air
+  - model: A9KULTIMATE
+    name: LG A9KULTIMATE
+    src: lg-gap-a9kultimate
+  - model: A9CX-COMBI
+    name: LG A9CX-COMBI
+    src: lg-gap-a9cx-combi
+  - model: VS8405SCW
+    name: LG VS8405SCW
+    src: lg-gap-vs8405scw
+
+  unconfirmed:
+  - A916 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - A9K-LITE1C-BCBQEUR (lg.com/es) vs A9K-LITE1C; channel/colour suffix; distinctness unresolved, not an alias
+  - A9T-CORECG (lg.com/vn) vs existing A9T-CORE; distinctness unresolved, not an alias
+  - A9T-ULTRA-19L (lg.com/th bundle slug) vs existing A9T-ULTRA; bundle listing, not added
+  - A9K-CORE-360HIT (lg.com/th bundle slug) vs existing A9K-CORE; bundle listing, not added
+  - A9C-SLIM1C-OBSEXC / A9K-LITE1C-OBSEXC outlet/obsexc URLs of already-filed cores; not added
+  - A9T-FMS204 (lg.com/id) CordZero handstick bundled with a 20L microwave; not a standalone vacuum SKU; not added
+- family: CordZero / HOM-BOT / RoboKing robots (VR / VSR / VRF / CR / LRV / R3 / R5 / R9 / VHOMBOT)
+  models:
+  - model: CR3365RD
+    name: LG CR3365RD
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: CR3465BB
+    name: LG CR3465BB
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: CR5765GD
+    name: LG CR5765GD
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: LRV5900
+    name: LG LRV5900
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: LRV590S
+    name: LG LRV590S
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: LRV790R
+    name: LG LRV790R
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: R975GM1
+    name: LG R975GM1
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: VR65502LV
+    name: LG VR65502LV
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+  - model: VR65704LVM
+    name: LG VR65704LVM
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+  - model: VR62601LV
+    name: LG VR62601LV
+    src:
+    - lg-wayback-cdx-uk-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR62701LVB
+    name: LG VR62701LVB
+    src: lg-wayback-cdx-uk-vacuum-cleaners
+  - model: VR62701LVMB
+    name: LG VR62701LVMB
+    src: lg-wayback-cdx-uk-vacuum-cleaners
+  - model: R3-PRIME
+    name: LG R3-PRIME
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-robot-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: R5-PRO
+    name: LG R5-PRO
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-robot-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: R5T-AUTO
+    name: LG R5T-AUTO
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-robot-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: R9MASTER
+    name: LG R9MASTER
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-robot-vacuum-cleaners
+  - model: VR5902LVM
+    name: LG VR5902LVM
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR5906LM
+    name: LG VR5906LM
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR5942L
+    name: LG VR5942L
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR5943L
+    name: LG VR5943L
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR6170LVM
+    name: LG VR6170LVM
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-wayback-cdx-in-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR6270LVMB
+    name: LG VR6270LVMB
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR6271LVMB
+    name: LG VR6271LVMB
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VR63409LV
+    name: LG VR63409LV
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VR6340LV
+    name: LG VR6340LV
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR64604LV
+    name: LG VR64604LV
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VR64702LVMP
+    name: LG VR64702LVMP
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-robot-vacuum-cleaners
+  - model: VR66800VWP
+    name: LG VR66800VWP
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VR66801VMIP
+    name: LG VR66801VMIP
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VR66802VMWP
+    name: LG VR66802VMWP
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VR66803VMNP
+    name: LG VR66803VMNP
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VR62701LVM
+    name: LG VR62701LVM
+    src:
+    - lg-wayback-cdx-in-vacuum-cleaners
+    - lg-manua-ls-robot-vacuum-cleaners
+  - model: VR6480RR
+    name: LG Hombot VR6480RR
+    src: lg-manua-ls-robot-vacuum-cleaners
+  - model: VR66820VMNC
+    name: LG VR66820VMNC
+    src: lg-manua-ls-robot-vacuum-cleaners
+  - model: VR66900TWA
+    name: LG VR66900TWA
+    src: lg-manua-ls-robot-vacuum-cleaners
+  - model: VR8600OB
+    name: LG Hom-Bot VR8600OB
+    src: lg-manua-ls-robot-vacuum-cleaners
+  - model: VRF6640LVR
+    name: LG VRF6640LVR
+    src: lg-manua-ls-robot-vacuum-cleaners
+  - model: VHOMBOT3
+    name: LG VHOMBOT3
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR34408LV
+    name: LG VR34408LV
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR5940L
+    name: LG VR5940L
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR62601LVM
+    name: LG VR62601LVM
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR6270LVM
+    name: LG Hom-Bot Square VR6270LVM
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR6347LV
+    name: LG VR6347LV
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR64607LV
+    name: LG HOM-BOT VR64607LV
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR64701LVMP
+    name: LG VR64701LVMP
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR64702 LVM
+    name: LG HOM-BOT VR64702 LVM
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR64702LVMT
+    name: LG VR64702LVMT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR6540LV
+    name: LG VR6540LV
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR6570LVM
+    name: LG VR6570LVM
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR65710LVMP
+    name: LG VR65710LVMP
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VR9647PS
+    name: LG VR9647PS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VRD830MGPCM
+    name: LG VRD830MGPCM
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VSR8600RR
+    name: LG Hom-Bot VSR8600RR
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VSR8604PG
+    name: LG Hom-Bot VSR8604PG
+    src: lg-manua-ls-vacuum-cleaners
+  - model: R3-CORE
+    name: LG R3-CORE
+    src: lg-manualslib-vacuum-cleaner
+  - model: R5-MAX
+    name: LG R5-MAX
+    src: lg-manualslib-vacuum-cleaner
+  - model: R51WT
+    name: LG R51WT
+    src: lg-manualslib-vacuum-cleaner
+  - model: M9MASTER
+    name: LG M9MASTER
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: M9MAX
+    name: LG M9MAX
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: R5-PROBL
+    name: LG R5-PROBL
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: R5-PROPLUS1
+    name: LG R5-PROPLUS1
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: R5ULTIMATE1
+    name: LG R5ULTIMATE1
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR5901LVM
+    name: LG VR5901LVM
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VR5903LVM
+    name: LG VR5903LVM
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VR5912LV
+    name: LG VR5912LV
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VR6140LVM
+    name: LG VR6140LVM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR6260LVM
+    name: LG VR6260LVM
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: VR64701LVM
+    name: LG VR64701LVM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR64703LVM
+    name: LG VR64703LVM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR65713LVM
+    name: LG VR65713LVM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR65715LVM
+    name: LG VR65715LVM
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR65720LVMP
+    name: LG VR65720LVMP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR65820LVWP
+    name: LG VR65820LVWP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR65860LVWP
+    name: LG VR65860LVWP
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR66830VMNC
+    name: LG VR66830VMNC
+    src: lg-wayback-cdx-tw-vacuum-cleaners
+  - model: VR66900TWVV
+    name: LG VR66900TWVV
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VRD710RRC
+    name: LG VRD710RRC
+    src: lg-gap-vrd710rrc
+  - model: VR9624PR
+    name: LG VR9624PR
+    src: lg-gap-vr9624pr
+  - model: HOMBOTL77BK
+    name: LG HOMBOTL77BK
+    src: lg-gap-hombotl77bk
+  - model: VRH950MSPCM
+    name: LG VRH950MSPCM
+    src: lg-gap-vrh950mspcm
+  - model: VRE610BKC
+    name: LG VRE610BKC
+    src: lg-gap-vre610bkc
+  - model: VRE705RRC
+    name: LG VRE705RRC
+    src: lg-gap-vre705rrc
+  - model: VR34406LV
+    name: LG VR34406LV
+    src: lg-gap-vr34406lv
+  - model: VR63455LV
+    name: LG VR63455LV
+    src: lg-gap-vr63455lv
+  - model: VR1012BS
+    name: LG VR1012BS
+    src: lg-gap-vr1012bs
+  - model: VR1012W
+    name: LG VR1012W
+    src: lg-gap-vr1012w
+  - model: VR1013RG
+    name: LG VR1013RG
+    src: lg-gap-vr1013rg
+  - model: VR1015V
+    name: LG VR1015V
+    src: lg-gap-vr1015v
+  - model: VR1027R
+    name: LG VR1027R
+    src: lg-gap-vr1027r
+  - model: VR1028WD
+    name: LG VR1028WD
+    src: lg-gap-vr1028wd
+  - model: VR1126TS
+    name: LG VR1126TS
+    src: lg-gap-vr1126ts
+  - model: VR1128SIL
+    name: LG VR1128SIL
+    src: lg-gap-vr1128sil
+  - model: VR1129RB
+    name: LG VR1129RB
+    src: lg-gap-vr1129rb
+  - model: VR1227R
+    name: LG VR1227R
+    src: lg-gap-vr1227r
+  - model: VR1229B
+    name: LG VR1229B
+    src: lg-gap-vr1229b
+  - model: VR1320B
+    name: LG VR1320B
+    src: lg-gap-vr1320b
+  - model: VR6413SB
+    name: LG VR6413SB
+    src: lg-gap-vr6413sb
+  - model: VR7412RB
+    name: LG VR7412RB
+    src: lg-gap-vr7412rb
+  - model: VR7423BG
+    name: LG VR7423BG
+    src: lg-gap-vr7423bg
+  - model: VR7426RR
+    name: LG VR7426RR
+    src: lg-gap-vr7426rr
+  - model: VR7428SP
+    name: LG VR7428SP
+    src: lg-gap-vr7428sp
+  - model: VR8604OB
+    name: LG VR8604OB
+    src: lg-gap-vr8604ob
+  - model: VR8604PR
+    name: LG VR8604PR
+    src: lg-gap-vr8604pr
+  - model: VR9622PR
+    name: LG VR9622PR
+    src: lg-gap-vr9622pr
+  - model: VR9627PG
+    name: LG VR9627PG
+    src: lg-gap-vr9627pg
+  - model: R5-PLUS
+    name: LG R5-PLUS
+    src: lg-gap-r5-plus
+  - model: R5T-MAX
+    name: LG R5T-MAX
+    src: lg-gap-r5t-max
+  - model: VR8601RR
+    name: LG VR8601RR
+    src: lg-gap-vr8601rr
+  - model: VSR6600OB
+    name: LG VSR6600OB
+    src: lg-gap-vsr6600ob
+  - model: VR6270LVOB
+    name: LG VR6270LVOB
+    src: lg-gap-vr6270lvob
+
+  unconfirmed:
+  - R975GM (lg-wayback-cdx-us-vacuum-cleaners / Manua.ls) - older lg.com/us slug lg-r975gm-robot-vacuum; treated as covered by existing lg-r975gm1 (gap_sources covered:); no
+    new page
+  - VR8600RB / VR8600RR (lg.com/fr) vs existing VR8600OB; distinctness unresolved, not an alias
+  - R5-ULTIMATE (lg.com/mx) vs existing R5ULTIMATE1; distinctness unresolved, not an alias
+  - R5-ULTIMATE / r5-ultimate remaining-locale slugs vs existing R5ULTIMATE1; distinctness unresolved, not an alias
+- family: Kompressor and bagless canisters (V-C / V-K / V-CA / V-CB / VC / VK / LCV / VB)
+  models:
+  - model: LCV800R
+    name: LG LCV800R
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: LCV900B
+    name: LG LCV900B
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: VC6820NRT
+    name: LG VC6820NRT
+    src: lg-wayback-cdx-uk-vacuum-cleaners
+  - model: VK9820SCAY
+    name: LG VK9820SCAY
+    src: lg-wayback-cdx-uk-vacuum-cleaners
+  - model: VK9820UHAY
+    name: LG VK9820UHAY
+    src: lg-wayback-cdx-uk-vacuum-cleaners
+  - model: VK9820UHR
+    name: LG VK9820UHR
+    src: lg-wayback-cdx-uk-vacuum-cleaners
+  - model: VKC902HT
+    name: LG VKC902HT
+    src:
+    - lg-wayback-cdx-uk-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: V-CC202NTU
+    name: LG V-CC202NTU
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: V-CC383HTU
+    name: LG V-CC383HTU
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: V-CD281NTU
+    name: LG V-CD281NTU
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: V-CD504STU
+    name: LG V-CD504STU
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: V-CP963NDC
+    name: LG V-CP963NDC
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: V-KC402HTU
+    name: LG V-KC402HTU
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: V-KC701HTU
+    name: LG V-KC701HTU
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: V-KC902HTM
+    name: LG V-KC902HTM
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: V-KC902RT
+    name: LG V-KC902RT
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VC3318UNT
+    name: LG VC3318UNT
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VC4918NRT
+    name: LG VC4918NRT
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VC4918URT
+    name: LG VC4918URT
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VC6820QR
+    name: LG VC6820QR
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VC6820UR
+    name: LG VC6820UR
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VC74070NCAQ
+    name: LG VC74070NCAQ
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VCQ783STU
+    name: LG VCQ783STU
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VK7920UH
+    name: LG VK7920UH
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VK9120UH
+    name: LG VK9120UH
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: VK9220NH
+    name: LG VK9220NH
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VK9220UH
+    name: LG VK9220UH
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VK9820NH
+    name: LG VK9820NH
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: VK9820UH
+    name: LG VK9820UH
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: VK9820UHA
+    name: LG VK9820UHA
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: VK9821UHS
+    name: LG VK9821UHS
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VR94070NCAQ
+    name: LG VR94070NCAQ
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: V-CD271NTK
+    name: LG V-CD271NTK
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: V-CD281NTY
+    name: LG V-CD281NTY
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC1015NND
+    name: LG VC1015NND
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC2216NND
+    name: LG VC2216NND
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC2216NNDB
+    name: LG VC2216NNDB
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC2316NNDB
+    name: LG VC2316NNDB
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC3116NNT
+    name: LG VC3116NNT
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC3116NNTM
+    name: LG VC3116NNTM
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC3316NNT
+    name: LG VC3316NNT
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC3316NNTM
+    name: LG VC3316NNTM
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC53181NNT
+    name: LG VC53181NNT
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VC53181NNTM
+    name: LG VC53181NNTM
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VK53181NNTM
+    name: LG VK53181NNTM
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VK53181NNTY
+    name: LG VK53181NNTY
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: VK7918NRTYM
+    name: LG VK7918NRTYM
+    src: lg-wayback-cdx-in-vacuum-cleaners
+  - model: V-C2940ND
+    name: LG V-C2940ND
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C2940RD
+    name: LG V-C2940RD
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C3033ND
+    name: LG V-C3033ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C3038ND
+    name: LG V-C3038ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C3043ND
+    name: LG V-C3043ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C3300ND
+    name: LG V-C3300ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C3440ND
+    name: LG V-C3440ND
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C3850RD
+    name: LG V-C3850RD
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C3860RDS
+    name: LG V-C3860RDS
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C3C35NB
+    name: LG V-C3C35NB
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C3C43ND
+    name: LG V-C3C43ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C4052HT
+    name: LG V-C4052HT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C4360TV
+    name: LG V-C4360TV
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C4380STS
+    name: LG V-C4380STS
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C4455HTV
+    name: LG V-C4455HTV
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C5282STM
+    name: LG V-C5282STM
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C5681HT
+    name: LG V-C5681HT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C5683HTU
+    name: LG V-C5683HTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C6811CTP
+    name: LG V-C6811CTP
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C7050HT
+    name: LG V-C7050HT
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C7050NTB
+    name: LG V-C7050NTB
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C7064HEU
+    name: LG V-C7064HEU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C7070CTS
+    name: LG V-C7070CTS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C7145HT
+    name: LG V-C7145HT
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C7153HTV
+    name: LG V-C7153HTV
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-C7760NER
+    name: LG V-C7760NER
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C7770CEQ
+    name: LG V-C7770CEQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C7812CEU
+    name: LG V-C7812CEU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C7920HTQ
+    name: LG V-C7920HTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C9156WA
+    name: LG V-C9156WA
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-C9563WNT
+    name: LG V-C9563WNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CA241HTV
+    name: LG V-CA241HTV
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-CA241NTS
+    name: LG V-CA241NTS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CA241NTU
+    name: LG V-CA241NTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CA404STV
+    name: LG V-CA404STV
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CA484CTQ
+    name: LG V-CA484CTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CA663STQ
+    name: LG V-CA663STQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CA701HEU
+    name: LG V-CA701HEU
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-CA711CES
+    name: LG V-CA711CES
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-CA805CEU
+    name: LG V-CA805CEU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CB574HT
+    name: LG V-CB574HT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CB574HTU
+    name: LG V-CB574HTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CB685HEU
+    name: LG V-CB685HEU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CC162HTU
+    name: LG V-CC162HTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CC162NTU
+    name: LG V-CC162NTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CC182HTQ
+    name: LG V-CC182HTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CD483HTC
+    name: LG V-CD483HTC
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP243RDN
+    name: LG V-CP243RDN
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP643ND
+    name: LG V-CP643ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP743ND
+    name: LG V-CP743ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP743RD
+    name: LG V-CP743RD
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP953ST
+    name: LG V-CP953ST
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP963STC
+    name: LG V-CP963STC
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP983ST
+    name: LG V-CP983ST
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP983STQ
+    name: LG V-CP983STQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CP983STU
+    name: LG V-CP983STU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CQ453ST
+    name: LG V-CQ453ST
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CR323HTU
+    name: LG V-CR323HTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CR323NTU
+    name: LG V-CR323NTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CR403STU
+    name: LG V-CR403STU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CR583NNT
+    name: LG V-CR583NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-CR583ST
+    name: LG V-CR583ST
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-K8820HU
+    name: LG V-K8820HU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-K8882HT
+    name: LG V-K8882HT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-K9765ND
+    name: LG V-K9765ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-KC661HTU
+    name: LG V-KC661HTU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-KC801HTQ
+    name: LG V-KC801HTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-KC902HTQ
+    name: LG V-KC902HTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VB-8120HTS
+    name: LG VB-8120HTS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VB2716NND
+    name: LG VB2716NND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VB2718NNT
+    name: LG VB2718NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC1016NNTQ
+    name: LG VC1016NNTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC2316NND
+    name: LG VC2316NND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC2316NNDR
+    name: LG VC2316NNDR
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC2318NNT
+    name: LG VC2318NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC2320NNT
+    name: LG VC2320NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC2683R
+    name: LG VC2683R
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC3120NNT
+    name: LG VC3120NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC3320NHTG
+    name: LG VC3320NHTG
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC3320NNT
+    name: LG VC3320NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC3320NNTR
+    name: LG VC3320NNTR
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC3817RU
+    name: LG VC3817RU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4916NNT
+    name: LG VC4916NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4916NRTQ
+    name: LG VC4916NRTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4918NNT
+    name: LG VC4918NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4918NNTQ
+    name: LG VC4918NNTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4920NNT
+    name: LG VC4920NNT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4920NRT
+    name: LG VC4920NRT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4920NRTB
+    name: LG VC4920NRTB
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC4920NRTQ
+    name: LG VC4920NRTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC5420NHTG
+    name: LG VC5420NHTG
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC5420NNTR
+    name: LG VC5420NNTR
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC6820NHA
+    name: LG VC6820NHA
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC6820NHAB
+    name: LG VC6820NHAB
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC6820NHAQ
+    name: LG VC6820NHAQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC6820NHT
+    name: LG VC6820NHT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC6820NHTQ
+    name: LG VC6820NHTQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC73203UHAB
+    name: LG VC73203UHAB
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC73203UHAO
+    name: LG VC73203UHAO
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC83209UHAS
+    name: LG VC83209UHAS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC9072R
+    name: LG VC9072R
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VC9076V
+    name: LG VC9076V
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK69165NU
+    name: LG VK69165NU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK69461N
+    name: LG VK69461N
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK69662N
+    name: LG VK69662N
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK70169N
+    name: LG VK70169N
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK70603HU
+    name: LG VK70603HU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7320NHA
+    name: LG VK7320NHA
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7320NHAC
+    name: LG VK7320NHAC
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7320NHAR
+    name: LG VK7320NHAR
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7320NHAY
+    name: LG VK7320NHAY
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7320NN
+    name: LG VK7320NN
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7320NRT
+    name: LG VK7320NRT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK75304HY
+    name: LG VK75304HY
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7920NHAQ
+    name: LG VK7920NHAQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7920NHAY
+    name: LG VK7920NHAY
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK7920NNAQ
+    name: LG VK7920NNAQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK84070NCAQ
+    name: LG VK84070NCAQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK8720HFL
+    name: LG VK8720HFL
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK8920SCAQ
+    name: LG VK8920SCAQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK89282R
+    name: LG VK89282R
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK89301HQ
+    name: LG VK89301HQ
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK89304HUM
+    name: LG VK89304HUM
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK89380NSP
+    name: LG VK89380NSP
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK89382HU
+    name: LG VK89382HU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK9820SCSUY
+    name: LG VK9820SCSUY
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VK99160N
+    name: LG VK99160N
+    src: lg-manua-ls-vacuum-cleaners
+  - model: LCV700
+    name: LG LCV700
+    src: lg-manualslib-vacuum-cleaner
+  - model: LCV701R
+    name: LG LCV701R
+    src: lg-manualslib-vacuum-cleaner
+  - model: V CQ302HEQ
+    name: LG V CQ302HEQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V CQ302HEU
+    name: LG V CQ302HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C20820HE
+    name: LG V-C20820HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C2940NB
+    name: LG V-C2940NB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C2940NT
+    name: LG V-C2940NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C2940RB
+    name: LG V-C2940RB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C2940RDR
+    name: LG V-C2940RDR
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C2940RT
+    name: LG V-C2940RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C294ND
+    name: LG V-C294ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C294NDB
+    name: LG V-C294NDB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3048ND
+    name: LG V-C3048ND.CIBQCIS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C30NTU
+    name: LG V-C30NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3143ND
+    name: LG V-C3143ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3143NT
+    name: LG V-C3143NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3145RD
+    name: LG V-C3145RD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C314RT
+    name: LG V-C314RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3243ND
+    name: LG V-C3243ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3244NT
+    name: LG V-C3244NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3245RT
+    name: LG V-C3245RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3248 NT
+    name: LG V-C3248 NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3249ND
+    name: LG V-C3249ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3333SB
+    name: LG V-C3333SB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3343ND
+    name: LG V-C3343ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3345ST
+    name: LG V-C3345ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440NB
+    name: LG V-C3440NB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440NBV
+    name: LG V-C3440NBV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440NDV
+    name: LG V-C3440NDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440NT
+    name: LG V-C3440NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440NTV
+    name: LG V-C3440NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440SB
+    name: LG V-C3440SB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440SBV
+    name: LG V-C3440SBV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440SD
+    name: LG V-C3440SD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440SDV
+    name: LG V-C3440SDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440ST
+    name: LG V-C3440ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3440STV
+    name: LG V-C3440STV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3460NB
+    name: LG V-C3460NB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3460NBV
+    name: LG V-C3460NBV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3460ND
+    name: LG V-C3460ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3460NDV
+    name: LG V-C3460NDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3460NT
+    name: LG V-C3460NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3460NTV
+    name: LG V-C3460NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3643HT
+    name: LG V-C3643HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3645HTV
+    name: LG V-C3645HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3656HTU
+    name: LG V-C3655HTQ V-C3656HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3716S
+    name: LG V-C3716S
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3718SU
+    name: LG V-C3718SU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3850ND
+    name: LG V-C3850ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3850NDV
+    name: LG V-C3850NDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3850NT
+    name: LG V-C3850NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3850NTV
+    name: LG V-C3850NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3850RDV
+    name: LG V-C3850RDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3850RT
+    name: LG V-C3850RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3850RTV
+    name: LG V-C3850RTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852ND
+    name: LG V-C3852ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852NDV
+    name: LG V-C3852NDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852NT
+    name: LG V-C3852NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852NTV
+    name: LG V-C3852NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852RD
+    name: LG V-C3852RD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852RDV
+    name: LG V-C3852RDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852RT
+    name: LG V-C3852RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3852RTV
+    name: LG V-C3852RTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3854RTV
+    name: LG V-C3854RTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860ND
+    name: LG V-C3860ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860NT
+    name: LG V-C3860NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860RD
+    name: LG V-C3860RD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860RDB
+    name: LG V-C3860RDB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860RDR
+    name: LG V-C3860RDR
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860RDV
+    name: LG V-C3860RDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860RT
+    name: LG V-C3860RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860RTS
+    name: LG V-C3860RTS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3860RTV
+    name: LG V-C3860RTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3942ND
+    name: LG Extron V-C3942ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3944SD
+    name: LG Extron V-C3944SD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3952RT
+    name: LG Extron V-C3952RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3954ST
+    name: LG Extron V-C3954ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A41ND
+    name: LG V-C3A41ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A42SD
+    name: LG V-C3A42SD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A53ND
+    name: LG V-C3A53ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A54SD
+    name: LG V-C3A54SD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A55HT
+    name: LG V-C3A55HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A56HTU
+    name: LG V-C3A56HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A57ST
+    name: LG V-C3A57ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3A58NT
+    name: LG V-C3A58NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3G42ND
+    name: LG V-C3G42ND
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C3G51NTU
+    name: LG V-C3G51NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C4380STR
+    name: LG V-C4380STR
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C4B51NTU
+    name: LG V-C4B51NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C4B52ST
+    name: LG V-C4B52ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5272NT
+    name: LG V-C5272NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5761HT
+    name: LG V-C5761HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5762HE
+    name: LG V-C5762HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5763HTU
+    name: LG V-C5763HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5971ST
+    name: LG V-C5971ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5982STU
+    name: LG V-C5982STU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5983HTU
+    name: LG V-C5983HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5A42ST
+    name: LG V-C5A42ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5A43SD
+    name: LG V-C5A43SD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C5A51STU
+    name: LG V-C5A51STU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6161HTU
+    name: LG V-C6161HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6161HTV
+    name: LG V-C6161HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6172HTU
+    name: LG V-C6172HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6682HE
+    name: LG V-C6682HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6683HTU
+    name: LG V-C6683HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6803HEU
+    name: LG V-C6803HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6804HT
+    name: LG V-C6804HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C6812CEU
+    name: LG V-C6812CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7030NT
+    name: LG V-C7030NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7040NT
+    name: LG V-C7040NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7041HE
+    name: LG V-C7041HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7041HEU
+    name: LG V-C7041HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7041HTV
+    name: LG V-C7041HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7041NTU
+    name: LG V-C7041NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7041NTV
+    name: LG V-C7041NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7045HT
+    name: LG V-C7045HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7050NT
+    name: LG V-C7050NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7051NHE
+    name: LG V-C7051NHE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7051NHEU
+    name: LG V-C7051NHEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7051NHTV
+    name: LG V-C7051NHTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7051NNTV
+    name: LG V-C7051NNTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7051NTU
+    name: LG V-C7051NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7055HT
+    name: LG V-C7055HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7056NHE
+    name: LG V-C7056NHE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7056NHEU
+    name: LG V-C7056NHEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7056NHTV
+    name: LG V-C7056NHTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7056NNTV
+    name: LG V-C7056NNTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7056NTU
+    name: LG V-C7056NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7060HT
+    name: LG V-C7060HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7062HE
+    name: LG V-C7062HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7062HEU
+    name: LG V-C7062HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7062HTV
+    name: LG V-C7062HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7062NTU
+    name: LG V-C7062NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7062NTV
+    name: LG V-C7062NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7066HE
+    name: LG V-C7066HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7066HEU
+    name: LG V-C7066HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7066HTV
+    name: LG V-C7066HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7066NTU
+    name: LG V-C7066NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7066NTV
+    name: LG V-C7066NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7070CEV
+    name: LG V-C7070CEV.ACHQLUK
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7070CP
+    name: LG V-C7070CP
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7070CT
+    name: LG V-C7070CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7141NTR
+    name: LG V-C7141NTR
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7142NT
+    name: LG V-C7142NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7143HTR
+    name: LG V-C7143HTR
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7150HTV
+    name: LG V-C7150HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7155HEU
+    name: LG V-C7155HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C716HCS
+    name: LG V-C716HCS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7251NT
+    name: LG V-C7251NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7252HT
+    name: LG V-C7252HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7263HTQ
+    name: LG V-C7263HTQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7264HEU
+    name: LG V-C7264HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7351NT
+    name: LG V-C7351NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7352HE
+    name: LG V-C7352HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7353HTU
+    name: LG V-C7353HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7461NTR
+    name: LG V-C7461NTR
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7462HE
+    name: LG V-C7462HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7463HTU
+    name: LG V-C7463HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7683 CTQ
+    name: LG V-C7683 CTQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7684 CEU
+    name: LG V-C7684 CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7751HTU
+    name: LG V-C7751HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7752HTV
+    name: LG V-C7752HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7753NT
+    name: LG V-C7753NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7760HE
+    name: LG V-C7760HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7760HT
+    name: LG V-C7760HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7760NE
+    name: LG V-C7760NE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7760NEU
+    name: LG V-C7760NEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7760NT
+    name: LG V-C7760NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7760NTU
+    name: LG V-C7760NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7760NTV
+    name: LG V-C7760NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7765HE
+    name: LG V-C7765HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7765HEU
+    name: LG V-C7765HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7765HTU
+    name: LG V-C7765HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7765HTV
+    name: LG V-C7765HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7768HE
+    name: LG V-C7768HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7768HEU
+    name: LG V-C7768HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7768HTU
+    name: LG V-C7768HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7768HTV
+    name: LG V-C7768HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770CE
+    name: LG V-C7770CE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770CEU
+    name: LG V-C7770CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770CTU
+    name: LG V-C7770CTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770CTV
+    name: LG V-C7770CTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770HE
+    name: LG V-C7770HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770HT
+    name: LG V-C7770HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770HTAG
+    name: LG V-C7770HTAG
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770NE
+    name: LG V-C7770NE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7770NT
+    name: LG V-C7770NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7779CE
+    name: LG V-C7779CE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7779CEU
+    name: LG V-C7779CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7779CTU
+    name: LG V-C7779CTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7779CTV
+    name: LG V-C7779CTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C777S
+    name: LG V-C777S
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7780CEV
+    name: LG V-C7780CEV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800HE
+    name: LG V-C7800HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800HEU
+    name: LG V-C7800HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800HTU
+    name: LG V-C7800HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800HTV
+    name: LG V-C7800HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800NE
+    name: LG V-C7800NE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800NEU
+    name: LG V-C7800NEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800NTU
+    name: LG V-C7800NTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7800NTV
+    name: LG V-C7800NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7803HE
+    name: LG V-C7803HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7803HEU
+    name: LG V-C7803HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7804HT
+    name: LG V-C7804HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7804HTQ
+    name: LG V-C7804HTQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7885HTQ
+    name: LG V-C7885HTQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C7886HTU
+    name: LG V-C7886HTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C8100CEU
+    name: LG V-C8100CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C8200CTU
+    name: LG V-C8200CTU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C9352WA
+    name: LG V-C9352WA
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C9363WA
+    name: LG V-C9363WA
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C9364WAU
+    name: LG V-C9364WAU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA241HV
+    name: LG V-CA241HV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA241HVS
+    name: LG V-CA241HVS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA241NTV
+    name: LG V-CA241NTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA241NV
+    name: LG V-CA241NV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA241NVS
+    name: LG V-CA241NVS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA251NTB
+    name: LG V-CA251NTB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA251NTS
+    name: LG V-CA251NTS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA261NTA
+    name: LG V-CA261NTA
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA404SEB
+    name: LG V-CA404SEB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA404ST
+    name: LG V-CA404ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA404STQ
+    name: LG V-CA404STQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA404STS
+    name: LG V-CA404STS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA404STVS
+    name: LG V-CA404STVS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA484ST
+    name: LG V-CA484ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA484STQ
+    name: LG V-CA484STQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA484STS
+    name: LG V-CA484STS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA504CEU
+    name: LG V-CA504CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA504CT
+    name: LG V-CA504CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA504HE
+    name: LG V-CA504HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA504HEU
+    name: LG V-CA504HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA504ST
+    name: LG V-CA504ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA504STVS
+    name: LG V-CA504STVS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA584ST
+    name: LG V-CA584ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA701HE
+    name: LG V-CA701HE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA701HT
+    name: LG V-CA701HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA701HTQ
+    name: LG V-CA701HTQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA711CE
+    name: LG V-CA711CE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA711CEU
+    name: LG V-CA711CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA711CT
+    name: LG V-CA711CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA971HTQ
+    name: LG V-CA971HTQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CA981HEQ
+    name: LG V-CA981HEQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB351HT
+    name: LG V-CB351HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB351NT
+    name: LG V-CB351NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB361HT
+    name: LG V-CB361HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB361HTQG
+    name: LG V-CB361HTQG
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB361HTQS
+    name: LG V-CB361HTQS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB361NEQ
+    name: LG V-CB361NEQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB361NT
+    name: LG V-CB361NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB361NTB
+    name: LG V-CB361NTB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB472HTB
+    name: LG V-CB472HTB
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB482HEUQ
+    name: LG V-CB482HEUQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB482HTQ
+    name: LG V-CB482HTQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB564HEQ
+    name: LG V-CB564HEQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-CB564HEU
+    name: LG V-CB564HEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: VB-7720HBK
+    name: LG KOMPRESSOR FOLLOW ME VB-7720HBK
+    src: lg-manualslib-vacuum-cleaner
+  - model: VC4220NRT
+    name: LG VC4220NRT
+    src: lg-manualslib-vacuum-cleaner
+  - model: VC6816NRTQ
+    name: LG NILE VC6816NRTQ.CBLQLAG
+    src: lg-manualslib-vacuum-cleaner
+  - model: VC9025FM
+    name: LG FOLLOW ME VC9025FM
+    src: lg-manualslib-vacuum-cleaner
+  - model: VC9050CL
+    name: LG VC9050CL
+    src: lg-manualslib-vacuum-cleaner
+  - model: VK88501HF
+    name: LG KOMPRESSOR Follow ME VK88501HF
+    src: lg-manualslib-vacuum-cleaner
+  - model: VK9120UHAQ
+    name: LG KOMPRESSOR Follow Me VK9120UHAQ
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-C4200PHT
+    name: LG V-C4200PHT
+    src: lg-afp-allmodels
+  - model: VC-401N
+    name: LG VC-401N
+    src: lg-afp-allmodels
+  - model: VC-403N
+    name: LG VC-403N
+    src: lg-afp-allmodels
+  - model: VC-4351
+    name: LG VC-4351
+    src: lg-afp-allmodels
+  - model: V-C7271HTU
+    name: LG V-C7271HTU
+    src: lg-manuals-co-uk-vc-p1
+  - model: V-CB567ST
+    name: LG V-CB567ST
+    src: lg-manuals-co-uk-vc-p1
+  - model: V-CP743NDR
+    name: LG V-CP743NDR
+    src: lg-wayback-cdx-za-vacuum-cleaners
+  - model: V-CP953ND
+    name: LG V-CP953ND
+    src: lg-manuals-co-uk-vc-p1
+  - model: V-CR403HT
+    name: LG V-CR403HT
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: V-KC801HTMQ
+    name: LG V-KC801HTMQ
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: V-KC881HT
+    name: LG V-KC881HT
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: V-KC902HTMQ
+    name: LG V-KC902HTMQ
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VB2717NRTR
+    name: LG VB2717NRTR
+    src: lg-manuals-co-uk-vc-p1
+  - model: VB2718NRT
+    name: LG VB2718NRT
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC1016NND
+    name: LG VC1016NND
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VC1016NNT
+    name: LG VC1016NNT
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC1017NST
+    name: LG VC1017NST
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VC3018NHTY
+    name: LG VC3018NHTY
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VC3118Y
+    name: LG VC3118Y
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC3119YM
+    name: LG VC3119YM
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC3318Y
+    name: LG VC3318Y
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC3319YM
+    name: LG VC3319YM
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC4916NNTQ
+    name: LG VC4916NNTQ
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VC4916NNTY
+    name: LG VC4916NNTY
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC4918GHAY
+    name: LG VC4918GHAY
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VC4918NRAY
+    name: LG VC4918NRAY
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VC4920NNTQ
+    name: LG VC4920NNTQ
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VC4920NRTY
+    name: LG VC4920NRTY
+    src: lg-manuals-co-uk-vc-p1
+  - model: VC53201NHTO
+    name: LG VC53201NHTO
+    src: lg-manuals-co-uk-vc-p1
+  - model: VC5417GHT
+    name: LG VC5417GHT
+    src: lg-wayback-cdx-ph-vacuum-cleaners
+  - model: VC6816NHTQT
+    name: LG VC6816NHTQT
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VC6820GHAY
+    name: LG VC6820GHAY
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VC6820NHAY
+    name: LG VC6820NHAY
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VK69164N
+    name: LG VK69164N
+    src: lg-manuals-co-uk-vc-p1
+  - model: VK7320YM
+    name: LG VK7320YM
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VK7913LHAQU
+    name: LG VK7913LHAQU
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK7913NHAQT
+    name: LG VK7913NHAQT
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK7913NNAQ
+    name: LG VK7913NNAQ
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK7913NNAQK
+    name: LG VK7913NNAQK
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK7913UHAQY
+    name: LG VK7913UHAQY
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK7918NNA
+    name: LG VK7918NNA
+    src: lg-wayback-cdx-uk-home-appliances-vacuum-cleaners
+  - model: VK7920YM
+    name: LG VK7920YM
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VK8317GHAUQ
+    name: LG VK8317GHAUQ
+    src: lg-wayback-cdx-ph-vacuum-cleaners
+  - model: VK8813LHAQU
+    name: LG VK8813LHAQU
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK8820NHAQT
+    name: LG VK8820NHAQT
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK8820UHAQT
+    name: LG VK8820UHAQT
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK8820UHAY
+    name: LG VK8820UHAY
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VK89101HQ
+    name: LG VK89101HQ
+    src: lg-manuals-co-uk-vc-p1
+  - model: VK8914DCAQ
+    name: LG VK8914DCAQ
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VK8920SCAQV
+    name: LG VK8920SCAQV
+    src: lg-wayback-cdx-it-home-appliances-vacuum-cleaners
+  - model: VK94070NCAG
+    name: LG VK94070NCAG
+    src: lg-wayback-cdx-my-vacuum-cleaners
+  - model: VK9820NHB
+    name: LG VK9820NHB
+    src: lg-wayback-cdx-uk-home-appliances-vacuum-cleaners
+  - model: VK99262NAU
+    name: LG VK99262NAU
+    src: lg-manuals-co-uk-vc-p1
+  - model: VK8506NHAC
+    name: LG VK8506NHAC
+    src: lg-gap-vk8506nhac
+  - model: VC5506NHTB
+    name: LG VC5506NHTB
+    src: lg-gap-vc5506nhtb
+  - model: VC5506NHTCR
+    name: LG VC5506NHTCR
+    src: lg-gap-vc5506nhtcr
+  - model: VK8506NHAG
+    name: LG VK8506NHAG
+    src: lg-gap-vk8506nhag
+  - model: VC2320BO
+    name: LG VC2320BO
+    src: lg-gap-vc2320bo
+  - model: VC2321RO
+    name: LG VC2321RO
+    src: lg-gap-vc2321ro
+  - model: VC4212R
+    name: LG VC4212R
+    src: lg-gap-vc4212r
+  - model: VC4315S
+    name: LG VC4315S
+    src: lg-gap-vc4315s
+  - model: VC5402CL
+    name: LG VC5402CL
+    src: lg-gap-vc5402cl
+  - model: VC5402CV
+    name: LG VC5402CV
+    src: lg-gap-vc5402cv
+  - model: VC5404PF
+    name: LG VC5404PF
+    src: lg-gap-vc5404pf
+  - model: VC5405CV
+    name: LG VC5405CV
+    src: lg-gap-vc5405cv
+  - model: VC9002R
+    name: LG VC9002R
+    src: lg-gap-vc9002r
+  - model: VC9050V
+    name: LG VC9050V
+    src: lg-gap-vc9050v
+  - model: VC9062CV
+    name: LG VC9062CV
+    src: lg-gap-vc9062cv
+  - model: VC9065FS
+    name: LG VC9065FS
+    src: lg-gap-vc9065fs
+  - model: VC9067R
+    name: LG VC9067R
+    src: lg-gap-vc9067r
+  - model: VC9073MR
+    name: LG VC9073MR
+    src: lg-gap-vc9073mr
+  - model: VC9083CL
+    name: LG VC9083CL
+    src: lg-gap-vc9083cl
+  - model: VC9083EX
+    name: LG VC9083EX
+    src: lg-gap-vc9083ex
+  - model: VC9086R4
+    name: LG VC9086R4
+    src: lg-gap-vc9086r4
+  - model: VC9093S
+    name: LG VC9093S
+    src: lg-gap-vc9093s
+  - model: VC9097R
+    name: LG VC9097R
+    src: lg-gap-vc9097r
+  - model: VC9098NT
+    name: LG VC9098NT
+    src: lg-gap-vc9098nt
+  - model: VC9176PH
+    name: LG VC9176PH
+    src: lg-gap-vc9176ph
+  - model: VC9178RH
+    name: LG VC9178RH
+    src: lg-gap-vc9178rh
+  - model: VC9190DT
+    name: LG VC9190DT
+    src: lg-gap-vc9190dt
+  - model: VC9202CV
+    name: LG VC9202CV
+    src: lg-gap-vc9202cv
+  - model: VC9203R
+    name: LG VC9203R
+    src: lg-gap-vc9203r
+  - model: VC9204FS
+    name: LG VC9204FS
+    src: lg-gap-vc9204fs
+  - model: VC9205FS4
+    name: LG VC9205FS4
+    src: lg-gap-vc9205fs4
+  - model: VC9206DT
+    name: LG VC9206DT
+    src: lg-gap-vc9206dt
+  - model: VC9208EX
+    name: LG VC9208EX
+    src: lg-gap-vc9208ex
+  - model: VC9227FM
+    name: LG VC9227FM
+    src: lg-gap-vc9227fm
+  - model: VC9401FH
+    name: LG VC9401FH
+    src: lg-gap-vc9401fh
+  - model: VC9430SH
+    name: LG VC9430SH
+    src: lg-gap-vc9430sh
+  - model: VC2216B
+    name: LG VC2216B
+    src: lg-gap-vc2216b
+  - model: VC2216R
+    name: LG VC2216R
+    src: lg-gap-vc2216r
+  - model: VC2216V
+    name: LG VC2216V
+    src: lg-gap-vc2216v
+  - model: VC3013AE
+    name: LG VC3013AE
+    src: lg-gap-vc3013ae
+  - model: VC4014B
+    name: LG VC4014B
+    src: lg-gap-vc4014b
+  - model: VC3318NNTY
+    name: LG VC3318NNTY
+    src: lg-gap-vc3318nnty
+  - model: VC3314GNT
+    name: LG VC3314GNT
+    src: lg-gap-vc3314gnt
+  - model: VWA514SA
+    name: LG VWA514SA
+    src: lg-gap-vwa514sa
+  - model: VWR514SA
+    name: LG VWR514SA
+    src: lg-gap-vwr514sa
+  - model: VWS513SA
+    name: LG VWS513SA
+    src: lg-gap-vws513sa
+  - model: V-CA241HT
+    name: LG V-CA241HT
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: V-CP742ND
+    name: LG V-CP742ND
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: V-CQ253SD
+    name: LG V-CQ253SD
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: V-KC702HTU
+    name: LG V-KC702HTU
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VC4916NNTR
+    name: LG VC4916NNTR
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VC4920NHTS
+    name: LG VC4920NHTS
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VC4920NRTR
+    name: LG VC4920NRTR
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VC5320NNT
+    name: LG VC5320NNT
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VK5318NNTR
+    name: LG VK5318NNTR
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VK5320NNT
+    name: LG VK5320NNT
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VK7320NHTG
+    name: LG VK7320NHTG
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VK9820SCSUQ
+    name: LG VK9820SCSUQ
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: V-CP872STN
+    name: LG V-CP872STN
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9003NT
+    name: LG VC9003NT
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9063EX
+    name: LG VC9063EX
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9064V
+    name: LG VC9064V
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9084DT
+    name: LG VC9084DT
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9086CH
+    name: LG VC9086CH
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9095R
+    name: LG VC9095R
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9201R
+    name: LG VC9201R
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: VC9212CV4
+    name: LG VC9212CV4
+    src: lg-wayback-cdx-fr-electromenager-aspirateurs-20261110
+  - model: V-C3020NHTY
+    name: LG V-C3020NHTY
+    src: lg-gap-lg-v-c3020nhty
+  - model: V-C4916NND
+    name: LG V-C4916NND
+    src: lg-gap-lg-v-c4916nnd-cyking
+  - model: VC1016NST
+    name: LG VC1016NST
+    src: lg-gap-lg-vc1016nst
+  - model: VC5417NHT
+    name: LG VC5417NHT
+    src: lg-gap-vc5417nht
+  - model: VC73179NHTS
+    name: LG VC73179NHTS
+    src: lg-gap-vc73179nhts
+  - model: V-CB554STVB
+    name: LG V-CB554STVB
+    src: lg-gap-v-cb554stvb
+  - model: VC3316Y
+    name: LG VC3316Y
+    src: lg-gap-vc3316y
+  - model: VK7916NHA
+    name: LG VK7916NHA
+    src: lg-gap-vk7916nha
+  - model: VC4216NR
+    name: LG VC4216NR
+    src: lg-gap-vc4216nr
+  - model: VC4917NNTY
+    name: LG VC4917NNTY
+    src: lg-gap-vc4917nnty
+
+  unconfirmed:
+  - LCV800 (lg-manua-ls-vacuum-cleaners) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - VK7913BL (lg.com/mx) and VK7913NHAQ (lg.com/br) vs existing VK7913*; distinctness unresolved, not an alias
+  - VK8813XR (lg.com/mx) vs existing VK8813LHAQU; distinctness unresolved, not an alias
+  - A9K-CORE-UAE / A9T-ULTRA-UAE / VC5320NNT-uae / VK5318NNTR-uae / VK5320NNT-uae / VK7320NHTG-uae / VP7322NNT-uae / VP8620NNT-uae / VP8622NNT-uae / VR6570LVM-uae / VS8403C-...-uae (lg.com/ae CDX); regional UAE suffixes of already-filed cores; distinctness unresolved, not an alias
+  - A9K-CORE2 (lg.com/ae CDX) vs A9K-CORE2S; distinctness unresolved, not an alias
+  - VS8403C (lg.com/ae CDX) vs existing VS8403SCW / VS8403SCWL; distinctness unresolved, not an alias
+  - V-C30NT (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-C3644 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-C3G4 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-C3G5 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-C3G6 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-C94 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - VK7920 (lg-manua-ls-vacuum-cleaners) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - VK84 (lg-manua-ls-vacuum-cleaners) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - VK9820 (lg-manua-ls-vacuum-cleaners) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-KC902HTY / V-C6820NHTY / V-CP743RDS vs existing V-KC / V-C / V-CP near-keys; colour/suffix/regional distinctness unresolved, not an alias
+  - A9KMAXPLUS / A9KCOREPLUS / A9X-STEAMZ7 / A9NCORE1G / A9NCORE1V vs existing A9K / A9X / A9N cores; colour/suffix/regional distinctness unresolved, not an alias
+- family: Uprights (V-UP / VTUP / VU / LUV / V-FA)
+  models:
+  - model: LUV200R
+    name: LG LUV200R
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: LUV250C
+    name: LG LUV250C
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-afp-allmodels
+  - model: LUV300B
+    name: LG LUV300B
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-afp-allmodels
+  - model: LUV350P
+    name: LG LUV350P
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-afp-allmodels
+  - model: LUV400T
+    name: LG LUV400T
+    src:
+    - lg-us-sitemap-vacuum-cleaners
+    - lg-wayback-cdx-us-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: V-FA272FT
+    name: LG V-FA272FT
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: V-UP245NB
+    name: LG V-UP245NB
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: V-UP861NB
+    name: LG V-UP861NB
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-manua-ls-vacuum-cleaners
+  - model: V-UP142NJP
+    name: LG V-UP142NJP
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-UP881NB
+    name: LG V-UP881NB
+    src: lg-manua-ls-vacuum-cleaners
+  - model: LuV200
+    name: LG LuV200
+    src: lg-manualslib-vacuum-cleaner
+  - model: LuV300
+    name: LG LuV300
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-U1000
+    name: LG V-U1000
+    src: lg-afp-allmodels
+  - model: VTUP240NBP
+    name: LG VTUP240NBP
+    src: lg-afp-allmodels
+  - model: VTUP245NBP
+    name: LG VTUP245NBP
+    src: lg-afp-allmodels
+  - model: VTUP340NBP
+    name: LG VTUP340NBP
+    src: lg-afp-allmodels
+  - model: VTUP345NBP
+    name: LG VTUP345NBP
+    src: lg-afp-allmodels
+  - model: VTUP452NB
+    name: LG VTUP452NB
+    src: lg-afp-allmodels
+  - model: VTUP455NB
+    name: LG VTUP455NB
+    src: lg-afp-allmodels
+  - model: VTUP845NB
+    name: LG VTUP845NB
+    src: lg-afp-allmodels
+  - model: VTUP846NB
+    name: LG VTUP846NB
+    src: lg-afp-allmodels
+  - model: VTUP847NB
+    name: LG VTUP847NB
+    src: lg-afp-allmodels
+  - model: VU-302
+    name: LG VU-302
+    src: lg-afp-allmodels
+  - model: VU-7525
+    name: LG VU-7525
+    src: lg-afp-allmodels
+- family: Historic Extron / V-series and other coded units (V-1xxx to V-9xxx, V-WA, V-WP, VI, VH, VF, VT)
+  models:
+  - model: VH9000DS
+    name: LG VH9000DS
+    src:
+    - lg-wayback-cdx-au-vacuum-cleaners
+    - lg-wayback-cdx-in-vacuum-cleaners
+  - model: V-1311D
+    name: LG V-1311D
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-2600E
+    name: LG V-2600E
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-2600TE
+    name: LG V-2600TE
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-2620DE
+    name: LG V-2620DE
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-3310D
+    name: LG V-3310D
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-3500HT
+    name: LG V-3500HT
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-3900T
+    name: LG Extron V-3900T
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+    - lg-afp-allmodels
+  - model: V-3900TV
+    name: LG Extron V-3900TV
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-3943T
+    name: LG V-3943T
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-4000T
+    name: LG V-4000T
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-4200HT
+    name: LG V-4200HT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-4300HT
+    name: LG V-4300HT
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-5144HT
+    name: LG V-5144HT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-5166CTV
+    name: LG V-5166CTV
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: V-WA166ND
+    name: LG V-WA166ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-WA266ND
+    name: LG V-WA266ND
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-WP168NT
+    name: LG V-WP168NT
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VH9002DS
+    name: LG VH9002DS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VH9200DS
+    name: LG VH9200DS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VH9200DSW
+    name: LG VH9200DSW
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VI-3870HRS
+    name: LG VI-3870HRS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VI-3870HTS
+    name: LG VI-3870HTS
+    src: lg-manua-ls-vacuum-cleaners
+  - model: VTCQ263STU
+    name: LG VTCQ263STU
+    src: lg-manua-ls-vacuum-cleaners
+  - model: V-16510ST
+    name: LG V-16510ST
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-19510CEU
+    name: LG V-19510CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-19520CEU
+    name: LG V-19520CEU
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2600DE
+    name: LG V-2600DE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2600HDE
+    name: LG V-2600HDE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2600HTE
+    name: LG V-2600HTE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2620SE
+    name: LG V-2620SE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2800SE
+    name: LG V-2800SE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2800TE
+    name: LG V-2800TE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2810E
+    name: LG V-2810E
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-2810TE
+    name: LG V-2810TE
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3300D
+    name: LG V-3300D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3300DV
+    name: LG V-3300DV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3300L
+    name: LG V-3300L
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3300T
+    name: LG V-3300T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3300TG
+    name: LG V-3300TG
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3300TY
+    name: LG V-3300TY
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3310L
+    name: LG V-3310L
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3310T
+    name: LG V-3310T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3314D
+    name: LG V-3314D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3314T
+    name: LG V-3314T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3340D
+    name: LG V-3340D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3340T
+    name: LG V-3340T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3500CT
+    name: LG V-3500CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3500D
+    name: LG V-3500D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3500HD
+    name: LG V-3500HD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3500T
+    name: LG V-3500T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3510D
+    name: LG V-3510D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3510T
+    name: LG V-3510T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3600HT
+    name: LG V-3600HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3644HT
+    name: LG V-3644HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3644HTV
+    name: LG V-3644HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3811D
+    name: LG V-3811D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3811T
+    name: LG V-3811T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3900D
+    name: LG Extron V-3900D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3900DV
+    name: LG Extron V-3900DV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3900RD
+    name: LG Extron V-3900RD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3900RDV
+    name: LG Extron V-3900RDV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3900RT
+    name: LG Extron V-3900RT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3900RTV
+    name: LG Extron V-3900RTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3910D
+    name: LG Extron V-3910D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3910DV
+    name: LG Extron V-3910DV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3910T
+    name: LG Extron V-3910T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3910TV
+    name: LG Extron V-3910TV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3912D
+    name: LG Extron V-3912D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3913DV
+    name: LG Extron V-3913DV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-3947TV
+    name: LG Extron V-3947TV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4000CD
+    name: LG V-4000CD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4000CT
+    name: LG V-4000CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4000D
+    name: LG V-4000D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4040HT
+    name: LG V-4040HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4300CT
+    name: LG V-4300CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4300CTV
+    name: LG V-4300CTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4300D
+    name: LG V-4300D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4300DV
+    name: LG V-4300DV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4300HTV
+    name: LG V-4300HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4300T
+    name: LG V-4300T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4300TV
+    name: LG V-4300TV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350CT
+    name: LG V-4350CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350CTV
+    name: LG V-4350CTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350D
+    name: LG V-4350D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350DV
+    name: LG V-4350DV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350HT
+    name: LG V-4350HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350HTV
+    name: LG V-4350HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350T
+    name: LG V-4350T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4350TV
+    name: LG V-4350TV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4800HTV
+    name: LG V-4800HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-5000CT
+    name: LG V-5000CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-5000D
+    name: LG V-5000D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-5000HD
+    name: LG V-5000HD
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-5000HT
+    name: LG V-5000HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-5000T
+    name: LG V-5000T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-5060CT
+    name: LG V-5060CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-5166CT
+    name: LG V-5166CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350CT
+    name: LG V-6350CT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350CTV
+    name: LG V-6350CTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350D
+    name: LG V-6350D
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350DV
+    name: LG V-6350DV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350HT
+    name: LG V-6350HT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350HTV
+    name: LG V-6350HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350T
+    name: LG V-6350T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6350TV
+    name: LG V-6350TV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6353TV
+    name: LG V-6353TV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6354HTV
+    name: LG V-6354HTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-6377CTV
+    name: LG V-6377CTV
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-711CAIS
+    name: LG V-711CAIS
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-7513T
+    name: LG V-7513T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-7515T
+    name: LG V-7515T
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-756CAR
+    name: LG V-756CAR
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-9000WA
+    name: LG V-9000WA
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-9900WA
+    name: LG V-9900WA
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-WP2600NT
+    name: LG V-WP2600NT
+    src: lg-manualslib-vacuum-cleaner
+  - model: V-4200HTU
+    name: LG V-4200HTU
+    src: lg-afp-allmodels
+  - model: VF6712TC
+    name: LG VF6712TC
+    src: lg-afp-allmodels
+  - model: VF6912CNPT
+    name: LG VF6912CNPT
+    src: lg-afp-allmodels
+  - model: VTCP241NPN
+    name: LG VTCP241NPN
+    src: lg-afp-allmodels
+  - model: VTCP242NPN
+    name: LG VTCP242NPN
+    src: lg-afp-allmodels
+  - model: VTPC241NPN
+    name: LG VTPC241NPN
+    src: lg-afp-allmodels
+  - model: VTPC242NPN
+    name: LG VTPC242NPN
+    src: lg-afp-allmodels
+  - model: V-4030T
+    name: LG V-4030T
+    src: lg-manuals-co-uk-vc-p1
+  - model: VF5718CNB
+    name: LG VF5718CNB
+    src: lg-wayback-cdx-uk-home-appliances-vacuum-cleaners
+  - model: VH9201D
+    name: LG VH9201D
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: VH9201DS
+    name: LG VH9201DS
+    src: lg-wayback-cdx-sg-vacuum-cleaners
+  - model: VH9201DSW
+    name: LG VH9201DSW
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: VH9231D
+    name: LG VH9231D
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: VH9231DS
+    name: LG VH9231DS
+    src: lg-wayback-cdx-jp-vacuum-cleaners
+  - model: VN-2820HRF
+    name: LG VN-2820HRF
+    src: lg-manua-ls-vacuum-cleaners-p1
+  - model: VN-2820HTS
+    name: LG VN-2820HTS
+    src: lg-manua-ls-vacuum-cleaners-p4
+  - model: VN-2820HWH
+    name: LG VN-2820HWH
+    src: lg-manua-ls-vacuum-cleaners-p1
+  - model: VN-3320BK
+    name: LG VN-3320BK
+    src: lg-manua-ls-vacuum-cleaners-p3
+  - model: VN-3320WH
+    name: LG VN-3320WH
+    src: lg-manua-ls-vacuum-cleaners-p4
+  - model: VN7116HNT
+    name: LG VN7116HNT
+    src: lg-manua-ls-vacuum-cleaners-p2
+  - model: VP0116WNAU
+    name: LG VP0116WNAU
+    src: lg-manua-ls-vacuum-cleaners-p3
+  - model: VP7320NNT
+    name: LG VP7320NNT
+    src: lg-manua-ls-vacuum-cleaners-p2
+  - model: VP7321NNT
+    name: LG VP7321NNT
+    src: lg-manua-ls-vacuum-cleaners-p1
+  - model: VP8620NNT
+    name: LG VP8620NNT
+    src: lg-manua-ls-vacuum-cleaners-p1
+  - model: VZ9100
+    name: LG VZ9100
+    src: lg-manua-ls-vacuum-cleaners-p3
+  - model: VZ9200
+    name: LG VZ9200
+    src: lg-manua-ls-vacuum-cleaners-p2
+  - model: VZ9400
+    name: LG VZ9400
+    src: lg-manua-ls-vacuum-cleaners-p3
+  - model: VP7322NNT
+    name: LG VP7322NNT
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VP8622NNT
+    name: LG VP8622NNT
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VTCB564ST
+    name: LG VTCB564ST
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+  - model: VTWP188NT
+    name: LG VTWP188NT
+    src: lg-wayback-cdx-ae-vacuum-cleaners-20261110
+
+  unconfirmed:
+  - V-3300 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-3310 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-3312 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-3314 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-3333 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-3340 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-3500 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-3510 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+  - V-4000 (lg-manualslib-vacuum-cleaner) - bare base code without a suffix as printed; may be a series or a suffixed SKU listed separately; checklist only, no page
+- family: Other / unclassified LG names (marketing names without a series code)
+  models:
+  - model: KV-CORE
+    name: LG KV-CORE
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: KV-PRO
+    name: LG KV-PRO
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: KV-ULTRA
+    name: LG KV-ULTRA
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: SCMV-PDMINI
+    name: LG SCMV-PDMINI
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: VDS-ST1AU
+    name: LG VDS-ST1AU
+    src: lg-wayback-cdx-au-vacuum-cleaners
+  - model: FVD3050
+    name: LG FVD3050
+    src:
+    - lg-manua-ls-vacuum-cleaners
+    - lg-manualslib-vacuum-cleaner
+  - model: C7325LC
+    name: LG C7325LC
+    src: lg-manualslib-vacuum-cleaner
+  - model: FVD3060
+    name: LG FVD3060
+    src: lg-manualslib-vacuum-cleaner
+  - model: VHB511BDB
+    name: LG VHB511BDB
+    src: lg-gap-vhb511bdb
+  - model: VHB511CDB
+    name: LG VHB511CDB
+    src: lg-gap-vhb511cdb
+  - model: VHB511LDB
+    name: LG VHB511LDB
+    src: lg-gap-vhb511ldb
+  - model: VHB511RDB
+    name: LG VHB511RDB
+    src: lg-gap-vhb511rdb
+  - model: VHB511SDB
+    name: LG VHB511SDB
+    src: lg-gap-vhb511sdb
+
+  unconfirmed:
+  - ADQ* / AJL* vacuum accessories and v-dustbag (not whole machines); not added
+  - RH1* tumble-dryer URLs under /aspirateurs/ and /seche-linge/; not vacuums; not added
+  - Category / hub / sitemap index URLs; not model pages

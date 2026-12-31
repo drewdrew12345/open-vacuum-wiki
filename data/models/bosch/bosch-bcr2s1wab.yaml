@@ -1,0 +1,181 @@
+kind: model
+tier: A
+id: bosch-bcr2s1wab
+brand: bosch
+name: Bosch BCR2S1WAB Saugroboter mit Wischfunktion Spotless 2
+model_number:
+  v: BCR2S1WAB
+  conf: high
+  quote: '                                                                           Internationale Bestellbezeichnung: .................................BCR2S1WAB'
+  src: bosch-de-spec-bcr2s1wab-20261211
+  loc: line 21
+type: robot
+type_basis:
+  v: Robot
+  src: bosch-de-bcr2s1wab
+  loc: lines 11 and 90
+  quote: BCR2S1WAB
+  conf: high
+sources:
+- bosch-de-bcr2s1wab
+- bosch-de-spec-bcr2s1wab-20261211
+- bosch-bcr2s1b-guide-20261230-581
+status: stub
+family: bosch-bcr2s1wab-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    src: bosch-de-spec-bcr2s1wab-20261211
+    loc: line 37
+    quote: BHZR2DB1   Staubbeutel
+    v: BHZR2DB1
+    conf: high
+    note: "Optional equipment."
+- kind: bag
+  name: Antibacterial dust bag
+  part_number:
+    src: bosch-de-spec-bcr2s1wab-20261211
+    loc: line 38
+    quote: BHZR2DBAB1 Antibakterielle Staubbeutel
+    v: BHZR2DBAB1
+    conf: high
+    note: "Optional equipment."
+- kind: filter
+  name: Filter
+  part_number:
+    src: bosch-de-spec-bcr2s1wab-20261211
+    loc: line 39
+    quote: BHZR2F1    Filter
+    v: BHZR2F1
+    conf: high
+    note: "Optional equipment."
+- kind: filter
+  name: Antibacterial filter
+  part_number:
+    src: bosch-de-spec-bcr2s1wab-20261211
+    loc: line 44
+    quote: BHZRFBI    Antibakterieller Filter
+    v: BHZRFBI
+    conf: high
+    note: "Optional equipment."
+- kind: mop_pad
+  name: Rotating mop pads
+  part_number:
+    src: bosch-de-spec-bcr2s1wab-20261211
+    loc: line 45
+    quote: BHZRMP3    Pads für rotierenden Wischmopp
+    v: BHZRMP3
+    conf: high
+    note: "Optional equipment."
+parts:
+- category: other
+  name: Side brush
+  part_number:
+    src: bosch-de-spec-bcr2s1wab-20261211
+    loc: line 40
+    quote: BHZR2SB1   Seitenbürste
+    v: BHZR2SB1
+    conf: high
+    note: "Optional equipment."
+- category: brush_roll
+  name: Carbon Power Brush
+  part_number:
+    src: bosch-de-spec-bcr2s1wab-20261211
+    loc: line 43
+    quote: BHZRCR     Carbon Power Brush
+    v: BHZRCR
+    conf: high
+    note: "Optional equipment."
+maintenance:
+- task: Check the robot and service station before use
+  steps:
+  - Make sure the robot has its bin and filter and the station has its dust bag and motor protection filter before running them.
+  - Empty the water tanks before moving the station.
+  refs:
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 931
+    quote: '                                 Never operate the appliance without a'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 933
+    quote: '                                 dust container and filter.'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 934
+    quote: '                                 Never operate the service station without 1. Slide the base plate into the service sta-'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 935
+    quote: '                                 a dust bag or motor protection filter.         tion and engage it audibly.'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 942
+    quote: '                                                                             Note: Empty the water tanks of the service'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 944
+    quote: '                                                                             station before moving the service station to'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 946
+    quote: '                                                                             another location.'
+- task: Wipe the robot with a soft cloth
+  steps:
+  - Use a soft cloth alone. Avoid cleaning products, alcohol, abrasive cloths and sharp or metal tools.
+  - Keep all robot and station parts out of the dishwasher.
+  refs:
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1195
+    quote: '            Note: Please note that the Home Connect                                                                                  Do not use abrasive cloths or cleaning'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1196
+    quote: '            functions can only be utilised with the                                                                                  agents.'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1197
+    quote: '            Home Connect app. Information on data                                                                                    Do not use cleaning agents containing'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1198
+    quote: '            protection can be retrieved in the                                                                                       alcohol or spirits.'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1199
+    quote: '            Home Connect app.                                                                                                        Only clean the appliance with a soft cloth'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1200
+    quote: '                                                                                                                                     without any cleaning agent.'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1207
+    quote: '                                                                                                                                     Do not use any sharp, pointed or metal'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1208
+    quote: '            Tip: Information and explanations on clean-                                                                              objects.'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1209
+    quote: '            ing and care can be found online by scan-                                                                                Never clean parts of the appliance or the'
+  - src: bosch-bcr2s1b-guide-20261230-581
+    loc: line 1210
+    quote: '            ning the QR code on the cover page, in the                                                                               service station in the dishwasher.'
+specs:
+  dimensions:
+    v: 101x353x352 mm
+    src: bosch-de-bcr2s1wab
+    loc: lines 68 and 69, model line 30
+    quote: Abmessungen des Gerätes (H x B x T) 101x353x352 mm
+    conf: high
+  suction_pa:
+    v: '25000'
+    unit: Pa
+    src: bosch-de-bcr2s1wab
+    loc: lines 79 and 80, model line 30
+    quote: Maximaler Saugdruck 25000 Pa
+    conf: high
+  dust_cup_capacity:
+    v: '0.3'
+    unit: L
+    src: bosch-de-bcr2s1wab
+    loc: lines 90 and 91, model line 30
+    quote: Staubbehältervolumen Robot 0.3 l
+    conf: high
+  water_tank_capacity:
+    v: '55'
+    unit: ml
+    src: bosch-de-bcr2s1wab
+    loc: lines 92 and 93, model line 30
+    quote: Wassertankvolumen Robot 55 ml
+    conf: high

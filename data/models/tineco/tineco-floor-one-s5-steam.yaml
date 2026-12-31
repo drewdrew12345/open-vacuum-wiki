@@ -1,0 +1,76 @@
+kind: model
+id: tineco-floor-one-s5-steam
+brand: tineco
+family: tineco-floor-one-s5-steam-series
+name: Tineco Floor One S5 Steam series
+model_number:
+  v: FLOOR ONE S5 STEAM
+  src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+  loc: p.1
+  quote: FLOOR ONE S5 STEAM SERIES
+  conf: high
+aliases:
+- v: 'SW100400US'
+  src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+  loc: p.7
+  quote: 'Model SW100400US, SW10******'
+  conf: high
+  note: 'rating-plate model code from the specifications table'
+type: wet_clean
+type_basis:
+  v: 'Smart Vacuum & Washer with Steam'
+  src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+  loc: p.1
+  quote: 'Smart Vacuum & Washer with Steam'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+    loc: p.7
+    quote: Voltage 120V
+    conf: high
+  motor_current_a:
+    v: '12'
+    unit: A
+    src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+    loc: p.7
+    quote: Current 12A
+    conf: high
+  motor_power_w:
+    v: '1440'
+    unit: W
+    src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+    loc: p.7
+    quote: Rated Power 1440W
+    conf: high
+  clean_tank_capacity:
+    v: '0.75'
+    unit: L
+    src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+    loc: p.7
+    quote: CWT Capacity ~0.75L
+    conf: high
+  dirty_tank_capacity:
+    v: '0.75'
+    unit: L
+    src: tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+    loc: p.7
+    quote: DWT Capacity ~0.75L
+    conf: high
+consumables: []
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-257b5838-e8dd-4891-92a9-eb930c2ca875-pdf
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

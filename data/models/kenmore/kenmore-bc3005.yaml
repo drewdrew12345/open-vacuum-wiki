@@ -1,0 +1,155 @@
+kind: model
+id: kenmore-bc3005
+brand: kenmore
+family: kenmore-bc-series
+name: Kenmore BC3005
+model_number:
+  v: BC3005
+  src: kenmore-bc3005-manual
+  quote: 'Model/Modelo/Modèle: BC3005'
+  conf: high
+  loc: line 11
+type: canister
+type_basis:
+  v: Canister Vacuum Cleaner
+  src: kenmore-web-kenmore-400-series-bagged-canister-vacuum-cleaner
+  loc: line 106 and title
+  quote: BC3005
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cleaning_width_in:
+    v: '14'
+    unit: in
+    src: kenmore-web-kenmore-400-series-bagged-canister-vacuum-cleaner
+    loc: line 163, model line 124
+    quote: Cleaning Width(in)            14"
+    conf: high
+  cord_length_ft:
+    v: '26'
+    unit: ft
+    src: kenmore-web-kenmore-400-series-bagged-canister-vacuum-cleaner
+    loc: line 177, model line 124
+    quote: Cord Length(ft)            26'
+    conf: high
+  weight_lb:
+    v: '19.5'
+    unit: lb
+    src: kenmore-web-kenmore-400-series-bagged-canister-vacuum-cleaner
+    loc: line 185, model line 124
+    quote: Item Weight (lbs)            19.5lbs
+    conf: high
+consumables:
+- kind: belt
+  name: Belt (US)
+  part_number:
+    v: '53013'
+    src: kenmore-bc3005-manual
+    loc: line 171
+    quote: Belt                                  53013                 -
+    conf: high
+- kind: bag
+  name: Dust Bag (2-pack) (US)
+  part_number:
+    v: '53291'
+    src: kenmore-bc3005-manual
+    loc: line 172
+    quote: Dust Bag (2-pack)                     53291                 -
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack) (US)
+  part_number:
+    v: '53292'
+    src: kenmore-bc3005-manual
+    loc: line 173
+    quote: Dust Bag (6-pack)                     53292               63292
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack) (Canada)
+  part_number:
+    v: '63292'
+    src: kenmore-bc3005-manual
+    loc: line 173
+    quote: Dust Bag (6-pack)                     53292               63292
+    conf: high
+- kind: filter
+  name: Motor Safety Filter (US)
+  part_number:
+    v: '81002'
+    src: kenmore-bc3005-manual
+    loc: line 175
+    quote: Motor Safety Filter                   81002                 -
+    conf: high
+parts:
+- name: PowerMate® Brushroll Assembly (US)
+  category: brush_roll
+  part_number:
+    v: KC84REEJZ000
+    src: kenmore-bc3005-manual
+    loc: line 176
+    quote: PowerMate® Brushroll Assembly       KC84REEJZ000            -
+    conf: high
+issues: []
+maintenance:
+- task: Change the bag and service both filters
+  steps:
+  - Use a fresh bag each time. Change it more often when picking up fine dust, which can clog the bag before it fills.
+  - When the motor safety filter is dirty, wash it by hand with warm soapy water. Rinse it and let it dry fully before refitting. Keep it out of the dishwasher.
+  - Replace the exhaust filter when dirt covers the surface evenly. Do not wash it.
+  refs:
+  - src: kenmore-bc3005-manual
+    loc: line 687
+    quote: '                                                      NEVER REUSE A DUST BAG. Very fine'
+  - src: kenmore-bc3005-manual
+    loc: line 688
+    quote: '                                                      materials, such as carpet freshener, face'
+  - src: kenmore-bc3005-manual
+    loc: line 689
+    quote: 5. Check the motor safety filter and clean            powder, fine dust, plaster, soot, new
+  - src: kenmore-bc3005-manual
+    loc: line 690
+    quote: '   or, if necessary, replace. See MOTOR SAFETY        carpet lint, etc. can clog the bag and'
+  - src: kenmore-bc3005-manual
+    loc: line 691
+    quote: '   FILTER CLEANING (page 18).                         cause it to burst before it is full, which'
+  - src: kenmore-bc3005-manual
+    loc: line 692
+    quote: '                                                      may damage the vacuum cleaner motor.'
+  - src: kenmore-bc3005-manual
+    loc: line 693
+    quote: '                                                      Change bag more often when vacuuming'
+  - src: kenmore-bc3005-manual
+    loc: line 694
+    quote: '                                                      these materials.'
+  - src: kenmore-bc3005-manual
+    loc: line 712
+    quote: MOTOR SAFETY FILTER                                   3. Wash filter in warm soapy water, rinse,
+  - src: kenmore-bc3005-manual
+    loc: line 713
+    quote: Check motor safety filter occasionally and               then dry. Do not clean in dishwasher
+  - src: kenmore-bc3005-manual
+    loc: line 714
+    quote: clean when dirty.                                        or install while damp.
+  - src: kenmore-bc3005-manual
+    loc: line 739
+    quote: The HEPA media exhaust filter cartridge must
+  - src: kenmore-bc3005-manual
+    loc: line 740
+    quote: be replaced when dirty. Replace the filter
+  - src: kenmore-bc3005-manual
+    loc: line 741
+    quote: when the entire surface area is covered
+  - src: kenmore-bc3005-manual
+    loc: line 742
+    quote: evenly. The filter CANNOT be washed as               5. To replace the exhaust filter cover,
+  - src: kenmore-bc3005-manual
+    loc: line 743
+    quote: it will lose its dust trapping ability.                 insert the two tabs on the cover into
+inherit_from_family: false
+sources:
+- kenmore-bc3005-manual
+- kenmore-web-kenmore-400-series-bagged-canister-vacuum-cleaner
+status: stub
+todo:
+- "Kenmore gives two exhaust filter numbers. The product page and FAQ say 86880, but the manual says 591040103. Check the number on your filter before ordering."

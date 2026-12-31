@@ -1,0 +1,50 @@
+kind: model
+tier: A
+id: shopvac-5430112
+brand: shopvac
+name: Shop-Vac 4 Gallon 4.5 Peak HP Wet/Dry Vacuum
+model_number:
+  v: '5430112'
+  src: shopvac-5430112-oem-20261210
+  quote: 'Item: #5430112'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-5430112-oem-20261210
+  loc: line 46, title and line 58
+  quote: 'Item: #5430112'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430112-oem-20261210
+status: stub
+family: shopvac-5430112-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: ft
+    src: shopvac-5430112-oem-20261210
+    loc: line 56, model line 46
+    quote: 'Cord Length: 10 Feet'
+    conf: high
+consumables:
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    src: shopvac-5430112-oem-20261210
+    loc: line 68
+    quote: Foam Sleeve
+    v: Foam Sleeve
+    conf: high
+- kind: filter
+  name: Non-woven filter with cap
+  standard_fit:
+    src: shopvac-5430112-oem-20261210
+    loc: line 69
+    quote: Non-Woven Fabric Filter & Filter Cap
+    v: Non-Woven Fabric Filter & Filter Cap
+    conf: high

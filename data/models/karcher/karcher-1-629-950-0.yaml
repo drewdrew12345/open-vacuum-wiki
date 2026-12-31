@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: karcher-1-629-950-0
+brand: karcher
+name: Kärcher WD 3 Battery Premium 1.629-950.0
+model_number:
+  v: 1.629-950.0
+  src: karcher-de-16299500-20261211
+  quote: 'Bestellnummer: 1.629-950.0'
+  conf: medium
+  loc: line 60
+type: wet_dry
+sources:
+- karcher-int-16299500
+- karcher-de-16299500-20261211
+- karcher-accessory-28630000-at-20261230
+- karcher-accessory-28631120-at-20261230
+- karcher-accessory-28633060-at-20261230
+- karcher-accessory-28633080-at-20261230
+status: stub
+family: karcher-1-629-950-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: karcher-de-16299500-20261211
+    loc: line 67, model line 60
+    quote: Nennleistungsaufnahme (W)     300
+    conf: high
+  airflow_ls:
+    v: '40'
+    unit: l/s
+    src: karcher-de-16299500-20261211
+    loc: line 70, model line 60
+    quote: Luftmenge (l/s)     40
+    conf: high
+  tank_capacity_gal:
+    v: '17'
+    unit: L
+    src: karcher-de-16299500-20261211
+    loc: line 71, model line 60
+    quote: Behältergröße (l)     17
+    conf: high
+  voltage_v:
+    v: '36'
+    unit: V
+    src: karcher-de-16299500-20261211
+    loc: line 75, model line 60
+    quote: Spannung (V)     36
+    conf: high
+  sound_dba:
+    v: '67'
+    unit: dB(A)
+    src: karcher-de-16299500-20261211
+    loc: line 78, model line 60
+    quote: Schalldruckpegel (dB(A))     67
+    conf: high
+  weight_kg:
+    v: '5.5'
+    unit: kg
+    src: karcher-de-16299500-20261211
+    loc: line 80, model line 60
+    quote: Gewicht ohne Zubehör (kg)     5.5
+    conf: high
+  dimensions:
+    v: 388 x 340 x 525
+    unit: mm
+    src: karcher-int-16299500
+    loc: line 165, model line 118
+    quote: Dimensions (L × W × H) (mm)       388 x 340 x 525
+    conf: high
+parts:
+- name: Switchable wet and dry floor nozzle
+  category: floor_tool
+  part_number:
+    v: 2.863-000.0
+    src: karcher-accessory-28630000-at-20261230
+    loc: line 55, device list 1.629-950.0
+    quote: 'Artikelnummer: 2.863-000.0'
+    conf: high
+- name: Power tool dust extraction kit
+  category: attachment
+  part_number:
+    v: 2.863-112.0
+    src: karcher-accessory-28631120-at-20261230
+    loc: line 55, device list 1.629-950.0
+    quote: 'Artikelnummer: 2.863-112.0'
+    conf: high
+- name: Extra-long crevice tool
+  category: attachment
+  part_number:
+    v: 2.863-306.0
+    src: karcher-accessory-28633060-at-20261230
+    loc: line 55, device list 1.629-950.0
+    quote: 'Artikelnummer: 2.863-306.0'
+    conf: high
+- name: Extension tube
+  category: wand
+  part_number:
+    v: 2.863-308.0
+    src: karcher-accessory-28633080-at-20261230
+    loc: line 55, device list 1.629-950.0
+    quote: 'Artikelnummer: 2.863-308.0'
+    conf: high

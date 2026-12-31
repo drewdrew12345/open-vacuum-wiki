@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: ecovacs-winbot-w3-omni
+brand: ecovacs
+family: ecovacs-winbot-w3-omni-family
+name: ECOVACS WINBOT W3 OMNI
+model_number:
+  v: WINBOT W3 OMNI
+  src: ecovacs-winbot-w3-omni-us-20261223
+  loc: line 106
+  quote: Voice notification in more than 11 languages, allowing users to always stay in control of the robot status. The elderly and children can also easily control the WINBOT W3 OMNI - making cleaning more intuitive and easier.
+  conf: high
+  note: "US product name."
+type: robot
+type_basis:
+  v: robot
+  src: ecovacs-winbot-w3-omni-us-20261223
+  loc: line 106
+  quote: Voice notification in more than 11 languages, allowing users to always stay in control of the robot status. The elderly and children can also easily control the WINBOT W3 OMNI - making cleaning more intuitive and easier.
+  conf: high
+region: US
+sources:
+- ecovacs-winbot-w3-omni-20261223
+- ecovacs-winbot-w3-omni-us-20261223
+- ecovacs-winbot-w3-omni-guide-20261229-26
+- ecovacs-w3-omni-cleaning-kit-20261230
+status: partial
+inherit_from_family: false
+accuracy: sourced
+specs:
+  obstacle_avoidance:
+    v: WIN-SLAM 5.0
+    conf: high
+    note: ECOVACS describes how WIN-SLAM 5.0 uses multiple sensors to avoid obstacles.
+    quote: 'WIN-SLAM 5.0: Thanks to the improved WIN-SLAM 5.0 algorithm and intelligent multi-sensor detection, the WINBOT W3 OMNI can dynamically avoid obstacles with 1mm accuracy.'
+    src: ecovacs-winbot-w3-omni-us-20261223
+    loc: line 59
+  control_method:
+    v: ECOVACS HOME APP
+    conf: high
+    note: The W3 OMNI also offers screen-based control.
+    quote: WINBOT W3 OMNI elevates interaction by blending screen-based control, transparent front panel, and seamless connectivity. Whether through the ECOVACS HOME APP or direct Bluetooth/Wi-Fi connection, every command is at your fingertips—simple, instant, and reassuring.
+    src: ecovacs-winbot-w3-omni-us-20261223
+    loc: line 91
+  voice_notification_languages:
+    v: more than 11 languages
+    conf: high
+    note: The robot gives spoken updates on its status.
+    quote: Voice notification in more than 11 languages, allowing users to always stay in control of the robot status. The elderly and children can also easily control the WINBOT W3 OMNI - making cleaning more intuitive and easier.
+    src: ecovacs-winbot-w3-omni-us-20261223
+    loc: line 106
+  direct_connection:
+    v: Bluetooth/Wi-Fi
+    conf: high
+    quote: WINBOT W3 OMNI elevates interaction by blending screen-based control, transparent front panel, and seamless connectivity. Whether through the ECOVACS HOME APP or direct Bluetooth/Wi-Fi connection, every command is at your fingertips—simple, instant, and reassuring.
+    src: ecovacs-winbot-w3-omni-us-20261223
+    loc: line 91
+  window_protection_system:
+    v: 12-stage protection system
+    conf: high
+    quote: With the 12-stage protection system from both hardware and software support, WINBOT W3 OMNI offers the highest level of window cleaning safety along with cleanliness.
+    src: ecovacs-winbot-w3-omni-us-20261223
+    loc: line 97
+    note: ECOVACS counts both hardware and software features in these 12 stages.
+consumables:
+- kind: mop_pad
+  name: Window wiping pad
+  standard_fit:
+    src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 732
+    quote: 3.2 Wiping Pad
+    v: Wiping Pad
+    conf: high
+  interval:
+    src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 737
+    quote: single wiping pad promptly after it has been used a total of 30 times.
+    v: 30 times
+    conf: high
+  replacement_name:
+    v: Cleaning Kit
+    conf: high
+    src: ecovacs-w3-omni-cleaning-kit-20261230
+    loc: line 59
+    quote: 'Cleaning Kit Includes:'
+    note: "The kit includes four pads and two bottles of solution."
+maintenance:
+- task: Wash and replace the wiping pad
+  steps:
+  - Place the pad in the cleaning compartment with the plush side toward the brush plate. Close the door and run the wash cycle before refitting. Replace each pad after 30 uses, tracking each pad separately if you alternate them.
+  refs:
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 722
+    quote: '                                                                           Remove the wiping pad, place the wiping pad into the station''s'
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 723
+    quote: '                                                                           cleaning compartment. Ensure the plush side of the pad is facing the'
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 724
+    quote: '                                                                           washing brush plate. After closing the door, select the appropriate'
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 725
+    quote: '                                                                           mode and wait for the washing to complete before installing the pad.'
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 736
+    quote: To ensure WINBOT's optimal cleaning performance, please replace a
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 737
+    quote: single wiping pad promptly after it has been used a total of 30 times.
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 738
+    quote: If you use two pads alternately, please replace the pads according to
+  - src: ecovacs-winbot-w3-omni-guide-20261229-26
+    loc: line 739
+    quote: the actual usage condition.                                                * Regularly clean the wiping pad to extend its service life. If the wiping pad becomes

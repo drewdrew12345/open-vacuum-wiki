@@ -1,0 +1,125 @@
+kind: model
+tier: A
+id: karcher-1-628-311-0
+brand: karcher
+name: Kärcher WD 5 P 1.628-311.0
+model_number:
+  v: '1.628-311.0'
+  src: karcher-live-1-628-311-0-20261211
+  loc: line 45
+  quote: 'Order number: 1.628-311.0'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet and dry vacuum cleaner
+  src: karcher-live-1-628-311-0-20261211
+  loc: line 45, title and line 46
+  quote: 'Order number: 1.628-311.0'
+  conf: high
+region: US
+specs:
+  motor_power_w:
+    v: '1100'
+    unit: W
+    src: karcher-auto-1-628-311-0
+    loc: line 51, model line 46
+    quote: Rated input power (W)     1100
+    conf: high
+  airflow_cfm:
+    v: '156'
+    unit: CFM
+    src: karcher-auto-1-628-311-0
+    loc: line 54, model line 46
+    quote: Air flow (cfm)     156
+    conf: high
+  cord_length_ft:
+    v: '26'
+    unit: ft
+    src: karcher-auto-1-628-311-0
+    loc: line 57, model line 46
+    quote: Power cable (ft)     26
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: karcher-auto-1-628-311-0
+    loc: line 59, model line 46
+    quote: Voltage (V)     120
+    conf: high
+  sound_dba:
+    v: '73'
+    unit: dB(A)
+    src: karcher-auto-1-628-311-0
+    loc: line 61, model line 46
+    quote: Sound pressure level (dB(A))     73
+    conf: high
+  weight_lb:
+    v: '19.2'
+    unit: lb
+    src: karcher-auto-1-628-311-0
+    loc: line 63, model line 46
+    quote: Weight without accessories (lb)     19.2
+    conf: high
+  dimensions:
+    v: 16.5 x 15 x 25.7
+    unit: in
+    src: karcher-auto-1-628-311-0
+    loc: line 65, model line 46
+    quote: Dimensions (L x W x H) (in)     16.5 x 15 x 25.7
+    conf: high
+listed_attributes:
+- label: Suction Power ( W )
+  value: '260'
+- label: Vacuum ( mbar )
+  value: '260'
+- label: Container material
+  value: Plastic
+- label: Standard accessory ID ( mm )
+  value: '35'
+- label: Color
+  value: yellow
+- label: Weight incl. packaging ( lb )
+  value: '28.7'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/home-and-garden/products/wd-5-p-p16283110
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.628-311.0
+  - WD 5 P
+sources:
+- karcher-accessory-28633550-us-20261230
+- karcher-accessory-28630060-us-20261230
+- karcher-accessory-28630050-us-20261230
+- karcher-auto-1-628-311-0
+- karcher-live-1-628-311-0-20261211
+status: stub
+family: karcher-1-628-311-0-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Flat pleated filter KFI 4410
+  part_number:
+    v: 2.863-005.0
+    src: karcher-accessory-28630050-us-20261230
+    loc: line 43, device list 1.628-311.0
+    quote: 'Order number: 2.863-005.0'
+    conf: high
+- kind: bag
+  name: Fleece filter bags KFI 487
+  part_number:
+    v: 2.863-006.0
+    src: karcher-accessory-28630060-us-20261230
+    loc: line 43, device list 1.628-311.0
+    quote: 'Order number: 2.863-006.0'
+    conf: high
+- kind: bag
+  name: Renovation filter bags
+  part_number:
+    v: 2.863-355.0
+    src: karcher-accessory-28633550-us-20261230
+    loc: line 43, device list 1.628-311.0
+    quote: 'Order number: 2.863-355.0'
+    conf: high

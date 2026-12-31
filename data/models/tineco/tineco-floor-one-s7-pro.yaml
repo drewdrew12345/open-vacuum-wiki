@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: tineco-floor-one-s7-pro
+brand: tineco
+family: tineco-floor-one-s7-pro
+name: Tineco FLOOR ONE S7 PRO
+model_number:
+  v: FLOOR ONE S7 PRO
+  conf: high
+  src: tineco-us-floor-one-s7-pro-20261121
+  loc: page title
+  quote: 'Tineco FLOOR ONE S7 PRO: Redefining Clean with Advanced Technology | Tineco US'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: hard floor cleaner
+  conf: high
+  src: tineco-floor-one-s7-pro-series-guide-20261230
+  loc: lines 1 and 159
+  quote: '    FLOOR ONE S7 PRO SERIES'
+  note: "The guide covers the S7 PRO series. The specifications are for the US model."
+region: US
+specs:
+  battery:
+    v: 4000 mAh
+    src: tineco-us-floor-one-s7-pro-20261121
+    loc: lines 100 and 101, model line 75
+    quote: Battery Capacity 4000 mAh
+    conf: high
+  runtime_min:
+    v: '40'
+    unit: min
+    src: tineco-us-floor-one-s7-pro-20261121
+    loc: line 87, model line 75
+    quote: Up to 40 Minutes of Runtime
+    conf: high
+  clean_tank_capacity:
+    v: '0.85'
+    unit: L
+    src: tineco-us-floor-one-s7-pro-20261121
+    loc: lines 106 and 107, model line 75
+    quote: Clean Water Tank Capacity 0.85L
+    conf: high
+  dirty_tank_capacity:
+    v: '0.72'
+    unit: L
+    src: tineco-us-floor-one-s7-pro-20261121
+    loc: lines 108 and 109, model line 75
+    quote: Dirty Water Tank Capacity 0.72L
+    conf: high
+  sound_dba:
+    v: '78'
+    unit: dB(A)
+    src: tineco-us-floor-one-s7-pro-20261121
+    loc: lines 110 and 111, model line 75
+    quote: Noise 78dB(A)
+    conf: high
+  weight_lb:
+    v: '11.46'
+    unit: lb
+    src: tineco-us-floor-one-s7-pro-20261121
+    loc: lines 112 and 113, model line 75
+    quote: Weight 11.46lbs
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-us-floor-one-s7-pro-20261121
+- tineco-auto-floor-one-s7-pro
+- tineco-ca-store-rollers-20261230
+- tineco-floor-one-s7-pro-series-guide-20261230
+status: partial
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: 9FWBR220000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8681480454306
+    quote: 9FWBR220000
+    conf: high
+  replacement_name:
+    v: Tineco FLOOR ONE S7 Pro/Floor One i6 Stretch/ SWITCH S6 STRETCH/S7 Flashdry/S6 Stretch Lite/Stretch S6/switch S7 Replacement Brush Roller
+    conf: high
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8681480454306
+    quote: Tineco FLOOR ONE S7 Pro/Floor One i6 Stretch/ SWITCH S6 STRETCH/S7 Flashdry/S6 Stretch Lite/Stretch S6/switch S7 Replacement Brush Roller
+    note: "Tineco Canada lists this roller for the FLOOR ONE S7 Pro."
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    v: 9FWWC060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 10383413641378, fit list
+    quote: 9FWWC060000
+    conf: high
+    note: Tineco Canada lists a 1 L tank. Check fit before ordering for the US machine, which lists a 0.85 L tank.
+  replacement_name:
+    v: Tineco Clean Water Tank for FLOOR ONE S7 Series, Stretch S6 & SWITCH S6/S7 STRETCH
+    conf: high
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 10383413641378, fit list
+    quote: Tineco Clean Water Tank for FLOOR ONE S7 Series, Stretch S6 & SWITCH S6/S7 STRETCH
+    note: Tineco Canada lists this 1 L replacement for the S7 PRO. The US machine lists a 0.85 L clean water tank. Confirm the tank size and fit before ordering.

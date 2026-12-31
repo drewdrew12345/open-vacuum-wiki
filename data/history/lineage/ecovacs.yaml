@@ -1,0 +1,42 @@
+kind: lineage_set
+id: lineage-ecovacs
+brand: ecovacs
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: ecovacs-deebot-n8
+  to: ecovacs
+  rel: brand_of
+  evidence:
+  - src: ecovacs-n8-pro-manual
+    loc: p.2
+    quote: 'information, please visit the ECOVACS ROBOTICS official website: www.ecovacs.com The company'
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: ecovacs-deebot-n8
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: ecovacs-n8-pro-manual
+    loc: p.2
+    quote: 'please visit the ECOVACS ROBOTICS official website: www.ecovacs.com The company reserves'
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (ecovacs-n8-pro-manual); type robot'
+- from: ecovacs-deebot-n8-pro
+  to: ecovacs
+  rel: brand_of
+  evidence:
+  - src: ecovacs-n8-pro-manual
+    loc: p.2
+    quote: 'information, please visit the ECOVACS ROBOTICS official website: www.ecovacs.com The company'
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: ecovacs-deebot-n8-pro
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: ecovacs-n8-pro-manual
+    loc: p.25
+    quote: The robot’s battery is low.
+  conf: medium
+  basis: 'feature /\brobot/: keyword in a verified claim on this page; type robot'

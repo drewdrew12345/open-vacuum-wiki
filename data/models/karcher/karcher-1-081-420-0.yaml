@@ -1,0 +1,81 @@
+kind: model
+tier: A
+id: karcher-1-081-420-0
+brand: karcher
+name: Kärcher SE 2 Spot Care 1.081-420.0
+model_number:
+  v: 1.081-420.0
+  src: karcher-de-10814200-20261211
+  quote: 'Bestellnummer: 1.081-420.0'
+  conf: medium
+  loc: line 61
+type: carpet_cleaner
+sources:
+- karcher-int-10814200
+- karcher-de-10814200-20261211
+- karcher-accessory-28633690-de-20261230
+- karcher-accessory-28633860-de-20261230
+status: stub
+family: karcher-1-081-420-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '450'
+    unit: W
+    src: karcher-de-10814200-20261211
+    loc: line 66, model line 61
+    quote: Nennleistungsaufnahme (W)     450
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: karcher-de-10814200-20261211
+    loc: line 72, model line 61
+    quote: Anschlusskabel (m)     4.5
+    conf: high
+  weight_kg:
+    v: '4'
+    unit: kg
+    src: karcher-de-10814200-20261211
+    loc: line 74, model line 61
+    quote: Gewicht ohne Zubehör (kg)     4
+    conf: high
+  clean_tank_capacity:
+    v: 1.5
+    unit: L
+    src: karcher-int-10814200
+    loc: line 147, model line 118
+    quote: Fresh water container capacity (l)       1,5
+    conf: high
+  dirty_tank_capacity:
+    v: 0.8
+    unit: L
+    src: karcher-int-10814200
+    loc: line 148, model line 118
+    quote: Dirty water container capacity (l)       0,8
+    conf: high
+  dimensions:
+    v: 385 x 215 x 310
+    unit: mm
+    src: karcher-int-10814200
+    loc: line 155, model line 118
+    quote: Dimensions (L × W × H) (mm)       385 x 215 x 310
+    conf: high
+parts:
+- name: Shoe cleaning attachment
+  category: attachment
+  part_number:
+    v: 2.863-369.0
+    src: karcher-accessory-28633690-de-20261230
+    loc: line 59, device list 1.081-420.0
+    quote: 'Bestellnummer: 2.863-369.0'
+    conf: high
+- name: Spot brush
+  category: attachment
+  part_number:
+    v: 2.863-386.0
+    src: karcher-accessory-28633860-de-20261230
+    loc: line 59, device list 1.081-420.0
+    quote: 'Bestellnummer: 2.863-386.0'
+    conf: high

@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: bissell-4075
+brand: bissell
+name: BISSELL Little Green Mini Portable Carpet & Upholstery Cleaner 4075
+model_number:
+  v: '4075'
+  src: bissell-wayback-4075-20251213
+  quote: Model No. 4075
+  conf: high
+  loc: line 23
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wayback-4075-20251213
+  loc: page title
+  quote: Little Green® Mini Portable Carpet Cleaner 4075 | BISSELL®
+  conf: high
+subtype: portable_spot
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-4075-20251213
+- bissell-wb-us-guide-4064-20261106
+status: stub
+family: bissell-4075-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '12'
+    unit: ft
+    src: bissell-wayback-4075-20251213
+    loc: lines 42 and 43, model line 52
+    quote: Power Cord Length 12'
+    conf: high
+  hose_length_ft:
+    v: '4'
+    unit: ft
+    src: bissell-wayback-4075-20251213
+    loc: lines 46 and 47, model line 52
+    quote: Hose Length 4'
+    conf: high
+  dirty_tank_capacity:
+    v: '13.5'
+    unit: oz
+    src: bissell-wayback-4075-20251213
+    loc: lines 60 and 61, model line 52
+    quote: Dirty Tank Capacity 13.5 oz.
+    conf: high
+  clean_tank_capacity:
+    v: '16'
+    unit: oz
+    src: bissell-wayback-4075-20251213
+    loc: lines 62 and 63, model line 52
+    quote: Clean Tank Capacity 16 oz.
+    conf: high
+  weight_lb:
+    v: '7'
+    unit: lb
+    src: bissell-wayback-4075-20251213
+    loc: lines 72 and 73, model line 52
+    quote: Weight 7 lbs
+    conf: high
+maintenance:
+- task: Rinse the dirty tank at MAX
+  steps:
+  - Lift the release latch at the MAX line and take the tank out. Empty and rinse with warm water.
+  - Return the tank and lower the latch.
+  refs:
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 222
+    quote: ' 1. Empty dirty water tank when    2. To remove the dirty water       3. Empty dirty water tank.'
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 223
+    quote: ' “MAX” fill line is reached. Do    tank, lift up tank release latch   Rinse tank with warm water'
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 224
+    quote: ' not allow water level to exceed   and remove the tank from the       and place tank back onto'
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 225
+    quote: ' MAX fill line.                    machine.                           machine. Lower tank release'
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 226
+    quote: '                                                                      latch into place.'
+- task: Clean the tool and lens
+  steps:
+  - Press above the hose grip and pull the tool straight off. Do not twist. Lift the tab to remove the lens.
+  - Rinse both pieces with warm water. Allow them to dry before putting them back.
+  refs:
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 233
+    quote: ' 1. To disconnect tools, push      2. Remove tool lens by pulling     3. Rinse lens and tool with'
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 234
+    quote: ' down on button above hose         tab upward.                        warm water. Allow to dry'
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 235
+    quote: ' grip and pull straight off. Do                                       before reinstalling.'
+  - src: bissell-wb-us-guide-4064-20261106
+    loc: line 236
+    quote: ' NOT twist tool to remove it.'

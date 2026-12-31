@@ -1,0 +1,72 @@
+kind: model
+id: vorwerk-kobold-vk150
+brand: vorwerk
+family: vorwerk-kobold-vk150
+name: Vorwerk Kobold VK150
+model_number:
+  v: VK150
+  src: vorwerk-vk150-manual
+  loc: line 228
+  quote: '    Kobold VK150 Vacuum cleaner'
+  conf: high
+type: upright
+region: EU/UK
+variants: []
+specs:
+  sound_dba:
+    v: '81'
+    unit: dB(A)
+    src: vorwerk-vk150-manual
+    loc: line 2780
+    quote: '                   Noise emission              81 dB(A) re 1pW sound power level with Kobold VK150'
+    conf: high
+    note: sound power level with the EB370 electronic brush
+consumables:
+- kind: bag
+  name: Premium filter bag
+  replacement_name:
+    v: Premium filter bag FP 140/150
+    src: vorwerk-vk150-manual
+    loc: line 1957
+    quote: '            Dovina fragrance chip, Premium filter bag FP 140/150, Kobold MF520/530 Cleaning cloth'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Check the bag and motor protection filter
+  steps:
+  - Use a new bag for each change. Never reuse a spent bag. Keep water and other liquids off the motor protection filter. Replace that filter if it is damaged or very dirty.
+  refs:
+  - src: vorwerk-vk150-manual
+    loc: line 1961
+    quote: '                                          4.2       Maintaining Kobold VK150 Vacuum cleaner'
+  - src: vorwerk-vk150-manual
+    loc: line 1963
+    quote: '                                          4.2.1     Exchange Premium Filter bag Kobold FP140/150'
+  - src: vorwerk-vk150-manual
+    loc: line 1966
+    quote: '                                                  • Use original Vorwerk filters and filter bags only.'
+  - src: vorwerk-vk150-manual
+    loc: line 1967
+    quote: '                                                  • Do not reuse spent Filter bags.'
+  - src: vorwerk-vk150-manual
+    loc: line 2062
+    quote: '                              Cleaning the Kobold VK150 Motor protection filter'
+  - src: vorwerk-vk150-manual
+    loc: line 2065
+    quote: '                                    • Do not clean the Motor protection filter with water or other fluids.'
+  - src: vorwerk-vk150-manual
+    loc: line 2068
+    quote: '                              Exchanging the Motor protection filter'
+  - src: vorwerk-vk150-manual
+    loc: line 2069
+    quote: '                              • If the Motor protection filter has been damaged or is extremely dirty, insert a'
+  - src: vorwerk-vk150-manual
+    loc: line 2070
+    quote: '                                new one.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vorwerk-vk150-manual
+status: stub
+todo: []

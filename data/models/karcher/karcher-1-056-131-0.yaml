@@ -1,0 +1,98 @@
+kind: model
+tier: A
+id: karcher-1-056-131-0
+brand: karcher
+name: Kärcher FCV 4 1.056-131.0
+model_number:
+  v: 1.056-131.0
+  src: karcher-de-10561310-20261211
+  quote: 'Bestellnummer: 1.056-131.0'
+  conf: medium
+  loc: line 60
+type: wet_clean
+sources:
+- karcher-accessory-28634020-de-20261230
+- karcher-int-10561310
+- karcher-de-10561310-20261211
+- karcher-accessory-28634080-de-20261230
+- karcher-accessory-28634130-de-20261230
+- karcher-accessory-28634200-de-20261230
+status: stub
+family: karcher-1-056-131-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '180'
+    unit: W
+    src: karcher-de-10561310-20261211
+    loc: line 69, model line 60
+    quote: Nennleistungsaufnahme (W)     180
+    conf: high
+  sound_dba:
+    v: '65'
+    unit: dB(A)
+    src: karcher-de-10561310-20261211
+    loc: line 76, model line 60
+    quote: Schalldruckpegel (dB(A))     65
+    conf: high
+  weight_kg:
+    v: '5.2'
+    unit: kg
+    src: karcher-de-10561310-20261211
+    loc: line 82, model line 60
+    quote: Gewicht ohne Zubehör (kg)     5.2
+    conf: high
+  voltage_v:
+    v: '18'
+    unit: V
+    src: karcher-int-10561310
+    loc: line 160, model line 118
+    quote: Battery voltage (V)       18
+    conf: high
+  battery:
+    v: Lithium-ion battery
+    src: karcher-int-10561310
+    loc: line 163, model line 118
+    quote: Battery type       Lithium-ion battery
+    conf: high
+  dimensions:
+    v: 278 x 232 x 1130
+    unit: mm
+    src: karcher-int-10561310
+    loc: line 167, model line 118
+    quote: Dimensions (L × W × H) (mm)       278 x 232 x 1130
+    conf: high
+parts:
+- name: Roller for stone floors
+  category: brush_roll
+  part_number:
+    v: 2.863-402.0
+    src: karcher-accessory-28634020-de-20261230
+    loc: line 59, device list 1.056-131.0
+    quote: 'Bestellnummer: 2.863-402.0'
+    conf: high
+- name: Carpet roller
+  category: brush_roll
+  part_number:
+    v: 2.863-408.0
+    src: karcher-accessory-28634080-de-20261230
+    loc: line 59, device list 1.056-131.0
+    quote: 'Bestellnummer: 2.863-408.0'
+    conf: high
+- name: Pet & Home roller
+  category: brush_roll
+  part_number:
+    v: 2.863-413.0
+    src: karcher-accessory-28634130-de-20261230
+    loc: line 59, device list 1.056-131.0
+    quote: 'Bestellnummer: 2.863-413.0'
+    conf: high
+- name: Beyond roller
+  category: brush_roll
+  part_number:
+    v: 2.863-420.0
+    src: karcher-accessory-28634200-de-20261230
+    loc: line 59, device list 1.056-131.0
+    quote: 'Bestellnummer: 2.863-420.0'
+    conf: high

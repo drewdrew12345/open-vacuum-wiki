@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: bosch-bbhl21840
+brand: bosch
+name: Bosch BBHL21840
+model_number:
+  v: BBHL21840
+  src: bosch-bbhl21840-spec-fr-20261211
+  loc: line 35
+  quote: BBHL21840
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbhl21840-spec-fr-20261211
+  loc: lines 35 and 5
+  quote: BBHL21840
+  conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p3
+- bosch-bbhl21840-spec-fr-20261211
+status: stub
+family: bosch-bbhl21840-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '18'
+    unit: V
+    conf: high
+    quote: '- Voltage : 18 V'
+    src: bosch-bbhl21840-spec-fr-20261211
+    loc: line 46
+  runtime_min:
+    v: '40'
+    unit: min
+    conf: high
+    quote: '- Grande autonomie : jusqu''à 40 min'
+    src: bosch-bbhl21840-spec-fr-20261211
+    loc: line 48
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bbhl21840-spec-fr-20261211
+    loc: line 55
+  battery:
+    src: bosch-bbhl21840-spec-fr-20261211
+    loc: line 47
+    quote: '- Batteries Lithium-ion longue durée'
+    v: Lithium-ion
+    conf: high
+  charge_time_h:
+    src: bosch-bbhl21840-spec-fr-20261211
+    loc: line 58
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h
+  sound_dba:
+    src: bosch-bbhl21840-spec-fr-20261211
+    loc: line 20
+    quote: '                                            Niveau sonore (dB(A) re 1 pW) :                           81'
+    v: '81'
+    conf: high
+    unit: dB
+    note: "A-weighted sound power level, relative to 1 pW."
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bbhl21840-spec-fr-20261211
+    loc: line 57
+    quote: '- Filtre lavable'
+    v: Filtre lavable
+    conf: high

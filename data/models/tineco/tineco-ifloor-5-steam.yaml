@@ -1,0 +1,76 @@
+kind: model
+id: tineco-ifloor-5-steam
+brand: tineco
+family: tineco-ifloor-5-steam-series
+name: Tineco iFLOOR 5 Steam series
+model_number:
+  v: iFLOOR 5 STEAM
+  src: tineco-p4-cl2029-ifloor-5-steam
+  loc: p.1
+  quote: iFLOOR 5 STEAM SERIES
+  conf: high
+aliases:
+- v: 'SW010100US'
+  src: tineco-p4-cl2029-ifloor-5-steam
+  loc: p.8
+  quote: 'Model SW010100US, SW01******'
+  conf: high
+  note: 'rating-plate model code from the specifications table'
+type: wet_clean
+type_basis:
+  v: 'Steam Floor Washer'
+  src: tineco-p4-cl2029-ifloor-5-steam
+  loc: p.1
+  quote: 'Steam Floor Washer'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: tineco-p4-cl2029-ifloor-5-steam
+    loc: p.8
+    quote: Voltage 120V
+    conf: high
+  motor_current_a:
+    v: '12'
+    unit: A
+    src: tineco-p4-cl2029-ifloor-5-steam
+    loc: p.8
+    quote: Current 12A
+    conf: high
+  motor_power_w:
+    v: '1440'
+    unit: W
+    src: tineco-p4-cl2029-ifloor-5-steam
+    loc: p.8
+    quote: Rated Power 1440W
+    conf: high
+  clean_tank_capacity:
+    v: '0.75'
+    unit: L
+    src: tineco-p4-cl2029-ifloor-5-steam
+    loc: p.8
+    quote: CWT Capacity ~0.75L
+    conf: high
+  dirty_tank_capacity:
+    v: '0.75'
+    unit: L
+    src: tineco-p4-cl2029-ifloor-5-steam
+    loc: p.8
+    quote: DWT Capacity ~0.75L
+    conf: high
+consumables: []
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2029-ifloor-5-steam
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

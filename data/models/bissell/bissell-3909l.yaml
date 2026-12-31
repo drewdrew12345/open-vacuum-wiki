@@ -1,0 +1,131 @@
+kind: model
+tier: A
+id: bissell-3909l
+brand: bissell
+name: BISSELL Little Green Auto Pro Portable Carpet Cleaner 3909L
+model_number:
+  v: 3909L
+  src: bissell-3909l-oem-20261210
+  loc: line 26
+  quote: Model No. 3909L
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-3909l-oem-20261210
+  loc: line 26 and title
+  quote: Model No. 3909L
+  conf: high
+subtype: portable_spot
+specs:
+  weight_lb:
+    v: '13'
+    unit: lb
+    src: bissell-3909l-oem-20261210
+    loc: line 105
+    quote: 'Weight13 lbs'
+    conf: high
+    retrieved: '2026-12-10'
+  cord_length_ft:
+    v: '15'
+    unit: ft
+    src: bissell-3909l-oem-20261210
+    loc: line 102
+    quote: 'Cord length15 ft'
+    conf: high
+    retrieved: '2026-12-10'
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: bissell-3909l-oem-20261210
+    loc: lines 51 and 52, model line 57
+    quote: Hose Length 5'
+    conf: high
+  dirty_tank_capacity:
+    v: '48'
+    unit: oz
+    src: bissell-3909l-oem-20261210
+    loc: lines 63 and 64, model line 57
+    quote: Dirty Tank Capacity 48 oz
+    conf: high
+  clean_tank_capacity:
+    v: '64'
+    unit: oz
+    src: bissell-3909l-oem-20261210
+    loc: lines 65 and 66, model line 57
+    quote: Clean Tank Capacity 64 oz
+    conf: high
+attachments:
+- name: 4" Self-Cleaning Tough Stain Tool
+  standard: true
+  part_number:
+    v: '1640509'
+    src: bissell-3909l-oem-20261210
+    loc: line 90, box line 89, model line 26
+    quote: 4" Self-Cleaning Tough Stain Tool 1640509
+    conf: high
+  ref:
+    src: bissell-3909l-oem-20261210
+    loc: line 90, box line 89, model line 26
+    quote: 4" Self-Cleaning Tough Stain Tool 1640509
+- name: Dry Vacuum Tool
+  standard: true
+  part_number:
+    v: '4184'
+    src: bissell-3909l-oem-20261210
+    loc: line 91, box line 89, model line 26
+    quote: Dry Vacuum Tool 4184
+    conf: high
+  ref:
+    src: bissell-3909l-oem-20261210
+    loc: line 91, box line 89, model line 26
+    quote: Dry Vacuum Tool 4184
+- name: Spraying Crevice Tool
+  standard: true
+  part_number:
+    v: '1631775'
+    src: bissell-3909l-oem-20261210
+    loc: line 92, box line 89, model line 26
+    quote: Spraying Crevice Tool 1631775
+    conf: high
+  ref:
+    src: bissell-3909l-oem-20261210
+    loc: line 92, box line 89, model line 26
+    quote: Spraying Crevice Tool 1631775
+- name: Caster Wheels
+  standard: true
+  part_number:
+    v: '1642981'
+    src: bissell-3909l-oem-20261210
+    loc: line 93, box line 89, model line 26
+    quote: Caster Wheels 1642981
+    conf: high
+  ref:
+    src: bissell-3909l-oem-20261210
+    loc: line 93, box line 89, model line 26
+    quote: Caster Wheels 1642981
+sources:
+- bissell-auto-sitemap
+- bissell-3909l-oem-20261210
+- bissell-3909l-guide-20261229-24
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: bissell-3909l-family
+maintenance:
+- task: Empty the tank after use
+  steps:
+  - Empty the dirty water tank after cleaning. To remove a tool, press the button above the hose grip and pull straight out without twisting.
+  refs:
+  - src: bissell-3909l-guide-20261229-24
+    loc: line 296
+    quote: ' 1. Be sure to empty dirty water   2. To disconnect tools, push      3. Remove tool lens.'
+  - src: bissell-3909l-guide-20261229-24
+    loc: line 297
+    quote: ' tank after use (see above).       down on button above hose'
+  - src: bissell-3909l-guide-20261229-24
+    loc: line 298
+    quote: '                                   grip and pull straight off. (Do'
+  - src: bissell-3909l-guide-20261229-24
+    loc: line 299
+    quote: '                                   NOT twist tool to remove it.)'

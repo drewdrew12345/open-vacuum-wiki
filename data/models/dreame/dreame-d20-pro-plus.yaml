@@ -1,0 +1,180 @@
+kind: model
+tier: B
+id: dreame-d20-pro-plus
+brand: dreame
+name: Dreame D20 Pro Plus Robot Vacuum
+model_number:
+  v: D20 Pro Plus
+  src: dreame-gap-products-json
+  loc: store record 14779771650420
+  quote: Dreame D20 Pro Plus Robot Vacuum
+  conf: medium
+  note: model name as printed in the product title; the store SKU is an internal code and the regulatory model number is not on the page
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-gap-products-json
+  loc: store record 14779771650420
+  quote: Dreame D20 Pro Plus Robot Vacuum
+  conf: medium
+  note: wiki type mapped from the manufacturer's own category and the product name
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 13.8 x 13.8 x 3.8in
+    src: dreame-auto-d20-pro-plus
+    loc: line 859, model line 858
+    quote: Robot Vacuum Dimensions  13.8 x 13.8 x 3.8in
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '7.9'
+    unit: lb
+    src: dreame-auto-d20-pro-plus
+    loc: line 861, model line 858
+    quote: Robot Vacuum Weight  7.9 lbs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '13000'
+    unit: Pa
+    src: dreame-auto-d20-pro-plus
+    loc: line 863, model line 858
+    quote: Maximum Suction  13,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-d20-pro-plus
+    loc: line 873, model line 858
+    quote: Battery Capacity  5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  water_tank_capacity:
+    v: '350'
+    unit: ml
+    src: dreame-auto-d20-pro-plus
+    loc: line 867, model line 858
+    quote: Water Tank Capacity  350ml
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: D20 Pro Plus
+- label: Base Station Dimensions
+  value: 17.3 x 11.7 x 17.8in
+- label: Base Station Weight
+  value: 8.6 lbs
+- label: Extending Side Brush
+  value: √
+- label: Main Brush Type
+  value: HyperStream Detangling DuoBrush
+- label: Mop Type
+  value: Detachable Mop Pad
+- label: Water Tank Capacity
+  value: 350ml
+- label: Dust Box Capacity
+  value: 500ml
+- label: Dust Bag Capacity
+  value: 5L
+- label: Obstacle Avoidance
+  value: Single-Laser 3D Structured Light
+- label: Threshold Crossing
+  value: 0.79in
+- label: Voice Control
+  value: Third-Party
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/d20-pro-plus-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - D20 Pro Plus
+sources:
+- dreame-gap-products-json
+- dreame-auto-catalogue
+- dreame-auto-d20-pro-plus
+status: partial
+consumables:
+- kind: mop_pad
+  name: Flat mop pad
+  part_number:
+    v: '20010100001780'
+    src: dreame-auto-catalogue
+    loc: store record 15124818461044, fit list
+    quote: '20010100001780'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Flat Mop Pad D20 Pro Plus/D20 Plus
+    src: dreame-auto-catalogue
+    loc: store record 15124818461044, fit list
+    quote: Dreame Flat Mop Pad D20 Pro Plus/D20 Plus
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: bag
+  name: 5L dust bag
+  part_number:
+    v: '20010100001779'
+    src: dreame-auto-catalogue
+    loc: store record 15124809187700
+    quote: '20010100001779'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame 5L Dust Bag (D20 Pro Plus/D20 Plus)
+    src: dreame-auto-catalogue
+    loc: store record 15124809187700
+    quote: Dreame 5L Dust Bag (D20 Pro Plus/D20 Plus)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001781'
+    src: dreame-auto-catalogue
+    loc: store record 14989158580596
+    quote: '20010100001781'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Robot Vacuum Side Brush for L40 Ultra Gen 2/D20 Pro Plus'
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001808'
+    src: dreame-gap-products-json
+    loc: store record 14882960605556
+    quote: '20010100001808'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame D20 Pro Plus Accessory Cleaning Kit'
+- name: Hyperstream detangling duobrush 1.0
+  category: brush_roll
+  part_number:
+    v: '20010100001362'
+    src: dreame-gap-products-json
+    loc: store record 14664281129332, fit list
+    quote: '20010100001362'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 1.0'

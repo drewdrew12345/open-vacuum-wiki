@@ -1,0 +1,114 @@
+kind: model
+tier: A
+id: numatic-hz370
+brand: numatic
+name: Numatic HZ370
+model_number:
+  v: HZ370
+  src: numatic-live-hz370-20261211
+  loc: line 130
+  quote: With a compact 370 container design, the HZ370 can be neatly stored away and ready when you need it, incorporating a H13 filter module and fully meeting the “H” standard.
+  conf: high
+type: canister
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-hz370
+    loc: line 150, model line 128
+    quote: Power Cord      10 m
+    conf: high
+  dimensions:
+    v: 355 mm x 355 mm x 570 mm
+    src: numatic-auto-hz370
+    loc: line 152, model line 128
+    quote: Dimensions      355 mm x 355 mm x 570 mm
+    conf: high
+listed_attributes:
+- label: Capacity
+  value: 15 L
+- label: Cleaning Range
+  value: 26.4 m
+- label: Caddy
+  value: No Caddy
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2500 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Filtration Class
+  value: Type H to IEC/EN 60335-2-69
+- label: Caddy Capacity
+  value: No Caddy
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/hz370/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HZ370
+sources:
+- numatic-auto-hz370
+- numatic-live-hz370-20261211
+status: stub
+family: numatic-hz370-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-2BH
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-hz370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604016'
+    quote: '604016'
+    src: numatic-auto-hz370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-2BH HepaFlo Filter Bags
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-hz370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+- kind: filter
+  name: Replacement Pre Motor Micro HEPA Cartridge
+  part_number:
+    v: '901649'
+    quote: '901649'
+    src: numatic-auto-hz370
+    loc: accessory card 821
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: Replacement Pre Motor Micro HEPA Cartridge
+    quote: Replacement Pre Motor Micro HEPA Cartridge
+    src: numatic-auto-hz370
+    loc: accessory card 821
+    conf: high
+    note: "Available accessory."
+- kind: filter
+  name: 12" TriTex Filter
+  part_number:
+    v: '909559'
+    quote: '909559'
+    src: numatic-auto-hz370
+    loc: accessory card 6849
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 12″ TriTex Filter
+    quote: 12″ TriTex Filter
+    src: numatic-auto-hz370
+    loc: accessory card 6849
+    conf: high
+    note: "Available accessory."

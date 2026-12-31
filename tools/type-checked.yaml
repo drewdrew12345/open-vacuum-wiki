@@ -1,0 +1,329 @@
+# Maker product pages where someone confirmed the machine type by reading the page, because its menu names the maker's
+# other vacuums and tools/verify_quotes.py therefore cannot treat it as a page about one model.
+# `lines` is the type_basis pair: the line with the model code, then the line with the type. Both are still checked.
+# Entries lift the single-model guard for this exact page, source and pair. Numatic mode headings also require review. `why` says what was seen.
+checked:
+- id: tineco-go-h2o-hammerhead-smart
+  source: tineco-cl2411f-go-h2o-hammerhead-smart-20261114
+  lines:
+  - 276
+  - 2
+  why: The cover at 1–2 identifies the floor washer. The FCC declaration at 207 and Product line at 276 explicitly name the Smart version.
+- id: eufy-clean-l50
+  source: eufy-clean-l50-l60-manual-en
+  lines:
+  - 1
+  - 2
+  why: The common title at 2 applies to both L50 (T2265) and L60 (T2267) listed immediately above it at 1. The L50 pairing repeats at 254.
+- id: rainbow-srx
+  source: rainbow-srx-manual
+  lines:
+  - 444
+  - 353
+  why: The serial block at 444 identifies the Rainbow SRX as RHCS2019. The instructions identify the main unit itself as a canister at 353.
+- id: sebo-airbelt-e1-kombi
+  source: sebo-e-manual
+  lines:
+  - 908
+  - 163
+  why: The US Arctic White entry at 908 names 91602AM and its AIRBELT E designation. Lines 163–165 state the type for AIRBELT E models. Used the matching white machine table, not the color exceptions.
+- id: sebo-airbelt-e3-premium
+  source: sebo-e-manual
+  lines:
+  - 1002
+  - 163
+  why: The US Arctic White entry at 1002 names 91646AM and its AIRBELT E designation. Lines 163–165 state the type for AIRBELT E models. Used the matching white machine table, not the color exceptions.
+- id: vacuflo-fc540
+  source: vacuflo-fc530-manual
+  lines:
+  - 104
+  - 164
+  why: Line 104 lists FC540 among the four FC units. The operating instructions identify them as central systems at 164–166 and repeat their codes at 221. The common filter procedure is at 224–235.
+- id: vacuflo-fc610
+  source: vacuflo-fc530-manual
+  lines:
+  - 104
+  - 164
+  why: Line 104 lists FC610 among the four FC units. The operating instructions identify them as central systems at 164–166 and repeat their codes at 221. The common filter procedure is at 224–235.
+- id: royal-1030dz
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 80
+  - 5
+  why: The metal upright section begins at 5 and again at 28. Its index lists 1030DZ at 33 (MU-2 to MU-5) and the corresponding schematic names it at 80. Parts below are confined to that section.
+- id: royal-2028
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 860
+  - 5
+  why: The metal upright section begins at 5 and again at 28. Its index lists 2028 at 40 (MU-18 to MU-20) and the corresponding schematic names it at 860. Parts below are confined to that section.
+- id: royal-2075rh
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 1169
+  - 5
+  why: The metal upright section begins at 5 and again at 28. Its index lists 2075RH at 42 (MU-24 to MU-26) and the corresponding schematic names it at 1169. Parts below are confined to that section.
+- id: royal-2078
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 1008
+  - 5
+  why: The metal upright section begins at 5 and again at 28. Its index lists 2078 at 43 (MU-21 to MU-23) and the corresponding schematic names it at 1008. Parts below are confined to that section.
+- id: royal-4000rh
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 1638
+  - 5
+  why: The metal upright section begins at 5 and again at 28. Its index lists 4000RH at 48 (MU-33 to MU-35) and the corresponding schematic names it at 1638. Parts below are confined to that section.
+- id: royal-4008
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 1474
+  - 5
+  why: The metal upright section begins at 5 and again at 28. Its index lists 4008 at 49 (MU-30 to MU-32) and the corresponding schematic names it at 1474. Parts below are confined to that section.
+- id: royal-5000
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 3997
+  - 15
+  why: The metal hand vac section at 15–16 leads to MHV-1 through MHV-4 (3971–3974). Its schematic at 3993–3997 explicitly lists 5000. ALL at 4026–4035 applies only to those three models.
+- id: royal-501
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 3995
+  - 15
+  why: The metal hand vac section at 15–16 leads to MHV-1 through MHV-4 (3971–3974). Its schematic at 3993–3997 explicitly lists 501. ALL at 4026–4035 applies only to those three models.
+- id: royal-502
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 3996
+  - 15
+  why: The metal hand vac section at 15–16 leads to MHV-1 through MHV-4 (3971–3974). Its schematic at 3993–3997 explicitly lists 502. ALL at 4026–4035 applies only to those three models.
+- id: royal-ry8000
+  source: royal-wayback-sm-supplement-20130508
+  lines:
+  - 3652
+  - 19
+  why: The Procision section at 19–20 lists RY8000 as a bagged upright. Its index at 3485 points to RP-6 through RP-9 and the diagram at 3652. Every parts line used names RY8000.
+- id: beko-vcs-5125-ab
+  source: beko-oem-vcs-5125-ab
+  lines:
+  - 9
+  - 1
+  why: The cover labels the vacuum Upright (1–2) and lists the AR and AB versions at 8–9, including VCS 5125 AB. Shared instructions only.
+- id: beko-vcs-6135-ab
+  source: beko-oem-vcs6135ab-20261121
+  lines:
+  - 9
+  - 1
+  why: The cover labels the vacuum Upright (1–2) and lists the AR and AB versions at 8–9, including VCS 6135 AB. Shared instructions only.
+- id: beko-vrs-82724-vb
+  source: beko-oem-vrs-82724-82732
+  lines:
+  - 8
+  - 1
+  why: The Cordless Stick heading at 1 applies to both VRS codes at 8–9 including VRS 82724 VB. The table at 266 confirms both versions.
+- id: beko-vrs-82732-vd
+  source: beko-oem-vrs-82724-82732
+  lines:
+  - 9
+  - 1
+  why: The Cordless Stick heading at 1 applies to both VRS codes at 8–9 including VRS 82732 VD. The table at 266 confirms both versions.
+- id: beko-vrt-7524-p
+  source: beko-oem-vrt7524-20261121
+  lines:
+  - 9
+  - 1
+  why: The stick vacuum cover at 1–2 lists both VRT 7524 at 8 and the full VRT 7524 P at 9. Used the latter.
+- id: beko-vrt-94929-vv
+  source: beko-oem-vrt94929vv-20261121
+  lines:
+  - 8
+  - 1
+  why: Lines 1–2 name the form for both variants on the cover. VRT 94929 VV at 8 is distinct from VI at 9.
+- id: eureka-nen110a
+  source: eureka-auto-nen110a
+  lines: [199, 182]
+  why: The h1 names only the WhirlWind NEN110A, and line 182 opens this product's description. The manual linked from the page is headed NEN110 series, Canister vacuum cleaner.
+- id: craftsman-cmxevbe17590
+  source: craftsman-cmxevbe17590-product-20261226
+  lines: [25, 89]
+  why: Line 25 is the product code. The heavy-duty cleanup paragraph at 89 describes the same 9-gallon, 4.25 peak HP machine as the product heading at 26. Lines 66–86 are separate recommendations.
+- id: craftsman-cmcvh001c1
+  source: craftsman-cmcvh001c1-product-20261229
+  lines: [25, 78]
+  why: Line 25 names the complete CMCVH001C1 kit. The product feature at 78 describes the same cordless handheld vacuum as the heading at 26 and overview at 30. The bare tool is listed inside the kit at 50. Lines 66–75 are related items.
+- id: blackanddecker-bhsm15fx10
+  source: blackanddecker-auto-bhsm15fx10
+  lines: [281, 296]
+  why: The BHSM15FX10 follows the SteamMop product name on line 280. The storage feature on line 296 identifies the machine used with the included wall mount as a steam mop.
+- id: blackanddecker-hsmc1321
+  source: blackanddecker-auto-hsmc1321
+  lines: [280, 330]
+  why: Line 280 identifies the SteamMop kit. The final entry in its Includes list names the machine itself as a 5In1 Steam Mop & Handheld Cleaner. The pads earlier on that line do not establish the type.
+- id: blackanddecker-hsmc1361sgp
+  source: blackanddecker-auto-hsmc1361sgp
+  lines: [280, 283]
+  why: The code follows the SteamMop + Glove 7in1 name on line 279. The opening product description at 283 identifies the 7-in-1 steam mop.
+- id: eureka-neu653
+  source: eureka-auto-neu653
+  lines: [216, 214]
+  why: The Product Specs block at 212 pairs Model Name at 213–214 with Model Number at 215–216 for the same FlexReach. The visible name says upright. The conflicting stick metadata remains noted on the page.
+- id: blackanddecker-bchv001c1
+  source: blackanddecker-auto-bchv001c1
+  lines: [286, 361]
+  why: Line 286 is the kit code below the dustbuster POWERCONNECT product name. The description at 361 under the repeated product name at 355 calls this a hand vacuum. The separate bare tool in the Includes list at 347 is not the kit code.
+- id: eureka-neu102
+  source: eureka-auto-neu102
+  lines: [187, 185]
+  why: In Product Specs at 183, Product Name at 184–185 calls this AirSpeed an upright. The very next row, Model Number at 186–187, identifies NEU102.
+- id: bissell-3606
+  source: bissell-wb-us-guide-3606-hydrosteam-20261106
+  lines:
+  - 3
+  - 211
+  why: Cover 1–3 includes 3606 in the Little Green HydroSteam guide. Line 211 explicitly calls the appliance a portable carpet cleaner and distinguishes the steam attachment.
+- id: bissell-3704
+  source: bissell-wb-us-guide-3704-duo-20261106
+  lines:
+  - 3
+  - 2
+  why: The Pet Stain Eraser Duo cover gives one type on line 2 immediately above the list including 3704 on line 3.
+- id: bissell-3709
+  source: bissell-wb-us-guide-3704-duo-20261106
+  lines:
+  - 3
+  - 2
+  why: The Pet Stain Eraser Duo cover gives one type on line 2 immediately above the list including 3709 on line 3.
+- id: bissell-3908
+  source: bissell-wb-us-guide-3908-20261106
+  lines:
+  - 4
+  - 2
+  why: The Little Green Pet Pro cover labels the machine on line 2 and names both 3908 and 3909 under Models on line 4.
+- id: bissell-3930
+  source: bissell-wb-us-guide-3933-20261106
+  lines:
+  - 7
+  - 5
+  why: Lines 1 and 5 name the CrossWave OmniForce Edge and its type. The same cover lists 3930 with the other two series codes at 7.
+- id: bissell-3933
+  source: bissell-wb-us-guide-3933-20261106
+  lines:
+  - 7
+  - 5
+  why: Lines 1 and 5 name the CrossWave OmniForce Edge and its type. The same cover lists 3933 with the other two series codes at 7.
+- id: bissell-3934
+  source: bissell-wb-us-guide-3933-20261106
+  lines:
+  - 7
+  - 5
+  why: Lines 1 and 5 name the CrossWave OmniForce Edge and its type. The same cover lists 3934 with the other two series codes at 7.
+- id: bissell-4194
+  source: bissell-wb-us-guide-4194-20261106
+  lines:
+  - 8
+  - 7
+  why: The PowerClean cover names the type at 7 directly above the three series codes including 4194 at 8.
+- id: bissell-4342
+  source: bissell-wb-us-guide-4194-20261106
+  lines:
+  - 8
+  - 7
+  why: The PowerClean cover names the type at 7 directly above the three series codes including 4342 at 8.
+- id: eureka-nen180
+  source: eureka-p4-nen180c-user-manual-min
+  lines:
+  - 1
+  - 2
+  why: Lines 1–2 on the cover pair NEN180 series and canister vacuum cleaner.
+- id: eureka-neu180
+  source: eureka-neu180-manual
+  lines:
+  - 1
+  - 2
+  why: The upright guide (1–2) lists NEU180 explicitly in the Fits models column for the handle at 652 and dust cup at 658. The other handle and cup rows apply to different versions.
+- id: eureka-neu182
+  source: eureka-neu180-manual
+  lines:
+  - 653
+  - 2
+  why: The upright guide (1–2) lists NEU182 explicitly in the Fits models column for the handle at 653 and dust cup at 659. The other handle and cup rows apply to different versions.
+- id: shark-hv290
+  source: shark-manual-hv290-series
+  lines:
+  - 8
+  - 1
+  why: The cover labels HV290 at 8 as a Hand Vac at 1. Line 1049 is a series print identifier.
+- id: dirtdevil-ud20121v
+  source: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+  lines:
+  - 6
+  - 5
+  why: The upright cover at 5 lists UD20121 at 6. Dirt Devil’s UD20121V product page (95) links this guide.
+- id: dirtdevil-ud76210v
+  source: dirtdevil-p4-961152273-r0-multi-surface-upright-mnl
+  lines:
+  - 5
+  - 2
+  why: The upright cover at 2 lists UD76210 at 5. Dirt Devil’s UD76210V product page (95) links this guide.
+- id: shopvac-ss11
+  source: shopvac-ss-manual
+  lines:
+  - 32
+  - 15
+  why: The cover gives one wet/dry type at 15 for the three SS codes at 32, including SS11.
+- id: shopvac-ss14
+  source: shopvac-ss-manual
+  lines:
+  - 32
+  - 15
+  why: The cover gives one wet/dry type at 15 for the three SS codes at 32, including SS14.
+- id: shopvac-ss16
+  source: shopvac-ss-manual
+  lines:
+  - 32
+  - 15
+  why: The cover gives one wet/dry type at 15 for the three SS codes at 32, including SS16.
+- id: irobot-combo-i8
+  source: irobot-i8-combo-manual
+  lines:
+  - 3
+  - 10
+  why: The guide identifies RVB-Y2 among its regulatory models at 3 and addresses the owner of the robot at 10. The Combo i8 footer at 203 identifies the guide.
+- id: irobot-i6
+  source: irobot-i6-manual
+  lines:
+  - 7
+  - 14
+  why: The guide identifies RVB-Y1 among its regulatory models at 7 and addresses the owner of the robot at 14. The i6 title at 1 governs the guide including both regulatory models.
+- id: dreame-l10s-ultra-gen2
+  source: dreame-l10s-ultra-manual
+  lines:
+  - 583
+  - 4
+  why: Lines 3–5 title the L10s Ultra Gen 2 robot vacuum and mop. RLL32SE is in the robot column (581–583), not the RCLE base column.
+- id: tineco-carpet-one-pro
+  source: tineco-p4-cl2043d-01-carpet-one-pro
+  lines:
+  - 1
+  - 2
+  why: The CARPET ONE PRO SERIES title at 1 and Smart Carpet Cleaner at 2 describe the same machine on the guide cover.
+- id: eureka-nes100
+  source: eureka-nes100-guide-20261230
+  lines:
+  - 1
+  - 2
+  why: On the cover, NES100 Series at line 1 sits directly above Corded stick vacuum cleaner at 2. Lines 223–224 are separate diagram labels 9 and 10 on page 5. The key at 233–234 identifies the filter and dust cup. This pair establishes only the type.
+- id: numatic-wv470
+  source: numatic-auto-wv470
+  lines: [130, 136]
+  why: Line 130 names WV470 and explicitly says wet or dry. Lines 155–156 give both capacities. Line 132 says all machines switch between a dry filter and wet safety float valve. The mode heading on line 136 refers to the machine.
+- id: numatic-wv570
+  source: numatic-auto-wv570
+  lines: [136, 142]
+  why: Line 136 names the single-motor WV570. The two-motor WVD570 on 137 is separate. Line 158 gives one motor for the specification table. Line 132 says all machines switch between a dry filter and wet safety float valve. The mode heading on line 142 refers to the machine.
+- id: numatic-wv900
+  source: numatic-auto-wv900
+  lines: [136, 142]
+  why: Line 136 names the single-motor WV900. The two-motor WVD900 on 137 is separate. Line 158 gives one motor for the specification table. Line 132 says all machines switch between a dry filter and wet safety float valve. The mode heading on line 142 refers to the machine.

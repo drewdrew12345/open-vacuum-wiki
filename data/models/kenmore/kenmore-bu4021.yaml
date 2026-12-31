@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: kenmore-bu4021
+brand: kenmore
+name: Kenmore BU4021
+model_number:
+  v: BU4021
+  src: kenmore-bu4021-oem-manual-20261218
+  loc: line 9
+  quote: 'Model/Modelo: BU4021'
+  conf: high
+type: upright
+type_basis:
+  v: upright
+  src: kenmore-bu4021-oem-manual-20261218
+  loc: lines 9 and 7
+  quote: 'Model/Modelo: BU4021'
+  conf: high
+  note: The guide names BU4021. The cover calls it a bagged upright vacuum.
+sources:
+- kenmore-floorcare-use-care-guides
+- kenmore-bu4021-oem-manual-20261218
+status: stub
+family: kenmore-bu4021-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA exhaust and foam filter kit
+  part_number:
+    src: kenmore-bu4021-oem-manual-20261218
+    loc: line 156
+    quote: '                                                Foam Filter)                   561060184'
+    v: '561060184'
+    conf: high
+    note: "Complete filter kit."
+- kind: filter
+  name: Foam filter
+  part_number:
+    src: kenmore-bu4021-oem-manual-20261218
+    loc: line 151
+    quote: '    Foam Filter                    561060125    Pet HandiMate®                 561014106'
+    v: '561060125'
+    conf: high
+    note: The two halves of the table list different items. Use the number beside this item.
+- kind: filter
+  name: HEPA media exhaust filter
+  part_number:
+    src: kenmore-bu4021-oem-manual-20261218
+    loc: line 152
+    quote: '    HEPA Media Exhaust Filter      561055118    Dust Bag (6-pack)                IB600'
+    v: '561055118'
+    conf: high
+    note: The two halves of the table list different items. Use the number beside this item.
+- kind: bag
+  name: Dust bag (6-pack)
+  part_number:
+    src: kenmore-bu4021-oem-manual-20261218
+    loc: line 152
+    quote: '    HEPA Media Exhaust Filter      561055118    Dust Bag (6-pack)                IB600'
+    v: IB600
+    conf: high
+    note: The two halves of the table list different items. Use the number beside this item.
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use warm soapy water on the foam filter. Rinse, squeeze out the excess water and air-dry for 24 hours.
+  refs:
+  - src: kenmore-bu4021-oem-manual-20261218
+    loc: line 772
+    quote: '                               FOAM FILTER CLEANING'
+  - src: kenmore-bu4021-oem-manual-20261218
+    loc: line 773
+    quote: 3. Wash the filter in warm soapy water,
+  - src: kenmore-bu4021-oem-manual-20261218
+    loc: line 774
+    quote: '   rinse and dry thoroughly by squeezing'
+  - src: kenmore-bu4021-oem-manual-20261218
+    loc: line 775
+    quote: '   the excess water out of the filter and'
+  - src: kenmore-bu4021-oem-manual-20261218
+    loc: line 776
+    quote: '   allowing to air dry for 24 hours.'

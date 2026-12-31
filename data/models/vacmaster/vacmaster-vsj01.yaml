@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: vacmaster-vsj01
+brand: vacmaster
+name: Vacmaster 2-in-1 Stick Vacuum
+model_number:
+  v: VSJ01
+  src: vacmaster-vsj01-oem-20261210
+  quote: 'Model: VSJ01'
+  conf: high
+  loc: line 83
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: vacmaster-vsj01-oem-20261210
+  loc: lines 83 and 6
+  quote: 'Model: VSJ01'
+  conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vsj01-oem-20261210
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: vacmaster-vsj01-oem-20261210
+    loc: line 84
+    quote: 'Rated Voltage: 120V AC'
+    conf: high
+  motor_current_a:
+    v: '3'
+    unit: A
+    src: vacmaster-vsj01-oem-20261210
+    loc: line 86
+    quote: 'Nominal Current: 3A'
+    conf: high
+status: stub
+family: vacmaster-vsj01-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    src: vacmaster-vsj01-oem-20261210
+    loc: line 144
+    quote: '                Filter                               239096'
+    v: '239096'
+    conf: high
+maintenance:
+- task: Wash the filter
+  steps:
+  - When washing is needed, hand-wash with lukewarm water. Air-dry for 24 hours.
+  refs:
+  - src: vacmaster-vsj01-oem-20261210
+    loc: line 360
+    quote: 3. After repeated use, it may be necessary to wash the filter. Hand wash in
+  - src: vacmaster-vsj01-oem-20261210
+    loc: line 361
+    quote: '   lukewarm water. After washing, set aside and allow to air dry for 24 hours.'

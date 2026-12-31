@@ -1,0 +1,80 @@
+kind: model
+id: tineco-pwrhero-xl
+brand: tineco
+family: tineco-pwrherotm-xl-series
+name: Tineco PWRHERO XL
+model_number:
+  v: PWRHERO XL
+  src: tineco-p4-pwrhero-xl-zl2018a-01
+  quote: '   Product                                      PWRHERO XL'
+  conf: high
+  loc: line 401
+type: upright
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 403
+    quote: '   Voltage                                      21.6V'
+    conf: high
+  dust_cup_capacity:
+    v: '1.5'
+    unit: L
+    src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 407
+    quote: '   Dustbin Capacity                             1.5L'
+    conf: high
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 409
+    quote: '   Charging Time                                4-5 hrs'
+    conf: high
+consumables:
+- kind: filter
+  name: Sponge filter
+  standard_fit:
+    src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 361
+    quote: '                                          Sponge filter'
+    v: Sponge filter
+    conf: high
+  interval:
+    src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 321
+    quote: '  3 months.'
+    v: 3 months
+    conf: high
+- kind: filter
+  name: Mesh filter
+  standard_fit:
+    src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 365
+    quote: '                                          Mesh filter'
+    v: Mesh filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the bin and filters
+  steps:
+  - After each use, clean the bin and filters. Wash the mesh filter once a month and allow it to dry. Change the sponge filter every three months.
+  refs:
+  - src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 319
+    quote: • Clean the dustbin and filters after each use.
+  - src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 320
+    quote: • To maintain high performance, wash and dry the mesh filter monthly, replace the sponge filter every
+  - src: tineco-p4-pwrhero-xl-zl2018a-01
+    loc: line 321
+    quote: '  3 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-pwrhero-xl-zl2018a-01
+status: stub

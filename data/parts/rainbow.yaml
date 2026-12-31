@@ -1,0 +1,53 @@
+kind: part_listings
+id: rainbow-parts
+brand: rainbow
+tier: B
+auto:
+  extractor: extract_b/1:build_parts
+  catalogue_url: https://www.rainbowsystem.com/products.json?limit=250&page=1
+  retrieved: '2026-11-02'
+items:
+- name: Power Nozzle Belt (SRX) 3-pack
+  category: belt
+  url: https://www.rainbowsystem.com/products/power-nozzle-belt-srx-3-pack
+  part_number:
+    v: R18639B
+    src: rainbow-auto-parts
+    quote: R18639B
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+    loc: store record 15655946059936
+  fits:
+  - model: rainbow-srx
+    match:
+      v: SRX
+      src: rainbow-auto-parts
+      quote: Power Nozzle Belt (SRX) 3-pack
+      conf: medium
+      method: shopify_json
+      retrieved: '2026-11-02'
+      loc: product title
+      note: the manufacturer's listing names this model; fit not checked against a manual
+- name: Separator Kit (Rainbow SRX)
+  category: other
+  url: https://www.rainbowsystem.com/products/separator-kit
+  part_number:
+    v: R18638
+    src: rainbow-auto-parts
+    quote: R18638
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+    loc: store record 15298246607008
+  fits:
+  - model: rainbow-srx
+    match:
+      v: SRX
+      src: rainbow-auto-parts
+      quote: Separator Kit (Rainbow SRX)
+      conf: medium
+      method: shopify_json
+      retrieved: '2026-11-02'
+      loc: product title
+      note: the manufacturer's listing names this model; fit not checked against a manual

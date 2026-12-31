@@ -1,0 +1,125 @@
+kind: model
+tier: A
+id: karcher-1-057-329-0
+brand: karcher
+name: Kärcher CV 48/2 Adv 1.057-329.0
+model_number:
+  v: 1.057-329.0
+  src: karcher-de-10573290-20261211
+  quote: 'Bestellnummer: 1.057-329.0'
+  conf: medium
+  loc: line 49
+type: upright
+sources:
+- karcher-accessory-69043050-de-20261230
+- karcher-int-10573290
+- karcher-de-10573290-20261211
+- karcher-accessory-28892860-de-20261230
+- karcher-accessory-28893610-de-20261230
+- karcher-accessory-47624890-de-20261230
+- karcher-accessory-69042940-de-20261230
+- karcher-accessory-69062400-de-20261230
+status: stub
+family: karcher-1-057-329-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_ls:
+    v: '40'
+    unit: l/s
+    src: karcher-de-10573290-20261211
+    loc: line 58, model line 49
+    quote: Luftmenge (l/s)     40
+    conf: high
+  motor_power_w:
+    v: '850'
+    unit: W
+    src: karcher-de-10573290-20261211
+    loc: line 59, model line 49
+    quote: Nennleistungsaufnahme (W)     850
+    conf: high
+  sound_dba:
+    v: '65'
+    unit: dB(A)
+    src: karcher-de-10573290-20261211
+    loc: line 63, model line 49
+    quote: Schalldruckpegel (dB(A))     65
+    conf: high
+  weight_kg:
+    v: '9.1'
+    unit: kg
+    src: karcher-de-10573290-20261211
+    loc: line 66, model line 49
+    quote: Gewicht ohne Zubehör (kg)     9.1
+    conf: high
+  dust_cup_capacity:
+    v: 5.5
+    unit: L
+    src: karcher-int-10573290
+    loc: line 141, model line 119
+    quote: Container capacity (l)       5,5
+    conf: high
+  cord_length_ft:
+    v: '12'
+    unit: m
+    src: karcher-int-10573290
+    loc: line 143, model line 119
+    quote: Cable length (m)       12
+    conf: high
+  dimensions:
+    v: 370 x 485 x 1215
+    unit: mm
+    src: karcher-int-10573290
+    loc: line 149, model line 119
+    quote: Dimensions (L × W × H) (mm)       370 x 485 x 1215
+    conf: high
+consumables:
+- kind: bag
+  name: Fleece filter bags, 10 per pack
+  part_number:
+    v: 6.904-305.0
+    src: karcher-accessory-69043050-de-20261230
+    loc: line 48, device list 1.057-329.0
+    quote: 'Bestellnummer: 6.904-305.0'
+    conf: high
+- kind: filter
+  name: HEPA 13 filter
+  part_number:
+    v: 2.889-286.0
+    src: karcher-accessory-28892860-de-20261230
+    loc: line 48, device list 1.057-329.0
+    quote: 'Bestellnummer: 2.889-286.0'
+    conf: high
+- kind: bag
+  name: Paper filter bags, 10 per pack
+  part_number:
+    v: 6.904-294.0
+    src: karcher-accessory-69042940-de-20261230
+    loc: line 48, device list 1.057-329.0
+    quote: 'Bestellnummer: 6.904-294.0'
+    conf: high
+parts:
+- name: Hard floor and carpet nozzle, DN 35
+  category: floor_tool
+  part_number:
+    v: 2.889-361.0
+    src: karcher-accessory-28893610-de-20261230
+    loc: line 48, device list 1.057-329.0
+    quote: 'Bestellnummer: 2.889-361.0'
+    conf: high
+- name: Soft black roller brush, 450 mm
+  category: brush_roll
+  part_number:
+    v: 4.762-489.0
+    src: karcher-accessory-47624890-de-20261230
+    loc: line 48, device list 1.057-329.0
+    quote: 'Bestellnummer: 4.762-489.0'
+    conf: high
+- name: Crevice tool, DN 35, 250 mm
+  category: attachment
+  part_number:
+    v: 6.906-240.0
+    src: karcher-accessory-69062400-de-20261230
+    loc: line 48, device list 1.057-329.0
+    quote: 'Bestellnummer: 6.906-240.0'
+    conf: high

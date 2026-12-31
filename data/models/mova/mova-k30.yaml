@@ -1,0 +1,98 @@
+"kind": "model"
+"tier": "A"
+"id": "mova-k30"
+"brand": "mova"
+"name": "MOVA K30"
+"model_number":
+  "v": "K30"
+  "src": "mova-k30-manual-20261218"
+  "loc": "line 1"
+  "quote": "                                                                                                      K30"
+  "conf": "high"
+  "retrieved": "2026-12-18"
+"type": "wet_clean"
+"subtype": "wet_dry_hard_floor"
+"type_basis":
+  "v": "floor washer"
+  "src": "mova-k30-manual-20261218"
+  "loc": "lines 1 and 28"
+  "quote": "                                                                                                      K30"
+  "conf": "high"
+  "retrieved": "2026-12-18"
+  "note": "Cordless floor washer."
+"sources":
+- "mova-k30-manual-20261218"
+"status": "partial"
+"family": "mova-k30-family"
+"inherit_from_family": false
+"accuracy": "sourced"
+"specs":
+  "motor_power_w":
+    "v": 300
+    "src": "mova-k30-manual-20261218"
+    "loc": "line 588"
+    "quote": "                                                                                                              Model                    HMH14A                   Rated Power                  300 W"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Rated power for the HMH14A floor washer."
+    "unit": "W"
+  "voltage_v":
+    "v": 25.2
+    "src": "mova-k30-manual-20261218"
+    "loc": "line 590"
+    "quote": "                                                                                                          Rated Voltage               25.2 V                 Charging Voltage                31 V"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Rated voltage of the washer. Charging voltage is 31 V."
+    "unit": "V"
+  "charge_time_h":
+    "v": 5
+    "src": "mova-k30-manual-20261218"
+    "loc": "line 596"
+    "quote": "                                                                                                          Charging Time                                      Approx. 5 hours"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Approximate charging time for the floor washer."
+    "unit": "h"
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '20010100001460'
+    src: mova-gap-products-json
+    loc: store record 9019170488556
+    quote: '20010100001460'
+    conf: high
+  replacement_name:
+    v: MOVA Filter for X4 Pro/K30
+    src: mova-gap-products-json
+    loc: store record 9019170488556
+    quote: MOVA Filter for X4 Pro/K30
+    conf: high
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100001461'
+    src: mova-gap-products-json
+    loc: store record 9019164950764
+    quote: '20010100001461'
+    conf: high
+  notes: 'Store title: MOVA Brush Roller for K30, K30 MIX, K30 SE'
+"maintenance":
+- "task": "Clean the filter"
+  "steps":
+  - "Gently tap off loose dust. If washing is needed, rinse the filter with water and dry it completely before use. Replace it every three to six months."
+  "refs":
+  - "src": "mova-k30-manual-20261218"
+    "loc": "line 470"
+    "quote": "      1. Remove the filter and gently knock                  2. When the filter is dirty and needs"
+  - "src": "mova-k30-manual-20261218"
+    "loc": "line 471"
+    "quote": "      off the floating dust on the surface.                  washing, rinse it with water. It must be"
+  - "src": "mova-k30-manual-20261218"
+    "loc": "line 472"
+    "quote": "                                                             completely dry before use."
+  - "src": "mova-k30-manual-20261218"
+    "loc": "line 479"
+    "quote": "      Note: Replacing the filter every 3 to 6 months is recommended.                                        • Clean as needed. Replacing the brush roller every 3 to 6 months is recommended."

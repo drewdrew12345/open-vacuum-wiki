@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-sz12-350a
+brand: shopvac
+family: shopvac-sz12-350a-family
+name: Shop-Vac SZ12-350A
+model_number:
+  v: SZ12-350A
+  src: shopvac-sz12-350a-parts-20261211
+  loc: line 54
+  quote: 'Model Number: SZ12-350A'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-sz12-350a-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: SZ12-350A'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-parts-list-json-p1
+- shopvac-sz12-350a-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-sz12-350a-parts-20261211
+    loc: line 55
+    quote: 'Product: 6 Gallon* 3.5 Peak HP** Wet/Dry Vac'
+    v: '6'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-sz12-350a-parts-20261211
+    loc: line 55
+    quote: 'Product: 6 Gallon* 3.5 Peak HP** Wet/Dry Vac'
+    v: '3.5'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

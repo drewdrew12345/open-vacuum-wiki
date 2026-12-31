@@ -1,0 +1,567 @@
+brand: tineco
+note: 'Family checklist for Tineco (brand id tineco). Built 2026-11-05 from the maker''s US Instruction Manuals page (us.tineco.com/support/instruction-manual/,
+  crawler, robots allowed), Wayback CDX of us.tineco.com/products/*, uk.tineco.com/products/* and us.tineco.com/all-floor-washers/*, the Manua.ls
+  Tineco index, and one Amazon.com search page. Every new row is Tier C: model name as printed; a type only where the cited wording names it (Stick
+  Vacuum, Wet Dry Vacuum, FloorWasher); never a retailer or index spec. Existing 78 Tineco pages unchanged.
+  Coverage HammerHead Smart (2026-11-13 ET; store folder tineco-coverage-2026-11-14/ is a UTC stamp): live OEM CL2411F
+  PDF adds GO H2O HammerHead Smart as a Tier C stub (type unknown; cover GO H2O HammerHead Series Smart Cordless Floor Washer
+  is series wording). Byte-identical recapture of unused SID tineco-p4-cl2411f-go-h2o-hammerhead-smart; original left immutable.
+  uk.tineco.com robots.txt HTML OOPS skipped; www.tineco.com robots 599 disallow_all, not bypassed. Retailer specs never treated as validated.'
+sources:
+  tineco-us-instruction-manuals-20261105:
+    kind: maker_document
+    era: both
+    url: https://us.tineco.com/support/instruction-manual/
+  tineco-wayback-cdx-us-products:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=us.tineco.com/products/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  tineco-wayback-cdx-uk-products:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=uk.tineco.com/products/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  tineco-wayback-cdx-us-all-floor-washers:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=us.tineco.com/all-floor-washers/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=3000
+  tineco-manua-ls-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/tineco
+  tineco-amazon-search-20261105:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=tineco+vacuum
+  tineco-cl2411f-go-h2o-hammerhead-smart-20261114:
+    kind: maker_document
+    era: current
+    url: https://static-ussite.tineco.com/3.CL2411F%20GO%20H2O%20HammerHead%20Smart%20%E7%BE%8E%E7%89%88%20%E8%AF%B4%E6%98%8E%E4%B9%A6%2020250110.pdf_067888ee-6.pdf
+families:
+- family: Floor washers (FLOOR ONE / FloorWasher)
+  models:
+  - model: FLOOR ONE S7 Flashdry
+    name: Tineco FLOOR ONE S7 Flashdry
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7 Stretch Ultra
+    name: Tineco FLOOR ONE S7 Stretch Ultra
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S7 Max
+    name: Tineco FLOOR ONE S7 Max
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S7 Fold Elite
+    name: Tineco FLOOR ONE S7 Fold Elite
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S7 Master
+    name: Tineco FLOOR ONE S7 Master
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE S9 Artist Steam Pro
+    name: Tineco FLOOR ONE S9 Artist Steam Pro
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S9 Master
+    name: Tineco FLOOR ONE S9 Master
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE S9 Scientist
+    name: Tineco FLOOR ONE S9 Scientist
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE Station S9 Artist
+    name: Tineco FLOOR ONE Station S9 Artist
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE S6 Master
+    name: Tineco FLOOR ONE S6 Master
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE S6 Stretch Steam
+    name: Tineco FLOOR ONE S6 Stretch Steam
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE S6 Stretch Lite
+    name: Tineco FLOOR ONE S6 Stretch Lite
+    src: tineco-wayback-cdx-uk-products
+  - model: FLOOR ONE S6 Stretch Extreme
+    name: Tineco FLOOR ONE S6 Stretch Extreme
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S6 Extreme Pro iLoop
+    name: Tineco FLOOR ONE S6 Extreme Pro iLoop
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S5 Extreme iLoop
+    name: Tineco FLOOR ONE S5 Extreme iLoop
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S5 Stretch Extreme
+    name: Tineco FLOOR ONE S5 Stretch Extreme
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE i5 Stretch Plus
+    name: Tineco FLOOR ONE i5 Stretch Plus
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE Switch i5 Stretch
+    name: Tineco FLOOR ONE Switch i5 Stretch
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE Switch i6 Stretch
+    name: Tineco FLOOR ONE Switch i6 Stretch
+    src: tineco-wayback-cdx-uk-products
+  - model: FLOOR ONE i7 Fold
+    name: Tineco FLOOR ONE i7 Fold
+    src: tineco-wayback-cdx-us-products
+  - model: FloorWasher 5 Series
+    name: Tineco FloorWasher 5 Series
+    src: tineco-us-instruction-manuals-20261105
+  - model: HomeKit 5 Series
+    name: Tineco HomeKit 5 Series
+    src: tineco-us-instruction-manuals-20261105
+  - model: Pet 5 Series
+    name: Tineco Pet 5 Series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FloorWasher 6 Series
+    name: Tineco FloorWasher 6 Series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FlashDry 6 Series
+    name: Tineco FlashDry 6 Series
+    src: tineco-us-instruction-manuals-20261105
+  - model: HomeKit 6 Series
+    name: Tineco HomeKit 6 Series
+    src: tineco-wayback-cdx-us-products
+  - model: FloorWasher Switch Pet 7 Series
+    name: Tineco FloorWasher Switch Pet 7 Series
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO Spot
+    name: Tineco GO Spot
+    src: tineco-us-instruction-manuals-20261105
+  - model: LiteVak Wash Corded
+    name: Tineco LiteVak Wash Corded
+    src: tineco-us-instruction-manuals-20261105
+  - model: LiteVak Wash Pro
+    name: Tineco LiteVak Wash Pro
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO Steam GS203
+    name: Tineco GO Steam GS203
+    src: tineco-us-instruction-manuals-20261105
+- family: iFLOOR
+  models:
+  - model: iFloor Plus
+    name: Tineco iFloor Plus
+    src: tineco-manua-ls-brand
+  - model: iFloor Breeze
+    name: Tineco iFloor Breeze
+    src: tineco-manua-ls-brand
+  - model: iFloor 2 Max
+    name: Tineco iFloor 2 Max
+    src: tineco-wayback-cdx-us-products
+  - model: iFloor 2 Plus
+    name: Tineco iFloor 2 Plus
+    src: tineco-wayback-cdx-uk-products
+  - model: iFloor 3 Breeze Plus
+    name: Tineco iFloor 3 Breeze Plus
+    src: tineco-manua-ls-brand
+- family: GO H2O
+  models:
+  - model: GO H2O 201
+    name: Tineco GO H2O 201
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O 203
+    name: Tineco GO H2O 203
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O 208
+    name: Tineco GO H2O 208
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O HammerHead MessDetect
+    name: Tineco GO H2O HammerHead MessDetect
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O HammerHead MessDetect Ultra
+    name: Tineco GO H2O HammerHead MessDetect Ultra
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O XL GH503X
+    name: Tineco GO H2O XL GH503X
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O Sense
+    name: Tineco GO H2O Sense
+    src: tineco-wayback-cdx-us-products
+- family: PURE ONE sticks
+  models:
+  - model: PURE ONE
+    name: Tineco PURE ONE
+    src: tineco-wayback-cdx-us-products
+  - model: PURE ONE Plus
+    name: Tineco PURE ONE Plus
+    src: tineco-wayback-cdx-us-products
+  - model: PURE ONE M
+    name: Tineco PURE ONE M
+    src: tineco-wayback-cdx-us-products
+  - model: PURE ONE M Lite
+    name: Tineco PURE ONE M Lite
+    src: tineco-wayback-cdx-us-products
+  - model: PURE ONE S11 Plus
+    name: Tineco PURE ONE S11 Plus
+    src: tineco-wayback-cdx-us-products
+  - model: PURE ONE S11 Spartan
+    name: Tineco PURE ONE S11 Spartan
+    src: tineco-wayback-cdx-us-products
+  - model: PURE ONE S11 iLoop
+    name: Tineco PURE ONE S11 iLoop
+    src: tineco-manua-ls-brand
+  - model: PURE ONE S20
+    name: Tineco PURE ONE S20
+    src: tineco-amazon-search-20261105
+  - model: PURE ONE S30
+    name: Tineco PURE ONE S30
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S50
+    name: Tineco PURE ONE S50
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S50 Pro
+    name: Tineco PURE ONE S50 Pro
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S70
+    name: Tineco PURE ONE S70
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE X Tango
+    name: Tineco PURE ONE X Tango
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE X Flex
+    name: Tineco PURE ONE X Flex
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE X Pet
+    name: Tineco PURE ONE X Pet
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE X Dual
+    name: Tineco PURE ONE X Dual
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE X Essentials
+    name: Tineco PURE ONE X Essentials
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE Station 5 Pro
+    name: Tineco PURE ONE Station 5 Pro
+    src: tineco-amazon-search-20261105
+- family: A-series sticks
+  models:
+  - model: A10 Dash
+    name: Tineco A10 Dash
+    src: tineco-manua-ls-brand
+  - model: A10 Hero Plus
+    name: Tineco A10 Hero Plus
+    src: tineco-wayback-cdx-us-products
+  - model: A10 Master
+    name: Tineco A10 Master
+    src: tineco-wayback-cdx-us-products
+  - model: A10 Spartan
+    name: Tineco A10 Spartan
+    src: tineco-wayback-cdx-us-products
+  - model: A10 Tango
+    name: Tineco A10 Tango
+    src: tineco-wayback-cdx-us-products
+  - model: A10 Essentials
+    name: Tineco A10 Essentials
+    src: tineco-amazon-search-20261105
+  - model: A11 Hero Plus
+    name: Tineco A11 Hero Plus
+    src: tineco-wayback-cdx-us-products
+  - model: A11 Hero Tango
+    name: Tineco A11 Hero Tango
+    src: tineco-wayback-cdx-us-products
+  - model: A11 Master
+    name: Tineco A11 Master
+    src: tineco-wayback-cdx-us-products
+  - model: A11 Master Plus
+    name: Tineco A11 Master Plus
+    src: tineco-wayback-cdx-us-products
+  - model: A20
+    name: Tineco A20
+    src: tineco-us-instruction-manuals-20261105
+  - model: A30S
+    name: Tineco A30S
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE A70S
+    name: Tineco PURE ONE A70S
+    src: tineco-manua-ls-brand
+- family: GO / PureCyclone
+  models:
+  - model: PureCyclone Pet
+    name: Tineco PureCyclone Pet
+    src: tineco-us-instruction-manuals-20261105
+  - model: PureCyclone Pet Pro
+    name: Tineco PureCyclone Pet Pro
+    src: tineco-us-instruction-manuals-20261105
+  - model: PureCyclone Flex
+    name: Tineco PureCyclone Flex
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 201
+    name: Tineco GO 201
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 203
+    name: Tineco GO 203
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 205
+    name: Tineco GO 205
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 208
+    name: Tineco GO 208
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 250
+    name: Tineco GO 250
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 301
+    name: Tineco GO 301
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 302
+    name: Tineco GO 302
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 303
+    name: Tineco GO 303
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO 503
+    name: Tineco GO 503
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO ST508
+    name: Tineco GO ST508
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO PET Plus
+    name: Tineco GO PET Plus
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO Pet Pro
+    name: Tineco GO Pet Pro
+    src: tineco-wayback-cdx-us-products
+  - model: GO Station
+    name: Tineco GO Station
+    src: tineco-wayback-cdx-us-products
+- family: Already on the wiki (listed on a cited source)
+  models:
+  - model: A10 HERO
+    name: Tineco A10 HERO
+    src: tineco-manua-ls-brand
+  - model: A11 HERO EX
+    name: Tineco A11 HERO EX
+    src: tineco-wayback-cdx-us-products
+  - model: A11 HERO
+    name: Tineco A11 HERO
+    src: tineco-wayback-cdx-us-products
+  - model: A11 PET EX
+    name: Tineco A11 PET EX
+    src: tineco-us-instruction-manuals-20261105
+  - model: A11 PET
+    name: Tineco A11 PET
+    src: tineco-us-instruction-manuals-20261105
+  - model: A11
+    name: Tineco A11
+    src: tineco-us-instruction-manuals-20261105
+  - model: CARPET ONE CRUISER
+    name: Tineco Carpet One Cruiser
+    src: tineco-us-instruction-manuals-20261105
+  - model: CARPET ONE PRO
+    name: Tineco Carpet One Pro series
+    src: tineco-us-instruction-manuals-20261105
+  - model: CARPET ONE SPOT
+    name: Tineco CARPET ONE SPOT
+    src: tineco-manua-ls-brand
+  - model: CARPET ONE
+    name: Tineco Carpet One
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE i5 STRETCH
+    name: Tineco Floor One i5 Stretch series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE i6 STRETCH
+    name: Tineco Floor One i6 Stretch series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S2
+    name: Tineco Floor One S2 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S3 Breeze
+    name: Tineco FLOOR ONE S3 Breeze
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S3 Extreme
+    name: Tineco FLOOR ONE S3 Extreme
+    src: tineco-wayback-cdx-us-products
+  - model: FLOOR ONE S3
+    name: Tineco Floor One S3 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S5 COMBO
+    name: Tineco Floor One S5 Combo series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S5 Extreme
+    name: Tineco FLOOR ONE S5 Extreme
+    src: tineco-manua-ls-brand
+  - model: FLOOR ONE S5 PRO
+    name: Tineco Floor One S5 Pro series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S5 STEAM
+    name: Tineco Floor One S5 Steam series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S5
+    name: Tineco Floor One S5 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S6
+    name: Tineco Floor One S6 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7 ARTIST
+    name: Tineco Floor One S7 Artist series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7 COMBO
+    name: Tineco Floor One S7 Combo series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7 PRO
+    name: Tineco FLOOR ONE S7 PRO
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7 STEAM
+    name: Tineco Floor One S7 Steam series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7 STRETCH STEAM
+    name: Tineco Floor One S7 Stretch Steam series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7 STRETCH
+    name: Tineco Floor One S7 Stretch series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S7
+    name: Tineco Floor One S7 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S9 ARTIST PRO
+    name: Tineco Floor One S9 Artist Pro series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE S9 ARTIST STEAM
+    name: Tineco Floor One S9 Artist Steam series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE STRETCH S6
+    name: Tineco Floor One Stretch S6 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE SWITCH S6 STRETCH
+    name: Tineco Floor One Switch S6 Stretch
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE SWITCH S6
+    name: Tineco Floor One Switch S6 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: FLOOR ONE SWITCH S7
+    name: Tineco Floor One Switch S7 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO FLEX
+    name: Tineco Go Flex
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O HammerHead Extreme
+    name: Tineco GO H2O HammerHead Extreme
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O HammerHead
+    name: Tineco GO H2O HammerHead
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO H2O MAX
+    name: Tineco GO H2O MAX
+    src: tineco-us-instruction-manuals-20261105
+  - model: Tineco GO H2O
+    name: Tineco GO H2O
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO MINI PET
+    name: Tineco Go Mini Pet
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO MINI
+    name: Tineco Go Mini
+    src: tineco-us-instruction-manuals-20261105
+  - model: GO SLIM
+    name: Tineco Go Slim series
+    src: tineco-us-instruction-manuals-20261105
+  - model: iCARPET SPOT
+    name: Tineco iCARPET Spot series
+    src: tineco-manua-ls-brand
+  - model: iCARPET
+    name: Tineco iCARPET series
+    src: tineco-us-instruction-manuals-20261105
+  - model: iFloor 2
+    name: Tineco iFloor 2
+    src: tineco-manua-ls-brand
+  - model: iFLOOR 3 BREEZE
+    name: Tineco iFLOOR 3 Breeze series
+    src: tineco-us-instruction-manuals-20261105
+  - model: iFloor 3 Plus
+    name: Tineco iFloor 3 Plus
+    src: tineco-wayback-cdx-us-products
+  - model: iFloor 3
+    name: Tineco iFloor 3
+    src: tineco-us-instruction-manuals-20261105
+  - model: iFLOOR 5 BREEZE
+    name: Tineco iFLOOR 5 Breeze series
+    src: tineco-us-instruction-manuals-20261105
+  - model: iFLOOR 5
+    name: Tineco iFLOOR 5 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: iFloor
+    name: Tineco iFloor
+    src: tineco-us-instruction-manuals-20261105
+  - model: LiteVak
+    name: Tineco LiteVak
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE A50S
+    name: Tineco Pure One A50S
+    src: tineco-manua-ls-brand
+  - model: PURE ONE A90S
+    name: Tineco Pure One A90S series
+    src: tineco-manua-ls-brand
+  - model: PURE ONE AIR PET
+    name: Tineco Pure One Air Pet series
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE AIR PRO
+    name: Tineco Pure One Air Pro series
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE AIR
+    name: Tineco Pure One Air series
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE MINI S4
+    name: Tineco Pure One Mini S4
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S
+    name: Tineco Pure One S series
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S11
+    name: Tineco PURE ONE S11
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S12
+    name: Tineco PURE ONE S12
+    src: tineco-manua-ls-brand
+  - model: PURE ONE S15 Essentials
+    name: Tineco PURE ONE S15 Essentials
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S15 PET EX
+    name: Tineco PURE ONE S15 PET EX
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S15 PET
+    name: Tineco PURE ONE S15 PET
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE S15 PRO
+    name: Tineco PURE ONE S15 PRO
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE STATION 5
+    name: Tineco Pure One Station 5
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE STATION FURFREE
+    name: Tineco Pure One Station Furfree series
+    src: tineco-us-instruction-manuals-20261105
+  - model: PURE ONE X
+    name: Tineco Pure One X series
+    src: tineco-us-instruction-manuals-20261105
+  - model: PWRHERO 11
+    name: Tineco PWRHERO 11 series
+    src: tineco-us-instruction-manuals-20261105
+  - model: PWRHERO MINI A1
+    name: Tineco PWRHERO Mini A1
+    src: tineco-us-instruction-manuals-20261105
+  - model: PWRHERO XL
+    name: Tineco PWRHERO XL
+    src: tineco-us-instruction-manuals-20261105
+  - model: S10
+    name: Tineco S10
+    src: tineco-us-instruction-manuals-20261105
+- family: Non-vacuum / bundles / unclear (not filed)
+  models: []
+  unconfirmed:
+  - TOASTY ONE, MODA ONE (kitchen / hair-dryer products on the manuals page; not vacuums)
+  - GO H2O Max Complete, GO H2O HammerHead MessDetect Complete, iFLOOR 5 Breeze Complete, iCARPET Complete, CARPET ONE Complete, iFloor 2 Complete,
+    iFloor 3 Breeze Complete (accessory bundles of listed machines)
+  - GO H2O Max- / GO H2O XL(GH503X + GO Mini) (manual variants of listed machines)
+  - us.tineco.com/products/floor-one-s7-stretch-team.html (slug looks like a typo of S7 Stretch Steam; not filed)
+  - us.tineco.com/products/pure-one-s12v.html (S12V slug; unclear if a separate model; not filed)
+  - us.tineco.com/products/go-pet-series.html (series hub; GO Pet Cyclone / GO PET Plus / GO Pet Pro filed or present)
+  - Amazon "Tineco Cordless Stick Vac Refurbished - VS1801B0US" (refurbished listing; rating-plate code not tied to a model name)
+  - 'Tineco robot vacuums: none found on the maker manuals page, Wayback slugs, Manua.ls or Amazon results (Tineco is an Ecovacs sister brand;
+    robots sell as Ecovacs)'
+  - 'ManualsLib brand index: HTTP 403 to the identified crawler (skipped, not bypassed)'
+  - 'www.tineco.com global site: robots.txt unreachable (treated as disallow-all; skipped); Wayback CDX of www.tineco.com/* returned 0 rows'
+  - en.wikipedia.org/wiki/Tineco redirects to Ecovacs Robotics (no model list; not used)
+- family: Coverage HammerHead Smart OEM manual (2026-11-13)
+  models:
+  - model: GO H2O HammerHead Smart
+    name: Tineco GO H2O HammerHead Smart
+    src: tineco-cl2411f-go-h2o-hammerhead-smart-20261114
+  unconfirmed:
+  - GO H2O HammerHead Series cover wording of the CL2411F manual (existing tineco-go-h2o-hammerhead; not a second page)
+  - uk.tineco.com robots.txt returned an HTML OOPS page (skipped, not bypassed)
+  - www.tineco.com robots.txt HTTP 599 treated as disallow-all (not bypassed)

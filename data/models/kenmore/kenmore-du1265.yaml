@@ -1,0 +1,75 @@
+kind: model
+id: kenmore-du1265
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU1265
+model_number:
+  v: DU1265
+  src: kenmore-du1265-manual
+  quote: 'Model/Modelo: DU1265'
+  conf: high
+  loc: line 11
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du1265-manual
+  loc: lines 11 and 7
+  quote: 'Model/Modelo: DU1265'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  dust_cup_capacity:
+    src: kenmore-du1265-manual
+    loc: line 229
+    quote: Hook           3L)
+    v: '3'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: "Foam Filter (US)"
+  part_number:
+    src: kenmore-du1265-manual
+    loc: line 185
+    quote: Foam Filter                     561055105
+    v: '561055105'
+    conf: high
+- kind: filter
+  name: "Felt Filter (US)"
+  part_number:
+    src: kenmore-du1265-manual
+    loc: line 186
+    quote: Felt Filter                     561055106
+    v: '561055106'
+    conf: high
+- kind: belt
+  name: "Belt (US)"
+  part_number:
+    src: kenmore-du1265-manual
+    loc: line 187
+    quote: Belt                            571025101
+    v: '571025101'
+    conf: high
+parts:
+- category: brush_roll
+  name: "Brushroll (US)"
+  part_number:
+    src: kenmore-du1265-manual
+    loc: line 188
+    quote: Brushroll                       571047109
+    v: '571047109'
+    conf: high
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-du1265-manual
+    loc: line 740
+    quote: empty dust cup after every use.                                Port
+inherit_from_family: false
+sources:
+- kenmore-du1265-manual
+status: stub

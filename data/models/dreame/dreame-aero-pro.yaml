@@ -1,0 +1,90 @@
+kind: model
+tier: B
+id: dreame-aero-pro
+brand: dreame
+name: Dreame Aero Pro
+model_number:
+  v: Aero Pro
+  src: dreame-auto-aero-pro
+  loc: og:title
+  quote: 'title: Dreame Aero Pro Wet Dry Vacuum | Dreame USA'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry Vacuum
+  src: dreame-auto-aero-pro
+  loc: og:title
+  quote: 'title: Dreame Aero Pro Wet Dry Vacuum | Dreame USA'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  weight_lb:
+    v: '10.67'
+    unit: lb
+    src: dreame-auto-aero-pro
+    loc: spec table
+    quote: 'Weight: 10.67 lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 6 X 4,000 mAh
+    src: dreame-auto-aero-pro
+    loc: spec table
+    quote: 'Battery Capacity: 6 X 4,000 mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '60'
+    unit: min
+    src: dreame-auto-aero-pro
+    loc: spec table
+    quote: 'Maximum Runtime: 60 min (Quiet Mode)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: maximum, in Quiet mode (as printed)
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-auto-aero-pro
+    loc: spec table
+    quote: 'Charging Time: 4 hours'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Rated Power
+  value: 315W
+- label: Clean Water Tank
+  value: 1,000mL
+- label: Used Water Tank
+  value: 600mL
+- label: Work Modes
+  value: Smart / Turbo / Quiet / Suction
+- label: Brush Type
+  value: Dual-Sided Edge-to-Edge
+- label: Display
+  value: LED
+- label: Self-Cleaning
+  value: 194°F
+- label: Self-Drying
+  value: 203°F
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/aero-pro-wet-dry-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Aero Pro
+sources:
+- dreame-auto-aero-pro
+- dreame-browser-aero-pro-wet-dry-vacuum-20261105
+status: partial

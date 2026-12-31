@@ -1,0 +1,148 @@
+kind: model
+id: tineco-floor-one-switch-s6
+brand: tineco
+family: tineco-floor-one-switch-s6-series
+name: Tineco Floor One Switch S6 series
+model_number:
+  v: FLOOR ONE SWITCH S6
+  src: tineco-p4-floor-one-switch-s6
+  loc: line 1
+  quote: '    FLOOR ONE SWITCH S6 SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: 'Smart Cordless Floor Washer'
+  src: tineco-p4-floor-one-switch-s6
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE SWITCH S6 SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 4000mAh
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 421
+    quote: '                                                           Voltage         21.6V     4000mAh Lion'
+    conf: high
+  motor_power_w:
+    v: '230'
+    unit: W
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 423
+    quote: '                                                           Rated Power     230 W'
+    conf: high
+  clean_tank_capacity:
+    v: '0.5'
+    unit: L
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 432
+    quote: '                                                           CWT Capacity    ~0.5L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 421
+    quote: '                                                           Voltage         21.6V     4000mAh Lion'
+    v: '21.6'
+    conf: high
+    unit: V
+  charge_time_h:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 428
+    quote: '     should be installed and operated with a               Charging Time   4~5 hrs'
+    v: 4~5
+    conf: high
+    unit: h
+  runtime_min:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 426
+    quote: '     radiation exposure limits set forth for an            Running Time    ~35 mins /'
+    v: ~35
+    conf: high
+    unit: min
+    note: Floor washer setting. The hand vacuum has a separate rating.
+  dirty_tank_capacity:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 434
+    quote: '     The manufacturer is not responsible                   DWT Capacity    ~0.45L'
+    v: ~0.45
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 444
+    quote: '                                                       17   Dry Filter                                   EN'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Sponge filter
+  standard_fit:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 560
+    quote: MAX Mode                                                   the sponge filter monthly, replacing it every
+    v: sponge filter
+    conf: high
+  interval:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 561
+    quote: • In AUTO mode, press the       button to enter            6 months. Wash and dry the HEPA filter every    EN
+    v: 6 months
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 561
+    quote: • In AUTO mode, press the       button to enter            6 months. Wash and dry the HEPA filter every    EN
+    v: HEPA filter
+    conf: high
+  interval:
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 562
+    quote: '  MAX mode.                                                3 months, replacing it every 12 months.'
+    v: 12 months
+    conf: high
+parts:
+- name: Power supply
+  category: electrical
+  replacement_name:
+    v: AA2337B
+    src: tineco-p4-floor-one-switch-s6
+    loc: line 356
+    quote: '   smoking, as described above.                      9. Use only with <AA2337B> power'
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues: []
+maintenance:
+- task: Follow the hand vacuum filter schedule
+  steps:
+  - Clean the bin and filters after use. Wash and dry the sponge filter monthly and replace it every six months.
+  - Wash and dry the HEPA filter every three months and replace it yearly. Refit dry filters only.
+  refs:
+  - src: tineco-p4-floor-one-switch-s6
+    loc: line 558
+    quote: ' Fig.C-8                                                 • Clean the dustbin and filters after each use.'
+  - src: tineco-p4-floor-one-switch-s6
+    loc: line 559
+    quote: '                                                         • To maintain high performance, wash and dry'
+  - src: tineco-p4-floor-one-switch-s6
+    loc: line 560
+    quote: MAX Mode                                                   the sponge filter monthly, replacing it every
+  - src: tineco-p4-floor-one-switch-s6
+    loc: line 561
+    quote: • In AUTO mode, press the       button to enter            6 months. Wash and dry the HEPA filter every    EN
+  - src: tineco-p4-floor-one-switch-s6
+    loc: line 562
+    quote: '  MAX mode.                                                3 months, replacing it every 12 months.'
+  - src: tineco-p4-floor-one-switch-s6
+    loc: line 563
+    quote: • In Max mode, the appliance will apply max              • Air dry completely before reinstalling.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-floor-one-switch-s6
+status: partial

@@ -1,0 +1,147 @@
+kind: model
+id: bissell-2998
+brand: bissell
+family: bissell-multiclean
+name: BISSELL MultiClean Allergen Lift-Off Pet Vacuum 2998
+model_number:
+  v: '2998'
+  src: bissell-pp-2998-20261209
+  quote: '2998'
+  conf: high
+  loc: line 26
+type: upright
+region: US
+variants: []
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-pp-2998
+    loc: lines 44 and 45, model line 64
+    quote: Power Cord Length 25'
+    conf: high
+  motor_current_a:
+    v: '7'
+    unit: A
+    src: bissell-pp-2998
+    loc: lines 46 and 47, model line 64
+    quote: Power Rating 7 Amps
+    conf: high
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: bissell-pp-2998
+    loc: lines 58 and 59, model line 64
+    quote: Hose Length 7'
+    conf: high
+  cleaning_width_in:
+    v: '13'
+    unit: in
+    src: bissell-pp-2998
+    loc: lines 82 and 83, model line 64
+    quote: Cleaning Path Width 13"
+    conf: high
+  dust_cup_capacity:
+    v: '0.75'
+    unit: L
+    src: bissell-pp-2998
+    loc: lines 88 and 89, model line 64
+    quote: Dirty Tank Capacity 0.75 L
+    conf: high
+  weight_lb:
+    v: '15.7'
+    unit: lb
+    src: bissell-pp-2998
+    loc: lines 104 and 105, model line 64
+    quote: Weight 15.7 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Thin flat pre-motor filter
+  standard_fit:
+    src: bissell-2998-guide
+    loc: line 236
+    quote: ' water. Allow filters to dry                   Put the thin flat filter with the              securely.'
+    v: thin flat filter
+    conf: high
+- kind: filter
+  name: Thick foam pre-motor filter
+  standard_fit:
+    src: bissell-2998-guide
+    loc: line 238
+    quote: '                                               thick foam filter in.'
+    v: thick foam filter
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-2998-guide
+    loc: line 240
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-2998-guide
+    loc: line 241
+    quote: For optimal performance, replace the filter every 6 months.
+    v: 6 months
+    conf: high
+- kind: belt
+  name: Floor head belt
+  standard_fit:
+    src: bissell-2998-guide
+    loc: line 289
+    quote: '                                                                           debris from brush, belt and foot area.'
+    v: belt
+    conf: high
+parts:
+- name: Titanium brush roll with white bristles
+  category: brush_roll
+  part_number:
+    v: '1624041'
+    src: bissell-part-1624041-20261230
+    loc: line 17, part data series 2998
+    quote: Model No. 1624041
+    conf: high
+issues: []
+maintenance:
+- task: Service the filters
+  steps:
+  - Clean the pre-motor filters with mild detergent, rinse and squeeze out the water. Dry completely, then insert the flat filter with the white tab first and the foam filter second.
+  - Replace the post-motor filter every six months. Do not wash the pleated filter.
+  refs:
+  - src: bissell-2998-guide
+    loc: line 234
+    quote: ' 4. Clean with mild detergent,                 5. Return Pre-Motor Filters                    6. You should hear a click'
+  - src: bissell-2998-guide
+    loc: line 235
+    quote: ' rinse and squeeze all excess                  to the top of the Dirt Tank.                   when tank lid is closed'
+  - src: bissell-2998-guide
+    loc: line 236
+    quote: ' water. Allow filters to dry                   Put the thin flat filter with the              securely.'
+  - src: bissell-2998-guide
+    loc: line 237
+    quote: ' completely before reinserting.                white tab in first, then put the'
+  - src: bissell-2998-guide
+    loc: line 238
+    quote: '                                               thick foam filter in.'
+  - src: bissell-2998-guide
+    loc: line 240
+    quote: Post-Motor Filter
+  - src: bissell-2998-guide
+    loc: line 241
+    quote: For optimal performance, replace the filter every 6 months.
+  - src: bissell-2998-guide
+    loc: line 251
+    quote: '                                               pleated filter may NOT be'
+  - src: bissell-2998-guide
+    loc: line 252
+    quote: '                                               washed.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-part-1624041-20261230
+- bissell-pp-2998
+- bissell-2998-guide
+- bissell-pp-2998-20261209
+status: stub

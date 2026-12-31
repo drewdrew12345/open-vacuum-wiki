@@ -1,0 +1,81 @@
+kind: model
+id: shark-rv2500ae
+brand: shark
+family: shark-ai-robot
+name: Shark AI Ultra Robot RV2500AE (self-empty base)
+model_number:
+  v: RV2500AE
+  src: shark-rv2500ae-guide
+  quote: RV2500AE
+  conf: high
+  loc: line 3
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-rv2500ae-guide
+  loc: lines 3 and 1
+  quote: RV2500AE
+  conf: high
+subtype: robot_vacuum
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Robot Filter
+  standard_fit:
+    src: shark-rv2500ae-guide
+    loc: line 740
+    quote: Robot Filter                  Robot Dust Bin
+    v: Robot Filter
+    conf: high
+- kind: filter
+  name: Base pre-motor foam and felt filter kit
+  standard_fit:
+    src: shark-rv2500ae-guide
+    loc: line 763
+    quote: '                                                             Foam & Felt Filter   Filter'
+    v: Foam & Felt Filter
+    conf: high
+- kind: filter
+  name: Base post-motor filter
+  standard_fit:
+    src: shark-rv2500ae-guide
+    loc: line 578
+    quote: CLEAN PRE-MOTOR FILTERS ONCE A MONTH                         CLEAN POST-MOTOR FILTER EVERY YEAR
+    v: POST-MOTOR FILTER
+    conf: high
+parts:
+- category: battery
+  name: Robot battery
+  part_number:
+    src: shark-rv2500ae-guide
+    loc: line 37
+    quote: '     These components contain electrical                                                                                    (lighter fluid, gasoline, or kerosene).         replacement battery, use RVBAT850.'
+    v: RVBAT850
+    conf: high
+issues: []
+maintenance:
+- task: Clean the base filters
+  steps:
+  - Clean the pre-motor filters monthly and the post-motor filter annually. Rinse with cold water only. Let them air-dry for at least 24 hours before reinstalling.
+  refs:
+  - src: shark-rv2500ae-guide
+    loc: line 562
+    quote: '                             CLEANING AND REPLACING THE BASE FILTERS                                                                                CLEANING AND REPLACING ROBOT''S FILTER'
+  - src: shark-rv2500ae-guide
+    loc: line 565
+    quote: To clean filters, rinse with cold water ONLY to prevent damage from cleaning chemicals. Allow all filters to           See support.sharkclean.com for replacement filters.
+  - src: shark-rv2500ae-guide
+    loc: line 566
+    quote: air-dry for at least 24 hours before reinstalling them to prevent liquid from being drawn into electric parts.
+  - src: shark-rv2500ae-guide
+    loc: line 578
+    quote: CLEAN PRE-MOTOR FILTERS ONCE A MONTH                         CLEAN POST-MOTOR FILTER EVERY YEAR
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-rv2500ae-guide
+status: stub
+todo:
+- "The guide gives no battery capacity, bin volume or suction rating."

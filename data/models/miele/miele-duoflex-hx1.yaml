@@ -1,0 +1,138 @@
+kind: model
+id: miele-duoflex-hx1
+brand: miele
+family: miele-duoflex-hx1
+name: Miele Duoflex HX1
+model_number:
+  v: SQLL0
+  src: miele-fs-12556610
+  loc: line 14
+  quote: '                                                                Product type                                      SQLL0'
+  conf: high
+type: stick
+type_basis:
+  v: Cordless Stick Vacuum Cleaner
+  src: miele-fs-12556610
+  loc: lines 14 and 2
+  quote: '                                                                Product type                                      SQLL0'
+  conf: high
+region: US
+variants:
+- label: Nordic blue
+  number:
+    v: '12556610'
+    src: miele-fs-12556610
+    loc: line 8
+    quote: '                                                                Manufacturer material number                      12556610'
+    conf: high
+  color:
+    v: Nordic blue
+    src: miele-fs-12556610
+    loc: line 18
+    quote: '                                                                Color                                             Nordic blue'
+    conf: high
+  ean:
+    v: '4002516793656'
+    src: miele-fs-12556610
+    loc: line 9
+    quote: '                                                                EAN number                                        4002516793656'
+    conf: high
+specs:
+  sound_dba:
+    v: '79.0'
+    unit: dB
+    src: miele-fs-12556610
+    loc: line 45
+    quote: '                                                                Volume in dB                                      79.0'
+    conf: high
+  weight_lb:
+    v: '7'
+    unit: lb
+    src: miele-fs-12556610
+    loc: line 49
+    quote: '                                                                Weight in lbs (kg)                                7 (3.1)'
+    conf: high
+  dust_cup_capacity:
+    v: '0.3'
+    unit: L
+    src: miele-fs-12556610
+    loc: line 37
+    quote: '      Cleaning performance compared with a Miele Complete       Dustbag volume in cu. ft. (l)                     0.01 (0.3)'
+    conf: high
+  width_in:
+    v: 10 1/4
+    unit: in
+    src: miele-fs-12556610
+    loc: line 46
+    quote: '                                                                Width in inches (mm)                              10 1/4 (260)'
+    conf: high
+    note: "Machine width."
+  battery:
+    v: '2500'
+    unit: mAh
+    src: miele-fs-12556610
+    loc: line 44
+    quote: '                                                                Nominal battery capacity in mAh                   2500'
+    conf: high
+  runtime_min:
+    v: '55'
+    unit: min
+    src: miele-fs-12556610
+    loc: line 50
+    quote: '                                                                LOW level running time PowerUnit solo             55'
+    conf: high
+    note: "Low power, PowerUnit alone without the electrobrush."
+  charge_time_h:
+    v: '210'
+    unit: min
+    src: miele-fs-12556610
+    loc: line 52
+    quote: '                                                                Recharging time in min.                           210'
+    conf: high
+  filtration:
+    v: Hygiene filters
+    src: miele-fs-12556610
+    loc: line 35
+    quote: '    Valid for power level 1 without connected electrobrush.     Exhaust filter                                    Hygiene filters'
+    conf: high
+consumables: []
+parts:
+- name: MultiFloor electrobrush
+  category: power_head
+  part_number:
+    v: HX-EB 20
+    src: miele-fs-12556610
+    loc: line 58
+    quote: '                                                                MultiFloor HX-EB 20 electrobrush                  •'
+    conf: high
+  notes: "Supplied as standard."
+attachments:
+- name: HX-DB dust brush
+  standard: true
+  ref:
+    src: miele-fs-12556610
+    loc: line 54
+    quote: '                                                                HX-DB dust brush                                  •'
+- name: XL HX-UN upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-12556610
+    loc: line 55
+    quote: '                                                                XL HX-UN upholstery nozzle                        •'
+- name: HX-CN crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-12556610
+    loc: line 56
+    quote: '                                                                HX-CN crevice nozzle                              •'
+- name: Integrated cleaning brush
+  standard: true
+  ref:
+    src: miele-fs-12556610
+    loc: line 57
+    quote: '                                                                Cleaning brush                                    Integrated'
+inherit_from_family: true
+sources:
+- miele-fs-12556610
+- miele-oi-12471431
+status: full

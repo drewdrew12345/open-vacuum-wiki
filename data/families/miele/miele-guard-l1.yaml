@@ -1,0 +1,196 @@
+kind: family
+id: miele-guard-l1
+brand: miele
+name: Guard L1 (SU*)
+type: canister
+years: null
+summary: Miele Guard L1 (SU*). Shared bag, filters, accessories, troubleshooting and maintenance come from the operating instructions; per-model data from Miele US product data sheets.
+models:
+- miele-guard-l1
+- miele-guard-l1-cat-and-dog
+- miele-guard-l1-electro
+- miele-guard-l1-allfloor
+- miele-guard-l1-allergy
+covered_model_numbers: []
+specs: {}
+consumables:
+- kind: filter
+  name: Motor protection filter (supplied in every FilterBag pack)
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+- kind: filter
+  name: HEPA AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id001
+    v: SF-HA 50
+    src: miele-guard-l1-manual
+    loc: p.26
+    quote: (SF-HA 50)
+    conf: medium
+    note: designation on its own line; name 'HEPA AirClean 50 exhaust filter' is on the adjacent line of the accessories list
+  interval: null
+- kind: filter
+  name: Active AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id002
+    v: SF-AA 50
+    src: miele-guard-l1-manual
+    loc: p.26
+    quote: (SF-AA 50)
+    conf: medium
+    note: designation on its own line; name 'Active AirClean 50 exhaust filter' is on the adjacent line of the accessories list
+  interval: null
+- kind: filter
+  name: AirClean Plus 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id003
+    v: SF-AP 50
+    src: miele-guard-l1-manual
+    loc: p.26
+    quote: (SF-AP 50)
+    conf: medium
+    note: designation on its own line; name 'AirClean Plus 50 exhaust filter' is on the adjacent line of the accessories list
+  interval: null
+- kind: filter
+  name: Silence AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id004
+    v: SF-SA 50
+    src: miele-guard-l1-manual
+    loc: p.26
+    quote: (SF-SA 50)
+    conf: medium
+    note: designation on its own line; name 'Silence AirClean 50 exhaust filter' is on the adjacent line of the accessories list
+  interval: null
+parts:
+- name: TurboTeQ Turbobrush
+  category: floor_tool
+  part_number:
+    v: STB 305-3
+    src: miele-guard-l1-manual
+    loc: p.49
+    quote: TurboTeQ Turbobrush (STB 305-3)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Universal brush
+  category: attachment
+  part_number:
+    v: SUB 20
+    src: miele-guard-l1-manual
+    loc: p.50
+    quote: Universal brush (SUB 20)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Radiator brush
+  category: attachment
+  part_number:
+    v: SHB 30
+    src: miele-guard-l1-manual
+    loc: p.50
+    quote: Radiator brush (SHB 30)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: XL upholstery nozzle
+  category: attachment
+  part_number:
+    v: SPD 20
+    src: miele-guard-l1-manual
+    loc: p.50
+    quote: XL upholstery nozzle (SPD 20)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: HEPA AirClean 50 exhaust filter
+  category: filter
+  part_number: *id001
+- name: Active AirClean 50 exhaust filter
+  category: filter
+  part_number: *id002
+- name: AirClean Plus 50 exhaust filter
+  category: filter
+  part_number: *id003
+- name: Silence AirClean 50 exhaust filter
+  category: filter
+  part_number: *id004
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: null
+  wand_to_tool: null
+  power_nozzle_connection: null
+  notes: No OEM dimension for Miele hose/wand ends is published in these documents. Miele's tool fittings are widely reported as ~35 mm but that is unverified here - fit is 'unknown'
+    until measured.
+issues:
+- symptom: Vacuum switches itself off (overheating)
+  causes:
+  - cause: Blocked wand/hose or a large object in the airflow
+    fix: Turn off, unplug, clear the blockage.
+  - cause: Full FilterBag or bag pores clogged with fine dust
+    fix: Fit a new FilterBag.
+  - cause: Heavily soiled motor-protection or exhaust filter
+    fix: Replace the filter(s).
+  notes: Let it cool roughly 20-30 minutes before restarting.
+  refs:
+  - src: miele-guard-l1-manual
+    loc: p.48
+    quote: A temperature limiter switches the vacuum cleaner off
+- symptom: Bag indicator shows 'full' but the bag is nearly empty (or the reverse)
+  causes:
+  - cause: Fine dust (plaster, flour, drywall) blocks the bag pores
+    fix: Change the bag anyway - suction is genuinely reduced.
+  - cause: Lots of hair/lint keeps airflow high, so the indicator under-reads
+    fix: Change the bag by feel/sight when it is bulging.
+  refs:
+  - src: miele-guard-l1-manual
+    loc: p.39
+    quote: been used to vacuum up fine dust, such
+maintenance:
+- task: Change the FilterBag
+  interval: null
+  parts_needed:
+  - FilterBag
+  steps:
+  - Press the release buttons on the hose connector and pull the hose out of the suction socket.
+  - Lift the dust-compartment lid release and open the lid; the bag's flap closes itself.
+  - Pull the bag out by the grip on its collar.
+  - Push a new bag, still folded, into the holder as far as it goes and close the lid until it clicks.
+  refs:
+  - src: miele-guard-l1-manual
+    loc: p.27
+    quote: Removing the vacuum cleaner bag
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - HEPA AirClean 50 exhaust filter
+  - Active AirClean 50 exhaust filter
+  - AirClean Plus 50 exhaust filter
+  - Silence AirClean 50 exhaust filter
+  steps:
+  - 'Open the lid. AirClean type: release the filter grille, lift out the old filter and fit the new one.'
+  - 'Active/HEPA (and similar) types: lift the cartridge out, press the new one down into place, then press the TimeStrip indicator to restart it.'
+  - Use only one exhaust filter at a time.
+  refs:
+  - src: miele-guard-l1-manual
+    loc: p.28
+    quote: Replacing the AirClean exhaust filter
+- task: Replace the thread lifters on the floorhead
+  interval: null
+  parts_needed: []
+  steps:
+  - Prise the worn thread lifters out of their slots with a small screwdriver.
+  - Press new ones in.
+  refs:
+  - src: miele-guard-l1-manual
+    loc: p.28
+    quote: Replacing the thread lifters
+sources:
+- miele-guard-l1-manual
+status: partial
+todo:
+- Family text quotes the multi-language EU edition (HS22, M.-Nr. 12580370). Miele's US pages link US editions (miele-oi-12688060 SUxxx; miele-oi-12688081 SUFE0 Electro), now archived
+  but not yet quoted here.

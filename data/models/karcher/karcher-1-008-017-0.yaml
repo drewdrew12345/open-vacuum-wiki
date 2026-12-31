@@ -1,0 +1,56 @@
+kind: model
+tier: A
+id: karcher-1-008-017-0
+brand: karcher
+name: Kärcher Admiral 8 1.008-017.0
+model_number:
+  v: 1.008-017.0
+  src: karcher-pi-10080170-20261210
+  loc: p.3
+  quote: 1.008-017.0          Admiral 8, eight gallon carpet extractor
+  conf: high
+type: carpet_cleaner
+specs:
+  tank_capacity_gal:
+    v: '8'
+    unit: gal
+    src: karcher-pi-10080170-20261210
+    loc: p.3
+    quote: 1.008-017.0          Admiral 8, eight gallon carpet extractor
+    conf: medium
+    derived: numeral for the printed word eight
+  voltage_v:
+    v: '120'
+    unit: V
+    src: karcher-ca-10080170
+    loc: line 143, model line 135
+    quote: Voltage (V)       120
+    conf: high
+sources:
+- karcher-ca-10080170
+- karcher-pi-10080170-20261210
+status: stub
+type_basis:
+  quote: 1.008-017.0          Admiral 8, eight gallon carpet extractor
+  src: karcher-pi-10080170-20261210
+  loc: p.3
+  v: carpet extractor
+  conf: high
+family: karcher-sheet-10080170
+consumables:
+- kind: filter
+  name: Air Quality MicroFilter kit
+  part_number:
+    src: karcher-pi-10080170-20261210
+    loc: line 96
+    quote:    9.840-551.0      Air Quality MicroFilter™ Kit for CLP12/ADM8/CDT7 Includes 2 Filters and Stainless Steel Bracket
+    v: 9.840-551.0
+    conf: high
+- kind: filter
+  name: Air Quality MicroFilter refill
+  part_number:
+    src: karcher-pi-10080170-20261210
+    loc: line 97
+    quote:    8.623-611.0      One Air Quality MicroFilter™ Refill for CLP12/ADM8/CDT7
+    v: 8.623-611.0
+    conf: high

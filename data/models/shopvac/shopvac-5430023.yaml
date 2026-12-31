@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: shopvac-5430023
+brand: shopvac
+name: Shop-Vac 20V Cordless Wet/Dry Vacuum
+model_number:
+  v: '5430023'
+  src: shopvac-5430023-oem-20261210
+  quote: 'Item: #5430023'
+  conf: high
+  loc: line 46
+type: wet_dry
+sources:
+- shopvac-products-json
+- shopvac-5430023-oem-20261210
+- shopvac-5430023-guide-20261230-231
+status: stub
+family: shopvac-5430023-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_cfm:
+    v: '41'
+    unit: CFM
+    src: shopvac-5430023-oem-20261210
+    loc: line 69, model line 46
+    quote: 'Airflow: 41 CFM'
+    conf: high
+  voltage_v:
+    v: '20'
+    unit: V
+    src: shopvac-5430023-oem-20261210
+    loc: line 72, model line 46
+    quote: 'Electrical Ratings: 20 Volts'
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  standard_fit:
+    v: Cartridge filter
+    conf: high
+    src: shopvac-5430023-guide-20261230-231
+    loc: line 200
+    quote: '       Cartridge filter                                                                              12'
+maintenance:
+- task: Dry-clean the cartridge filter
+  steps:
+  - Take out the battery before removing the tank. Tap dirt out of the filter without washing it.
+  refs:
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 215
+    quote: '                         injury, always remove To turn off the vacuum, push the switch to the OFF'
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 216
+    quote: the battery pack before removing the tank.     (O) position.
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 236
+    quote: '        Removing/Installing the Filter                                                           Float cage'
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 223
+    quote: Do not clean with water. Remove from tank and
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 224
+    quote: tap clean or blow off with compressed air.
+- task: Prepare for wet pickup
+  steps:
+  - Remove the debris from the tank. Take out the filter but leave the float cage in place.
+  refs:
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 219
+    quote: '                                               Wet Pick-Up Operation'
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 220
+    quote: '                                                   dirt and debris found in the tank.'
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 221
+    quote: '                                                         2. Remove the filter. Ensure that the float cage'
+  - src: shopvac-5430023-guide-20261230-231
+    loc: line 222
+    quote: '                                                            remains in place.'
+parts:
+- name: Battery pack
+  category: battery
+  replacement_name:
+    v: SV5430040
+    src: shopvac-5430023-guide-20261230-231
+    loc: line 169
+    quote: '  properly installed.                                     Battery Type ........................................ SV5430040'
+    conf: high
+  notes: "Match the code on your original unit."
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: SV5430043
+    src: shopvac-5430023-guide-20261230-231
+    loc: line 170
+    quote: •                                                         Charger Type....................................... SV5430043
+    conf: high
+  notes: "Match the code on your original unit."

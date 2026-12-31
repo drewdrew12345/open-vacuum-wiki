@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: bissell-4342
+brand: bissell
+name: BISSELL PowerClean Stick Vacuum 4342
+model_number:
+  v: '4342'
+  src: bissell-wb-us-guide-4194-20261106
+  loc: line 8
+  quote: 4173, 4194, 4342 SERIES
+  conf: medium
+type: stick
+type_basis:
+  v: STICK VACUUM
+  src: bissell-wb-us-guide-4194-20261106
+  loc: lines 8 and 7
+  quote: 4173, 4194, 4342 SERIES
+  conf: high
+sources:
+- bissell-wb-us-guide-4194-20261106
+status: stub
+family: bissell-4342-family
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    v: Pre-Motor Filter
+    src: bissell-wb-us-guide-4194-20261106
+    loc: line 313
+    quote: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    v: Post-Motor Filter
+    src: bissell-wb-us-guide-4194-20261106
+    loc: line 339
+    quote: Post-Motor Filter
+    conf: high
+  interval:
+    v: every 3 months
+    src: bissell-wb-us-guide-4194-20261106
+    loc: line 340
+    quote: For optimal performance, replace the filter every 3 months.
+    conf: high
+maintenance:
+- task: Rinse the pre-motor filter
+  steps:
+  - Switch off and take out the dirt tank. Pull down the filter assembly and separate the filter from the basket.
+  - Rinse with warm water and allow 24 hours to dry. Fit the foam side at the bottom of the basket.
+  refs:
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 318
+    quote: ' 1. Power OFF. Remove dirt    2. Pull pre-motor filter down     3. Remove pre-motor filter'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 319
+    quote: ' tank.                        to remove.                        from filter basket.'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 324
+    quote: ' 4. Rinse under warm water.   5. Let dry for 24 hours before    6. Place filter back into basket'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 325
+    quote: '                              reinstalling. Note: A wet or      with the foam filter on the'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 326
+    quote: '                              damp filter will affect suction   bottom. Insert the filter basket'
+- task: Wipe the post-motor filter
+  steps:
+  - With the power off, remove the tank and pre-motor basket. Turn the inner filter clockwise to release it.
+  - Wipe with a cloth and turn counterclockwise to refit. Replace every three months for best performance.
+  refs:
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 339
+    quote: Post-Motor Filter
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 340
+    quote: For optimal performance, replace the filter every 3 months.
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 345
+    quote: ' 1. Power OFF. Remove dirt          2. Remove pre-motor filter   3. Post motor filter is located'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 346
+    quote: ' tank.                              basket.                      inside the hand vacuum. Twist'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 347
+    quote: '                                                                 the post-motor filter clockwise'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 348
+    quote: '                                                                 to unlock and remove.'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 353
+    quote: ' 4. Wipe post-motor filter with     5. Reinstall by twisting     6. Reinstall pre-motor filter.'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 354
+    quote: ' a cloth to clean off any debris.   counterclockwise back into'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 355
+    quote: '                                    machine.'
+- task: Clear the brush roll
+  steps:
+  - Switch off, detach the floor head from the wand and press the roll release. Remove debris and use a dry cloth on the roll and its chamber.
+  refs:
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 367
+    quote: ' 1. Power OFF. Remove foot          2. Remove brush roll and clear   3. Wipe brush roll and'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 368
+    quote: ' from extension wand. Press         debris.                          chamber with a dry cloth.'
+  - src: bissell-wb-us-guide-4194-20261106
+    loc: line 369
+    quote: ' brush roll release button.'

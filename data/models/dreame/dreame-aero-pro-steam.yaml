@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: dreame-aero-pro-steam
+brand: dreame
+name: Dreame Aero Pro Steam
+model_number:
+  v: Aero Pro Steam
+  src: dreame-auto-catalogue
+  loc: store record 15083253334388
+  quote: Dreame Aero Pro Steam Wet Dry Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry Vacuum
+  src: dreame-auto-catalogue
+  loc: store record 15083253334388
+  quote: Dreame Aero Pro Steam Wet Dry Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+specs:
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-auto-aero-pro-steam
+    loc: lines 765 and 766, heading line 754, store record 15083253334388
+    quote: Charging Time approx. 4 Hours
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Rated Power
+  value: 400W
+- label: Main Body
+  value: 5.85kg
+- label: Dimension (Main Body)
+  value: 10.8 × 10.4 × 46in
+- label: Dimension (with Charging Base)
+  value: 14 × 12.5 × 48in
+- label: Suction Power
+  value: 28kPa
+- label: Max Floor Washing Time
+  value: 70min (Eco Mode) | 20min (Steam Mode)
+- label: Floor Washing Modes
+  value: Smart, Steam, Suction, Turbo, Eco
+- label: Clean Water Tank
+  value: 1,000ml
+- label: Used Water Tank
+  value: '600ml | Lie-Flat: 350ml'
+- label: Dirt Detection
+  value: Yes (Multispectral Sensor)
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/aero-pro-steam-wet-dry-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Aero Pro Steam
+sources:
+- dreame-auto-aero-pro-steam
+- dreame-browser-aero-pro-steam-wet-dry-vacuum-20261105
+- dreame-auto-catalogue
+status: stub
+family: dreame-aero-pro-steam-family
+inherit_from_family: false
+accuracy: sourced

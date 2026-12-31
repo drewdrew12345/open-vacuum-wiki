@@ -1,0 +1,151 @@
+kind: model
+tier: A
+id: vacmaster-vf408b
+brand: vacmaster
+name: Vacmaster VF408B
+model_number:
+  v: VF408B
+  conf: high
+  note: "For the 1101 version only."
+  quote: '                                     VF408B 1101'
+  src: vacmaster-vf408b-1101-manual-20261224
+  loc: line 15
+type: wet_dry
+type_basis:
+  v: wet/dry vacuum cleaner
+  conf: high
+  quote: '                                     VF408B 1101'
+  src: vacmaster-vf408b-1101-manual-20261224
+  loc: lines 15 and 55
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vf408b-1101-manual-20261224
+status: full
+family: vacmaster-vf408b-family
+inherit_from_family: false
+accuracy: sourced
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: 4
+    unit: gal
+    conf: high
+    quote: '                              4 Gallon / 4 Galones / 15 L'
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 13
+    note: "Total tank volume. Less space is available during use."
+  hose_diameter:
+    v: 1-7/8
+    unit: in
+    conf: high
+    quote: '                                                        vacuum are 1-7/8" (47.6 mm) diameter.'
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 285
+    note: "Hose and accessory diameter for the 1101 version."
+  blower:
+    v: true
+    conf: high
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature, follow the instructions
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 512
+  filter_types:
+    v: Cartridge filter and foam wet filter
+    derived: The two filter names appear separately in the same sentence about switching to wet pickup.
+    conf: high
+    quote: ' 9. For wet vacuum cleaning, remove the cartridge filter, and install the supplied foam wet filter.'
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 349
+    note: "The 1101 version uses the foam filter for liquids and the cartridge filter for dry debris."
+consumables:
+- kind: filter
+  name: Cartridge filter for dry pickup (1101)
+  part_number:
+    v: '551009104'
+    conf: high
+    quote: ' 6     551009104         Cartridge Filter                    1'
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 693
+- kind: filter
+  name: Foam filter for wet pickup (1101)
+  part_number:
+    v: '551009111'
+    conf: high
+    quote: 22     551009111         Foam Wet Filter                     1
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 709
+- kind: bag
+  name: Dust collection bag for dry pickup only (1101)
+  part_number:
+    v: '551009112'
+    conf: high
+    quote: 23     551009112         Dust Collection Bag                 1
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 710
+issues:
+- symptom: Suction drops out and the motor speeds up during wet pickup
+  causes:
+  - cause: The float valve cuts off suction when the tank is full
+    fix: With dry hands, turn off all controls and unplug the vacuum by grasping the plug. Empty the tank into a suitable container or drain. Refit the powerhead on the tank before resuming wet pickup.
+  refs:
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 130
+  - quote: • Do not handle plug or vacuum with wet hands.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 136
+  - quote: • Turn off all controls before unplugging.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 142
+  - quote: with a float valve that stops the suction action when the collection tank reaches its maximum
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 487
+  - quote: capacity. You will notice an increase in motor speed. When this happens, turn off the machine,
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 488
+  - quote: disconnect from power supply, and empty the liquid into a suitable receptacle or drain. To continue
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 489
+  - quote: vacuuming, refit the powerhead to the collection tank. After wet vacuuming, turn the machine
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 490
+maintenance:
+- task: Clean the foam wet filter
+  steps:
+  - With dry hands, turn off all controls and unplug the vacuum by grasping the plug.
+  - Remove the powerhead, turn it upside down and carefully take off the foam filter.
+  - Wash the foam filter with mild soap and water. Rinse it with clean water.
+  - Let it air-dry completely before storage or reinstallation. For dry pickup, use the cartridge filter in place of the foam filter.
+  refs:
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 130
+  - quote: • Do not handle plug or vacuum with wet hands.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 136
+  - quote: • Turn off all controls before unplugging.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 142
+  - quote: • To reduce the risk of injury from accidental starting, unplug power cord before changing or
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 139
+  - quote: '  cleaning filter.'
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 140
+  - quote: REMEMBER! The foam wet filter must be removed after wet vacuuming and the cartridge filter
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 493
+  - quote: must be installed before dry vacuuming again.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 494
+  - quote: 1. With the powerhead removed and in an upside-down position, carefully remove the foam wet
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 629
+  - quote: '   filter (Fig. 4).'
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 630
+  - quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 631
+  - quote: 3. Allow the wet filter to air dry completely before storing or installing onto the filter cage.
+    src: vacmaster-vf408b-1101-manual-20261224
+    loc: line 632

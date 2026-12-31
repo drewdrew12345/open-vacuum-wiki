@@ -1,0 +1,144 @@
+kind: model
+id: tineco-floor-one-s5-combo
+brand: tineco
+family: tineco-floor-one-s5-combo-series
+name: Tineco Floor One S5 Combo series
+model_number:
+  v: FLOOR ONE S5 COMBO
+  src: tineco-p4-s5-combo-instruction
+  loc: line 1
+  quote: '    FLOOR ONE S5 COMBO SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: hard floor cleaner
+  src: tineco-p4-s5-combo-instruction
+  loc: lines 1 and 154
+  quote: '    FLOOR ONE S5 COMBO SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 2500mAh
+    src: tineco-p4-s5-combo-instruction
+    loc: line 926
+    quote: '   Voltage                            21.6V     2500mAh Lion'
+    conf: high
+  motor_power_w:
+    v: '190'
+    unit: W
+    src: tineco-p4-s5-combo-instruction
+    loc: line 928
+    quote: '   Rated Power                        190W'
+    conf: high
+  clean_tank_capacity:
+    v: '0.5'
+    unit: L
+    src: tineco-p4-s5-combo-instruction
+    loc: line 935
+    quote: '   CWT Capacity                       ~0.5L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.45'
+    unit: L
+    src: tineco-p4-s5-combo-instruction
+    loc: line 937
+    quote: '   DWT Capacity                       ~0.45L'
+    conf: high
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    v: Dry Filter
+    conf: high
+    src: tineco-p4-s5-combo-instruction
+    loc: line 358
+    quote: '                                     Dry Filter'
+- kind: floor_detergent
+  name: Floor cleaning solution
+  standard_fit:
+    v: Deodorizing & Cleaning Solution
+    conf: high
+    src: tineco-p4-s5-combo-instruction
+    loc: line 342
+    quote: '                                     Deodorizing & Cleaning Solution'
+    note: Named in the appliance guide. No order number is given.
+- kind: filter
+  name: Dustbin sponge filter
+  standard_fit:
+    v: sponge filter
+    conf: high
+    src: tineco-p4-s5-combo-instruction
+    loc: line 589
+    quote: • To maintain high performance, wash and dry the sponge filter monthly, replacing it every 6 months.
+  interval:
+    v: every 6 months
+    conf: high
+    src: tineco-p4-s5-combo-instruction
+    loc: line 589
+    quote: • To maintain high performance, wash and dry the sponge filter monthly, replacing it every 6 months.
+- kind: filter
+  name: Dustbin HEPA filter
+  standard_fit:
+    v: HEPA filter
+    conf: high
+    src: tineco-p4-s5-combo-instruction
+    loc: line 590
+    quote: '  Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+  interval:
+    v: every 12 months
+    conf: high
+    src: tineco-p4-s5-combo-instruction
+    loc: line 590
+    quote: '  Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+parts: []
+issues: []
+maintenance:
+- task: Keep the hand vacuum and floor washer clean
+  steps:
+  - After each use, clean and dry the dirty water tank, float, filters, roller and cover. For the hand vacuum, empty the dustbin and clean its filters after use.
+  - Wash the hand vacuum sponge filter monthly and the HEPA filter every three months. Air-dry both fully before refitting. Replace the sponge filter every six months and the HEPA filter yearly.
+  refs:
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 139
+    quote: 31. Always clean the Dirty Water Tank after each use to avoid potential blockage, which
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 565
+    quote: Usage of Hand Vac
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 582
+    quote: • Press the release button to remove the dustbin, pull out the mesh filter as above and empty the
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 583
+    quote: '  contents.'
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 584
+    quote: • Press the HEPA lock button to take out the HEPA and sponge filter, clean both parts with the
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 585
+    quote: '  cleaning tool.'
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 588
+    quote: • Clean the dustbin and filters after each use.
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 589
+    quote: • To maintain high performance, wash and dry the sponge filter monthly, replacing it every 6 months.
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 590
+    quote: '  Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 591
+    quote: • Air dry completely before reinstalling.
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 773
+    quote: • For optimal performance and to prevent odors, always clean and dry DWT, floater, filters, brush
+  - src: tineco-p4-s5-combo-instruction
+    loc: line 774
+    quote: '  roller, brush roller cover completely after each use.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-s5-combo-instruction
+status: partial

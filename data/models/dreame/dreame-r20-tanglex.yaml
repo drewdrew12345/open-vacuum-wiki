@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: dreame-r20-tanglex
+brand: dreame
+name: Dreame R20 TangleX
+model_number:
+  v: R20 TangleX
+  src: dreame-live-r20-tanglex-20261211
+  loc: line 697
+  quote: With up to 26,000Pa* of suction power, R20 TangleX pulls up your messes more thoroughly, from daily dust to dirt trapped deep in carpets.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: dreame-live-r20-tanglex-20261211
+  loc: page title
+  quote: Dreame R20 TangleX Cordless Stick Vacuum | Dreame US
+  conf: high
+specs:
+  battery:
+    v: 8 × 2,200mAh
+    src: dreame-auto-r20-tanglex
+    loc: line 768, model line 747
+    quote: Battery Capacity 8 × 2,200mAh
+    conf: high
+listed_attributes:
+- label: Product Name
+  value: Dreame R20 TangleX Cordless Stick Vacuum
+- label: Rated Voltage
+  value: 350W
+- label: Suction Power
+  value: Max. 26,000Pa
+- label: Dust Cup Capacity
+  value: Max. 1L
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/r20-tanglex-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - R20 TangleX
+sources:
+- dreame-auto-r20-tanglex
+- dreame-live-r20-tanglex-20261211
+status: stub
+family: dreame-r20-tanglex-family
+inherit_from_family: false
+accuracy: sourced

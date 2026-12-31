@@ -1,0 +1,73 @@
+kind: model
+tier: A
+id: vacmaster-vsg2101
+brand: vacmaster
+name: Vacmaster VSG2101
+model_number:
+  v: VSG2101
+  src: vacmaster-vsg2101-oem-20261210
+  quote: 'Model: VSG2101'
+  conf: high
+  loc: p.6
+type: stick
+type_basis:
+  v: Stick Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 163
+  quote: VSG2101 | 21.6v Super Stick Vac
+  conf: high
+specs:
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: vacmaster-vsg2101-oem-20261210
+    loc: p.6
+    quote: 'Rated Voltage: 21.6VDC'
+    conf: high
+    note: Rated voltage of the stick.
+  charge_time_h:
+    src: vacmaster-vsg2101-oem-20261210
+    loc: line 318
+    quote: '   approximately 4~5 hours of charging to regain full capacity.'
+    v: 4~5
+    conf: high
+    unit: h
+    note: Approximate time to fully recharge.
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-vsg2101-oem-20261210
+status: stub
+family: vacmaster-vsg2101-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter (2)
+  part_number:
+    src: vacmaster-vsg2101-oem-20261210
+    loc: line 229
+    quote: '                Filter (2)                           561045114'
+    v: '561045114'
+    conf: high
+    note: The parts list gives one number for the two filters.
+parts:
+- category: brush_roll
+  name: Brush Roll
+  part_number:
+    src: vacmaster-vsg2101-oem-20261210
+    loc: line 230
+    quote: '               Brush Roll                            561045174'
+    v: '561045174'
+    conf: high
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty after each use or when debris reaches the MAX mark. Refit the cup and filter before use.
+  refs:
+  - src: vacmaster-vsg2101-oem-20261210
+    loc: line 435
+    quote: 'Note: For best performance, empty dust cup after every use or once dust reaches'
+  - src: vacmaster-vsg2101-oem-20261210
+    loc: line 436
+    quote: MAX fill line. Never operate vacuum cleaner without dust cup and filter in place.

@@ -1,0 +1,157 @@
+kind: model
+tier: A
+id: prolux-iforce
+brand: prolux
+name: "Prolux iFORCE"
+model_number:
+  v: "IFORCE"
+  src: prolux-iforce-pdp-20261213
+  loc: line 101
+  quote: "PROLUX IFORCE - Lightweight bagless canister vacuum with great suction, power nozzle and on board tools."
+  conf: high
+  note: "One body line on the manufacturer's page names this model."
+type: canister
+type_basis:
+  v: "canister vacuum"
+  src: prolux-iforce-pdp-20261213
+  loc: line 101
+  quote: "PROLUX IFORCE - Lightweight bagless canister vacuum with great suction, power nozzle and on board tools."
+  conf: high
+  note: "The same line names the model and the machine form."
+sources:
+- prolux-iforce-pdp-20261213
+- prolux-iforce-guide-20261230-554
+status: stub
+family: prolux-iforce-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '10'
+    conf: high
+    src: prolux-iforce-guide-20261230-554
+    loc: line 54
+    quote: '      •     Lightweight – Only weighs 10 lbs.'
+    unit: lb
+  airflow_cfm:
+    v: '98'
+    conf: high
+    src: prolux-iforce-guide-20261230-554
+    loc: line 55
+    quote: '      •     Powerful deep cleaning 800 watt 12-amp motor with an amazing 98 Cubic Feet per Minute of Airflow.'
+    unit: CFM
+  water_lift_in:
+    v: '83'
+    conf: high
+    src: prolux-iforce-guide-20261230-554
+    loc: line 56
+    quote: '      •     Water Lift Power - 83 inches.'
+    unit: in
+  cord_length_ft:
+    v: '25'
+    conf: high
+    src: prolux-iforce-guide-20261230-554
+    loc: line 60
+    quote: '      •     25ft Cord length.'
+    unit: ft
+  dust_cup_capacity:
+    v: '1.2'
+    conf: high
+    src: prolux-iforce-guide-20261230-554
+    loc: line 61
+    quote: '      •     1.2L dust bin capacity.'
+    unit: L
+consumables:
+- kind: filter
+  name: Intake filter
+  standard_fit:
+    v: intake filter
+    conf: high
+    src: prolux-iforce-guide-20261230-554
+    loc: line 324
+    quote: There are two filters in this unit, the intake filter & the exhaust filter. When the filters are dirty and the suction
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    v: exhaust filter
+    conf: high
+    src: prolux-iforce-guide-20261230-554
+    loc: line 324
+    quote: There are two filters in this unit, the intake filter & the exhaust filter. When the filters are dirty and the suction
+maintenance:
+- task: Empty the container at MAX
+  steps:
+  - Empty at MAX or when suction drops. Switch off and unplug the vacuum.
+  - Press the release above the carrying handle. Hold the bin low over the trash and press the release to open the base.
+  refs:
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 296
+    quote: ' You will want to empty the dirt in the dust container as soon as it has reached the “MAX” mark indicated on the'
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 297
+    quote: outside of the tank, or if the suction power has dropped. To empty the Dust Container, please follow the
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 299
+    quote: 1. Switch the vacuum cleaner to the “Off” position and disconnect the plug from the wall outlet.
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 300
+    quote: 2. Release the dust container by pressing down the release button, located on the top of the carrying handle on
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 301
+    quote: the vacuum tank. (Fig 10)
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 311
+    quote: 4. Hold the dust container low over your trash receptacle, to avoid dust falling onto your floors.
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 312
+    quote: 5. Then press the release button. When the release button is pressed, the bottom cover will open and the dust
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 313
+    quote: will drop into your trash receptacle. (Fig 11)
+- task: Wash the intake and exhaust filters
+  steps:
+  - When dirt reduces suction, twist the bin top and the exhaust cover counterclockwise to reach the filters. Lift the intake filter out and remove the exhaust filter.
+  - Clean both in warm water and let them air dry completely. Replace any filter that is too dirty or damaged to use.
+  refs:
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 324
+    quote: There are two filters in this unit, the intake filter & the exhaust filter. When the filters are dirty and the suction
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 325
+    quote: power is reduced, you must clean or replace the filter(s).
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 326
+    quote: Clean and replace Intake filter
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 327
+    quote: 1. Open the top of the dirt container by grabbing the top handle with one hand and the tank bottom with the
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 328
+    quote: other hand, and rotate the top counterclockwise. (Fig 12)
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 329
+    quote: 2. Pull the filter from the top of the chamber by simply lifting it up and out of the unit. (Fig 12)
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 330
+    quote: 3. Clean the filter using warm water, then allow the filter to air dry completely. Once the filter has completely air
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 331
+    quote: dried, then assemble the filter back into the vacuum. Or, if the filter is too dirty or in an unusable condition,
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 332
+    quote: replace the filter with a new one.
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 339
+    quote: Clean and replace the exhaust filter
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 340
+    quote: 1. Open the exhaust cover by rotating it counterclockwise. (Fig 13)
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 341
+    quote: 2. Pull the exhaust filter out of the unit. (Fig 13)
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 342
+    quote: 3. Clean the filter, using warm water and allow the filter to air-dry completely, and then assemble the filter back
+  - src: prolux-iforce-guide-20261230-554
+    loc: line 343
+    quote: into the unit. Or, if the filter is too dirty or in an unusable condition, replace the filter with a new one.

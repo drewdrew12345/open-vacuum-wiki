@@ -1,0 +1,108 @@
+kind: model
+id: kenmore-mc2010
+brand: kenmore
+family: kenmore-mc-series
+name: Kenmore MC2010
+model_number:
+  v: MC2010
+  src: kenmore-mc2010-manual
+  quote: 'Model/Modelo/Modèle: MC2010'
+  conf: high
+  loc: line 11
+type: handheld
+type_basis:
+  v: Handheld
+  src: kenmore-mc2010-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: MC2010'
+  conf: high
+subtype: mattress
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    src: kenmore-mc2010-manual
+    loc: line 244
+    quote: HEPA Filter                     771001103    771001103
+    v: '771001103'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Pre-filter
+  part_number:
+    src: kenmore-mc2010-manual
+    loc: line 246
+    quote: Pre-filter                      771001102    771001102
+    v: '771001102'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: kenmore-mc2010-manual
+    loc: line 245
+    quote: Brushroll                       771001105    771001105
+    v: '771001105'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-mc2010-manual
+    loc: line 412
+    quote: empty dust cup after every use.              II
+- task: Wash the HEPA filter and pre-filter
+  steps:
+  - Kenmore recommends cleaning the filter assembly in cold water after every use. Separate the two filters and rinse them with clean water. Air dry for 24 hours before refitting.
+  - Replace worn or broken filters, or replace them if cleaning no longer restores suction.
+  refs:
+  - src: kenmore-mc2010-manual
+    loc: line 460
+    quote: It is recommended to clean the
+  - src: kenmore-mc2010-manual
+    loc: line 461
+    quote: filter assembly with cold water
+  - src: kenmore-mc2010-manual
+    loc: line 462
+    quote: after each use.
+  - src: kenmore-mc2010-manual
+    loc: line 464
+    quote: 'NOTE: When the cleaning of'
+  - src: kenmore-mc2010-manual
+    loc: line 465
+    quote: filters no longer restores vacuum
+  - src: kenmore-mc2010-manual
+    loc: line 466
+    quote: cleaner suction to full power, or
+  - src: kenmore-mc2010-manual
+    loc: line 467
+    quote: the filters are worn or broken,
+  - src: kenmore-mc2010-manual
+    loc: line 468
+    quote: replace the filters. To purchase
+  - src: kenmore-mc2010-manual
+    loc: line 492
+    quote: 3. Lift up the HEPA filter from the           the pre-filter then place the
+  - src: kenmore-mc2010-manual
+    loc: line 493
+    quote: '   pre-filter. Wash the HEPA filter           filter assembly back into the'
+  - src: kenmore-mc2010-manual
+    loc: line 494
+    quote: '   and the pre-filter with clean              dust cup.'
+  - src: kenmore-mc2010-manual
+    loc: line 495
+    quote: '   water and allow to air dry 24'
+  - src: kenmore-mc2010-manual
+    loc: line 496
+    quote: '   hours.                                  5. Reinstall the dust cup into the'
+inherit_from_family: false
+sources:
+- kenmore-mc2010-manual
+status: stub

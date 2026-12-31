@@ -1,0 +1,105 @@
+kind: model
+id: kenmore-ds6025
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore Elite DS6025
+model_number:
+  v: DS6025
+  src: kenmore-ds6025-manual
+  quote: 'Model/Modelo: DS6025'
+  conf: high
+  loc: line 13
+type: stick
+region: US/CA
+variants: []
+specs:
+  cleaning_width_in:
+    v: '10'
+    unit: in
+    src: kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+    loc: line 155, model line 111
+    quote: Cleaning Width (in.)            10
+    conf: high
+  voltage_v:
+    v: '25'
+    unit: V
+    src: kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+    loc: line 170, model line 111
+    quote: Voltage            25V
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+    loc: line 169, model line 111
+    quote: Battery Type            Lithium Ion
+    conf: high
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+    loc: line 179, model line 111
+    quote: Charge Time (Hours)            3.5
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA filter and two foam filters (set)
+  part_number:
+    v: '561025105'
+    src: kenmore-ds6025-manual
+    loc: line 214
+    quote: ' HEPA Filter+Two Foam Filters         561025105'
+    conf: high
+parts:
+- name: Bare Floor Nozzle Brush Roll
+  category: brush_roll
+  part_number:
+    v: '561030102'
+    src: kenmore-ds6025-manual
+    loc: line 219
+    quote: ' Bare Floor Nozzle Brush Roll         561030102'
+    conf: high
+issues: []
+maintenance:
+- task: Empty the cup and rinse the filters
+  steps:
+  - Empty the cup after each use or at the fill line. Brush off the HEPA filter and rinse it with warm water. Rinse the two foam filters and squeeze them gently. Let all three air-dry completely before reuse.
+  refs:
+  - src: kenmore-ds6025-manual
+    loc: line 469
+    quote: 'For best performance, empty dust cup               WARNING: Do not operate vacuum'
+  - src: kenmore-ds6025-manual
+    loc: line 470
+    quote: after every use or once dust reaches max
+  - src: kenmore-ds6025-manual
+    loc: line 471
+    quote: fill line. Never operate vacuum cleaner            cleaner without filters in place.
+  - src: kenmore-ds6025-manual
+    loc: line 483
+    quote: '                                                   2. Brush loose debris'
+  - src: kenmore-ds6025-manual
+    loc: line 484
+    quote: '                                                      from HEPA filter'
+  - src: kenmore-ds6025-manual
+    loc: line 485
+    quote: '                                                      and then rinse with'
+  - src: kenmore-ds6025-manual
+    loc: line 487
+    quote: '  Release Button                                      warm water. Rinse and gently squeeze'
+  - src: kenmore-ds6025-manual
+    loc: line 488
+    quote: 2. If necessary, clean off                            dry the foam filters. Set all filters aside
+  - src: kenmore-ds6025-manual
+    loc: line 489
+    quote: '   hair and other debris                              and allow to air dry.'
+  - src: kenmore-ds6025-manual
+    loc: line 491
+    quote: '   pre-filter. Rotate pre-                         IMPORTANT: The HEPA and 2 foam'
+  - src: kenmore-ds6025-manual
+    loc: line 492
+    quote: '   filter clockwise to                             filters must dry completely before reuse.'
+inherit_from_family: false
+sources:
+- kenmore-ds6025-manual
+- kenmore-web-kenmore-ssv-quick-clean-cyclonic-multi-vac
+status: stub
+todo: []

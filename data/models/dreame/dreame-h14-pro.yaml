@@ -1,0 +1,85 @@
+kind: model
+tier: A
+id: dreame-h14-pro
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H14 Pro Wet and Dry Vacuum
+model_number:
+  v: H14 Pro
+  src: dreame-us-h14-pro-20261210
+  quote: Product Name  Dreame H14 Pro Wet and Dry Vacuum
+  conf: high
+  loc: line 771
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+specs:
+  weight_lb:
+    v: '12.57'
+    unit: lb
+    src: dreame-us-h14-pro-20261121
+    loc: line 803, model line 776
+    quote: Weight  12.57 lbs (5.7kg)
+    conf: high
+  battery:
+    v: 6 x 5,000mAh
+    src: dreame-us-h14-pro-20261121
+    loc: line 804, model line 776
+    quote: Battery Capacity  6 x 5,000mAh
+    conf: high
+  runtime_min:
+    v: '40'
+    unit: min
+    src: dreame-us-h14-pro-20261121
+    loc: line 805, model line 776
+    quote: Maximum Runtime  40min
+    conf: high
+    note: In floor cleaning mode.
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-us-h14-pro-20261121
+    loc: line 806, model line 776
+    quote: Charging Time  4hrs
+    conf: high
+  clean_tank_capacity:
+    v: '880'
+    unit: ml
+    src: dreame-us-h14-pro-20261121
+    loc: line 809, model line 800
+    quote: Clean Water Tank  880mL
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-us-h14-pro-20261121
+- dreame-auto-catalogue
+- dreame-auto-h14-pro
+- dreame-browser-h14pro-wet-and-dry-vacuum-20261105
+- dreame-us-h14-pro-20261210
+status: stub
+type_basis:
+  quote: Product Name  Dreame H14 Pro Wet and Dry Vacuum
+  src: dreame-us-h14-pro-20261210
+  v: Wet and Dry Vacuum
+  conf: high
+  loc: line 771
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100000981'
+    src: dreame-gap-products-json
+    loc: store record 14611223085428
+    quote: '20010100000981'
+    conf: high
+  notes: 'Store title: Dreame Brush Roller for H14/H14 Pro'
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001236'
+    src: dreame-auto-catalogue
+    loc: store record 14804322353524, fit list
+    quote: '20010100001236'
+    conf: high
+  notes: 'Store title: Dreame Accessory Cleaning Kit for H14 Sereis'

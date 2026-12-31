@@ -1,0 +1,143 @@
+kind: model
+id: roborock-s8-max-ultra
+brand: roborock
+family: roborock-s8-max-ultra
+name: Roborock S8 Max Ultra
+model_number:
+  v: S83USC
+  src: roborock-oem-s8-max-ultra-s83usc-20261121
+  loc: line 155
+  quote: '                        Robotic Vacuum Cleaner Model: S83USC'
+  conf: high
+  note: "Regulatory model code."
+type: robot
+type_basis:
+  v: Robotic Vacuum Cleaner
+  src: roborock-oem-s8-max-ultra-s83usc-20261121
+  loc: line 155
+  quote: '                        Robotic Vacuum Cleaner Model: S83USC'
+  conf: high
+region: US
+aliases:
+- v: S8 Max Ultra
+  src: roborock-oem-s8-max-ultra-s83usc-20261121
+  loc: line 1
+  quote: Roborock S8 Max Ultra
+  conf: high
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Dust bag
+  replacement_name:
+    v: Roborock Dust Bag*6pcs for S8 MaxV Ultra, S8 Max Ultra, Qrevo Series, Qrevo Curv Series, Qrevo Edge Series, Saros Series and QV Series
+    src: roborock-auto-catalogue
+    loc: store record 6868950843510
+    quote: Roborock Dust Bag*6pcs for S8 MaxV Ultra, S8 Max Ultra, Qrevo Series, Qrevo Curv Series, Qrevo Edge Series, Saros Series and QV Series
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  part_number:
+    v: RR-KJTB2-S8MaxVUltra-P02
+    src: roborock-auto-catalogue
+    loc: store record 7160737955958
+    quote: RR-KJTB2-S8MaxVUltra-P02
+    conf: high
+  replacement_name:
+    v: Roborock Mop Cloth*2pcs for S8 MaxV Ultra, S8 Max Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7160737955958
+    quote: Roborock Mop Cloth*2pcs for S8 MaxV Ultra, S8 Max Ultra
+    conf: high
+- kind: filter
+  name: Washable filter
+  part_number:
+    v: RR-LW0-S8MaxVUltra-P02
+    src: roborock-auto-catalogue
+    loc: store record 7160736841846
+    quote: RR-LW0-S8MaxVUltra-P02
+    conf: high
+  replacement_name:
+    v: Roborock Washable Filter (x2) for S8 MaxV Ultra, S8 Max Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7160736841846
+    quote: Roborock Washable Filter (x2) for S8 MaxV Ultra, S8 Max Ultra
+    conf: high
+  interval:
+    src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 582
+    quote: '* Clean every 2 weeks and replace every 6-12 months.       * Clean as required.                                 * Clean as required.'
+    v: 6-12 months
+    conf: high
+- kind: mop_pad
+  name: Edgewise Mop Cloth
+  standard_fit:
+    src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 596
+    quote: ' D7 Edgewise Mop Cloth                                     D10 Charging Contacts                                D14-1— Remove the cleaning tank.'
+    v: Edgewise Mop Cloth
+    conf: high
+  interval:
+    src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 597
+    quote: '* Clean as required and replace every 3-6 months.          * Clean as required.                                 D14-2— Rinse the cleaning tank with water.'
+    v: 3-6 months
+    conf: high
+- kind: filter
+  name: Dock water filter
+  standard_fit:
+    src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 581
+    quote: D6 Washable Filter                                         D9 Robot Sensors                                     D13 Water Filter
+    v: Water Filter
+    conf: high
+- kind: filter
+  name: Tap water filter
+  standard_fit:
+    src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 244
+    quote: A11-11—Suction Inlet                                         A13-6—Tap Water Filter × 1
+    v: Tap Water Filter
+    conf: high
+parts:
+- name: Main brush pack
+  category: brush_roll
+  part_number:
+    v: RR-ZS1-S8MaxVUltra-P01
+    src: roborock-auto-catalogue
+    loc: store record 7160735137910
+    quote: RR-ZS1-S8MaxVUltra-P01
+    conf: high
+  notes: Roborock lists this pack for the Qrevo Master, Qrevo Slim, S8 Max Ultra and S8 MaxV Ultra.
+issues: []
+maintenance:
+- task: Maintain the washable filter
+  steps:
+  - Rinse and tap the filter every two weeks. Wait at least 24 hours for it to dry completely before refitting. Replace it every six to twelve months.
+  refs:
+  - src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 581
+    quote: D6 Washable Filter                                         D9 Robot Sensors                                     D13 Water Filter
+  - src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 582
+    quote: '* Clean every 2 weeks and replace every 6-12 months.       * Clean as required.                                 * Clean as required.'
+  - src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 585
+    quote: 'D6-2—Rinse the filter repeatedly and tap it                sensors, including:                                  of the filter to flip it downwards open. Rinse'
+  - src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 586
+    quote: '     to remove as much dirt as possible.                   D9-1—Reactive 3D Obstacle Avoidance                  it with water, use a soft, dry cloth to wipe the'
+  - src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 589
+    quote: D6-3— Allow at least 24 hours for the filter               D9-3—Carpet Sensor                                   you hear it lock with a click.
+  - src: roborock-oem-s8-max-ultra-s83usc-20261121
+    loc: line 590
+    quote: '      to dry thoroughly and reinstall it.                  D9-4—Wall Sensor'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- roborock-oem-s8-max-ultra-s83usc-20261121
+- roborock-auto-parts
+status: stub
+todo: []
+tier: A

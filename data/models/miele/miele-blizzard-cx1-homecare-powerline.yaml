@@ -1,0 +1,112 @@
+kind: model
+tier: C
+id: miele-blizzard-cx1-homecare-powerline
+brand: miele
+name: Miele Blizzard CX1 HomeCare PowerLine
+model_number:
+  v: Blizzard CX1 HomeCare PowerLine
+  src: miele-fs-10829420-20261118
+  loc: p.1
+  quote: Blizzard CX1 HomeCare PowerLine
+  conf: high
+  note: 'Shared Product type SKCE0 is a body code, not a unique model number. Exact sheet line: "Product type                                       SKCE0".'
+type: unknown
+region: US
+variants:
+- label: Mango red
+  number:
+    v: '10829420'
+    src: miele-fs-10829420-20261118
+    loc: line 9
+    quote: '                                       Manufacturer material number                       10829420'
+    conf: high
+  color:
+    v: Mango red
+    src: miele-fs-10829420-20261118
+    loc: line 16
+    quote: '                                       Color                                              Mango red'
+    conf: high
+  ean:
+    v: '4002515970348'
+    src: miele-fs-10829420-20261118
+    loc: line 10
+    quote: '                                       EAN number                                         4002515970348'
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: HEPA lifetime filter
+    src: miele-fs-10829420-20261118
+    loc: line 40
+    quote: '                                       Exhaust filter                                     HEPA lifetime filter'
+    conf: high
+parts:
+- name: Extra-long, flexible crevice nozzle
+  category: attachment
+  part_number:
+    v: SFD 20
+    src: miele-fs-10829420-20261118
+    loc: line 55
+    quote: '                                       Extra-long, flexible crevice nozzle SFD 20         •'
+    conf: high
+  notes: standard accessory (data sheet)
+- name: Universal brush
+  category: attachment
+  part_number:
+    v: SUB 20
+    src: miele-fs-10829420-20261118
+    loc: line 56
+    quote: '                                       Universal brush                                    SUB 20'
+    conf: high
+  notes: standard accessory (data sheet)
+- name: Flexible universal brush
+  category: attachment
+  part_number:
+    v: SUB 10
+    src: miele-fs-10829420-20261118
+    loc: line 57
+    quote: '                                       Flexible universal brush SUB 10                    •'
+    conf: high
+  notes: standard accessory (data sheet)
+- name: Parquet brush Twister XL
+  category: floor_tool
+  part_number:
+    v: SBB 400-3
+    src: miele-fs-10829420-20261118
+    loc: line 58
+    quote: '                                       Parquet brush Twister XL SBB 400-3                 •'
+    conf: high
+  notes: standard accessory (data sheet)
+- name: Electrobrush
+  category: power_head
+  part_number:
+    v: SEB 236
+    src: miele-fs-10829420-20261118
+    loc: line 59
+    quote: '                                       Electrobrush SEB 236                               •'
+    conf: high
+  notes: standard accessory (data sheet)
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10829420-20261118
+    loc: line 53
+    quote: '                                       Upholstery nozzle                                  •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10829420-20261118
+    loc: line 54
+    quote: '                                       Crevice nozzle                                     •'
+inherit_from_family: false
+sources:
+- miele-fs-10829420
+- miele-fs-10829420-20261118
+- miele-oi-10609775
+status: partial

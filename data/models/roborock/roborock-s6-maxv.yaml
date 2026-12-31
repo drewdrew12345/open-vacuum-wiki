@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: roborock-s6-maxv
+brand: roborock
+name: Roborock S6 MaxV
+model_number:
+  v: S6 MaxV
+  src: roborock-s6-maxv-manual-20261218
+  loc: line 1
+  quote: Roborock S6 MaxV Robot Vacuum
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-s6-maxv-manual-20261218
+  loc: line 1
+  quote: Roborock S6 MaxV Robot Vacuum
+  conf: high
+sources:
+- roborock-gap-roborock-s6-maxv
+- roborock-s6-maxv-manual-20261218
+status: stub
+family: roborock-s6-maxv-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_kg:
+    v: 3.7
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 889
+    quote: '   Weight                                                Approx. 3.7kg                         Rated Input                 100-240VAC'
+    conf: high
+    unit: kg
+    note: Robot weight. The 100-240 VAC figure is the dock input and is not stored.
+  voltage_v:
+    v: 14.4
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 893
+    quote: '   Rated Voltage                                         14.4VDC                               Rated Frequency             50-60Hz'
+    conf: high
+    unit: V
+    note: Robot rated voltage.
+  motor_power_w:
+    v: 66
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 895
+    quote: '   Rated Power                                           66W                                   Charging Battery            14.4V/5200mAh lithium battery'
+    conf: high
+    unit: W
+    note: "Rated power of the robot."
+  battery:
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 887
+    quote: '   Battery                                               14.4V/5200mAh lithium battery         Rated Power                 28W'
+    v: 14.4V/5200mAh
+    conf: high
+consumables:
+- kind: filter
+  name: Dustbin filter
+  standard_fit:
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 207
+    quote: '            Filter'
+    v: Filter
+    conf: high
+- kind: filter
+  name: Water Filter
+  standard_fit:
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 289
+    quote: '                                Water Filter'
+    v: Water Filter
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  standard_fit:
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 312
+    quote: '                                Mop Cloth'
+    v: Mop cloth
+    conf: high
+  interval:
+    src: roborock-s6-maxv-manual-20261218
+    loc: line 812
+    quote: '                                                                                                                     ٥ Replace the mop cloth every 3 to 6 months for optimal cleaning performance.'
+    v: 3 to 6 months
+    conf: high
+maintenance:
+- task: Clean the mop cloth
+  steps:
+  - Clean the cloth after use, let it air-dry and replace it every three to six months.
+  refs:
+  - src: roborock-s6-maxv-manual-20261218
+    loc: line 790
+    quote: '                                                                                                                   Mop cloth                     Clean after use'
+  - src: roborock-s6-maxv-manual-20261218
+    loc: line 809
+    quote: '                                                                                                                   2. Clean the mop cloth and air-dry it.'
+  - src: roborock-s6-maxv-manual-20261218
+    loc: line 812
+    quote: '                                                                                                                     ٥ Replace the mop cloth every 3 to 6 months for optimal cleaning performance.'

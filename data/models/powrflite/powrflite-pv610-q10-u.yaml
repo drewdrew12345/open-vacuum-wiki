@@ -1,0 +1,126 @@
+kind: model
+tier: A
+id: powrflite-pv610-q10-u
+brand: powrflite
+name: Powr-Flite Newton PV610-Q10-U
+model_number:
+  v: PV610-Q10-U
+  src: powrflite-pv610-q10-u-manual-20261218
+  loc: line 8
+  quote: '           PV610-Q10-U'
+  conf: high
+  retrieved: '2026-12-18'
+  note: Model number printed on the manufacturer's spec sheet or manual.
+type: canister
+type_basis:
+  v: Canister Vacuum
+  src: powrflite-pv610-q10-u-manual-20261218
+  loc: lines 8 and 1
+  quote: '           PV610-Q10-U'
+  conf: high
+  retrieved: '2026-12-18'
+  note: The sheet names this machine's type on the line paired with the model number.
+sources:
+- powrflite-pv610-q10-u-manual-20261218
+- powrflite-pv610-q10-u-pdp-20261114
+status: stub
+family: powrflite-pv610-q10-u-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA filter bags, 25 per pack
+  part_number:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 313
+    quote: 25 Pack HEPA Filter Bags           X6100
+    v: X6100
+    conf: high
+- kind: filter
+  name: F9 rinseable filter
+  part_number:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 312
+    quote: F9 Rinseable Filter                X6101
+    v: X6101
+    conf: high
+- kind: filter
+  name: Basket filter
+  part_number:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 318
+    quote: Basket Filter                      X6107
+    v: X6107
+    conf: high
+specs:
+  voltage_v:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 170
+    quote: Voltage AC (~)/ Frequency       V/Hz                          115/60
+    v: '115'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 172
+    quote: Vacuum Motor Power              W                             1200
+    v: '1200'
+    conf: high
+    unit: W
+  filtration:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 173
+    quote: Filtration                      3-stage (w/ H13 Filter Bag)
+    v: 3-stage (w/ H13 Filter Bag)
+    conf: high
+  airflow_cfm:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 174
+    quote: Airflow Rate                    l/s/cfm                       30.5/65
+    v: '65'
+    conf: high
+    unit: CFM
+  water_lift_in:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 175
+    quote: Water lift                      mm/inches                     2529/100
+    v: '100'
+    conf: high
+    unit: in
+  sound_dba:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 178
+    quote: Sound pressure level            dB(A)                         65
+    v: '65'
+    conf: high
+    unit: dB
+    note: Sound pressure level.
+  weight_kg:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 181
+    quote: Weight                          kg/lbs.                       6/13
+    v: '6'
+    conf: high
+    unit: kg
+  weight_lb:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 181
+    quote: Weight                          kg/lbs.                       6/13
+    v: '13'
+    conf: high
+    unit: lb
+  cord_length_ft:
+    src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 184
+    quote: Cable length                    m/ft                          10.6/35
+    v: '35'
+    conf: high
+    unit: ft
+maintenance:
+- task: Check the vacuum filter
+  steps:
+  - Inspect the vacuum filter for dirt and replace it as needed.
+  refs:
+  - src: powrflite-pv610-q10-u-manual-20261218
+    loc: line 304
+    quote: • Vacuum filter – Check that the vacuum filter is clean and replace as appropriate.

@@ -1,0 +1,87 @@
+kind: model
+tier: B
+id: dreame-sh10
+brand: dreame
+name: Dreame SH10
+model_number:
+  v: SH10
+  src: dreame-auto-sh10
+  loc: og:title
+  quote: 'title: Dreame SH10 Steam Cleaner'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: steam_mop
+subtype: steam_cleaner
+type_basis:
+  v: Steam Cleaner
+  src: dreame-auto-sh10
+  loc: og:title
+  quote: 'title: Dreame SH10 Steam Cleaner'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: dreame-auto-sh10
+    loc: spec table
+    quote: 'Rated Voltage: 120V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 503 x 98 x 142mm
+    src: dreame-auto-sh10
+    loc: spec table
+    quote: 'Dimensions: 503 x 98 x 142mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  water_tank_capacity:
+    v: '350'
+    unit: ml
+    src: dreame-auto-sh10
+    loc: spec table
+    quote: 'Water Tank Capacity: 350ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '13.1'
+    unit: ft
+    src: dreame-auto-sh10
+    loc: spec table
+    quote: 'Power Cord Length: 4m'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 4 m
+listed_attributes:
+- label: Product Name
+  value: Dreame SH10
+- label: Rated Power
+  value: 1,500W
+- label: Rated Frequency
+  value: 60Hz
+- label: Main Body Weight
+  value: 1.73kg
+- label: Operation Modes
+  value: 3 (Gentle, Standard, Boost)
+- label: Heat Time
+  value: 15sec
+- label: Max Steam Rate
+  value: 55ml/min
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/sh10-steam-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - SH10
+sources:
+- dreame-auto-sh10
+status: partial

@@ -1,0 +1,78 @@
+kind: model
+tier: B
+id: numatic-wvd2000ap
+brand: numatic
+name: Numatic WVD2000AP
+model_number:
+  v: WVD2000AP
+  src: numatic-auto-wvd2000ap
+  loc: JSON-LD
+  quote: 'title: WVD2000AP'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: wet_dry
+subtype: portable
+type_basis:
+  v: Professional Wet Vacuums
+  src: numatic-auto-wvd2000ap
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Professional Wet Vacuums > WVD2000AP'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-wvd2000ap
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '36.4'
+    unit: kg
+    src: numatic-auto-wvd2000ap
+    loc: spec table
+    quote: 'Weight: 36.4 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 640 mm x 530 mm x 970 mm
+    src: numatic-auto-wvd2000ap
+    loc: spec table
+    quote: 'Dimensions: 640 mm x 530 mm x 970 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 98 l/s
+- label: Filter Type
+  value: N/A
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 2 x 1000 W
+- label: Capacity Wet
+  value: 70 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/wvd200ap/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - WVD2000AP
+sources:
+- numatic-auto-wvd2000ap
+status: partial

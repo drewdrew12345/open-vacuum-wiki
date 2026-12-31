@@ -1,0 +1,34 @@
+kind: model
+tier: B
+id: hoover-fh58000
+brand: hoover
+name: Hoover AllOut Lux Carpet Cleaner FH58000
+model_number:
+  v: FH58000
+  src: hoover-auto-fh58000
+  loc: line 335
+  quote: FH58000
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: hoover-auto-fh58000
+  loc: line 335 and title
+  quote: FH58000
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+  derived: Type taken from the manufacturer title “Hoover AllOut Lux Carpet Cleaner” paired with the FH58000 body line.
+subtype: upright_extractor
+auto:
+  extractor: extract_b/1
+  page_url: https://hoover.com/products/hoover-allout-lux-carpet-cleaner
+  retrieved: '2026-11-02'
+  confidence: high
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh58000
+- hoover-fh58000-ca-20261230
+status: stub

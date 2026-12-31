@@ -1,0 +1,66 @@
+kind: model
+tier: A
+id: bissell-3279
+brand: bissell
+name: BISSELL Crosswave X7 Cordless Pet Pro Multi Surface Wet Dry Vac 3279
+model_number:
+  v: '3279'
+  conf: high
+  quote: Model No. 3279
+  src: bissell-wb-3279-20250524200223
+  loc: line 17
+type: wet_clean
+subtype: wet_dry_hard_floor
+sources:
+- bissell-part-3350-20261231
+- bissell-auto-sitemap
+- bissell-wb-3279-20250524200223
+status: stub
+family: bissell-3279-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: bissell-wb-3279-20250524200223
+    loc: lines 27 and 28, model line 35
+    quote: Charge Time 4 Hours
+    conf: high
+  cleaning_width_in:
+    v: '9.5'
+    unit: in
+    src: bissell-wb-3279-20250524200223
+    loc: lines 41 and 42, model line 35
+    quote: Cleaning Path Width 9.5"
+    conf: high
+  clean_tank_capacity:
+    v: '18'
+    unit: oz
+    src: bissell-wb-3279-20250524200223
+    loc: lines 47 and 48, model line 35
+    quote: Clean Tank Capacity 18 oz.
+    conf: high
+  weight_lb:
+    v: '10.6'
+    unit: lb
+    src: bissell-wb-3279-20250524200223
+    loc: lines 54 and 55, model line 35
+    quote: Weight 10.6 lbs
+    conf: high
+  runtime_min:
+    v: '30'
+    unit: min
+    src: bissell-wb-3279-20250524200223
+    loc: lines 29 and 30, model line 35
+    quote: Run Time Up to 30 min
+    conf: high
+consumables:
+- kind: filter
+  name: CrossWave X7 washable filter
+  part_number:
+    v: '3350'
+    src: bissell-part-3350-20261231
+    loc: line 24, part data series 3279
+    quote: Model No. 3350
+    conf: high

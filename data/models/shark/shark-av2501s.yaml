@@ -1,0 +1,126 @@
+kind: model
+tier: A
+id: shark-av2501s
+brand: shark
+name: Shark AV2501S
+model_number:
+  v: AV2501S
+  src: shark-wayback-av2501s-20260821
+  loc: line 294
+  quote: 'Model: AV2501S'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: shark-wayback-av2501s-20260821
+  loc: line 294 and title
+  quote: 'Model: AV2501S'
+  conf: high
+family: shark-av2501s-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-xprfrv2500-20261230
+- shark-part-xpmfrv2300-20261230
+- shark-part-xmfrv2500s-20261230
+- shark-part-xbpfrv2500-20261230
+- shark-part-rvbat850-20261230
+- shark-part-58mmsb2pk-20261230
+- shark-part-167kku2500-20261230
+- shark-browser-support-robots-20261104
+- shark-wayback-av2501s-20260821
+specs:
+  weight_lb:
+    v: '14.77'
+    unit: lb
+    src: shark-wayback-av2501s-20260821
+    loc: line 344
+    quote: 'Weight:  14.77 lbs'
+    conf: low
+    note: 'Doubtful: most robots weigh 6 to 11 lb on their own. The figure probably includes the dock.'
+  bin_capacity:
+    v: '0.1'
+    unit: qt
+    src: shark-wayback-av2501s-20260821
+    loc: line 351
+    quote: 'Dust Cup Capacity:  0.1 qt'
+    conf: high
+  cleaning_width_in:
+    v: '5.7'
+    unit: in
+    src: shark-wayback-av2501s-20260821
+    loc: line 348
+    quote: 'Cleaning Path Width:  5.7 in'
+    conf: high
+  dimensions:
+    v: 15.35 in L x 12.01 in W x 17.72 in H
+    src: shark-wayback-av2501s-20260821
+    loc: line 349
+    quote: 'Product Dimensions:  15.35 in L x 12.01 in W x 17.72 in H'
+    conf: low
+    note: 'Doubtful: 17.72 in tall. A robot is about 4 in tall, so the figure probably includes the dock or is for the box.'
+  filtration:
+    v: Felt + Washable Foam Filters (Pre-Motor) HEPA Filter (Post-Motor)
+    src: shark-wayback-av2501s-20260821
+    loc: line 350
+    quote: 'Filter Type:  Felt + Washable Foam Filters (Pre-Motor) HEPA Filter (Post-Motor)'
+    conf: high
+status: partial
+consumables:
+- kind: filter
+  name: POWERDETECT Base Pre-Motor Filter
+  part_number:
+    v: XBPFRV2500
+    src: shark-part-xbpfrv2500-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XBPFRV2500'
+    conf: high
+- kind: filter
+  name: Self-Empty Base Pre-Motor Filter Kit
+  part_number:
+    v: XMFRV2500S
+    src: shark-part-xmfrv2500s-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: XMFRV2500S'
+    conf: high
+- kind: filter
+  name: Robot Self-Empty Base Post-Motor Filter
+  part_number:
+    v: XPMFRV2300
+    src: shark-part-xpmfrv2300-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XPMFRV2300'
+    conf: high
+- kind: filter
+  name: Robot Pre-Motor Filter
+  part_number:
+    v: XPRFRV2500
+    src: shark-part-xprfrv2500-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XPRFRV2500'
+    conf: high
+parts:
+- name: Robot Self-Cleaning Brushroll
+  category: brush_roll
+  part_number:
+    v: 167KKU2500
+    src: shark-part-167kku2500-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 167KKU2500'
+    conf: high
+- name: Robot Triple Side Brushes (2)
+  category: other
+  part_number:
+    v: 58MMSB2PK
+    src: shark-part-58mmsb2pk-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 58MMSB2PK'
+    conf: high
+- name: Robot Li-ion Battery
+  category: battery
+  part_number:
+    v: RVBAT850
+    src: shark-part-rvbat850-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: RVBAT850'
+    conf: high

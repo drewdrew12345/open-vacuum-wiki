@@ -1,0 +1,108 @@
+kind: model
+tier: A
+id: bissell-3649a
+brand: bissell
+name: BISSELL CrossWave HF3 Cordless Multi Surface Wet Dry Vac 3649A
+model_number:
+  v: 3649A
+  conf: high
+  quote: Model No. 3649A
+  src: bissell-wb-3649a-20250804065941
+  loc: line 25
+type: wet_clean
+sources:
+- bissell-wayback-cdx-product-urls
+- bissell-wb-3649a-20250804065941
+- bissell-guide-72-2a765a8a5f-20261230
+status: stub
+family: bissell-3649a-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: bissell-wb-3649a-20250804065941
+    loc: lines 55 and 56, model line 63
+    quote: Charge Time 4.5 Hours
+    conf: high
+  runtime_min:
+    v: '25'
+    unit: min
+    src: bissell-wb-3649a-20250804065941
+    loc: lines 57 and 58, model line 63
+    quote: Run Time 25 Minutes
+    conf: high
+  cleaning_width_in:
+    v: '10.5'
+    unit: in
+    src: bissell-wb-3649a-20250804065941
+    loc: lines 71 and 72, model line 63
+    quote: Cleaning Path Width 10.5"
+    conf: high
+  dirty_tank_capacity:
+    v: '0.42'
+    unit: L
+    src: bissell-wb-3649a-20250804065941
+    loc: lines 73 and 74, model line 63
+    quote: Dirty Tank Capacity 0.42 L
+    conf: high
+  clean_tank_capacity:
+    v: '0.52'
+    unit: L
+    src: bissell-wb-3649a-20250804065941
+    loc: lines 77 and 78, model line 63
+    quote: Clean Tank Capacity 0.52 L
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 270
+    quote: ' 4. Remove the filter from the      5. Wash filter with warm water     6. Remove the brush roll cover.'
+    v: filter
+    conf: high
+- kind: filter
+  name: Brush roll filter
+  standard_fit:
+    src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 289
+    quote: ' remove. To remove the brush                   brush roll filter can be hand                 cleaning tool to remove hair'
+    v: brush roll filter
+    conf: high
+maintenance:
+- task: Clean the tank and brush roll filters
+  steps:
+  - Wash the dirty water tank filter with warm water and mild detergent. Hand-wash the brush roll filter. Allow the parts to dry for 24 hours before reassembly. Refit the tank filter only once it is completely dry.
+  refs:
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 270
+    quote: ' 4. Remove the filter from the      5. Wash filter with warm water     6. Remove the brush roll cover.'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 271
+    quote: ' top of the dirty water tank by     and mild detergent. Rinse the'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 272
+    quote: ' pulling it up.                     bottom of the tank cover.'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 273
+    quote: '                                    Note: Filter must be completely'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 274
+    quote: '                                    dry before reinstalling.'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 289
+    quote: ' remove. To remove the brush                   brush roll filter can be hand                 cleaning tool to remove hair'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 290
+    quote: ' roll filter, which sits behind the            washed. Use the cleaning tool                 and debris from brush roll.'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 297
+    quote: ' 10. Remove the machine from                   11. Leave all parts out to                    12. Place the end of the brush'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 298
+    quote: ' the dock and wipe out the tray.               dry for 24 hours before                       into the left side of the foot.'
+  - src: bissell-guide-72-2a765a8a5f-20261230
+    loc: line 299
+    quote: '                                               reassembling.                                 Press the tab of the brush'

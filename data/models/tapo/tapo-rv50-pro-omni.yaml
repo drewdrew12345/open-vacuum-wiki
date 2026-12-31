@@ -1,0 +1,215 @@
+kind: model
+tier: A
+id: tapo-rv50-pro-omni
+brand: tapo
+name: Tapo RV50 Pro Omni
+model_number:
+  v: RV50 Pro Omni
+  src: tapo-rv50-pro-omni-manual-20261223
+  loc: line 340
+  quote: 'Model Number: Tapo RV50 Pro Omni'
+  conf: high
+  retrieved: '2026-12-23'
+  note: Model number as printed in the user-guide FCC statement.
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: robot
+  src: tapo-rv50-pro-omni-datasheet-20261223
+  loc: line 203
+  quote: '                                                                                                                             Robot Vacuum & Mop + All-in-One Dock Tapo RV50 Pro Omni'
+  conf: high
+  retrieved: '2026-12-23'
+  note: The visible US datasheet footer names this model a robot vacuum and mop.
+specs:
+  suction_pa:
+    v: 15000
+    unit: Pa
+    src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 167
+    quote: The Tapo RV50 Pro Omni combining 15000Pa suction power with advanced self-cleaning docking station, effectively remove debris and dust from hard floors and carpets, offering users a smarter and easier cleaning experience.
+    conf: high
+    retrieved: '2026-12-23'
+    note: Suction printed in the user-guide introduction, which names the model.
+  battery:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 238
+    quote: '                                                       · Battery Capacity : 5200 mAh'
+    v: 5200 mAh
+    conf: high
+  bin_capacity:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 209
+    quote: '· High-Precision Map: Yes                              · Dustbin Capacity: 280 ml'
+    v: '280'
+    conf: high
+    unit: ml
+  water_tank_capacity:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 229
+    quote: '· Auto Detergent Dispensing: Yes                       · Water Tank Capacity (Robot Vacuum): 95 ml'
+    v: '95'
+    conf: high
+    unit: ml
+    note: Onboard tank.
+  height_in:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 256
+    quote: '  Robot Vacuum: Φ350 × 100.3 mm (Φ13.8 × 3.95 in)'
+    v: '3.95'
+    conf: high
+    unit: in
+  filtration:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 210
+    quote: '· Carpet Detection: Yes                                · HEPA Filter: H11'
+    v: H11
+    conf: high
+sources:
+- tapo-rv50-pro-omni-manual-20261223
+- tapo-rv50-pro-omni-datasheet-20261223
+- tapo-rva450-us-care-20261230
+- tapo-part-rva210-20261230
+- tapo-part-rva310-20261230
+- tapo-part-rva520-20261230
+status: stub
+family: tapo-rv50-pro-omni-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Wash the dustbin filter
+  steps:
+  - Remove the dustbin and filter. Wash the filter without hot water or detergent. Let it air-dry fully before reassembly.
+  refs:
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 263
+    quote: 1. Remove the dustbin and the filter.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 264
+    quote: 2. Clean the filter.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 265
+    quote: 3. Wash the filter. Note that do not wash with hot water or detergent.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 266
+    quote: 4. Air dry the filter thoroughly, then reinstall it.
+- task: Replace the cleaning solution dispenser
+  steps:
+  - Turn off the controls and unplug the dock before servicing it.
+  - Pull the cover from the bottom opening and take out the used dispenser. Do not refill it.
+  - Hold the new Tapo dispenser seal-side up. Remove the seal and sticker, then insert the dispenser into the dock. Keep cleaning solution out of the water tank.
+  refs:
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 118
+    quote: • Turn off all controls before unplugging.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 108
+    quote: • Do not leave the appliance when plugged in. Unplug from the outlet when not in use and before servicing.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 300
+    quote: 1. Pull the cover out from the opening at the bottom.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 301
+    quote: 2. Remove the old Tapo cleaning solution.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 302
+    quote: 3. Prepare the new Tapo cleaning solution. Make sure the seal side is facing up. Remove the Tapo cleaning solution's seal and sticker.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 303
+    quote: 4. Insert the new Tapo cleaning solution to the dock.
+  - src: tapo-rv50-pro-omni-manual-20261223
+    loc: line 229
+    quote: 1. Do NOT add any cleaning solution to the water tank. Install the provided Tapo cleaning solution to the dock instead.
+  - src: tapo-rva450-us-care-20261230
+    loc: line 109
+    quote: 'Compatible Models: Tapo RV50 Pro Omni'
+  - src: tapo-rva450-us-care-20261230
+    loc: line 115
+    quote: 'Note: The dispenser is not refillable. For optimal performance and system protection, do not use third-party cleaning solutions.'
+consumables:
+- kind: filter
+  name: Robot filter
+  part_number:
+    v: RVA520
+    src: tapo-part-rva520-20261230
+    loc: line 302
+    quote: Tapo RVA520
+    conf: high
+    note: Pack of four washable HEPA filters. Line 304 of the same page lists Tapo RV50 Pro Omni under "Compatible Models".
+  standard_fit:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 186
+    quote: ' Filter                                       Once a week                                           2-4 months'
+    v: Filter
+    conf: high
+  interval:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 186
+    quote: ' Filter                                       Once a week                                           2-4 months'
+    v: 2-4 months
+    conf: high
+- kind: filter
+  name: Sponge Filter
+  standard_fit:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 187
+    quote: ' Sponge Filter                                /                                                     2-3 months'
+    v: Sponge Filter
+    conf: high
+  interval:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 187
+    quote: ' Sponge Filter                                /                                                     2-3 months'
+    v: 2-3 months
+    conf: high
+- kind: bag
+  name: Dock dust bag
+  part_number:
+    v: RVA210
+    src: tapo-part-rva210-20261230
+    loc: line 302
+    quote: Tapo RVA210
+    conf: high
+    note: Pack of five. Line 304 of the same page lists Tapo RV50 Pro Omni under "Compatible Models".
+  standard_fit:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 195
+    quote: ' Dust Bag                                     /                                                     Replace when full'
+    v: Dust Bag
+    conf: high
+  interval:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 195
+    quote: ' Dust Bag                                     /                                                     Replace when full'
+    v: Replace when full
+    conf: high
+- kind: mop_pad
+  name: Mop Cloth
+  part_number:
+    v: RVA310
+    src: tapo-part-rva310-20261230
+    loc: line 302
+    quote: Tapo RVA310
+    conf: high
+    note: Pack of six. Line 304 of the same page lists Tapo RV50 Pro Omni under "Compatible Models".
+  standard_fit:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 196
+    quote: ' Mop Cloth                                    Auto-wash & dry                                       2-3 months'
+    v: Mop Cloth
+    conf: high
+  interval:
+    src: tapo-rv50-pro-omni-datasheet-20261223
+    loc: line 196
+    quote: ' Mop Cloth                                    Auto-wash & dry                                       2-3 months'
+    v: 2-3 months
+    conf: high
+- kind: floor_detergent
+  name: Cleaning solution dispenser
+  part_number:
+    v: RVA450
+    src: tapo-rva450-us-care-20261230
+    loc: line 108
+    quote: Tapo RVA450
+    conf: high
+    note: Sealed 500 ml dispenser for the dock. Line 109 of the same page lists Tapo RV50 Pro Omni under "Compatible Models".

@@ -1,0 +1,49 @@
+kind: model
+tier: A
+id: rowenta-rr9197
+brand: rowenta
+name: Rowenta X-Plorer Serie 140+ RR9197
+model_number:
+  v: RR9197
+  src: rowenta-rr9197-page-20261127
+  quote: 'Cikkszám : RR9197WH'
+  conf: high
+  loc: line 77
+type: robot
+sources:
+- rowenta-hu-2211401342
+- rowenta-rr9197-page-20261127
+status: partial
+accuracy: sourced
+inherit_from_family: false
+family: rowenta-rr9197-family
+specs:
+  runtime_min:
+    v: 120
+    conf: high
+    unit: min
+    note: "At the minimum setting in Eco mode."
+    quote: Működési idő (min. pozíció)     120 perc. (Öco üzemmód)
+    src: rowenta-rr9197-page-20261127
+    loc: line 136
+  voltage_v:
+    v: 100–240
+    conf: low
+    note: "Doubtful: this is a battery robot, so 100–240 V is probably the input range of its charger."
+    unit: V
+    quote: Voltage     100–240 V
+    src: rowenta-rr9197-page-20261127
+    loc: line 141
+  battery:
+    v: "Lítium-ion"
+    src: "rowenta-rr9197-page-20261127"
+    loc: "line 133"
+    quote: "Akkumulátor típusa     Lítium-ion"
+    conf: "high"
+aliases:
+- v: RR9197WH
+  conf: high
+  note: "Commercial reference."
+  quote: 'Cikkszám : RR9197WH'
+  src: rowenta-rr9197-page-20261127
+  loc: line 77

@@ -1,0 +1,196 @@
+kind: model
+tier: A
+family: dreame-l40s-ultra-ae-family
+inherit_from_family: false
+id: dreame-l40s-ultra-ae
+brand: dreame
+name: Dreame L40s Ultra AE
+model_number:
+  v: L40s Ultra AE
+  src: dreame-auto-l40s-ultra-ae
+  loc: line 895
+  quote: Product NameDreame L40s Ultra AE
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-l40s-ultra-ae
+  loc: line 722
+  quote: 'Choice: Dreame L40s Ultra AE Robot Vacuum'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+specs:
+  dimensions:
+    v: 350 x 350 x 97mm
+    src: dreame-auto-l40s-ultra-ae
+    loc: line 896, model line 850
+    quote: Robot Vacuum Dimensions350 x 350 x 97mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '4.0'
+    unit: kg
+    src: dreame-auto-l40s-ultra-ae
+    loc: line 899, model line 850
+    quote: Robot Vacuum Weight4.0kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '19000'
+    unit: Pa
+    src: dreame-auto-l40s-ultra-ae
+    loc: line 904, model line 850
+    quote: Maximum Suction (Pa)19,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-l40s-ultra-ae
+    loc: line 906, model line 850
+    quote: Battery Capacity (mAh)5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Dreame L40s Ultra AE
+- label: Base Station Dimensions
+  value: 457 x 340 x 590mm
+- label: Base Station Weight
+  value: 9.0kg
+- label: Navigation
+  value: LDS
+- label: Main Brush Type
+  value: Liftable Rubber Brush & TriCut Brush 3.0
+- label: Obstacle Avoidance
+  value: Intelligent RGB + 3D Structured Light
+- label: Dust Box Capacity
+  value: 395ml
+- label: Voice Control
+  value: Third-party voice control is supported
+- label: Clean/Used Water Tank Capacity
+  value: 4.5L/4.0L
+- label: Auto Mop Cleaning with Hot Water
+  value: ✓ （75℃）
+- label: Dirt Detection/Mop Rewashing and Floor Remopping
+  value: ✓（Multi-spectrum*）
+- label: Self-Cleaning Washboard
+  value: ✓ (washboard self-cleaning 2.0)
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/l40s-ultra-ae-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - L40s Ultra AE
+maintenance:
+- task: Clean the main brush and dust box filter
+  steps:
+  - Clean the main brush and dust box filter every 2 weeks.
+  - Replace the brush every 6 to 12 months and the filter every 3 to 6 months.
+  refs:
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 379
+    quote: '  Main brush                                             Every 6 to 12 months'
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 380
+    quote: '                                Once every 2 weeks                                       Bumper window'
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 381
+    quote: '  Dust box''s filter  '
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 383
+    quote: '                                                         Every 3 to 6 months'
+- task: Wash the dust box and filter
+  steps:
+  - Rinse the dust box and filter with clean water only. Let both dry completely before reinstalling them.
+  refs:
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 477
+    quote: 2. Rinse the dust box and filter with water and dry           with a soft and dry cloth.
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 478
+    quote: '   them completely before reinstalling.                       Fig. F-11'
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 481
+    quote: • Rinse the dust box and filter with clean water only. Do     Auto-empty Vents
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 482
+    quote: '  not use any detergent.'
+- task: Change the dust bag and mop pads
+  steps:
+  - Replace the bag every 2 to 4 months. Change the mop pads every 1 to 3 months.
+  refs:
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 395
+    quote: '                                                                                         Dust bag                                               Every 2 to 4 months'
+  - src: dreame-l40s-ultra-ae-manual-20261230
+    loc: line 397
+    quote: '                                                                                         Mop pad                                                Every 1 to 3 months'
+sources:
+- dreame-l40s-ultra-ae-manual-20261230
+- dreame-auto-l40s-ultra-ae
+- amazon-replacement-dreame-x40-filter-20261229
+status: partial
+consumables:
+- kind: filter
+  name: Dust box filter
+  replacement_name:
+    v: Dreame Dust Box Filter
+    src: amazon-replacement-dreame-x40-filter-20261229
+    loc: line 663
+    quote: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    conf: high
+    method: page_title
+    retrieved: '2026-12-29'
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100000905'
+    src: dreame-gap-products-json
+    loc: store record 8884717486285
+    quote: '20010100000905'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Dreame includes the L40s Ultra AE in the fit list for this kit.'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285
+    quote: '20010100000717'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Dreame names the L40s Ultra AE in the fit list for this side brush.'
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame TriCut Brush'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Rubber Brush'

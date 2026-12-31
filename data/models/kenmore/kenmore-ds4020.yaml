@@ -1,0 +1,118 @@
+kind: model
+id: kenmore-ds4020
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore DS4020
+model_number:
+  v: DS4020
+  src: kenmore-ds4020-manual
+  quote: 'Model/Modelo: DS4020'
+  conf: high
+  loc: line 13
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-web-csv-go
+  loc: line 103 and title
+  quote: DS4020
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cleaning_width_in:
+    v: '9'
+    unit: in
+    src: kenmore-web-csv-go
+    loc: line 161, model line 119
+    quote: Cleaning Width (in.)            9
+    conf: high
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: kenmore-web-csv-go
+    loc: line 174, model line 119
+    quote: Voltage            21.6V
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: kenmore-web-csv-go
+    loc: line 179, model line 119
+    quote: Charge Time (Hours)            3
+    conf: high
+  battery:
+    v: Lithium Ion
+    src: kenmore-web-csv-go
+    loc: line 173, model line 119
+    quote: Battery Type            Lithium Ion
+    conf: high
+  runtime_min:
+    v: '40'
+    unit: min
+    src: kenmore-web-csv-go
+    loc: line 180, model line 119
+    quote: Run Time (Minutes)            40
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    v: '561051107'
+    src: kenmore-ds4020-manual
+    loc: line 187
+    quote: ' HEPA Filter                         561051107'
+    conf: high
+parts:
+- name: Brush Roll
+  category: brush_roll
+  part_number:
+    v: '561059103'
+    src: kenmore-ds4020-manual
+    loc: line 189
+    quote: ' Brush Roll                          561059103'
+    conf: high
+issues: []
+maintenance:
+- task: Clean the cup and filters
+  steps:
+  - Empty the dust cup after use or at the fill line. If hair clogs the cup or suction drops, brush debris from the HEPA filter and pre-filter basket. Rinse both in warm water and air-dry for 24 hours. Refit only when fully dry.
+  refs:
+  - src: kenmore-ds4020-manual
+    loc: line 447
+    quote: For best performance, empty dust cup                 If there is hair wrapped or blocked in the
+  - src: kenmore-ds4020-manual
+    loc: line 448
+    quote: after every use or once dust reaches max             dust cup or the suction power is weak, it is
+  - src: kenmore-ds4020-manual
+    loc: line 449
+    quote: fill line. Never operate the vacuum cleaner          necessary to wash the HEPA filter and pre-
+  - src: kenmore-ds4020-manual
+    loc: line 450
+    quote: without dust cup and filter in place.                filter basket to clean off accumulated dust
+  - src: kenmore-ds4020-manual
+    loc: line 451
+    quote: '                                                     or hair.'
+  - src: kenmore-ds4020-manual
+    loc: line 498
+    quote: 3. Brush loose debris from HEPA filter and
+  - src: kenmore-ds4020-manual
+    loc: line 499
+    quote: '   pre-filter basket and then rinse with'
+  - src: kenmore-ds4020-manual
+    loc: line 500
+    quote: '   warm water. Set both filters aside and'
+  - src: kenmore-ds4020-manual
+    loc: line 501
+    quote: '   allow to air dry for 24 hours.'
+  - src: kenmore-ds4020-manual
+    loc: line 503
+    quote: 'IMPORTANT: The HEPA filter and pre-'
+  - src: kenmore-ds4020-manual
+    loc: line 504
+    quote: filter must dry completely before reuse.
+inherit_from_family: false
+sources:
+- kenmore-ds4020-manual
+- kenmore-web-csv-go
+status: stub
+todo: []

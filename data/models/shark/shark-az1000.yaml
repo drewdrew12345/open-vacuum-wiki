@@ -1,0 +1,173 @@
+kind: model
+id: shark-az1000
+brand: shark
+family: shark-az1000-series
+name: Shark AZ1000
+model_number:
+  v: AZ1000
+  src: shark-p4-az1000-series
+  loc: line 6
+  quote: AZ1000 Series
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-p4-az1000-series
+  loc: lines 6 and 4
+  quote: AZ1000 Series
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '1350'
+    unit: W
+    src: shark-p4-az1000-series
+    loc: line 355
+    quote: '                                                                                                                 Watts:                        1350W'
+    conf: high
+  voltage_v:
+    src: shark-p4-az1000-series
+    loc: line 353
+    quote: '     in transit.                                                                                                 Voltage:                      120V~, 60Hz'
+    v: '120'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Pre-motor filters
+  standard_fit:
+    src: shark-p4-az1000-series
+    loc: line 196
+    quote: '                                                                                                           NOTE: The pre-motor filters should be replaced every 2.5 years. The post-motor filter should be replaced every 3 years.'
+    v: pre-motor filters
+    conf: high
+  interval:
+    src: shark-p4-az1000-series
+    loc: line 196
+    quote: '                                                                                                           NOTE: The pre-motor filters should be replaced every 2.5 years. The post-motor filter should be replaced every 3 years.'
+    v: 2.5 years
+    conf: high
+- kind: filter
+  name: Post-motor HEPA filter
+  standard_fit:
+    src: shark-p4-az1000-series
+    loc: line 190
+    quote: '                                                                                                                                                                            HEPA Filter.'
+    v: HEPA Filter
+    conf: high
+  interval:
+    src: shark-p4-az1000-series
+    loc: line 196
+    quote: '                                                                                                           NOTE: The pre-motor filters should be replaced every 2.5 years. The post-motor filter should be replaced every 3 years.'
+    v: 3 years
+    conf: high
+parts: []
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.4).
+  refs:
+  - src: shark-p4-az1000-series
+    loc: line 151
+    quote: 'Flashing Red: The motorized floor nozzle is overheating. Turn off the vacuum, unplug it, and                                LIFT-AWAY®                                                       LIFT-AWAY®'
+maintenance:
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - Switch off and unplug the vacuum. Press the release on top of the pod, tilt the cup away from the wand and lift it off. Hold it over a bin and press the lower release to empty it.
+  - Open the top of the cup and gently brush the lint screen. Seat the bottom of the cup on the pod and tilt it back until it clicks.
+  refs:
+  - src: shark-p4-az1000-series
+    loc: line 28
+    quote: "basic precautions should always be                to be used as a toy. Close supervision        unattended while plugged in.              24.\t\aTurn off all controls before plugging"
+  - src: shark-p4-az1000-series
+    loc: line 29
+    quote: 'followed, including the following:                is necessary when used near children.                                                        in or unplugging the vacuum.'
+  - src: shark-p4-az1000-series
+    loc: line 165
+    quote: '                     IMPORTANT: Unplug the power cord before performing any maintenance.                                                                  CLEANING FILTERS'
+  - src: shark-p4-az1000-series
+    loc: line 184
+    quote: To remove Dust Cup, press release button on          To empty debris into trash, press lower release
+  - src: shark-p4-az1000-series
+    loc: line 185
+    quote: top of the pod. Tilt dust cup away from wand,        button and bottom of dust cup will drop open.
+  - src: shark-p4-az1000-series
+    loc: line 186
+    quote: then lift to remove.                                                                                             CLEAN PRE-MOTOR FILTERS                                                   CLEAN HEPA FILTER
+  - src: shark-p4-az1000-series
+    loc: line 201
+    quote: To remove collected debris from Lint Screen,         To reinstall, place bottom of dust cup into
+  - src: shark-p4-az1000-series
+    loc: line 202
+    quote: press top release button and lift handle to          pod and then tilt back until it clicks into place.
+  - src: shark-p4-az1000-series
+    loc: line 203
+    quote: open. Gently brush lint screen to clean.
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - Switch off and unplug the vacuum. Every 3 months, remove the dust cup and lift out the pre-motor filters. Once a year, press the button at the bottom of the filter door, remove the door and take out the HEPA filter.
+  - Rinse the filters in cold water only, without soap. Air-dry them for at least 24 hours and refit only when completely dry.
+  - Replace the pre-motor filters every 2½ years and the post-motor filter every 3 years.
+  refs:
+  - src: shark-p4-az1000-series
+    loc: line 28
+    quote: "basic precautions should always be                to be used as a toy. Close supervision        unattended while plugged in.              24.\t\aTurn off all controls before plugging"
+  - src: shark-p4-az1000-series
+    loc: line 29
+    quote: 'followed, including the following:                is necessary when used near children.                                                        in or unplugging the vacuum.'
+  - src: shark-p4-az1000-series
+    loc: line 44
+    quote: "    to avoid improper use of the                                                                furniture or a wall, or lay it flat       28.\t\aAllow all filters to air-dry completely"
+  - src: shark-p4-az1000-series
+    loc: line 45
+    quote: "    appliance. DO NOT use the vacuum              a) \aDO NOT pull or carry vacuum                                                              before replacing in the vacuum to"
+  - src: shark-p4-az1000-series
+    loc: line 165
+    quote: '                     IMPORTANT: Unplug the power cord before performing any maintenance.                                                                  CLEANING FILTERS'
+  - src: shark-p4-az1000-series
+    loc: line 168
+    quote: '                                                                                                          To prevent damage from cleaning chemicals, rinse filters with cold water only. Allow all filters'
+  - src: shark-p4-az1000-series
+    loc: line 169
+    quote: '                                                                                                          to air-dry for at least 24 hours before reinstalling them to prevent liquid from being drawn into'
+  - src: shark-p4-az1000-series
+    loc: line 170
+    quote: '                                                                                                          electric parts.'
+  - src: shark-p4-az1000-series
+    loc: line 172
+    quote: '                                                                                                          IMPORTANT: DO NOT use soap when cleaning the filters.'
+  - src: shark-p4-az1000-series
+    loc: line 186
+    quote: then lift to remove.                                                                                             CLEAN PRE-MOTOR FILTERS                                                   CLEAN HEPA FILTER
+  - src: shark-p4-az1000-series
+    loc: line 187
+    quote: '                                                                                                                     EVERY 3 MONTHS                                                           EVERY YEAR'
+  - src: shark-p4-az1000-series
+    loc: line 188
+    quote: '                                                                                                          Remove Dust Cup, then lift out Filters.                           Press button at bottom of Filter Door. Tilt'
+  - src: shark-p4-az1000-series
+    loc: line 189
+    quote: '                                                                                                                                                                            door and lift out to remove, then take out'
+  - src: shark-p4-az1000-series
+    loc: line 190
+    quote: '                                                                                                                                                                            HEPA Filter.'
+  - src: shark-p4-az1000-series
+    loc: line 191
+    quote: '                                                                                                                                                                            To reinstall, insert HEPA filter into unit and'
+  - src: shark-p4-az1000-series
+    loc: line 192
+    quote: '                                                                                                                                                                            replace filter door.'
+  - src: shark-p4-az1000-series
+    loc: line 196
+    quote: '                                                                                                           NOTE: The pre-motor filters should be replaced every 2.5 years. The post-motor filter should be replaced every 3 years.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-p4-az1000-series
+status: partial

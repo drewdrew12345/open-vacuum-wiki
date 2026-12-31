@@ -1,0 +1,78 @@
+kind: model
+tier: A
+id: eufy-homevac-h11-pure
+brand: eufy
+name: eufy HomeVac H11 Pure
+model_number:
+  v: T2520
+  src: eufy-homevac-h11-pure-manual-en
+  loc: line 6
+  quote: T2520 51005001908 V011
+  conf: high
+type: handheld
+type_basis:
+  quote: Model                           T2520
+  src: eufy-homevac-h11-pure-manual-en
+  loc: lines 337 and 29
+  v: handheld vacuum cleaner
+  conf: high
+sources:
+- eufy-homevac-h11-pure-manual-en
+specs:
+  motor_power_w:
+    v: '70'
+    unit: W
+    src: eufy-homevac-h11-pure-manual-en
+    loc: line 339
+    quote: 'Rated Power                     70W'
+    conf: high
+  runtime_min:
+    v: '13'
+    unit: min
+    src: eufy-homevac-h11-pure-manual-en
+    loc: line 340
+    quote: 'Max Running Time                13 minutes'
+    conf: high
+  charge_time_h:
+    v: '2.5 ~ 3.5'
+    unit: h
+    src: eufy-homevac-h11-pure-manual-en
+    loc: line 341
+    quote: 'Charging Time                   2.5 ~ 3.5 hours'
+    conf: high
+status: stub
+family: eufy-homevac-h11-pure-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Primary filter
+  standard_fit:
+    src: eufy-homevac-h11-pure-manual-en
+    loc: line 201
+    quote: '      Primary filter'
+    v: Primary filter
+    conf: high
+maintenance:
+- task: Clean the dust cup and filters
+  steps:
+  - Empty and clean the cup after use. Wash the filters and cup, let them air-dry completely and keep the motor housing dry.
+  refs:
+  - src: eufy-homevac-h11-pure-manual-en
+    loc: line 328
+    quote: Dust Cup           After each use                 -
+  - src: eufy-homevac-h11-pure-manual-en
+    loc: line 308
+    quote: 1. Remove the front cover and                       4. Wash the filters and dust          24h
+  - src: eufy-homevac-h11-pure-manual-en
+    loc: line 309
+    quote: other accessories.                                  cup. Air-dry them completely
+  - src: eufy-homevac-h11-pure-manual-en
+    loc: line 310
+    quote: '                                                    before next use. Do not wash'
+  - src: eufy-homevac-h11-pure-manual-en
+    loc: line 311
+    quote: '                                                    the motor housing and other'
+  - src: eufy-homevac-h11-pure-manual-en
+    loc: line 312
+    quote: '                                                    parts.'

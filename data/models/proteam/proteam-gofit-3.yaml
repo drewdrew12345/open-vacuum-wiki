@@ -1,0 +1,133 @@
+kind: model
+tier: A
+id: proteam-gofit-3
+brand: proteam
+name: ProTeam GoFit 3
+model_number:
+  v: GoFit 3
+  conf: high
+  quote: '                                                                                      107713* GoFit 3 w/Xover Telescoping Wand Kit D (107100)'
+  src: proteam-gofit-3-catalog-20261224
+  loc: line 2
+type: backpack
+type_basis:
+  v: backpack vacuums
+  conf: high
+  note: Line 2 names the machine in the standard configuration. Line 6 describes its use as a commercial backpack vacuum.
+  quote: '                                                                                      107713* GoFit 3 w/Xover Telescoping Wand Kit D (107100)'
+  src: proteam-gofit-3-catalog-20261224
+  loc: lines 2 and 6
+sources:
+- proteam-gofit-3-manual-20261230
+- proteam-manua-ls-brand
+- proteam-amazon-search-backpack-vacuum
+- proteam-gofit-3-catalog-20261224
+- proteam-gofit-corded-parts-20261229
+status: partial
+family: proteam-gofit-3-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: 11.4
+    unit: lb
+    conf: high
+    quote: '                                                                                        Weight:                                                           11.4 lbs. / 5.17 kg.'
+    src: proteam-gofit-3-catalog-20261224
+    loc: line 14
+  motor_power_w:
+    v: 1330
+    unit: W
+    conf: high
+    quote: '                                                                                        Motor:                                                            1330 W / 11.7 A'
+    src: proteam-gofit-3-catalog-20261224
+    loc: line 17
+  motor_current_a:
+    v: 11.7
+    unit: A
+    conf: high
+    quote: '                                                                                        Motor:                                                            1330 W / 11.7 A'
+    src: proteam-gofit-3-catalog-20261224
+    loc: line 17
+  sound_dba:
+    v: 68
+    unit: dBA
+    conf: high
+    quote: '                                                                                        Decibel:                                                          68 dBA'
+    src: proteam-gofit-3-catalog-20261224
+    loc: line 18
+  filtration:
+    v: ProLevel Filtration® w/Four Levels of Filtration
+    conf: high
+    quote: '                                                                                        ProLevel Filtration® w/Four Levels of Filtration:                 863.8 sq. in. total area'
+    src: proteam-gofit-3-catalog-20261224
+    loc: line 20
+consumables:
+- kind: bag
+  name: Intercept Micro Filter
+  part_number:
+    v: '107666'
+    src: proteam-gofit-corded-parts-20261229
+    loc: line 13
+    quote: ' 107666 Intercept Micro Filter (GoFit 3)                                                 NO'
+    conf: high
+    note: The last column is the warranty status.
+- kind: filter
+  name: Micro Cloth Filter
+  part_number:
+    v: '843966'
+    src: proteam-gofit-corded-parts-20261229
+    loc: line 16
+    quote: ' 843966 Micro Cloth Filter (GoFit 3)                                                     NO'
+    conf: high
+    note: The last column is the warranty status.
+maintenance:
+- task: Check the Intercept Micro Filter Bag
+  steps:
+  - Empty and inspect the Intercept Micro Filter before and after each use. Replace it if needed.
+  refs:
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 808
+    quote: "                                                    Solid Red: Check Intercept Micro Filter Bag                     Nota: \aEsta función de cambio de la bolsa del filtro se basa en el              Remarque : \aLe remplacement du sac filtrant est basé sur la"
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 830
+    quote: '                                                                      1. Empty and inspect the Intercept Micro Filter every                    comience y termine de aspirar (Figura A). Cámbielos si fuese                 1. Videz et examinez les filtres Intercept Micro à chaque fois avant'
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 831
+    quote: '                                                                         time you start and finish vacuuming (Figure A).                                                                                                       de passer l’aspirateur et après (Figure A). Remplacez-les au'
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 832
+    quote: '  Figure A                       Figure B                                Replace if necessary. A clogged and dirty filter'
+- task: Wash the cloth filter
+  steps:
+  - Wash the cloth filter by hand or machine once a month or as needed. Air-dry it. Do not put it in the dryer.
+  refs:
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 850
+    quote: '                                                                      3. Once a month, or as necessary, hand or machine                        (Figura C).                                                                     à la main ou à la machine, et laissez sécher à l’air. NE LE'
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 851
+    quote: '                                                                         wash the Cloth Filter and let it air dry. DO NOT put                                                                                                  METTEZ PAS dans une sécheuse (Figure C).'
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 852
+    quote: '                                                                         it in the dryer (Figure C).                                                                                          Para reducir el'
+- task: Clean the dome filter
+  steps:
+  - Clean the dome filter weekly or as needed. Remove the Intercept Micro Filter and cloth filter first.
+  - Shake the dome filter out, rinse it and allow it to air-dry thoroughly.
+  refs:
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 867
+    quote: '                                                                      4. Once a week, or as necessary, clean the Dome Filter.                  domo.                                                                        4. Une fois par semaine, ou selon les besoins, nettoyez le filtre à'
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 868
+    quote: "                                                                         a. First, remove the Intercept Micro Filter and Cloth                 a. \t\aPrimero, retire el filtro Intercept Micro y el filtro de tela.             dôme."
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 870
+    quote: '                                                                             Filter. Reach into the vacuum body and pull the top                    superior del filtro de domo para separarla y retire los medios'
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 875
+    quote: "                                                                         b. Shake it out, rinse it and let it air dry thoroughly                  (Figura E).                                                                  b. \t\aSecouez, rincez et laissez sécher à l’air complètement"
+  - src: proteam-gofit-3-manual-20261230
+    loc: line 876
+    quote: '                                                                             (Figure E).                                                                                                                                            (Figure E).'

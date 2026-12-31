@@ -1,0 +1,125 @@
+kind: model
+id: sebo-duo
+brand: sebo
+family: sebo-duo
+name: SEBO DUO dry carpet cleaning brush machine (9401AM)
+model_number:
+  v: 9401AM
+  src: sebo-duo-manual
+  quote: '                                            9401AM DUO Machine'
+  conf: high
+  loc: line 423
+type: power_head
+subtype: dry_carpet_cleaner
+region: US
+variants: []
+specs:
+  width_in:
+    v: '14'
+    unit: in
+    src: sebo-duo-manual
+    loc: line 33
+    quote: '    Width                   14 inches'
+    conf: high
+  weight_lb:
+    v: '11'
+    unit: lb
+    src: sebo-duo-manual
+    loc: line 35
+    quote: '    Body weight             11 lbs.'
+    conf: high
+    note: Body weight.
+  brush_rpm:
+    v: '400'
+    unit: rpm
+    src: sebo-duo-manual
+    loc: line 36
+    quote: '    Brush speed             400 rpm'
+    conf: high
+  cord_length_ft:
+    v: '40'
+    unit: ft
+    src: sebo-duo-manual
+    loc: line 37
+    quote: '    Cord length             40 feet'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: sebo-duo-manual
+    loc: line 38
+    quote: '    120 VAC                 50-60 Hz'
+    conf: high
+consumables:
+- kind: belt
+  name: Drive belt, position 37
+  part_number:
+    src: sebo-duo-manual
+    loc: line 462
+    quote: '                                              37   3038      Drive belt'
+    v: '3038'
+    conf: high
+- kind: belt
+  name: Drive belt, position 54
+  part_number:
+    src: sebo-duo-manual
+    loc: line 474
+    quote: '                                              54   3042      Drive belt'
+    v: '3042'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-duo-manual
+    loc: line 451
+    quote: '                                              27   3005ER    Brush roller'
+    v: 3005ER
+    conf: high
+- category: brush_roll
+  name: Soft brush roller
+  part_number:
+    src: sebo-duo-manual
+    loc: line 452
+    quote: '                                                   3005W     Soft brush roller'
+    v: 3005W
+    conf: high
+issues:
+- symptom: Won't turn on or shuts off intermittently
+  causes:
+  - cause: Handle not fully inserted (faulty connection)
+    fix: Re-seat the handle in the housing as the manual's assembly step shows.
+  - cause: Bad outlet
+    fix: Use another outlet.
+  - cause: Brush not reinserted properly
+    fix: Refit the brush so its slots sit over the drive cog.
+  refs:
+  - src: sebo-duo-manual
+    quote: ' #9401AM   DUO Brush Machine - Light Gray'
+    loc: line 421
+  - src: sebo-duo-manual
+    quote: ' #9401AM   DUO Brush Machine - Light Gray'
+    loc: line 421
+  - src: sebo-duo-manual
+    quote: ' #9401AM   DUO Brush Machine - Light Gray'
+    loc: line 421
+maintenance:
+- task: Remove and clean the brushes
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug.
+  - Unscrew the two screws at the end of each brush, take off the bearing block and lift the brush out.
+  - Vacuum dirt and powder off each brush with a crevice tool; pick out fibres by hand.
+  - 'Refit: slots over the drive cog, block back in, two screws.'
+  refs:
+  - src: sebo-duo-manual
+    quote: ' #9401AM   DUO Brush Machine - Light Gray'
+    loc: line 421
+inherit_from_family: false
+accuracy: sourced
+sources:
+- sebo-duo-manual
+status: partial
+todo:
+- "The machine uses SEBO DUO-P cleaning powder. The order number for each pack size is unclear."

@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: gtech-orca-wd01
+brand: gtech
+name: Gtech Orca WD01
+model_number:
+  v: WD01
+  conf: high
+  quote: Orca WD01 Manual
+  src: gtech-wb-wd01-20240806180620
+  loc: line 233
+type: wet_clean
+type_basis:
+  v: Floor Washer
+  src: gtech-wb-wd01-20240806180620
+  loc: line 233 and title
+  quote: Orca WD01 Manual
+  conf: high
+sources:
+- gtech-web-orca-hard-floor-cleaner
+- gtech-wb-wd01-20240806180620
+status: stub
+family: gtech-orca-wd01-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '25.2'
+    unit: V
+    src: gtech-web-orca-hard-floor-cleaner
+    loc: line 260, model line 259
+    quote: Battery Voltage     25.2V
+    conf: high
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: gtech-web-orca-hard-floor-cleaner
+    loc: line 263, model line 259
+    quote: Charging Time     5 hours
+    conf: high
+  weight_kg:
+    v: '4.1'
+    unit: kg
+    src: gtech-web-orca-hard-floor-cleaner
+    loc: line 265, model line 259
+    quote: Weight     4.1kg
+    conf: high
+  battery:
+    v: Rechargeable Lithium-ion
+    src: gtech-web-orca-hard-floor-cleaner
+    loc: line 261, model line 259
+    quote: Battery Type     Rechargeable Lithium-ion
+    conf: high
+maintenance:
+- task: Flush the tubes and roller
+  steps:
+  - Run the self-cleaning function to flush the tubes with clean water and rinse the roller.
+  refs:
+  - src: gtech-wb-wd01-20240806180620
+    loc: line 196
+    quote: With a built-in self clean function, the Orca requires little maintenance. Clean water automatically flushes the inner tubes and the roller is rinsed to remove excess water and odours.

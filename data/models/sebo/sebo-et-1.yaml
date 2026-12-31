@@ -1,0 +1,70 @@
+kind: model
+id: sebo-et-1
+brand: sebo
+family: sebo-et-power-heads
+name: SEBO ET-1 Power Head
+model_number:
+  v: 9260AM
+  src: sebo-et-parts
+  quote: '#9260AM       ET-1 Arctic White                                                             #9260AM ET-1 Arctic White Power Head'
+  conf: high
+  loc: line 4
+type: power_head
+type_basis:
+  v: Power Head
+  src: sebo-et-manual
+  quote: '#9260AM       ET-1 Arctic White                                                             #9260AM ET-1 Arctic White Power Head'
+  conf: high
+  loc: line 416
+region: US/CA
+variants:
+- label: Arctic White, no foot switch
+  number:
+    v: 9260AM
+    src: sebo-et-parts
+    quote: '#9260AM       ET-1 Arctic White                                                             #9260AM ET-1 Arctic White Power Head'
+    conf: high
+    loc: line 4
+  color: null
+  ean: null
+specs: {}
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-et-parts
+    loc: line 11
+    quote: '                                                                                      132    104 5010AM     Brush roller, cpl.'
+    v: 5010AM
+    conf: high
+inherit_from_family: true
+sources:
+- sebo-et-manual
+- sebo-et-parts
+status: partial
+consumables:
+- kind: belt
+  name: Belt 333 3M HTD
+  part_number:
+    src: sebo-et-parts
+    loc: line 10
+    quote: '                                                                                             103 2923       Belt 333 3M HTDII-6'
+    v: '2923'
+    conf: high
+maintenance:
+- task: Clean the brush roller
+  steps:
+  - Disconnect the power head. Turn the roller by hand and pull out trapped hair and fibers.
+  refs:
+  - src: sebo-et-manual
+    loc: line 305
+    quote: Disconnect power head from power source before attempting to                                      19
+  - src: sebo-et-manual
+    loc: line 306
+    quote: clean the brush.
+  - src: sebo-et-manual
+    loc: line 307
+    quote: The brush should be cleaned regularly. Fibers and hair can be pulled
+  - src: sebo-et-manual
+    loc: line 309
+    quote: out of the brush while manually rotating the roller, or the roller can

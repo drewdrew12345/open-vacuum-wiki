@@ -1,0 +1,63 @@
+kind: model
+tier: A
+id: vacmaster-vjc507p
+brand: vacmaster
+name: Vacmaster VJC507P
+model_number:
+  v: VJC507P
+  src: vacmaster-vjc507p-oem-20261210
+  quote: '                   VJC507P'
+  conf: high
+  loc: line 11
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vjc507p-oem-20261210
+status: stub
+family: vacmaster-vjc507p-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Sleeve Filter
+  part_number:
+    src: vacmaster-vjc507p-oem-20261210
+    loc: line 542
+    quote: 12    Foam Sleeve Filter           VFF51                    1
+    v: VFF51
+    conf: high
+- kind: filter
+  name: Reusable Cloth Filter
+  part_number:
+    src: vacmaster-vjc507p-oem-20261210
+    loc: line 543
+    quote: 13    Reusable Cloth Filter        VRC5                     1
+    v: VRC5
+    conf: high
+- kind: bag
+  name: High efficiency dust filter bags 3-pack
+  part_number:
+    v: VHBS
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629383959, fit list
+    quote: VHBS
+    conf: high
+  replacement_name:
+    v: Vacmaster High Efficiency Dust Filter Bags 3-pack for 5-6 Gallon Wet/Dry Vacuums, Compatible with Shop-Vac®, VHBS
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629383959, fit list
+    quote: Vacmaster High Efficiency Dust Filter Bags 3-pack for 5-6 Gallon Wet/Dry Vacuums, Compatible with Shop-Vac®, VHBS
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vjc507p-oem-20261210
+    loc: line 482
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (ﬁg. 4)
+  - src: vacmaster-vjc507p-oem-20261210
+    loc: line 483
+    quote: 3. Allow filter to air dry before installing and using again.

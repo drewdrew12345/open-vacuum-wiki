@@ -1,0 +1,81 @@
+kind: model
+id: panasonic-mc-cg902
+brand: panasonic
+family: panasonic-canister
+name: Panasonic MC-CG902
+model_number:
+  v: MC-CG902
+  src: panasonic-mc-cg902-manual
+  loc: line 6
+  quote: '                                                             MC-CG902'
+  conf: high
+type: canister
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: Belt
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: panasonic-mc-cg902-manual
+    loc: line 495
+    quote: '                                                                    Belt (MC-V330B)'
+    v: MC-V330B
+    conf: high
+- kind: filter
+  name: Exhaust filter
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: panasonic-mc-cg902-manual
+    loc: line 541
+    quote: '                              Exhaust Filter (MC-V194H)                               Cord Rewind Bar'
+    v: MC-V194H
+    conf: high
+- kind: bag
+  name: Dust bag
+  bag_type: panasonic-c5
+  interval: null
+  part_number:
+    src: panasonic-mc-cg902-manual
+    loc: line 566
+    quote: '                        Sujetador de                   (MC-V150M)              la bolsa para polvo)'
+    v: MC-V150M
+    conf: high
+  type_code:
+    src: panasonic-mc-cg902-manual
+    loc: line 565
+    quote: '                        Porte-sac                     Dust Bag Type C5         Filtro (Detrás de'
+    v: C5
+    conf: high
+- kind: filter
+  name: Motor safety filter
+  standard_fit:
+    src: panasonic-mc-cg902-manual
+    loc: line 1709
+    quote: '                             ➢ Check motor safety filter'
+    v: motor safety filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Check the motor safety filter
+  steps:
+  - Inspect the motor safety filter periodically and clean it when dirty.
+  refs:
+  - src: panasonic-mc-cg902-manual
+    loc: line 1709
+    quote: '                             ➢ Check motor safety filter'
+  - src: panasonic-mc-cg902-manual
+    loc: line 1710
+    quote: '                               occasionally and clean when dirty.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- panasonic-mc-cg902-manual
+status: stub
+todo: []

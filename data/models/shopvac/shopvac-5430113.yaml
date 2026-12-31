@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: shopvac-5430113
+brand: shopvac
+name: Shop-Vac 6 Gallon 4.5 Peak HP Wet/Dry Vacuum
+model_number:
+  v: '5430113'
+  src: shopvac-5430113-oem-20261210
+  quote: 'Item: #5430113'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: shopvac-5430113-oem-20261210
+  loc: line 46, title and line 58
+  quote: 'Item: #5430113'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430113-oem-20261210
+- shopvac-5430113-manual-20261230
+status: stub
+family: shopvac-5430113-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: ft
+    src: shopvac-5430113-oem-20261210
+    loc: line 56, model line 46
+    quote: 'Cord Length: 10 Feet'
+    conf: high
+consumables:
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    src: shopvac-5430113-manual-20261230
+    loc: line 63
+    quote: '   Foam sleeve'
+    v: Foam sleeve
+    conf: high
+- kind: filter
+  name: Reusable dry filters
+  standard_fit:
+    src: shopvac-5430113-manual-20261230
+    loc: line 64
+    quote: '   Reusable Dry Filters'
+    v: Reusable Dry Filters
+    conf: high
+maintenance:
+- task: Clean the foam sleeve
+  steps:
+  - Unplug the vacuum and lift off the tank cover. Turn the cover upside down and slide the foam sleeve off the cage.
+  - Shake out loose dirt. If needed, rinse the sleeve from the inside under running water for one to two minutes. Replace it if torn.
+  - Before dry pickup or storage, clean and dry the inside of the tank and the underside of the cover. Clean the filters and let them dry completely.
+  refs:
+  - src: shopvac-5430113-manual-20261230
+    loc: line 382
+    quote: 36. To clean the foam sleeve, disconnect the plug from        SHUT OFF
+  - src: shopvac-5430113-manual-20261230
+    loc: line 383
+    quote: the wall outlet. Remove the tank cover and place the          42. The vacuum is equipped with an automatic suction
+  - src: shopvac-5430113-manual-20261230
+    loc: line 384
+    quote: cover in an upside-down position. Remove foam sleeve by       shut-off that operates when picking up liquids. As the
+  - src: shopvac-5430113-manual-20261230
+    loc: line 385
+    quote: sliding it up and off the lid cage.                           level of the liquid rises in the tank, an internal float rises
+  - src: shopvac-5430113-manual-20261230
+    loc: line 386
+    quote: 37. Shake excess debris off of the foam sleeve with a         until it seats itself against a seal at the intake of the
+  - src: shopvac-5430113-manual-20261230
+    loc: line 387
+    quote: rapid up and down movement.                                   motor, shutting off suction. When this happens, the
+  - src: shopvac-5430113-manual-20261230
+    loc: line 389
+    quote: 38. Hold foam sleeve under running water for a minute or      the suction is drastically reduced. If this occurs, turn unit
+  - src: shopvac-5430113-manual-20261230
+    loc: line 390
+    quote: two, rinsing from the inside of the filter. A water wash is   off immediately. Failure to turn unit off after float rises
+  - src: shopvac-5430113-manual-20261230
+    loc: line 391
+    quote: not always required, depending on the condition of the        and shuts off suction will result in extensive damage to
+  - src: shopvac-5430113-manual-20261230
+    loc: line 392
+    quote: foam sleeve.                                                  the motor. To continue use, empty the liquid waste from
+  - src: shopvac-5430113-manual-20261230
+    loc: line 394
+    quote: 39. Check the filter for tears. If any are found, replace
+  - src: shopvac-5430113-manual-20261230
+    loc: line 395
+    quote: 'with a new filter.                                            NOTE: IF ACCIDENTALLY TIPPED OVER, THE'
+  - src: shopvac-5430113-manual-20261230
+    loc: line 360
+    quote: FIGURE 17                                                     34. Before storing the vacuum cleaner or using for dry
+  - src: shopvac-5430113-manual-20261230
+    loc: line 361
+    quote: 28. When secured in place, expand the filter bag and          pick up, clean and dry the interior of the tank and the
+  - src: shopvac-5430113-manual-20261230
+    loc: line 362
+    quote: position around the inside of the tank. Replace tank cover.   underside of the tank cover. Clean and allow the filters
+  - src: shopvac-5430113-manual-20261230
+    loc: line 363
+    quote: '                                                              to dry completely.'

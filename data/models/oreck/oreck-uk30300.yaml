@@ -1,0 +1,73 @@
+kind: model
+tier: A
+id: oreck-uk30300
+brand: oreck
+name: Oreck UK30300 Conquer
+model_number:
+  v: UK30300
+  src: oreck-product-user-guides-20261211
+  loc: line 53
+  quote: Elevate Conquer Upright UK30300
+  conf: high
+type: upright
+sources:
+- oreck-parts-diagrams-evacuumsandmore
+- oreck-product-user-guides-20261211
+- oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+status: stub
+type_basis:
+  v: Upright
+  src: oreck-product-user-guides-20261211
+  loc: line 53
+  quote: Elevate Conquer Upright UK30300
+  conf: high
+family: oreck-uk30300-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Standard filtration bag
+  part_number:
+    src: oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+    loc: line 145
+    quote: '                                             AK1CC6 - Standard, AK1CC6A -                                                      8'
+    v: AK1CC6
+    conf: high
+- kind: bag
+  name: Allergen filtration bag
+  part_number:
+    src: oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+    loc: line 145
+    quote: '                                             AK1CC6 - Standard, AK1CC6A -                                                      8'
+    v: AK1CC6A
+    conf: high
+- kind: bag
+  name: HEPA filtration bag
+  part_number:
+    src: oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+    loc: line 148
+    quote: ELEVATE                                      Allergen, and AK1CC6H -HEPA                                                                                           the lower tube out of the fan
+    v: AK1CC6H
+    conf: high
+- kind: belt
+  name: Endurolife belt
+  standard_fit:
+    src: oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+    loc: line 200
+    quote: '                                                                                                                                                                             with the Endurolife Belt, which is'
+    v: Endurolife Belt
+    conf: high
+maintenance:
+- task: Change the filtration bag
+  steps:
+  - Fit a new bag when debris reaches the maximum fill line.
+  refs:
+  - src: oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+    loc: line 196
+    quote: '                                       change the filtration bag when the'
+  - src: oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+    loc: line 197
+    quote: '                                       contents reach the MAXIMUM FILL'
+  - src: oreck-p4-964a00255-r1-oreckelevateconquer-mnl
+    loc: line 198
+    quote: '                                       LINE. Overloading may result in loss'

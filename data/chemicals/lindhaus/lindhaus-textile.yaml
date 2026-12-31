@@ -1,0 +1,28 @@
+kind: chemical
+id: lindhaus-textile
+brand: lindhaus
+name: Lindhaus Textile
+consumable_kind: extraction_detergent
+method:
+- method: water_rinse_extraction
+  via: native
+  basis: oem_term
+  claim:
+    v: detergent for injection/extraction washing of upholstery, carpets and rugs
+    src: lindhaus-us-textile
+    loc: p.1
+    quote: detergent for injection/extraction washing of upholstery, carpets and rugs
+    conf: high
+  oem_term: injection/extraction
+  heated: null
+heat: null
+chemical_for:
+- target: water_rinse_extraction
+  ref:
+    src: lindhaus-us-textile
+    loc: p.1
+    quote: detergent for injection/extraction washing of upholstery, carpets and rugs
+region: US
+notes: []
+sources:
+- lindhaus-us-textile

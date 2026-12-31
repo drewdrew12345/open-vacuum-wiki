@@ -1,0 +1,174 @@
+kind: model
+id: sebo-dart
+brand: sebo
+family: sebo-dart
+name: SEBO Dart
+model_number:
+  v: 9855AM
+  src: sebo-dart-parts
+  quote: '                                                                                         9855AM DART Arctic White (White/Dark Blue)'
+  conf: high
+  loc: line 4
+type: upright
+region: US/CA
+variants:
+- label: Arctic White (White/Dark Blue)
+  number:
+    v: 9855AM
+    src: sebo-dart-parts
+    quote: '                                                                                         9855AM DART Arctic White (White/Dark Blue)'
+    conf: high
+    loc: line 4
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-dart-manual
+- sebo-dart-parts
+status: full
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  part_number:
+    v: 7012AM
+    src: sebo-dart-parts
+    loc: line 18
+    quote: '                                                                                           13 7012AM     Pre-motor filter'
+    conf: high
+- kind: bag
+  name: AeraPure filter bag
+  part_number:
+    v: 7029AM
+    src: sebo-dart-parts
+    loc: line 28
+    quote: '                                                                                           22 7029AM     AeraPure™ filter bag'
+    conf: high
+- kind: filter
+  name: Exhaust filter (marine blue)
+  part_number:
+    v: 7095ER08
+    src: sebo-dart-parts
+    loc: line 30
+    quote: '                                                                                           24 7095ER08 Exhaust filter, marine blue'
+    conf: high
+- kind: belt
+  name: Power head belt
+  part_number:
+    v: '2923'
+    src: sebo-dart-parts
+    loc: line 89
+    quote: '                                                   103   2923       Belt 333 3M HTDII-6'
+    conf: high
+parts:
+- name: Complete brush roller
+  category: brush_roll
+  part_number:
+    v: 5010AM
+    src: sebo-dart-parts
+    loc: line 90
+    quote: '                                                   104   5010AM     Brush roller, cpl.'
+    conf: high
+maintenance:
+- task: Change the pre-motor filter
+  steps:
+  - Replace the pre-motor filter after using 10 to 20 bags. Do not wash the filters or reuse bags.
+  refs:
+  - src: sebo-dart-manual
+    loc: line 573
+    quote: 'After 10 to 20 bags have been used, change the pre-motor filter               Part # 7012AM'
+  - src: sebo-dart-manual
+    loc: line 123
+    quote: 13. Do not re-use filter bags or wash the filters.                  30. Any other servicing should be performed by an authorized
+- task: Check the exhaust filter
+  steps:
+  - Unplug the vacuum before removing any parts. Change the exhaust filter after about 15 to 20 bags, or sooner if it gets very dirty or clogged.
+  refs:
+  - src: sebo-dart-manual
+    loc: line 541
+    quote: '         Always unplug vacuum from outlet'
+  - src: sebo-dart-manual
+    loc: line 543
+    quote: '         before dismantling any part of machine!                                                  7'
+  - src: sebo-dart-manual
+    loc: line 587
+    quote: The exhaust filter (12) needs to be changed when it becomes
+  - src: sebo-dart-manual
+    loc: line 588
+    quote: extremely dirty or clogged with dust, or after approximately 15 to
+  - src: sebo-dart-manual
+    loc: line 589
+    quote: 20 filter bags have been used. To remove the exhaust filter, set the
+specs:
+  motor_power_w:
+    v: '1000'
+    unit: W
+    src: sebo-dart-manual
+    loc: line 54
+    quote: '    Vacuum motor                           1000 Watts                       Brush motor                 175 Watts, 1.6 Amps'
+    conf: high
+  brush_motor_w:
+    v: '175'
+    unit: W
+    src: sebo-dart-manual
+    loc: line 54
+    quote: '    Vacuum motor                           1000 Watts                       Brush motor                 175 Watts, 1.6 Amps'
+    conf: high
+  water_lift_in:
+    v: '90'
+    unit: in
+    src: sebo-dart-manual
+    loc: line 55
+    quote: '    Water lift (at motor)                  90 inches                        Width                       12 inches'
+    conf: high
+    note: Measured at the motor.
+  width_in:
+    v: '12'
+    unit: in
+    src: sebo-dart-manual
+    loc: line 55
+    quote: '    Water lift (at motor)                  90 inches                        Width                       12 inches'
+    conf: high
+    note: Power head width.
+  airflow_cfm:
+    v: '102'
+    unit: CFM
+    src: sebo-dart-manual
+    loc: line 56
+    quote: '    Airflow (at motor)                     102 CFM                          Brush Speed                 2700 RPM'
+    conf: high
+    note: Measured at the motor.
+  brush_rpm:
+    v: '2700'
+    unit: RPM
+    src: sebo-dart-manual
+    loc: line 56
+    quote: '    Airflow (at motor)                     102 CFM                          Brush Speed                 2700 RPM'
+    conf: high
+  bag_capacity:
+    v: '.92'
+    unit: gal
+    src: sebo-dart-manual
+    loc: line 57
+    quote: '    Filter bag capacity                    .92 gallon                       Brush roller                Replaceable'
+    conf: high
+  sound_dba:
+    v: '68'
+    unit: dBA
+    src: sebo-dart-manual
+    loc: line 58
+    quote: '    Sound level                            68 dBA                           Brush drive                 Toothed belt with electronic overload'
+    conf: high
+  weight_lb:
+    v: '15.4'
+    unit: lb
+    src: sebo-dart-manual
+    loc: line 59
+    quote: '    Weight                                 15.4 lbs                                                     protection'
+    conf: high
+  cord_length_ft:
+    v: '31'
+    unit: ft
+    src: sebo-dart-manual
+    loc: line 60
+    quote: '    Cord length                            31 feet'
+    conf: high

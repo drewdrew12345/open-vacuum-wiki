@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: bissell-4275
+brand: bissell
+name: BISSELL CrossWave HydroScrub 4275
+model_number:
+  v: '4275'
+  src: bissell-wb-us-guide-4275-20261109
+  loc: line 7
+  quote: 4275 SERIES
+  conf: medium
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: MULTI-SURFACE HARD FLOOR CLEANER
+  src: bissell-wb-us-guide-4275-20261109
+  loc: lines 7 and 6
+  quote: 4275 SERIES
+  conf: high
+sources:
+- bissell-wb-us-guide-4275-20261109
+status: stub
+family: bissell-4275-family
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    v: Filter
+    src: bissell-wb-us-guide-4275-20261109
+    loc: line 421
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+    conf: high
+  interval:
+    v: every 3 months
+    src: bissell-wb-us-guide-4275-20261109
+    loc: line 422
+    quote: Replace filter every 3 months.
+    conf: high
+maintenance:
+- task: Clean the filter after every use
+  steps:
+  - Empty and rinse the dirty tank. Lift the filter by its tabs and remove trapped debris.
+  - Wash the filter, foam layer and tank lid with mild detergent in warm water. Let them dry completely. Replace the filter every three months.
+  refs:
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 421
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 422
+    quote: Replace filter every 3 months.
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 427
+    quote: ' 1. Empty and rinse dirty tank           2. Open and then wash the            3. To remove brush roll'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 428
+    quote: ' (pg 8). Remove filter from top          filter, foam layer, and dirty tank   window, press button on'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 429
+    quote: ' of tank by grabbing tabs on             lid with warm water and mild         window and rotate window'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 430
+    quote: ' filter and lifting up. Remove           detergent. Remove debris from        outward and away from'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 431
+    quote: ' any debris from under filter.           dirty tank cover.                    machine.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 436
+    quote: ' 4. Wash brush roll and window           5. Remove machine from dock          6. Allow parts to dry'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 437
+    quote: ' with water and mild detergent.          to wipe out tray. Do not rinse       completely before installing.'
+- task: Clean up after Power Mop mode
+  steps:
+  - Release the window and wash it and the roll in water with mild detergent.
+  - Wipe the dock tray without rinsing it. Keep water out of the charging plug. Allow 24 hours for drying and refit only when fully dry.
+  refs:
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 298
+    quote: cleaning. After Power Mop Mode, parts need to dry for 24 hours or until completely dry.
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 427
+    quote: ' 1. Empty and rinse dirty tank           2. Open and then wash the            3. To remove brush roll'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 428
+    quote: ' (pg 8). Remove filter from top          filter, foam layer, and dirty tank   window, press button on'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 429
+    quote: ' of tank by grabbing tabs on             lid with warm water and mild         window and rotate window'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 430
+    quote: ' filter and lifting up. Remove           detergent. Remove debris from        outward and away from'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 436
+    quote: ' 4. Wash brush roll and window           5. Remove machine from dock          6. Allow parts to dry'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 437
+    quote: ' with water and mild detergent.          to wipe out tray. Do not rinse       completely before installing.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 438
+    quote: '                                         tray to avoid water entering'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 439
+    quote: '                                         charging plug.'

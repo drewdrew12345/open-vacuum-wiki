@@ -1,0 +1,93 @@
+kind: model
+tier: A
+id: eufy-clean-l50-ses
+brand: eufy
+name: eufy Clean L50 SES
+model_number:
+  v: T2275
+  src: eufy-clean-l50-ses-manual-en
+  loc: line 1
+  quote: '  T2275'
+  conf: high
+type: robot
+type_basis:
+  quote: '  T2275'
+  src: eufy-clean-l50-ses-manual-en
+  loc: lines 1 and 301
+  v: robot
+  conf: high
+sources:
+- eufy-clean-l50-ses-manual-en
+specs:
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 665
+    quote: '                                                                              14.4VDC, Rated Capacity: 2500 mAh,'
+    conf: high
+  battery:
+    v: '2500'
+    unit: mAh
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 665
+    quote: '                                                                              14.4VDC, Rated Capacity: 2500 mAh,'
+    conf: high
+  battery_wh:
+    v: '36'
+    unit: Wh
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 667
+    quote: '                                                                              36Wh / Normal Capacity: 2600mAh'
+    conf: high
+  bin_capacity:
+    v: '350'
+    unit: ml
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 669
+    quote: '                                       Dust Box Capacity                      350ml'
+    conf: high
+status: stub
+family: eufy-clean-l50-ses-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 435
+    quote: '             Filter              Once a week                  Every 3 months'
+    v: Filter
+    conf: high
+  interval:
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 435
+    quote: '             Filter              Once a week                  Every 3 months'
+    v: 3 months
+    conf: high
+- kind: bag
+  name: Disposable dust bag
+  standard_fit:
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 89
+    quote: '                                                                          Disposable dust bag'
+    v: Disposable dust bag
+    conf: high
+  interval:
+    src: eufy-clean-l50-ses-manual-en
+    loc: line 432
+    quote: '             Dust Bag            Timely check if it is full   Every 2 months'
+    v: 2 months
+    conf: high
+maintenance:
+- task: Maintain the filter and rolling brush
+  steps:
+  - Clean the filter weekly and replace it every three months. Clean the rolling brush weekly and replace it every six to twelve months.
+  refs:
+  - src: eufy-clean-l50-ses-manual-en
+    loc: line 435
+    quote: '             Filter              Once a week                  Every 3 months'
+  - src: eufy-clean-l50-ses-manual-en
+    loc: line 444
+    quote: '             Rolling Brush       Once a week                  Every 6-12 months'

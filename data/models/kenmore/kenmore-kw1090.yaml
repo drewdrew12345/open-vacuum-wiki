@@ -1,0 +1,56 @@
+kind: model
+id: kenmore-kw1090
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW1090
+model_number:
+  v: KW1090
+  src: kenmore-kw1090-manual
+  quote: 'Model/Modelo/Modèle: KW1090'
+  conf: high
+  loc: line 16
+type: carpet_cleaner
+subtype: portable_spot
+region: US/CA
+variants: []
+specs:
+  battery_system:
+    src: kenmore-kw1090-manual
+    loc: line 116
+    quote: • Do not use or store near          • For use only with LB1024 battery
+    v: LB1024
+    conf: high
+    note: Battery model specified by the guide. The order number is listed separately.
+consumables: []
+parts:
+- category: battery
+  name: Battery Pack
+  part_number:
+    src: kenmore-kw1090-manual
+    loc: line 279
+    quote: Battery Pack              561116109       561116109
+    v: '561116109'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - Rinse the dirty water tank with clean water after every use.
+  refs:
+  - src: kenmore-kw1090-manual
+    loc: line 651
+    quote: properly, rinse out the dirty water     3. Empty the tank into a sink
+  - src: kenmore-kw1090-manual
+    loc: line 652
+    quote: tank with clean water after each           or toilet. Rinse the tank
+  - src: kenmore-kw1090-manual
+    loc: line 653
+    quote: use.                                       thoroughly with clean water.
+inherit_from_family: false
+sources:
+- kenmore-kw1090-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

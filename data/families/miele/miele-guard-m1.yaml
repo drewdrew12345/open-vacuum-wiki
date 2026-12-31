@@ -1,0 +1,613 @@
+kind: family
+id: miele-guard-m1
+brand: miele
+name: Guard M1
+type: canister
+years: null
+summary: Miele Guard M1 canister vacuums. The models share a manual. Check the model page for the accessories supplied with your vacuum.
+models:
+- miele-guard-m1
+- miele-guard-m1-cat-and-dog
+- miele-guard-m1-parquet-xl
+covered_model_numbers: []
+specs: {}
+consumables:
+- kind: filter
+  name: Motor protection filter
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: Motor protection filter
+    conf: high
+    src: miele-guard-m1-manual
+    loc: line 778
+    quote: '                                          - Motor protection filter'
+- kind: filter
+  name: HEPA AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id001
+    v: SF-HA 50
+    src: miele-guard-m1-manual
+    loc: line 1199
+    quote: '                                            (SF-HA 50)'
+    conf: medium
+  interval:
+    v: 50 operating hours
+    src: miele-guard-m1-manual
+    loc: line 895
+    quote: '  pieces.                                     prox. 50 operating hours. This is equal'
+    conf: high
+    note: Approximate interval, about a year at average use.
+- kind: filter
+  name: Active AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id002
+    v: SF-AA 50
+    src: miele-guard-m1-manual
+    loc: line 1193
+    quote: Mattress tool (SMD 10)                      (SF-AA 50)
+    conf: medium
+  interval:
+    v: 50 operating hours
+    src: miele-guard-m1-manual
+    loc: line 895
+    quote: '  pieces.                                     prox. 50 operating hours. This is equal'
+    conf: high
+    note: Approximate interval, about a year at average use.
+- kind: filter
+  name: AirClean Plus 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id003
+    v: SF-AP 50
+    src: miele-guard-m1-manual
+    loc: line 1183
+    quote: For vacuuming upholstery, mattresses        (SF-AP 50)
+    conf: medium
+  interval:
+    v: 50 operating hours
+    src: miele-guard-m1-manual
+    loc: line 895
+    quote: '  pieces.                                     prox. 50 operating hours. This is equal'
+    conf: high
+    note: Approximate interval, about a year at average use.
+- kind: filter
+  name: Silence AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id004
+    v: SF-SA 50
+    src: miele-guard-m1-manual
+    loc: line 1188
+    quote: '                                            (SF-SA 50)'
+    conf: medium
+  interval:
+    v: 50 operating hours
+    src: miele-guard-m1-manual
+    loc: line 895
+    quote: '  pieces.                                     prox. 50 operating hours. This is equal'
+    conf: high
+    note: Approximate interval, about a year at average use.
+parts:
+- name: TurboTeQ Turbobrush
+  category: floor_tool
+  part_number:
+    v: STB 305-3
+    src: miele-guard-m1-manual
+    loc: line 1148
+    quote: '                                           TurboTeQ Turbobrush (STB 305-3)'
+    conf: high
+  notes: Optional accessory.
+- name: Handheld Turbobrush Mini
+  category: attachment
+  part_number:
+    v: STB 101
+    src: miele-guard-m1-manual
+    loc: line 1182
+    quote: Handheld Turbobrush Mini (STB 101)          AirClean Plus 50 exhaust filter
+    conf: high
+  notes: Optional accessory.
+- name: Universal brush
+  category: attachment
+  part_number:
+    v: SUB 20
+    src: miele-guard-m1-manual
+    loc: line 1186
+    quote: Universal brush (SUB 20)
+    conf: high
+  notes: Optional accessory.
+- name: Radiator brush
+  category: attachment
+  part_number:
+    v: SHB 30
+    src: miele-guard-m1-manual
+    loc: line 1189
+    quote: Radiator brush (SHB 30)                     For a significant reduction in noise while
+    conf: high
+  notes: Optional accessory.
+- name: Mattress tool
+  category: attachment
+  part_number:
+    v: SMD 10
+    src: miele-guard-m1-manual
+    loc: line 1193
+    quote: Mattress tool (SMD 10)                      (SF-AA 50)
+    conf: high
+  notes: Optional accessory.
+- name: XL upholstery nozzle
+  category: attachment
+  part_number:
+    v: SPD 20
+    src: miele-guard-m1-manual
+    loc: line 1208
+    quote: XL upholstery nozzle (SPD 20)               50 exhaust filter with an AirClean ex-
+    conf: high
+  notes: Optional accessory.
+- name: Comfort handle with lighting
+  category: attachment
+  part_number:
+    v: SGC 20
+    src: miele-guard-m1-manual
+    loc: line 1216
+    quote: Comfort handle with lighting (SGC 20)
+    conf: high
+  notes: Optional accessory.
+- name: HEPA AirClean 50 exhaust filter
+  category: filter
+  part_number: *id001
+- name: Active AirClean 50 exhaust filter
+  category: filter
+  part_number: *id002
+- name: AirClean Plus 50 exhaust filter
+  category: filter
+  part_number: *id003
+- name: Silence AirClean 50 exhaust filter
+  category: filter
+  part_number: *id004
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: null
+  wand_to_tool: null
+  power_nozzle_connection: null
+  notes: Miele does not specify the hose or wand connector diameter in this manual.
+issues:
+- symptom: Vacuum switches itself off (overheating)
+  causes:
+  - cause: An object blocking the suction wand
+    fix: Clear the blockage after unplugging the vacuum.
+  - cause: Full FilterBag or bag pores clogged with fine dust
+    fix: Fit a new FilterBag.
+  - cause: Heavily soiled motor-protection or exhaust filter
+    fix: Replace the filter(s).
+  notes: Switch off and unplug the vacuum immediately. After correcting the cause, let it cool for about 20–30 minutes before restarting.
+  refs:
+  - src: miele-guard-m1-manual
+    loc: line 1113
+    quote: The vacuum cleaner         A temperature limiter switches the vacuum cleaner off
+  - src: miele-guard-m1-manual
+    loc: line 1114
+    quote: turns off automatically.   automatically if it gets too hot.
+  - src: miele-guard-m1-manual
+    loc: line 1115
+    quote: '                           This can occur if, for instance, large objects block the'
+  - src: miele-guard-m1-manual
+    loc: line 1116
+    quote: '                           suction wand or when the FilterBag is full or contains'
+  - src: miele-guard-m1-manual
+    loc: line 1117
+    quote: '                           particles of fine dust. A heavily soiled motor protec-'
+  - src: miele-guard-m1-manual
+    loc: line 1118
+    quote: '                           tion filter or exhaust filter can also be the cause of'
+  - src: miele-guard-m1-manual
+    loc: line 1119
+    quote: '                           overheating.'
+  - src: miele-guard-m1-manual
+    loc: line 1120
+    quote: '                            Switch the vacuum cleaner off immediately using'
+  - src: miele-guard-m1-manual
+    loc: line 1121
+    quote: '                             the On/Off footswitch . Unplug the vacuum'
+  - src: miele-guard-m1-manual
+    loc: line 1122
+    quote: '                             cleaner from the electrical socket.'
+  - src: miele-guard-m1-manual
+    loc: line 1123
+    quote: '                           After removing the cause of the fault, wait for approxi-'
+  - src: miele-guard-m1-manual
+    loc: line 1124
+    quote: '                           mately 20–30 minutes to allow the vacuum cleaner to'
+  - src: miele-guard-m1-manual
+    loc: line 1125
+    quote: '                           cool down. It can then be turned on again.'
+- symptom: Bag indicator shows 'full' but the bag is nearly empty (or the reverse)
+  causes:
+  - cause: Fine dust such as flour or plaster blocks the bag pores.
+    fix: Replace the bag even if it looks nearly empty.
+  - cause: Hair or lint can fill the bag before the indicator reacts.
+    fix: Check the bag itself when vacuuming a lot of hair or lint.
+  refs:
+  - src: miele-guard-m1-manual
+    loc: line 448
+    quote: However, if the vacuum cleaner has
+  - src: miele-guard-m1-manual
+    loc: line 449
+    quote: been used to vacuum up fine dust, such
+  - src: miele-guard-m1-manual
+    loc: line 450
+    quote: as saw dust, sand, plaster dust, or flour,
+  - src: miele-guard-m1-manual
+    loc: line 451
+    quote: the pores of the FilterBag will become
+  - src: miele-guard-m1-manual
+    loc: line 452
+    quote: blocked very quickly.
+  - src: miele-guard-m1-manual
+    loc: line 453
+    quote: The indicator will indicate that the Fil-
+  - src: miele-guard-m1-manual
+    loc: line 454
+    quote: terBag is “full” even when it is not. The
+  - src: miele-guard-m1-manual
+    loc: line 455
+    quote: FilterBag must be replaced if this is the
+  - src: miele-guard-m1-manual
+    loc: line 456
+    quote: case.
+  - src: miele-guard-m1-manual
+    loc: line 457
+    quote: If, on the other hand, you vacuum up a          Press the release buttons at the side
+  - src: miele-guard-m1-manual
+    loc: line 458
+    quote: significant amount of hair, carpet lint,         of the hose connector, and remove
+  - src: miele-guard-m1-manual
+    loc: line 459
+    quote: etc., the FilterBag will be full to bursting     the hose from the suction opening.
+  - src: miele-guard-m1-manual
+    loc: line 460
+    quote: before the indicator reacts.
+maintenance:
+- task: Change the FilterBag
+  interval: null
+  parts_needed:
+  - FilterBag
+  steps:
+  - Unplug the vacuum. Press both hose release buttons and remove the hose. Open the dust compartment lid fully.
+  - Pull out the bag by the grip. Insert a folded replacement all the way into the raised holder. Check that both sides of the collar are in their guides.
+  - Close the lid until it clicks without trapping the bag. Reconnect the hose until it clicks.
+  refs:
+  - src: miele-guard-m1-manual
+    loc: line 103
+    quote: ' Always disconnect the vacuum cleaner from the power'
+  - src: miele-guard-m1-manual
+    loc: line 104
+    quote: ' supply when you have finished using it, before changing'
+  - src: miele-guard-m1-manual
+    loc: line 105
+    quote: ' any accessories, and before performing cleaning, care,'
+  - src: miele-guard-m1-manual
+    loc: line 106
+    quote: ' and troubleshooting. Remove the electrical plug from the'
+  - src: miele-guard-m1-manual
+    loc: line 107
+    quote: ' socket.'
+  - src: miele-guard-m1-manual
+    loc: line 842
+    quote: '                                              Pull the FilterBag out of the FilterBag'
+  - src: miele-guard-m1-manual
+    loc: line 843
+    quote:  Press the release buttons at the side        holder by the grip.
+  - src: miele-guard-m1-manual
+    loc: line 844
+    quote: '  of the hose connector and pull the         The brown catch element prevents the'
+  - src: miele-guard-m1-manual
+    loc: line 845
+    quote: '  hose connector out of the suction          dust compartment lid from closing'
+  - src: miele-guard-m1-manual
+    loc: line 846
+    quote: '  opening.                                   when there is no FilterBag inserted.'
+  - src: miele-guard-m1-manual
+    loc: line 860
+    quote:  Press the release button on the re-
+  - src: miele-guard-m1-manual
+    loc: line 861
+    quote: '  cessed grip and raise the dust com-'
+  - src: miele-guard-m1-manual
+    loc: line 862
+    quote: '  partment lid as far as it will go.'
+  - src: miele-guard-m1-manual
+    loc: line 863
+    quote: While the dust compartment lid is open,       Insert the new FilterBag into the
+  - src: miele-guard-m1-manual
+    loc: line 864
+    quote: the brown catch element lifts up auto-         raised FilterBag holder as far as it will
+  - src: miele-guard-m1-manual
+    loc: line 865
+    quote: matically so that the FilterBag can be re-     go. Leave the FilterBag folded up
+  - src: miele-guard-m1-manual
+    loc: line 866
+    quote: moved.                                         when you take it out of the packet.
+  - src: miele-guard-m1-manual
+    loc: line 867
+    quote: '                                             Make sure that the collar of the Fil-'
+  - src: miele-guard-m1-manual
+    loc: line 868
+    quote: '                                             terBag is fully inserted into the guide'
+  - src: miele-guard-m1-manual
+    loc: line 869
+    quote: '                                             on both sides.'
+  - src: miele-guard-m1-manual
+    loc: line 873
+    quote: The brown catch element closes and
+  - src: miele-guard-m1-manual
+    loc: line 874
+    quote: clicks into position.
+  - src: miele-guard-m1-manual
+    loc: line 875
+    quote:  Close the dust compartment lid se-
+  - src: miele-guard-m1-manual
+    loc: line 877
+    quote: '  curely, making sure it clicks into posi-'
+  - src: miele-guard-m1-manual
+    loc: line 878
+    quote: '  tion. Take care not to trap the Fil-'
+  - src: miele-guard-m1-manual
+    loc: line 879
+    quote: '  terBag when doing so.'
+  - src: miele-guard-m1-manual
+    loc: line 891
+    quote:  Insert the hose connector into the          c Silence AirClean 50 (gray)
+  - src: miele-guard-m1-manual
+    loc: line 892
+    quote: '  suction opening on the vacuum               d Active AirClean 50 (black)'
+  - src: miele-guard-m1-manual
+    loc: line 893
+    quote: '  cleaner until it clicks into position. To   e HEPA AirClean 50 (white)'
+- task: Replace the motor protection filter
+  interval: null
+  parts_needed:
+  - Motor protection filter
+  steps:
+  - Unplug the vacuum. Open the lid and remove the bag. Lift the filter frame until it clicks and take out the old motor protection filter.
+  - Install a new filter, close the frame and insert the bag until the catch closes. Close the lid without trapping the bag.
+  refs:
+  - src: miele-guard-m1-manual
+    loc: line 103
+    quote: ' Always disconnect the vacuum cleaner from the power'
+  - src: miele-guard-m1-manual
+    loc: line 104
+    quote: ' supply when you have finished using it, before changing'
+  - src: miele-guard-m1-manual
+    loc: line 105
+    quote: ' any accessories, and before performing cleaning, care,'
+  - src: miele-guard-m1-manual
+    loc: line 106
+    quote: ' and troubleshooting. Remove the electrical plug from the'
+  - src: miele-guard-m1-manual
+    loc: line 107
+    quote: ' socket.'
+  - src: miele-guard-m1-manual
+    loc: line 1013
+    quote: Replacing the motor protection filter
+  - src: miele-guard-m1-manual
+    loc: line 1014
+    quote: (if necessary)                                  Before closing the dust compartment
+  - src: miele-guard-m1-manual
+    loc: line 1016
+    quote:  Open the dust compartment lid.                terBag has been inserted and the
+  - src: miele-guard-m1-manual
+    loc: line 1017
+    quote:  Pull the FilterBag out by the grip on         catch element is closed.
+  - src: miele-guard-m1-manual
+    loc: line 1018
+    quote: '  the holder.'
+  - src: miele-guard-m1-manual
+    loc: line 1019
+    quote: '                                                Close the dust compartment lid se-'
+  - src: miele-guard-m1-manual
+    loc: line 1020
+    quote: '                                                 curely, making sure it clicks into posi-'
+  - src: miele-guard-m1-manual
+    loc: line 1021
+    quote: '                                                 tion. Take care not to trap the Fil-'
+  - src: miele-guard-m1-manual
+    loc: line 1022
+    quote: '                                                 terBag when doing so.'
+  - src: miele-guard-m1-manual
+    loc: line 1032
+    quote:  Lift up the filter frame until it clicks
+  - src: miele-guard-m1-manual
+    loc: line 1033
+    quote: '  and remove the old motor protection'
+  - src: miele-guard-m1-manual
+    loc: line 1034
+    quote: '  filter.'
+  - src: miele-guard-m1-manual
+    loc: line 1035
+    quote:  Replace with a new motor protection
+  - src: miele-guard-m1-manual
+    loc: line 1036
+    quote: '  filter.'
+  - src: miele-guard-m1-manual
+    loc: line 1037
+    quote:  Close the filter frame.
+  - src: miele-guard-m1-manual
+    loc: line 1038
+    quote:  Insert the FilterBag into the holder
+  - src: miele-guard-m1-manual
+    loc: line 1039
+    quote: '  until the catch element is firmly'
+  - src: miele-guard-m1-manual
+    loc: line 1040
+    quote: '  closed.'
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - HEPA AirClean 50 exhaust filter
+  - Active AirClean 50 exhaust filter
+  - AirClean Plus 50 exhaust filter
+  - Silence AirClean 50 exhaust filter
+  steps:
+  - Unplug the vacuum. Use only one exhaust filter at a time. Open the dust compartment lid.
+  - For a plain AirClean filter, release and open the grille. Lift out the used filter by a clean section, insert the new filter and close the grille.
+  - For AirClean Plus 50, Silence AirClean 50, Active AirClean 50 or HEPA AirClean 50, lift out the old filter and press the new one into place. To track changes in the Miele app, scan the QR code on the filter packaging and enter the start date.
+  - Check that the bag is in place and its catch is closed before closing the lid.
+  refs:
+  - src: miele-guard-m1-manual
+    loc: line 103
+    quote: ' Always disconnect the vacuum cleaner from the power'
+  - src: miele-guard-m1-manual
+    loc: line 104
+    quote: ' supply when you have finished using it, before changing'
+  - src: miele-guard-m1-manual
+    loc: line 105
+    quote: ' any accessories, and before performing cleaning, care,'
+  - src: miele-guard-m1-manual
+    loc: line 106
+    quote: ' and troubleshooting. Remove the electrical plug from the'
+  - src: miele-guard-m1-manual
+    loc: line 107
+    quote: ' socket.'
+  - src: miele-guard-m1-manual
+    loc: line 934
+    quote: '                  1                        Changing the AirClean Plus 50,'
+  - src: miele-guard-m1-manual
+    loc: line 935
+    quote: '                                           Silence AirClean 50, Active AirClean'
+  - src: miele-guard-m1-manual
+    loc: line 936
+    quote: '                                           50, and HEPA AirClean 50 exhaust fil-'
+  - src: miele-guard-m1-manual
+    loc: line 937
+    quote: '                                           ters'
+  - src: miele-guard-m1-manual
+    loc: line 939
+    quote:  Press the release catch on the filter     Do not use more than one exhaust
+  - src: miele-guard-m1-manual
+    loc: line 940
+    quote: '  grille and open the grille.               filter at a time.'
+  - src: miele-guard-m1-manual
+    loc: line 941
+    quote:  Grasp the used AirClean exhaust filter    Open the dust compartment lid.
+  - src: miele-guard-m1-manual
+    loc: line 942
+    quote: '  by one of the clean, unsoiled sections'
+  - src: miele-guard-m1-manual
+    loc: line 943
+    quote: '  and take it out.                         If you wish to install an AirClean ex-'
+  - src: miele-guard-m1-manual
+    loc: line 944
+    quote: '                                           haust filter, see “Replacing one type of'
+  - src: miele-guard-m1-manual
+    loc: line 954
+    quote:  Insert a new AirClean exhaust filter,
+  - src: miele-guard-m1-manual
+    loc: line 955
+    quote: '  making sure it goes in properly.'
+  - src: miele-guard-m1-manual
+    loc: line 956
+    quote:  Close the filter grille.                  Lift the exhaust filter and remove it.
+  - src: miele-guard-m1-manual
+    loc: line 972
+    quote:  Insert a new exhaust filter, making
+  - src: miele-guard-m1-manual
+    loc: line 973
+    quote: '  sure it goes in properly, then press it'
+  - src: miele-guard-m1-manual
+    loc: line 974
+    quote: '  down into position.'
+  - src: miele-guard-m1-manual
+    loc: line 975
+    quote:  If you are using an exhaust filter of      a AirClean
+  - src: miele-guard-m1-manual
+    loc: line 976
+    quote: '  type b, c, d, or e, scan the QR code'
+  - src: miele-guard-m1-manual
+    loc: line 977
+    quote: '                                             b AirClean Plus 50 (light blue)'
+  - src: miele-guard-m1-manual
+    loc: line 978
+    quote: '  on the filter packaging. Then enter the'
+  - src: miele-guard-m1-manual
+    loc: line 979
+    quote: '  start date of the filter in the Miele      c Silence AirClean 50 (gray)'
+  - src: miele-guard-m1-manual
+    loc: line 980
+    quote: '  app.                                       d Active AirClean 50 (black)'
+  - src: miele-guard-m1-manual
+    loc: line 981
+    quote: '  Damage due to contamination in            e HEPA AirClean 50 (white)'
+  - src: miele-guard-m1-manual
+    loc: line 988
+    quote: ' Before closing the dust compartment'
+  - src: miele-guard-m1-manual
+    loc: line 989
+    quote: ' lid, always make sure that the Fil-'
+  - src: miele-guard-m1-manual
+    loc: line 990
+    quote: ' terBag has been inserted and the                          2'
+  - src: miele-guard-m1-manual
+    loc: line 991
+    quote: ' catch element is closed.'
+  - src: miele-guard-m1-manual
+    loc: line 992
+    quote:  Close the dust compartment lid se-
+  - src: miele-guard-m1-manual
+    loc: line 993
+    quote: '  curely, making sure it clicks into posi-'
+- task: Replace the thread lifters on the floorhead
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug the vacuum. When the pile wears down, lift the thread lifters out of the floorhead slots with a flat-head screwdriver and fit new ones.
+  refs:
+  - src: miele-guard-m1-manual
+    loc: line 103
+    quote: ' Always disconnect the vacuum cleaner from the power'
+  - src: miele-guard-m1-manual
+    loc: line 104
+    quote: ' supply when you have finished using it, before changing'
+  - src: miele-guard-m1-manual
+    loc: line 105
+    quote: ' any accessories, and before performing cleaning, care,'
+  - src: miele-guard-m1-manual
+    loc: line 106
+    quote: ' and troubleshooting. Remove the electrical plug from the'
+  - src: miele-guard-m1-manual
+    loc: line 107
+    quote: ' socket.'
+  - src: miele-guard-m1-manual
+    loc: line 1027
+    quote: '                                               Replacing the thread lifters'
+  - src: miele-guard-m1-manual
+    loc: line 1028
+    quote: '                                               The thread lifters on the suction inlet to'
+  - src: miele-guard-m1-manual
+    loc: line 1029
+    quote: '                                               the floorhead can be replaced. Replace'
+  - src: miele-guard-m1-manual
+    loc: line 1030
+    quote: '                                               the thread lifters if the pile has worn'
+  - src: miele-guard-m1-manual
+    loc: line 1031
+    quote: '                                               down.'
+  - src: miele-guard-m1-manual
+    loc: line 1044
+    quote: '                                                Lift the thread lifters out of the slots.'
+  - src: miele-guard-m1-manual
+    loc: line 1045
+    quote: '                                                 To do so use a suitable tool, e.g., a'
+  - src: miele-guard-m1-manual
+    loc: line 1046
+    quote: '                                                 flat-head screwdriver.'
+  - src: miele-guard-m1-manual
+    loc: line 1047
+    quote: '                                                Install new thread lifters.'
+sources:
+- miele-guard-m1-manual
+status: partial

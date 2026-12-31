@@ -1,0 +1,130 @@
+kind: model
+tier: A
+id: karcher-1-428-623-0
+brand: karcher
+name: Kärcher NT 48/1 1.428-623.0
+model_number:
+  v: 1.428-623.0
+  src: karcher-pi-14286230-20261210
+  loc: p.3
+  quote: 1.428-623.0         NT 48/1, 13-gallon wet/dry vacuum
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet/dry vacuum
+  src: karcher-pi-14286230-20261210
+  loc: p.3
+  quote: 1.428-623.0         NT 48/1, 13-gallon wet/dry vacuum
+  conf: high
+region: US
+specs:
+  airflow_cfm:
+    v: '142'
+    unit: CFM
+    src: karcher-auto-1-428-623-0
+    loc: line 49, model line 44
+    quote: Air flow (cfm)     142
+    conf: high
+  tank_capacity_gal:
+    v: '12.7'
+    unit: gal
+    src: karcher-auto-1-428-623-0
+    loc: line 51, model line 44
+    quote: Container capacity (gal)     12.7
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: karcher-auto-1-428-623-0
+    loc: line 54, model line 44
+    quote: Length of cord (ft)     25
+    conf: high
+  sound_dba:
+    v: '72'
+    unit: dB(A)
+    src: karcher-auto-1-428-623-0
+    loc: line 55, model line 44
+    quote: Sound pressure level (dB(A))     72
+    conf: high
+  weight_lb:
+    v: '23.1'
+    unit: lb
+    src: karcher-auto-1-428-623-0
+    loc: line 57, model line 44
+    quote: Weight without accessories (lb)     23.1
+    conf: high
+  dimensions:
+    v: 19.3 x 15.4 x 30.7
+    unit: in
+    src: karcher-auto-1-428-623-0
+    loc: line 59, model line 44
+    quote: Dimensions (L x W x H) (in)     19.3 x 15.4 x 30.7
+    conf: high
+listed_attributes:
+- label: Vacuum ( kPa )
+  value: '19.6'
+- label: Amps ( W )
+  value: '1200'
+- label: Standard nominal width ( in )
+  value: '1.38'
+- label: Color
+  value: anthracite
+- label: Weight incl. packaging ( lb )
+  value: '23.1'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/nt-48-1-p14286230
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.428-623.0
+  - NT 48/1
+sources:
+- karcher-auto-1-428-623-0
+- karcher-pi-14286230-20261210
+- karcher-accessory-28891360-us-20261230
+- karcher-accessory-69038620-us-20261230
+status: stub
+family: karcher-sheet-14286230
+consumables:
+- kind: filter
+  name: Cylindrical dust filter
+  part_number:
+    src: karcher-pi-14286230-20261210
+    loc: line 64
+    quote:    6.414-789.0      Cylindrical Dust Filter
+    v: 6.414-789.0
+    conf: high
+- kind: bag
+  name: Paper filter bags, 5 per pack
+  part_number:
+    src: karcher-pi-14286230-20261210
+    loc: line 65
+    quote:    6.904-285.0      Paper filter bag (5-pack, 1 bag Included with machine)
+    v: 6.904-285.0
+    conf: high
+- kind: bag
+  name: Wet filter bag
+  part_number:
+    src: karcher-pi-14286230-20261210
+    loc: line 71
+    quote:    6.904-211.0      Wet Filter Bag
+    v: 6.904-211.0
+    conf: high
+parts:
+- name: Conductive vacuum hose
+  category: hose
+  part_number:
+    v: 2.889-136.0
+    src: karcher-accessory-28891360-us-20261230
+    loc: line 43, device list 1.428-623.0
+    quote: 'Order number: 2.889-136.0'
+    conf: high
+- name: Dusting brush
+  category: attachment
+  part_number:
+    v: 6.903-862.0
+    src: karcher-accessory-69038620-us-20261230
+    loc: line 43, device list 1.428-623.0
+    quote: 'Order number: 6.903-862.0'
+    conf: high

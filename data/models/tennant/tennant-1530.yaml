@@ -1,0 +1,134 @@
+"kind": "model"
+"tier": "A"
+"id": "tennant-1530"
+"brand": "tennant"
+"name": "Tennant 1530 Walk-Behind Carpet Extractor"
+"model_number":
+  "v": "1530"
+  "src": "tennant-1530-manual-20261218"
+  "loc": "line 6"
+  "quote": "                                             1530  Carpet Extractor"
+  "conf": "high"
+  "retrieved": "2026-12-18"
+"type": "carpet_cleaner"
+"type_basis":
+  "v": "Carpet Extractor"
+  "src": "tennant-1530-manual-20261218"
+  "loc": "line 6"
+  "quote": "                                             1530  Carpet Extractor"
+  "conf": "high"
+  "retrieved": "2026-12-18"
+"sources":
+- "tennant-1530-manual-20261218"
+- "tennant-1510-1530-brochure-20261218"
+"status": "partial"
+"family": "tennant-1530-family"
+"inherit_from_family": false
+"accuracy": "sourced"
+"specs":
+  "solution_tank":
+    "v": 30
+    "src": "tennant-1510-1530-brochure-20261218"
+    "loc": "line 37"
+    "quote": "                                                                                        1530                                  30 gal / 114 L"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Solution tank, 114 L."
+    "unit": "gal"
+  "airflow_cfm":
+    "v": 99
+    "src": "tennant-1510-1530-brochure-20261218"
+    "loc": "line 46"
+    "quote": "recovery tanks.                                                                         1530                                99 cfm / 2.8 m3/min"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Also given as 2.8 m³/min."
+    "unit": "cfm"
+  "water_lift_in":
+    "v": 117
+    "src": "tennant-1510-1530-brochure-20261218"
+    "loc": "line 52"
+    "quote": "Easy to use one button controls enable you to start cleaning with                       1530                                 117 in / 3,970 mm"
+    "conf": "low"
+    "retrieved": "2026-12-18"
+    "note": "Doubtful: Tennant gives 117 in and 3,970 mm for the same water lift. These measurements do not agree."
+    "unit": "in"
+  "cord_length_ft":
+    "v": 75
+    "src": "tennant-1510-1530-brochure-20261218"
+    "loc": "line 57"
+    "quote": "                                                                                       Power Cord (1530)                       75 ft / 22.9 m"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Also given as 22.9 m."
+    "unit": "ft"
+  "weight_lb":
+    "v": 395
+    "src": "tennant-1510-1530-brochure-20261218"
+    "loc": "line 70"
+    "quote": "                                                                                         1530                                  395 lb / 180 kg"
+    "conf": "high"
+    "retrieved": "2026-12-18"
+    "note": "Also given as 180 kg."
+    "unit": "lb"
+"parts":
+- "category": "brush_roll"
+  "name": "Cylindrical brush"
+  "part_number":
+    "src": "tennant-1530-manual-20261218"
+    "loc": "line 3556"
+    "quote": "       630052    FLOAT, SHUT- OFF (2) BALL      1            240063    BRUSH, CYLINDRICAL                     1"
+    "v": "240063"
+    "conf": "high"
+"consumables":
+- "kind": "belt"
+  "name": "Timing belt"
+  "part_number":
+    "src": "tennant-1530-manual-20261218"
+    "loc": "line 3557"
+    "quote": "       626092    GASKET, VACUUM FAN             1            230409    BELT, TIMING                           1"
+    "v": "230409"
+    "conf": "high"
+- "kind": "filter"
+  "name": "Elbow screen filter"
+  "part_number":
+    "src": "tennant-1530-manual-20261218"
+    "loc": "line 3558"
+    "quote": "       130416    MOTOR, VACUUM 5.7 3STG 120V    1            1006924   FILTER, SCREEN 3/8MX1/2H ELB           2"
+    "v": "1006924"
+    "conf": "high"
+- "kind": "filter"
+  "name": "Bowl and screen filter"
+  "part_number":
+    "src": "tennant-1530-manual-20261218"
+    "loc": "line 3559"
+    "quote": "       630119    GASKET, CONSOLE 3.1X8.0X420    2            1007428   FILTER, BOWL & SCREEN                  1"
+    "v": "1007428"
+    "conf": "high"
+- "kind": "filter"
+  "name": "Inline screen filter"
+  "part_number":
+    "src": "tennant-1530-manual-20261218"
+    "loc": "line 3560"
+    "quote": "       630453    GASKET, CONSOLE 143MM          2            180632    FILTER, SCREEN INLINE                  1"
+    "v": "180632"
+    "conf": "high"
+- "kind": "filter"
+  "name": "125-mesh screen filter"
+  "part_number":
+    "src": "tennant-1530-manual-20261218"
+    "loc": "line 3561"
+    "quote": "       1049048   CASTER, SWIVEL, 4.0D 1.4W      2            180638    FILTER, SCREEN 125MESH                 1"
+    "v": "180638"
+    "conf": "high"
+"maintenance":
+- "task": "Rinse the recovery system"
+  "steps":
+  - "Flush the recovery tank and intake opening with clean water."
+  "refs":
+  - "src": "tennant-1530-manual-20261218"
+    "loc": "line 664"
+    "quote": "                                                          3. Flush out the recovery tank and the intake"
+  - "src": "tennant-1530-manual-20261218"
+    "loc": "line 665"
+    "quote": "                                                             opening with clean water (Figure 19)."

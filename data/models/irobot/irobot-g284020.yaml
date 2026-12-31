@@ -1,0 +1,60 @@
+kind: model
+tier: A
+id: irobot-g284020
+brand: irobot
+name: iRobot Roomba Plus 415X Combo robot + AutoWash dock G284020
+model_number:
+  v: G284020
+  src: irobot-live-g284020-20261211
+  quote: 'Item # G284020 g284020'
+  conf: medium
+  loc: line 97
+type: robot
+type_basis:
+  v: robot
+  src: irobot-live-g284020-20261211
+  loc: line 97 and title
+  quote: 'Item # G284020 g284020'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-g284020-20261211
+    loc: line 220, answer to line 219
+    quote: 'A: Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contacts & brushes, and change the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-wayback-g284020-20260623
+- irobot-live-g284020-20261211
+status: stub
+family: irobot-g284020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '6.44'
+    unit: lb
+    src: irobot-wayback-g284020-20260623
+    loc: line 175, model line 80
+    quote: 'Robot Weight (lb): 6.44'
+    conf: high
+  dimensions:
+    v: 11.73 (L) x 11.93 (W) x 3.29 (H)
+    unit: in
+    src: irobot-wayback-g284020-20260623
+    loc: line 176, model line 80
+    quote: 'Robot Dimensions (in): 11.73 (L) x 11.93 (W) x 3.29 (H)'
+    conf: high
+  battery:
+    v: 5200mAh NCM
+    src: irobot-wayback-g284020-20260623
+    loc: line 177, model line 80
+    quote: 'Battery Type: 5200mAh NCM'
+    conf: high

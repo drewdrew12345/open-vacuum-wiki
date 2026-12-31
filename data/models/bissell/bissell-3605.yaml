@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: bissell-3605
+brand: bissell
+name: BISSELL Little Green Hydrosteam Pet Portable Carpet Cleaner 3605
+model_number:
+  v: '3605'
+  conf: high
+  quote: Model No. 3605
+  src: bissell-wb-3605-20250325211447
+  loc: line 17
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-3605-20250325211447
+  loc: page title
+  quote: Little Green® HydroSteam® Pet 3605 | BISSELL Carpet Cleaner
+  conf: high
+subtype: portable_spot
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3605-20250325211447
+- bissell-wb-us-guide-3606-hydrosteam-20261106
+status: stub
+family: bissell-3605-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '15'
+    unit: ft
+    src: bissell-wb-3605-20250325211447
+    loc: lines 21 and 22, model line 33
+    quote: Power Cord Length 15'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: bissell-wb-3605-20250325211447
+    loc: lines 23 and 24, model line 33
+    quote: Power Rating 120V
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: bissell-wb-3605-20250325211447
+    loc: lines 27 and 28, model line 33
+    quote: Hose Length 5'
+    conf: high
+  dirty_tank_capacity:
+    v: '51'
+    unit: oz
+    src: bissell-wb-3605-20250325211447
+    loc: lines 39 and 40, model line 33
+    quote: Dirty Tank Capacity 51 oz
+    conf: high
+  clean_tank_capacity:
+    v: '64'
+    unit: oz
+    src: bissell-wb-3605-20250325211447
+    loc: lines 41 and 42, model line 33
+    quote: Clean Tank Capacity 64 oz.
+    conf: high
+  weight_lb:
+    v: '13'
+    unit: lb
+    src: bissell-wb-3605-20250325211447
+    loc: lines 48 and 49, model line 33
+    quote: Weight 13 lbs
+    conf: high
+maintenance:
+- task: Empty and rinse the dirty tank
+  steps:
+  - Empty the dirty tank at MAX. Turn the handle backward to unlock the lid. Rinse out debris, then align the lid and rotate the handle forward to lock it.
+  refs:
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 261
+    quote: 1. Empty dirty water tank           2. Remove dirty water tank         3. Holding dirty tank from
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 262
+    quote: when water reaches “MAX”            and carry to a disposal area.      bottom, unlock and remove lid
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 263
+    quote: line. Do not let water overfill.                                       by rotating handle backward.
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 268
+    quote: 4. Pour out dirty water. Rinse      5. Align lid and rotate handle     6. Place dirty water tank back
+  - src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 269
+    quote: out tank to remove any debris.      forward to lock into place.        onto machine.
+consumables:
+- kind: filter
+  name: Red filter under the dirty tank
+  standard_fit:
+    src: bissell-wb-us-guide-3606-hydrosteam-20261106
+    loc: line 314
+    quote: '                    Red filter under dirty tank may Remove any debris from the red filter.'
+    v: Red filter under dirty tank
+    conf: high

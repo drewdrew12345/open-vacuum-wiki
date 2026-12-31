@@ -1,0 +1,69 @@
+kind: model
+id: tineco-pure-one-s
+brand: tineco
+family: tineco-pure-one-s-series
+name: Tineco Pure One S series
+model_number:
+  v: PURE ONE S
+  src: tineco-p4-zb2449-pure-one-s50
+  loc: p.1
+  quote: PURE ONE S SERIES
+  conf: high
+type: stick
+type_basis:
+  v: 'Stick Vacuum Cleaner'
+  src: tineco-p4-zb2449-pure-one-s50
+  loc: p.1
+  quote: 'Stick Vacuum Cleaner'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '350'
+    unit: W
+    src: tineco-p4-zb2449-pure-one-s50
+    loc: p.7
+    quote: Rated Power 350W
+    conf: high
+  battery:
+    v: 21.6V
+    src: tineco-p4-zb2449-pure-one-s50
+    loc: p.7
+    quote: Voltage 21.6V
+    conf: high
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: tineco-p4-zb2449-pure-one-s50
+    loc: p.7
+    quote: Dustbin Capacity 0.6L
+    conf: high
+consumables: []
+parts: []
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: tineco-p4-zb2449-pure-one-s50
+    loc: p.16
+    quote: No power Charge the battery
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Let it cool, then restart as the manual describes (p.16).
+  refs:
+  - src: tineco-p4-zb2449-pure-one-s50
+    loc: p.16
+    quote: Auto protection for overheating Restart after cooling down
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2449-pure-one-s50
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

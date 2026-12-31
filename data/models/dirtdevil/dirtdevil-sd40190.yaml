@@ -1,0 +1,191 @@
+kind: model
+tier: A
+id: dirtdevil-sd40190
+brand: dirtdevil
+name: Dirt Devil ExpressLite Canister Vacuum SD40190
+model_number:
+  v: 'SD40190'
+  src: dirtdevil-live-sd40190-20261211
+  loc: line 82
+  quote: 'Model #:SD40190'
+  conf: high
+type: canister
+type_basis:
+  v: Canister Vacuum
+  src: dirtdevil-live-sd40190-20261211
+  loc: line 82 and title
+  quote: 'Model #:SD40190'
+  conf: high
+region: US
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+    loc: line 131
+    quote: '                                                    120V 60HZ 9.0A'
+    conf: high
+    note: "Electrical rating for Mexico."
+  rated_current_a:
+    v: '9.0'
+    unit: A
+    src: dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+    loc: line 131
+    quote: '                                                    120V 60HZ 9.0A'
+    conf: high
+    note: "Electrical rating for Mexico."
+  cleaning_width_in:
+    v: '10'
+    unit: in
+    src: dirtdevil-live-sd40190-20261211
+    loc: line 116, attribute row, model line 82, store record 7190662611110
+    quote: Cleaning Path 10 In
+    conf: high
+  cord_length_ft:
+    v: '16'
+    unit: ft
+    src: dirtdevil-live-sd40190-20261211
+    loc: line 116, attribute row, model line 82, store record 7190662611110
+    quote: Cord Length 16 Ft
+    conf: high
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: dirtdevil-live-sd40190-20261211
+    loc: line 116, attribute row, model line 82, store record 7190662611110
+    quote: Dirt Cup Capacity 0.6 Liters
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: dirtdevil-live-sd40190-20261211
+    loc: line 116, attribute row, model line 82, store record 7190662611110
+    quote: Hose Length 5 Ft
+    conf: high
+listed_attributes:
+- label: Assembled Unit Depth
+  value: 18 In
+- label: Assembled Unit Height
+  value: 12 In
+- label: Assembled Unit Width
+  value: 9 In
+- label: Auto Cord Rewind
+  value: 'Yes'
+- label: Color
+  value: Gray
+- label: Dirt Cup
+  value: Bottom Release
+- label: Dirt Path
+  value: Center Dirt Path
+- label: Dry Nozzle Brush Type
+  value: Hard Floor Straight Suction
+- label: 'Filter Type/Part #'
+  value: F95 Primary / F96 Secondary
+- label: Grip Type
+  value: Standard Grip Handle
+- label: Handle
+  value: Fixed
+- label: Handle Material
+  value: Plastic
+- label: Height Adjustment
+  value: Automatic
+- label: High Pressure Hose
+  value: 'No'
+- label: Hose Type
+  value: Blow Molded
+- label: Lightweight
+  value: 'Yes'
+- label: Motor Warranty
+  value: 1 Year(s)
+- label: Multi-Floor On/Off
+  value: 'Yes'
+- label: Onboard Tools
+  value: None
+- label: Perfect for Pets
+  value: 'No'
+- label: Power Nozzle
+  value: 'No'
+- label: Primary Filter Life
+  value: 6 Months
+- label: Ready to Use Hose
+  value: 'Yes'
+- label: Removable Brushes
+  value: 'No'
+- label: Removable Nozzle
+  value: 'Yes'
+- label: Safety Rated
+  value: ETL
+- label: Scatter Guard
+  value: 'Yes'
+- label: Sealed Allergen System
+  value: HEPA
+- label: Secondary Filter Life
+  value: 12 Months
+- label: Steerable
+  value: 'Yes'
+- label: Storage
+  value: Self-Standing
+- label: Swivel Head
+  value: 'Yes'
+- label: Tools Included
+  value: 2-in-1 Dusting and Crevice Tool
+- label: Usage
+  value: Home Use
+- label: Wand
+  value: 'Yes'
+- label: Wand Style
+  value: Fixed
+- label: Wand Type
+  value: Plastic
+- label: Wheel Type
+  value: Standard
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/dirt-devil-expresslite-canister-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - SD40190
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-sd40190
+- dirtdevil-live-sd40190-20261211
+- dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+status: stub
+family: dirtdevil-sd40190-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Primary HEPA filter
+  part_number:
+    v: F95
+    src: dirtdevil-live-sd40190-20261211
+    loc: line 101
+    quote: Filter, Primary Hepa F95
+    conf: high
+- kind: filter
+  name: Exhaust foam filter
+  part_number:
+    v: F96
+    src: dirtdevil-live-sd40190-20261211
+    loc: line 106
+    quote: Filter, Exhaust Foam F96
+    conf: high
+maintenance:
+- task: Care for the filters
+  steps:
+  - Unplug the cleaner before changing the filter. Rinse the foam filter monthly or more often with frequent use. Replace the pleated filter every six months.
+  refs:
+  - src: dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+    loc: line 395
+    quote: '    NOTE: Unplug cleaner before changing filter.                                                                           • Rangez ce produit dès la fin de son utilisation pour éviter les trébuchements.'
+  - src: dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+    loc: line 396
+    quote: '    NOTE: Rinse foam filter once every month. If vacuum is used frequently, the filter may require more frequent'
+  - src: dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+    loc: line 399
+    quote: '    cleaning.'
+  - src: dirtdevil-p4-961152122ctc-r0-explite-genline-mnl-lo
+    loc: line 400
+    quote: '    NOTE: For best performance, replace pleated filter every 6 months.'

@@ -1,0 +1,120 @@
+kind: model
+tier: A
+id: dewalt-dxv05p
+brand: dewalt
+name: "DeWALT DXV05P"
+model_number:
+  v: "DXV05P"
+  src: "dewalt-dxv05p-manual-20261218"
+  loc: "line 194"
+  quote: "   Model           DXV05P                                         1. Invert dust tank, take the casters to align the"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "Model number as printed in the manufacturer's manual."
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: "dewalt-dxv05p-manual-20261218"
+  loc: "lines 194 and 8"
+  quote: "   Model           DXV05P                                         1. Invert dust tank, take the casters to align the"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "The model line and the form line are in this manual."
+sources:
+- dewalt-dxv05p-manual-20261218
+status: stub
+family: dewalt-dxv05p-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 5
+    unit: "gal"
+    src: "dewalt-dxv05p-manual-20261218"
+    loc: "line 196"
+    quote: "                   5 Gallon"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Tank capacity printed in the specification row."
+  voltage_v:
+    v: 120
+    unit: "V"
+    src: "dewalt-dxv05p-manual-20261218"
+    loc: "line 198"
+    quote: "  Power           120 V / 60 Hz / 8 A                             2. Return dust tank assembly upright."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Supply voltage printed for this vacuum."
+  motor_current_a:
+    v: 8
+    unit: "A"
+    src: "dewalt-dxv05p-manual-20261218"
+    loc: "line 198"
+    quote: "  Power           120 V / 60 Hz / 8 A                             2. Return dust tank assembly upright."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Motor current printed on the same power row."
+  hose_diameter:
+    v: "1-7/8"
+    unit: "in"
+    src: "dewalt-dxv05p-manual-20261218"
+    loc: "line 200"
+    quote: "   Hose            1-7/8 in. x 7 ft."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Hose diameter printed in the specification row."
+  hose_length_ft:
+    v: 7
+    unit: "ft"
+    src: "dewalt-dxv05p-manual-20261218"
+    loc: "line 200"
+    quote: "   Hose            1-7/8 in. x 7 ft."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Hose length printed on that same row."
+  cord_length_ft:
+    v: 10
+    unit: "ft"
+    src: "dewalt-dxv05p-manual-20261218"
+    loc: "line 201"
+    quote: "  Power cord       SJTW18AWG / 10 ft. Length"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Power-cord length printed for this vacuum."
+  blower:
+    v: true
+    src: "dewalt-dxv05p-manual-20261218"
+    loc: "line 352"
+    quote: "The vac contains a blowing feature. It has the                   If it cannot be reused, place a new filter over"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "The manual says this vacuum has a blowing feature."
+consumables:
+- kind: filter
+  name: Clean Connect filter
+  standard_fit:
+    src: dewalt-dxv05p-manual-20261218
+    loc: line 66
+    quote: ' 1    Handle                14    Clean connect™ filter'
+    v: Clean connect™ filter
+    conf: high
+- kind: bag
+  name: Disposable dust bag
+  standard_fit:
+    src: dewalt-dxv05p-manual-20261218
+    loc: line 67
+    quote: ' 2    On/off switch         15    Disposable dust bag'
+    v: Disposable dust bag
+    conf: high
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Shake the filter briskly up and down to remove excess dust.
+  refs:
+  - src: dewalt-dxv05p-manual-20261218
+    loc: line 320
+    quote: 2. Shake excess dust off the cartridge filter with a rapid
+  - src: dewalt-dxv05p-manual-20261218
+    loc: line 321
+    quote: '    up and down movement.'

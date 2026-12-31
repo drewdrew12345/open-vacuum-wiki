@@ -1,0 +1,71 @@
+kind: model
+id: kenmore-ds1050
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore DS1050
+model_number:
+  v: DS1050
+  src: kenmore-ds1050-manual
+  quote: 'Model/Modelo/Modèle: DS1050'
+  conf: high
+  loc: line 11
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-ds1050-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: DS1050'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  power_configuration:
+    src: kenmore-ds1050-manual
+    loc: line 8
+    quote: Cordless Stick Vacuum
+    v: Cordless
+    conf: high
+  charge_time_h:
+    src: kenmore-ds1050-manual
+    loc: line 383
+    quote: '   take up to 5.5 hours to charge       NOTE: Before using the stick'
+    v: '5.5'
+    conf: high
+    unit: h
+    note: Allow up to this time for a fully discharged battery.
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    src: kenmore-ds1050-manual
+    loc: line 274
+    quote: Filter                      561120106      561120106
+    v: '561120106'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: kenmore-ds1050-manual
+    loc: line 277
+    quote: Brushroll                   561136103      561136103   call
+    v: '561136103'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-ds1050-manual
+    loc: line 529
+    quote: For the best performance, empty     2. Press the dust cup release
+  - src: kenmore-ds1050-manual
+    loc: line 530
+    quote: dust cup after every use. Never        button, lift the released end
+inherit_from_family: false
+sources:
+- kenmore-ds1050-manual
+status: stub

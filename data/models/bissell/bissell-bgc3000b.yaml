@@ -1,0 +1,73 @@
+kind: model
+tier: A
+id: bissell-bgc3000b
+brand: bissell
+name: Bissell Commercial BGC3000B Battery Canister Vacuum
+model_number:
+  v: BGC3000B
+  src: bissell-comm-bgc3000b-spec-20261121
+  loc: p.1
+  quote: '                                                                                             BGC3000B'
+  conf: high
+type: canister
+region: US
+sources:
+- bissell-comm-bgc3000b-spec-20261121
+- bissell-comm-bgc3000b-page-20261121
+- bissell-comm-col-upright
+- bissell-comm-bgc3000b-page-20261127
+status: stub
+family: bissell-commercial-canister
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: Bissell Commercial BGC3000B Battery Canister Vacuum Specification Sheet
+  src: bissell-comm-bgc3000b-page-20261127
+  loc: line 158
+  v: Canister Vacuum
+  conf: high
+specs:
+  battery:
+    src: bissell-comm-bgc3000b-spec-20261121
+    loc: line 3
+    quote: •    48 volts, 8amp hours, 384 watt hours
+    v: 48 volts, 8amp hours, 384 watt hours
+    conf: high
+  voltage_v:
+    src: bissell-comm-bgc3000b-spec-20261121
+    loc: line 3
+    quote: •    48 volts, 8amp hours, 384 watt hours
+    v: '48'
+    conf: high
+    unit: V
+  runtime_min:
+    src: bissell-comm-bgc3000b-spec-20261121
+    loc: line 4
+    quote: •    90 min run time
+    v: '90'
+    conf: high
+    unit: min
+  water_lift_in:
+    src: bissell-comm-bgc3000b-spec-20261121
+    loc: line 7
+    quote: •    100 inches of water lift
+    v: '100'
+    conf: high
+    unit: in
+  weight_lb:
+    src: bissell-comm-bgc3000b-spec-20261121
+    loc: line 25
+    quote: '                                                                             20” L x 8” W x 12” H; 14.15 lbs.'
+    v: '14.15'
+    conf: high
+    unit: lb
+    note: "With the battery attached."
+consumables:
+- kind: bag
+  name: Paper dust bags
+  standard_fit:
+    src: bissell-comm-bgc3000b-spec-20261121
+    loc: line 13
+    quote: •    Large capacity micro paper bags
+    v: micro paper bags
+    conf: high

@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: bissell-3277
+brand: bissell
+name: BISSELL CrossWave X7 Cordless Pet Pro 3277
+model_number:
+  v: "3277"
+  src: bissell-wb-us-guide-3277-20261106
+  loc: line 2
+  quote: 3277 SERIES
+  conf: high
+  retrieved: '2026-12-18'
+type: wet_clean
+type_basis:
+  v: hard floor
+  src: bissell-wb-us-guide-3277-20261106
+  loc: lines 2 and 171
+  quote: 3277 SERIES
+  conf: high
+  retrieved: '2026-12-18'
+sources:
+- bissell-part-3350-20261231
+- bissell-wb-us-guide-3277-20261106
+status: stub
+family: bissell-3277-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+consumables:
+- kind: filter
+  name: Tank filter
+  standard_fit:
+    src: bissell-wb-us-guide-3277-20261106
+    loc: line 430
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and performance.'
+    v: filter
+    conf: high
+  interval:
+    src: bissell-wb-us-guide-3277-20261106
+    loc: line 431
+    quote: Replace the filter every 3 months.
+    v: 3 months
+    conf: high
+- kind: filter
+  name: CrossWave X7 washable filter
+  part_number:
+    v: '3350'
+    src: bissell-part-3350-20261231
+    loc: line 24, part data series 3277
+    quote: Model No. 3350
+    conf: high
+maintenance:
+- task: Maintain the tank filter
+  steps:
+  - Clean the filter after every use and dry it thoroughly. Replace it every three months.
+  refs:
+  - src: bissell-wb-us-guide-3277-20261106
+    loc: line 430
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and performance.'
+  - src: bissell-wb-us-guide-3277-20261106
+    loc: line 431
+    quote: Replace the filter every 3 months.

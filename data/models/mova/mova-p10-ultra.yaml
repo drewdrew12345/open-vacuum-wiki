@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: mova-p10-ultra
+brand: mova
+family: mova-p10-ultra-family
+name: MOVA P10 Ultra
+model_number:
+  v: P10 Ultra
+  src: mova-us-p10-ultra-20261211
+  loc: line 381
+  quote: The cleaning app offers interactive and advanced cleanup. You can restrict P10 Ultra from entering home areas you’d not like to be cleaned and set virtual walls to ensure the robot vacuum will not cross invisible lines.
+  conf: high
+  note: model number as printed in this body sentence
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: robot vacuum
+  src: mova-us-p10-ultra-20261211
+  loc: line 381
+  quote: The cleaning app offers interactive and advanced cleanup. You can restrict P10 Ultra from entering home areas you’d not like to be cleaned and set virtual walls to ensure the robot vacuum will not cross invisible lines.
+  conf: high
+  note: the same sentence names this model and the machine form
+inherit_from_family: false
+accuracy: sourced
+region: US
+sources:
+- mova-us-p10-ultra-20261211
+- mova-gap-products-json
+status: stub
+specs:
+  battery:
+    v: 5200
+    unit: mAh
+    src: mova-us-p10-ultra-20261211
+    loc: line 391
+    quote: Utilizing a sufficient 5,200mAh battery capacity, P10 Ultra provides a long-lasting vacuuming and mopping experience. When low on power, the robot vacuum returns to its dock and resumes cleaning. Schedule off-peak charging* to optimize electricity bills.
+    conf: medium
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001259'
+    src: mova-gap-products-json
+    loc: store record 8789030174956
+    quote: '20010100001259'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Box Filter for P70 Pro Ultra / P50 Pro Ultra / P10 Pro Ultra / P10 Pro Ultra Gen2 / P10 Ultra Robot Vacuum
+    src: mova-gap-products-json
+    loc: store record 8789030174956
+    quote: MOVA Dust Box Filter for P70 Pro Ultra / P50 Pro Ultra / P10 Pro Ultra / P10 Pro Ultra Gen2 / P10 Ultra Robot Vacuum
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  part_number:
+    v: '20010100001273'
+    src: mova-gap-products-json
+    loc: store record 8789184053484, fit list
+    quote: '20010100001273'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: MOVA Mop Pad (4-Packs)
+    src: mova-gap-products-json
+    loc: store record 8789184053484, fit list
+    quote: MOVA Mop Pad (4-Packs)
+    conf: high
+    note: The fit list in the product description names this model.
+- kind: bag
+  name: Dust collection bag 3.2L
+  part_number:
+    v: '20010100001198'
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: '20010100001198'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: MOVA Dust Collection Bag 3.2L*3
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: MOVA Dust Collection Bag 3.2L*3
+    conf: high
+    note: The fit list in the product description names this model.
+parts:
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100001243'
+    src: mova-gap-products-json
+    loc: store record 8789131722988, fit list
+    quote: '20010100001243'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: MOVA Rubber Brush'
+- name: Tri-cut detangling roller brush 2.0
+  category: brush_roll
+  part_number:
+    v: '20010100001258'
+    src: mova-gap-products-json
+    loc: store record 8710794477804, fit list
+    quote: '20010100001258'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Mova Replacement Tri-Cut Detangling Roller Brush 2.0 for P10 Pro Ultra'

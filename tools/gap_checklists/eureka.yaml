@@ -1,0 +1,3782 @@
+# Eureka family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: eureka
+note: 'Family checklist for Eureka (brand id `eureka`; Electrolux-owned 1974-2016, Midea America since 2016). Built 2026-11-05 from the us.eureka.com Shopify products.json
+  (current titles / SKUs), the Wayback Machine CDX index of Eureka''s own archived eureka.com URLs (Electrolux-era /en-US/Products/... .aspx, /products/<cat>/<model>/model_*.htm
+  and *-upright-vacuum pages; Midea-era /us/ /ca/ /uk/ /de/ vacuums/<cat>/<model> pages), the Manua.ls Eureka vacuum / brooms / robot manuals indexes (names only), fccid.io
+  (NERJ20ULTRA), Wikipedia (Model 9) and the ManualsLib Midea index (Eureka i5). Every new row is Tier C: model number as printed; a type only where the cited URL path or title
+  names upright / canister / central vac / stick / robot / steam mop, never a retailer or index spec. ''Lightweights'' URLs are left type unknown (the old site filed lightweight
+  uprights, sticks and hand vacs together). Canadian ''C'' SKUs whose base model exists are listed as unconfirmed, not added. Overlaps: CompleteClean 955A is on electrolux-eureka-completeclean-955a
+  (not duplicated); no Sanitaire or Midea page holds an Eureka model number. Blocked: ManualsLib (Cloudflare challenge; Wayback copy rate-limited), Amazon search (no listing
+  titles in the HTML), CPSC recall API (no Eureka-titled recalls). Coverage 2 (2026-11-05): added historic Electrolux-era model numbers from
+  the same Wayback CDX index via /products/<cat>/<model>/ pages, model_*.htm product files, ListParts?model=
+  parts listings, and imagelib/Commercial pages — Tier C stubs with URL-path quotes only; types only where
+  the path names upright/canister/central_vac. CV101C and CV190B stay unconfirmed (Cleaning-Packages URLs;
+  not treated as power units despite products/central_vac paths). ECP* cleaning packages still unconfirmed.
+  Coverage 3 (2026-11-06): added historic Electrolux-era names from the 2014-09-03 Wayback ManualsLib Eureka
+  vacuum index (live ManualsLib HTTP 403; 2016 Wayback copy captcha, not bypassed) and a separate eureka.com CDX
+  index at limit=8000 (limit=20000 returned HTTP 503; existing hash unchanged). www.eurekavacuums.com CDX not
+  used (multi-brand dealer VacuumCleanerCenter, not OEM; archived S634 title is S634A not S634; S661 404; URL
+  slug alone insufficient). Tier C stubs; types only where the cited eureka.com CDX URL path names canister or
+  central vac. Coverage 3 ManualsLib / Lightweights rows grouped under type-named families are discovery only;
+  those stubs stay type unknown. Manua.ls current range already present. fccid.io HTTP 403 this run; no new FCC
+  models. Wikipedia still names only Model 9. Canadian C SKUs, cleaning packages, Sanitaire SC/SP, coffee
+  grinders, and series whose members already exist stay unconfirmed / skipped.
+  Coverage 4 (2026-11-06): added 304 historic Eureka-branded model numbers from the Vacuums R-Us
+  parts-diagram models API (wp-json/vru-bm/v1/models?brand=eureka, 8 pages / 751 names) and one current
+  Amazon listing title (NEU10AE4). Tier C stubs; type unknown. Deduped against existing model_number/alias
+  keys; skipped bare parents of lettered SKUs, hyphenated -1/-2 revision SKUs, Sanitaire SC* rows, combined
+  multi-model diagram names, 955A (Electrolux overlap), 6998 and 400 series labels, SCC-1, and the API
+  unknown row. Canadian C SKUs of existing bases stay unconfirmed. NES110 is named only on accessory/filter
+  listings. fccid.io HTTP 403, Appliance Factory Parts HTTP 403, CPSC RecallTitle=Eureka empty, live
+  ManualsLib Cloudflare — skipped, not bypassed. Amazon search this run did return listing titles (NEU10AE4).
+  Coverage 5 (2026-11-06): added 41 historic Eureka-branded lettered SKUs from the Vacuums and More
+  Eureka parts-diagrams index, one Amazon listing title (NEC370GR), and three UK OEM identities.
+  CONTENT repair (same branch): original seven coverage-5 hashes/dates left immutable (raws were absent
+  from this host; not claimed recovered). Identity quotes retargeted to independently recaptured SIDs.
+  41 Vacuums and More rows cite machine-specific schematic-index names (unique /pages/schematics/ paths;
+  not accessory fitment). NEC370GR cites an Amazon whole-machine listing title. BR5 / BR7 cite Wayback
+  id_ UK product-page titles (Model Number BR5 / BR7). URL-folder Apollo is the product name of OEM
+  Model Number 18C (eureka-18c; alias Apollo); CDX URL strings are not used as identity quotes. Suffix
+  risk pairs kept as distinct schematic listings; existing 980 rows not aliased, merged, or deleted.
+  Tier C stubs; type unknown; 0 specs. fccid.io and Appliance Factory Parts HTTP 403 — skipped, not
+  bypassed. FlexReach NEU651PL/NEU652/NEU653 type flags were not reopened.
+  Coverage 6 (2026-11-10 ET): added two historic Tier C stubs after reading Internet Archive
+  manual OCR (not item titles alone) plus Vacuums R-Us API page 9. 3040 Series is an upright
+  owner''s guide with no lettered 3040 SKU in data/models (nearby Envirovac uprights
+  3041AQU/AZ/BZ/RED already exist; the 3040 OCR does not print 3041); HF2 is a Vacuums R-Us
+  Eureka schematic landing (coverage 4 stopped at API page 8). HD3684A was held, not added:
+  the guide cover prints Canister Vac / Owner''s Guide / 3600 Series, eureka-3600-series
+  already exists, and eureka-3684a/b/d/f are canisters too (distinctness unresolved vs
+  3684A/B/D/F and 3600 Series, not an alias). IA titles that did not match the hosted
+  manual (JO-1800 inverter, Euroair air purifier, AS1000-AS1009 / 8810-8849 / 6900 series
+  ranges of existing members, suffix CV1820D, product-name NEN110 Whirlwind) were held.
+  Shopify recapture had no new whole-machine SKUs. Electrolux-folder duplicates checked
+  (EP9027A / EP9110A already Eureka). Retailer specs never treated as validated. fccid.io /
+  ManualsLib / Appliance Factory Parts not recrawled this lane (prior 403, not bypassed).
+  Coverage 7 (2026-11-10 ET): added live regional OEM Shopify SKUs (DE NEW470BK FloorShine
+  470; UK NERN6BK / NERN6PLUSBK; AU J12 Ultra / NER710) plus Smith collection historic
+  Eureka-branded numbers (W-75, 800, 800AC, 805C, 1010C, 1020C, 1100C, E1816, E1261A,
+  E1266B, 506). NEW460BK held vs existing FloorShine 460; NEC520BK held vs ReactiClean
+  520; NEC530 held vs ReactiSense 530; 980C held vs 980A/980B; 405C-B held vs 405A/405B
+  (distinctness unresolved, not an alias). Canadian C SKUs, colourways, Singer/Viking
+  rebadges, and power-nozzle attachments held. Live smithcollection robots 599; dk/nl/se/pl
+  eureka.com 530/599 disallow-all; fccid.io / ManualsLib / Appliance Factory Parts not
+  recrawled (prior 403, not bypassed). Retailer specs never treated as validated.
+  Coverage 8 (2026-11-18 ET): added live regional OEM FloorShine 870 (fr.eureka.com
+  heading Eureka FloorShine870, Aspirateur humide sec sans fil; type unknown — hard-floor
+  washer / nettoyeur de sols / Bodenreiniger, same as other FloorShine pages; colour SKUs
+  NEW870BK / NEW870GY of the same product held) and MX NER450; plus Internet Archive OCR-confirmed
+  AS3100 series / AS5200 Series / 4770 Series / 6830 SERIES. S670A / S677A OCR covers
+  print SANITAIRE UPRIGHT (Sanitaire brand key, not added). 4500 djvu.txt HTTP 599 not
+  bypassed. Canadian C SKUs, colourways, NEC490 vs NEC490BL, NERJ15ULTRABK vs existing
+  J15 Pro Ultra, NEW460BK / NEC520BK / NEC530 held (distinctness unresolved, not an
+  alias). nz/eu/kr/tw/sg/za/br/support.eureka.com robots 599 disallow-all. Wikipedia
+  /wiki/Eureka_(vacuum_cleaner) is the company article (no new model list). Manua.ls
+  p4 / handheld / stick and manuals.co.uk brand index are existing vacuums or Eureka
+  coffee-grinder names. fccid.io / ManualsLib / Appliance Factory Parts not recrawled
+  (prior 403, not bypassed). Retailer specs never treated as validated.'
+sources:
+  eureka-fccid-io-search:
+    kind: regulatory
+    era: current
+    url: https://fccid.io/search.php?q=eureka+vacuum
+  eureka-manua-ls-brooms:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/brooms/eureka
+  eureka-manua-ls-robot-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/eureka
+  eureka-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/eureka
+  eureka-us-products-json:
+    kind: maker_document
+    era: current
+    url: https://us.eureka.com/products.json
+  eureka-wayback-cdx-eureka-com:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=eureka.com/*&collapse=urlkey&fl=original&filter=statuscode:200&filter=mimetype:text/html&limit=20000
+  eureka-wikipedia:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Eureka_(company)
+  eureka-manualslib-wayback-20140903:
+    kind: manual_library
+    era: historic
+    url: https://web.archive.org/web/20140903120857id_/http://www.manualslib.com/brand/eureka/vacuum-cleaner.html
+  eureka-wayback-cdx-eureka-com-8k:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=eureka.com/*&collapse=urlkey&fl=original&filter=statuscode:200&filter=mimetype:text/html&limit=8000
+  midea-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/midea/vacuum-cleaner.html
+  eureka-vacuumsrus-api-eureka-p1:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=1
+  eureka-vacuumsrus-api-eureka-p2:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=2
+  eureka-vacuumsrus-api-eureka-p3:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=3
+  eureka-vacuumsrus-api-eureka-p4:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=4
+  eureka-vacuumsrus-api-eureka-p5:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=5
+  eureka-vacuumsrus-api-eureka-p6:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=6
+  eureka-vacuumsrus-api-eureka-p7:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=7
+  eureka-vacuumsrus-api-eureka-p8:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=eureka&per_page=100&page=8
+  eureka-amazon-search-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=eureka+vacuum
+  eureka-evacuumsandmore-parts-diagrams-20261106:
+    kind: parts_diagram
+    era: historic
+    url: https://evacuumsandmore.com/pages/parts-diagrams-eureka
+  eureka-amazon-search-nec370-20261106:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=eureka+NEC370
+  eureka-wayback-cdx-eureka-com-uk-20261106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=eureka.com/uk/*&collapse=urlkey&fl=original&filter=statuscode:200&filter=mimetype:text/html&limit=3000
+  eureka-us-products-json-limit250-p1-20261106:
+    kind: maker_document
+    era: current
+    url: https://us.eureka.com/products.json?limit=250&page=1
+  eureka-manua-ls-vacuum-cleaners-p2-20261106:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/eureka?p=2
+  eureka-manua-ls-vacuum-cleaners-p3-20261106:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/eureka?p=3
+  eureka-wayback-cdx-eureka-com-ca-20261106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=eureka.com/ca/*&collapse=urlkey&fl=original&filter=statuscode:200&filter=mimetype:text/html&limit=5000
+  eureka-evacuumsandmore-parts-diagrams-repair-20261106:
+    kind: parts_diagram
+    era: historic
+    url: https://evacuumsandmore.com/pages/parts-diagrams-eureka
+  eureka-amazon-search-nec370-repair-20261106:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=eureka+NEC370
+  eureka-wayback-cdx-eureka-com-uk-repair-20261106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=eureka.com/uk/*&collapse=urlkey&fl=original&filter=statuscode:200&filter=mimetype:text/html&limit=3000
+  eureka-wayback-uk-br5-pdp-20230204-obs-20261106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230204054546id_/https://www.eureka.com/uk/vacuums/BR5
+  eureka-wayback-uk-br7-pdp-20230204-obs-20261106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230204055929id_/https://www.eureka.com/uk/vacuums/BR7
+  eureka-wayback-uk-apollo-pdp-20230204-obs-20261106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230204052919id_/https://www.eureka.com/uk/Cylinder/Apollo
+  eureka-ia-3040-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7286145
+  eureka-ia-3040-ocr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7286145/7286145_djvu.txt
+  eureka-vru-hf2-20261110:
+    kind: parts_diagram
+    era: historic
+    url: https://www.vacuumsrus.com/models/eureka-hf2/
+  eureka-de-products-json-20261110:
+    kind: maker_document
+    era: current
+    url: https://de.eureka.com/products.json?limit=250&page=1
+  eureka-uk-products-json-20261110:
+    kind: maker_document
+    era: current
+    url: https://uk.eureka.com/products.json?limit=250&page=1
+  eureka-au-j12-ultra-20261110:
+    kind: maker_document
+    era: current
+    url: https://au.eureka.com/products/eureka-j12-ultra-1
+  eureka-au-ner710-20261110:
+    kind: maker_document
+    era: current
+    url: https://au.eureka.com/products/ner710
+  eureka-smithcollection-wayback-20261110:
+    kind: encyclopedia
+    era: historic
+    url: https://web.archive.org/web/20210928112323id_/http://smithcollection.altervista.org/eureka.html
+  eureka-fr-floorshine870-20261118:
+    kind: maker_document
+    era: current
+    url: https://fr.eureka.com/products/eureka-floorshine870
+  eureka-mx-ner450-20261118:
+    kind: maker_document
+    era: current
+    url: https://mx.eureka.com/products/ner450
+  eureka-ia-as3100-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-53d12c7b-4b6a-4ab0-8097-ce08f08807b1
+  eureka-ia-as3100-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsonline-id-53d12c7b-4b6a-4ab0-8097-ce08f08807b1/53d12c7b-4b6a-4ab0-8097-ce08f08807b1_djvu.txt
+  eureka-ia-as5200-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsbase-id-460609
+  eureka-ia-as5200-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsbase-id-460609/460609_djvu.txt
+  eureka-ia-4770-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-afedc928-0f61-4116-a004-9cda521f8410
+  eureka-ia-4770-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsonline-id-afedc928-0f61-4116-a004-9cda521f8410/afedc928-0f61-4116-a004-9cda521f8410_djvu.txt
+  eureka-ia-6830-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7286113
+  eureka-ia-6830-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7286113/7286113_djvu.txt
+families:
+- family: Current range (us.eureka.com, Midea era)
+  models:
+  - model: NEW830BK
+    name: Eureka Floorshine 830, Wet Dry Vacuum Cleaner Cordless (NEW830BK)
+    src: eureka-us-products-json
+  - model: NERJ15ULTRALITEBK
+    name: Eureka J15 Ultra Self Emptying Robot Vacuum (NERJ15ULTRALITEBK)
+    src: eureka-us-products-json
+  - model: NERE20PLUSWH-250418
+    name: Eureka E20 Plus Robot Vacuum with Bagless Self Emptying Station (WHITE) (NERE20PLUSWH-250418)
+    src: eureka-us-products-json
+  - model: NEU653
+    name: Eureka FlexReach NEU653
+    src: eureka-us-products-json
+  - model: NER E10s BK
+    name: Eureka Bagless Robot Vacuum, NER E10s (NER E10s BK)
+    src: eureka-us-products-json
+  - model: NEW430BL
+    name: Eureka RapidWash 430 (NEW430BL)
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-brooms
+  - model: NEW630
+    name: Eureka RapidWash 630, Cordless Wet Dry Cleaner (NEW630PL)
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-brooms
+  - model: NEU188A
+    name: Eureka PowerSpeed Turbo NEU188A
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+  - model: NEC451BL
+    name: Eureka ReactiSense NEC451BL
+    src: eureka-us-products-json
+  - model: NEC440
+    name: Eureka ReactiSense 440
+    src: eureka-us-products-json
+  - model: NERJ15MAXULTRABKNA
+    name: Eureka J15 Max Ultra Premium Robot Vacuum with Advanced Mapping & Self-Cleaning Dock (NERJ15MAXULTRABKNA)
+    src: eureka-us-products-json
+  - model: NEN121WH
+    name: EUREKA Bagless Canister NEN121WH
+    src: eureka-us-products-json
+  - model: NEU652
+    name: Eureka FlexReach NEU652
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NERE20EVOPLUSBK
+    name: Eureka E20 Evo Plus Robot Vacuum with Bagless Self Emptying Station (NERE20EVOPLUSBK)
+    src: eureka-us-products-json
+  - model: NERJ15EVOULTRABKNA
+    name: Eureka J15 Evo Ultra Self-Emptying Robot Vacuum Combo (NERJ15EVOULTRABKNA)
+    src: eureka-us-products-json
+  - model: NEC282BL
+    name: Eureka RapidClean Pro Bagless Cordless Stick Vacuum Cleaner for Hard Floor & Carpet with LED Headlights, 40Min Runtime, in Blue (NEC282BL)
+    src: eureka-us-products-json
+  - model: NEU651PL
+    name: Eureka FlexReach NEU651PL
+    src: eureka-us-products-json
+  - model: NEC285GR
+    name: Eureka NEC285GR
+    src: eureka-us-products-json
+  - model: NEC410
+    name: Eureka ReactiClean 410, Cordless Vacuum Cleaner Lightweight (NEC410BK)
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEN186
+    name: Eureka NEN186BL WhirlWind XL
+    src: eureka-us-products-json
+  - model: NES312
+    name: Eureka NES312
+    src: eureka-us-products-json
+  - model: NES100
+    name: Eureka NES100
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEN110
+    name: Eureka Whirlwind NEN110B
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+  - model: 3670H
+    name: Eureka 3670H Bagged Canister
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEN110D
+    name: Eureka Whirlwind NEN110D
+    src: eureka-us-products-json
+  - model: NEU182B
+    name: Eureka PowerSpeed NEU182B
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU182A
+    name: Eureka NEU182A PowerSpeed Bagless Upright Vacuum Cleaner, Lite, Blue
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: 3670M
+    name: Eureka Canister 3670M
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU10AE5
+    name: Eureka AirSpeed NEU10AE5
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU181A
+    name: Eureka PowerSpeed Lightweight Upright Vacuum Cleaner for Carpet and Hard Floor, Powerful Bagless Upright Vacuum Cleaner for Home Pets, NEU181A, Blue
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU280
+    name: Eureka Lightweight Powerful Upright Vacuum Cleaner for Carpet and Hard Floor, PowerSpeed, New Model,Blue,black/New Model NEU280
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEN110A
+    name: Eureka WhirlWind NEN110A
+    src: eureka-us-products-json
+  - model: NEU181D
+    name: EUREKA PowerSpeed Lightweight Powerful Upright Vacuum Cleaner for Carpet and Hard Floor NEU181D, Pet Turbo, Black,Yellow
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC280
+    name: Eureka RapidClean Pro NEC280TL
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU110
+    name: Eureka Blaze NEU110
+    src: eureka-us-products-json
+  - model: NEC490BL
+    name: Eureka Stylus Elite NEC490 Cordless Stick Vacuum With Self-Emptying Station (NEC490BL)
+    src: eureka-us-products-json
+  - model: NEC490SE
+    name: Eureka Stylus Elite NEC490 Cordless Stick Vacuum With Self-Emptying Station (NEC490SE)
+    src:
+    - eureka-us-products-json
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NERE20PLUSBK-250418
+    name: Eureka E20 Plus Robot Vacuum with Bagless Self Emptying Station (NERE20PLUSBK-250418)
+    src: eureka-us-products-json
+  - model: NEY100
+    name: Eureka SpotClean NEY100
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEW400
+    name: Eureka NEW400 Wet-Dry, Wet Dry Vacuum Cleaner Cordless
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEN180
+    name: Eureka Bagless Canister NEN180
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEN110F
+    name: Eureka WhirlWind NEN110F
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+  - model: 3670G
+    name: Eureka Mighty Mite 3670G
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC101
+    name: Eureka Lightspeed NEC101
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+  - model: NES212
+    name: Eureka Blaze NES212 2-in-1 Lightweight Stick Vacuum for Versatile Cleaning
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU800
+    name: Eureka Omniverse NEU800
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU801BL
+    name: Eureka Omniverse NEU800
+    src: eureka-us-products-json
+  - model: NEU610
+    name: Eureka DashSprint NEU610
+    src:
+    - eureka-us-products-json
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+- family: Midea-era retired and regional models (NEC / NEN / NES / NEU / NEW / HDSV / AK / H)
+  models:
+  - model: NEU560
+    name: Eureka NEU560
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU562
+    name: Eureka NEU562
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEC160C
+    name: Eureka NEC160C
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU202
+    name: Eureka NEU202
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEC700
+    name: Eureka NEC700
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU700
+    name: Eureka NEU700
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEN170
+    name: Eureka NEN170
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: HDSV19
+    name: Eureka HDSV19
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC185
+    name: Eureka NEC185
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC186
+    name: Eureka NEC186
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC222
+    name: Eureka NEC222
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC229
+    name: Eureka NEC229
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEC480
+    name: Eureka NEC480
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC582
+    name: Eureka NEC582
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NES215A
+    name: Eureka NES215A
+    src: eureka-wayback-cdx-eureka-com
+  - model: NES510
+    name: Eureka NES510
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU100
+    name: Eureka NEU100
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU180
+    name: Eureka NEU180
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU250
+    name: Eureka NEU250
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEU526
+    name: Eureka NEU526
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU529
+    name: Eureka NEU529
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU612
+    name: Eureka NEU612
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU630
+    name: Eureka NEU630
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEW200
+    name: Eureka NEW200
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEW201
+    name: Eureka NEW201
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEC170
+    name: Eureka NEC170
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEN200C
+    name: Eureka NEN200C
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC100C
+    name: Eureka NEC100C
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC580C
+    name: Eureka NEC580C
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NES210
+    name: Eureka NES210
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NES512C
+    name: Eureka NES512C
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEU204C
+    name: Eureka NEU204C
+    src: eureka-wayback-cdx-eureka-com
+  - model: AK10
+    name: Eureka AK10
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AK9
+    name: Eureka AK9
+    src: eureka-wayback-cdx-eureka-com
+  - model: H11
+    name: Eureka H11
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEC180
+    name: Eureka NEC180
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEC260
+    name: Eureka NEC260
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEC380
+    name: Eureka NEC380
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: NEW300
+    name: Eureka NEW300
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEW500
+    name: Eureka NEW500
+    src: eureka-wayback-cdx-eureka-com
+  - model: NEW730BK
+    name: Eureka Rapidwash NEW730BK
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: NEC450
+    name: Eureka ReactiSense NEC450
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: NEU11P
+    name: Eureka AirSpeed Compact NEU11P
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: NEU350
+    name: Eureka MaxSwivel NEU350
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: NEU101
+    name: Eureka AirSpeed Compact NEU101
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: NES520BL
+    name: Eureka Flash NES520BL
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: AK10 Pro
+    name: Eureka AK10 Pro
+    src: eureka-manua-ls-vacuum-cleaners
+  unconfirmed:
+  - Blaze NES212C (Manua.ls) — Canadian 'C' SKU of NES212; not added separately
+  - DashSprint Anti-Tangle NEU612C (Manua.ls) — Canadian 'C' SKU of NEU612; not added separately
+  - FloorRover Dash NEU526C (Manua.ls) — Canadian 'C' SKU of NEU526; not added separately
+  - 'Live ManualsLib Eureka vacuum index HTTP 403 (Cloudflare); 2016-04-17 Wayback copy returned an IP-block captcha (not bypassed). Coverage 3 used the 2014-09-03 Wayback letter-anchor index (eureka-manualslib-wayback-20140903) for historic names not already present. Skipped from that index: 54/57/74 (quote minLength 3); 100-110 Combi-Vac (108A/109A already listed); 170 Series (173A/176A listed); series whose members already exist (1400-1900, 400, 4230-4500, 8800, AS1000A family, 6998 Series); Sanitaire SC/SP and Eureka-Sanitaire parts lists; coffee grinders (Mignon/Atom/Olympus)'
+  - fccid.io search HTTP 403 this run; no new FCC models beyond NERJ20ULTRA
+  - 'Wayback CDX eureka.com/* limit=20000 HTTP 503 this run; Coverage 3 used a separate limit=8000 index (eureka-wayback-cdx-eureka-com-8k) without changing the registered limit=20000 hash'
+  - MaxSwivel NEU350C (Manua.ls) — Canadian 'C' SKU of NEU350; not added separately
+  - NEC101C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec101c) — regional SKU of NEC101; not added separately
+  - NEC101CBL (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec101cbl) — regional SKU of NEC101; not added separately
+  - NEC160C 2-in-1 cordless (archived /products/NEC160C-2-in-1-cordless/ URL) added as its own row; the Midea lane had flagged NEC160C / i5 as Eureka-branded
+  - NEC180C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec180c) — regional SKU of NEC180; not added separately
+  - NEC185C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec185c) — regional SKU of NEC185; not added separately
+  - NEC186C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec186c) — regional SKU of NEC186; not added separately
+  - NEC222C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec222c) — regional SKU of NEC222; not added separately
+  - NEC260C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec260C) — regional SKU of NEC260; not added separately
+  - 'NEC285 (eureka-manua-ls-vacuum-cleaners: ''Eureka RapidClean Pro NEC285 manual'') — same machine as eureka-nec285gr (NEC285GR); not duplicated'
+  - NEC380C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec380c) — regional SKU of NEC380; not added separately
+  - 'NEC490 (eureka-manua-ls-vacuum-cleaners: ''Eureka Stylus Elite NEC490 manual'') — same machine as eureka-nec490bl (NEC490BL); not duplicated'
+  - NEC582C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nec582c) — regional SKU of NEC582; not added separately
+  - NEN110C (archived Canadian 'C' SKU URL ca-fr/vacuums/canister/nen110c) — regional SKU of NEN110; not added separately
+  - 'NEN121 (eureka-manua-ls-vacuum-cleaners: ''Eureka NEN121 manual'') — same machine as eureka-nen121wh (NEN121WH); not duplicated'
+  - NES212C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nes212c) — regional SKU of NES212; not added separately
+  - NES215C (archived /ca/ URL) — Canadian SKU in the NES215 / NES215A family (row NES215A)
+  - NES510C (archived Canadian 'C' SKU URL ca-fr/vacuums/stick/nes510c) — regional SKU of NES510; not added separately
+  - NEU100C (archived Canadian 'C' SKU URL ca-fr/vacuums/upright/neu100c) — regional SKU of NEU100; not added separately
+  - NEU180C (archived Canadian 'C' SKU URL products/powerspeed-NEU180C) — regional SKU of NEU180; not added separately
+  - NEU182C (archived Canadian 'C' SKU URL ca-fr/vacuums/upright/neu182c) — regional SKU of NEU182; not added separately
+  - 'NEU188 (eureka-wayback-cdx-eureka-com: ''products/powerspeed-neu188'') — same machine as eureka-neu188a (NEU188A); not duplicated'
+  - NEU202C (archived Canadian 'C' SKU URL ca-fr/vacuums/upright/neu202c) — regional SKU of NEU202; not added separately
+  - NEU250C (archived Canadian 'C' SKU URL ca-fr/vacuums/upright/neu250c) — regional SKU of NEU250; not added separately
+  - NEU280C (archived Canadian 'C' SKU URL ca-fr/vacuums/upright/neu280C) — regional SKU of NEU280; not added separately
+  - NEU526C (archived Canadian 'C' SKU URL ca-fr/vacuums/upright/neu526c) — regional SKU of NEU526; not added separately
+  - NEU612C (archived Canadian 'C' SKU URL ca-fr/vacuums/upright/neu612c) — regional SKU of NEU612; not added separately
+  - 'NEU651 (eureka-manua-ls-vacuum-cleaners: ''Eureka FlexReach NEU651 manual'') — same machine as eureka-neu651pl (NEU651PL); not duplicated'
+  - NEW400C (Manua.ls) — Canadian 'C' SKU of NEW400; not added separately
+  - NEW400C (archived Canadian 'C' SKU URL ca-fr/vacuums/wet-dry-vacuums/new400c) — regional SKU of NEW400; not added separately
+  - NEW430 (archived /my/ RapidWash NEW430 GX5 Pro URL) — regional listing of NEW430BL (eureka-new430bl)
+  - 'NEW430BLC (eureka-manua-ls-vacuum-cleaners: ''Eureka RapidWash NEW430BLC manual'') — same machine as eureka-new430bl (NEW430BL; Canadian C SKU); not duplicated'
+  - PowerSpeed NEU182C (Manua.ls) — Canadian 'C' SKU of NEU182; not added separately
+  - PowerSpeed NEU202C (Manua.ls) — Canadian 'C' SKU of NEU202; not added separately
+  - RapidClean NEC101CBL (Manua.ls) — Canadian 'C' SKU of NEC101; not added separately
+  - RapidWash 730 (Manua.ls) — same machine as the Rapidwash NEW730BK row
+  - Whirlwind NEN110C (Manua.ls) — Canadian 'C' SKU of NEN110; not added separately
+- family: Robot vacuums (NER / E / J series)
+  models:
+  - model: NER300
+    name: Eureka NER300
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-robot-vacuum-cleaners
+  - model: NER650
+    name: Eureka NER650
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-robot-vacuum-cleaners
+  - model: NER700
+    name: Eureka NER700
+    src: eureka-wayback-cdx-eureka-com
+  - model: J15 Pro Ultra
+    name: Eureka J15 Pro Ultra
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: E20 Plus
+    name: Eureka E20 Plus
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: E20 Evo Plus
+    name: Eureka E20 Evo Plus
+    src: eureka-manua-ls-robot-vacuum-cleaners
+  - model: J15 Evo Ultra
+    name: Eureka J15 Evo Ultra
+    src: eureka-manua-ls-robot-vacuum-cleaners
+  - model: NERJ20ULTRA
+    name: Eureka J20 Ultra Robot Vacuum Cleaner NERJ20ULTRA
+    src: eureka-fccid-io-search
+  - model: i5
+    name: Eureka i5
+    src: midea-manualslib-vacuum-cleaner
+  unconfirmed:
+  - E10S (archived /me/ and /us/ robot URLs) — same machine as eureka-ner-e10s-bk (NER E10s); not duplicated
+  - E10SC (archived /ca/ URL) — Canadian SKU of NER E10s (eureka-ner-e10s-bk)
+  - Eureka I5C (ManualsLib Midea index) — Canadian-style SKU of the i5 row; not added separately
+  - 'J15 Max Ultra (eureka-manua-ls-robot-vacuum-cleaners: ''Eureka J15 Max Ultra manual'') — same machine as eureka-nerj15maxultrabkna (NERJ15MAXULTRABKNA); not duplicated'
+  - 'J15 ULTRA (eureka-manua-ls-vacuum-cleaners: ''Eureka J15 ULTRA manual'') — same machine as eureka-nerj15ultralitebk (NERJ15ULTRALITEBK, J15 Ultra); not duplicated'
+  - NER E10sC (Manua.ls) — Canadian SKU of NER E10s (eureka-ner-e10s-bk)
+  - NER700V / V8 (fccid.io 2AWUSMD001 ID-label documents) — label variants of NER700; only NER700 added
+- family: AirSpeed / SuctionSeal / Brushroll Clean / MyVac uprights (AS / ASM)
+  note: Coverage 3 ManualsLib 2014 index rows (AS1040, AS2039, AS3019 series) are grouped here for discovery only; those stubs stay type unknown. Family name does not validate them as uprights.
+  models:
+  - model: AS1050A
+    name: Eureka Air Speed Bagged AS1050A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1051A
+    name: Eureka Air Speed Bagged AS1051A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1052AX
+    name: Eureka Air Speed Bagged AS1052AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1053AX
+    name: Eureka Air Speed Bagged AS1053AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1055AX
+    name: Eureka Air Speed Bagged AS1055AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1000A
+    name: Eureka Air Speed AS1000A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1001A
+    name: Eureka Air Speed Gold AS1001A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1001AX
+    name: Eureka Air Speed Gold AS1001AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2011A
+    name: Eureka Air Speed ONE AS2011A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1002A
+    name: Eureka Air Speed Pet AS1002A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS5203A
+    name: Eureka Air Speed Zuum AS5203A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1101A
+    name: Eureka Suction Seal AS1101A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1104A
+    name: Eureka Suction Seal Pet AS1104A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1104AX
+    name: Eureka Suction Seal Pet AS1104AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1004A
+    name: Eureka Air Speed Gold AS1004A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS100B
+    name: Eureka Air Speed AS100B
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS100D
+    name: Eureka Air Speed AS100D
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS102A
+    name: Eureka Air Speed AS102A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS4008A
+    name: Eureka Air Speed ULTRA AS4008A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS4013A
+    name: Eureka Air Speed ULTRA AS4013A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS4030A
+    name: Eureka Air Speed ULTRA AS4030A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1095A
+    name: Eureka Airspeed AS1095A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3006A
+    name: Eureka cleanxtreme AS3006A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1000AE
+    name: Eureka Air Speed AS1000AE
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2111A
+    name: Eureka Air Speed ALLFLOORS AS2111A
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AS3011A
+    name: Eureka Air Speed ALLFLOORS AS3011A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3012A
+    name: Eureka Air Speed ALLFLOORS AS3012A
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AS3039A
+    name: Eureka Air Speed ALLFLOORSRewind AS3039A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3020A
+    name: Eureka Air Speed DIRECTRewind AS3020A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3001A
+    name: Eureka Air Speed EXACTPet AS3001A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3008A
+    name: Eureka Air Speed EXACTReach AS3008A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1048A
+    name: Eureka Air Speed Gold Rewind AS1048A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2000A
+    name: Eureka Air Speed ONE AS2000A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2000AA
+    name: Eureka Air Speed ONE AS2000AA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2001FUF
+    name: Eureka Air Speed ONE AS2001FUF
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2001TIS
+    name: Eureka Air Speed ONE AS2001TIS
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2013A
+    name: Eureka Air Speed ONE AS2013A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2013AA
+    name: Eureka Air Speed ONE AS2013AA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2030A
+    name: Eureka Air Speed ONEPet AS2030A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2030BA
+    name: Eureka Air Speed ONEPet AS2030BA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2020A
+    name: Eureka Air Speed ONEReach AS2020A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2003FUF
+    name: Eureka Air Speed ONETurbo AS2003FUF
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2003PAB
+    name: Eureka Air Speed ONETurbo AS2003PAB
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2003PABA
+    name: Eureka Air Speed ONETurbo AS2003PABA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1008AX
+    name: Eureka Air Speed Pet AS1008AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1061A
+    name: Eureka Air Speed PROALLFLOORSRewind Pet AS1061A
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AS1092A
+    name: Eureka Air Speed PROALLSURFACERewind AS1092A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1049A
+    name: Eureka Air Speed Rewind AS1049A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1041A
+    name: Eureka Air Speed Rewind Pet AS1041A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS4008AA
+    name: Eureka Air Speed ULTRA AS4008AA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3033A
+    name: Eureka Air Speed UNLIMITEDPet AS3033A
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AS3030A
+    name: Eureka Air Speed UNLIMITEDRewind AS3030A
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AS3030AE
+    name: Eureka Air Speed UNLIMITEDRewind AS3030AE
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS5204A
+    name: Eureka Air Speed Zuum AS5204A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS5210A
+    name: Eureka Air Speed Zuum AS5210A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2100A
+    name: Eureka ASONE AS2100A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2113A
+    name: Eureka ASONE AS2113A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2130A
+    name: Eureka ASONEPet AS2130A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2120A
+    name: Eureka ASONEReach AS2120A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2002PMA
+    name: Eureka Air Speed ONE AS2002PMA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2002TLU
+    name: Eureka Air Speed ONE AS2002TLU
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2020B
+    name: Eureka Air Speed ONEReach AS2020B
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2020BA
+    name: Eureka Air Speed ONEReach AS2020BA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3304A
+    name: Eureka Brushroll Clean PET AS3304A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3401A
+    name: Eureka Brushroll Cleanwith Suction Seal AS3401A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1025A
+    name: Eureka My Vac ASM1025A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1026A
+    name: Eureka My Vac ASM1026A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1035A
+    name: Eureka My Vac ASM1035A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1036A
+    name: Eureka My Vac ASM1036A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1065A
+    name: Eureka My Vac ASM1065A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1066A
+    name: Eureka My Vac ASM1066A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1075A
+    name: Eureka My Vac ASM1075A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1076A
+    name: Eureka My Vac ASM1076A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1085A
+    name: Eureka My Vac ASM1085A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1086A
+    name: Eureka My Vac ASM1086A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1105A
+    name: Eureka My Vac ASM1105A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1106A
+    name: Eureka My Vac ASM1106A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1115A
+    name: Eureka My Vac ASM1115A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1116A
+    name: Eureka My Vac ASM1116A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1155A
+    name: Eureka My Vac ASM1155A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ASM1156A
+    name: Eureka My Vac ASM1156A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1101B
+    name: Eureka Suction Seal AS1101B
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS2011AA
+    name: Eureka Air Speed ONE AS2011AA
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3001AA
+    name: Eureka AS3001AA
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AS3011AA
+    name: Eureka AS3011AA
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: AS1057A
+    name: Eureka AS1057A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3352A
+    name: Eureka AS3352A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3401AX
+    name: Eureka AS3401AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3451A
+    name: Eureka AS3451A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3104AX
+    name: Eureka AS3104AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS3101A
+    name: Eureka AS3101A
+    src: eureka-wayback-cdx-eureka-com
+  - model: AS1040
+    name: Eureka AirSpeed AS1040
+    src: eureka-manualslib-wayback-20140903
+  - model: AS2039
+    name: Eureka AirSpeed AS2039
+    src: eureka-manualslib-wayback-20140903
+  - model: AS3019 series
+    name: Eureka AirSpeed AS3019 series
+    src: eureka-manualslib-wayback-20140903
+- family: Boss / SmartVac / Capture / Pet Lover uprights (Electrolux era)
+  models:
+  - model: 8803BVZ
+    name: Eureka Boss Capture 8803BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870MZ
+    name: Eureka Boss Smart Vac 4870MZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870T
+    name: Eureka Boss Smart Vac 4870T
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870SZ
+    name: Eureka Boss Smart Vac Pet Lover 4870SZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870SZX
+    name: Eureka Boss Smart Vac Pet Lover 4870SZX
+    src: eureka-wayback-cdx-eureka-com
+  - model: '4495'
+    name: Eureka Boss 4495
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4703A
+    name: Eureka Bagless Boss Power Plus 4703A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870GZ
+    name: Eureka Bagged Boss Smart Vac 4870GZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3281BZ
+    name: Eureka Clean Living 3281BZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8811AVZ
+    name: Eureka Pet Lover Deluxe 8811AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8853AVZ
+    name: Eureka Pet Lover Plus 8853AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8862AVZ
+    name: Eureka Pet Lover Plus 8862AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1934B
+    name: Eureka The Boss 1934B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5893AVZ
+    name: Eureka Bagless The Boss 4D 5893AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5856BVZ
+    name: Eureka Bagless The Boss 5856BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870A
+    name: Eureka Bagged The Boss Smart Vac 4870A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8863AVZ
+    name: Eureka Pet Lover Plus 8863AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5893BVZ
+    name: Eureka Boss4DPet Fresh 5893BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870HZ
+    name: Eureka Boss Smart Vac 4870HZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870PZ
+    name: Eureka Boss Smart Vac 4870PZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870K
+    name: Eureka Boss Smart Vac Clean Living 4870K
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870RZ
+    name: Eureka Boss Smart Vac Pet Lover 4870RZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: '5855'
+    name: Eureka Boss Signature 5855
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870D
+    name: Eureka Bagged Boss Smart Vac 4870D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870GZX
+    name: Eureka Bagged Boss Smart Vac 4870GZX
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1934A
+    name: Eureka Bagged The Boss 1934A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5892BVZ
+    name: Eureka Bagless The Boss 4D 5892BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4463AV
+    name: Eureka The Boss Power Plus 4463AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4467AV
+    name: Eureka The Boss Power Plus 4467AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8803AVZ
+    name: Eureka Capture 8803AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8852DVZ
+    name: Eureka Capture Plus 8852DVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3281AZ
+    name: Eureka Clean Living 3281AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3276AZ
+    name: Eureka Pet Lover 3276AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8810AVZ
+    name: Eureka In Reach 8810AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8851AVZ
+    name: Eureka Capture Plus 8851AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3276AVZ
+    name: Eureka Pet Lover 3276AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8802AVZ
+    name: Eureka Capture 8802AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8807AVZ
+    name: Eureka Capture 8807AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8806BVZ
+    name: Eureka Capture Pet Lover 8806BVZ
+    src: eureka-wayback-cdx-eureka-com
+- family: Other Electrolux-era uprights (Whirlwind, Maxima, Power Plus, LightSpeed, Altima, Uno, Envirovac, ...)
+  note: Coverage 3 ManualsLib 2014 index rows are grouped here for discovery only; those stubs stay type unknown. Family name does not validate them as uprights.
+  models:
+  - model: 5403A
+    name: Eureka Air Excel NLS 5403A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870UZ
+    name: Eureka Air Extreme 4870UZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2981BVZ
+    name: Eureka Bagless Altima 2981BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4238AZ
+    name: Eureka Comfort Clean 4238AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8873AZ
+    name: Eureka Complete Clean 8873AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5400A
+    name: Eureka Endeavor NLS 5400A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3041BZ
+    name: Eureka Envirovac 3041BZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: '2271'
+    name: Eureka Bagged 2271
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2972AV
+    name: Eureka 2972AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6426A
+    name: Eureka Excalibur 6426A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4717AVZ
+    name: Eureka Light Force300 4717AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4700D
+    name: Eureka Light Speed 4700D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4752A
+    name: Eureka Light Speed 4752A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704BLM
+    name: Eureka Maxima 4704BLM
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704RED
+    name: Eureka Maxima 4704RED
+    src: eureka-wayback-cdx-eureka-com
+  - model: '5550'
+    name: Eureka Maxima 5550
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3276BVZ
+    name: Eureka Pet Expert 3276BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3271AVZ
+    name: Eureka Pet Pal 3271AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4703D
+    name: Eureka Power Plus 4703D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2905A
+    name: Eureka Powerline 2905A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4773AZ
+    name: Eureka Powerline 4773AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704IDE
+    name: Eureka Power Plus 4704IDE
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2998BZ
+    name: Eureka Bagless Uno 2998BZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3272AV
+    name: Eureka Whirlwind 3272AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3279AZ
+    name: Eureka Whirl Wind Plus 3279AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3277AVZX
+    name: Eureka Whirl Wind Plus 3277AVZX
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4242A
+    name: Eureka Whirlwind Rewind 4242A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4488A
+    name: Eureka Bagless Whirlwind Bagless 4488A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4388B
+    name: Eureka Bagless Whirlwind Lite 4388B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5843AZ
+    name: Eureka Bagless Whirl Wind Lite Speed 5843AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8871AZ
+    name: Eureka Filter Air 8871AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4236AZ
+    name: Eureka Comfort Clean 4236AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4239AZ
+    name: Eureka Comfort Cleanwith Reach Rewind 4239AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4703F
+    name: Eureka Power Plus 4703F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704OSP
+    name: Eureka Power Plus 4704OSP
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704RSD
+    name: Eureka Power Plus 4704RSD
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3282AVZ
+    name: Eureka Whirl Wind Plus 3282AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 411A
+    name: Eureka Mini Whirlwind 411A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 402A
+    name: Eureka Super Lite Canada 402A
+    src: eureka-wayback-cdx-eureka-com
+  - model: '4499'
+    name: Eureka Power Plus 4499
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2998AZ
+    name: Eureka Bagless Uno 2998AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5740A
+    name: Eureka Bagless Whirl Wind Lite Speed 5740A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2924AV
+    name: Eureka Contour 2924AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4496A
+    name: Eureka Whirlwind 4496A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5848AV
+    name: Eureka Whirlwind Litespeed 5848AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2996AVZ
+    name: Eureka Altima 2996AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4235AZ
+    name: Eureka Comfort Clean 4235AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3041AZ
+    name: Eureka Envirovac 3041AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4718AVZ
+    name: Eureka Light Force300 4718AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4716AVZ
+    name: Eureka Pet Pal 4716AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3271BLU
+    name: Eureka Pet Pal Bagless 3271BLU
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4711BZ
+    name: Eureka Light Speed 4711BZ
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: 4750A
+    name: Eureka Light Speed 4750A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704LMP
+    name: Eureka Maxima 4704LMP
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704LTA
+    name: Eureka Maxima 4704LTA
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704ONG
+    name: Eureka Maxima 4704ONG
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704PPL
+    name: Eureka Maxima 4704PPL
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704RES
+    name: Eureka Maxima 4704RES
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4776AZ
+    name: Eureka Opti Power 4776AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4710GRN
+    name: Eureka Light Speed300 4710GRN
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3277AVZ
+    name: Eureka Whirl Wind Plus 3277AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4710MDR
+    name: Eureka Light Speed300 4710MDR
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4710TRQ
+    name: Eureka Light Speed300 4710TRQ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2991AVZ
+    name: Eureka Altima 2991AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2993AV
+    name: Eureka Altima 2993AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3041AQU
+    name: Eureka Envirovac 3041AQU
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3041RED
+    name: Eureka Envirovac 3041RED
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4709AZ
+    name: Eureka Light Speed 100 4709AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704BLU
+    name: Eureka Maxima 4704BLU
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704PNK
+    name: Eureka Maxima 4704PNK
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704PUR
+    name: Eureka Maxima 4704PUR
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4703BLU
+    name: Eureka Power Plus 4703BLU
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2977AV
+    name: Eureka Surface Max 200 2977AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2976AVZ
+    name: Eureka Surface Max300 2976AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2961BVZ
+    name: Eureka True Clean 2961BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2997BVZ
+    name: Eureka Uno 2997BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2999DVZ
+    name: Eureka Uno 2999DVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3277AZX
+    name: Eureka Whirlwind Plus 3277AZX
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2272AV
+    name: Eureka 2272AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2900A
+    name: Eureka 2900A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2901A
+    name: Eureka 2901A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2902AV
+    name: Eureka 2902AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2903A
+    name: Eureka 2903A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2920A
+    name: Eureka 2920A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2924AS
+    name: Eureka 2924AS
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2926AV
+    name: Eureka 2926AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2940AV
+    name: Eureka 2940AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2941AVZ
+    name: Eureka 2941AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2950AV
+    name: Eureka 2950AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2961AVZ
+    name: Eureka 2961AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2970A
+    name: Eureka 2970A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2971A
+    name: Eureka 2971A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2971AV
+    name: Eureka 2971AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2971BVZ
+    name: Eureka 2971BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2981A
+    name: Eureka 2981A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2981AVZ
+    name: Eureka 2981AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2996BVZ
+    name: Eureka 2996BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 403A
+    name: Eureka 403A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 405A
+    name: Eureka 405A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 409A
+    name: Eureka 409A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 410B
+    name: Eureka 410B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 411B
+    name: Eureka 411B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 421A
+    name: Eureka 421A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4331A
+    name: Eureka 4331A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4393A
+    name: Eureka 4393A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4458A
+    name: Eureka 4458A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4468A
+    name: Eureka 4468A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4495A
+    name: Eureka 4495A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4496B
+    name: Eureka 4496B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4499A
+    name: Eureka 4499A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4499B
+    name: Eureka 4499B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4700A
+    name: Eureka 4700A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4704A
+    name: Eureka 4704A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4711AZ
+    name: Eureka 4711AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4712AZ
+    name: Eureka 4712AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4760AZ
+    name: Eureka 4760AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870F
+    name: Eureka 4870F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870G
+    name: Eureka 4870G
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4870J
+    name: Eureka 4870J
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4874B
+    name: Eureka 4874B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4880B
+    name: Eureka 4880B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5197B
+    name: Eureka 5197B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5550A
+    name: Eureka 5550A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 570B
+    name: Eureka 570B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5812A
+    name: Eureka 5812A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5813AV
+    name: Eureka 5813AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5814AZ
+    name: Eureka 5814AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5843AV
+    name: Eureka 5843AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5849A
+    name: Eureka 5849A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5851AV
+    name: Eureka 5851AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5852AV
+    name: Eureka 5852AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5853A
+    name: Eureka 5853A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5855AZ
+    name: Eureka 5855AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5855BV
+    name: Eureka 5855BV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5855BZ
+    name: Eureka 5855BZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5856BV
+    name: Eureka 5856BV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5856DVZ
+    name: Eureka 5856DVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5857AZ
+    name: Eureka 5857AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5860A
+    name: Eureka 5860A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5860AVZ
+    name: Eureka 5860AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5863AVS
+    name: Eureka 5863AVS
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5892AVZ
+    name: Eureka 5892AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5902AVZ
+    name: Eureka 5902AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5902BVZ
+    name: Eureka 5902BVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 790A
+    name: Eureka 790A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 8806AVZ
+    name: Eureka 8806AVZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: HP5505A
+    name: Eureka HP5505A
+    src: eureka-wayback-cdx-eureka-com
+  - model: HP5555A
+    name: Eureka HP5555A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1432E
+    name: Eureka 1432E
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1432F
+    name: Eureka 1432F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1435A
+    name: Eureka 1435A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1435B
+    name: Eureka 1435B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1435D
+    name: Eureka 1435D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1442D
+    name: Eureka 1442D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1443B
+    name: Eureka 1443B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1443D
+    name: Eureka 1443D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1485B
+    name: Eureka 1485B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1485D
+    name: Eureka 1485D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1495A
+    name: Eureka 1495A
+    src: eureka-wayback-cdx-eureka-com
+  - model: '2553'
+    name: Eureka 2553
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2553A
+    name: Eureka 2553A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2553AX
+    name: Eureka 2553AX
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2576A
+    name: Eureka 2576A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2586B
+    name: Eureka 2586B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2590A
+    name: Eureka 2590A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2591A
+    name: Eureka 2591A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2591AV
+    name: Eureka 2591AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2595A
+    name: Eureka 2595A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2596A
+    name: Eureka 2596A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2812A
+    name: Eureka 2812A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2832A
+    name: Eureka 2832A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2904AZ
+    name: Eureka 2904AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 300A
+    name: Eureka 300A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 310A
+    name: Eureka 310A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 404A
+    name: Eureka 404A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 405B
+    name: Eureka 405B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 409B
+    name: Eureka 409B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 426A
+    name: Eureka 426A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 431A
+    name: Eureka 431A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 431AXZ
+    name: Eureka 431AXZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 431B
+    name: Eureka 431B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 431BX
+    name: Eureka 431BX
+    src: eureka-wayback-cdx-eureka-com
+  - model: 431BXZ
+    name: Eureka 431BXZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 433A
+    name: Eureka 433A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 433B
+    name: Eureka 433B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 437AXZ
+    name: Eureka 437AXZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 442A
+    name: Eureka 442A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 443A
+    name: Eureka 443A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 450A
+    name: Eureka 450A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4701AZ
+    name: Eureka 4701AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 4702A
+    name: Eureka 4702A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 5841A
+    name: Eureka 5841A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 2270
+    name: Eureka 2270
+    src: eureka-manualslib-wayback-20140903
+  - model: 2290
+    name: Eureka 2290
+    src: eureka-manualslib-wayback-20140903
+  - model: 2500
+    name: Eureka 2500
+    src: eureka-manualslib-wayback-20140903
+  - model: 420
+    name: Eureka 420
+    src: eureka-manualslib-wayback-20140903
+  - model: 570A
+    name: Eureka 570A
+    src: eureka-manualslib-wayback-20140903
+  - model: 600
+    name: Eureka 600
+    src: eureka-manualslib-wayback-20140903
+  - model: 670
+    name: Eureka 670
+    src: eureka-manualslib-wayback-20140903
+  - model: 1950 SERIES
+    name: Eureka 1950 SERIES
+    src: eureka-manualslib-wayback-20140903
+  - model: 200 Series
+    name: Eureka 200 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: 2969 Series
+    name: Eureka 2969 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: 3600 Series
+    name: Eureka Heavy Duty 3600 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: HD4570 Series
+    name: Eureka Heavy Duty HD4570 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: 7600 series
+    name: Eureka 7600 series
+    src: eureka-manualslib-wayback-20140903
+  - model: 7700 Series
+    name: Eureka 7700 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: 7800 series
+    name: Eureka 7800 series
+    src: eureka-manualslib-wayback-20140903
+  - model: 7900 Series
+    name: Eureka 7900 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: 2997AVZ
+    name: Eureka Altima 2997AVZ
+    src: eureka-manualslib-wayback-20140903
+- family: Canisters (Mighty Mite, Power Mite, Rally, ReadyForce, Boss, AirExcel, ...)
+  note: Coverage 3 ManualsLib 2014 index rows are grouped here for discovery only; those stubs stay type unknown. 6865A is typed canister from the eureka.com CDX URL path naming Canister. Family name does not validate the unknown stubs as canisters.
+  models:
+  - model: 990A
+    name: Eureka Air Excel 990A
+    src: eureka-wayback-cdx-eureka-com
+  - model: S3681
+    name: Eureka Canister S3681
+    src: eureka-wayback-cdx-eureka-com
+  - model: 972A
+    name: Eureka Maxima 972A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3684F
+    name: Eureka Pet Lover 3684F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 940A
+    name: Eureka Pet Lover Bagless 940A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 980A
+    name: Eureka Rally2 980A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 900A
+    name: Eureka Ready Force 900A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6500A
+    name: Eureka Air Extreme 6500A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 972B
+    name: Eureka Maxima 972B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6833D
+    name: Eureka Surfax Max 6833D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6510A
+    name: Eureka Whirl Wind 6510A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 980B
+    name: Eureka Rally2 980B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3500AE
+    name: Eureka Ready Force Total 3500AE
+    src: eureka-wayback-cdx-eureka-com
+  - model: 930A
+    name: Eureka Power Mite 930A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6833B
+    name: Eureka Boss 6833B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 915A
+    name: Eureka Light Force 915A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3865F
+    name: Eureka Pet Lover 3865F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3670A
+    name: Eureka 3670A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3670F
+    name: Eureka 3670F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3684A
+    name: Eureka 3684A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3684B
+    name: Eureka 3684B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3684D
+    name: Eureka 3684D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3685A
+    name: Eureka 3685A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3690A
+    name: Eureka 3690A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3695A
+    name: Eureka 3695A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6820AD
+    name: Eureka 6820AD
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6831A
+    name: Eureka 6831A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6833A
+    name: Eureka 6833A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6852A
+    name: Eureka 6852A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6982D
+    name: Eureka 6982D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6984A
+    name: Eureka 6984A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6991A
+    name: Eureka 6991A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6992A
+    name: Eureka 6992A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 6996A
+    name: Eureka 6996A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 965A
+    name: Eureka 965A
+    src: eureka-wayback-cdx-eureka-com
+  - model: HP6855A
+    name: Eureka HP6855A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 1040A
+    name: Eureka 1040A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3675A
+    name: Eureka 3675A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 3680
+    name: Eureka 3680
+    src: eureka-manualslib-wayback-20140903
+  - model: 3671A
+    name: Eureka Mighty Mite 3671A
+    src: eureka-wayback-cdx-eureka-com-8k
+  - model: 4650
+    name: Eureka 4650
+    src: eureka-manualslib-wayback-20140903
+  - model: 4670 Series
+    name: Eureka 4670 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: 4680
+    name: Eureka 4680
+    src: eureka-manualslib-wayback-20140903
+  - model: 6700
+    name: Eureka 6700
+    src: eureka-manualslib-wayback-20140903
+  - model: 6750
+    name: Eureka 6750
+    src: eureka-manualslib-wayback-20140903
+  - model: 6799
+    name: Eureka 6799
+    src: eureka-manualslib-wayback-20140903
+  - model: 6800
+    name: Eureka 6800
+    src: eureka-manualslib-wayback-20140903
+  - model: 6865A
+    name: Eureka SmartVac Home Cleaning System 6865A
+    src: eureka-wayback-cdx-eureka-com-8k
+  - model: 6877
+    name: Eureka 6877
+    src: eureka-manualslib-wayback-20140903
+  - model: 6899
+    name: Eureka 6899
+    src: eureka-manualslib-wayback-20140903
+  - model: 6994
+    name: Eureka 6994
+    src: eureka-manualslib-wayback-20140903
+  - model: 6997
+    name: Eureka 6997
+    src: eureka-manualslib-wayback-20140903
+  - model: 6999
+    name: Eureka Oxygen 6999
+    src: eureka-manualslib-wayback-20140903
+  - model: 910
+    name: Eureka 910
+    src: eureka-manualslib-wayback-20140903
+  - model: 950
+    name: Eureka 950
+    src: eureka-manualslib-wayback-20140903
+  - model: 3530 Series
+    name: Eureka 3530 Series
+    src: eureka-manualslib-wayback-20140903
+  - model: 6230 Series
+    name: Eureka 6230 Series
+    src: eureka-manualslib-wayback-20140903
+  unconfirmed:
+  - CompleteClean 955A — already on electrolux-eureka-completeclean-955a (Electrolux coverage lane); not duplicated under eureka
+  - 6998 Series (ManualsLib 2014 index) — series label overlapping 6994/6996A/6997/6999; not added as its own row
+- family: Lightweights, stick and hand vacs (Quick-Up, Easy Clean, Boss 3-in-1 / 4-in-1, Optima, RapidClean, Super Broom)
+  note: Coverage 3 ManualsLib 2014 index rows and 169VBN (eureka.com CDX Lightweights path) are grouped here for discovery only; those stubs stay type unknown. Family name does not validate them as stick or handheld.
+  models:
+  - model: 109A
+    name: Eureka Easy Clean 109A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166DX
+    name: Eureka Easy Clean 166DX
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169B
+    name: Eureka Easy Clean 169B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 71B
+    name: Eureka Easy Clean Hand Vac 71B
+    src:
+    - eureka-wayback-cdx-eureka-com
+    - eureka-manua-ls-vacuum-cleaners
+  - model: 166F
+    name: Eureka Eureka4 in 1 166F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 431DX
+    name: Eureka Optima 431DX
+    src: eureka-wayback-cdx-eureka-com
+  - model: 431F
+    name: Eureka Optima 431F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 437AZ
+    name: Eureka Optima 437AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 460AZ
+    name: Eureka Pet Lover 460AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 439AZ
+    name: Eureka Pet Lover 439AZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 96DZ
+    name: Eureka Quick Up 96DZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 96H
+    name: Eureka Quick Up 96H
+    src: eureka-wayback-cdx-eureka-com
+  - model: 96JZ
+    name: Eureka Quick Up 96JZ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 96F
+    name: Eureka Quick Up 96F
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169G
+    name: Eureka Quick Up 169G
+    src: eureka-wayback-cdx-eureka-com
+  - model: 210A
+    name: Eureka Rapid Clean 210A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166PPL
+    name: Eureka The Boss3in1 166PPL
+    src: eureka-wayback-cdx-eureka-com
+  - model: 470A
+    name: Eureka Whirlwind 470A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169ARD
+    name: Eureka Quick Up 169ARD
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169D
+    name: Eureka Quick Up 169D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169GRN
+    name: Eureka Quick Up 169GRN
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169KYB
+    name: Eureka Quick Up 169KYB
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169MDR
+    name: Eureka Quick Up 169MDR
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169RBL
+    name: Eureka Quick Up 169RBL
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169RYN
+    name: Eureka Quick Up 169RYN
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169TRQ
+    name: Eureka Quick Up 169TRQ
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169VBD
+    name: Eureka Quick Up 169VBD
+    src: eureka-wayback-cdx-eureka-com
+  - model: 108A
+    name: Eureka Easy Clean 108A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 168BE
+    name: Eureka Easy Clean 168BE
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166ONG
+    name: Eureka Eureka4 in 1 166ONG
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166PUR
+    name: Eureka Eureka4 in 1 166PUR
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166YEL
+    name: Eureka Eureka4 in 1 166YEL
+    src: eureka-wayback-cdx-eureka-com
+  - model: 411YEL
+    name: Eureka The Boss Pro 411YEL
+    src: eureka-wayback-cdx-eureka-com
+  - model: 274A
+    name: Eureka Super Broom 274A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166GRN
+    name: Eureka Eureka4 in 1 166GRN
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169H
+    name: Eureka Quick Up 169H
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169J
+    name: Eureka Quick Up 169J
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169MBL
+    name: Eureka Quick Up 169MBL
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169RLM
+    name: Eureka Quick Up 169RLM
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169SHP
+    name: Eureka Quick Up 169SHP
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169TLU
+    name: Eureka Quick Up 169TLU
+    src: eureka-wayback-cdx-eureka-com
+  - model: 240A
+    name: Eureka Rapid Clean ION 240A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 80A
+    name: Eureka Rapid Clean Pet 80A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 41A
+    name: Eureka Rapid Clean Step 41A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 442B
+    name: Eureka Super Lite 442B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 443B
+    name: Eureka Super Lite 443B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166OSP
+    name: Eureka The Boss3in1 166OSP
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166RSD
+    name: Eureka The Boss3in1 166RSD
+    src: eureka-wayback-cdx-eureka-com
+  - model: 437AZE
+    name: Eureka EZKleen 437AZE
+    src: eureka-wayback-cdx-eureka-com
+  - model: 79D
+    name: Eureka Quick Up 79D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 433BE
+    name: Eureka EZKleen 433BE
+    src: eureka-wayback-cdx-eureka-com
+  - model: 580A
+    name: Eureka Boss Cordless Combination Vac 580A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166DBL
+    name: Eureka 4 in 1 166DBL
+    src: eureka-wayback-cdx-eureka-com
+  - model: ReactiClean 520
+    name: Eureka ReactiClean 520
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: FloorShine 830
+    name: Eureka FloorShine 830
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: ReactiSense 530
+    name: Eureka ReactiSense 530
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: FloorShine 460
+    name: Eureka FloorShine 460
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: HDUE1A
+    name: Eureka AirSpeed HDUE1A
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: HDUE2CR
+    name: Eureka PowerSpeed Turbo Pet Cord Rewind HDUE2CR
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: FloorShine 880
+    name: Eureka FloorShine 880
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: ReactiClean 410
+    name: Eureka ReactiClean 410
+    src: eureka-manua-ls-vacuum-cleaners
+  - model: 156AV
+    name: Eureka 156AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 160A
+    name: Eureka 160A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 161A
+    name: Eureka 161A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 161D
+    name: Eureka 161D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 163A
+    name: Eureka 163A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 164A
+    name: Eureka 164A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 164B
+    name: Eureka 164B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 164D
+    name: Eureka 164D
+    src: eureka-wayback-cdx-eureka-com
+  - model: '166'
+    name: Eureka 166
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166A
+    name: Eureka 166A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166B
+    name: Eureka 166B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 166D
+    name: Eureka 166D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 167A
+    name: Eureka 167A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 168A
+    name: Eureka 168A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 169A
+    name: Eureka 169A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 173A
+    name: Eureka 173A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 176A
+    name: Eureka 176A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 50A
+    name: Eureka 50A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 56B
+    name: Eureka 56B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 58A
+    name: Eureka 58A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 59A
+    name: Eureka 59A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 61A
+    name: Eureka 61A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 63AV
+    name: Eureka 63AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 70A
+    name: Eureka 70A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 71A
+    name: Eureka 71A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 71AV
+    name: Eureka 71AV
+    src: eureka-wayback-cdx-eureka-com
+  - model: 77A
+    name: Eureka 77A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 79A
+    name: Eureka 79A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 96B
+    name: Eureka 96B
+    src: eureka-wayback-cdx-eureka-com
+  - model: 96D
+    name: Eureka 96D
+    src: eureka-wayback-cdx-eureka-com
+  - model: 97A
+    name: Eureka 97A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 178A
+    name: Eureka 178A
+    src: eureka-manualslib-wayback-20140903
+  - model: 78A
+    name: Eureka 78A
+    src: eureka-manualslib-wayback-20140903
+  - model: 79ADV
+    name: Eureka 79ADV
+    src: eureka-manualslib-wayback-20140903
+  - model: 92A
+    name: Eureka 92A
+    src: eureka-manualslib-wayback-20140903
+  - model: 169VBN
+    name: Eureka Quick Up 169VBN
+    src: eureka-wayback-cdx-eureka-com-8k
+  unconfirmed:
+  - 'RapidWash 430 (eureka-manua-ls-vacuum-cleaners: ''Eureka RapidWash 430 manual'') — same machine as eureka-new430bl (NEW430BL, RapidWash 430); not duplicated'
+  - 'ReactiSense 440 (eureka-manua-ls-vacuum-cleaners: ''Eureka ReactiSense 440 manual'') — same machine as eureka-nec440bk (NEC440BK, ReactiSense 440); not duplicated'
+- family: Steamers
+  models:
+  - model: 150A
+    name: Eureka 2 in 1Steam Mop 150A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 313A
+    name: Eureka Enviro Steam 313A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 30A
+    name: Eureka Enviro Steamer Portable 30A
+    src: eureka-wayback-cdx-eureka-com
+  - model: 370A
+    name: Eureka Multi Steamer Enviro Steamer 370A
+    src: eureka-wayback-cdx-eureka-com
+- family: Central vacuum systems (The Boss, Zuum, Yellow Jacket, CV / ECP / CVS)
+  models:
+  - model: CV3121N
+    name: Eureka The Boss CV3121N
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3021A
+    name: Eureka The Boss CV3021A
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3120G
+    name: Eureka The Boss CV3120G
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3291Q
+    name: Eureka The Boss CV3291Q
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3391H
+    name: Eureka The Boss CV3391H
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECV5200
+    name: Eureka Zuum ECV5200
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECV5300
+    name: Eureka Zuum ECV5300
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECV5400
+    name: Eureka Zuum ECV5400
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECV5500
+    name: Eureka Zuum ECV5500
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECV5600
+    name: Eureka Zuum ECV5600
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2500000
+    name: Eureka C2500000
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2501180
+    name: Eureka C2501180
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2502190
+    name: Eureka C2502190
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2503300
+    name: Eureka C2503300
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2504240
+    name: Eureka C2504240
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2504280
+    name: Eureka C2504280
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2505590
+    name: Eureka C2505590
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1004C
+    name: Eureka CV1004C
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1004D
+    name: Eureka CV1004D
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1801M
+    name: Eureka CV1801M
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1801Q
+    name: Eureka CV1801Q
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1804C
+    name: Eureka CV1804C
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV2104B
+    name: Eureka CV2104B
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV2104C
+    name: Eureka CV2104C
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3120C
+    name: Eureka CV3120C
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3120D
+    name: Eureka CV3120D
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3121D
+    name: Eureka CV3121D
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3121G
+    name: Eureka CV3121G
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3291D
+    name: Eureka CV3291D
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3291J
+    name: Eureka CV3291J
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3391C
+    name: Eureka CV3391C
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3391G
+    name: Eureka CV3391G
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECP100A
+    name: Eureka ECP100A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECP200A
+    name: Eureka ECP200A
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECP500E
+    name: Eureka ECP500E
+    src: eureka-wayback-cdx-eureka-com
+  - model: ECP600E
+    name: Eureka ECP600E
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1001D
+    name: Eureka CV1001D
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1004B
+    name: Eureka CV1004B
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV140
+    name: Eureka CV140
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1801A
+    name: Eureka CV1801A
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1804B
+    name: Eureka CV1804B
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV2301A
+    name: Eureka CV2301A
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV280A
+    name: Eureka CV280A
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV280ADC
+    name: Eureka CV280ADC
+    src: eureka-wayback-cdx-eureka-com
+  - model: CVS4000
+    name: Eureka CVS4000
+    src: eureka-wayback-cdx-eureka-com
+  - model: CVS5000
+    name: Eureka CVS5000
+    src: eureka-wayback-cdx-eureka-com
+  - model: CVS6000S
+    name: Eureka CVS6000S
+    src: eureka-wayback-cdx-eureka-com
+  - model: CVS7000
+    name: Eureka CVS7000
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1601M
+    name: Eureka CV1601M
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1820G
+    name: Eureka CV1820G
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV190A
+    name: Eureka CV190A
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV195F
+    name: Eureka CV195F
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV290A
+    name: Eureka CV290A
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV3191D
+    name: Eureka CV3191D
+    src: eureka-wayback-cdx-eureka-com
+  - model: CVS7000S
+    name: Eureka CVS7000S
+    src: eureka-wayback-cdx-eureka-com
+  - model: CV1801G
+    name: Eureka The Boss CV1801G
+    src: eureka-wayback-cdx-eureka-com-8k
+  unconfirmed:
+  - CV101C (Central-Vacuum-Systems/Cleaning-Packages URL — a hose/tool cleaning package for a central vac, not a power unit)
+  - CV140KIT Yellow Jacket compact central vac kit — the CV140 row covers the machine
+  - CV190B (Central-Vacuum-Systems/Cleaning-Packages URL — a hose/tool cleaning package for a central vac, not a power unit)
+  - ECP700E (Central-Vacuum-Systems/Cleaning-Packages URL — a hose/tool cleaning package for a central vac, not a power unit)
+  - ECP750E (Central-Vacuum-Systems/Cleaning-Packages URL — a hose/tool cleaning package for a central vac, not a power unit)
+  - ECP800E (Central-Vacuum-Systems/Cleaning-Packages URL — a hose/tool cleaning package for a central vac, not a power unit)
+- family: Commercial (Electrolux-era Eureka commercial C-numbers)
+  models:
+  - model: C5712A
+    name: Eureka Commercial C5712A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2094G
+    name: Eureka C2094G
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2132B
+    name: Eureka C2132B
+    src: eureka-wayback-cdx-eureka-com
+  - model: C4046F
+    name: Eureka C4046F
+    src: eureka-wayback-cdx-eureka-com
+  - model: C413A
+    name: Eureka C413A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C4571A
+    name: Eureka C4571A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C6011A
+    name: Eureka C6011A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C6031A
+    name: Eureka C6031A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C6051A
+    name: Eureka C6051A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C6071A
+    name: Eureka C6071A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C6081A
+    name: Eureka C6081A
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2031E3G
+    name: Eureka Commercial C2031E3G
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2032B3C
+    name: Eureka Commercial C2032B3C
+    src: eureka-wayback-cdx-eureka-com
+  - model: C2094F3G
+    name: Eureka Commercial C2094F3G
+    src: eureka-wayback-cdx-eureka-com
+  - model: C40463GL
+    name: Eureka Commercial C40463GL
+    src: eureka-wayback-cdx-eureka-com
+- family: Early history (pre-1974)
+  models:
+  - model: Model 9
+    name: Eureka Model 9
+    src: eureka-wikipedia
+- family: Historic and discontinued (Vacuums R-Us parts diagrams + Amazon discovery, coverage 4)
+  note: Coverage 4 discovery-only grouping. Stubs stay type unknown. Family name does not validate type.
+  models:
+  - model: 1040B
+    name: Eureka 1040B
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 1402A
+    name: Eureka 1402A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 1510A
+    name: Eureka 1510A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 162A
+    name: Eureka 162A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 172AM
+    name: Eureka 172AM
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 1756A
+    name: Eureka 1756A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: '1923'
+    name: Eureka 1923
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: '1942'
+    name: Eureka 1942
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 1943AT
+    name: Eureka 1943AT
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2010XRB
+    name: Eureka 2010XRB
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: '2034'
+    name: Eureka 2034
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: '2039'
+    name: Eureka 2039
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: '2059'
+    name: Eureka 2059
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: '2101'
+    name: Eureka 2101
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2118B
+    name: Eureka 2118B
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2122A
+    name: Eureka 2122A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: '2124'
+    name: Eureka 2124
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2134A
+    name: Eureka 2134A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2273AV
+    name: Eureka 2273AV
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2275AZ
+    name: Eureka 2275AZ
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2430A
+    name: Eureka 2430A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2450A
+    name: Eureka 2450A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2565A
+    name: Eureka 2565A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2575A
+    name: Eureka 2575A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2585AT
+    name: Eureka 2585AT
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2586A
+    name: Eureka 2586A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2808BK
+    name: Eureka 2808BK
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2815A
+    name: Eureka 2815A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2818A
+    name: Eureka 2818A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2822A
+    name: Eureka 2822A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2823A
+    name: Eureka 2823A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2825A
+    name: Eureka 2825A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2827A
+    name: Eureka 2827A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2829A
+    name: Eureka 2829A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2830A
+    name: Eureka 2830A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2831A
+    name: Eureka 2831A
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 285a
+    name: Eureka 285a
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 286a
+    name: Eureka 286a
+    src: eureka-vacuumsrus-api-eureka-p1
+  - model: 2961TUR
+    name: Eureka 2961TUR
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '2973'
+    name: Eureka 2973
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 297A
+    name: Eureka 297A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 2997AZ
+    name: Eureka 2997AZ
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 2999AVZ
+    name: Eureka 2999AVZ
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3035'
+    name: Eureka 3035
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3109'
+    name: Eureka 3109
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3111'
+    name: Eureka 3111
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 311A
+    name: Eureka 311A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3123A
+    name: Eureka 3123A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3134A
+    name: Eureka 3134A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3140D
+    name: Eureka 3140D
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3155'
+    name: Eureka 3155
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3320E
+    name: Eureka 3320E
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3322B
+    name: Eureka 3322B
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3334A
+    name: Eureka 3334A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 348A
+    name: Eureka 348A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '350'
+    name: Eureka 350
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 351A
+    name: Eureka 351A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3624A
+    name: Eureka 3624A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3630A
+    name: Eureka 3630A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3631A
+    name: Eureka 3631A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3640'
+    name: Eureka 3640
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3641'
+    name: Eureka 3641
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3650A
+    name: Eureka 3650A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3672B
+    name: Eureka 3672B
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3673A
+    name: Eureka 3673A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3674A
+    name: Eureka 3674A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3676A
+    name: Eureka 3676A
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3679a
+    name: Eureka 3679a
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3682'
+    name: Eureka 3682
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: '3686'
+    name: Eureka 3686
+    src: eureka-vacuumsrus-api-eureka-p2
+  - model: 3822A
+    name: Eureka 3822A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3822B
+    name: Eureka 3822B
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3837A
+    name: Eureka 3837A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3840AM
+    name: Eureka 3840AM
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3840BM
+    name: Eureka 3840BM
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3848A
+    name: Eureka 3848A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3860A
+    name: Eureka 3860A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3865A
+    name: Eureka 3865A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3865B
+    name: Eureka 3865B
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3948A
+    name: Eureka 3948A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3975B
+    name: Eureka 3975B
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3977B
+    name: Eureka 3977B
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3985A
+    name: Eureka 3985A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3987A
+    name: Eureka 3987A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 3988A
+    name: Eureka 3988A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 398A
+    name: Eureka 398A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4038B
+    name: Eureka 4038B
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 410AT
+    name: Eureka 410AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 423A
+    name: Eureka 423A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4320'
+    name: Eureka 4320
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4325AT
+    name: Eureka 4325AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4326AT
+    name: Eureka 4326AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4327AT
+    name: Eureka 4327AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4333A
+    name: Eureka 4333A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4334'
+    name: Eureka 4334
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4335AT
+    name: Eureka 4335AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4336ATH
+    name: Eureka 4336ATH
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4337ATH
+    name: Eureka 4337ATH
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4340'
+    name: Eureka 4340
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4351A
+    name: Eureka 4351A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4372AT
+    name: Eureka 4372AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4377ATV
+    name: Eureka 4377ATV
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4380AT
+    name: Eureka 4380AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4381AT
+    name: Eureka 4381AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4383AT
+    name: Eureka 4383AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4386'
+    name: Eureka 4386
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4388AT
+    name: Eureka 4388AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4390A
+    name: Eureka 4390A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4440A
+    name: Eureka 4440A
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4459AS
+    name: Eureka 4459AS
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4469'
+    name: Eureka 4469
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4476'
+    name: Eureka 4476
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4480AT
+    name: Eureka 4480AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4481AT
+    name: Eureka 4481AT
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4484'
+    name: Eureka 4484
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4485'
+    name: Eureka 4485
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: '4489'
+    name: Eureka 4489
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4497AH
+    name: Eureka 4497AH
+    src: eureka-vacuumsrus-api-eureka-p3
+  - model: 4498AS
+    name: Eureka 4498AS
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4640av
+    name: Eureka 4640av
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4641avc
+    name: Eureka 4641avc
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4654at
+    name: Eureka 4654at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4654bt
+    name: Eureka 4654bt
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4660at
+    name: Eureka 4660at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4672ATV
+    name: Eureka 4672ATV
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: '4674'
+    name: Eureka 4674
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4675at
+    name: Eureka 4675at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4684b
+    name: Eureka 4684b
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: '4685'
+    name: Eureka 4685
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4686atv
+    name: Eureka 4686atv
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4687at
+    name: Eureka 4687at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4688atv
+    name: Eureka 4688atv
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4689atv
+    name: Eureka 4689atv
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4696AV
+    name: Eureka 4696AV
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4710AV
+    name: Eureka 4710AV
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4751AZ
+    name: Eureka 4751AZ
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4872at
+    name: Eureka 4872at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4872bt
+    name: Eureka 4872bt
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4874at
+    name: Eureka 4874at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4875A
+    name: Eureka 4875A
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4880at
+    name: Eureka 4880at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4885at
+    name: Eureka 4885at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 4885bt
+    name: Eureka 4885bt
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: '5049'
+    name: Eureka 5049
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 5071E
+    name: Eureka 5071E
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 5181AT
+    name: Eureka 5181AT
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 5190at
+    name: Eureka 5190at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: '5191'
+    name: Eureka 5191
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: '5195'
+    name: Eureka 5195
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: '5196'
+    name: Eureka 5196
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 51A
+    name: Eureka 51A
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 52A
+    name: Eureka 52A
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 53at
+    name: Eureka 53at
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 5401A
+    name: Eureka 5401A
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 54A
+    name: Eureka 54A
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: '5505'
+    name: Eureka 5505
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 55AT
+    name: Eureka 55AT
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 56A
+    name: Eureka 56A
+    src: eureka-vacuumsrus-api-eureka-p4
+  - model: 57A
+    name: Eureka 57A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5810A
+    name: Eureka 5810A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5811A
+    name: Eureka 5811A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5815AV
+    name: Eureka 5815AV
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5840a
+    name: Eureka 5840a
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '5842'
+    name: Eureka 5842
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5844av
+    name: Eureka 5844av
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5844az
+    name: Eureka 5844az
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5845A
+    name: Eureka 5845A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5846AH
+    name: Eureka 5846AH
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5847avx
+    name: Eureka 5847avx
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5847az
+    name: Eureka 5847az
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '5850'
+    name: Eureka 5850
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 5851AN
+    name: Eureka 5851AN
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '5859'
+    name: Eureka 5859
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 59AV
+    name: Eureka 59AV
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6404'
+    name: Eureka 6404
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 6446at
+    name: Eureka 6446at
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 6484at
+    name: Eureka 6484at
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 6730A
+    name: Eureka 6730A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 6740A
+    name: Eureka 6740A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 6751AM
+    name: Eureka 6751AM
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6856'
+    name: Eureka 6856
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6874'
+    name: Eureka 6874
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6876'
+    name: Eureka 6876
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6975'
+    name: Eureka 6975
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6978'
+    name: Eureka 6978
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6980'
+    name: Eureka 6980
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6983'
+    name: Eureka 6983
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6990'
+    name: Eureka 6990
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '6993'
+    name: Eureka 6993
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 70AX
+    name: Eureka 70AX
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 713B
+    name: Eureka 713B
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 74A
+    name: Eureka 74A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 7534A
+    name: Eureka 7534A
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '7575'
+    name: Eureka 7575
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '7577'
+    name: Eureka 7577
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '7602'
+    name: Eureka 7602
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 7605AT
+    name: Eureka 7605AT
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '7606'
+    name: Eureka 7606
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: '7608'
+    name: Eureka 7608
+    src: eureka-vacuumsrus-api-eureka-p5
+  - model: 7618AT
+    name: Eureka 7618AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '7640'
+    name: Eureka 7640
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '7671'
+    name: Eureka 7671
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '7672'
+    name: Eureka 7672
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 7673AT
+    name: Eureka 7673AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '7685'
+    name: Eureka 7685
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 7687A
+    name: Eureka 7687A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 7745AT
+    name: Eureka 7745AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '7765'
+    name: Eureka 7765
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 7773ATS
+    name: Eureka 7773ATS
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 7820at
+    name: Eureka 7820at
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 7977AT
+    name: Eureka 7977AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 7980AT
+    name: Eureka 7980AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '8283'
+    name: Eureka 8283
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '8284'
+    name: Eureka 8284
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '8288'
+    name: Eureka 8288
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 8289A
+    name: Eureka 8289A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '8293'
+    name: Eureka 8293
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '8296'
+    name: Eureka 8296
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9206'
+    name: Eureka 9206
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 920A
+    name: Eureka 920A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9334'
+    name: Eureka 9334
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 93A
+    name: Eureka 93A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 9410At
+    name: Eureka 9410At
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 94A
+    name: Eureka 94A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 94E
+    name: Eureka 94E
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9621'
+    name: Eureka 9621
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 96A
+    name: Eureka 96A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '970'
+    name: Eureka 970
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 9730at
+    name: Eureka 9730at
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9751'
+    name: Eureka 9751
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 9824AT
+    name: Eureka 9824AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9834'
+    name: Eureka 9834
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9845'
+    name: Eureka 9845
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9855'
+    name: Eureka 9855
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 9856AT
+    name: Eureka 9856AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9872'
+    name: Eureka 9872
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 9873AT
+    name: Eureka 9873AT
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9875'
+    name: Eureka 9875
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: '9876'
+    name: Eureka 9876
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 98A
+    name: Eureka 98A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: 996A
+    name: Eureka 996A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: AL410A
+    name: Eureka AL410A
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: AS101AZ
+    name: Eureka AS101AZ
+    src: eureka-vacuumsrus-api-eureka-p6
+  - model: C2032
+    name: Eureka C2032
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C2095A
+    name: Eureka C2095A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C2132A
+    name: Eureka C2132A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C2133A
+    name: Eureka C2133A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C2194A
+    name: Eureka C2194A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C2194B
+    name: Eureka C2194B
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C4046B
+    name: Eureka C4046B
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C4046D
+    name: Eureka C4046D
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C4046E
+    name: Eureka C4046E
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C4047A
+    name: Eureka C4047A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C4910A
+    name: Eureka C4910A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: C6446AT
+    name: Eureka C6446AT
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CPU1T
+    name: Eureka CPU1T
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CPU2T
+    name: Eureka CPU2T
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV1001F
+    name: Eureka CV1001F
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV1002
+    name: Eureka CV1002
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV100A
+    name: Eureka CV100A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV107BF
+    name: Eureka CV107BF
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV137C
+    name: Eureka CV137C
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV1802
+    name: Eureka CV1802
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV199D
+    name: Eureka CV199D
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV2002
+    name: Eureka CV2002
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV2101
+    name: Eureka CV2101
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV297C
+    name: Eureka CV297C
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV3231
+    name: Eureka CV3231
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV3291A
+    name: Eureka CV3291A
+    src: eureka-vacuumsrus-api-eureka-p7
+  - model: CV3331
+    name: Eureka CV3331
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: CV467B
+    name: Eureka CV467B
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: CV468B
+    name: Eureka CV468B
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: CV835A
+    name: Eureka CV835A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: CV920A
+    name: Eureka CV920A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: e1366n
+    name: Eureka e1366n
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: E1383EZT
+    name: Eureka E1383EZT
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: e1386j
+    name: Eureka e1386j
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: E1403EZS
+    name: Eureka E1403EZS
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: E1801
+    name: Eureka E1801
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL012A
+    name: Eureka EL012A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL012B
+    name: Eureka EL012B
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL4050A
+    name: Eureka EL4050A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL4060A
+    name: Eureka EL4060A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL4071A
+    name: Eureka EL4071A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL4072A
+    name: Eureka EL4072A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL4650A
+    name: Eureka EL4650A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL6984A
+    name: Eureka EL6984A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EL8602A
+    name: Eureka EL8602A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EP9027A
+    name: Eureka EP9027A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: EP9110A
+    name: Eureka EP9110A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: GE-5500
+    name: Eureka GE-5500
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: GE5550
+    name: Eureka GE5550
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: HE4046A
+    name: Eureka HE4046A
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: P8220
+    name: Eureka P8220
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: PS8220
+    name: Eureka PS8220
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: S3505
+    name: Eureka S3505
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: S3575
+    name: Eureka S3575
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: S3585
+    name: Eureka S3585
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: S3595
+    name: Eureka S3595
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: S3629
+    name: Eureka S3629
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: SE6240AT
+    name: Eureka SE6240AT
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: TU2007
+    name: Eureka TU2007
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: TU5007
+    name: Eureka TU5007
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: U4525
+    name: Eureka U4525
+    src: eureka-vacuumsrus-api-eureka-p8
+  - model: NEU10AE4
+    name: Eureka NEU10AE4
+    src: eureka-amazon-search-vacuum
+  unconfirmed:
+  - NES110 A/B/D (Amazon / us.eureka.com filter-kit listings name the series; no machine product page captured)
+  - NEU10AE2 (named only on a filter listing alongside NEU10AE4/NEU10AE5; not added)
+  - NEW630BL (Shopify colour SKU of NEW630 / eureka-new630pl; not added separately)
+  - fccid.io search HTTP 403 this run (host blocked; not bypassed)
+  - www.appliancefactoryparts.com Eureka allmodels HTTP 403 this run (host blocked; not bypassed)
+  - CPSC saferproducts.gov RecallTitle=Eureka returned empty JSON []
+  - Live ManualsLib Eureka vacuum index still HTTP 403 / Cloudflare (not bypassed); 2014 Wayback letter-anchor already used in coverage 3
+  - Vacuums R-Us hyphenated -1/-2 revision SKUs of a listed parent (4641avc-1, 4654bt-1, 4675at-1, 4684at-1, 4685at-1/2, 4686at-1, 4687at-1, 4689atv-1, 5810A-1, SCC-1); not added
+  - Vacuums R-Us Sanitaire SC* rows on the Eureka brand index (SC4570BT-1, SC4580AT-2, SC4580BT-1, SC688A); Sanitaire is a separate brand key
+  - Vacuums R-Us combined diagram 5940av.5843av.5843az (three machines on one parts page); not a single model
+  - Vacuums R-Us unknown placeholder row; not a model number
+  - 400 (Vacuums R-Us) — series label overlapping existing 400-series members; not added as its own row
+- family: Historic, regional and out-of-stock (Vacuums and More + Amazon + UK CDX, coverage 5)
+  note: Coverage 5 discovery-only grouping. Stubs stay type unknown. Family name does not validate type.
+  models:
+  - model: 156A
+    name: Eureka 156A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 170A
+    name: Eureka 170A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 180A
+    name: Eureka 180A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 190A
+    name: Eureka 190A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 400A
+    name: Eureka 400A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 470AZ
+    name: Eureka 470AZ
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 1950A
+    name: Eureka 1950A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 3530A
+    name: Eureka 3530A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4320AT
+    name: Eureka 4320AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4331AA
+    name: Eureka 4331AA
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4341AT
+    name: Eureka 4341AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4352ET
+    name: Eureka 4352ET
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4386AT
+    name: Eureka 4386AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4388BT
+    name: Eureka 4388BT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4393B
+    name: Eureka 4393B
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4440AT
+    name: Eureka 4440AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4455AT
+    name: Eureka 4455AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4460ET
+    name: Eureka 4460ET
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4465AT
+    name: Eureka 4465AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4470AT
+    name: Eureka 4470AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4480BT
+    name: Eureka 4480BT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 4684AT
+    name: Eureka 4684AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 5850AZ
+    name: Eureka 5850AZ
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 5856AV
+    name: Eureka 5856AV
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 6750A
+    name: Eureka 6750A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 7601A
+    name: Eureka 7601A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 7606A
+    name: Eureka 7606A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 7611AT
+    name: Eureka 7611AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 7640AT
+    name: Eureka 7640AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 7650AT
+    name: Eureka 7650AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 7677BT
+    name: Eureka 7677BT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 7680AT
+    name: Eureka 7680AT
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: 095254
+    name: Eureka 095254
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS2000AE
+    name: Eureka AS2000AE
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS2000AEA
+    name: Eureka AS2000AEA
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS2001FUFA
+    name: Eureka AS2001FUFA
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS2002PMAA
+    name: Eureka AS2002PMAA
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS2002TLUA
+    name: Eureka AS2002TLUA
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS2020AA
+    name: Eureka AS2020AA
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS2030AA
+    name: Eureka AS2030AA
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: AS3104A
+    name: Eureka AS3104A
+    src: eureka-evacuumsandmore-parts-diagrams-repair-20261106
+  - model: NEC370GR
+    name: Eureka NEC370GR
+    src: eureka-amazon-search-nec370-repair-20261106
+  - model: BR5
+    name: Eureka BR5 Slim
+    src: eureka-wayback-uk-br5-pdp-20230204-obs-20261106
+  - model: BR7
+    name: Eureka BR7 Elite
+    src: eureka-wayback-uk-br7-pdp-20230204-obs-20261106
+  - model: 18C
+    name: Eureka Apollo
+    src: eureka-wayback-uk-apollo-pdp-20230204-obs-20261106
+  unconfirmed:
+  - Vacuums and More bare parents of lettered SKUs already filed (161 of 161A/D, 164 of 164A/B/D, 168 of 168A/BE, 169 of 169A/B/G, 173 of 173A, 274 of 274A, 3670 of 3670G/H/M, CV1801 of CV1801G, C2094 of
+    C2094G, and the rest of the 164 parent rows); not added
+  - Vacuums and More EL* rows (EL800AZ through EL8907A) — Electrolux-branded machines (EL8905A is electrolux-el8905a); not duplicated under eureka
+  - Eureka 955A Power Team Canister (Vacuums and More) — already on electrolux-eureka-completeclean-955a; not duplicated
+  - Eureka 400 Mini Whirlwind Stick Vacuum / Eureka 6998 Europa Powerteam Canister (Vacuums and More) — series labels overlapping existing 400-series / 6994-6999 members; not added as their own rows
+  - Vacuums and More hyphenated -1 revisions (940A-1, 4495A-1) of listed/lettered parents; not added
+  - Eureka E1383EZT Express Power Head with Wands (Vacuums and More) — power head / attachment, not a whole-machine identity
+  - Canadian C SKUs recaptured on eureka.com/ca CDX (NEN110C, NEC101C/CBL, NEC180C, NEC185C, NEC186C, NEC222C, NEC260C, NEC380C, NEC582C, NES212C, NES215C, NES510C, NEU100C, NEU182C, NEU202C, NEU250C, NEU280C,
+    NEU526C, NEU612C, NEW400C) — regional SKUs of existing bases; not added separately
+  - NEC280WH (Amazon listing title) — colour SKU of NEC280 / eureka-nec280tl; not added separately
+  - NEU612BL (Amazon listing title) — colour SKU of NEU612; not added separately
+  - NEU203 (Amazon) — named only on a belt-compatibility listing and a PC Richard URL slug, not a machine listing title; not added
+  - NEC370 (Amazon charger listings of NEC370GR) — bare parent of added NEC370GR; not added
+  - FLASH (eureka.com/uk/vacuums/FLASH) — same machine as eureka-hdsv19 (HDSV19 Flash); not duplicated
+  - UK support URL prefixes BR51 / BR511 / BR5111 — exploded path fragments, not model numbers
+  - URL-folder CDX strings uk/vacuums/BR5, uk/vacuums/BR7, uk/Cylinder/Apollo — not machine identity; BR5/BR7/18C now cite Wayback id_ product-page title/Model Number; Apollo is the product name of 18C (eureka-18c alias), not a separate machine
+  - Original coverage-5 SIDs eureka-evacuumsandmore-parts-diagrams-20261106 / eureka-amazon-search-nec370-20261106 / eureka-wayback-cdx-eureka-com-uk-20261106 (and unused us-products-json-limit250-p1 / manua-ls p2/p3 / ca CDX) — hashes and retrieved dates left immutable; original raw bytes were absent from this host and are not claimed recovered; identity quotes retargeted to repair/observation SIDs
+  - Suffix risk pairs vs existing 980 (156A/156AV, 4320AT/4320, 4331AA/4331A, 4386AT/4386, 4388BT/4388B, 4440AT/4440A, 470AZ/470A, 5850AZ/5850, 6750A/6750, 7606A/7606, 7640AT/7640, AS2000AE/AS2000AEA/AS2000A, AS2001FUFA/AS2001FUF, AS2002PMAA/AS2002PMA, AS2002TLUA/AS2002TLU, AS2020AA/AS2020A, AS2030AA/AS2030A, AS3104A/AS3104AX) — kept as distinct Vacuums and More schematic listings (unique /pages/schematics/ paths); existing 980 rows not aliased, merged, or deleted
+  - Manua.ls steam-cleaners Eureka index coffee grinders (Mignon / Atom / Olympus / Zenith / Costanza) — unrelated Eureka coffee-grinder brand; not added
+  - Paginated us.eureka.com products.json limit=250 page 1 recapture — no new whole-machine SKUs (NEC280TL is eureka-nec280tl / NEC280 series; 3670M already filed)
+  - fccid.io search HTTP 403 this run (host blocked; not bypassed)
+  - www.appliancefactoryparts.com Eureka allmodels HTTP 403 this run (host blocked; not bypassed)
+  - CPSC saferproducts.gov RecallTitle=Eureka returned empty JSON []
+  - Live ManualsLib Eureka vacuum index still HTTP 403 / Cloudflare (not bypassed)
+  - FlexReach NEU651PL / NEU652 / NEU653 type flags left untouched (no new exact-model OEM proof this lane)
+- family: Historic manuals and leftover parts-diagram SKUs (Internet Archive OCR + Vacuums R-Us page 9, coverage 6)
+  note: Coverage 6 discovery-only grouping. Types only where the cited OCR prints canister/upright. Family name does not validate type.
+  models:
+  - model: 3040 Series
+    name: Eureka 3040 Series
+    src:
+    - eureka-ia-3040-20261110
+    - eureka-ia-3040-ocr-20261110
+  - model: HF2
+    name: Eureka HF2
+    src: eureka-vru-hf2-20261110
+  unconfirmed:
+  - HD3684A — guide cover prints Canister Vac / Owner's Guide / 3600 Series; eureka-3600-series already exists; existing eureka-3684a / 3684b / 3684d / 3684f are canisters too; distinctness unresolved vs 3684A/B/D/F and 3600 Series, not an alias
+  - AS1009 (IA title Eureka Vacuum Cleaner AS1009) — OCR cover prints AS1000-AS1009 Series, a range of existing AS1000/AS1001 members; distinctness unresolved, not an alias
+  - JO-1800 Power Pak (IA title) — OCR is a 12V DC / 400 W inverter, not a floor-care vacuum; not added
+  - Euroair Detox (IA title) — OCR is a photocatalytic air purifier, not a floor-care vacuum; not added
+  - 8810-8849 Series (IA title Eureka 8849 Series) — OCR prints 8810-8849 Series; 8810AVZ already present; series whose members exist; not added
+  - 6900 Series (IA title) — OCR prints 6900 Series; 6992A and other 69xx members already present; distinctness unresolved, not an alias
+  - CV1820D (IA title) — lettered-D form of existing eureka-cv1820g (CV1820G); suffix variant; distinctness unresolved, not an alias
+  - Air Extreme 6500 (IA title) — lettered/bare form of existing eureka-6500a (6500A); distinctness unresolved, not an alias
+  - 3280 (IA title) — sits beside existing 3282AVZ; suffix/near-name; distinctness unresolved, not an alias
+  - 5739 (IA title) — sits beside existing 5740A / 5700-range; distinctness unresolved, not an alias
+  - de/Cylinder/whirlwind (Wayback id_ 20230204) — product name of existing NEN110 (eureka-nen110a/b/d/f); held, not added
+  - Vacuums R-Us API page 9/10 bare parents and suffix forms of existing keys (C2032A, C2094, C5712, CV1001, CV1601, CV1801, CV1804, CV2104, CV2301, CV3021, CV3120, CV3121, CV3391, ECV5400a) — distinctness unresolved, not an alias
+  - Vacuums R-Us E74838-1 hyphen-1 revision; SC4570BT-1 / SC4580AT-2 / SC4580BT-1 / SC688A Sanitaire rows; SCC-1; unknown placeholder — not added
+  - Manua.ls / manuals.co.uk product names (RapidWash 430, FloorShine 830, J15 ULTRA, ReactiSense 440, Canadian C SKUs, NEC490SE) that map to existing model numbers — held, not added
+  - Shopify U0001 / U0003 / W0002 — accessory SKUs of existing NEU801BL / NEW630PL; not whole-machine identities
+  - Eureka! Tents IA titles and Eureka Forbes adapter listings — unrelated brands; not added
+  - World Vac / Superboss / Victory / Black Label BG-1 — no confirmed distinct Eureka floor-care model number this lane; product names without a new SKU are held
+  - Live us.eureka.com products.json recapture (100 products, page 2 empty) — no new whole-machine SKUs
+  - Amazon search titles — existing machines or accessories only; retailer specs never treated as validated
+  - CPSC saferproducts.gov RecallTitle=Eureka returned empty JSON []
+  - fccid.io / ManualsLib / Appliance Factory Parts not recrawled this lane (prior HTTP 403, not bypassed)
+  - Remaining IA series titles of already-paged lettered SKUs (400, 4230-4500, 4700, 7600, HD4570 Series) — not added as duplicate series labels
+- family: Regional OEM Shopify and Smith historic (coverage 7)
+  note: Coverage 7 discovery-only grouping. Types only where the cited OEM title prints robot. Family name does not validate type. Smith collector years not copied.
+  models:
+  - model: NEW470BK
+    name: Eureka FloorShine 470 NEW470BK
+    src: eureka-de-products-json-20261110
+  - model: NERN6BK
+    name: Eureka NERN6BK
+    src: eureka-uk-products-json-20261110
+  - model: NERN6PLUSBK
+    name: Eureka NERN6PLUSBK
+    src: eureka-uk-products-json-20261110
+  - model: J12 Ultra
+    name: Eureka J12 Ultra
+    src: eureka-au-j12-ultra-20261110
+  - model: NER710
+    name: Eureka NER710
+    src: eureka-au-ner710-20261110
+  - model: W-75
+    name: Eureka W-75
+    src: eureka-smithcollection-wayback-20261110
+  - model: '800'
+    name: Eureka 800
+    src: eureka-smithcollection-wayback-20261110
+  - model: 800AC
+    name: Eureka Roto-Matic 800AC
+    src: eureka-smithcollection-wayback-20261110
+  - model: 805C
+    name: Eureka Roto-Matic 805C
+    src: eureka-smithcollection-wayback-20261110
+  - model: 1010C
+    name: Eureka Vibrabeat 1010C
+    src: eureka-smithcollection-wayback-20261110
+  - model: 1020C
+    name: Eureka Vibrabeat 1020C
+    src: eureka-smithcollection-wayback-20261110
+  - model: 1100C
+    name: Eureka Empress 1100C
+    src: eureka-smithcollection-wayback-20261110
+  - model: E1816
+    name: Eureka E1816
+    src: eureka-smithcollection-wayback-20261110
+  - model: E1261A
+    name: Eureka E1261A
+    src: eureka-smithcollection-wayback-20261110
+  - model: E1266B
+    name: Eureka E1266B
+    src: eureka-smithcollection-wayback-20261110
+  - model: '506'
+    name: Eureka 506
+    src: eureka-smithcollection-wayback-20261110
+  unconfirmed:
+  - NEW460BK (de.eureka.com FloorShine460 sku) — SKU of existing eureka-floorshine-460; distinctness unresolved, not an alias
+  - NEC520BK (de.eureka.com ReactiClean520 sku) — SKU of existing eureka-reacticlean-520; distinctness unresolved, not an alias
+  - NEC530 (uk.eureka.com Cordless Stick title) — vs existing eureka-reactisense-530; distinctness unresolved, not an alias
+  - 980C (Smith Rotomatic) — vs existing eureka-980a / eureka-980b Rally2 980A/980B; distinctness unresolved, not an alias
+  - '405C-B (Smith Power Sweep) — vs existing eureka-405a / eureka-405b; distinctness unresolved, not an alias'
+  - E1229B / E1232D — power nozzles named on E1261A / E1266B headings; attachments, not whole machines
+  - J12utra-1 / J12utra-2 — colour SKUs of added eureka-j12-ultra; not separate pages
+  - NEC490SE / NEU801BL — already variants on eureka-nec490bl / eureka-neu800
+  - Canadian C SKUs recaptured on ca.eureka.com products.json (NEU280C, NEC450BLC, NEN110C, NES212C, NEU350C, NEC410BKC, NEW430BLC, NEU101C, E10sC, NEU202C, NEC101CBL, NEC280TLC, NEU182C, NEW400C, NEN180C, NEU100C) — regional SKUs of existing bases; not added separately
+  - Colour/regional SKUs of existing robots (NERJ15MAXULTRAWH / NERJ15ULTRALITEWH / NERE20EVOPLUSWH / E20-PLUS-BK/WH / NERJ15MAXULTRABK without NA) — distinctness unresolved, not an alias
+  - Singer Golden Glide / Viking Dustmaster collector names on the Eureka Smith page — other brand keys; not collapsed into eureka
+  - DE/FR/ES/IT J12 accessory SKUs (J12-ULTRA-DB/MOP/SB/RB/HEPA) — not whole-machine identities
+  - us.eureka.com products.json recapture (100 products, page 2 empty) — leftover SKUs are accessories or existing machines
+  - dk/nl.eureka.com robots HTTP 599 disallow-all; se/pl.eureka.com HTTP 530 disallow-all; ie/be/at/pt.eureka.com HTTP 599 — skipped, not bypassed
+  - Live smithcollection.altervista.org robots.txt HTTP 599 disallow-all — skipped, not bypassed; Wayback id_ used
+  - Vacuums R-Us API page 11 empty items (total_pages 10)
+  - Wayback CDX eureka.com/es/* empty []; eureka.com/fr/* is fr-CA historic already-filed AirSpeed/Boss paths
+  - fccid.io / ManualsLib / Appliance Factory Parts not recrawled this lane (prior HTTP 403, not bypassed)
+  - IA leftover series titles 960 / 6850 / CV200 / 3280 of nearby existing members — distinctness unresolved, not an alias
+  - Retailer specs never treated as validated
+- family: Regional OEM FloorShine 870 / NER450 and IA series (coverage 8)
+  note: Coverage 8 discovery-only grouping. Types only where a contiguous quote names the exact model and a form factor. FloorShine 870 type is unknown (hard-floor washer; same page prints nettoyeur de sols / Bodenreiniger; other FloorShine pages are unknown). Family name does not validate type.
+  models:
+  - model: FloorShine 870
+    name: Eureka FloorShine 870
+    src: eureka-fr-floorshine870-20261118
+  - model: NER450
+    name: Eureka NER450
+    src: eureka-mx-ner450-20261118
+  - model: AS3100 series
+    name: Eureka AS3100 Series
+    src:
+    - eureka-ia-as3100-20261118
+    - eureka-ia-as3100-ocr-20261118
+  - model: AS5200 Series
+    name: Eureka AS5200 Series
+    src:
+    - eureka-ia-as5200-20261118
+    - eureka-ia-as5200-ocr-20261118
+  - model: 4770 Series
+    name: Eureka 4770 Series
+    src:
+    - eureka-ia-4770-20261118
+    - eureka-ia-4770-ocr-20261118
+  - model: 6830 SERIES
+    name: Eureka 6830 Series
+    src:
+    - eureka-ia-6830-20261118
+    - eureka-ia-6830-ocr-20261118
+  unconfirmed:
+  - NEW870BK / NEW870GY — colour SKUs of added eureka-floorshine-870; html_to_text of the FR PDP does not print those SKUs; not separate pages
+  - NERJ15ULTRABK / NERJ15ULTRAWH (in.eureka.com / uk.eureka.com J15 Pro Ultra) — vs existing eureka-j15-pro-ultra; distinctness unresolved, not an alias
+  - NEC490 (FR/IT/ES/DE Stylus Elite sku) — vs existing eureka-nec490bl / variant NEC490SE; distinctness unresolved, not an alias
+  - NERE10SW / NERJ15ULTRALITEWH / NERJ15MAXULTRAWH / NERE20EVOPLUSWH / E20-PLUS-BK/WH / NERJ15EVOULTRABK without NA — colour/regional SKUs of existing robots; distinctness unresolved, not an alias
+  - NEW460BK / NEC520BK / NEC530 / NEW470BK recapture — already held vs FloorShine 460 / ReactiClean 520 / ReactiSense 530 / added FloorShine 470
+  - Canadian C SKUs recaptured on ca.eureka.com (NEU280C, NEC450BLC, NES100C, NEN110C, NES212C, NEU350C, NEC410BKC, NEW430BLC, NEU101C, E10sC, NEU202C, NEC101CBL, NEC100C, NEC280TLC, NEU182C, NEC580C, NEW400C, NEN180C, NEU100C) — regional SKUs of existing bases; not added separately
+  - NEC280GR titled NEC285GR on ca.eureka.com — SKU/title mismatch vs existing eureka-nec285gr; distinctness unresolved, not an alias
+  - S670A / S677A (IA titles Eureka; OCR covers print SANITAIRE UPRIGHT MODEL) — Sanitaire brand key; not added under eureka
+  - 4500 (IA title Eureka Vacuum Cleaner 4500) — djvu.txt HTTP 599; skipped, not bypassed; not added
+  - IA leftover series titles of already-paged lettered SKUs (4700, 4380, 4870, 4880, 5190, 2950-2996, 5843, 1040, 3685-3695, 4440-4470, 4712, 4750, 6500, 6820, 5840, 7600, 965, 7700-7900, 8810-8849, 6900, 3280, AS1009, HD3684A, HD4570, 1950, 4670, 570) — members already exist; distinctness unresolved, not an alias
+  - Super Broom 286 (IA title) — vs existing eureka-286a; distinctness unresolved, not an alias
+  - SP5816 / SC6610 (IA titles) — Sanitaire SC/SP; not added under eureka
+  - JP J12ULTRABK / J12ULTRAWH — colour SKUs of added eureka-j12-ultra; not separate pages
+  - MX handle ner650 / NEC180 / NES210 / NES215A / NEU182B without new SKUs — existing machines
+  - us.eureka.com products.json recapture (99 products) — leftover SKUs are accessories or existing machines (NEW630PL is eureka-new630pl / NEW630; NEC280TL is eureka-nec280tl)
+  - Manua.ls vacuum p4 / handheld / stick and manuals.co.uk /brand/eureka — existing vacuum names or Eureka coffee-grinder (Mignon/Atom/Olympus/Zenith) unrelated brand
+  - Wikipedia /wiki/Eureka_(vacuum_cleaner) is the Eureka (company) article; no new model list
+  - nz/eu/kr/tw/sg/za/br.eureka.com and support.eureka.com robots HTTP 599 disallow-all — skipped, not bypassed
+  - fccid.io / ManualsLib / Appliance Factory Parts not recrawled this lane (prior HTTP 403, not bypassed)
+  - Retailer specs never treated as validated
+excluded:
+- Accessories, bags, belts, filters, batteries, chargers, brushrolls, hoses, maintenance packs and cleaning solutions (Shopify and archived eureka.com accessory URLs)
+- Eureka-branded coffee grinders / coffee makers / tents / heaters on Manua.ls (unrelated Eureka brands)
+- eureka.com /imagelib/ exploded-view pages (e.g. 7679BT31, C2031E3G, S6493GCS) — parts-diagram codes, not model numbers
+- www.eurekavacuums.com archived product URLs — multi-brand dealer (VacuumCleanerCenter), not Eureka OEM; URL slug alone does not identify the model (archived S634 title is S634A; S661 404)
+- GUID-named archived product URLs with no printed model number
+- Vacuums R-Us hyphenated -1/-2 revision SKUs and combined multi-model diagram names
+- Vacuums R-Us Sanitaire SC* rows listed under the Eureka brand index (Sanitaire is a separate brand key)
+- Amazon / Shopify accessory and filter-kit listings (NES110 A/B/D kits, NEU10AE2 filter mention)
+- Vacuums and More Eureka EL* rows (Electrolux-branded; Electrolux is a separate brand key)
+- Vacuums and More Eureka E1383EZT Express Power Head (attachment, not a whole machine)
+- Vacuums and More bare parents of lettered SKUs already filed
+- Manua.ls Eureka coffee grinders / coffee makers on the steam-cleaners index (unrelated Eureka brand)

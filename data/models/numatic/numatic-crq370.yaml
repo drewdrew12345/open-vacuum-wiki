@@ -1,0 +1,117 @@
+kind: model
+tier: A
+id: numatic-crq370
+brand: numatic
+name: Numatic CRQ370
+model_number:
+  v: CRQ370
+  src: numatic-live-crq370-20261211
+  loc: line 132
+  quote: In developing the CRQ370 machine, we have taken full account of the advanced high-filtration requirements whilst, at the same time, ensuring that the machine itself is, in every way, as convenient and user friendly as a standard model.
+  conf: high
+type: canister
+region: UK/EU
+specs:
+  weight_kg:
+    v: '11.5'
+    unit: kg
+    src: numatic-live-crq370-20261211
+    loc: line 155
+    quote: 'Weight      11.5 kg'
+    conf: high
+  dimensions:
+    v: '355 mm x 355 mm x 485 mm'
+    src: numatic-live-crq370-20261211
+    loc: line 152
+    quote: 'Dimensions      355 mm x 355 mm x 485 mm'
+    conf: high
+  bag_capacity:
+    v: '10'
+    unit: L
+    src: numatic-live-crq370-20261211
+    loc: line 156
+    quote: 'Capacity      10 L'
+    conf: high
+  filtration:
+    v: 'Type H13 (EN1822)'
+    src: numatic-live-crq370-20261211
+    loc: line 153
+    quote: 'Filter Type      Type H13 (EN1822)'
+    conf: high
+  airflow_ls:
+    v: '48'
+    unit: l/s
+    src: numatic-auto-crq370
+    loc: line 151, model line 128
+    quote: Airflow      48 l/s
+    conf: high
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-crq370
+    loc: line 157, model line 128
+    quote: Power Cord      10 m
+    conf: high
+listed_attributes:
+- label: Cleaning Range
+  value: 26.4 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 960 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/crq370/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - CRQ370
+sources:
+- numatic-auto-crq370
+- numatic-live-crq370-20261211
+status: partial
+family: numatic-crq370-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-2BH
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-crq370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604016'
+    quote: '604016'
+    src: numatic-auto-crq370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-2BH HepaFlo Filter Bags
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-crq370
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+- kind: filter
+  name: Replacement Pre Motor Micro HEPA Cartridge
+  part_number:
+    v: '901649'
+    quote: '901649'
+    src: numatic-auto-crq370
+    loc: accessory card 821
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: Replacement Pre Motor Micro HEPA Cartridge
+    quote: Replacement Pre Motor Micro HEPA Cartridge
+    src: numatic-auto-crq370
+    loc: accessory card 821
+    conf: high
+    note: "Available accessory."

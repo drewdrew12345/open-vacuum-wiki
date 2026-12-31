@@ -1,0 +1,158 @@
+kind: model
+tier: A
+family: blackanddecker-bdh2020fl-family
+inherit_from_family: false
+id: blackanddecker-bdh2020fl
+brand: blackanddecker
+name: BLACK+DECKER dustbuster 20V MAX* Flex Handheld Vacuum BDH2020FL
+model_number:
+  v: BDH2020FL
+  src: blackanddecker-auto-bdh2020fl
+  loc: line 279
+  quote: BDH2020FL
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: handheld
+type_basis:
+  v: Hand Vacuum
+  src: blackanddecker-auto-bdh2020fl
+  loc: line 350
+  quote: (1) BDH2020FL Hand Vacuum. (1) Flexible 4Ft. Hose. (1) 2-In-1 Nozzle/Flip-Up Brush. (1) Crevice Tool. (1) Pet Brush. (1) Washable Filter (FVF100). (1) Charging Base.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bdh2020fl
+    loc: lines 305 and 306, model line 287
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '5.0'
+    unit: lb
+    src: blackanddecker-auto-bdh2020fl
+    loc: lines 327 and 328, model line 287
+    quote: 'Weight: 5.0 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '15'
+    unit: min
+    src: blackanddecker-auto-bdh2020fl
+    loc: lines 339 and 340, model line 287
+    quote: 'Run Time: 15 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '502'
+    unit: ml
+    src: blackanddecker-auto-bdh2020fl
+    loc: lines 343 and 344, model line 287
+    quote: 'Dustbin Capacity: 502 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '20'
+    unit: V
+    src: blackanddecker-auto-bdh2020fl
+    loc: lines 331 and 332, model line 287
+    quote: 'Voltage: 20 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Initial maximum without a load. Nominal battery voltage is 18 V.
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: FVF100
+    src: blackanddecker-auto-bdh2020fl
+    loc: line 342
+    quote: FVF100
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Charger Included
+  value: 'Yes'
+- label: Charger Type
+  value: Charging Base
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911324038
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 10.0 IN
+- label: Length
+  value: 11.8 IN
+- label: Width
+  value: 7.6 IN
+- label: Crevice Tools
+  value: Yes - Extends
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris, Pet Hair
+- label: Upholstery Brush
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bdh2020fl
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BDH2020FL
+maintenance:
+- task: Empty the container and clean the filter
+  steps:
+  - Empty the dust container after use. Tap loose dust out of the filter.
+  - Wash the filter in warm, soapy water if needed. Let it dry completely before inserting it into the plastic prefilter.
+  refs:
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 311
+    quote: The dust container must be emptied regularly, preferably
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 312
+    quote: after every use.
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 313
+    quote: •  Pull the door latch (8) and open the dust container door (5).
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 332
+    quote: •  Tap the filters vigorously to remove loose dust.
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 333
+    quote: • If necessary, wash the filter (13) in warm, soapy water
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 334
+    quote: '   as shown in figure L.'
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 335
+    quote: • Make sure that the filter is dry before refitting it to the
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 336
+    quote: '   appliance.'
+  - src: blackanddecker-bdh2020fl-manual-20261230
+    loc: line 337
+    quote: •  Refit the pleated filter into the plastic pre-filter.
+sources:
+- blackanddecker-bdh2020fl-manual-20261230
+- blackanddecker-auto-bdh2020fl
+- blackanddecker-auto-catalogue
+status: partial

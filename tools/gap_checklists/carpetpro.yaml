@@ -1,0 +1,101 @@
+# carpetpro family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: carpetpro
+note: 'Family checklist for Tacony Carpet Pro commercial uprights/backpacks. Built 2026-11-05 from the ManualsLib Carpet Pro vacuum-cleaner manuals index (product names only).
+  Carpet Pro is Tacony''s value/OEM house brand (per tacony.com); it is tracked separately from Royal Appliance. Tier C discovery only; no specs.
+  Coverage Vacuums and More (2026-11-13 ET; store folder carpetpro-coverage-2026-11-14/ is a UTC stamp): live
+  evacuumsandmore.com Carpet Pro parts-diagram index adds CP-ULW / CPCC-1 / SCBP1.2 / ZM-400 as Tier C stubs (type unknown).
+  SCBP1.2 related to existing SCBP-1; distinctness unresolved, not an alias. IA item manualzilla-id-6948658 title
+  prints SCT-1; OCR prints MODEL: SCT- without SCT-1 — held (identity not taken from the IA item title). CPHWV is
+  existing Hornet CP-HWV; SCBP1 is existing SCBP-1. www.tacony.com robots.txt HTTP 403 skipped, not bypassed. Retailer specs
+  never treated as validated.'
+sources:
+  carpetpro-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/carpet-pro/vacuum-cleaner.html
+  carpetpro-eam-parts-diagrams-20261114:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-carpet-pro
+families:
+- family: Tacony Carpet Pro (ManualsLib)
+  models:
+  - model: CPBU-1
+    name: Carpet Pro CPBU-1
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-1
+    name: Carpet Pro CPU-1
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-1QD
+    name: Carpet Pro CPU-1QD
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-1T
+    name: Carpet Pro CPU-1T
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-2
+    name: Carpet Pro CPU-2
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-250
+    name: Carpet Pro CPU-250
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-2T
+    name: Carpet Pro CPU-2T
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-350
+    name: Carpet Pro CPU-350
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-3N
+    name: Carpet Pro CPU-3N
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-3QD
+    name: Carpet Pro CPU-3QD
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-4N
+    name: Carpet Pro CPU-4N
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-4T
+    name: Carpet Pro CPU-4T
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-75
+    name: Carpet Pro CPU-75
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-75T
+    name: Carpet Pro CPU-75T
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-85
+    name: Carpet Pro CPU-85
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: CPU-85T
+    name: Carpet Pro CPU-85T
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: Hornet CP-HWV
+    name: Carpet Pro Hornet CP-HWV
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: SCBP-1
+    name: Carpet Pro SCBP-1
+    src: carpetpro-manualslib-vacuum-cleaner
+  - model: teeny tiny TANK
+    name: Carpet Pro teeny tiny TANK
+    src: carpetpro-manualslib-vacuum-cleaner
+- family: Coverage Vacuums and More parts-diagram index (2026-11-13)
+  models:
+  - model: CP-ULW
+    name: Carpet Pro CP-ULW
+    src: carpetpro-eam-parts-diagrams-20261114
+  - model: CPCC-1
+    name: Carpet Pro CPCC-1
+    src: carpetpro-eam-parts-diagrams-20261114
+  - model: SCBP1.2
+    name: Carpet Pro SCBP1.2
+    src: carpetpro-eam-parts-diagrams-20261114
+  - model: ZM-400
+    name: Carpet Pro ZM-400
+    src: carpetpro-eam-parts-diagrams-20261114
+  unconfirmed:
+  - 'SCT-1 (IA item title Carpet Pro SCT-1 Use and Care Manual; hosted DjVu OCR prints MODEL: SCT- with no SCT-1 token; identity not taken from the IA item title)'
+  - CPHWV (same comparison key as existing Hornet CP-HWV; not a second page)
+  - SCBP1 (existing SCBP-1; not a second page)
+  - SCBP1.2 vs SCBP-1 distinctness unresolved, not an alias (SCBP1.2 was filed as its own printed index name)
+excluded:
+- Non-vacuum Carpet Pro accessories if any appear on later ManualsLib pages
+- Coverage Vacuums and More: CPHWV / SCBP1 not duplicated of existing Hornet CP-HWV / SCBP-1

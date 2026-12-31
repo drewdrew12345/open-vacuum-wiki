@@ -1,0 +1,81 @@
+kind: model
+tier: B
+id: numatic-ntd2003
+brand: numatic
+name: Numatic NTD2003
+model_number:
+  v: NTD2003
+  src: numatic-auto-ntd2003
+  loc: JSON-LD
+  quote: 'title: NTD2003'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Industrial Vacuums
+  src: numatic-auto-ntd2003
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > Industrial Vacuums > NTD2003'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Industrial Vacuums' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  weight_kg:
+    v: '30.2'
+    unit: kg
+    src: numatic-auto-ntd2003
+    loc: spec table
+    quote: 'Weight: 30.2 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 560 mm x 660 mm x 1145 mm
+    src: numatic-auto-ntd2003
+    loc: spec table
+    quote: 'Dimensions: 560 mm x 660 mm x 1145 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Permatex
+    src: numatic-auto-ntd2003
+    loc: spec table
+    quote: 'Filter Type: Permatex'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-ntd2003
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Capacity
+  value: 60 L
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 2 x 1000 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/ntd2003/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NTD2003
+sources:
+- numatic-auto-ntd2003
+status: partial

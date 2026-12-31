@@ -1,0 +1,119 @@
+kind: model
+tier: A
+id: bissell-4200f
+brand: bissell
+name: BISSELL CleanView HydroSteam®
+model_number:
+  v: 4200F
+  conf: high
+  quote: Model Number 4200F
+  src: bissell-au-4200f-20261211
+  loc: line 130
+type: carpet_cleaner
+type_basis:
+  v: Carpet & Upholstery Cleaner
+  src: bissell-au-4200f-20261211
+  loc: page title
+  quote: CleanView HydroSteam® Carpet & Upholstery Cleaner | 4200F – BISSELL® Australia
+  conf: high
+sources:
+- bissell-au-products-p1
+- bissell-au-4200f-20261211
+- bissell-4200f-guide-20261230-85
+specs:
+  motor_power_w:
+    v: '1230'
+    unit: W
+    src: bissell-au-4200f-20261211
+    loc: line 132
+    quote: 'Wattage 1230W'
+    conf: high
+  water_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-4200f-20261211
+    loc: line 131
+    quote: 'Water Tank Capacity 3.7L'
+    conf: high
+  clean_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-4200f-20261211
+    loc: lines 187 and 188, model line 130
+    quote: Water Tank Capacity 3.7L
+    conf: high
+  cord_length_ft:
+    v: '6'
+    unit: m
+    src: bissell-au-4200f-20261211
+    loc: lines 183 and 184, model line 130
+    quote: Power cord length 6M
+    conf: high
+status: stub
+region: AU
+family: bissell-4200f-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Flat belt
+  standard_fit:
+    v: flat belt
+    conf: high
+    src: bissell-4200f-guide-20261230-85
+    loc: line 472
+    quote: ' 4. Pull brush roll assembly                 5. Remove flat belt from motor              6. Place cogged belt around'
+- kind: belt
+  name: Cogged belt
+  standard_fit:
+    v: cogged belt
+    conf: high
+    src: bissell-4200f-guide-20261230-85
+    loc: line 473
+    quote: ' upward. Remove cogged belt                  shaft and red pulley. If belt is            cogged motor shaft and'
+maintenance:
+- task: Clean the nozzle and debris tray
+  steps:
+  - Disconnect power and let the hot nozzle cool. Lift it off, slide the tray out, empty it and rinse it.
+  - Open the hose door and rinse the nozzle with warm water. Clear debris with the cleanout tool. Avoid the dishwasher and washing machine.
+  - Wipe the brush chamber and steam bar. Align the nozzle arrows with the tray notches. Let the nozzle dry before refitting it.
+  refs:
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 70
+    quote: '          Disconnect power before servicing.                              Warning: Slippery surface.'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 422
+    quote: Nozzle may be HOT. Let machine cool before touching.
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 427
+    quote: ' 1. Pull the nozzle upward and               2. Pull Catch and Clean tray                3. Empty debris in the'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 428
+    quote: ' away from the machine.                      straight out.                               garbage, rinse clean and then'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 429
+    quote: '                                                                                         set aside.'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 434
+    quote: ' 4. Open hose door. Rinse                    5. If brush roll chamber is                 6. Insert Catch and Clean Tray'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 435
+    quote: ' nozzle with warm water.                     dirty, clean with a cloth. Then             into the nozzle by aligning the'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 436
+    quote: ' Remove debris with clean                    tip the machine back and wipe               arrows on the nozzle with the'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 437
+    quote: ' out tool. Note: Parts are not               off the steam bar.                          notches on the tray.'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 438
+    quote: ' dishwasher or automatic'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 439
+    quote: ' washing machine safe.'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 444
+    quote: ' 7. Let nozzle dry before'
+  - src: bissell-4200f-guide-20261230-85
+    loc: line 445
+    quote: ' reassembling. Reinstall nozzle'

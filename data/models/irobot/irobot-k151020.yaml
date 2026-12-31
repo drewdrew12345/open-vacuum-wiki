@@ -1,0 +1,79 @@
+kind: model
+tier: A
+id: irobot-k151020
+brand: irobot
+name: iRobot Roomba Plus 504 Vac Robot + AutoEmpty dock K151020
+model_number:
+  v: K151020
+  src: irobot-live-k151020-20261211
+  quote: 'Item # K151020 K151020'
+  conf: medium
+  loc: line 90
+type: robot
+type_basis:
+  v: Robot
+  src: irobot-live-k151020-20261211
+  loc: line 90 and title
+  quote: 'Item # K151020 K151020'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-k151020-20261211
+    loc: line 198, answer to line 197
+    quote: 'A: Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, clean charging contacts, brush-clean, and change the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4866448-20261230
+- irobot-part-4861286-20261230
+- irobot-wayback-k151020-20251016
+- irobot-live-k151020-20261211
+status: stub
+family: irobot-k151020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '7.5'
+    unit: lb
+    src: irobot-live-k151020-20261211
+    loc: line 182, model line 90
+    quote: 'Robot Weight (lb): 7.5'
+    conf: high
+  dimensions:
+    v: 13.8 x 14.0 x 4.1
+    unit: in
+    src: irobot-live-k151020-20261211
+    loc: line 183, model line 90
+    quote: 'Robot Dimensions (in): 13.8 x 14.0 x 4.1'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-live-k151020-20261211
+    loc: line 184, model line 90
+    quote: 'Battery Type: Lithium-ion'
+    conf: high
+consumables:
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 155
+    quote: 'Item # 4861286 4861286'
+    conf: high
+- kind: filter
+  name: Carbon filter, 3 per pack
+  part_number:
+    v: '4866448'
+    src: irobot-part-4866448-20261230
+    loc: line 114, fit name line 146
+    quote: 'Item # 4866448 4866448'
+    conf: high

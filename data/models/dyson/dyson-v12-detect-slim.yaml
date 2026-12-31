@@ -1,0 +1,44 @@
+kind: model
+id: dyson-v12-detect-slim
+brand: dyson
+family: dyson-v12-detect-slim
+name: Dyson V12 Detect Slim cordless
+model_number:
+  v: V12 Detect Slim
+  src: dyson-v12-detect-slim-manual
+  loc: line 2
+  quote: '                          Dyson V12 detect slim'
+  conf: high
+type: stick
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: dyson-v12-detect-slim-manual
+    loc: line 470
+    quote: '    Wash your filter at least once a month to maintain optimum suction power.'
+    v: filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash and dry the filter
+  steps:
+  - Wash the filter at least once a month. Let it dry for at least 24 hours in a warm, well-ventilated place.
+  refs:
+  - src: dyson-v12-detect-slim-manual
+    loc: line 470
+    quote: '    Wash your filter at least once a month to maintain optimum suction power.'
+  - src: dyson-v12-detect-slim-manual
+    loc: line 522
+    quote: Leave your filter to dry for at least 24 hours in a well-ventilated, warm place.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dyson-v12-detect-slim-manual
+status: stub
+todo:
+- '''V12 Detect Slim'' is Dyson''s series name; no regulatory SV number is printed in the manual text. No specification table in the manual.'

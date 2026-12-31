@@ -1,0 +1,205 @@
+kind: model
+tier: A
+id: roborock-f25-gt
+brand: roborock
+name: Roborock F25 GT
+model_number:
+  v: WD5M7B
+  conf: high
+  note: "Regulatory model code."
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD5M7B'
+  src: roborock-f25-gt-fcc-20261223
+  loc: line 150
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry
+  conf: high
+  quote: '                                                               Wet and Dry Vacuum Cleaner Model: WD5M7B'
+  src: roborock-f25-gt-fcc-20261223
+  loc: line 150
+region: US
+specs:
+  voltage_v:
+    v: '21.6'
+    conf: high
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 362
+    quote: '                                                                             21.6 V   8.8 A          Machine Status       Status Indicator'
+    unit: V
+  rated_current_a:
+    v: '8.8'
+    conf: high
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 362
+    quote: '                                                                             21.6 V   8.8 A          Machine Status       Status Indicator'
+    unit: A
+  battery:
+    v: '2500'
+    conf: high
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 364
+    quote: '                                                                             21.6 V/2500 mAh (TYP)                        Blue indicator'
+    unit: mAh
+    note: Typical capacity.
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 11.73*12.99*28.19 inches
+- label: Box Weight
+  value: 17.42lbs
+- label: Wet Dry Vacuum Net Weight
+  value: '8.82lbs. Wet Dry Vacuum and Dock Net Weight: 26.24lbs'
+- label: Wet Dry Vacuum Dimensions
+  value: '10.31*8.70*43.31 inches, Vaccum Cleaner with Dock: 12.99*12.44*45.55 inches'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-f25-rt-wet-and-dry-vacuum-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 GT
+sources:
+- roborock-auto-catalogue
+- roborock-auto-f25-gt
+- roborock-f25-gt-fcc-20261223
+status: partial
+family: roborock-f25-gt-family
+inherit_from_family: false
+accuracy: sourced
+issues:
+- symptom: Won’t start and the indicator stays dark
+  causes:
+  - cause: Low battery
+    fix: Charge the vacuum on its specified dock before trying again.
+  notes: The US WD5M7B uses the MDS18LRR charging dock. Charge indoors on a dry surface. The battery charging range is 4°C to 40°C. Handle the power cord and plug only with dry hands.
+  refs:
+  - quote: The indicator does not light up and the
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 414
+  - quote: '                                               Low battery level. Charge it before use.'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 415
+  - quote: vacuum cleaner cannot start.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 416
+  - quote: '                                                               Dock Charger Model: MDS18LRR'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 152
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 68
+  - quote: '  when used with another battery pack.'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 69
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 49
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 58
+  - quote: '  Battery pack charging temperature                                                          4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 124
+maintenance:
+- task: Replace the roller
+  interval:
+    v: 3 months
+    conf: high
+    note: "Clean as needed and replace every three months."
+    quote: Roller               As needed           3 months
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 337
+  steps:
+  - Clean the roller as needed between replacements.
+  refs:
+  - quote: Roller               As needed           3 months
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 337
+- task: If the vacuum smells unpleasant during use
+  steps:
+  - "Turn off the vacuum and unplug the charging dock before cleaning."
+  - Clean the roller, the dirty water tank and the filter.
+  refs:
+  - src: roborock-f25-gt-fcc-20261223
+    loc: line 61
+    quote: • Brush may start unexpectedly. To reduce the risk of injury from moving parts, keep the power off before cleaning or servicing.
+  - src: roborock-f25-gt-fcc-20261223
+    loc: line 316
+    quote: '                                                               • The vacuum cleaner must be powered off or stopped         sharp objects to avoid damaging it.'
+  - src: roborock-f25-gt-fcc-20261223
+    loc: line 317
+    quote: 'Notes:                                                           running, and the charging dock unplugged before you'
+  - src: roborock-f25-gt-fcc-20261223
+    loc: line 318
+    quote: • Drying will automatically start after self-cleaning            clean or maintain them.
+  - src: roborock-f25-gt-fcc-20261223
+    loc: line 417
+    quote: There is an unpleasant smell during use.       Clean the roller, dirty tank and filter.
+- task: Leave holiday mode
+  steps:
+  - In holiday mode the LED indicator dims and cleaning stops. Take the vacuum off the dock and press the Power button.
+  - Turn off all controls. With dry hands, grasp the plug to unplug the dock, then plug it back in.
+  refs:
+  - quote: In holiday mode the device will switch to Low Power mode to minimize power consumption. This includes dimming of the LED indicator, and
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 456
+  - quote: the stopping of all non-charging related functions including cleaning and more.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 457
+  - quote: 'To deactivate holiday mode, you need two steps:'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 461
+  - quote: 1. Remove the wet and dry vacuum cleaner from the charging dock and press the Power button.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 462
+  - quote: 2. Unplug the power cord and reconnect.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 463
+  - quote: • Turn off all controls before unplugging.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 92
+  - quote: • Do not unplug by pulling on cord. To unplug, grasp the plug, not the cord.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 57
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 58
+- task: Plan battery charging for long storage
+  steps:
+  - For the US WD5M7B, use only the MDS18LRR dock. Charge indoors on a dry surface at 4°C to 40°C. Handle the cord and plug with dry hands.
+  - "Before a long break, charge the cleaner fully and switch it off. Store it in a cool, dry place."
+  - Set a reminder to recharge at least once every three months while the cleaner is in storage. This helps prevent deep discharge.
+  refs:
+  - quote: • If left unused for a long period, please store the cleaner in a cool and dry place afer having it fully charged and switched oﬀ, charge it at
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 119
+  - quote: '  least every three months to avoid the battery being over discharged.'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 120
+  - quote: '                                                               Dock Charger Model: MDS18LRR'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 152
+  - quote: • Recharge only with the charger specified by the manufacturer. A charger that is suitable for one type of battery pack may create a risk of fire
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 68
+  - quote: '  when used with another battery pack.'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 69
+  - quote: • Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 49
+  - quote: • Do not handle power cord, including power cord plug, and power cord terminals with wet hands.
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 58
+  - quote: '  Battery pack charging temperature                                                          4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 124
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    src: roborock-f25-gt-fcc-20261223
+    loc: line 341
+    quote: and Dirty     As needed                  N/A                   D1 Dirty Tank and Filter                                  • Use the maintenance brush carefully to avoid injury.
+    v: Filter
+    conf: high

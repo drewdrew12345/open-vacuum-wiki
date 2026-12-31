@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: gtech-sw22
+brand: gtech
+name: Gtech SW22
+model_number:
+  v: SW22
+  src: gtech-uk-sw22-20261211
+  loc: line 223
+  quote: With a convenient fast charge stand, our SW22 is ready for use in 30 minutes and fully recharges in just 3 hours. Experience economical running costs, coming in at less than 1p per full recharge‡.
+  conf: high
+  note: Line on the manufacturer page that names this model.
+type: sweeper
+type_basis:
+  v: Sweeper
+  src: gtech-uk-sw22-20261211
+  loc: page title
+  quote: SW22 Lithium Power Sweeper | Eco Sweeper | Gtech
+  conf: high
+sources:
+- gtech-web-sw22-lithium-power-sweeper
+- gtech-uk-sw22-20261211
+status: stub
+family: gtech-sw22-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '7.4'
+    unit: V
+    src: gtech-web-sw22-lithium-power-sweeper
+    loc: line 231, model line 229
+    quote: Battery Voltage     7.4V
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: gtech-web-sw22-lithium-power-sweeper
+    loc: line 234, model line 229
+    quote: Charging Time     3 hours
+    conf: high
+  weight_kg:
+    v: '1.4'
+    unit: kg
+    src: gtech-web-sw22-lithium-power-sweeper
+    loc: line 236, model line 229
+    quote: Weight     1.4kg
+    conf: high
+  battery:
+    v: Rechargeable Lithium-ion
+    src: gtech-web-sw22-lithium-power-sweeper
+    loc: line 232, model line 229
+    quote: Battery Type     Rechargeable Lithium-ion
+    conf: high

@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-92l2s300m
+brand: shopvac
+family: shopvac-92l2s300m-family
+name: Shop-Vac 92L2S300M
+model_number:
+  v: 92L2S300M
+  src: shopvac-92l2s300m-parts-20261211
+  loc: line 54
+  quote: 'Model Number: 92L2S300M'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-92l2s300m-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: 92L2S300M'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-parts-list-json-p1
+- shopvac-92l2s300m-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-92l2s300m-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 20 Gallon* 3.0 Peak HP** Industrial Two-Stage Heavy-Duty Wet/Dry Vac'
+    v: '20'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-92l2s300m-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 20 Gallon* 3.0 Peak HP** Industrial Two-Stage Heavy-Duty Wet/Dry Vac'
+    v: '3.0'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

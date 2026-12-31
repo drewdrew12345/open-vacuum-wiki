@@ -1,0 +1,197 @@
+kind: model
+tier: A
+id: narwal-s30-pro
+brand: narwal
+name: Narwal S30 Pro Wet Dry Vacuum
+model_number:
+  v: S30 Pro
+  src: narwal-live-s30-pro-20261211
+  loc: line 179
+  quote: The easy to lift, easier to glide S30 Pro makes cleaning anywhere in your home a breeze.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: wet_clean
+type_basis:
+  v: Wet Dry Vacuum
+  src: narwal-live-s30-pro-20261211
+  loc: line 129, title and line 171
+  quote: Narwal S30 Pro*1
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+specs:
+  self_cleaning:
+    v: hot water and back-and-forth spinning
+    src: narwal-live-s30-pro-20261211
+    loc: line 184
+    quote: S30 Pro uses hot water and back-and-forth spinning to clean each bristle, and dispenses detergent to maximize cleaning efficiency.
+    conf: high
+    note: Dispenses detergent during brush cleaning.
+  dimensions:
+    v: 247*273*1163mm
+    src: narwal-auto-s30-pro
+    loc: lines 207 and 208, model line 100
+    quote: Dimensions 247*273*1163mm
+    conf: high
+  battery:
+    v: 4000mAh
+    conf: high
+    src: narwal-s30-pro-guide-20261230-15
+    loc: line 357
+    quote: 'water. Please refill it" and pauses                           clean water tank is installed properly                                                       Dimensions: 247*273*1172 mm                        Battery: 4000mAh'
+  voltage_v:
+    v: '21.6'
+    conf: high
+    src: narwal-s30-pro-guide-20261230-15
+    loc: line 700
+    quote: '                                                                                                                                                                            Tension nominale: 21.6V    (batterie au lithium)   Puissance nominale: 160W'
+    unit: V
+  clean_tank_capacity:
+    v: 790ml
+    conf: high
+    src: narwal-s30-pro-guide-20261230-15
+    loc: line 360
+    quote: 'The vacuum voice prompts "Pipe clogged. Please manually       As a consistently high dirt level is detected, there may                                     Weight: ~4.35kg (empty water tank)                 Clean water tank volume: 790ml'
+  dirty_tank_capacity:
+    v: 720ml
+    conf: high
+    src: narwal-s30-pro-guide-20261230-15
+    loc: line 362
+    quote: 'self-cleaning                                                 clean the pipe with the cleaning brush                                                       Rated Input: 27V    1.0A                           Dirty water tank volume: 720ml'
+  weight_kg:
+    v: '4.35'
+    conf: high
+    src: narwal-s30-pro-guide-20261230-15
+    loc: line 360
+    quote: 'The vacuum voice prompts "Pipe clogged. Please manually       As a consistently high dirt level is detected, there may                                     Weight: ~4.35kg (empty water tank)                 Clean water tank volume: 790ml'
+    unit: kg
+    note: Approximate weight with the water tank empty.
+listed_attributes:
+- label: Color
+  value: Space Gray
+- label: Rated Capacity
+  value: 4000mAh
+- label: Drying Noise
+  value: 45dB(A)
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.narwal.com/products/s30-pro-wet-dry-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - S30 Pro
+sources:
+- narwal-auto-catalogue
+- narwal-auto-s30-pro
+- narwal-live-s30-pro-20261211
+- narwal-s30-pro-guide-20261230-15
+status: stub
+todo:
+- The spec table's only noise figure is 'Drying Noise 45dB(A)' (the drying cycle), so it is listed as printed, not stored as the machine's noise level; no cleaning-noise figure is on the cached page.
+family: narwal-s30-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter in the optional kit
+  replacement_name:
+    v: High-Efficiency Filter 2.0
+    src: narwal-live-s30-pro-20261211
+    loc: line 131
+    quote: S30 Pro*1, Roller Brush*1, High-Efficiency Filter 2.0*1, Self-Contained Waste Separation Bag*1
+    conf: high
+    note: Narwal lists this filter in a kit sold with S30 Pro.
+- kind: bag
+  name: Bag in the optional kit
+  replacement_name:
+    v: Self-Contained Waste Separation Bag
+    src: narwal-live-s30-pro-20261211
+    loc: line 131
+    quote: S30 Pro*1, Roller Brush*1, High-Efficiency Filter 2.0*1, Self-Contained Waste Separation Bag*1
+    conf: high
+    note: Narwal lists this bag in a kit sold with S30 Pro.
+maintenance:
+- task: Rinse and replace Filter 2.0
+  steps:
+  - Switch off and unplug before cleaning. Rinse the filter in clean water as needed. Shake out the water and return the filter to the machine for drying.
+  - Replace the filter every 3–6 months.
+  refs:
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 324
+    quote: '                                                                                                                                                           •Before cleaning any part, please turn off the machine and unplug the power cord;'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 285
+    quote: Cleaning and Maintenance                                                                                                                                   Filter 2.0                                                       Roller brush cover
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 286
+    quote: '                                                                                                                                                           •Clean up the filter with clean water. You can open the          •Slightly press the roller brush release button to remove'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 287
+    quote: Suggested Maintenance Cycle                                                                                                                                 filter cover. Shake dry the filter and then put it back into     and rinse the roller brush cover
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 288
+    quote: '                                                                                                                                                            the machine for filter drying                                     1. Push down to open it                         2. Pull it up'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 295
+    quote: '                    Filter 2.0                                      Clean regularly as needed and replace every 3-6 months'
+- task: Maintain the soft velvet roller
+  steps:
+  - Clear dirt from the roller as needed. Watch for a wear alert and plan to replace the roller every 9–12 months.
+  refs:
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 289
+    quote: Main Part           Part                                            Suggested maintenance cycle
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 300
+    quote: '                                                                                                                                                           Soft Velvet Roller Brush                                         Pipe'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 301
+    quote: '                                                                    Clean regularly as needed and replace every 9-12 months'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 303
+    quote: '                    Soft Velvet Roller Brush                        The vacuum can intelligently detect the roller brush wearing'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 304
+    quote: '                                                                                                                                                            clean the roller brush                                           free from obvious dirt and several rounds of self-cleaning'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 305
+    quote: '                                                                    and reminds the user to replace it timely'
+- task: Clean the dirty water tank
+  steps:
+  - Empty and rinse the tank as needed. Rinse the solids box and filter slot, and discard the waste bag when necessary.
+  refs:
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 291
+    quote: '                    Dirty water tank                                Clean regularly on demand'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 293
+    quote: '                    Self-contained waste separation bag             Discard as necessary'
+  - src: narwal-s30-pro-guide-20261230-15
+    loc: line 339
+    quote: '• Empty and rinse the dirty water tank                                 • Rinse the solid waste box and the filter slot                                     the following table:'
+- task: Replace the waste separation bag
+  steps:
+  - Fit a new bag every half week to a week in regular use, or daily when you clean a lot of mess.
+  refs:
+  - src: narwal-live-s30-pro-20261211
+    loc: line 224, answer to line 223
+    quote: For optimal performance, under heavy-duty situation, replace it daily; under regular use, replace it every 0.5-1 week.
+parts:
+- name: Soft velvet roller brush
+  category: brush_roll
+  replacement_name:
+    v: Narwal Soft Velvet Roller Brush for S30 Series
+    src: narwal-auto-catalogue
+    loc: store record 10211594436789, fit list
+    quote: Narwal Soft Velvet Roller Brush for S30 Series
+    conf: high
+    note: The fit list in the product description names this model.
+- name: Soft velvet roller brush module
+  category: brush_roll
+  replacement_name:
+    v: Soft velvet roller brush module for S30 Series
+    src: narwal-auto-catalogue
+    loc: store record 10211613212853, fit list
+    quote: Soft velvet roller brush module for S30 Series
+    conf: high
+    note: The fit list in the product description names this model.

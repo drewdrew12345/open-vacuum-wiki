@@ -1,0 +1,100 @@
+kind: model
+id: miele-complete-c2-hardfloor-powerline-sfae0
+brand: miele
+family: miele-complete-c2
+name: Miele Complete C2 Hardfloor PowerLine - SFAE0
+model_number:
+  v: SFAE0
+  src: miele-fs-12157880-20261209
+  quote: '                                                                                            PowerLine – SFAE0'
+  conf: high
+  loc: line 8
+type: canister
+type_basis:
+  v: canister vacuum cleaners
+  src: miele-fs-12157880-20261209
+  loc: lines 8 and 2
+  quote: '                                                                                            PowerLine – SFAE0'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  motor_power_w:
+    v: '1200'
+    src: miele-fs-12157880-20261209
+    loc: line 50
+    quote: '                                         Power                                              1200'
+    conf: high
+  weight_lb:
+    v: '20'
+    src: miele-fs-12157880-20261209
+    loc: line 54
+    quote: '                                         Weight in lbs (kg)                                 20 (8.8)'
+    conf: high
+    unit: lb
+  weight_kg:
+    v: '8.8'
+    src: miele-fs-12157880-20261209
+    loc: line 54
+    quote: '                                         Weight in lbs (kg)                                 20 (8.8)'
+    conf: high
+    unit: kg
+  cord_length_ft:
+    v: '21'
+    src: miele-fs-12157880-20261209
+    loc: line 35
+    quote: '                                         Cord length in ft (m)                              21 (6.5)'
+    conf: high
+    unit: ft
+  operating_radius_ft:
+    v: '32'
+    src: miele-fs-12157880-20261209
+    loc: line 33
+    quote: '                                         Operating radius in ft (m)                         32 (10)'
+    conf: high
+    unit: ft
+  bag_capacity:
+    v: '4.8'
+    src: miele-fs-12157880-20261209
+    loc: line 41
+    quote: '                                         FilterBag™ volume in qt (US) (l)                   4.8 (4.5) qt (US) (l)'
+    conf: high
+    unit: qt (US)
+  filtration:
+    src: miele-fs-12157880
+    loc: line 45
+    quote: '                                         Exhaust filter                                     AirClean filter'
+    v: AirClean filter
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean GN dust bag
+  standard_fit:
+    src: miele-fs-12157880
+    loc: line 42
+    quote: '                                         FilterBag type                                     HyClean GN'
+    v: HyClean GN
+    conf: high
+- kind: filter
+  name: AirClean filter
+  standard_fit:
+    src: miele-fs-12157880
+    loc: line 45
+    quote: '                                         Exhaust filter                                     AirClean filter'
+    v: AirClean filter
+    conf: high
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: miele-fs-12157880
+    loc: line 46
+    quote: '                                         Motor protection filter                            •'
+    v: Motor protection filter
+    conf: high
+parts: []
+inherit_from_family: true
+sources:
+- miele-fs-12157880
+- miele-c2-manual
+- miele-fs-12157880-20261209
+status: partial

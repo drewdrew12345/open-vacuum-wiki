@@ -1,0 +1,79 @@
+kind: model
+id: bissell-5999a
+brand: bissell
+family: bissell-readyclean
+name: BISSELL ReadyClean Hand Vacuum 5999A
+model_number:
+  v: 5999A
+  src: bissell-5999-guide
+  loc: line 4
+  quote: MODELS 5999, 5999A
+  conf: high
+type: handheld
+type_basis:
+  v: HAND VACUUM
+  src: bissell-5999-guide
+  loc: lines 4 and 2
+  quote: MODELS 5999, 5999A
+  conf: high
+region: US
+variants: []
+specs:
+  runtime_min:
+    src: bissell-5999-guide
+    loc: line 154
+    quote: '                                                     RUNTIME Up to 30 Mins.'
+    v: '30'
+    conf: high
+    unit: min
+    note: Up to 30 minutes on Low.
+  charge_time_h:
+    src: bissell-5999-guide
+    loc: line 228
+    quote: ' Hand vacuum            Battery power is low.                       Charge machine for 3.5 hours or until fully'
+    v: '3.5'
+    conf: high
+    unit: h
+consumables:
+- kind: filter
+  name: Filters (foam and pleated)
+  type_code: null
+  bag_type: null
+  part_number: null
+  standard_fit: null
+  interval:
+    src: bissell-5999-guide
+    loc: line 193
+    quote: 'Note: For optimal performance, replace the filters every 6 months'
+    v: 6 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain both filters
+  steps:
+  - Keep the pleated assembly dry. Rinse the foam filter with warm water and allow it to air-dry completely. Replace the filters every six months.
+  refs:
+  - src: bissell-5999-guide
+    loc: line 179
+    quote: '                                  separator. The pleated filter'
+  - src: bissell-5999-guide
+    loc: line 180
+    quote: '                                  assembly should not be'
+  - src: bissell-5999-guide
+    loc: line 181
+    quote: '                                  washed.'
+  - src: bissell-5999-guide
+    loc: line 186
+    quote: ' 7. Rinse foam filter with warm   8. Let filter air dry completely   9. Reassemble filters. Install'
+  - src: bissell-5999-guide
+    loc: line 187
+    quote: ' water.                           before installing.                 filters into separator until it'
+  - src: bissell-5999-guide
+    loc: line 193
+    quote: 'Note: For optimal performance, replace the filters every 6 months'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-5999-guide
+status: stub

@@ -1,0 +1,83 @@
+kind: model
+tier: B
+id: numatic-cvc370
+brand: numatic
+name: Numatic Charles CVC370
+model_number:
+  v: CVC370
+  src: numatic-auto-cvc370
+  loc: JSON-LD
+  quote: 'title: Charles CVC370'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: wet_dry
+type_basis:
+  v: wet or dry use
+  src: numatic-auto-cvc370
+  loc: jsonld
+  quote: You want a vacuum cleaner that is totally without compromise, be it for wet or dry use
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "the page's own JSON-LD description; the body also describes switching between wet and dry pick-up. The breadcrumb category 'Vacuums' names no type. Type canister -> wet_dry in truth audit 16"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-cvc370
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '9'
+    unit: kg
+    src: numatic-auto-cvc370
+    loc: spec table
+    quote: 'Weight: 9 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 360 mm x 370 mm x 510 mm
+    src: numatic-auto-cvc370
+    loc: spec table
+    quote: 'Dimensions: 360 mm x 370 mm x 510 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-cvc370
+    loc: spec table
+    quote: 'Filter Type: Tritex'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.4 m
+- label: Airflow
+  value: 49 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Wet
+  value: 9 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/charles-cvc370/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - CVC370
+sources:
+- numatic-auto-cvc370
+status: partial

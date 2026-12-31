@@ -1,0 +1,72 @@
+kind: model
+tier: B
+id: blackanddecker-bdh2000pla
+brand: blackanddecker
+name: BLACK+DECKER 20V Max Lithium Pivot Vac BDH2000PLA
+model_number:
+  v: BDH2000PLA
+  src: blackanddecker-auto-catalogue
+  loc: product 20V Max Lithium Pivot Vac
+  quote: 'sku: BDH2000PLA'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: blackanddecker-auto-catalogue
+  loc: product 20V Max Lithium Pivot Vac
+  quote: 'product_type: Handheld Vacuum'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bdh2000pla
+    loc: spec table
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '4.2'
+    unit: lb
+    src: blackanddecker-auto-bdh2000pla
+    loc: spec table
+    quote: 'Weight: 4.2 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911462051
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 6.8 IN
+- label: Length
+  value: 17.8 IN
+- label: Width
+  value: 6.9 IN
+- label: Voltage
+  value: 20 V
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bdh2000pla
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BDH2000PLA
+sources:
+- blackanddecker-auto-bdh2000pla
+- blackanddecker-auto-catalogue
+status: stub

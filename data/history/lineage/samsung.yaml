@@ -1,0 +1,78 @@
+kind: lineage_set
+id: lineage-samsung
+brand: samsung
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: samsung-jet-75
+  to: samsung
+  rel: brand_of
+  evidence:
+  - src: samsung-vs7000-manual
+    loc: p.3
+    quote: information. • For information on Samsung’s environmental commitments and product specific regulatory
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: samsung-jet-75
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: samsung-vs7000-manual
+    loc: p.2
+    quote: Lithium-ion 21.9 V, 2850 mAh
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (samsung-vs7000-manual); type stick'
+- from: samsung-jet-bot-ai-plus
+  to: samsung
+  rel: brand_of
+  evidence:
+  - src: samsung-vr50t95-datasheet
+    loc: p.1
+    quote: Samsung Jet Bot AI+ zudem laufend seine
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: samsung-jet-bot-ai-plus
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: samsung-vr50t95-datasheet
+    loc: p.1
+    quote: Roboter stets den optimalen, möglichst engen
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (samsung-vr50t95-datasheet); type robot'
+- from: samsung-jet75
+  to: samsung
+  rel: brand_of
+  evidence:
+  - src: samsung-vs7000-manual
+    loc: p.3
+    quote: information. • For information on Samsung’s environmental commitments and product specific regulatory
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: samsung-jet75
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: samsung-vs7000-manual
+    loc: p.2
+    quote: Lithium-ion 21.9 V, 2850 mAh
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (samsung-vs7000-manual); type stick'
+- from: samsung-vr50t95735w
+  to: samsung
+  rel: brand_of
+  evidence:
+  - src: samsung-vr50t95-datasheet
+    loc: p.1
+    quote: Samsung Jet Bot AI+ zudem laufend seine
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: samsung-vr50t95735w
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: samsung-vr50t95-datasheet
+    loc: p.1
+    quote: Roboter stets den optimalen, möglichst engen
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (samsung-vr50t95-datasheet); type robot'

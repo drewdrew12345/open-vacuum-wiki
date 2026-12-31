@@ -1,0 +1,49 @@
+kind: model
+id: vacuflo-466q
+brand: vacuflo
+family: vacuflo-power-units-8773
+name: VACUFLO 466Q central vacuum power unit
+model_number:
+  v: 466Q
+  src: vacuflo-pu-manual
+  loc: line 51
+  quote: '    466Q          Model 466Q                    N/A'
+  conf: high
+type: central
+subtype: power_unit
+region: US
+variants: []
+specs: {}
+consumables: []
+parts: []
+issues: []
+maintenance:
+- task: Empty the canister and clean the guard screen
+  steps:
+  - Empty the dirt canister when it is two-thirds full. Clean the motor guard screen each time without removing it.
+  refs:
+  - src: vacuflo-pu-manual
+    loc: line 340
+    quote: '           For True Cyclonic Models: 260, 466Q, 566Q, 760 & MaxAir'
+  - src: vacuflo-pu-manual
+    loc: line 342
+    quote: '           The canister needs to be removed and emptied when it is 2/3 full.'
+  - src: vacuflo-pu-manual
+    loc: line 343
+    quote: '           The motor guard screen should be cleaned each time you empty the'
+  - src: vacuflo-pu-manual
+    loc: line 344
+    quote: '           dirt canister.'
+  - src: vacuflo-pu-manual
+    loc: line 346
+    quote: The motor guard screen is located directly above the dirt canister inside the
+  - src: vacuflo-pu-manual
+    loc: line 347
+    quote: power unit. The guard screen is NOT removable. It is designed to prevent
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vacuflo-pu-manual
+status: stub
+todo:
+- Operating manual has no performance table (air watts/CFM/lift); specs left null.

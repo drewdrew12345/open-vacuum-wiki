@@ -1,0 +1,73 @@
+kind: model
+tier: A
+id: vacmaster-vfb411
+brand: vacmaster
+name: Vacmaster Professional 4-Gallon 5 Peak HP Wet/Dry Vac
+model_number:
+  v: VFB411
+  src: vacmaster-vfb411-oem-20261210
+  quote: '                                     VFB411 0201'
+  conf: high
+  loc: line 14
+type: wet_dry
+type_basis:
+  v: Wet Dry Vacuum
+  src: vacmaster-vfb411-oem-20261210
+  loc: line 14, title and line 45
+  quote: '                                     VFB411 0201'
+  conf: high
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vfb411-oem-20261210
+status: stub
+family: vacmaster-vfb411-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '4'
+    unit: gal
+    conf: high
+    quote: '                           4 Gallon / 4 Galones / 4 Gallons'
+    src: vacmaster-vfb411-oem-20261210
+    loc: line 12
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '551062107'
+    src: vacmaster-vfb411-oem-20261210
+    loc: line 767
+    quote: 12     551062107         Cartridge Filter                    1
+    conf: high
+    note: "For the VFB411 0201 version."
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: '551009111'
+    src: vacmaster-vfb411-oem-20261210
+    loc: line 774
+    quote: 19     551009111         Foam Filter                         1
+    conf: high
+    note: "For the VFB411 0201 version."
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: '551941108'
+    src: vacmaster-vfb411-oem-20261210
+    loc: line 775
+    quote: 20     551941108         Dust Bag                            1
+    conf: high
+    note: "For the VFB411 0201 version."
+maintenance:
+- task: Empty the tank before storage
+  steps:
+  - Unplug the vacuum. Empty the collection tank and clean it inside and out. Dry both surfaces before storage.
+  refs:
+  - src: vacmaster-vfb411-oem-20261210
+    loc: line 520
+    quote: off and remove plug from power supply. Empty the collection tank, clean, and dry the inside and
+  - src: vacmaster-vfb411-oem-20261210
+    loc: line 521
+    quote: outside before storage.

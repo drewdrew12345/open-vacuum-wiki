@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: vacmaster-vk609pfr
+brand: vacmaster
+name: Vacmaster Professional 6-Gallon* 5.5 Peak HP† 3-in-1 Wet/Dry/Upholstery Shampoo Vacuum Cleaner
+model_number:
+  v: VK609PFR
+  src: vacmaster-vk609pfr-oem-20261210
+  quote: '                VK609PFR 0201'
+  conf: high
+  loc: p.1
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '6'
+    unit: gal
+    src: vacmaster-vk609pfr-oem-20261210
+    loc: p.1
+    quote: '                   6 Gallon'
+    conf: high
+    note: Total tank volume. Less space is available during use.
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vk609pfr-oem-20261210
+status: stub
+family: vacmaster-vk609pfr-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Exhaust Filter Assembly
+  part_number:
+    src: vacmaster-vk609pfr-oem-20261210
+    loc: line 1070
+    quote: ' 7      551121122           Exhaust Filter Assembly         1'
+    v: '551121122'
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vk609pfr-oem-20261210
+    loc: line 1080
+    quote: 17     551324115                  Cartridge Filter          1
+    v: '551324115'
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vk609pfr-oem-20261210
+    loc: line 1090
+    quote: 27     551008132                 Foam Wet Filter            1
+    v: '551008132'
+    conf: high
+- kind: bag
+  name: Dust Collection Bag
+  part_number:
+    src: vacmaster-vk609pfr-oem-20261210
+    loc: line 1091
+    quote: 28      551188114               Dust Collection Bag         1
+    v: '551188114'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vk609pfr-oem-20261210
+    loc: line 921
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vk609pfr-oem-20261210
+    loc: line 922
+    quote: 3. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

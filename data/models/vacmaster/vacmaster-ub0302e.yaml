@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: vacmaster-ub0302e
+brand: vacmaster
+name: Vacmaster Captura™ Bagged Upright Vacuum Cleaner
+model_number:
+  v: UB0302E
+  src: vacmaster-ub0302e-oem-20261210
+  quote: 'Model: UB0302E'
+  conf: high
+  loc: line 108
+type: upright
+type_basis:
+  v: Upright Vacuum Cleaner
+  src: vacmaster-ub0302e-oem-20261210
+  loc: lines 11 and 8
+  quote: '                   UB0302E'
+  conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-ub0302e-oem-20261210
+status: stub
+family: vacmaster-ub0302e-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    conf: high
+    quote: 'Rated Voltage: 120V AC'
+    src: vacmaster-ub0302e-oem-20261210
+    loc: line 109
+  motor_current_a:
+    v: '8.0'
+    unit: A
+    conf: high
+    quote: 'Nominal Current: 8.0A'
+    src: vacmaster-ub0302e-oem-20261210
+    loc: line 111
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: vacmaster-ub0302e-oem-20261210
+    loc: line 177
+    quote: '           Foam Filter                    561060125'
+    v: '561060125'
+    conf: high
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: vacmaster-ub0302e-oem-20261210
+    loc: line 178
+    quote: '  HEPA Media Exhaust Filter               561055118'
+    v: '561055118'
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack)
+  part_number:
+    src: vacmaster-ub0302e-oem-20261210
+    loc: line 180
+    quote: '       Dust Bag (6-pack)                    521355'
+    v: '521355'
+    conf: high
+- kind: filter
+  name: HEPA exhaust and foam filter kit
+  part_number:
+    src: vacmaster-ub0302e-oem-20261210
+    loc: line 184
+    quote: '                                          561060184'
+    v: '561060184'
+    conf: high
+    note: "This number orders the complete kit."
+maintenance:
+- task: Clean the HEPA media exhaust filter
+  steps:
+  - Use cold water without soap or detergent. Let the filter air-dry for 24 hours before refitting.
+  refs:
+  - src: vacmaster-ub0302e-oem-20261210
+    loc: line 688
+    quote: Cleaning the HEPA Media Exhaust Filter
+  - src: vacmaster-ub0302e-oem-20261210
+    loc: line 717
+    quote: 3. Wash with cold water only, DO NOT use detergent or soap. Allow to air dry.
+  - src: vacmaster-ub0302e-oem-20261210
+    loc: line 718
+    quote: '   Allow parts to dry 24 hours before putting back into vacuum cleaner.'

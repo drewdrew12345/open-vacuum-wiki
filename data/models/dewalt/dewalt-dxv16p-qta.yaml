@@ -1,0 +1,237 @@
+kind: model
+tier: A
+id: dewalt-dxv16p-qta
+brand: dewalt
+family: dewalt-dxv16p-qta-family
+name: DEWALT DXV16P-QTA
+model_number:
+  v: DXV16P-QTA
+  src: dewalt-dxv16p-qta-manual-20261231
+  loc: line 8
+  quote: DXV16P-QTA
+  conf: high
+type: wet_dry
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dewalt-dxv16p-qta-20261128
+- dewalt-dxv16p-qta-manual-20261231
+status: partial
+specs:
+  tank_capacity_gal:
+    v: '16'
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 234
+    quote: '                                                 Tank Capacity   16 Gallon'
+    conf: high
+    unit: gal
+    note: Nominal tank volume.
+  voltage_v:
+    v: '120'
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 236
+    quote: details are subject to change without prior      Power           120 V / 60 Hz / 8 A
+    conf: high
+    unit: V
+  rated_current_a:
+    v: '8'
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 236
+    quote: details are subject to change without prior      Power           120 V / 60 Hz / 8 A
+    conf: high
+    unit: A
+  hose_diameter:
+    v: 2-1/2
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 239
+    quote: '                                                 Hose            2-1/2 in. x 7 ft.'
+    conf: high
+    unit: in
+  hose_length_ft:
+    v: '7'
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 239
+    quote: '                                                 Hose            2-1/2 in. x 7 ft.'
+    conf: high
+    unit: ft
+  cord_length_ft:
+    v: '20'
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 240
+    quote: '                                                 Power Cord      SJTW18AWG / 20 ft. Length'
+    conf: high
+    unit: ft
+consumables:
+- kind: bag
+  name: Disposable filter bag
+  part_number:
+    v: DXVA19-4102
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 88
+    quote: ' 1    Handle                  15 Disposable ﬁlter bag (DXVA19-4102）              AA Caster'
+    conf: high
+- kind: filter
+  name: Clean Connect filter
+  part_number:
+    v: DXVC6910
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 91
+    quote: ' 4    Hose strap              18 Clean Connect TM Filter (DXVC6910)              DD Phillips screwdriver'
+    conf: high
+parts:
+- name: Hose adaptor
+  category: hose
+  part_number:
+    v: DXVA25-1213
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 89
+    quote: ' 2    Power switch            16 Hose adaptor (DXVA25-1213)                      BB Self-tapping screw'
+    conf: high
+- name: Utility nozzle
+  category: attachment
+  part_number:
+    v: DXVA08-2503
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 90
+    quote: ' 3    Lid latch               17 Utility nozzle (DXVA08-2503)                    CC Large wheel'
+    conf: high
+- name: Crevice nozzle
+  category: attachment
+  part_number:
+    v: DXVA08-2506
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 92
+    quote: ' 5    Vacuum port             19 Crevice nozzle (DXVA08-2506)                          (Not Included)'
+    conf: high
+- name: Crush-resistant hose, 2-1/2 in
+  category: hose
+  part_number:
+    v: DXVA19-2501
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 98
+    quote: ' 10   2-1/2” Crush resistant hose (DXVA19-2501)'
+    conf: high
+- name: Extension wand
+  category: wand
+  part_number:
+    v: DXVA08-2502
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 99
+    quote: ' 11   Extension wand (DXVA08-2502)                           WARNING: To reduce the risk of injury, read the'
+    conf: high
+- name: Floor brush
+  category: floor_tool
+  part_number:
+    v: DXVA08-2591
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 100
+    quote: ' 12   Floor brush (DXVA08-2591)'
+    conf: high
+- name: Round brush
+  category: attachment
+  part_number:
+    v: DXVA08-2401
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 101
+    quote: ' 13   Round brush (DXVA08-2401)'
+    conf: high
+- name: Accessory bag with holder
+  category: other
+  part_number:
+    v: DXVA19-5356
+    src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 103
+    quote: ' 14   Accessory bag with holder (DXVA19-5356)         any DEWALT tool, call us toll free at: 1-888-899-0146.'
+    conf: high
+maintenance:
+- task: Empty the tank after each use
+  steps:
+  - Turn off all controls and unplug the vacuum. Empty the tank after each use.
+  refs:
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 151
+    quote: • Turn off all controls before unplugging appliance. • If an extension cord is to be used outdoors it
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 410
+    quote: up several tanks full of liquid, the cartridge ﬁlter       To reduce the risk of injury from accidental
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 411
+    quote: will become saturated and misting may appear in            starting, unplug power cord before emptying
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 412
+    quote: the exhaust air. At this time, the should dry or           the dust tank.
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 168
+    quote: '• To avoid spontaneous combustion, empty the dust             WARNING: This product is NOT to be'
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 169
+    quote: '  tank after each use.                                  used for ﬁltering of pathogens, for example'
+- task: Clean the cartridge filter
+  steps:
+  - Turn off all controls and unplug the vacuum. Clean the cartridge outdoors in an open area. Shake or brush off loose dirt. If you rinse the cartridge, run water from the inside and let it dry completely before refitting it. Allow about 24 hours.
+  refs:
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 151
+    quote: • Turn off all controls before unplugging appliance. • If an extension cord is to be used outdoors it
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 463
+    quote: To reduce the risk of injury from accidental
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 464
+    quote: starting, unplug power cord before changing or
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 465
+    quote: cleaning the ﬁlter. The ﬁlter should be cleaned
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 344
+    quote: '    WARNING:                                         4. To clean the cartridge ﬁlter, shake or brush off'
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 345
+    quote: The operation of any utility vac can result in          excess dirt or rinse (from the inside of the ﬁlter)
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 346
+    quote: foreign objects being blown into the eyes,              with water, dry completely (approximately 24
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 347
+    quote: which can result in severe eye injury. Always           hours) and re-install.
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 439
+    quote: '                                                      Clean the ﬁlter in an open area. Cleaning should'
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 440
+    quote: '                                                      be done outdoors and not in living quarters.'
+- task: Check the filter for damage
+  steps:
+  - After cleaning, look for pinholes and tears. Replace a damaged filter immediately. Refit the Clean Connect filter before wet or dry pickup.
+  refs:
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 477
+    quote: After cleaning, check the ﬁlter for tears or small
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 478
+    quote: holes. Do not use a ﬁlter with holes or tears
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 479
+    quote: in it. Even a small hole can cause a lot of
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 480
+    quote: dust to come out of the vac.
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 481
+    quote: Replace it immediately.
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 473
+    quote: To avoid damage to the impeller and motor,
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 474
+    quote: always reinstall the Clean Connect™ Filter before
+  - src: dewalt-dxv16p-qta-manual-20261231
+    loc: line 475
+    quote: using the vac for dry pickups and wet pickups.
+type_basis:
+  v: WET/DRY VACUUM
+  src: dewalt-dxv16p-qta-manual-20261231
+  loc: lines 8 and 9
+  quote: DXV16P-QTA
+  conf: high

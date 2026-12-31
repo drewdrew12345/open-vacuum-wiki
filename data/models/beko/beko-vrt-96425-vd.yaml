@@ -1,0 +1,95 @@
+kind: model
+tier: A
+id: beko-vrt-96425-vd
+brand: beko
+name: Beko PowerClean VRT 96425 VD
+model_number:
+  v: VRT 96425 VD
+  src: beko-vrt-96425-vd-manual-20261218
+  loc: line 7
+  quote: '           VRT 96425 VD'
+  conf: high
+type: stick
+type_basis:
+  v: Cordless Stick
+  src: beko-vrt-96425-vd-manual-20261218
+  loc: lines 7 and 1
+  quote: '           VRT 96425 VD'
+  conf: high
+sources:
+- beko-manua-ls-vc-p1
+- beko-uk-cordless
+- beko-vrt-96425-vd-manual-20261218
+status: stub
+family: beko-vrt-96425-vd-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: 450
+    src: beko-vrt-96425-vd-manual-20261218
+    loc: line 242
+    quote: ' Nominal power                                                              450 W'
+    conf: high
+    unit: W
+    note: Nominal power of the vacuum. The station's 900 W is a different row and is not stored.
+  charge_time_h:
+    v: 3-4
+    src: beko-vrt-96425-vd-manual-20261218
+    loc: line 250
+    quote: ' Charging time                                                             3-4 hours'
+    conf: high
+    unit: h
+    note: Charging time printed as 3-4 hours.
+  runtime_min:
+    src: beko-vrt-96425-vd-manual-20261218
+    loc: line 256
+    quote: ' Operating time under min. power                                          60 minutes'
+    v: '60'
+    conf: high
+    unit: min
+    note: Minimum power setting.
+consumables:
+- kind: bag
+  name: Cleaning station dust bags
+  standard_fit:
+    src: beko-vrt-96425-vd-manual-20261218
+    loc: line 238
+    quote: 20. Dust bag x 3
+    v: Dust bag
+    conf: high
+- kind: filter
+  name: Front filter
+  standard_fit:
+    src: beko-vrt-96425-vd-manual-20261218
+    loc: line 557
+    quote: Twist and remove the dust filter.   Clean the front filter by shaking   Put the front filter back and
+    v: front filter
+    conf: high
+- kind: filter
+  name: EPA 12 filter
+  standard_fit:
+    src: beko-vrt-96425-vd-manual-20261218
+    loc: line 617
+    quote: To clean the EPA 12 filter, press   Clean the EPA 12 filter by shak-
+    v: EPA 12 filter
+    conf: high
+- kind: filter
+  name: Motor inlet foam
+  standard_fit:
+    src: beko-vrt-96425-vd-manual-20261218
+    loc: line 688
+    quote: '                                 Motor inlet foam has not been Clean the filters and recharge'
+    v: Motor inlet foam
+    conf: high
+maintenance:
+- task: Replace the station bag
+  steps:
+  - Fit a fresh dust bag. Never reuse a dust bag.
+  refs:
+  - src: beko-vrt-96425-vd-manual-20261218
+    loc: line 543
+    quote: Replace the dust bag with a new     Slot the dust bag in using the      Close the dust cover on the
+  - src: beko-vrt-96425-vd-manual-20261218
+    loc: line 549
+    quote: ' A          WARNING: Dust bags are not reusable.'

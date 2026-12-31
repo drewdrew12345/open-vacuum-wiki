@@ -1,0 +1,224 @@
+kind: model
+tier: A
+id: karcher-1-628-625-0
+brand: karcher
+name: Kärcher WD 4-18 S Dual 1.628-625.0
+model_number:
+  v: 1.628-625.0
+  src: karcher-de-16286250-20261211
+  quote: 'Bestellnummer: 1.628-625.0'
+  conf: medium
+  loc: line 61
+type: wet_dry
+sources:
+- karcher-accessory-28630060-de-20261230
+- karcher-accessory-28630050-de-20261230
+- karcher-int-16286250
+- karcher-de-16286250-20261211
+- karcher-accessory-24450280-de-20261230
+- karcher-accessory-24450320-de-20261230
+- karcher-accessory-24450340-de-20261230
+- karcher-accessory-24450350-de-20261230
+- karcher-accessory-28630000-at-20261230
+- karcher-accessory-28631120-at-20261230
+- karcher-accessory-28632210-de-20261230
+- karcher-accessory-28632340-de-20261230
+- karcher-accessory-28633040-de-20261230
+- karcher-accessory-28633060-at-20261230
+- karcher-accessory-28633080-at-20261230
+- karcher-accessory-28633160-de-20261230
+- karcher-accessory-28633560-de-20261230
+- karcher-accessory-28633730-de-20261230
+- karcher-accessory-28633740-de-20261230
+status: stub
+family: karcher-1-628-625-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '380'
+    unit: W
+    src: karcher-de-16286250-20261211
+    loc: line 69, model line 61
+    quote: Nennleistungsaufnahme (W)     380
+    conf: high
+  airflow_ls:
+    v: '32'
+    unit: l/s
+    src: karcher-de-16286250-20261211
+    loc: line 72, model line 61
+    quote: Luftmenge (l/s)     32
+    conf: high
+  tank_capacity_gal:
+    v: '20'
+    unit: L
+    src: karcher-de-16286250-20261211
+    loc: line 73, model line 61
+    quote: Behältergröße (l)     20
+    conf: high
+  voltage_v:
+    v: '18'
+    unit: V
+    src: karcher-de-16286250-20261211
+    loc: line 77, model line 61
+    quote: Spannung (V)     18
+    conf: high
+  sound_dba:
+    v: '66'
+    unit: dB(A)
+    src: karcher-de-16286250-20261211
+    loc: line 80, model line 61
+    quote: Schalldruckpegel (dB(A))     66
+    conf: high
+  weight_kg:
+    v: '6.8'
+    unit: kg
+    src: karcher-de-16286250-20261211
+    loc: line 82, model line 61
+    quote: Gewicht ohne Zubehör (kg)     6.8
+    conf: high
+  dimensions:
+    v: 385 x 356 x 524
+    unit: mm
+    src: karcher-int-16286250
+    loc: line 168, model line 118
+    quote: Dimensions (L × W × H) (mm)       385 x 356 x 524
+    conf: high
+consumables:
+- kind: filter
+  name: Flat pleated filter KFI 4410
+  part_number:
+    v: 2.863-005.0
+    src: karcher-accessory-28630050-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-005.0'
+    conf: high
+- kind: bag
+  name: Fleece filter bags KFI 487
+  part_number:
+    v: 2.863-006.0
+    src: karcher-accessory-28630060-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-006.0'
+    conf: high
+parts:
+- name: Battery Power dual fast charger, 18 V
+  category: electrical
+  part_number:
+    v: 2.445-028.0
+    src: karcher-accessory-24450280-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.445-028.0'
+    conf: high
+- name: Battery Power fast charger, 18 V
+  category: electrical
+  part_number:
+    v: 2.445-032.0
+    src: karcher-accessory-24450320-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.445-032.0'
+    conf: high
+- name: Battery Power, 18/25
+  category: battery
+  part_number:
+    v: 2.445-034.0
+    src: karcher-accessory-24450340-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.445-034.0'
+    conf: high
+- name: Battery Power, 18/50
+  category: battery
+  part_number:
+    v: 2.445-035.0
+    src: karcher-accessory-24450350-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.445-035.0'
+    conf: high
+- name: Switchable wet and dry floor nozzle
+  category: floor_tool
+  part_number:
+    v: 2.863-000.0
+    src: karcher-accessory-28630000-at-20261230
+    loc: line 55, device list 1.628-625.0
+    quote: 'Artikelnummer: 2.863-000.0'
+    conf: high
+- name: Power tool dust extraction kit
+  category: attachment
+  part_number:
+    v: 2.863-112.0
+    src: karcher-accessory-28631120-at-20261230
+    loc: line 55, device list 1.628-625.0
+    quote: 'Artikelnummer: 2.863-112.0'
+    conf: high
+- name: Dusting brush set
+  category: attachment
+  part_number:
+    v: 2.863-221.0
+    src: karcher-accessory-28632210-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-221.0'
+    conf: high
+- name: Drilling dust nozzle
+  category: attachment
+  part_number:
+    v: 2.863-234.0
+    src: karcher-accessory-28632340-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-234.0'
+    conf: high
+- name: Car interior cleaning kit
+  category: attachment
+  part_number:
+    v: 2.863-304.0
+    src: karcher-accessory-28633040-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-304.0'
+    conf: high
+- name: Extra-long crevice tool
+  category: attachment
+  part_number:
+    v: 2.863-306.0
+    src: karcher-accessory-28633060-at-20261230
+    loc: line 55, device list 1.628-625.0
+    quote: 'Artikelnummer: 2.863-306.0'
+    conf: high
+- name: Extension tube
+  category: wand
+  part_number:
+    v: 2.863-308.0
+    src: karcher-accessory-28633080-at-20261230
+    loc: line 55, device list 1.628-625.0
+    quote: 'Artikelnummer: 2.863-308.0'
+    conf: high
+- name: Car nozzle
+  category: attachment
+  part_number:
+    v: 2.863-316.0
+    src: karcher-accessory-28633160-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-316.0'
+    conf: high
+- name: Household kit with floor and upholstery nozzles
+  category: attachment
+  part_number:
+    v: 2.863-356.0
+    src: karcher-accessory-28633560-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-356.0'
+    conf: high
+- name: Blower adapter set
+  category: attachment
+  part_number:
+    v: 2.863-373.0
+    src: karcher-accessory-28633730-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-373.0'
+    conf: high
+- name: Flexible crevice tool
+  category: attachment
+  part_number:
+    v: 2.863-374.0
+    src: karcher-accessory-28633740-de-20261230
+    loc: line 59, device list 1.628-625.0
+    quote: 'Bestellnummer: 2.863-374.0'
+    conf: high

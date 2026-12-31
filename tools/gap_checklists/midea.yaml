@@ -1,0 +1,1528 @@
+# Midea family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: midea
+note: >
+  Family checklist for Midea floorcare (Midea Group; Eureka is Midea America and stays on Eureka
+  pages). Coverage 1 (2026-11-05) used the Manua.ls Midea vacuum-cleaner and robot-vacuum-cleaner
+  manuals indexes (product names only) and the ManualsLib Midea Vacuum Cleaner brand index (product
+  names / title attributes only). Coverage 2 (2026-11-06) adds identities printed on reachable
+  regional www.midea.com product pages (Global, SG, DE, AU, IT, UK, MY, PH, MX, AR) plus two names
+  from a Wayback id_ snapshot of the ManualsLib brand index (live ManualsLib HTTP 403, not bypassed).
+  Coverage 3 (2026-11-09) adds further regional OEM product-page identities (AU ME2DAUBK; Georgia
+  M7 EVO / VCR V12 WH / P9 / P9 lite / MP08GEBK-DS / 14H / 15K(B) / MGE18P / MX05GEBK; Indonesia
+  MVC-17M / MVC-15K; Azerbaijan VSS-P9), the Malaysia 2026 catalogue token MVC-BL17M,
+  Wayback id_ captures of live-404 pages (M9, MVC-I6 PLUS, MVC-X8, VC-SC816B, VC-SC816P), and the
+  manuals.ca H3 name (type unknown; Handstaubsauger does not prove no wand). Prefix SKUs of an
+  already-filed short name (MWD-GX5Pro of GX5Pro, matching deferred MVC-GX5Pro and MWD-X6/X8/X10)
+  are not separate pages. MVC-X8 is kept as the Malaysia printed MVC-X* identity parallel to
+  already-filed MVC-X10 vs X10. Live ManualsLib HTTP 403, fcc.gov robots 403, Amazon.com 503,
+  www.midea.ge Disallow / — not bypassed. www.midea.com robots.txt Disallow /*?* so products.json
+  is not used; live global/UK category pages stay client-rendered. Eureka-branded manuals stay
+  unconfirmed (Eureka pages). Every new row is a Tier C page: the model number as printed, a type
+  only where the cited quote names the machine, never a spec, never family/electrical inheritance.
+  Coverage 4 (2026-11-17 ET / 2026-11-18 UTC) adds live regional www.midea.com product-page
+  identities (ME/SA/IL-EN/KZ/VN/TH/KR/HK/KH/Levant/AU/AZ/GE-EN/IN) plus midearussia.ru official
+  shop product pages (www.midea.com/ru sitemap). Prefix SKUs of an already-filed short name
+  (MWD-/MVC-) are not separate pages. Near-names (MP06AUBK_P6 vs MP06AUBK, P7 MCS2129BR vs
+  MCS2129BR, MX6INBL vs X6, VCR MV15ULTRABK vs V15 Ultra / MV15ULTRA*) are unresolved notes,
+  never aliases. shop.midea.com 599, www.midea.ge Disallow /, fcc.gov 403, vacuumsandmore 599 —
+  not bypassed.
+  Coverage 5 (2026-11-18 ET / 2026-11-18 UTC) aliases Kazakhstan VCS43A14H onto existing 14H
+  (same 14H (B) OEM page) and VCR M7 EVO WH onto existing M7 EVO; VCR M7 EVO is held as an
+  unresolved alias-candidate of M7 EVO, not a second page. Adds Wayback id_ Germany historic
+  MSK 5.600bs / VCR20B as Tier C stubs. Remaining live locale sitemaps (68) were mostly
+  already-filed SKUs or category shells. Prefix MVC-/MWD- of existing short names still not
+  separate pages. fccid.io HTTP 403 HostBlocked, fcc.gov robots 403, shop.midea.com /
+  support.midea.com / www.mideausa.com 599 disallow_all, ManualsLib not recrawled (prior 403)
+  — not bypassed. Amazon.com /s?k=midea+vacuum HTTP 200 this run listed Eureka/Miele/Roborock,
+  not new Midea-branded model numbers.
+  Coverage 6 (2026-11-21 ET / 2026-11-21 UTC) adds live www.midea.cn mall product
+  pages whose 产品型号 is not already filed. A marketing name that shares one page
+  with a different 产品型号 is an alias on that page. Two V16s Pro listings keep
+  separate pages because the 产品型号 values differ (R23W02V16SCN water-tank,
+  R23W02ZV16SCN hot-wash). 洗地机 headings and station 手持 headings stay type
+  unknown. 推杆 in the model line is stick; 扫地机器人 is robot; TK2C 手持 with no
+  wand is handheld. P6 Pro, P6 Plus, and Q3 Pro live URLs returned the mall
+  SPU-unlinked shell (no Wayback 200). manua.ls vacuum and robot indexes named
+  no new machine (P5 MCS2021 still the unresolved short form of P5 MCS2021WB;
+  M7 Pro stays on midea-m7). fccid.io HTTP 403 HostBlocked, not bypassed.
+  www.midea.cn is not a host in tools/crawl_brands.yaml, so no Tier B.
+sources:
+  midea-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/midea
+  midea-manua-ls-robot-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/midea
+  midea-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/midea/vacuum-cleaner.html
+  midea-global-p8-plus-stick-vacuum:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/global/vacuum-cleaning/p8-plus-stick-vacuum
+  midea-global-c8-bagless-vacuum:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/global/vacuum-cleaning/c8-bagless-vacuum
+  midea-global-gx5pro:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/global/vacuum-cleaning/gx5pro
+  midea-sg-mvc-p9lite:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/sg/domestic-appliances/vacuum-cleaner/mvc-p9lite.mvc-p9lite
+  midea-sg-mvc-p9:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/sg/domestic-appliances/vacuum-cleaner/midea-cordless-handstick-vacuum-cleaner-mvc-p9.mvc-p9
+  midea-sg-mwd-20p:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/sg/domestic-appliances/vacuum-cleaner/midea-deep-clean-vacuum-cleaner-mwd-20p.mwd-20p
+  midea-sg-mvc-at2:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/sg/domestic-appliances/vacuum-cleaner/midea-floor-washer-mvc-at2.mvc-at2
+  midea-sg-mvc-at6:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/sg/domestic-appliances/vacuum-cleaner/midea-floor-washer-mvc-at6.mvc-at6
+  midea-sg-mwd-at6plus:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/sg/domestic-appliances/vacuum-cleaner/midea-floor-washer-mvc-at61.mwd-at6plus
+  midea-de-mp09liteeuwh:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/de/staubsauger/akku-staubsauger/akku-staubsauger-mp09liteewuh.l10
+  midea-de-mp09euwh:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/de/staubsauger/akku-staubsauger/akku-staubsauger-mp09euwh.l10
+  midea-au-mxo6auwh:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/au/living-appliances/floorcare/floor-washers/midea-floor-cleaner-x6-mx06auwh.mxo6auwh
+  midea-au-mp08aubk-p8:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/au/living-appliances/floorcare/vacuum-cleaners/stick-vaccum/midea-p8-station-stick-vac-mp08aubk_p8-stick-vac-w-station.mp08aubk-p8
+  midea-it-mcs2045it:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/it/vacuum-cleaners/corded-vacuum-cleaners/corded-vacuum-cleaner-p1--450w-.mcs2045it
+  midea-it-mvf200pbkeu:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/it/vacuum-cleaners/wet-dry-vacuum-cleaners/floor-washer-dryer-at2-pro.mvf200pbkeu
+  midea-uk-vcr-s10-plus-bl:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/uk/floorcare/midea-vcr-s10-plus-bl-robot-vacuum-cleaner.vcr-s10-plus-bl
+  midea-my-mvc-sv66:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-corded-stick-vacuum-mvc-sv66.mvc-sv66
+  midea-my-mvc-c1433-bg:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-canister-bag-vacuum-mvc-c1433-bg.mvc-c1433-bg
+  midea-my-mvc-c1211s-bl:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-canister-bag-vacuum-mvc-c1211s-bl.mvc-c1211s-bl
+  midea-my-mvc-bg15k:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-canister-bagless-vacuum-mvc-bg15k.mvc-bg15k
+  midea-my-mvc-v18k-bg:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-canister-bagless-vacuum-mvc-v18k-bg.mvc-v18k-bg
+  midea-my-mvc-v12k-gr:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-canister-bagless-vacuum-mvc-v12k-gr.mvc-v12k-gr
+  midea-my-mvc-t15ap:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-drum-vacuum-mvc-t15ap.mvc-t15ap
+  midea-my-mvc-d23:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-drum-vacuum-mvc-d23.mvc-d23
+  midea-ph-v18p01ap20phr:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ph/clean-comfort/vacuum-cleaner/midea-2-in-1-cordless-stick-vacuum-cleaner.v18p01ap20phr
+  midea-mx-mcsdt2wgb:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/mx/enseres-menores/aspiradoras/aspiradora-vertical-tipo-stick-con-cable.mcsdt2wgb
+  midea-mx-est2a2bb:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/mx/aspirador-vertical-3-en-1.est2a2bb
+  midea-ar-vs-u016war1:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ar/pequenos-electro/aspiradoras/aspiradora-stick-inalambrica-2-en-1.vs-u016war1
+  midea-ar-vs-s214tar4:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ar/pequenos-electro/aspiradoras/aspiradora-sin-bolsa-directcyclone-1400w.vs-s214tar4
+  midea-ar-vs-mj20tar4:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ar/pequenos-electro/aspiradoras/aspiradora-sin-bolsa-directcyclone-2000w.vs-mj20tar4
+  midea-manualslib-wayback-20241127:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241127042403id_/https://www.manualslib.com/brand/midea/vacuum-cleaner.html
+  midea-au-me2daubk-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/au/living-appliances/floorcare/vacuum-cleaners/stick-vaccum/me2-bagless-upright-vacuum
+  midea-ge-m7-evo-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/robot-vacuum-cleaner/vacuum-cleaner-m7-evo.vacuum-cleaner-m7-evo
+  midea-ge-vcr-v12-wh-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/robot-vacuum-cleaner/robot-vacuum-cleaner-midea-v12.vcr-v12-wh
+  midea-id-mvc-17m-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/id-en/small-appliances/vacuum/canister/midea-powerful-canister-vacuum-cleaner-mvc-17m.mvc-17m
+  midea-id-mvc-15k-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/id-en/small-appliances/vacuum/canister/midea-powerful-canister-vacuum-cleaner-mvc-15k.mvc-15k
+  midea-ge-p9-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/stick-vacuum-cleaner/stick-vacuum-cleaner-p9.p9
+  midea-ge-p9-lite-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/stick-vacuum-cleaner/stick-vacuum-cleaner-p9.p9-lite
+  midea-ge-mp08gebk-ds-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/stick-vacuum-cleaner/vacuum-cleaner-mp08gebk-ds---p8-plus.mp08gebk-ds
+  midea-az-vss-p9-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/az/vacuum-cleaner/stick-vacuum-cleaner/vss-p9.vss-p9
+  midea-ge-14h-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/canister-vacuum-cleaner/vacuum-cleaner-14h.14h
+  midea-ge-15k-b-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/canister-vacuum-cleaner/vacuum-cleaner-15k-b.15k-b-
+  midea-ge-mge18p-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/stick-vacuum-cleaner/vacuum-cleaner-mge18p.mge18p
+  midea-ge-mx05gebk-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/stick-vacuum-cleaner/vacuum-cleaner-mx05gebk---gx-pro.mx05gebk
+  midea-my-catalogue-2026-20261109:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/content/dam/midea-aem/my/catalogue/catalogues-2026/MCA-Midea-Catalogue-2026-Low.pdf
+  midea-wb-my-mvc-i6plus-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260416012008id_/https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-robot-vacuum-cleaner-mvc-i6plus.mvc-i6-plus
+  midea-wb-my-mvc-x8-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250910052514id_/https://www.midea.com/my/domestic-appliances/vacuum-cleaner/midea-floor-washer-mvc-x8.MVC-X8
+  midea-wb-global-m9-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230927212811id_/https://www.midea.com/global/vacuum-cleaning/m9-robot-vacuum-cleaner
+  midea-wb-id-vc-sc816b-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260309030844id_/https://www.midea.com/id-en/small-appliances/vacuum/corded/midea-corded-stick-vacuum-cleaner-vc-sc816b.vc-sc816b
+  midea-wb-id-vc-sc816p-20261109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260313170039id_/https://www.midea.com/id-en/small-appliances/vacuum/corded/midea-corded-stick-vacuum-cleaner-vc-sc816p.vc-sc816p
+  midea-manuals-ca-h3-20261109:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.ca/midea/h3/manual
+  midea-me-mdvc18-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/me/vacuum-cleaner/drum-vacuum-cleaner/midea-drum-vaccuum-cleaner.mdvc18
+  midea-me-mdvc21-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/me/vacuum-cleaner/drum-vacuum-cleaner/midea-drum-vaccuum-cleaner.mdvc21
+  midea-sa-mc08mebu-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/sa/vacuum-cleaner/canister-vacuum-cleaner/2l-1800w-canister.mc08mebu
+  midea-me-mc08mewh-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/me/vacuum-cleaner/canister-vacuum-cleaner/midea-canister-vaccuum-cleaner.mc08mewh
+  midea-il-en-6911-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/il-en/vacuum-cleaner/drum-vacuum-cleaner/6911.6911
+  midea-il-en-m600-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/il-en/vacuum-cleaner/bagless-canister/midea-canister-vacuum-cleaner-m600.6912
+  midea-il-en-vcm40a16l-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/il-en/vacuum-cleaner/bagless-canister/midea-canister-vacuum-cleaner-vcm40a16l.6913
+  midea-il-en-vcc36c16k-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/il-en/vacuum-cleaner/bagless-canister/midea-canister-vacuum-cleaner-vcc36c16k.6915
+  midea-kz-13l-g-b-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kz/vacuum-cleaners/canister-vacuum-cleaners/midea-canister-vacuum-cleaners-1200w.13l-g-b-
+  midea-kz-13l-g-o-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kz/vacuum-cleaners/canister-vacuum-cleaners/midea-canister-vacuum-cleaners-1200w.13l-g-o-
+  midea-me-20s-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/me/vacuum-cleaner/stick-vacuum-cleaner/midea-0-4l-stick--wet-and-dry-vaccum-cleaner.20s
+  midea-vn-en-mat02apwh-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/vn-en/living-appliances/vacuum-cleaner/midea-1700w-handheld-vacuum-cleaner-mat02apwh.mat02apwh
+  midea-th-en-ms861thbk-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/th-en/small-appliances/vacuum/floor-care-product-ms861thbk.ms861thbk
+  midea-vn-en-mc18capbu-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/vn-en/living-appliances/vacuum-cleaner/midea-1700w-handheld-vacuum-cleaner-mc18capbu.mc18capbu
+  midea-vn-ms861apbk-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/vn/living-appliances/vacuum-cleaner/midea-600w-may-hut-bui-cam-tay-mc861apbk.ms861apbk
+  midea-kr-v18p01apw1eu-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kr/living-appliances/vacuum-cleaner/midea-2-in-1-cordless-vacuum-cleaner.v18p01apw1eu
+  midea-kr-mx06krwh-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kr/living-appliances/vacuum-cleaner/midea-dry-wet-2-in-1-auto-self-cleaning-mop-cordless-vacuum-with-led-indicator.mx06krwh
+  midea-kr-mp07krbk-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kr/living-appliances/vacuum-cleaner/midea-flexible-foldable-wand-bldc-cordless-vacuum.mp07krbk
+  midea-hk-vcp9-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/hk/living-appliances/vacuum-cleaner/cordless-stick/midea-cordless-cyclone-vacuum-cleaner-vcp9.vcp9
+  midea-kh-mvc-15p-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kh/living-appliances/floor-care/vacuum-cleaner/midea-cordless-stick-vacuum-mvc-15p.mvc-15p
+  midea-kh-mvc-18p-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kh/living-appliances/floor-care/vacuum-cleaner/midea-cordless-vacuum-cleaner-mvc-18p.mvc-18p
+  midea-levant-mvf200bt-wheu-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/levant/vacuum-cleaner/wet-and-dry/midea-cordless-stick-vacuum-mvc-at2.mvf200bt-wheu
+  midea-levant-mvs300pr-wheu-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/levant/vacuum-cleaner/stick-vacuum-cleaner/stick-vacuum-cleaner-p9.mvs300pr-wheu
+  midea-kz-p18-station-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kz/vacuum-cleaners/stick-vacuum-cleaners/midea-stick-vacuum-cleaners-with-xpressclean-function.p18-station
+  midea-hk-vcwat2-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/hk/living-appliances/vacuum-cleaner/2-in-1-mop-vacuum/midea-multi-functional-mop-and-vacuum-cleaner-vcwat2.vcwat2
+  midea-au-mp06aubk-p6-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/au/living-appliances/floorcare/vacuum-cleaners/stick-vaccum/midea-p6-cordless-stick-vacuum.mp06aubk-p6
+  midea-au-mp07aubk-p7-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/au/living-appliances/floorcare/vacuum-cleaners/stick-vaccum/midea-p7-flexi-stick-vac-mp07aubk_p7-stick-flexi.mp07aubk-p7
+  midea-az-vss-at2-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/az/vacuum-cleaner/wet-and-dry/vss-at2.vss-at2
+  midea-az-vss-at6-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/az/vacuum-cleaner/wet-and-dry/vss-at6.vss-at6
+  midea-az-vss-p9-lite-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/az/vacuum-cleaner/stick-vacuum-cleaner/vss-p9-lite.vss-p9-lite
+  midea-ge-en-p7-mcs2129br-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/ge-en/vacuum-cleaner/stick-vacuum-cleaner/vacuum-cleaner-p7-mcs2129br.p7-mcs2129br
+  midea-in-mx6inbl-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/in/vacuum-cleaners/handheld-vacuum-cleaners/x6-floor-washer-wet---dry.mx6inbl
+  midea-ru-vcr04w-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/pylesos-midea-vcr04w
+  midea-ru-vcr04g-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr04g
+  midea-ru-vcr-mi6bk-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-mi6bk
+  midea-ru-vcr-mi6wh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-mi6wh
+  midea-ru-vcr-ms6wh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-ms6wh
+  midea-ru-vcr-ms6pluswh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-ms6pluswh
+  midea-ru-vcr-ms20pluswh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-ms20pluswh
+  midea-ru-vcr-ms8evoplusbk-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-ms8evoplusbk
+  midea-ru-vcr-mv15evoultrabk-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-mv15evoultrabk
+  midea-ru-vcr-mv15maxultrabk-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-mv15maxultrabk
+  midea-ru-vcr-ms20evopluswh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-ms20evopluswh
+  midea-ru-vcr-mv15evoultrawh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-mv15evoultrawh
+  midea-ru-vcr-mv15maxultrawh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-mv15maxultrawh
+  midea-ru-vcs38a13l-g-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-bytovoy-midea-vcs38a13l-g
+  midea-ru-vcs43a15-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-midea-vcs43a15
+  midea-ru-vss1800-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-vertikalnyy-midea-vss1800
+  midea-ru-vcs41s160-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-konteynernyy-midea-vcs41s160
+  midea-ru-vcb331c2-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-midea-vcb331c2
+  midea-ru-vss1200-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-midea-vss1200
+  midea-ru-vcs-bc3-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/ruchnoy-pylesos-dlya-matrasov-i-myagkoy-mebeli-midea-vcs-bc3
+  midea-ru-vcs-y2-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/moyuschiy-pylesos-dlya-mebeli-i-kovrov-midea-vcs-y2
+  midea-ru-vcs35b180kh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-s-konteynerom-dlya-pyli-midea-vcs35b180kh
+  midea-ru-vss-24q-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/vertikalnyy-besprovodnoy-pylesos-2-v-1-midea-vss-24q
+  midea-ru-vss-p9-pro-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/vertikalnyy-besprovodnoy-pylesos-midea-vss-p9-pro
+  midea-ru-vss-at6plus-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/pylesos-midea-vss-at6plus
+  midea-ru-vss-at2pro-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/vertikalnyy-pylesos-midea-vss-at2pro
+  midea-ru-vss-at6ultra-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/pylesosy/product/vertikalnyy-moyuschiy-pylesos-midea-vss-at6ultra
+  midea-kr-sc20b-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kr/living-appliances/vacuum-cleaner/midea-2-in-1-removable-tank-steam-mop.sc20b
+  midea-ru-vcr-mv15ultrabk-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-so-stantsiey-samoochistki-midea-vcr-mv15ultrabk
+  midea-kz-vcs43a14h-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.midea.com/kz/vacuum-cleaners/canister-vacuum-cleaners/midea-canister-vacuum-cleaners-2200w.14h--b-
+  midea-ru-vcr-m7-evo-wh-20261118:
+    kind: maker_document
+    era: current
+    url: https://midearussia.ru/collection/roboty-pylesosy/product/robot-pylesos-midea-vcr-m7-evo-wh
+  midea-wb-de-msk-5600bs-20261118:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20240529012024id_/https://www.midea.com/de/staubsauger/bodenstaubsauger-msk-5600bs
+  midea-wb-de-vcr20b-20261118:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20240522121206id_/https://www.midea.com/de/staubsauger/saugroboter-vcr20b
+  midea-cn-v24fc2bat6cn-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311506.html
+  midea-cn-v24fc2cat6cn-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311268.html
+  midea-cn-sc861a-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311484.html
+  midea-cn-v24p01ap2960cn-dds-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311478.html
+  midea-cn-u2-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311486.html
+  midea-cn-q7-slim-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011382911.html
+  midea-cn-r23w06av12pcn-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311537.html
+  midea-cn-x11pro-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311509.html
+  midea-cn-x11-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311472.html
+  midea-cn-gx6-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311475.html
+  midea-cn-tk2c-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311482.html
+  midea-cn-r23w02kv15ecn-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311481.html
+  midea-cn-r23w02v16scn-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011401441.html
+  midea-cn-r23w02zv16scn-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011401442.html
+  midea-cn-q8-pro-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/1000000000400742568449.html
+  midea-cn-s8-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/1000000000400742348086.html
+  midea-cn-f10-station-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311476.html
+  midea-cn-q7-20261121:
+    kind: maker_document
+    era: current
+    url: https://www.midea.cn/17/10000000004007011311498.html
+families:
+- family: Robot vacuums (M / S / V / i / MVC robot lines)
+  models:
+  - model: M6
+    name: Midea M6
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: M7
+    name: Midea M7
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+    - midea-manua-ls-robot-vacuum-cleaners
+  - model: 'S8+'
+    name: 'Midea S8+'
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-robot-vacuum-cleaners
+  - model: 'MVC-S8+'
+    name: 'Midea MVC-S8+'
+    src: midea-manualslib-vacuum-cleaner
+  - model: i5C
+    name: Midea i5C
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MVC-I5C
+    name: Midea MVC-I5C
+    src: midea-manualslib-vacuum-cleaner
+  - model: i5 Extra
+    name: Midea i5 Extra
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-M3L
+    name: Midea MVC-M3L
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-RTB2-R
+    name: Midea MVC-RTB2-R
+    src: midea-manualslib-vacuum-cleaner
+  - model: V12
+    name: Midea V12
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MV12UltraSGBK
+    name: Midea MV12UltraSGBK
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: V15 Pro
+    name: Midea V15 Pro
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-robot-vacuum-cleaners
+  - model: V15 Ultra
+    name: Midea V15 Ultra
+    src: midea-manua-ls-robot-vacuum-cleaners
+  - model: MV15ULTRAAPBK
+    name: Midea MV15ULTRAAPBK
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MV15ULTRAAPK
+    name: Midea MV15ULTRAAPK
+    src: midea-manualslib-vacuum-cleaner
+  - model: MV15ULTRAEUBK
+    name: Midea MV15ULTRAEUBK
+    src: midea-manualslib-vacuum-cleaner
+  - model: MV15ULTRAEUWH
+    name: Midea MV15ULTRAEUWH
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCR S10 Plus
+    name: Midea VCR S10 Plus
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCR09B
+    name: Midea VCR09B
+    src: midea-manualslib-vacuum-cleaner
+  - model: I3 PRO
+    name: Midea I3 PRO
+    src: midea-manualslib-vacuum-cleaner
+  - model: i2A
+    name: Midea i2A
+    src: midea-manualslib-vacuum-cleaner
+  - model: U1
+    name: Midea U1
+    src: midea-manualslib-vacuum-cleaner
+  unconfirmed:
+  - 'M7 Pro — already on midea-m7 (manual quote Product Model: M7/M7 Pro; page name Midea M7 / M7 Pro)'
+  - '386600-i5C (ManualsLib SKU product page of i5C)'
+  - 'Eureka i5 / Eureka I5C / Eureka NEC160C (Eureka-branded under Midea America — belong on Eureka pages, not Midea)'
+- family: Cordless stick / handstick (P / B / Flex / Max)
+  models:
+  - model: P1
+    name: Midea P1
+    src: midea-manualslib-vacuum-cleaner
+  - model: P1 MCS2045BR
+    name: Midea P1 MCS2045BR
+    src: midea-manualslib-vacuum-cleaner
+  - model: P3-L
+    name: Midea P3-L
+    src: midea-manualslib-vacuum-cleaner
+  - model: P5
+    name: Midea P5
+    src: midea-manua-ls-vacuum-cleaners
+  - model: P5 MCS2021WB
+    name: Midea P5 MCS2021WB
+    src: midea-manualslib-vacuum-cleaner
+  - model: P6
+    name: Midea P6
+    src: midea-manualslib-vacuum-cleaner
+  - model: P7 FLEX
+    name: Midea P7 FLEX
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: P7 MAX
+    name: Midea P7 MAX
+    src: midea-manualslib-vacuum-cleaner
+  - model: P12 FLEX
+    name: Midea P12 FLEX
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: 'P10+ Pro'
+    name: 'Midea P10+ Pro'
+    src: midea-manua-ls-vacuum-cleaners
+  - model: P71
+    name: Midea P71
+    src: midea-manualslib-vacuum-cleaner
+  - model: P73
+    name: Midea P73
+    src: midea-manualslib-vacuum-cleaner
+  - model: P75
+    name: Midea P75
+    src: midea-manualslib-vacuum-cleaner
+  - model: B1
+    name: Midea B1
+    src: midea-manualslib-vacuum-cleaner
+  - model: B5
+    name: Midea B5
+    src: midea-manualslib-vacuum-cleaner
+  - model: B5 Pro
+    name: Midea B5 Pro
+    src: midea-manualslib-vacuum-cleaner
+  - model: B5d
+    name: Midea B5d
+    src: midea-manualslib-vacuum-cleaner
+  - model: B6
+    name: Midea B6
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: 'B7+'
+    name: 'Midea B7+ MBC1780BB'
+    src: midea-manualslib-vacuum-cleaner
+  - model: B7 MBC1780WB
+    name: Midea B7 MBC1780WB
+    src: midea-manua-ls-vacuum-cleaners
+  - model: B7D
+    name: Midea B7D
+    src: midea-manualslib-vacuum-cleaner
+  - model: B8D
+    name: Midea B8D
+    src: midea-manualslib-vacuum-cleaner
+  - model: MCS1825GB Pro
+    name: Midea MCS1825GB Pro
+    src: midea-manualslib-vacuum-cleaner
+  - model: MCS1825WB
+    name: Midea MCS1825WB
+    src: midea-manualslib-vacuum-cleaner
+  - model: MCS2021WB
+    name: Midea MCS2021WB
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MCS2025GB
+    name: Midea MCS2025GB
+    src: midea-manualslib-vacuum-cleaner
+  - model: MCS2045BR
+    name: Midea MCS2045BR
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MCS2045BS
+    name: Midea MCS2045BS
+    src: midea-manualslib-vacuum-cleaner
+  - model: MCS2129BG
+    name: Midea MCS2129BG
+    src: midea-manualslib-vacuum-cleaner
+  - model: MCS2129BR
+    name: Midea MCS2129BR
+    src: midea-manualslib-vacuum-cleaner
+  unconfirmed:
+  - 'B8 Series / P5 Series (ManualsLib series umbrella pages, not a single model number)'
+  - 'B6 MB06EUBK / B6 MB06EUWH / MB06EUBK / MB06EUWH (color/region SKU product pages of B6)'
+  - 'MBC1270GB / MBC1860WB / MBC2080BS (SKU product pages overlapping C5/C7/B8 family names)'
+  - '385619 (ManualsLib lists under P12 Flex 2-in-1 cordless handstick manuals)'
+- family: Cordless / corded stick (X / MX / VCP / VCS / SC / VHS)
+  models:
+  - model: X6
+    name: Midea X6
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVC-X6
+    name: Midea MVC-X6
+    src: midea-manua-ls-vacuum-cleaners
+  - model: X8
+    name: Midea X8
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: X10
+    name: Midea X10
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVC-X10
+    name: Midea MVC-X10
+    src: midea-manualslib-vacuum-cleaner
+  - model: MX10AUWH
+    name: Midea MX10AUWH
+    src: midea-manualslib-vacuum-cleaner
+  - model: MX10EUBK
+    name: Midea MX10EUBK
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MX10EUWH
+    name: Midea MX10EUWH
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCP6P
+    name: Midea VCP6P
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCP7
+    name: Midea VCP7
+    src: midea-manualslib-vacuum-cleaner
+  - model: SC861
+    name: Midea SC861
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-SC861B
+    name: Midea MVC-SC861B
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MVC-SC861R
+    name: Midea MVC-SC861R
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: VCS861B
+    name: Midea VCS861B
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCS861P
+    name: Midea VCS861P
+    src: midea-manualslib-vacuum-cleaner
+  - model: VSC02A861
+    name: Midea VSC02A861
+    src: midea-manualslib-vacuum-cleaner
+  - model: VHS01A17Z0A
+    name: Midea VHS01A17Z0A
+    src: midea-manualslib-vacuum-cleaner
+  - model: VHS01A17Z0K
+    name: Midea VHS01A17Z0K
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-V18P
+    name: Midea MVC-V18P
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-V18PR
+    name: Midea MVC-V18PR
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MP07AUBK
+    name: Midea MP07AUBK
+    src: midea-manualslib-vacuum-cleaner
+  - model: MPO7AUBK
+    name: Midea MPO7AUBK
+    src: midea-manualslib-vacuum-cleaner
+  - model: MP08AUGY
+    name: Midea MP08AUGY
+    src: midea-manualslib-vacuum-cleaner
+  - model: MPO6AUBK
+    name: Midea MPO6AUBK
+    src: midea-manualslib-vacuum-cleaner
+  - model: MP06AUBK
+    name: Midea MP06AUBK
+    src: midea-manua-ls-vacuum-cleaners
+  unconfirmed:
+  - 'MVC-V18BK-BG (ManualsLib color SKU near V18 cordless handstick; MVC-V18K-BA / MVC-V18K-BG / MVC-V12K-GR now have pages)'
+- family: Canister / cylinder and bagged (C / MVC cylinder lines)
+  models:
+  - model: C3 VC1707
+    name: Midea C3 VC1707
+    src: midea-manualslib-vacuum-cleaner
+  - model: C5
+    name: Midea C5
+    src: midea-manualslib-vacuum-cleaner
+  - model: C5 PRO
+    name: Midea C5 PRO
+    src: midea-manualslib-vacuum-cleaner
+  - model: C5-L121D
+    name: Midea C5-L121D
+    src: midea-manualslib-vacuum-cleaner
+  - model: C5 MBC1270GB
+    name: Midea C5 MBC1270GB
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: C6
+    name: Midea C6
+    src: midea-manualslib-vacuum-cleaner
+  - model: C6 Pro
+    name: Midea C6 Pro
+    src: midea-manualslib-vacuum-cleaner
+  - model: C7
+    name: Midea C7
+    src: midea-manualslib-vacuum-cleaner
+  - model: C7 MBC1860WB
+    name: Midea C7 MBC1860WB
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVC-12M-GR
+    name: Midea MVC-12M-GR
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-12M-R
+    name: Midea MVC-12M-R
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-13M-B
+    name: Midea MVC-13M-B
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-14D
+    name: Midea MVC-14D
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-15C
+    name: Midea MVC-15C
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-16P-BA
+    name: Midea MVC-16P-BA
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-16P-BG
+    name: Midea MVC-16P-BG
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-16T-B
+    name: Midea MVC-16T-B
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-16T-GN
+    name: Midea MVC-16T-GN
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MVC-16T-R
+    name: Midea MVC-16T-R
+    src: midea-manualslib-vacuum-cleaner
+  - model: MVC-3315PP
+    name: Midea MVC-3315PP
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVC-C1211S-RD
+    name: Midea MVC-C1211S-RD
+    src: midea-manua-ls-vacuum-cleaners
+  - model: VC1708
+    name: Midea VC1708
+    src: midea-manualslib-vacuum-cleaner
+  unconfirmed:
+  - 'H3 Series (ManualsLib series umbrella; H3 itself filed from manuals.ca as midea-h3)'
+  - 'C100 B / M100 B / D4 (ManualsLib manuals with ambiguous consumer naming)'
+- family: Wet/dry, floor washers, specialty handhelds
+  models:
+  - model: VTW21A15T
+    name: Midea VTW21A15T
+    src: midea-manualslib-vacuum-cleaner
+  - model: VTW21A15T-140
+    name: Midea VTW21A15T-140
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: MVF200BBKEU
+    name: Midea MVF200BBKEU
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVF200BWHEU
+    name: Midea MVF200BWHEU
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVF200PWHEU
+    name: Midea MVF200PWHEU
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVF600BW-WHEU
+    name: Midea MVF600BW-WHEU
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVF600PH-WHEU
+    name: Midea MVF600PH-WHEU
+    src: midea-manua-ls-vacuum-cleaners
+  - model: MVF600UB-WHEU
+    name: Midea MVF600UB-WHEU
+    src: midea-manua-ls-vacuum-cleaners
+  - model: VSS GX5 PRO
+    name: Midea VSS GX5 PRO
+    src: midea-manualslib-vacuum-cleaner
+  - model: VSS5800
+    name: Midea VSS5800
+    src: midea-manualslib-vacuum-cleaner
+  - model: VSS01A14P
+    name: Midea VSS01A14P
+    src: midea-manualslib-vacuum-cleaner
+  - model: VH1701
+    name: Midea VH1701
+    src: midea-manualslib-vacuum-cleaner
+  - model: VH1702
+    name: Midea VH1702
+    src: midea-manualslib-vacuum-cleaner
+  - model: VH1703
+    name: Midea VH1703
+    src: midea-manualslib-vacuum-cleaner
+  - model: H7-L021E
+    name: Midea H7-L021E
+    src: midea-manualslib-vacuum-cleaner
+  - model: H7-L022E
+    name: Midea H7-L022E
+    src: midea-manualslib-vacuum-cleaner
+  - model: L10
+    name: Midea L10
+    src: midea-manualslib-vacuum-cleaner
+  - model: MDVC23
+    name: Midea MDVC23
+    src: midea-manualslib-vacuum-cleaner
+  - model: MSB 5.700bs
+    name: Midea MSB 5.700bs
+    src: midea-manualslib-vacuum-cleaner
+  - model: TB-1
+    name: Midea TB-1
+    src: midea-manualslib-vacuum-cleaner
+  - model: TB-2
+    name: Midea TB-2
+    src: midea-manualslib-vacuum-cleaner
+  - model: CH835
+    name: Midea CH835
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCL10
+    name: Midea VCL10
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCW40
+    name: Midea VCW40
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCWX10
+    name: Midea VCWX10
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCM43B16H
+    name: Midea VCM43B16H
+    src: midea-manualslib-vacuum-cleaner
+  - model: VCM43B16H-200
+    name: Midea VCM43B16H-200
+    src:
+    - midea-manualslib-vacuum-cleaner
+    - midea-manua-ls-vacuum-cleaners
+  - model: VC-02A14S
+    name: Midea VC-02A14S
+    src: midea-manualslib-vacuum-cleaner
+  - model: VC-15C189
+    name: Midea VC-15C189
+    src: midea-manualslib-vacuum-cleaner
+  - model: VC-35A1Q3
+    name: Midea VC-35A1Q3
+    src: midea-manualslib-vacuum-cleaner
+  - model: VUS34AE2D
+    name: Midea VUS34AE2D
+    src: midea-manua-ls-vacuum-cleaners
+  - model: VC385613
+    name: Midea VC385613
+    src: midea-manua-ls-vacuum-cleaners
+  - model: 385629
+    name: Midea 385629
+    src: midea-manua-ls-vacuum-cleaners
+  unconfirmed:
+  - 'KA19P / KH19P / NES510 / NES512 / HDSV19 / 20Q0BW / V18P01FP25NA / V19P13A20Q0C / V21L01APL10EU (ManualsLib service-manual SKUs; consumer vacuum identity unclear from the index title alone)'
+  - 'SmartShell MR01 / MR02 (ManualsLib under vacuum-cleaner brand index but name suggests non-vacuum shell accessory)'
+  - 'MWD2221WW / MCC2007WB (ManualsLib product names; may be non-vacuum Midea appliances miscategorized — left unconfirmed)'
+  - 'VR05F4-TB / VR1717 (ManualsLib; type not named)'
+- family: Coverage 2 regional maker pages and ManualsLib Wayback
+  models:
+  - model: P8 Plus
+    name: Midea P8 Plus
+    src: midea-global-p8-plus-stick-vacuum
+  - model: C8
+    name: Midea C8
+    src: midea-global-c8-bagless-vacuum
+  - model: GX5Pro
+    name: Midea GX5Pro
+    src: midea-global-gx5pro
+  - model: MVC-P9LITE
+    name: Midea MVC-P9LITE
+    src: midea-sg-mvc-p9lite
+  - model: MVC-P9
+    name: Midea MVC-P9
+    src: midea-sg-mvc-p9
+  - model: MWD-20P
+    name: Midea MWD-20P
+    src: midea-sg-mwd-20p
+  - model: MVC-AT2
+    name: Midea MVC-AT2
+    src: midea-sg-mvc-at2
+  - model: MVC-AT6
+    name: Midea MVC-AT6
+    src: midea-sg-mvc-at6
+  - model: MWD-AT6PLUS
+    name: Midea MWD-AT6PLUS
+    src: midea-sg-mwd-at6plus
+  - model: MP09LITEEUWH
+    name: Midea MP09LITEEUWH
+    src: midea-de-mp09liteeuwh
+  - model: MP09EUWH
+    name: Midea MP09EUWH
+    src: midea-de-mp09euwh
+  - model: MXO6AUWH
+    name: Midea MXO6AUWH
+    src: midea-au-mxo6auwh
+  - model: MP08AUBK_P8
+    name: Midea MP08AUBK_P8
+    src: midea-au-mp08aubk-p8
+  - model: MCS2045IT
+    name: Midea MCS2045IT
+    src: midea-it-mcs2045it
+  - model: MVF200PBKEU
+    name: Midea MVF200PBKEU
+    src: midea-it-mvf200pbkeu
+  - model: VCR S10 Plus BL
+    name: Midea VCR S10 Plus BL
+    src: midea-uk-vcr-s10-plus-bl
+  - model: MVC-SV66
+    name: Midea MVC-SV66
+    src: midea-my-mvc-sv66
+  - model: MVC-C1433-BG
+    name: Midea MVC-C1433-BG
+    src: midea-my-mvc-c1433-bg
+  - model: MVC-C1211S-BL
+    name: Midea MVC-C1211S-BL
+    src: midea-my-mvc-c1211s-bl
+  - model: MVC-BG15K
+    name: Midea MVC-BG15K
+    src: midea-my-mvc-bg15k
+  - model: MVC-V18K-BG
+    name: Midea MVC-V18K-BG
+    src: midea-my-mvc-v18k-bg
+  - model: MVC-V12K-GR
+    name: Midea MVC-V12K-GR
+    src: midea-my-mvc-v12k-gr
+  - model: MVC-T15AP
+    name: Midea MVC-T15AP
+    src: midea-my-mvc-t15ap
+  - model: MVC-D23
+    name: Midea MVC-D23
+    src: midea-my-mvc-d23
+  - model: V18P01AP20PHR
+    name: Midea V18P01AP20PHR
+    src: midea-ph-v18p01ap20phr
+  - model: MCSDT2WGB
+    name: Midea MCSDT2WGB
+    src: midea-mx-mcsdt2wgb
+  - model: EST2A2BB
+    name: Midea EST2A2BB
+    src: midea-mx-est2a2bb
+  - model: VS-U016WAR1
+    name: Midea VS-U016WAR1
+    src: midea-ar-vs-u016war1
+  - model: VS-S214TAR4
+    name: Midea VS-S214TAR4
+    src: midea-ar-vs-s214tar4
+  - model: VS-MJ20TAR4
+    name: Midea VS-MJ20TAR4
+    src: midea-ar-vs-mj20tar4
+  - model: MVC-V18K-BA
+    name: Midea MVC-V18K-BA
+    src: midea-manualslib-wayback-20241127
+  - model: VCS7P
+    name: Midea VCS7P
+    src: midea-manualslib-wayback-20241127
+  unconfirmed:
+  - 'VS-S114TAR1 / M120 (Argentina historic; model token only in image URLs, no body quote)'
+  - 'P5 MCS2021 (distinct from existing P5 MCS2021WB; no independent product-page quote this run)'
+  - 'X10 White (colour of existing X10; no separate identity)'
+- family: Coverage 3 regional OEM, catalogue, and Wayback historic pages
+  models:
+  - model: ME2DAUBK
+    name: Midea ME2DAUBK
+    src: midea-au-me2daubk-20261109
+  - model: M7 EVO
+    name: Midea M7 EVO
+    src: midea-ge-m7-evo-20261109
+  - model: VCR V12 WH
+    name: Midea VCR V12 WH
+    src: midea-ge-vcr-v12-wh-20261109
+  - model: MVC-17M
+    name: Midea MVC-17M
+    src: midea-id-mvc-17m-20261109
+  - model: MVC-15K
+    name: Midea MVC-15K
+    src: midea-id-mvc-15k-20261109
+  - model: P9
+    name: Midea P9
+    src: midea-ge-p9-20261109
+  - model: P9 lite
+    name: Midea P9 lite
+    src: midea-ge-p9-lite-20261109
+  - model: MP08GEBK-DS
+    name: Midea MP08GEBK-DS
+    src: midea-ge-mp08gebk-ds-20261109
+  - model: VSS-P9
+    name: Midea VSS-P9
+    src: midea-az-vss-p9-20261109
+  - model: 14H
+    name: Midea 14H
+    src: midea-ge-14h-20261109
+  - model: 15K(B)
+    name: Midea 15K(B)
+    src: midea-ge-15k-b-20261109
+  - model: MGE18P
+    name: Midea MGE18P
+    src: midea-ge-mge18p-20261109
+  - model: MX05GEBK
+    name: Midea MX05GEBK
+    src: midea-ge-mx05gebk-20261109
+  - model: MVC-BL17M
+    name: Midea MVC-BL17M
+    src: midea-my-catalogue-2026-20261109
+  - model: MVC-I6 PLUS
+    name: Midea MVC-I6 PLUS
+    src: midea-wb-my-mvc-i6plus-20261109
+  - model: MVC-X8
+    name: Midea MVC-X8
+    src: midea-wb-my-mvc-x8-20261109
+  - model: M9
+    name: Midea M9
+    src: midea-wb-global-m9-20261109
+  - model: VC-SC816B
+    name: Midea VC-SC816B
+    src: midea-wb-id-vc-sc816b-20261109
+  - model: VC-SC816P
+    name: Midea VC-SC816P
+    src: midea-wb-id-vc-sc816p-20261109
+  - model: H3
+    name: Midea H3
+    src: midea-manuals-ca-h3-20261109
+  unconfirmed:
+  - 'V15 Pro Ultra (global OEM name; AU T&C maps MV15ULTRAAPBK to V15 PRO ULTRA — left unresolved vs existing V15 Ultra / MV15ULTRAAPBK)'
+  - 'P9 Pro (boilerplate on Georgia P9 / P9 lite / VSS-P9 pages; no dedicated product page)'
+  - 'V12-WH (colour/suffix of existing V12; VCR V12 WH filed as the printed SKU)'
+  - 'MVC-BG17M (Malaysia Wayback heading on the MVC-BL17M SKU page; CMS mix, left unresolved vs MVC-BL17M)'
+  - 'MWD-X6 / MWD-X8 / MWD-X10 (Indonesia prefix SKUs of existing X6 / X8 / X10)'
+  - 'MWD-GX5Pro (Indonesia prefix SKU of existing GX5Pro; dropped to match MVC-GX5Pro and MWD-X6/X8/X10)'
+  - 'MVC-GX5Pro (Malaysia prefix SKU of existing GX5Pro)'
+  - 'MCC2007WB (printed on the same manuals.ca H3 snippet; identity vs H3 unresolved)'
+  - 'FCC product codes NERJ20ULTRA / MD001 / MD002 (fccid.io headings Robot vacuum cleaner; not consumer model numbers)'
+  - 'Russia shop names VCR04W / VCR04G / MI6 / MS6 / MS20 / MV15EVO (promoted in Coverage 4 from live midearussia.ru product pages)'
+
+- family: Coverage 4 regional OEM and midearussia.ru official shop pages
+  models:
+  - model: "MDVC18"
+    name: "Midea MDVC18"
+    src: midea-me-mdvc18-20261118
+  - model: "MDVC21"
+    name: "Midea MDVC21"
+    src: midea-me-mdvc21-20261118
+  - model: "MC08MEBU"
+    name: "Midea MC08MEBU"
+    src: midea-sa-mc08mebu-20261118
+  - model: "MC08MEWH"
+    name: "Midea MC08MEWH"
+    src: midea-me-mc08mewh-20261118
+  - model: "6911"
+    name: "Midea 6911"
+    src: midea-il-en-6911-20261118
+  - model: "M600"
+    name: "Midea M600"
+    src: midea-il-en-m600-20261118
+  - model: "VCM40A16L"
+    name: "Midea VCM40A16L"
+    src: midea-il-en-vcm40a16l-20261118
+  - model: "VCC36C16K"
+    name: "Midea VCC36C16K"
+    src: midea-il-en-vcc36c16k-20261118
+  - model: "13L(G-B)"
+    name: "Midea 13L(G-B)"
+    src: midea-kz-13l-g-b-20261118
+  - model: "13L(G-O)"
+    name: "Midea 13L(G-O)"
+    src: midea-kz-13l-g-o-20261118
+  - model: "20S"
+    name: "Midea 20S"
+    src: midea-me-20s-20261118
+  - model: "MAT02APWH"
+    name: "Midea MAT02APWH"
+    src: midea-vn-en-mat02apwh-20261118
+  - model: "MS861THBK"
+    name: "Midea MS861THBK"
+    src: midea-th-en-ms861thbk-20261118
+  - model: "MC18CAPBU"
+    name: "Midea MC18CAPBU"
+    src: midea-vn-en-mc18capbu-20261118
+  - model: "MS861APBK"
+    name: "Midea MS861APBK"
+    src: midea-vn-ms861apbk-20261118
+  - model: "V18P01APW1EU"
+    name: "Midea V18P01APW1EU"
+    src: midea-kr-v18p01apw1eu-20261118
+  - model: "MX06KRWH"
+    name: "Midea MX06KRWH"
+    src: midea-kr-mx06krwh-20261118
+  - model: "MP07KRBK"
+    name: "Midea MP07KRBK"
+    src: midea-kr-mp07krbk-20261118
+  - model: "VCP9"
+    name: "Midea VCP9"
+    src: midea-hk-vcp9-20261118
+  - model: "MVC-15P"
+    name: "Midea MVC-15P"
+    src: midea-kh-mvc-15p-20261118
+  - model: "MVC-18P"
+    name: "Midea MVC-18P"
+    src: midea-kh-mvc-18p-20261118
+  - model: "MVF200BT-WHEU"
+    name: "Midea MVF200BT-WHEU"
+    src: midea-levant-mvf200bt-wheu-20261118
+  - model: "MVS300PR-WHEU"
+    name: "Midea MVS300PR-WHEU"
+    src: midea-levant-mvs300pr-wheu-20261118
+  - model: "P18 Station"
+    name: "Midea P18 Station"
+    src: midea-kz-p18-station-20261118
+  - model: "VCWAT2"
+    name: "Midea VCWAT2"
+    src: midea-hk-vcwat2-20261118
+  - model: "MP06AUBK_P6"
+    name: "Midea MP06AUBK_P6"
+    src: midea-au-mp06aubk-p6-20261118
+  - model: "MP07AUBK_P7"
+    name: "Midea MP07AUBK_P7"
+    src: midea-au-mp07aubk-p7-20261118
+  - model: "VSS-AT2"
+    name: "Midea VSS-AT2"
+    src: midea-az-vss-at2-20261118
+  - model: "VSS-AT6"
+    name: "Midea VSS-AT6"
+    src: midea-az-vss-at6-20261118
+  - model: "VSS-P9-LITE"
+    name: "Midea VSS-P9-LITE"
+    src: midea-az-vss-p9-lite-20261118
+  - model: "P7 MCS2129BR"
+    name: "Midea P7 MCS2129BR"
+    src: midea-ge-en-p7-mcs2129br-20261118
+  - model: "MX6INBL"
+    name: "Midea MX6INBL"
+    src: midea-in-mx6inbl-20261118
+  - model: "VCR04W"
+    name: "Midea VCR04W"
+    src: midea-ru-vcr04w-20261118
+  - model: "VCR04G"
+    name: "Midea VCR04G"
+    src: midea-ru-vcr04g-20261118
+  - model: "VCR MI6BK"
+    name: "Midea VCR MI6BK"
+    src: midea-ru-vcr-mi6bk-20261118
+  - model: "VCR MI6WH"
+    name: "Midea VCR MI6WH"
+    src: midea-ru-vcr-mi6wh-20261118
+  - model: "VCR MS6WH"
+    name: "Midea VCR MS6WH"
+    src: midea-ru-vcr-ms6wh-20261118
+  - model: "VCR MS6PLUSWH"
+    name: "Midea VCR MS6PLUSWH"
+    src: midea-ru-vcr-ms6pluswh-20261118
+  - model: "VCR MS20PLUSWH"
+    name: "Midea VCR MS20PLUSWH"
+    src: midea-ru-vcr-ms20pluswh-20261118
+  - model: "VCR MS8EVOPLUSBK"
+    name: "Midea VCR MS8EVOPLUSBK"
+    src: midea-ru-vcr-ms8evoplusbk-20261118
+  - model: "VCR MV15EVOULTRABK"
+    name: "Midea VCR MV15EVOULTRABK"
+    src: midea-ru-vcr-mv15evoultrabk-20261118
+  - model: "VCR MV15MAXULTRABK"
+    name: "Midea VCR MV15MAXULTRABK"
+    src: midea-ru-vcr-mv15maxultrabk-20261118
+  - model: "VCR-MS20EVOPLUSWH"
+    name: "Midea VCR-MS20EVOPLUSWH"
+    src: midea-ru-vcr-ms20evopluswh-20261118
+  - model: "VCR-MV15EVOULTRAWH"
+    name: "Midea VCR-MV15EVOULTRAWH"
+    src: midea-ru-vcr-mv15evoultrawh-20261118
+  - model: "VCR MV15MAXULTRAWH"
+    name: "Midea VCR MV15MAXULTRAWH"
+    src: midea-ru-vcr-mv15maxultrawh-20261118
+  - model: "VCS38A13L-G"
+    name: "Midea VCS38A13L-G"
+    src: midea-ru-vcs38a13l-g-20261118
+  - model: "VCS43A15"
+    name: "Midea VCS43A15"
+    src: midea-ru-vcs43a15-20261118
+  - model: "VSS1800"
+    name: "Midea VSS1800"
+    src: midea-ru-vss1800-20261118
+  - model: "VCS41S160"
+    name: "Midea VCS41S160"
+    src: midea-ru-vcs41s160-20261118
+  - model: "VCB331C2"
+    name: "Midea VCB331C2"
+    src: midea-ru-vcb331c2-20261118
+  - model: "VSS1200"
+    name: "Midea VSS1200"
+    src: midea-ru-vss1200-20261118
+  - model: "VCS BC3"
+    name: "Midea VCS BC3"
+    src: midea-ru-vcs-bc3-20261118
+  - model: "VCS Y2"
+    name: "Midea VCS Y2"
+    src: midea-ru-vcs-y2-20261118
+  - model: "VCS35B180KH"
+    name: "Midea VCS35B180KH"
+    src: midea-ru-vcs35b180kh-20261118
+  - model: "VSS-24Q"
+    name: "Midea VSS-24Q"
+    src: midea-ru-vss-24q-20261118
+  - model: "VSS P9 PRO"
+    name: "Midea VSS P9 PRO"
+    src: midea-ru-vss-p9-pro-20261118
+  - model: "VSS-AT6PLUS"
+    name: "Midea VSS-AT6PLUS"
+    src: midea-ru-vss-at6plus-20261118
+  - model: "VSS-AT2PRO"
+    name: "Midea VSS-AT2PRO"
+    src: midea-ru-vss-at2pro-20261118
+  - model: "VSS-AT6ULTRA"
+    name: "Midea VSS-AT6ULTRA"
+    src: midea-ru-vss-at6ultra-20261118
+  - model: "SC20B"
+    name: "Midea SC20B"
+    src: midea-kr-sc20b-20261118
+  - model: "VCR MV15ULTRABK"
+    name: "Midea VCR MV15ULTRABK"
+    src: midea-ru-vcr-mv15ultrabk-20261118
+  unconfirmed:
+  - "NES215A (Centroamerica OEM page prints aspiradora Stick de Eureka; Eureka-branded stays on Eureka pages)"
+  - "MDVC23-PL (Levant SKU suffix of existing MDVC23; not a separate page)"
+  - "M7PRO / MM7INBK (of existing M7 / M7 EVO)"
+  - "MI2AINBK (of existing i2A)"
+  - "X10 White (colour of existing X10; still no separate identity)"
+  - "6924 (Israel X6 wet/dry URL token of existing X6)"
+  - "P7-FLEX-6919 (Israel URL token of existing P7 FLEX)"
+  - "MWD-X6 / MWD-X10 (Indonesia prefix SKUs of existing X6 / X10; identity rule)"
+  - "S8- / S8+ regional URL slugs (of existing S8+)"
+  - "HVAC / AC / VRF / water-heater / blog / category URLs (not whole-machine vacuum identities)"
+  - "manua.ls / manuals.co.uk recapture this run named no new vacuum identities"
+
+- family: Coverage 5 live OEM (KZ/RU) and Wayback Germany historic pages
+  models:
+  - model: "VCS43A14H"
+    name: "Midea VCS43A14H (alias of midea-14h)"
+    src: midea-kz-vcs43a14h-20261118
+  - model: "VCR M7 EVO WH"
+    name: "Midea VCR M7 EVO WH (alias of midea-m7-evo)"
+    src: midea-ru-vcr-m7-evo-wh-20261118
+  - model: "MSK 5.600bs"
+    name: "Midea MSK 5.600bs"
+    src: midea-wb-de-msk-5600bs-20261118
+  - model: "VCR20B"
+    name: "Midea VCR20B"
+    src: midea-wb-de-vcr20b-20261118
+  unconfirmed:
+  - "VCR M7 EVO (midearussia.ru) unresolved alias-candidate of existing midea-m7-evo / M7 EVO; not aliased"
+  - "14H(B) / 14H(R) colour SKUs of existing 14H (VCS43A14H is the 14H (B) page SKU, aliased; 14H (R) not a separate page)"
+  - "MVC-B5D / MVC-SC20B / MVC-GX5Pro (Malaysia prefix SKUs of existing B5d / SC20B / GX5Pro)"
+  - "Autostaubsauger H3 (Germany Wayback names existing H3; not a second page)"
+  - "ID canister-vacuum-cleaner-135w/140w Wayback titles are CMS mix of existing MVC-15K / MVC-17M"
+  - "V15 Pro Ultra global OEM page still unresolved vs V15 Ultra / MV15ULTRA*; page body also prints J15 Pro Ultra"
+  - "Poland/Czech/Colombia/US/CA/FR category shells had no product-page SKUs this run"
+  - "fccid.io HTTP 403 HostBlocked; fcc.gov robots 403; shop.midea.com 599; Amazon /s listed Eureka not new Midea numbers — not bypassed"
+
+- family: Coverage 6 Midea China mall product pages
+  models:
+  - model: "V24FC2BAT6CN"
+    name: "Midea S60 Pro"
+    src: midea-cn-v24fc2bat6cn-20261121
+  - model: "V24FC2CAT6CN"
+    name: "Midea S60"
+    src: midea-cn-v24fc2cat6cn-20261121
+  - model: "SC861A"
+    name: "Midea SC861A"
+    src: midea-cn-sc861a-20261121
+  - model: "V24P01AP2960CN-DDS"
+    name: "Midea F30 Station"
+    src: midea-cn-v24p01ap2960cn-dds-20261121
+  - model: "U2"
+    name: "Midea U2"
+    src: midea-cn-u2-20261121
+  - model: "Q7 Slim"
+    name: "Midea Q7 Slim"
+    src: midea-cn-q7-slim-20261121
+  - model: "R23W06AV12PCN"
+    name: "Midea V12 Pro"
+    src: midea-cn-r23w06av12pcn-20261121
+  - model: "X11Pro"
+    name: "Midea X11Pro"
+    src: midea-cn-x11pro-20261121
+  - model: "X11"
+    name: "Midea X11"
+    src: midea-cn-x11-20261121
+  - model: "GX6"
+    name: "Midea GX6"
+    src: midea-cn-gx6-20261121
+  - model: "TK2C"
+    name: "Midea TK2C"
+    src: midea-cn-tk2c-20261121
+  - model: "R23W02KV15ECN"
+    name: "Midea V16 珍珠版"
+    src: midea-cn-r23w02kv15ecn-20261121
+  - model: "R23W02V16SCN"
+    name: "Midea R23W02V16SCN"
+    src: midea-cn-r23w02v16scn-20261121
+  - model: "R23W02ZV16SCN"
+    name: "Midea R23W02ZV16SCN"
+    src: midea-cn-r23w02zv16scn-20261121
+  - model: "Q8 Pro"
+    name: "Midea Q8 Pro"
+    src: midea-cn-q8-pro-20261121
+  - model: "S8"
+    name: "Midea S8"
+    src: midea-cn-s8-20261121
+  - model: "F10 Station"
+    name: "Midea F10 Station"
+    src: midea-cn-f10-station-20261121
+  - model: "Q7"
+    name: "Midea Q7"
+    src: midea-cn-q7-20261121
+  unconfirmed:
+  - "C7 mall page is existing C7 (heading prints 卧式吸尘器); not a second page"
+  - "P6 Pro / P6 Plus / Q3 Pro live www.midea.cn and m.midea.cn URLs returned the SPU-unlinked shell; Wayback CDX for the P6 Pro and P6 Plus item URLs was empty"
+  - "P6 Master / Q6 / Q8 / P7 Flex appear as colour chips on other mall pages, not as their own 产品型号"
+  - "S20 / S60 accessory kits, HEPA, brushes, and the YD1805S-X knob are parts, not machines"
+  - "manua.ls and manuals.co.uk vacuum indexes print P5 MCS2021 (unresolved short form of existing P5 MCS2021WB) and M7 Pro (stays on midea-m7); no other new machine"
+  - "FCC 2AWUS MD001 / MD002 and 2BFKG NERJ20ULTRA remain product codes, not new consumer model pages; fccid.io HTTP 403 HostBlocked this run"
+  - "洗地机 (S60 Pro, X11, X11Pro, GX6) and station 手持 (F10 Station, F30 Station) were not mapped to wet_dry or handheld"

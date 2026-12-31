@@ -1,0 +1,161 @@
+kind: model
+id: roborock-flexi-lite
+brand: roborock
+family: roborock-flexi-lite-family
+name: Roborock Flexi Lite Nass- und Trockenstaubsauger
+model_number:
+  v: Flexi Lite
+  src: roborock-flexi-lite-ce-20261224
+  loc: line 1
+  quote: '        Roborock Flexi Lite'
+  conf: high
+  note: "The Flexi Lite and Flexi are different models."
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: DE
+inherit_from_family: false
+accuracy: sourced
+sources:
+- roborock-de-flexi-lite
+- roborock-flexi-lite-ce-20261212
+- roborock-flexi-lite-roller-20261212
+- roborock-flexi-lite-ce-20261224
+- roborock-flexi-lite-roller-20261224
+- amazon-replacement-roborock-flexi-lite-filter-20261229
+status: partial
+tier: A
+type_basis:
+  v: Wet Dry
+  quote: -Compatible Model – This rubber soft roller brush part is compatible with Roborock Flexi Lite Cordless Wet Dry Vacuum Cleaner
+  src: roborock-flexi-lite-roller-20261224
+  loc: line 218
+  conf: high
+consumables:
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock washable filter replacement
+    src: amazon-replacement-roborock-flexi-lite-filter-20261229
+    loc: line 212
+    quote: -This Roborock washable filter replacement is compatible with the Flexi Pro and Flexi Lite Cordless Wet Dry Vacuum Cleaners
+    conf: high
+    note: Roborock US lists Flexi Lite and Flexi Pro for this filter.
+issues:
+- symptom: Won’t start and the screen stays dark
+  causes:
+  - cause: Low battery
+    fix: Charge the vacuum before trying again.
+  notes: For the CE Flexi Lite (WD3D3A), use only the supplied MDS08HRR dock. Charge indoors between 4°C and 40°C, away from heat and high humidity. Handle the dock and cord only with dry hands.
+  refs:
+  - quote: The screen does not light up and the
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 291
+  - quote: '                                             • Low battery level. Charge it before use.'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 292
+  - quote: vacuum cleaner cannot start.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 293
+  - quote: Vacuum Cleaner
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 272
+  - quote: ' Model                  WD3D3A'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 273
+  - quote: • For the purposes of recharging the battery, only use the detachable supply unit roborock MDS08HRR provided with this product.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 56
+  - quote: • Do not use any third-party batteries, power cords or docks.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 57
+  - quote: • Do not use this product outdoors or in any commercial or industrial environments. It is intended for home use only.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 33
+  - quote: • The battery pack of this cleaner can not be used for charging or discharging in environments with high humidity, or temperatures above 40°C (104°F) or below 4°C (39°F).
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 35
+  - quote: • Do not charge the vacuum or install the dock near heat sources or in humid areas (such as radiators or bathrooms).
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 60
+  - quote: • Do not wipe the power cord or the dock with a wet cloth, nor touch them with wet hands.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 61
+- symptom: Cleaning solution produces too many bubbles
+  causes:
+  - cause: Too much detergent or an unsuitable formula
+    fix: Check that Roborock recommends the detergent for the CE Flexi Lite. Use only the recommended amount in the clean tank.
+  refs:
+  - quote: Cleaning creates a lot of bubbles.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 297
+  - quote: '                                             • Do not add detergent or disinfectants that are not recommended by Roborock to the'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 295
+  - quote: '                                               clean tank, or spray such detergent or disinfectants on the floor.'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 296
+  - quote: '                                             • Do not add too much detergent or disinfectants that are recommended by Roborock to'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 298
+  - quote: '                                               the clean tank.'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 299
+maintenance:
+- task: Store the CE Flexi Lite for an extended period
+  steps:
+  - Fully charge the vacuum on the supplied MDS08HRR dock, then unplug the power supply.
+  - Store it in a cool, dry place away from direct sunlight. Keep it out of the car.
+  - Recharge it every three months. Keep the dock indoors, away from heat and humidity, and charge between 4°C and 40°C. Handle the dock and cord only with dry hands.
+  refs:
+  - quote: • If the product is not going to be used for an extended period of time, fully charge it, unplug its power supply, and place it in a cool and dry place.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 63
+  - quote: • Make sure that you recharge it once every three months to avoid the battery to over-discharge.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 64
+  - quote: • Do not store the product anywhere in a car to avoid high or low temperatures affecting its battery life.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 34
+  - quote: '                                                          If this product is left unused for a'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 206
+  - quote: '                                                          prolonged period of time, fully charge it and'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 208
+  - quote: '                                                          unplug it before storing it in a cool and dry'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 210
+  - quote: '                                                          place. Do not place the product in humid'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 212
+  - quote: '                                                          locations or under direct sunlight. Charge'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 214
+  - quote: ' D Routine Maintenance                                    it at least once every 3 months to avoid'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 216
+  - quote: '                                                          overdischarge.'
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 218
+  - quote: • For the purposes of recharging the battery, only use the detachable supply unit roborock MDS08HRR provided with this product.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 56
+  - quote: • Do not use this product outdoors or in any commercial or industrial environments. It is intended for home use only.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 33
+  - quote: • The battery pack of this cleaner can not be used for charging or discharging in environments with high humidity, or temperatures above 40°C (104°F) or below 4°C (39°F).
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 35
+  - quote: • Do not charge the vacuum or install the dock near heat sources or in humid areas (such as radiators or bathrooms).
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 60
+  - quote: • Do not wipe the power cord or the dock with a wet cloth, nor touch them with wet hands.
+    src: roborock-flexi-lite-ce-20261224
+    loc: line 61
+specs:
+  power_configuration:
+    v: Cordless
+    src: roborock-flexi-lite-roller-20261224
+    loc: line 211
+    quote: -Compatible Model – This rubber soft roller brush part is compatible with Roborock Flexi Lite Cordless Wet Dry Vacuum Cleaner
+    conf: high

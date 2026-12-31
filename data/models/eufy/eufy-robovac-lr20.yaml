@@ -1,0 +1,103 @@
+kind: model
+tier: A
+id: eufy-robovac-lr20
+brand: eufy
+name: eufy RoboVac LR20
+model_number:
+  v: LR20
+  src: eufy-robovac-lr20-manual-en
+  loc: line 1
+  quote: '                          eufy Clean LR20'
+  conf: high
+type: robot
+type_basis:
+  quote: '                          eufy Clean LR20'
+  src: eufy-robovac-lr20-manual-en
+  loc: lines 1 and 398
+  v: robot
+  conf: high
+aliases:
+- v: T2192
+  src: eufy-robovac-lr20-manual-en
+  loc: line 7
+  quote: T2192   51005003342 V01
+  conf: high
+sources:
+- eufy-robovac-lr20-manual-en
+specs:
+  motor_power_w:
+    v: '50'
+    unit: W
+    src: eufy-robovac-lr20-manual-en
+    loc: line 773
+    quote: '                                                                                                            Power Consumption                     50 W'
+    conf: high
+  voltage_v:
+    src: eufy-robovac-lr20-manual-en
+    loc: line 771
+    quote: near the starting place.                                                                                                                          14.4 V
+    v: '14.4'
+    conf: high
+    unit: V
+  battery:
+    src: eufy-robovac-lr20-manual-en
+    loc: line 774
+    quote: '                          • Open the battery compartment and check whether the                              Battery Type                          Li-ion 3200 mAh (Typical)'
+    v: Li-ion 3200 mAh
+    conf: high
+  bin_capacity:
+    src: eufy-robovac-lr20-manual-en
+    loc: line 775
+    quote: '                            battery is connected and restart the device.                                    Dust Box Capacity                     600 ml'
+    v: '600'
+    conf: high
+    unit: ml
+status: stub
+family: eufy-robovac-lr20-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: eufy-robovac-lr20-manual-en
+    loc: line 222
+    quote: '   Dust box                     Bumper                                                                                          Pre-filter'
+    v: Pre-filter
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: eufy-robovac-lr20-manual-en
+    loc: line 231
+    quote: '                                                                                                                                Foam filter'
+    v: Foam filter
+    conf: high
+- kind: filter
+  name: High-performance filter
+  standard_fit:
+    src: eufy-robovac-lr20-manual-en
+    loc: line 234
+    quote: '                                                                                                                                High-performance filter'
+    v: High-performance filter
+    conf: high
+maintenance:
+- task: Clean the filters and rolling brush
+  steps:
+  - Clean the filters weekly, or twice weekly if you have a pet. Replace them every six months or after 50 cleaning rounds. Clean the rolling brush monthly and replace it every six to eight months.
+  refs:
+  - src: eufy-robovac-lr20-manual-en
+    loc: line 500
+    quote: '                          Once a week'
+  - src: eufy-robovac-lr20-manual-en
+    loc: line 501
+    quote: '                                                          Every 6 months or after'
+  - src: eufy-robovac-lr20-manual-en
+    loc: line 502
+    quote: ' Filters                  (Twice a week if you have a     every 50 rounds of cleaning'
+  - src: eufy-robovac-lr20-manual-en
+    loc: line 503
+    quote: '                          pet)'
+  - src: eufy-robovac-lr20-manual-en
+    loc: line 512
+    quote: ' Rolling brush            Once a month                    Every 6-8 months'

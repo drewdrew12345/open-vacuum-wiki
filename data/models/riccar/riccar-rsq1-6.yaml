@@ -1,0 +1,113 @@
+kind: model
+tier: A
+id: riccar-rsq1-6
+brand: riccar
+name: Riccar SupraQuik Portable Canister Vacuum with Shoulder Strap RSQ1.6
+model_number:
+  v: RSQ1.6
+  src: riccar-auto-rsq1-6
+  loc: line 67
+  quote: RSQ1.6
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Canister
+  src: riccar-auto-rsq1-6
+  loc: line 67 and title
+  quote: RSQ1.6
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: riccar-auto-rsq1-6
+    loc: line 104, model line 67
+    quote: Cord Length   25 Feet
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Electrostatic
+    src: riccar-auto-rsq1-6
+    loc: line 105, model line 67
+    quote: Filtration   Electrostatic
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Floor Type
+  value: Carpet, Hard Floor, Bare Floor, Area Rugs, Stairs
+- label: Headlight
+  value: 'No'
+- label: Tools and Attachments
+  value: Crevice Tool, Upholstery Tool, Bare Floor Nozzle/Tool, Dusting Brush, Upholstery/Curtain, Floor Tool
+- label: Warranty
+  value: 1 Year
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/supraquik-portable-canister-vacuum-with-shoulder-strap
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - RSQ1.6
+sources:
+- riccar-auto-rsq1-6
+- riccar-p4-supraquick-om-0322-1
+status: stub
+inherit_from_family: false
+family: riccar-rsq1-6-family
+consumables:
+- kind: bag
+  name: Disposable paper bags
+  part_number:
+    src: riccar-p4-supraquick-om-0322-1
+    loc: line 379
+    quote: "     • \aPaper Bags: RSQ-6"
+    v: RSQ-6
+    conf: high
+- kind: bag
+  name: Reusable cloth bag
+  part_number:
+    src: riccar-p4-supraquick-om-0322-1
+    loc: line 380
+    quote: "     • \aCloth Bag: AA00551"
+    v: AA00551
+    conf: high
+- kind: filter
+  name: Charcoal filter
+  part_number:
+    src: riccar-p4-supraquick-om-0322-1
+    loc: line 381
+    quote: "     • \aCharcoal Filter: FA00011"
+    v: FA00011
+    conf: high
+  interval:
+    src: riccar-p4-supraquick-om-0322-1
+    loc: line 333
+    quote: '  At minimum, replace the filter once a year or after using 12 vacuum bags.'
+    v: once a year or after using 12 vacuum bags
+    conf: high
+maintenance:
+- task: Check the bag and charcoal filter
+  steps:
+  - Unplug before servicing. Discard used paper bags. Empty the cloth bag for reuse. Replace the filter at least annually or after 12 bags.
+  refs:
+  - src: riccar-p4-supraquick-om-0322-1
+    loc: line 18
+    quote: '      Unplug from outlet when not in use and            wet hands.'
+  - src: riccar-p4-supraquick-om-0322-1
+    loc: line 19
+    quote: '      before servicing.'
+  - src: riccar-p4-supraquick-om-0322-1
+    loc: line 330
+    quote: '  Paper bags cannot be reused, however the cloth bag can be emptied and reused.'
+  - src: riccar-p4-supraquick-om-0322-1
+    loc: line 333
+    quote: '  At minimum, replace the filter once a year or after using 12 vacuum bags.'

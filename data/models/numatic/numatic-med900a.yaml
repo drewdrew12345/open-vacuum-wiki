@@ -1,0 +1,112 @@
+kind: model
+tier: B
+id: numatic-med900a
+brand: numatic
+name: Numatic MED900A
+model_number:
+  v: MED900A
+  src: numatic-auto-med900a
+  loc: page title
+  quote: MED900A
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: L + M Class Vacuums
+  src: numatic-auto-med900a
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > L + M Class Vacuums > MED900A'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'L + M Class Vacuums' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-med900a
+    loc: line 151, heading line 149, page title
+    quote: Power Cord      10 m
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '27.7'
+    unit: kg
+    src: numatic-auto-med900a
+    loc: line 152, heading line 149, page title
+    quote: Weight      27.7 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 490 mm x 800 mm x 945 mm
+    src: numatic-auto-med900a
+    loc: line 155, heading line 149, page title
+    quote: Dimensions      490 mm x 800 mm x 945 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Type H13 (EN1822)
+    src: numatic-auto-med900a
+    loc: line 156, heading line 149, page title
+    quote: Filter Type      Type H13 (EN1822)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 40 L
+- label: Cleaning Range
+  value: 30 m
+- label: Airflow
+  value: 96 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 2 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/med900a/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - MED900A
+sources:
+- numatic-auto-med900a
+status: partial
+consumables:
+- kind: bag
+  name: HepaFlo bags (listed accessory)
+  part_number:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: '604019'
+    retrieved: '2026-11-02'
+    src: numatic-auto-med900a
+    v: '604019'
+  replacement_name:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists these HepaFlo bags as accessories. It describes MicroFlo bags for fine dust.
+    quote: NVM-4BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-med900a
+    v: NVM-4BH HepaFlo Filter Bags
+  type_code:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: NVM-4BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-med900a
+    v: NVM-4BH

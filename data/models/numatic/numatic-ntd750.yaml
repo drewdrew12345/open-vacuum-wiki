@@ -1,0 +1,132 @@
+kind: model
+tier: B
+id: numatic-ntd750
+brand: numatic
+name: Numatic NTD750
+model_number:
+  v: NTD750
+  src: numatic-auto-ntd750
+  loc: page title
+  quote: NTD750
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Industrial Vacuums
+  src: numatic-auto-ntd750
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > Industrial Vacuums > NTD750'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Industrial Vacuums' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-ntd750
+    loc: line 145, model line 128
+    quote: Power Cord      10 m
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '20.8'
+    unit: kg
+    src: numatic-auto-ntd750
+    loc: line 146, model line 128
+    quote: Weight      20.8 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 510 mm x 510 mm x 960 mm
+    src: numatic-auto-ntd750
+    loc: line 149, model line 128
+    quote: Dimensions      510 mm x 510 mm x 960 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Permatex
+    src: numatic-auto-ntd750
+    loc: line 150, model line 128
+    quote: Filter Type      Permatex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 35 L
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 98 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 2 x 1000 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/ntd750/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NTD750
+sources:
+- numatic-auto-ntd750
+status: partial
+consumables:
+- kind: filter
+  name: 2-Stage Filter
+  part_number:
+    conf: high
+    loc: accessory card 267
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: '604138'
+    retrieved: '2026-11-02'
+    src: numatic-auto-ntd750
+    v: '604138'
+  replacement_name:
+    conf: high
+    loc: accessory card 267
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: 2-Stage Filter
+    retrieved: '2026-11-02'
+    src: numatic-auto-ntd750
+    v: 2-Stage Filter
+- kind: bag
+  name: HepaFlo Filter Bags
+  part_number:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: '604019'
+    retrieved: '2026-11-02'
+    src: numatic-auto-ntd750
+    v: '604019'
+  replacement_name:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: NVM-4BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-ntd750
+    v: NVM-4BH HepaFlo Filter Bags
+  type_code:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: NVM-4BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-ntd750
+    v: NVM-4BH

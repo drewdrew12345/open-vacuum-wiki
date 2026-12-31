@@ -1,0 +1,67 @@
+kind: model
+tier: A
+id: mova-k30-se
+brand: mova
+name: MOVA K30 SE
+model_number:
+  v: K30 SE
+  src: mova-us-k30-se-20261211
+  quote: K30 SE features an advanced 180° lie-flat* design with powerful suction that removes dust and debris from hard-to-reach areas.
+  conf: high
+  loc: line 318
+type: wet_clean
+subtype: wet_dry_hard_floor
+specs:
+  weight_kg:
+    v: '4'
+    unit: kg
+    src: mova-us-k30-se-20261211
+    loc: line 347
+    quote: Simplify your cleaning routine with K30 SE, a lightweight 4kg* design that ensures smooth movement between floors.
+    conf: high
+  runtime_min:
+    v: '30'
+    unit: min
+    src: mova-us-k30-se-20261211
+    loc: line 351
+    quote: K30 SE offers a 7 x 2,600mAh battery that can power 30 minutes of runtime on a single charge, covering homes up to 240m²*. Get ready for a seamless, uninterrupted cleaning experience.
+    conf: high
+    note: On one full charge.
+  battery:
+    v: 7 x 2,600mAh
+    src: mova-us-k30-se-20261211
+    loc: line 351
+    quote: K30 SE offers a 7 x 2,600mAh battery that can power 30 minutes of runtime on a single charge, covering homes up to 240m²*. Get ready for a seamless, uninterrupted cleaning experience.
+    conf: high
+  clean_tank_capacity:
+    v: '600'
+    unit: ml
+    src: mova-us-k30-se-20261211
+    loc: lines 370 and 371, model line 369
+    quote: Clean Water Tank Capacity 600ml
+    conf: high
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: mova-us-k30-se-20261211
+    loc: lines 376 and 377, model line 369
+    quote: Charging Time ≤5hrs
+    conf: high
+    note: Up to 5 hours.
+sources:
+- mova-gap-products-json
+- mova-us-k30-se-20261211
+status: stub
+family: mova-k30-se-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100001461'
+    src: mova-gap-products-json
+    loc: store record 9019164950764
+    quote: '20010100001461'
+    conf: high
+  notes: 'Store title: MOVA Brush Roller for K30, K30 MIX, K30 SE'

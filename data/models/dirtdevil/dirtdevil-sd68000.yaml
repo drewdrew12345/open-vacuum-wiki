@@ -1,0 +1,107 @@
+kind: model
+tier: A
+id: dirtdevil-sd68000
+brand: dirtdevil
+name: Dirt Devil 8 Gallon Wet/Dry Vacuum SD68000
+model_number:
+  v: SD68000
+  conf: high
+  quote: 'Model #:SD68000'
+  src: dirtdevil-us-sd68000-20261210
+  loc: line 87
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: dirtdevil-us-sd68000-20261210
+  loc: line 87 and title
+  quote: 'Model #:SD68000'
+  conf: high
+subtype: portable
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-us-sd68000-20261210
+- dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+status: stub
+family: dirtdevil-sd68000-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Standard cartridge filter
+  part_number:
+    v: AD41000
+    conf: high
+    src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 352
+    quote: Installing Foam Sleeve Filter                          Standard Cartridge Filter                            AD41000
+- kind: filter
+  name: Wet foam filter
+  part_number:
+    v: AD43000
+    conf: high
+    src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 354
+    quote: 1.                                                     Wet Foam Filter                                      AD43000
+- kind: bag
+  name: Dust collection bags, two-pack
+  part_number:
+    v: AD11000
+    conf: high
+    src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 355
+    quote: '                                                       Dust Collection Bags (2PK)                           AD11000'
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Tap or brush off dirt away from living areas. If the cartridge is wet, remove it and allow 24 hours for air-drying before refitting.
+  refs:
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 312
+    quote: '                                                                                                          position.                                               Clean the cartridge filter by gently tapping or'
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 313
+    quote: '                                                                                                                                                                  brushing dirt off. Cleaning should not be done'
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 314
+    quote: 4.                                                                                                                                                                indoors in living areas. For optimal performance,
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 328
+    quote: '                                                                                                                                                                  Wet filters should be removed and allowed to air'
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 329
+    quote: 5.                                                                                                                                                                dry for 24 hours before installing onto the filter
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 332
+    quote: '                                                      4.                                                                                                          cage.'
+- task: Wash the foam sleeve
+  steps:
+  - Use mild soap and water to clean the sleeve. Rinse in clean water and let it air-dry before reuse.
+  refs:
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 448
+    quote: Use a mild soap and water solution to wash foam       Warrantor’s sole discretion.                          any assignment made in contravention of
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 449
+    quote: sleeve filter and rinse with clean water.                                                                                                                                  with other than genuine Dirt Devil® parts, and
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 456
+    quote: Allow filter to air dry before installing and using
+  - src: dirtdevil-p4-961152313-r0-dd8-0gwet-dryvac-mnl
+    loc: line 457
+    quote: again.
+specs:
+  tank_capacity_gal:
+    v: '8'
+    unit: gal
+    src: dirtdevil-us-sd68000-20261210
+    loc: line 98
+    quote: 'POWERFUL, HEAVY-DUTY CLEANING: The 4 Peak Hp and 8-gallon tank is ideal for messes and projects in the garage, workshop or vehicle'
+    conf: high
+  peak_hp:
+    v: '4'
+    unit: HP
+    src: dirtdevil-us-sd68000-20261210
+    loc: line 98
+    quote: 'POWERFUL, HEAVY-DUTY CLEANING: The 4 Peak Hp and 8-gallon tank is ideal for messes and projects in the garage, workshop or vehicle'
+    conf: high
+    note: Peak rating.

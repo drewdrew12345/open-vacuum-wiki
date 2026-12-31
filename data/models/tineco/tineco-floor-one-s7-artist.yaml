@@ -1,0 +1,119 @@
+kind: model
+id: tineco-floor-one-s7-artist
+brand: tineco
+family: tineco-floor-one-s7-artist-series
+name: Tineco Floor One S7 Artist series
+model_number:
+  v: FLOOR ONE S7 ARTIST
+  src: tineco-p4-cl2540a-floor-one-s7-artist
+  loc: line 1
+  quote: '    FLOOR ONE S7 ARTIST SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Smart Cordless Floor Washer
+  src: tineco-p4-cl2540a-floor-one-s7-artist
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE S7 ARTIST SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 3900mAh
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 272
+    quote: '   Voltage                           25.2V     3900mAh Li-Ion'
+    conf: high
+  motor_power_w:
+    v: '190'
+    unit: W
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 274
+    quote: '   Rated Power                       190W'
+    conf: high
+  runtime_min:
+    v: '50'
+    unit: min
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 276
+    quote: '   Running Time                      ~50 mins'
+    conf: high
+    note: Approximately 50 minutes.
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 278
+    quote: '   Charging Time                     4-5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '1'
+    unit: L
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 282
+    quote: '   CWT Capacity                      ≈1L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.75'
+    unit: L
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 284
+    quote: '   DWT Capacity                      ≈0.75L (Lay-flat status: 0.6L)'
+    conf: high
+    note: Approximate capacity. The tank holds 0.6 L when the cleaner lies flat.
+  voltage_v:
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 272
+    quote: '   Voltage                           25.2V     3900mAh Li-Ion'
+    v: '25.2'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 400
+    quote: '                                     Dry Filter'
+    v: Dry Filter
+    conf: high
+parts:
+- name: Drying and charging dock
+  category: electrical
+  replacement_name:
+    v: Drying & Charging Dock (model No. AA2455)
+    src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 177
+    quote: '     47. Use only Drying & Charging Dock (model No. AA2455).'
+    conf: high
+  notes: This is the model specified in the manual. Check the label on your existing dock before ordering.
+issues: []
+maintenance:
+- task: Clean the tanks, dry filter and roller
+  steps:
+  - Clean both water tanks, the filter and the roller after each use. Dry them thoroughly.
+  - Lift the filter by its side recesses and rinse it under the tap. Let it dry fully before refitting it to the dirty tank lid.
+  - Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 677
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, CWT, filters, brush
+  - src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 678
+    quote: '       roller completely after each use.'
+  - src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 726
+    quote: • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and
+  - src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 727
+    quote: '  must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2540a-floor-one-s7-artist
+    loc: line 801
+    quote: • To maintain optimal performance, replace the brush roller every 6 months.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2540a-floor-one-s7-artist
+status: partial

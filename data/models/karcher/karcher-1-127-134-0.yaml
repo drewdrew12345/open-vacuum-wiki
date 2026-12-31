@@ -1,0 +1,179 @@
+kind: model
+tier: A
+id: karcher-1-127-134-0
+brand: karcher
+name: Kärcher BR 75/75 W Bp Classic + AGM + OBC 1.127-134.0
+model_number:
+  v: '1.127-134.0'
+  src: karcher-live-1-127-134-0-20261211
+  loc: line 44
+  quote: 'Order number: 1.127-134.0'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor scrubber
+  src: karcher-live-1-127-134-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 1.127-134.0'
+  conf: high
+region: US
+specs:
+  charge_time_h:
+    v: '15'
+    unit: h
+    src: karcher-auto-1-127-134-0
+    loc: line 55, model line 44
+    quote: Battery charging time (h)     15
+    conf: high
+  dimensions:
+    v: 57 x 30 x 49
+    unit: in
+    src: karcher-auto-1-127-134-0
+    loc: line 60, model line 44
+    quote: Dimensions (L x W x H) (in)     57 x 30 x 49
+    conf: high
+listed_attributes:
+- label: Drive type
+  value: Battery
+- label: Traction drive
+  value: Traction motor
+- label: Vacuum working width ( in )
+  value: '41'
+- label: Fresh/wastewater tank ( gal )
+  value: 19.8 / 19.8
+- label: Battery ( V / Ah )
+  value: 24 / 220
+- label: Battery runtime ( h )
+  value: '3'
+- label: Brush speed ( rpm )
+  value: '1200'
+- label: Brush contact pressure ( lb )
+  value: '66'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/br-75-75-w-bp-classic-agm-obc-p11271340
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.127-134.0
+  - BR 75/75 W Bp Classic + AGM + OBC
+sources:
+- karcher-accessory-40371450-us-20261230
+- karcher-auto-1-127-134-0
+- karcher-live-1-127-134-0-20261211
+- karcher-accessory-26441400-us-20261230
+- karcher-accessory-27630470-us-20261230
+- karcher-accessory-44440150-us-20261230
+- karcher-accessory-50354880-us-20261230
+- karcher-accessory-69077290-us-20261230
+- karcher-accessory-69077300-us-20261230
+- karcher-accessory-69077310-us-20261230
+- karcher-accessory-69800770-us-20261230
+- karcher-accessory-69800780-us-20261230
+- karcher-accessory-97530880-us-20261230
+- karcher-accessory-98049320-us-20261230
+status: stub
+family: karcher-1-127-134-0-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: squeegee_blade
+  name: Squeegee blades
+  part_number:
+    v: 4.037-145.0
+    src: karcher-accessory-40371450-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 4.037-145.0'
+    conf: high
+parts:
+- name: Revolving signal light kit
+  category: electrical
+  part_number:
+    v: 2.644-140.0
+    src: karcher-accessory-26441400-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 2.644-140.0'
+    conf: high
+- name: R75 brush head assembly
+  category: other
+  part_number:
+    v: 2.763-047.0
+    src: karcher-accessory-27630470-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 2.763-047.0'
+    conf: high
+- name: Suction hose for removing water from corners or containers
+  category: attachment
+  part_number:
+    v: 4.444-015.0
+    src: karcher-accessory-44440150-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 4.444-015.0'
+    conf: high
+- name: Homebase adapter
+  category: attachment
+  part_number:
+    v: 5.035-488.0
+    src: karcher-accessory-50354880-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 5.035-488.0'
+    conf: high
+- name: White roller brush R75
+  category: brush_roll
+  part_number:
+    v: 6.907-729.0
+    src: karcher-accessory-69077290-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 6.907-729.0'
+    conf: high
+- name: Orange roller brush R75
+  category: brush_roll
+  part_number:
+    v: 6.907-730.0
+    src: karcher-accessory-69077300-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 6.907-730.0'
+    conf: high
+- name: Green roller brush R75
+  category: brush_roll
+  part_number:
+    v: 6.907-731.0
+    src: karcher-accessory-69077310-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 6.907-731.0'
+    conf: high
+- name: Double hook
+  category: attachment
+  part_number:
+    v: 6.980-077.0
+    src: karcher-accessory-69800770-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 6.980-077.0'
+    conf: high
+  notes: Requires Homebase adapter 5.035-488.0.
+- name: Mop clip
+  category: attachment
+  part_number:
+    v: 6.980-078.0
+    src: karcher-accessory-69800780-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 6.980-078.0'
+    conf: high
+  notes: Requires Homebase adapter 5.035-488.0.
+- name: Squeegee storage holder
+  category: other
+  part_number:
+    v: 9.753-088.0
+    src: karcher-accessory-97530880-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 9.753-088.0'
+    conf: high
+  notes: Attaches to the Home Base rail for squeegee storage.
+- name: Splash guard
+  category: other
+  part_number:
+    v: 9.804-932.0
+    src: karcher-accessory-98049320-us-20261230
+    loc: line 43, device list 1.127-134.0
+    quote: 'Order number: 9.804-932.0'
+    conf: high

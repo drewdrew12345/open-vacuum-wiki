@@ -1,0 +1,160 @@
+kind: model
+tier: A
+family: blackanddecker-bhfea18d1-family
+inherit_from_family: false
+id: blackanddecker-bhfea18d1
+brand: blackanddecker
+name: BLACK+DECKER POWERSERIES+ 20V MAX* Cordless Stick Vacuum Kit, Gray & Orange BHFEA18D1
+model_number:
+  v: BHFEA18D1
+  src: blackanddecker-auto-bhfea18d1
+  loc: line 279
+  quote: BHFEA18D1
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: blackanddecker-auto-bhfea18d1
+  loc: line 360
+  quote: (1) BHFEA18D1 Stick Vacuum. (1) Crevice Tool. (1) POWERCONNECT 20V MAX* 2.0Ah Battery (LXBR2020). (1) Cup Charger (LCS1620B). (1) Wall Mount.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bhfea18d1
+    loc: lines 311 and 312, model line 288
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.9'
+    unit: lb
+    src: blackanddecker-auto-bhfea18d1
+    loc: lines 333 and 334, model line 288
+    quote: 'Weight: 8.9 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '44'
+    unit: min
+    src: blackanddecker-auto-bhfea18d1
+    loc: lines 349 and 350, model line 288
+    quote: 'Run Time: 44 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '600'
+    unit: ml
+    src: blackanddecker-auto-bhfea18d1
+    loc: lines 353 and 354, model line 288
+    quote: 'Dustbin Capacity: 600 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '20'
+    unit: V
+    src: blackanddecker-auto-bhfea18d1
+    loc: lines 337 and 338, model line 288
+    quote: 'Voltage: 20 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Initial maximum without a load. Nominal battery voltage is 18 V.
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: BHFEAF1
+    src: blackanddecker-auto-bhfea18d1
+    loc: line 352
+    quote: BHFEAF1
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Battery Qty
+  value: '1'
+- label: Battery Amp Hours
+  value: 2 Ah
+- label: Charger Included
+  value: 'Yes'
+- label: Charger Type
+  value: Wall Mountable Charging Base
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911753760
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 28.5 IN
+- label: Length
+  value: 11.3 IN
+- label: Width
+  value: 8.6 IN
+- label: Watt Hours
+  value: '40'
+- label: Crevice Tools
+  value: 'Yes'
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Anti-tangle Bar
+  value: 'Yes'
+- label: Converts To Handheld
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bhfea18d1
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BHFEA18D1
+maintenance:
+- task: Clean the dust canister and filters
+  steps:
+  - Rinse the dust canister and wash the filters in warm, soapy water. Let the filters dry completely before refitting them.
+  refs:
+  - src: blackanddecker-bhfea18d1-manual-20261230
+    loc: line 424
+    quote: would contact a wall and not people or pets.                           u Rinse out the dust canister (5) with warm soapy water.
+  - src: blackanddecker-bhfea18d1-manual-20261230
+    loc: line 426
+    quote: '                                                                       u Wash the filters with warm soapy water.'
+  - src: blackanddecker-bhfea18d1-manual-20261230
+    loc: line 427
+    quote: Useage                                                                 u Ensure the filters are completely dry before refitting the
+  - src: blackanddecker-bhfea18d1-manual-20261230
+    loc: line 428
+    quote: This vacuum cleaner can be used in one of two ways.                      filters into the filter housing.
+- task: Change the filters
+  steps:
+  - Replace the filters every 6 to 9 months, or sooner if they wear out or become damaged.
+  refs:
+  - src: blackanddecker-bhfea18d1-manual-20261230
+    loc: line 451
+    quote: '    the beater bar release button (9a) to the rear of the unit.                  The filters should be replaced every 6 to 9 months and when-'
+  - src: blackanddecker-bhfea18d1-manual-20261230
+    loc: line 453
+    quote: '                                                                                 ever worn or damaged. Replacement filters are available from'
+sources:
+- blackanddecker-bhfea18d1-manual-20261230
+- blackanddecker-auto-bhfea18d1
+- blackanddecker-auto-catalogue
+status: partial

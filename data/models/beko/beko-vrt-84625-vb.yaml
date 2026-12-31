@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: beko-vrt-84625-vb
+brand: beko
+name: Beko VRT 84625 VB
+model_number:
+  v: VRT 84625 VB
+  src: beko-oem-vrt-84625-vb-20261211
+  quote: '          VRT 84625 VB'
+  conf: high
+  loc: line 8
+type: stick
+sources:
+- beko-manua-ls-vc-p1
+- beko-oem-vrt-84625-vb-20261211
+specs:
+  voltage_v:
+    v: '25.9'
+    unit: V
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 193
+    quote: ' Voltage                                                           25.9 V'
+    conf: high
+  motor_power_w:
+    v: '350'
+    unit: W
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 194
+    quote: ' Unit Motor Rated Power                                            350 W'
+    conf: high
+  brush_motor_w:
+    v: '15'
+    unit: W
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 195
+    quote: ' Brush Motor Rated Power                                            15 W'
+    conf: high
+  runtime_min:
+    v: '18'
+    unit: min
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 199
+    quote: ' Running time at max power                                      Up to 18 min'
+    conf: high
+    note: at max power, as printed
+  charge_time_h:
+    v: 4-6
+    unit: h
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 201
+    quote: ' Charging Time                                                    4-6 Hours'
+    conf: high
+  battery:
+    v: '2500'
+    unit: mAh
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 196
+    quote: ' Battery Capacity                                                2500 mAh'
+    conf: high
+status: stub
+type_basis:
+  quote: '          VRT 84625 VB'
+  src: beko-oem-vrt-84625-vb-20261211
+  loc: lines 8 and 1
+  v: Cordless Stick Vacuum Cleaner
+  conf: high
+family: beko-vrt-84625-vb-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Motor inlet foam
+  standard_fit:
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 289
+    quote: '                        Motor inlet foam has not been cleaned.'
+    v: Motor inlet foam
+    conf: high
+maintenance:
+- task: Check the filters for low suction
+  steps:
+  - Clean the filters and recharge the appliance if suction is low.
+  refs:
+  - src: beko-oem-vrt-84625-vb-20261211
+    loc: line 287
+    quote: Suction power is low.   have come.
+  - src: beko-oem-vrt-84625-vb-20261211
+    loc: line 288
+    quote: '                                                                  Clean the filters and recharge the'
+  - src: beko-oem-vrt-84625-vb-20261211
+    loc: line 289
+    quote: '                        Motor inlet foam has not been cleaned.'
+  - src: beko-oem-vrt-84625-vb-20261211
+    loc: line 290
+    quote: '                                                                  appliance.'
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    v: BP25925D
+    conf: high
+    src: beko-oem-vrt-84625-vb-20261211
+    loc: line 122
+    quote: • Only use with BP25925D battery.

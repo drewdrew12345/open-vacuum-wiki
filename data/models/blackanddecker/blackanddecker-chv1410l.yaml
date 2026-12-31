@@ -1,0 +1,156 @@
+kind: model
+tier: A
+family: blackanddecker-chv1410l-family
+inherit_from_family: false
+id: blackanddecker-chv1410l
+brand: blackanddecker
+name: BLACK+DECKER dustbuster AdvancedClean Cordless Handheld Vacuum, White CHV1410L
+model_number:
+  v: CHV1410L
+  src: blackanddecker-auto-chv1410l
+  loc: line 279
+  quote: CHV1410L
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: handheld
+type_basis:
+  v: Hand Vacuum
+  src: blackanddecker-auto-chv1410l
+  loc: line 350
+  quote: (1) CHV1410L Hand Vacuum. (1) Flip-Up Brush. (1) Extendable Crevice Tool. (1) Washable Filter. (1) Charger.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: Lithium Ion
+    src: blackanddecker-auto-chv1410l
+    loc: lines 309 and 310, model line 288
+    quote: 'Battery Type: Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '2.6'
+    unit: lb
+    src: blackanddecker-auto-chv1410l
+    loc: lines 327 and 328, model line 288
+    quote: 'Weight: 2.6 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '11'
+    unit: min
+    src: blackanddecker-auto-chv1410l
+    loc: lines 339 and 340, model line 288
+    quote: 'Run Time: 11 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '605'
+    unit: ml
+    src: blackanddecker-auto-chv1410l
+    loc: lines 343 and 344, model line 288
+    quote: 'Dustbin Capacity: 605 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '16'
+    unit: V
+    src: blackanddecker-auto-chv1410l
+    loc: lines 331 and 332, model line 288
+    quote: 'Voltage: 16 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: VF110FC
+    src: blackanddecker-auto-chv1410l
+    loc: line 342
+    quote: VF110FC
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Charger Included
+  value: 'Yes'
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911268707
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 7.7 IN
+- label: Length
+  value: 17.2 IN
+- label: Width
+  value: 5.5 IN
+- label: Crevice Tools
+  value: Yes - Extends
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Upholstery Brush
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/chv1410l
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - CHV1410L
+maintenance:
+- task: Empty the bowl and wash the filters
+  steps:
+  - Empty the dust bowl. Wash the bowl and filters in warm, soapy water.
+  - Let everything dry completely before refitting the bowl and filters.
+  refs:
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 338
+    quote: "                                        ....................... \aClass II               • Figure G - Empty the dust from the bowl."
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 379
+    quote: '• Figure J - The dust bowls and filters can be washed in              If you need assistance regarding accessories, please call:'
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 380
+    quote: warm soapy water. Allow to dry before placing back into               1‑800‑544‑6986.
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 381
+    quote: the vac.
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 398
+    quote: • Wash the filters regularly using warm, soapy water and              program (see “RBRC™ Seal”). Call your local retailer for
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 399
+    quote: ensure that they are completely dry before using again. The           details. If you bring the batteries to a BLACK+DECKER
+- task: Replace the filters
+  steps:
+  - Fit new filters every 6 to 9 months, or sooner if they show wear or damage.
+  refs:
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 415
+    quote: The filters should be replaced every 6 to 9 months and                The RBRC® (Rechargeable Battery
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 416
+    quote: whenever worn or damaged. Replacement filters are                     Recycling Corp­oration) seal on the
+sources:
+- blackanddecker-chv1410l-manual-20261230
+- blackanddecker-auto-catalogue
+- blackanddecker-auto-chv1410l
+status: partial

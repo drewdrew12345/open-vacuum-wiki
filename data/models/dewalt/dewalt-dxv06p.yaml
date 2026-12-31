@@ -1,0 +1,140 @@
+kind: model
+tier: A
+id: dewalt-dxv06p
+brand: dewalt
+family: dewalt-dxv06p-family
+name: DEWALT DXV06P
+model_number:
+  v: DXV06P
+  conf: high
+  quote: DXV06P
+  src: dewalt-dxv06p-20261128
+  loc: line 25
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  conf: high
+  note: The DEWALT product title gives the wet/dry type and a gallon rating. Line 25 identifies the model.
+  quote: DXV06P
+  src: dewalt-dxv06p-20261128
+  loc: line 25 and title
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '6'
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 15
+    quote: 6 GALLON (23 L) PORTABLE WET/DRY VACUUM
+    unit: gal
+  voltage_v:
+    v: '120'
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 20
+    quote: '          Specifications................................................................................2          Power                                      120 V / 60 Hz / 8 A'
+    unit: V
+  rated_current_a:
+    v: '8'
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 20
+    quote: '          Specifications................................................................................2          Power                                      120 V / 60 Hz / 8 A'
+    unit: A
+  hose_diameter:
+    v: 1-7/8
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 28
+    quote: '          Safety Information.........................................................................4             Hose                                             1-7/8 in. x 7 ft.'
+    unit: in
+  hose_length_ft:
+    v: '7'
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 28
+    quote: '          Safety Information.........................................................................4             Hose                                             1-7/8 in. x 7 ft.'
+    unit: ft
+  cord_length_ft:
+    v: '10'
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 29
+    quote: '                                                                                                                   Power cord                         SJTW18AWG / 10 ft. Length'
+    unit: ft
+consumables:
+- kind: filter
+  name: Clean Connect filter
+  part_number:
+    v: DXVC6910
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 98
+    quote: '                                                                                                                                                                         Filter   DXVC6910       1'
+- kind: bag
+  name: Disposable dust bag
+  part_number:
+    v: DXVA19-4101
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 95
+    quote: '                                                                                                                                             F     Disposable Dust Bag            DXVA19-4101    1'
+parts:
+- name: Air hose
+  category: hose
+  part_number:
+    v: DXVA19-2558
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 72
+    quote: ' E                                                                                                               F                  G        A     1-7/8” x 7 ’ Air Hose          DXVA19-2558    1'
+- name: Extension wand
+  category: wand
+  part_number:
+    v: DXVA19-1202
+    conf: high
+    src: dewalt-dxv06p-manual-20261230
+    loc: line 73
+    quote: '                                                                                                                                             B     Extension Wand                 DXVA19-1202    2'
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Unplug the vacuum. Shake or brush loose dirt off the cartridge, or rinse it from the inside.
+  - If rinsed, let the filter dry completely before refitting it. Allow about 24 hours.
+  refs:
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 352
+    quote: '          To reduce the risk of injury from accidental starting, unplug power             To clean the tank:'
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 353
+    quote: '          cord before changing or cleaning filter.                                        1. Dump out debris.'
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 264
+    quote: '          4. To clean the cartridge filter, shake or brush off excess dirt or'
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 266
+    quote: '             rinse (from the inside of the filter) with water, dry completely'
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 267
+    quote: '             (approximately 24 hours) and re-install.                                  Remove all dirt and debris found in the tank. The vacuum requires'
+- task: Wash the tank
+  steps:
+  - Empty the debris, then wash the tank with warm water and mild soap. Wipe it out with a dry cloth.
+  refs:
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 352
+    quote: '          To reduce the risk of injury from accidental starting, unplug power             To clean the tank:'
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 353
+    quote: '          cord before changing or cleaning filter.                                        1. Dump out debris.'
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 354
+    quote: '          Your filter should be cleaned often to maintain peak vac                        2. Wash tank thoroughly with warm water and mild soap.'
+  - src: dewalt-dxv06p-manual-20261230
+    loc: line 355
+    quote: '          performance.                                                                    3. Wipe out with dry cloth.'
+sources:
+- dewalt-dxv06p-manual-20261230
+- dewalt-dxv06p-20261128
+status: stub

@@ -1,0 +1,109 @@
+kind: model
+tier: A
+id: riccar-r27d
+brand: riccar
+name: Riccar Clean Air Deluxe Upright Vacuum R27D
+model_number:
+  v: R27D
+  src: riccar-auto-r27d
+  loc: line 67
+  quote: R27D
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: riccar-auto-r27d
+  loc: line 67 and title
+  quote: R27D
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  cord_length_ft:
+    v: '35'
+    unit: ft
+    src: riccar-auto-r27d
+    loc: line 90, model line 67
+    quote: Cord Length   35 feet
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: HEPA Media
+    src: riccar-auto-r27d
+    loc: line 91, model line 67
+    quote: Filtration   HEPA Media
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Floor Type
+  value: Carpet, Hard Floor, Bare Floor, Stairs
+- label: Headlight
+  value: 'Yes'
+- label: Tools and Attachments
+  value: Crevice Tool, Dusting Brush, Hose, Wand
+- label: Vacuum Type
+  value: Upright
+- label: Warranty
+  value: 3 Years
+- label: Wheels
+  value: Rubber non-marking
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/clean-air-deluxe-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R27D
+sources:
+- riccar-auto-r27d
+- riccar-r27d-guide-20261230-350
+status: stub
+consumables:
+- kind: bag
+  name: Charcoal-infused HEPA vacuum bags
+  part_number:
+    v: R27HC-6
+    conf: high
+    src: riccar-r27d-guide-20261230-350
+    loc: line 773
+    quote: '     • Genuine Charcoal-Infused HEPA Vacuum Bags: R27HC-6'
+- kind: filter
+  name: HEPA media and granulated charcoal filter set
+  standard_fit:
+    v: Filter Set for R27 Vacuums
+    conf: high
+    src: riccar-auto-r27d
+    loc: line 105
+    quote: Filter Set for R27 Vacuums
+    note: The R27D and R27P guide prints R27 on line 774. The R27CV guide prints RF27 on line 705. Confirm the order number with Riccar.
+maintenance:
+- task: Check the bag and filters
+  steps:
+  - Change the bag monthly or when the full-bag light comes on. Do not wash and reuse the filters.
+  - Have an authorized Riccar retailer check the cleaner annually.
+  refs:
+  - src: riccar-r27d-guide-20261230-350
+    loc: line 778
+    quote: '     • Change the vacuum bag once a month or when the full bag light is illuminated'
+  - src: riccar-r27d-guide-20261230-350
+    loc: line 779
+    quote: '       to maximize cleaning performance.'
+  - src: riccar-r27d-guide-20261230-350
+    loc: line 582
+    quote: '     NOTE: Filters cannot be washed and'
+  - src: riccar-r27d-guide-20261230-350
+    loc: line 583
+    quote: '     reused.'
+  - src: riccar-r27d-guide-20261230-350
+    loc: line 783
+    quote: '     • Have your vacuum checked annually by an Authorized Riccar Retailer.'
+family: riccar-r27d-family
+inherit_from_family: false
+accuracy: sourced

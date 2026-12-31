@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: vacmaster-vom205p
+brand: vacmaster
+name: Vacmaster VOM205P Wall Mountable Wet/Dry Vacuum
+model_number:
+  v: VOM205P
+  src: vacmaster-vom205p-oem-20261210
+  quote: '                        VOM205P 0901'
+  conf: high
+  loc: line 19
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: vacmaster-vom205p-us-product-20261229
+  loc: page title
+  quote: Vacmaster 2.5-Gallon* 2 Peak HP† Wall Mountable Wet/Dry Vacuum, VOM205P
+  conf: high
+subtype: portable
+sources:
+- vacmaster-cleva-collection-p9-20261204
+- vacmaster-vom205p-oem-20261210
+- vacmaster-vom205p-us-product-20261229
+status: stub
+family: vacmaster-vom205p-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '2.5'
+    unit: gal
+    conf: high
+    note: Total drum volume. Less space is available during use.
+    quote: '                2.5 Gallon / 10 L / 2.5 Galones'
+    src: vacmaster-vom205p-oem-20261210
+    loc: line 17
+  hose_length_ft:
+    v: '4'
+    unit: ft
+    src: vacmaster-vom205p-us-product-20261229
+    loc: line 178, model line 135
+    quote: 'Hose Length (ft): 4'
+    conf: high
+  cord_length_ft:
+    v: '10'
+    unit: ft
+    src: vacmaster-vom205p-us-product-20261229
+    loc: line 179, model line 135
+    quote: 'Power Cord Length (ft): 10'
+    conf: high
+consumables:
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: '551009111'
+    src: vacmaster-vom205p-oem-20261210
+    loc: line 696
+    quote: 14     551009111     Foam Wet Filter                       1
+    conf: high
+    note: For version VOM205P 0901.
+- kind: filter
+  name: Reusable cloth filter
+  part_number:
+    v: '551012110'
+    src: vacmaster-vom205p-oem-20261210
+    loc: line 697
+    quote: 15     551012110     Reusable Cloth Filter                 1
+    conf: high
+    note: For version VOM205P 0901.
+maintenance:
+- task: Wash the reusable cloth filter
+  steps:
+  - Away from living areas, tap or brush dirt off gently. Wash with mild soap and water, rinse with clean water and let the filter air-dry for 24 hours before refitting.
+  refs:
+  - src: vacmaster-vom205p-oem-20261210
+    loc: line 605
+    quote: 2. Clean the reusable cloth filter by gently tapping or brushing dirt off. Cleaning should not be done
+  - src: vacmaster-vom205p-oem-20261210
+    loc: line 606
+    quote: '   indoors in living areas. For optimal performance a new filter is recommended.'
+  - src: vacmaster-vom205p-oem-20261210
+    loc: line 607
+    quote: 3. Use a mild soap and water solution to wash reusable cloth filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vom205p-oem-20261210
+    loc: line 608
+    quote: 4. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

@@ -1,0 +1,57 @@
+kind: model
+tier: A
+id: vacmaster-vh105
+brand: vacmaster
+name: Vacmaster 1.5-Gallon* 2 Peak HP† Wet/Dry Vacuum
+model_number:
+  v: VH105
+  src: vacmaster-vh105-oem-20261210
+  quote: '                   VH105'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '1.5'
+    src: vacmaster-vh105-oem-20261210
+    loc: line 10
+    quote: '                 1.5 Gallon'
+    conf: high
+    unit: gal
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vh105-oem-20261210
+status: stub
+family: vacmaster-vh105-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vh105-oem-20261210
+    loc: line 613
+    quote: '  8  551081109          Foam Wet Filter                  1'
+    v: '551081109'
+    conf: high
+- kind: filter
+  name: Reusable Cloth Filter
+  part_number:
+    src: vacmaster-vh105-oem-20261210
+    loc: line 614
+    quote: '  9  551012110          Reusable Cloth Filter            1'
+    v: '551012110'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vh105-oem-20261210
+    loc: line 545
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vh105-oem-20261210
+    loc: line 546
+    quote: 3. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

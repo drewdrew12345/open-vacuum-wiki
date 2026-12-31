@@ -1,0 +1,205 @@
+kind: model
+id: irobot-combo-i8
+brand: irobot
+family: irobot-roomba
+name: iRobot Roomba Combo i8 (RVB-Y2)
+model_number:
+  v: RVB-Y2
+  src: irobot-i8-combo-manual
+  loc: line 3
+  quote: 'This owner’s guide includes information for Regulatory Model(s): RVB-Y2, 17070                                                                    EN'
+  conf: high
+type: robot
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Bin filter
+  standard_fit:
+    v: Filter
+    src: irobot-i8-combo-manual
+    loc: line 352
+    quote: ' Filter'
+    conf: high
+  interval:
+    v: Every 2 months
+    src: irobot-i8-combo-manual
+    loc: line 351
+    quote: '                             Clean once a week (twice a week if you   Every 2 months'
+    conf: high
+- kind: mop_pad
+  name: Mopping pad
+  standard_fit:
+    v: Mopping pad
+    src: irobot-i8-combo-manual
+    loc: line 368
+    quote: ' Mopping pad                 Clean after a mopping job                After 30 washes'
+    conf: high
+  interval:
+    v: After 30 washes
+    src: irobot-i8-combo-manual
+    loc: line 368
+    quote: ' Mopping pad                 Clean after a mopping job                After 30 washes'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Tap out the filter weekly
+  steps:
+  - Tap the filter over a waste container. Keep it dry and never wash it. Clean twice a week if you have pets.
+  - Fit a new filter every two months.
+  refs:
+  - src: irobot-i8-combo-manual
+    loc: line 351
+    quote: '                             Clean once a week (twice a week if you   Every 2 months'
+  - src: irobot-i8-combo-manual
+    loc: line 352
+    quote: ' Filter'
+  - src: irobot-i8-combo-manual
+    loc: line 355
+    quote: '                             have a pet).Do not wash.                                             Open bin door to empty bin.               Remove debris by tapping'
+  - src: irobot-i8-combo-manual
+    loc: line 357
+    quote: '                                                                                                                                            the filter against your trash'
+  - src: irobot-i8-combo-manual
+    loc: line 358
+    quote: '                                                                                                                                            container.'
+  - src: irobot-i8-combo-manual
+    loc: line 386
+    quote: '                                                                                                                                            the filter every two months.'
+- task: Rinse the bin as needed
+  steps:
+  - Empty the bin and take out the filter first. Rinse the bin with warm water by hand. Keep it out of the dishwasher.
+  - Once the bin is completely dry, put the filter back and refit the bin.
+  refs:
+  - src: irobot-i8-combo-manual
+    loc: line 349
+    quote: ' Bin                         Wash bin as needed                       -'
+  - src: irobot-i8-combo-manual
+    loc: line 392
+    quote: '     1   Remove and empty the bin.                           Important: Do not wash the filter. Remove'
+  - src: irobot-i8-combo-manual
+    loc: line 393
+    quote: '                                                             the filter before washing the bin.'
+  - src: irobot-i8-combo-manual
+    loc: line 399
+    quote: '                                                         1   Release the bin, remove the filter, and'
+  - src: irobot-i8-combo-manual
+    loc: line 400
+    quote: '                                                             open the bin door.'
+  - src: irobot-i8-combo-manual
+    loc: line 408
+    quote: '                                                             Rinse the bin using warm water.'
+  - src: irobot-i8-combo-manual
+    loc: line 426
+    quote: '                                                                  Note: Bin is not dishwasher safe.'
+  - src: irobot-i8-combo-manual
+    loc: line 431
+    quote: '                                                         3   Make sure bin is completely dry. Reinsert'
+  - src: irobot-i8-combo-manual
+    loc: line 432
+    quote: '                                                             filter and place bin back in the robot.'
+- task: Service the brushes monthly
+  steps:
+  - Clean the edge brush and multi-surface brushes twice a month in homes with pets. Remove hair from under the multi-surface brush caps before refitting them.
+  - Plan to replace the brushes every 12 months.
+  refs:
+  - src: irobot-i8-combo-manual
+    loc: line 361
+    quote: ' Edge-Sweeping Brush         Clean once a month (twice a month if     Every 12 months'
+  - src: irobot-i8-combo-manual
+    loc: line 362
+    quote: ' and Multi-Surface           you have a pet)'
+  - src: irobot-i8-combo-manual
+    loc: line 363
+    quote: ' Brushes'
+  - src: irobot-i8-combo-manual
+    loc: line 463
+    quote: '                                                  2   Remove the brushes from the robot. Remove'
+  - src: irobot-i8-combo-manual
+    loc: line 464
+    quote: '                                                      the brush caps from the ends of the brushes.'
+  - src: irobot-i8-combo-manual
+    loc: line 465
+    quote: '                                                      Remove any hair or debris that has collected'
+  - src: irobot-i8-combo-manual
+    loc: line 469
+    quote: '                                                      beneath the caps. Reinstall the brush caps.            head module'
+- task: Clean the front caster and full-bin sensors every two weeks
+  steps:
+  - Wipe the inner sensors with a clean dry cloth. Clear debris from the caster cavity and check that the wheel clicks back into place. Replace the caster every 12 months.
+  refs:
+  - src: irobot-i8-combo-manual
+    loc: line 356
+    quote: ' Full Bin Sensor             Clean every 2 weeks                      -'
+  - src: irobot-i8-combo-manual
+    loc: line 359
+    quote: ' Front Caster Wheel          Clean every 2 weeks                      Every 12 months'
+  - src: irobot-i8-combo-manual
+    loc: line 414
+    quote: '     2   Wipe the inner sensors with a clean, dry'
+  - src: irobot-i8-combo-manual
+    loc: line 415
+    quote: '         cloth.'
+  - src: irobot-i8-combo-manual
+    loc: line 446
+    quote: "2   \aPull firmly on the wheel to remove it from                                                                                                              EN"
+  - src: irobot-i8-combo-manual
+    loc: line 447
+    quote: '     its housing (see illustration below).'
+  - src: irobot-i8-combo-manual
+    loc: line 451
+    quote: 3   Remove any debris from inside the wheel
+  - src: irobot-i8-combo-manual
+    loc: line 452
+    quote: '    cavity.'
+  - src: irobot-i8-combo-manual
+    loc: line 456
+    quote: 4   Reinstall all parts when finished. Make
+  - src: irobot-i8-combo-manual
+    loc: line 457
+    quote: '    sure the wheel clicks back into place.'
+- task: Wash the pad after every mopping job
+  steps:
+  - Hand wash in warm water or choose a warm machine cycle. Air dry without tumble drying. Replace after 30 washes.
+  refs:
+  - src: irobot-i8-combo-manual
+    loc: line 368
+    quote: ' Mopping pad                 Clean after a mopping job                After 30 washes'
+  - src: irobot-i8-combo-manual
+    loc: line 493
+    quote: '                                                         HAND WASHING'
+  - src: irobot-i8-combo-manual
+    loc: line 494
+    quote: '                                                         Thoroughly wash the'
+  - src: irobot-i8-combo-manual
+    loc: line 495
+    quote: '                                                         pad with warm water.'
+  - src: irobot-i8-combo-manual
+    loc: line 508
+    quote: '                                                         MACHINE WASHING'
+  - src: irobot-i8-combo-manual
+    loc: line 509
+    quote: '                                                         Wash using the warm'
+  - src: irobot-i8-combo-manual
+    loc: line 510
+    quote: '                                                         cycle, then air dry.'
+  - src: irobot-i8-combo-manual
+    loc: line 511
+    quote: '                                                         Do not tumble dry.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- irobot-i8-combo-manual
+status: stub
+todo:
+- "The guide gives no battery capacity or bin volume."
+tier: A
+type_basis:
+  v: robot
+  src: irobot-i8-combo-manual
+  loc: lines 3 and 10
+  quote: 'This owner’s guide includes information for Regulatory Model(s): RVB-Y2, 17070                                                                    EN'
+  conf: high

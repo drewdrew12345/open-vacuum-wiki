@@ -1,0 +1,143 @@
+kind: model
+tier: A
+id: hoover-ch91600v
+brand: hoover
+name: Hoover Commercial HVRPWR 12-Inch 40V Brushless Upright with Tools Kit CH91600V
+model_number:
+  v: CH91600V
+  conf: high
+  quote: CH91600V
+  src: hoover-us-ch91600v-20261210
+  loc: line 334
+type: upright
+subtype: commercial
+sources:
+- hoover-auto-catalogue
+- hoover-us-ch91600v-20261210
+- hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+status: stub
+family: hoover-ch91600v-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA media motor filter
+  part_number:
+    v: AH49200
+    src: hoover-auto-catalogue
+    loc: store record 8487543308439, fit list
+    quote: AH49200
+    conf: high
+  replacement_name:
+    v: HEPA Media Motor Filter
+    src: hoover-auto-catalogue
+    loc: store record 8487543308439, fit list
+    quote: HEPA Media Motor Filter
+    conf: high
+- kind: bag
+  name: HEPA media bags, ten-pack
+  part_number:
+    v: AH14010
+    conf: high
+    src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 265
+    quote: '                                                       HEPA Media Bag 10 Pack Part No. AH14010'
+- kind: filter
+  name: HEPA media final filter
+  part_number:
+    v: AH49000
+    conf: high
+    src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 248
+    quote: '                                                                                                                                                       maximum performance. Part No. AH49000.'
+parts:
+- name: 12" brush roll
+  category: brush_roll
+  part_number:
+    v: AH51000
+    src: hoover-auto-catalogue
+    loc: store record 8487525122199, fit list
+    quote: AH51000
+    conf: high
+  notes: 'Store title: 12" Brush Roll'
+- name: Compatible battery CH27280
+  category: battery
+  part_number:
+    v: CH27280
+    conf: high
+    src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 335
+    quote: ' CH27280       Hoover Commercial 40V 8Ah Battery'
+    note: Listed for use with the machine. Check the kit contents separately.
+- name: Compatible battery CH27312
+  category: battery
+  part_number:
+    v: CH27312
+    conf: high
+    src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 337
+    quote: ' CH27312       Hoover Commercial 40V 12Ah Battery   purchase. For an automated referral to authorized       any alleged defective product and make final           STRICT PRODUCTS LIABILITY OR ARISING FROM'
+    note: Listed for use with the machine. Check the kit contents separately.
+- name: Compatible battery CH28040V
+  category: battery
+  part_number:
+    v: CH28040V
+    conf: high
+    src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 339
+    quote: ' CH28040V      HVRPWR 40V 4Ah Battery'
+    note: Listed for use with the machine. Check the kit contents separately.
+- name: Compatible battery CH28280V
+  category: battery
+  part_number:
+    v: CH28280V
+    conf: high
+    src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 341
+    quote: ' CH28280V      HVRPWR 40V 8Ah Battery               this Warranty or the availability of warranty           or house calls. However, if you mail your product      PERMITTED BY APPLICABLE LAW, NO WARRANTIES'
+    note: Listed for use with the machine. Check the kit contents separately.
+- name: Compatible battery CH28312V
+  category: battery
+  part_number:
+    v: CH28312V
+    conf: high
+    src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 343
+    quote: ' CH28312V      HVRPWR 40V 12Ah Battery'
+    note: Listed for use with the machine. Check the kit contents separately.
+maintenance:
+- task: Rinse the final filter
+  steps:
+  - Rinse the HEPA final filter every two months. Check its pleats and replace the filter if they are damaged.
+  refs:
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 213
+    quote: 'WARNING: If appliance or charger is                    filtration bag in place.                                                                        HEPA MEDIA FINAL FILTER'
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 245
+    quote: If the thermal protector continues to activate         Remove old bag.                                                                                 Rinse HEPA Media Final Filter every 2 months.
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 246
+    quote: after following the above steps, your cleaner                                                                                                          Check for wear of media and replace if pleats
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 247
+    quote: needs servicing.                                                                                                                                       are damaged. Change filter regularly to maintain
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 248
+    quote: '                                                                                                                                                       maximum performance. Part No. AH49000.'
+- task: Discard used bags
+  steps:
+  - Fit a fresh bag in place of the used one. Do not wash or reuse the old bag, or run the vacuum without a bag.
+  refs:
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 255
+    quote: '                                                       Insert new bag.'
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 259
+    quote: '                                                       IMPORTANT: Do not clean old filter bag and'
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 261
+    quote: '                                                       reuse. Discard used filter bag. Do not vacuum'
+  - src: hoover-p4-961152318-r0-40vbrushlessupright-mnl-1
+    loc: line 262
+    quote: '                Check Brushroll                        without filter bag in place.'

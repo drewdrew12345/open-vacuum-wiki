@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: gtech-sw02
+brand: gtech
+name: Gtech SW02
+model_number:
+  v: SW02
+  src: gtech-uk-sw02-20261211
+  loc: line 224
+  quote: Storing your SW02 is simple. Just push the handle down, remove the duster, and store this compact sweeper wherever you need to.
+  conf: high
+  note: Line on the manufacturer page that names this model.
+type: sweeper
+type_basis:
+  v: Carpet Sweeper
+  src: gtech-uk-sw02-20261211
+  loc: page title
+  quote: Advanced Carpet Sweeper SW02
+  conf: high
+sources:
+- gtech-web-sw02-advanced-power-sweeper
+- gtech-uk-sw02-20261211
+status: stub
+family: gtech-sw02-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_kg:
+    v: 1.6
+    unit: kg
+    src: gtech-uk-sw02-20261211
+    loc: line 210
+    quote: We've kept the SW02 streamlined and lightweight at just 1.6kg. And with its low-profile, adjustable handle, you can easily reach underneath furniture for a thorough clean. Enjoy a straightforward steering system and move freely around your home.
+    conf: medium
+  voltage_v:
+    v: '7.4'
+    unit: V
+    src: gtech-web-sw02-advanced-power-sweeper
+    loc: line 232, model line 230
+    quote: Battery Voltage     7.4V
+    conf: high
+  charge_time_h:
+    v: '6'
+    unit: h
+    src: gtech-web-sw02-advanced-power-sweeper
+    loc: line 235, model line 230
+    quote: Charging Time     6 hours
+    conf: high
+  battery:
+    v: Rechargeable Li-Ion
+    src: gtech-web-sw02-advanced-power-sweeper
+    loc: line 233, model line 230
+    quote: Battery Type     Rechargeable Li-Ion
+    conf: high

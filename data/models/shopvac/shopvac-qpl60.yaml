@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-qpl60
+brand: shopvac
+family: shopvac-qpl60-family
+name: Shop-Vac QPL60
+model_number:
+  v: QPL60
+  src: shopvac-qpl60-parts-20261211
+  loc: line 54
+  quote: 'Model Number: QPL60'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-qpl60-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: QPL60'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-manualslib-vacuum-cleaner
+- shopvac-qpl60-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-qpl60-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 10 Gallon* 6.0 Peak HP** Industrial Wet/Dry Vac'
+    v: '10'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-qpl60-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 10 Gallon* 6.0 Peak HP** Industrial Wet/Dry Vac'
+    v: '6.0'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

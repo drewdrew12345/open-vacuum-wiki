@@ -1,0 +1,19 @@
+nilfisk:
+  label: Nilfisk
+  brand_words:
+  - Nilfisk
+  - Nilfisk-Advance
+  - Nilfisk-ALTO
+  needs: 'Coverage 1 (2026-11-10 ET; store folder nilfisk-coverage-2026-11-10/ is a UTC stamp): live www.nilfisk.com robots.txt HTTP 200 Allow: /; 16 OEM product pages filed as Tier C (US professional GD 5 / GD10 / GD930 PRO / VP300 / VP400 / VP500 / VU200 / VU500 12INCH / GU12H / CarpetMaster 112 / VL500 55 / ATTIX 30-01 PC / AERO 21-01 PC / GM 80 plus global consumer GM80 C / One Allergy). Coverage 2 (2026-11-13 ET; store folder nilfisk-coverage-2026-11-13/ is a UTC stamp): live global consumer PDPs add Bravo / Bright Home / Elite / One Pet Care / Perform Allergy / Perform Pet Care / Select / VP930 C2 HEPA / Meteor Classic / Easy 20VMAX / Quick 20VMAX / S1 Allergy / Buddy II 12 / Multi II 22 as Tier C (types unknown; Quick 20VMAX Handheld wording and the model name are in separate sentences, not one contiguous exact-model type quote). Magento central Performer/Supreme PDPs held (on-page heading mismatches URL/title). No machine-readable catalog configured (tools/crawl_brands.yaml not edited). web.archive.org robots.txt HTTP 599 treated as disallow-all (CDX/Wayback not fetched, not bypassed). Colour/voltage variants on the cited pages, ATTIX 33/44/50, AERO 26/31, Advance/Clarke, and Nilfisk-ALTO / Nilfisk-Advance IA titles held. Retailer specs never treated as validated. Discovery checklist -> Tier C only.'
+  checklist: tools/gap_checklists/nilfisk.yaml
+  type_map:
+  - re: backpack
+    type: backpack
+  - re: upright
+    type: upright
+  - re: stick
+    type: stick
+  - re: canister|cylinder
+    type: canister
+  - re: wet.?dry|wet and dry
+    type: wet_dry

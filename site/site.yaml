@@ -1,0 +1,7 @@
+# Site-wide build settings (read by site/build.py, tools/validate.py and tools/launch_check.py).
+# launch_mode: demo   -> local preview only. Pictures marked license: unlicensed-demo
+#                        (manufacturer/retailer photos used as placeholders) are allowed and shown
+#                        with a visible "demo placeholder, not licensed" badge.
+# launch_mode: public -> every unlicensed-demo picture must be removed or replaced first;
+#                        validate.py and tools/launch_check.py fail while any remain.
+launch_mode: public

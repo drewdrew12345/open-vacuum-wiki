@@ -1,0 +1,147 @@
+kind: model
+id: tineco-floor-one-switch-s7
+brand: tineco
+family: tineco-floor-one-switch-s7-series
+name: Tineco Floor One Switch S7 series
+model_number:
+  v: FLOOR ONE SWITCH S7
+  src: tineco-p4-cl2220-floor-one-switch-s7
+  loc: line 1
+  quote: ' FLOOR ONE SWITCH S7 SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Smart Cordless Floor Washer
+  src: tineco-p4-cl2220-floor-one-switch-s7
+  loc: lines 1 and 2
+  quote: ' FLOOR ONE SWITCH S7 SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 3900mAh
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 291
+    quote: '   Voltage                        25.2V     3900mAh Li-Ion'
+    conf: high
+  motor_power_w:
+    v: '250'
+    unit: W
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 293
+    quote: '   Rated Power                    250W'
+    conf: high
+  clean_tank_capacity:
+    v: '0.85'
+    unit: L
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 301
+    quote: '   CWT Capacity                   ~0.85L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.72'
+    unit: L
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 303
+    quote: '   DWT Capacity                   ~0.72L'
+    conf: high
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: tineco-us-floor-one-switch-s7-pdp-20261229
+    loc: lines 125 and 126, model line 69
+    quote: Charging Time 4.5H
+    conf: high
+  sound_dba:
+    v: '76'
+    unit: dB(A)
+    src: tineco-us-floor-one-switch-s7-pdp-20261229
+    loc: lines 131 and 132, model line 69
+    quote: Noise 76dB(A)
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 291
+    quote: '   Voltage                        25.2V     3900mAh Li-Ion'
+    v: '25.2'
+    conf: high
+    unit: V
+  runtime_min:
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 295
+    quote: '   Running Time                   Floor Washer: 28~40 mins/Vacuum Cleaner: 25~65 mins'
+    v: 'Floor Washer: 28~40 mins/Vacuum Cleaner: 25~65 mins'
+    conf: high
+    unit: min
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 465
+    quote: '                                 Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  standard_fit:
+    src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 1162
+    quote: '     HEPA Filter'
+    v: HEPA Filter
+    conf: high
+parts:
+- category: brush_roll
+  name: Replacement brush roller
+  replacement_name:
+    v: Tineco FLOOR ONE S7 Pro/Floor One i6 Stretch/ SWITCH S6 STRETCH/S7 Flashdry/S6 Stretch Lite/Stretch S6/switch S7 Replacement Brush Roller
+    conf: high
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8681480454306
+    quote: Tineco FLOOR ONE S7 Pro/Floor One i6 Stretch/ SWITCH S6 STRETCH/S7 Flashdry/S6 Stretch Lite/Stretch S6/switch S7 Replacement Brush Roller
+    note: Tineco Canada lists FLOOR ONE SWITCH S7 in the compatible models for this roller. Check the part number on your machine before ordering.
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Let it cool, then restart as the manual describes (p.31).
+  refs:
+  - src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 1266
+    quote: '                                  2. Auto protection for overheating 2. Restart after cooling down'
+maintenance:
+- task: Clean the dry filter and maintain the roller
+  steps:
+  - Grasp both sides of the dry filter and pull upwards. Rinse it, then let it dry completely before returning it to the dirty tank lid. Replace the brush roller every eight months.
+  refs:
+  - src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 1005
+    quote: Dry Filter & Waste Separator
+  - src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 1006
+    quote: '                                     Grasp recessed area on each side of the dry filter and pull'
+  - src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 1007
+    quote: '                                     upward. Rinse under running water and must be completely'
+  - src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 1009
+    quote: '                                     dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2220-floor-one-switch-s7
+    loc: line 1094
+    quote: '     • To maintain optimal performance, replace the brush roller every 8 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2220-floor-one-switch-s7
+- tineco-us-floor-one-switch-s7-pdp-20261229
+- tineco-ca-store-rollers-20261230
+status: partial
+aliases:
+- v: Switch S7
+  src: tineco-us-floor-one-switch-s7-pdp-20261229
+  loc: line 89
+  quote: From kitchen grease to bathroom water stains, FLOOR ONE SWITCH S7 tackles every mess, every scene, every time.
+  conf: medium
+  note: "Short form of FLOOR ONE SWITCH S7."

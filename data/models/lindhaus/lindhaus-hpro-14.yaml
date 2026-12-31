@@ -1,0 +1,133 @@
+kind: model
+id: lindhaus-hpro-14
+brand: lindhaus
+family: lindhaus-hpro
+name: Lindhaus HPro 14in (03 14 07)
+model_number:
+  v: 03 14 07
+  src: lindhaus-hpro-manual
+  loc: line 13
+  quote: '      03 14 07   CARPET CLEANER 14”      V. 120 / 60            U.S.A.'
+  conf: high
+type: upright
+subtype: commercial
+region: US
+variants: []
+specs:
+  voltage_v:
+    src: lindhaus-hpro-manual
+    loc: line 13
+    quote: '      03 14 07   CARPET CLEANER 14”      V. 120 / 60            U.S.A.'
+    v: '120'
+    conf: high
+    unit: V
+    note: US version.
+consumables:
+- kind: filter
+  name: Internal filter
+  type_code: null
+  bag_type: null
+  interval: null
+  replacement_name:
+    src: lindhaus-hpro-manual
+    loc: line 661
+    quote: HPH 5    Internal filter                    HPH 39   Foam motor filter
+    v: Internal filter
+    conf: high
+- kind: filter
+  name: Exhaust microfilter
+  type_code: null
+  bag_type: null
+  interval: null
+  replacement_name:
+    src: lindhaus-hpro-manual
+    loc: line 665
+    quote: HPH 9    Dusting brush support              HPH 43   Exhaust microfilter
+    v: Exhaust microfilter
+    conf: high
+- kind: filter
+  name: Foam motor filter
+  type_code: null
+  bag_type: null
+  interval: null
+  replacement_name:
+    src: lindhaus-hpro-manual
+    loc: line 661
+    quote: HPH 5    Internal filter                    HPH 39   Foam motor filter
+    v: Foam motor filter
+    conf: high
+- kind: belt
+  name: Timing belt
+  type_code: null
+  bag_type: null
+  interval: null
+  replacement_name:
+    src: lindhaus-hpro-manual
+    loc: line 713
+    quote: ' HP 104     Joint pin slide               HP 126     Timing belt                            HP 145      Rear rubber wheel'
+    v: Timing belt
+    conf: high
+- kind: filter
+  name: Motor protection filter
+  type_code: null
+  bag_type: null
+  interval: null
+  replacement_name:
+    src: lindhaus-hpro-manual
+    loc: line 709
+    quote: ' HP 101     Lens set led covers           HP 119     Motor protection filter                HP 141      Spring stop plate'
+    v: Motor protection filter
+    conf: high
+- kind: filter
+  name: Foam intermediate filter
+  replacement_name:
+    src: lindhaus-hpro-manual
+    loc: line 657
+    quote: HPH 1    Bag housing cover                  HPH 36   Foam intermediate filter
+    v: Foam intermediate filter
+    conf: high
+- kind: filter
+  name: Valve filter
+  replacement_name:
+    src: lindhaus-hpro-manual
+    loc: line 667
+    quote: HPH 12   Valve filter                       HPH 45   Switch button
+    v: Valve filter
+    conf: high
+- kind: bag
+  name: Lindhaus paper bag
+  standard_fit:
+    src: lindhaus-hpro-manual
+    loc: line 461
+    quote: '                       original Lindhaus paper bag.                    sacco filtro originale Lindhaus              Lindhaus Staubbeutel benutzen.          qu’un sac original Lindhaus soit en      bolsa original de Lindhaus.'
+    v: Lindhaus paper bag
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Replace the electrostatic exhaust filter
+  steps:
+  - Replace the exhaust filter every fifth bag change, or sooner in very dusty conditions.
+  refs:
+  - src: lindhaus-hpro-manual
+    loc: line 492
+    quote: '     The electrostatic exhaust filter          Il filtro elettrostatico blocca le       Zweck dieses Filters ist es, Staub der   Ce filtre retient les particules fines    El filtro electrostático coge'
+  - src: lindhaus-hpro-manual
+    loc: line 496
+    quote: '     electrostatic exhaust filter is located   carbone prodotta dal motore. Il          Traggriff und sollte nach jedem          filtre tous les cinq changements de       de la manija y debe cambiarse'
+  - src: lindhaus-hpro-manual
+    loc: line 498
+    quote: '     Replace the filter every fifth time       sotto l’impugnatura di trasporto.        gereinigt werden (häufiger bei sehr      des conditions de travail                 muy polvorientos debe cambiarse'
+  - src: lindhaus-hpro-manual
+    loc: line 499
+    quote: '     you change the bag (more often in         Sostituire il microfiltro ogni 5a        staubigen Reinigungsanwendungen).        particulièrement poussiéreuses).          más a menudo). Para sustituir el'
+  - src: lindhaus-hpro-manual
+    loc: line 500
+    quote: '     very dusty applications). To replace      sostituzione del sacco di carta (più                                              Pour le changer:                          filtro electrostático:'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- lindhaus-hpro-manual
+status: stub
+todo:
+- "Lindhaus calls this commercial upright a “carpet cleaner.” It is a dry vacuum."

@@ -1,0 +1,118 @@
+kind: model
+tier: A
+id: dreame-u10
+brand: dreame
+name: Dreame U10
+model_number:
+  v: U10
+  src: dreame-u10-manual-20261218
+  loc: line 1
+  quote: '             U10'
+  conf: high
+  retrieved: '2026-12-18'
+type: stick
+type_basis:
+  v: Cordless Stick Vacuum
+  src: dreame-u10-manual-20261218
+  loc: lines 1 and 2
+  quote: '             U10'
+  conf: high
+  retrieved: '2026-12-18'
+sources:
+- dreame-u10-manual-20261218
+- dreame-auto-catalogue
+status: stub
+family: dreame-u10-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: dreame-u10-manual-20261218
+    loc: line 425
+    quote: '                                                             cyclone system and pre-filter at least'
+    v: pre-filter
+    conf: high
+- kind: filter
+  name: Vacuum filter
+  standard_fit:
+    src: dreame-u10-manual-20261218
+    loc: line 446
+    quote: Cleaning the Filter
+    v: Filter
+    conf: high
+maintenance:
+- task: Maintain the filters
+  steps:
+  - Clean the cyclone assembly and pre-filter at least every three to four months. Clean the main filter every four to six months using clean water without detergent.
+  refs:
+  - src: dreame-u10-manual-20261218
+    loc: line 425
+    quote: '                                                             cyclone system and pre-filter at least'
+  - src: dreame-u10-manual-20261218
+    loc: line 426
+    quote: '                                                             once every 3 to 4 months.'
+  - src: dreame-u10-manual-20261218
+    loc: line 447
+    quote: It is recommended to clean the filter once
+  - src: dreame-u10-manual-20261218
+    loc: line 448
+    quote: every 4 to 6 months.
+  - src: dreame-u10-manual-20261218
+    loc: line 469
+    quote: '  1. Only use clean water to wash the filter.       Fig. E-16'
+  - src: dreame-u10-manual-20261218
+    loc: line 470
+    quote: '     Do not use detergent.'
+specs:
+  motor_power_w:
+    src: dreame-u10-manual-20261218
+    loc: line 498
+    quote: '         Rated Power                310 W'
+    v: '310'
+    conf: high
+    unit: W
+  voltage_v:
+    src: dreame-u10-manual-20261218
+    loc: line 501
+    quote: '                                 25.2 V                                V2315-7S1P-SCA/'
+    v: '25.2'
+    conf: high
+    unit: V
+  charge_time_h:
+    src: dreame-u10-manual-20261218
+    loc: line 505
+    quote: '                           approximately 3 hours       Nominal'
+    v: '3'
+    conf: high
+    unit: h
+    note: Approximate.
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: ZD012M300065EU
+    src: dreame-u10-manual-20261218
+    loc: line 262
+    quote: '         • Only use the original charger (Model ZD012M300065EU). Failing to do so may cause'
+    conf: high
+  notes: EU charger model. Check the regional version on your charger.
+- name: Battery pack
+  category: battery
+  replacement_name:
+    v: V2315-7S1P-SCA
+    src: dreame-u10-manual-20261218
+    loc: line 264
+    quote: '         • Only use the approved battery type (Model V2315-7S1P-SCA/V2315-7S1P-01). Failing'
+    conf: high
+  notes: The guide lists two approved battery models. Match the label on the original pack.
+- name: Battery pack
+  category: battery
+  replacement_name:
+    v: V2315-7S1P-01
+    src: dreame-u10-manual-20261218
+    loc: line 264
+    quote: '         • Only use the approved battery type (Model V2315-7S1P-SCA/V2315-7S1P-01). Failing'
+    conf: high
+  notes: The guide lists two approved battery models. Match the label on the original pack.

@@ -1,0 +1,75 @@
+kind: model
+tier: B
+id: eureka-neu653
+brand: eureka
+name: Eureka FlexReach NEU653
+model_number:
+  v: NEU653
+  src: eureka-auto-neu653
+  loc: line 216
+  quote: FlexReach NEU653
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-neu653
+  loc: lines 216 and 214
+  quote: FlexReach NEU653
+  conf: medium
+  method: spec_table
+  retrieved: '2026-11-02'
+  note: "Eureka gives conflicting descriptions of the NEU653. Its specifications say upright, but the same product page also describes a stick vacuum."
+region: US
+specs:
+  dust_cup_capacity:
+    v: '2'
+    unit: L
+    src: eureka-auto-neu653
+    loc: lines 223 and 224, model line 216
+    quote: Dust Cup Capacity 2 L
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: eureka-auto-neu653
+    loc: lines 225 and 226, model line 216
+    quote: Power Cord Length 30 ft
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  hose_length_ft:
+    v: '9.84'
+    unit: ft
+    src: eureka-auto-neu653
+    loc: lines 227 and 228, model line 216
+    quote: Hose length 9.84ft
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Model Name
+  value: FlexReach Lightweight Upright Vacuum Cleaner for Carpet and Hard Floor
+- label: Suction Power
+  value: 192AW
+- label: Maximum Watts (w)
+  value: 960 watts
+- label: Air outlet filter
+  value: H13 HEPA HEPA (activated carbon layer)
+- label: Product Dimensions (in) W*D*H
+  value: 11.26"L x 13.78"W x 44.13"H
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-neu653
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU653
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu653
+- eureka-web-flexreach-neu653
+status: stub

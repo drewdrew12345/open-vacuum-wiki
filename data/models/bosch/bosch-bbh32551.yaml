@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: bosch-bbh32551
+brand: bosch
+name: Bosch BBH32551 Serie 4 Akku-Staubsauger Flexxo 25.2V Weiß
+model_number:
+  v: BBH32551
+  src: bosch-bbh32551-spec-fr-20261211
+  loc: line 57
+  quote: BBH32551
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbh32551-spec-fr-20261211
+  loc: lines 57 and 11
+  quote: BBH32551
+  conf: high
+sources:
+- bosch-de-bbh32551
+- bosch-bbh32551-spec-fr-20261211
+status: stub
+family: bosch-bbh32551-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '25.2'
+    unit: V
+    conf: high
+    quote: '- Voltage : 25.2 V'
+    src: bosch-bbh32551-spec-fr-20261211
+    loc: line 68
+  sound_dba:
+    v: '81'
+    unit: dB
+    conf: high
+    quote: '                                                                                 Niveau sonore: .........................................................81 dB(A) re 1 pW'
+    src: bosch-bbh32551-spec-fr-20261211
+    loc: line 32
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '55'
+    unit: min
+    conf: high
+    quote: '                                                                                 Autonomie maximale2: ..............................................................55 min'
+    src: bosch-bbh32551-spec-fr-20261211
+    loc: line 34
+    note: Maximum run time applies only without a powered accessory attached.
+  weight_kg:
+    v: '4.0'
+    unit: kg
+    conf: high
+    note: Net weight.
+    quote: '                                                                                 Poids net: .................................................................................. 4.0 kg'
+    src: bosch-bbh32551-spec-fr-20261211
+    loc: line 26
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bbh32551-spec-fr-20261211
+    loc: line 79
+  battery:
+    src: bosch-bbh32551-spec-fr-20261211
+    loc: line 19
+    quote: '                                                                                 Type de batterie: ........................................................................ Li-Ion'
+    v: Li-Ion
+    conf: high
+  charge_time_h:
+    src: bosch-bbh32551-spec-fr-20261211
+    loc: line 81
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h
+  dimensions:
+    v: 1150x265x180 mm
+    src: bosch-de-bbh32551
+    loc: lines 48 and 49, model line 18
+    quote: Abmessungen des Gerätes (H x B x T) 1150x265x180 mm
+    conf: high

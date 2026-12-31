@@ -1,0 +1,81 @@
+kind: model
+tier: B
+id: numatic-hvb160
+brand: numatic
+name: Numatic Henry Cordless HVB160
+model_number:
+  v: HVB160
+  src: numatic-auto-hvb160
+  loc: JSON-LD
+  quote: 'title: Henry Cordless HVB160'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: cylinder vacuum
+  src: numatic-auto-hvb160
+  loc: page data (post excerpt)
+  quote: Complete cordless cleaning convenience from the UK’s most popular cylinder vacuum with up to 30mins runtime per battery.
+  conf: high
+  method: data_layer
+  retrieved: '2026-11-02'
+  note: "the page's own excerpt; 'cylinder vacuum' is the UK term for a canister (the breadcrumb category 'Vacuums' names no type). Requoted in truth audit 16"
+region: UK/EU
+specs:
+  dimensions:
+    v: 320 mm x 340 mm x 320 mm
+    src: numatic-auto-hvb160
+    loc: spec table
+    quote: 'Dimensions: 320 mm x 340 mm x 320 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-hvb160
+    loc: spec table
+    quote: 'Filter Type: Tritex'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '30'
+    unit: min
+    src: numatic-auto-hvb160
+    loc: spec table
+    quote: 'Runtime: Lo 30 mins / Hi 20 mins'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "Lo setting; the same row prints 'Hi 20 mins'"
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: numatic-auto-hvb160
+    loc: spec table
+    quote: 'Recharge Time: 100% = 3.5 Hour'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Power
+  value: 1 x 36 V
+- label: Suction
+  value: 1200 mm
+- label: Airflow
+  value: 20 l/s
+- label: Capacity
+  value: 6 L
+- label: Vacuum Motor
+  value: 1 x 250 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/henry-cordless-hvb160/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HVB160
+sources:
+- numatic-auto-hvb160
+status: partial

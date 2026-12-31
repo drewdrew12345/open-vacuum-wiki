@@ -1,0 +1,107 @@
+kind: model
+tier: A
+id: bissell-35799
+brand: bissell
+name: BISSELL Proheat 2X Revolution Pet Carpet Cleaner 35799
+model_number:
+  v: '35799'
+  conf: high
+  quote: Model No. 35799
+  src: bissell-wb-35799-20241112030128
+  loc: line 17
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wb-35799-20241112030128
+  loc: line 17 and title
+  quote: Model No. 35799
+  conf: high
+subtype: upright_extractor
+sources:
+- bissell-auto-sitemap
+- bissell-wb-35799-20241112030128
+- bissell-35799-guide-20261229-25
+status: stub
+family: bissell-35799-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '22'
+    unit: ft
+    src: bissell-wb-35799-20241112030128
+    loc: lines 39 and 40, model line 55
+    quote: Power Cord Length 22'
+    conf: high
+  motor_current_a:
+    v: '6.8'
+    unit: A
+    src: bissell-wb-35799-20241112030128
+    loc: lines 41 and 42, model line 55
+    quote: Power Rating 6.8 Amps
+    conf: high
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: bissell-wb-35799-20241112030128
+    loc: lines 49 and 50, model line 55
+    quote: Hose Length 7'
+    conf: high
+  cleaning_width_in:
+    v: '11'
+    unit: in
+    src: bissell-wb-35799-20241112030128
+    loc: lines 63 and 64, model line 55
+    quote: Cleaning Path Width 11"
+    conf: high
+  clean_tank_capacity:
+    v: '1'
+    unit: gal
+    src: bissell-wb-35799-20241112030128
+    loc: lines 67 and 68, model line 55
+    quote: Clean Tank Capacity 1 Gal
+    conf: high
+  weight_lb:
+    v: '17.5'
+    unit: lb
+    src: bissell-wb-35799-20241112030128
+    loc: lines 70 and 71, model line 55
+    quote: Weight 17.5 lbs
+    conf: high
+consumables:
+- kind: belt
+  name: Flat belt
+  standard_fit:
+    src: bissell-35799-guide-20261229-25
+    loc: line 352
+    quote: '    1. Unplug machine and remove       3. Lay machine on its back.                         6. If the flat belt is broken,'
+    v: flat belt
+    conf: high
+- kind: belt
+  name: Gear belt
+  standard_fit:
+    src: bissell-35799-guide-20261229-25
+    loc: line 357
+    quote: '                                       4. If the gear belt is broken'
+    v: gear belt
+    conf: high
+maintenance:
+- task: Rinse the nozzle
+  steps:
+  - Turn the machine off and unplug it. Lift the accessory hose door to take the nozzle off. Rinse the nozzle and clear debris with the clean-out tool.
+  refs:
+  - src: bissell-35799-guide-20261229-25
+    loc: line 62
+    quote: • Do not leave appliance when it is plugged in. Unplug of dust, lint, hair, and anything that may reduce • Use only BISSELL® cleaning formulas intended
+  - src: bissell-35799-guide-20261229-25
+    loc: line 63
+    quote: '  from outlet when not in use and before servicing.      air flow.                                                for use with this appliance to prevent internal'
+  - src: bissell-35799-guide-20261229-25
+    loc: line 325
+    quote: ' 1. Turn machine OFF. Pull the                 2. Rinse the nozzle. Use the                  3. Align nozzle from bottom'
+  - src: bissell-35799-guide-20261229-25
+    loc: line 326
+    quote: ' accessory hose door up to                     clean out tool to unclog debris.              and rotate to snap into place.'
+  - src: bissell-35799-guide-20261229-25
+    loc: line 327
+    quote: ' remove nozzle.'

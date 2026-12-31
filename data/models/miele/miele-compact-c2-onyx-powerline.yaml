@@ -1,0 +1,92 @@
+kind: model
+tier: C
+id: miele-compact-c2-onyx-powerline
+brand: miele
+name: Miele Compact C2 Onyx PowerLine - SDAE0
+model_number:
+  v: Compact C2 Onyx PowerLine
+  src: miele-fs-10015290-20261118
+  loc: p.1
+  quote: Compact C2 Onyx PowerLine - SDAE0
+  conf: high
+  note: 'Shared Product type SDAE0 is a body code, not a unique model number. Exact sheet line: "Product type                                       SDAE0".'
+type: unknown
+region: US
+variants:
+- label: Obsidian Black
+  number:
+    v: '10015290'
+    src: miele-fs-10015290-20261118
+    loc: line 10
+    quote: '                                         Manufacturer material number                       10015290'
+    conf: high
+  color:
+    v: Obsidian Black
+    src: miele-fs-10015290-20261118
+    loc: line 21
+    quote: '                                         Color                                              Obsidian Black'
+    conf: high
+  ean:
+    v: '4002515536582'
+    src: miele-fs-10015290-20261118
+    loc: line 12
+    quote: '                                         EAN number                                         4002515536582'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean FJM
+  type_code:
+    v: FJM
+    src: miele-fs-10015290-20261118
+    loc: line 37
+    quote: '                                         FilterBag type                                     HyClean FJM'
+    conf: high
+  bag_type: null
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: AirClean filter
+    src: miele-fs-10015290-20261118
+    loc: line 40
+    quote: '                                         Exhaust filter                                     AirClean filter'
+    conf: high
+parts:
+- name: Parquet brush Twister
+  category: floor_tool
+  part_number:
+    v: SBB 300-3
+    src: miele-fs-10015290-20261118
+    loc: line 55
+    quote: '                                         Parquet brush Twister SBB 300-3                    •'
+    conf: high
+  notes: standard accessory (data sheet)
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015290-20261118
+    loc: line 52
+    quote: '                                         Upholstery nozzle                                  •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015290-20261118
+    loc: line 53
+    quote: '                                         Crevice nozzle                                     •'
+- name: Dust brush
+  standard: true
+  ref:
+    src: miele-fs-10015290-20261118
+    loc: line 54
+    quote: '                                         Dust brush                                         •'
+inherit_from_family: false
+sources:
+- miele-fs-10015290
+- miele-fs-10015290-20261118
+status: partial

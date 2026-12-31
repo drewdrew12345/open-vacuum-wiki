@@ -1,0 +1,76 @@
+kind: model
+tier: A
+id: bosch-bbh22454
+brand: bosch
+name: Bosch BBH22454
+model_number:
+  v: BBH22454
+  src: bosch-bbh22454-spec-fr-20261211
+  loc: line 32
+  quote: BBH22454
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbh22454-spec-fr-20261211
+  loc: lines 32 and 5
+  quote: BBH22454
+  conf: high
+specs:
+  weight_kg:
+    v: 3.2
+    unit: kg
+    src: bosch-bbh22454-spec-fr-20261211
+    loc: line 65
+    quote: '- Poids net : 3.2 kg'
+    conf: high
+  runtime_min:
+    v: '50'
+    unit: min
+    conf: high
+    quote: '- Grande autonomie : jusqu''à 50 min'
+    src: bosch-bbh22454-spec-fr-20261211
+    loc: line 61
+  dust_cup_capacity:
+    v: '0.3'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.3 l'
+    src: bosch-bbh22454-spec-fr-20261211
+    loc: line 64
+  battery:
+    src: bosch-bbh22454-spec-fr-20261211
+    loc: line 59
+    quote: '- Batteries NiMH longue durée'
+    v: NiMH
+    conf: high
+  charge_time_h:
+    src: bosch-bbh22454-spec-fr-20261211
+    loc: line 63
+    quote: '- Temps de charge : 12-16 heures'
+    v: 12-16
+    conf: high
+    unit: h
+  voltage_v:
+    src: bosch-bbh22454-spec-fr-20261211
+    loc: line 31
+    quote: Aspirateur rechargeable, Readyy'y 24V, Bleu
+    v: '24'
+    conf: high
+    unit: V
+sources:
+- bosch-manua-ls-vacuum-cleaners-p11
+- bosch-bbh22454-spec-fr-20261211
+status: stub
+family: bosch-bbh22454-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bbh22454-spec-fr-20261211
+    loc: line 50
+    quote: '- Filtre lavable'
+    v: Filtre lavable
+    conf: high

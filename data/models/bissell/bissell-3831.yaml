@@ -1,0 +1,95 @@
+kind: model
+tier: A
+id: bissell-3831
+brand: bissell
+name: BISSELL Crosswave Hard Floor Expert 3831
+model_number:
+  v: '3831'
+  conf: high
+  quote: Model No. 3831
+  src: bissell-wb-3831-20250524150552
+  loc: line 18
+type: wet_clean
+subtype: wet_dry_hard_floor
+sources:
+- bissell-auto-sitemap
+- bissell-wb-3831-20250524150552
+- bissell-guide-73-8b6daf5049-20261230
+status: stub
+family: bissell-3831-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wb-3831-20250524150552
+    loc: lines 22 and 23, model line 36
+    quote: Power Cord Length 25'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: bissell-wb-3831-20250524150552
+    loc: lines 24 and 25, model line 36
+    quote: Power Rating 120V
+    conf: high
+  dirty_tank_capacity:
+    v: '580'
+    unit: ml
+    src: bissell-wb-3831-20250524150552
+    loc: lines 42 and 43, model line 36
+    quote: Dirty Tank Capacity 580 ml
+    conf: high
+  clean_tank_capacity:
+    v: '750'
+    unit: ml
+    src: bissell-wb-3831-20250524150552
+    loc: lines 44 and 45, model line 36
+    quote: Clean Tank Capacity 750 ml
+    conf: high
+  weight_lb:
+    v: '8.8'
+    unit: lb
+    src: bissell-wb-3831-20250524150552
+    loc: lines 51 and 52, model line 36
+    quote: Weight 8.8 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 246
+    quote: ' 4. Remove filter from lid. Open    5. Wash filter in warm water         6. Rinse the bottom of the'
+    v: filter
+    conf: high
+  interval:
+    src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 249
+    quote: '                                    Replace every 3 months.'
+    v: 3 months
+    conf: high
+maintenance:
+- task: Wash the filter after each use
+  steps:
+  - Clear the screen and wash the filter with warm water and mild detergent. Let the parts air-dry for 24 hours before use. Fit a new filter every three months.
+  refs:
+  - src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 246
+    quote: ' 4. Remove filter from lid. Open    5. Wash filter in warm water         6. Rinse the bottom of the'
+  - src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 247
+    quote: ' screen and remove debris.          and mild detergent. Clean            tank cover to remove wet'
+  - src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 248
+    quote: '                                    and dry filter after each use.       debris.'
+  - src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 249
+    quote: '                                    Replace every 3 months.'
+  - src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 254
+    quote: ' 7. Let parts air dry for 24        8. Reinstall brush roll following    9. Insert bottom of tank first.'
+  - src: bissell-guide-73-8b6daf5049-20261230
+    loc: line 255
+    quote: ' hours before next use.             steps on page 3. Reinstall filter,   Pivot top toward the machine'

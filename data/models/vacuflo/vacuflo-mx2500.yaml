@@ -1,0 +1,51 @@
+kind: model
+id: vacuflo-mx2500
+brand: vacuflo
+family: vacuflo-mx2500
+name: VACUFLO MX2500 (120 V)
+model_number:
+  v: MX2500
+  src: vacuflo-mx2500-manual
+  quote: "             MX2500 (120 volt)   22100\t\t          N/A"
+  conf: high
+  loc: line 38
+type: central
+subtype: power_unit
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: vacuflo-mx2500-manual
+    quote: "             MX2500 (120 volt)   22100\t\t          N/A"
+    conf: high
+    loc: line 38
+consumables:
+- kind: bag
+  name: Disposable bag
+  part_number:
+    src: vacuflo-mx2500-manual
+    loc: line 200
+    quote: • Do not operate without a disposable bag (PN# 80150) in place.
+    v: '80150'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wipe down the power unit
+  steps:
+  - Use a clean, dry cloth on the outside of the power unit. Do not use liquid cleaners or water.
+  refs:
+  - src: vacuflo-mx2500-manual
+    loc: line 202
+    quote: • The exterior of the power unit can be wiped with a clean, dry cloth. Do
+  - src: vacuflo-mx2500-manual
+    loc: line 203
+    quote: '  not use liquid cleaners or water as an electrical shock may occur.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vacuflo-mx2500-manual
+status: stub
+todo: []

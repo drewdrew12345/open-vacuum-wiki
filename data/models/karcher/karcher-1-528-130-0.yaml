@@ -1,0 +1,136 @@
+kind: model
+tier: A
+id: karcher-1-528-130-0
+brand: karcher
+name: Kärcher NT 22/1 Ap Bp L 1.528-130.0
+model_number:
+  v: 1.528-130.0
+  src: karcher-de-15281300-20261211
+  quote: 'Bestellnummer: 1.528-130.0'
+  conf: medium
+  loc: line 49
+type: wet_dry
+sources:
+- karcher-int-15281300
+- karcher-de-15281300-20261211
+- karcher-accessory-24450310-de-20261230
+- karcher-accessory-24450330-de-20261230
+- karcher-accessory-24450650-de-20261230
+- karcher-accessory-28891340-de-20261230
+- karcher-accessory-28893120-de-20261230
+- karcher-accessory-54070050-de-20261230
+- karcher-accessory-69020740-de-20261230
+- karcher-accessory-69074690-de-20261230
+status: stub
+family: karcher-1-528-130-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  sound_dba:
+    v: '70'
+    unit: dB(A)
+    src: karcher-de-15281300-20261211
+    loc: line 57, model line 49
+    quote: Schalldruckpegel (dB(A))     70
+    conf: high
+  airflow_ls:
+    v: '57'
+    unit: l/s
+    src: karcher-de-15281300-20261211
+    loc: line 58, model line 49
+    quote: Luftmenge (l/s)     57
+    conf: high
+  motor_power_w:
+    v: '575'
+    unit: W
+    src: karcher-de-15281300-20261211
+    loc: line 60, model line 49
+    quote: Nennleistungsaufnahme (W)     575
+    conf: high
+  weight_kg:
+    v: '8.8'
+    unit: kg
+    src: karcher-de-15281300-20261211
+    loc: line 70, model line 49
+    quote: Gewicht ohne Zubehör (kg)     8.8
+    conf: high
+  tank_capacity_gal:
+    v: '22'
+    unit: L
+    src: karcher-int-15281300
+    loc: line 135, model line 119
+    quote: Container capacity (l)       22
+    conf: high
+  dimensions:
+    v: 401 x 372 x 499
+    unit: mm
+    src: karcher-int-15281300
+    loc: line 152, model line 119
+    quote: Dimensions (L × W × H) (mm)       401 x 372 x 499
+    conf: high
+parts:
+- name: Battery Power, 36/50
+  category: battery
+  part_number:
+    v: 2.445-031.0
+    src: karcher-accessory-24450310-de-20261230
+    loc: line 59, device list 1.528-130.0
+    quote: 'Bestellnummer: 2.445-031.0'
+    conf: high
+- name: Battery Power fast charger, 36 V
+  category: electrical
+  part_number:
+    v: 2.445-033.0
+    src: karcher-accessory-24450330-de-20261230
+    loc: line 59, device list 1.528-130.0
+    quote: 'Bestellnummer: 2.445-033.0'
+    conf: high
+- name: Battery Power starter kit, 36/50
+  category: electrical
+  part_number:
+    v: 2.445-065.0
+    src: karcher-accessory-24450650-de-20261230
+    loc: line 59, device list 1.528-130.0
+    quote: 'Bestellnummer: 2.445-065.0'
+    conf: high
+- name: Clip 2.0 and bayonet 2.0 suction hose, DN 35, 2.5 m
+  category: hose
+  part_number:
+    v: 2.889-134.0
+    src: karcher-accessory-28891340-de-20261230
+    loc: line 48, device list 1.528-130.0
+    quote: 'Bestellnummer: 2.889-134.0'
+    conf: high
+- name: New to old clip adapter, DN 35
+  category: attachment
+  part_number:
+    v: 2.889-312.0
+    src: karcher-accessory-28893120-de-20261230
+    loc: line 48, device list 1.528-130.0
+    quote: 'Bestellnummer: 2.889-312.0'
+    conf: high
+- name: Clip to cone adapter, DN 35
+  category: attachment
+  part_number:
+    v: 5.407-005.0
+    src: karcher-accessory-54070050-de-20261230
+    loc: line 48, device list 1.528-130.0
+    quote: 'Bestellnummer: 5.407-005.0'
+    conf: high
+- name: Chrome-plated steel tube, DN 35, 505 mm
+  category: wand
+  part_number:
+    v: 6.902-074.0
+    src: karcher-accessory-69020740-de-20261230
+    loc: line 48, device list 1.528-130.0
+    quote: 'Bestellnummer: 6.902-074.0'
+    conf: high
+consumables:
+- kind: bag
+  name: Fleece filter bags, 5 per pack
+  part_number:
+    v: 6.907-469.0
+    src: karcher-accessory-69074690-de-20261230
+    loc: line 48, device list 1.528-130.0
+    quote: 'Bestellnummer: 6.907-469.0'
+    conf: high

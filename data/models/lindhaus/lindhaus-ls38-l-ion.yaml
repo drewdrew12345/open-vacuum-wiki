@@ -1,0 +1,111 @@
+kind: model
+tier: B
+id: lindhaus-ls38-l-ion
+brand: lindhaus
+name: Lindhaus LS38 L-ion
+model_number:
+  v: LS38 L-ion
+  src: lindhaus-gap-ls38-l-ion
+  loc: og:title
+  quote: 'title: LS38 L-ion - Lindhaus'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-03'
+  note: model name as printed in the title of the manufacturer's own page
+type: upright
+subtype: commercial
+type_basis:
+  v: Upright
+  src: lindhaus-gap-ls38-l-ion
+  loc: JSON-LD BreadcrumbList
+  quote: 'breadcrumb: Upright vacuums cleaners'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-03'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  water_lift_in:
+    v: '25.6'
+    unit: in H2O
+    src: lindhaus-gap-ls38-l-ion
+    loc: spec table
+    quote: 'Water lift: 25.6 inH2O'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  airflow_cfm:
+    v: '32'
+    unit: CFM
+    src: lindhaus-gap-ls38-l-ion
+    loc: spec table
+    quote: 'Air flow: 32 CFM'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  bag_capacity:
+    v: '1'
+    unit: gal
+    src: lindhaus-gap-ls38-l-ion
+    loc: spec table
+    quote: 'Bag capacity (three-layer microfibre bag): 1 gal'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  cleaning_width_in:
+    v: '15'
+    unit: in
+    src: lindhaus-gap-ls38-l-ion
+    loc: spec table
+    quote: 'Working width - vacuum: 15 in'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+listed_attributes:
+- label: Working capacity
+  value: 10764 ft²/h
+- label: Rotafil high-efficiency suction motor
+  value: 270 W
+- label: 3M Filtrate exhaust microfilter
+  value: Standard
+- label: Brush-rollers n./ rotation speed
+  value: 2/2000 rpm
+- label: Working time on floor
+  value: 50 min
+- label: Working time on carpet
+  value: 40 min
+- label: Battery recharging time
+  value: 90 min
+- label: Battery L-ion
+  value: 36-6 V/Ah
+- label: Filtration level
+  value: 99,97% at 0,3 μm
+- label: Soft start and electronic overload control
+  value: Standard
+- label: Working width - brush
+  value: 13.8 in
+- label: Battery check with charge level indicator
+  value: Standard
+- label: Full bag indicator
+  value: Standard
+- label: Automatic shut-off for low battery
+  value: Standard
+- label: Noise level
+  value: 68,8 dB(A)
+- label: Insulation class
+  value: III
+- label: Total net weight
+  value: 16,7 (with batt) lbs
+- label: Dimensions WxLxH
+  value: 15x17x5.5 in
+- label: Weight on handle
+  value: 0.22 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/ls38-l-ion/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - LS38 L-ion
+sources:
+- lindhaus-gap-ls38-l-ion
+status: partial

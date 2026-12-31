@@ -1,0 +1,149 @@
+kind: model
+tier: A
+id: bissell-36984
+brand: bissell
+name: BISSELL SpotClean
+model_number:
+  v: '36984'
+  conf: high
+  quote: Model Number 36984
+  src: bissell-au-36984-20261211
+  loc: line 131
+type: carpet_cleaner
+sources:
+- bissell-au-products-p3
+- bissell-au-36984-20261211
+- bissell-36984-guide-20261230-66
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-36984-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '330'
+    unit: W
+    src: bissell-au-36984-20261211
+    loc: lines 184 and 185, model line 179
+    quote: Wattage 330w
+    conf: high
+  clean_tank_capacity:
+    v: '1.1'
+    unit: L
+    src: bissell-au-36984-20261211
+    loc: lines 190 and 191, model line 179
+    quote: Water Tank Capacity 1.1L
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-36984-20261211
+    loc: lines 186 and 187, model line 179
+    quote: Power Cord Length 4.5M
+    conf: high
+  weight_kg:
+    v: '3.86'
+    unit: kg
+    src: bissell-au-36984-20261211
+    loc: lines 188 and 189, model line 179
+    quote: Weight 3.86KG
+    conf: high
+parts:
+- name: Clean tank
+  category: solution_tank
+  part_number:
+    v: '1621603'
+    src: bissell-au-products-p3
+    loc: store record 6962822152341, fit list
+    quote: '1621603'
+    conf: high
+  notes: 'Store title: Clean Tank for SpotClean with Switch Power Button'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1636058'
+    src: bissell-au-products-p2
+    loc: store record 5428946894997, fit list
+    quote: '1636058'
+    conf: high
+  notes: 'Store title: SpotClean Hose Assembly'
+maintenance:
+- task: Empty the tank and release the tools
+  steps:
+  - Pull the tank top to the right and remove the plug. Pour carefully because water can also drain from the center. Close the plug and secure the tank.
+  - Press the release at the grip. Pull the tool straight off without twisting it.
+  refs:
+  - src: bissell-36984-guide-20261230-66
+    loc: line 326
+    quote: '     To remove the Dirty Water Tank simply                      Pull tab to remove plug from tank.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 327
+    quote: '     pull the top of the tank to the right.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 335
+    quote: '      Carefully empty Dirty Water Tank, as                   Close the tank plug and return tank to'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 336
+    quote: '      some water may potentially enter/                      unit. Ensure tank is secure before use.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 337
+    quote: '      drain from center Float Stack.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 347
+    quote: '     To disconnect the cleaning tools from                  the button on top of the tool and slide its'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 348
+    quote: '     the hose grip, push down on the button                 front off the tool base. Rinse under water'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 349
+    quote: '     and pull straight off. (Do NOT twist tool              and return to tool.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 350
+    quote: '     to remove it.)'
+- task: Rinse the float assembly
+  steps:
+  - Turn the assembly counterclockwise to release it from the dirty water tank. Rinse away debris and air dry. Check that the float is in place before refitting.
+  refs:
+  - src: bissell-36984-guide-20261230-66
+    loc: line 372
+    quote: '                          The Float Stack                                         Float Stack Cap'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 373
+    quote: '                          can be removed                                          and Float Stack'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 374
+    quote: '                          from the Dirty                                          from the Dirty'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 375
+    quote: '                          Water Tank for                                          Water Tank.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 376
+    quote: '                          cleaning. Turn it'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 377
+    quote: '                          counter-clockwise'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 378
+    quote: '                          to remove it.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 384
+    quote: '                       Rinse with water'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 385
+    quote: '                       until all debris is'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 386
+    quote: '                       removed and let air'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 387
+    quote: '                       dry.'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 392
+    quote: '                                                       Return the Float Stack to the Dirty Water'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 393
+    quote: '                                                       Tank. Ensure float is installed before'
+  - src: bissell-36984-guide-20261230-66
+    loc: line 394
+    quote: '                                                       returning it to the Dirty Water Tank.'

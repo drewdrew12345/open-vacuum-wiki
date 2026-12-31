@@ -1,0 +1,210 @@
+kind: model
+tier: A
+id: hoover-uh71300v
+brand: hoover
+name: Hoover WindTunnel Cord Rewind Pro Upright Vacuum UH71300V
+model_number:
+  v: UH71300V
+  conf: high
+  quote: UH71300V
+  src: hoover-us-uh71300v-20261211
+  loc: line 325
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: hoover-auto-uh71300v
+  loc: line 328 and title
+  quote: UH71300V
+  conf: high
+region: US
+listed_attributes:
+- label: Vacuum Mode
+  value: 'Yes'
+- label: Dirt Path
+  value: Center Dirt Path
+- label: Tools Included
+  value: Crevice Tool,Extension Wand ,Pivoting Dusting Brush,Upholstery Tool
+- label: WindTunnel Technology
+  value: 'Yes'
+- label: Cyclonic Action
+  value: Dual Cyclonic Air System
+- label: Scatter Guard
+  value: 'Yes'
+- label: Surface Type
+  value: Carpet and Rugs
+- label: Wheel Type
+  value: Standard
+- label: Safety Rated
+  value: ETL
+- label: Grip Type
+  value: D-Shaped Handle
+- label: Handle
+  value: Fixed
+- label: Handle Material
+  value: Plastic
+- label: Onboard Tools
+  value: All Tools On Board
+- label: Ready to Use Hose
+  value: 'Yes'
+- label: Wand
+  value: 'Yes'
+- label: Wand Type
+  value: Plastic
+- label: Brush Speed
+  value: One - Speed
+- label: Brushroll Window
+  value: 'Yes'
+- label: Dry Nozzle Brush Type
+  value: Standard Brushroll
+- label: Removable Brushes
+  value: 'Yes'
+- label: Wand Style
+  value: Telescopic
+- label: Number of Cyclones
+  value: '2'
+- label: Auto Cord Rewind
+  value: 'Yes'
+- label: Number of Motors
+  value: '1'
+- label: Assembled Unit Depth
+  value: 13 In
+- label: Assembled Unit Height
+  value: 44 In
+- label: Assembled Unit Width
+  value: 13.5 In
+- label: Bagless
+  value: 'Yes'
+- label: Dirt Cup
+  value: Bottom Release
+- label: Hose Type
+  value: Stretch
+- label: Height Adjustment
+  value: 5 Level
+- label: Color
+  value: Black
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/windtunnel-cord-rewind-pro-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UH71300V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-uh71300v
+- hoover-us-uh71300v-20261211
+- hoover-uh71300-manual
+status: stub
+family: hoover-uh71300v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '13.5'
+    unit: in
+    src: hoover-us-uh71300v-20261211
+    loc: line 368, model line 325
+    quote: Cleaning Path13.5 In
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: hoover-us-uh71300v-20261211
+    loc: line 392, model line 325
+    quote: Cord Length25 Ft
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: hoover-us-uh71300v-20261211
+    loc: line 393, model line 325
+    quote: Hose Length8 Ft
+    conf: high
+  motor_current_a:
+    v: '10'
+    unit: A
+    src: hoover-auto-uh71300v
+    loc: line 397, model line 328
+    quote: Motor Amps10 Amps
+    conf: high
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '304087001'
+    src: hoover-us-uh71300v-20261211
+    loc: line 410
+    quote: 'Filter Type/Part #304087001'
+    conf: high
+    note: "US listing."
+maintenance:
+- task: Rinse the washable filter
+  steps:
+  - Under normal use, clean at least every two months. Unplug the vacuum and pull the tab to remove the washable filter.
+  - Rinse for two minutes or until the water runs clear. Squeeze out excess water. Allow 24 hours for complete drying. Refit with the tab facing out.
+  refs:
+  - src: hoover-uh71300-manual
+    loc: line 134
+    quote: '                                                                                                   RINSABLE FILTER: HOW TO CLEAN                     PART #440005573'
+  - src: hoover-uh71300-manual
+    loc: line 140
+    quote: '                                                                                                   performance, filters should be cleaned at'
+  - src: hoover-uh71300-manual
+    loc: line 141
+    quote: '                                                                                                   least every two months under normal use.'
+  - src: hoover-uh71300-manual
+    loc: line 171
+    quote: '                                                    of personal injury - Unplug before cleaning    Pull tab to remove rinsable filter. Rinse with'
+  - src: hoover-uh71300-manual
+    loc: line 175
+    quote: '                                                    or servicing. Do not use vacuum without dirt   water for two minutes or until water runs                                                                                               A'
+  - src: hoover-uh71300-manual
+    loc: line 176
+    quote: '                                                    cup or filters in place.                       clear. Then squeeze out excess water. Allow'
+  - src: hoover-uh71300-manual
+    loc: line 179
+    quote: '                                                   This product contains no serviceable parts.     24 hours for filter to dry completely. Replace'
+  - src: hoover-uh71300-manual
+    loc: line 180
+    quote: '                                                                                                   filter, tab side out.'
+  - src: hoover-uh71300-manual
+    loc: line 201
+    quote: '                                                                                                   dry completely before replacing                                                              Remove the bottom cover (B). Clean out any'
+- task: Tap debris out of the exhaust filter
+  steps:
+  - Unplug the cleaner. Pull the frame out by the lip of the filter door. Tap loose dirt into the trash.
+  - Do not rinse or wash the HEPA media filter.
+  refs:
+  - src: hoover-uh71300-manual
+    loc: line 132
+    quote: '                                                   into place.                                     the vacuum in the upright position before         EXHAUST FILTER: HOW TO CLEAN'
+  - src: hoover-uh71300-manual
+    loc: line 133
+    quote: '                                                   TO CLEAN STAIRS:                                removing the dirt cup.                            (Exact filter may vary by model)                                                      E'
+  - src: hoover-uh71300-manual
+    loc: line 147
+    quote: Wand and slide into tool storage area on  Use the Hose and Turbo Tool (Tool varies per                                                               With fingers under filter door lip, pull filter
+  - src: hoover-uh71300-manual
+    loc: line 150
+    quote: left back side of vacuum and place Turbo           model) for stair cleaning.                                                                        frame (A) out and away from vacuum body.
+  - src: hoover-uh71300-manual
+    loc: line 151
+    quote: '                                                                                                                                                     Hold filter over a trash receptacle and tap out'
+  - src: hoover-uh71300-manual
+    loc: line 154
+    quote: '                                                                                                                                                     dirt and debris.                                                                  G'
+  - src: hoover-uh71300-manual
+    loc: line 171
+    quote: '                                                    of personal injury - Unplug before cleaning    Pull tab to remove rinsable filter. Rinse with'
+  - src: hoover-uh71300-manual
+    loc: line 175
+    quote: '                                                    or servicing. Do not use vacuum without dirt   water for two minutes or until water runs                                                                                               A'
+  - src: hoover-uh71300-manual
+    loc: line 197
+    quote: '                                                                                                   locked in position.                               IMPORTANT:                 DO NOT'
+  - src: hoover-uh71300-manual
+    loc: line 199
+    quote: '                                                                                                   IMPORTANT:                                        RINSE OR WASH THE FILTER MADE WITH                                            B'
+  - src: hoover-uh71300-manual
+    loc: line 200
+    quote: '                                                                                                                                  Allow filter to HEPA MEDIA.'

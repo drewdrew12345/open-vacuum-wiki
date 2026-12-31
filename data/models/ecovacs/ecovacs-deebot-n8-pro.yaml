@@ -1,0 +1,94 @@
+kind: model
+id: ecovacs-deebot-n8-pro
+brand: ecovacs
+family: ecovacs-deebot-n8
+name: ECOVACS DEEBOT N8 PRO (DLN11)
+model_number:
+  v: DLN11
+  src: ecovacs-n8-pro-manual
+  loc: line 706
+  quote: ' Model                                                                              DLN11'
+  conf: high
+type: robot
+region: AU
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Sponge Filter
+  standard_fit:
+    src: ecovacs-n8-pro-manual
+    loc: line 406
+    quote: '  Sponge Filter/ High Efficiency Filter                 Once per week                                      Every 3-6 months'
+    v: Sponge Filter
+    conf: high
+  interval:
+    src: ecovacs-n8-pro-manual
+    loc: line 406
+    quote: '  Sponge Filter/ High Efficiency Filter                 Once per week                                      Every 3-6 months'
+    v: 3-6 months
+    conf: high
+- kind: filter
+  name: High Efficiency Filter
+  standard_fit:
+    src: ecovacs-n8-pro-manual
+    loc: line 406
+    quote: '  Sponge Filter/ High Efficiency Filter                 Once per week                                      Every 3-6 months'
+    v: High Efficiency Filter
+    conf: high
+  interval:
+    src: ecovacs-n8-pro-manual
+    loc: line 406
+    quote: '  Sponge Filter/ High Efficiency Filter                 Once per week                                      Every 3-6 months'
+    v: 3-6 months
+    conf: high
+- kind: mop_pad
+  name: Disposable Mopping Pad
+  standard_fit:
+    src: ecovacs-n8-pro-manual
+    loc: line 396
+    quote: '       Disposable Mopping Pad                            After each use                                 Replace after each use'
+    v: Disposable Mopping Pad
+    conf: high
+  interval:
+    src: ecovacs-n8-pro-manual
+    loc: line 396
+    quote: '       Disposable Mopping Pad                            After each use                                 Replace after each use'
+    v: after each use
+    conf: high
+- kind: mop_pad
+  name: Washable Mopping Pad
+  standard_fit:
+    src: ecovacs-n8-pro-manual
+    loc: line 398
+    quote: '       Washable Mopping Pad                              After each use                                    Every 50 washes'
+    v: Washable Mopping Pad
+    conf: high
+  interval:
+    src: ecovacs-n8-pro-manual
+    loc: line 398
+    quote: '       Washable Mopping Pad                              After each use                                    Every 50 washes'
+    v: Every 50 washes
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Follow the filter and brush schedule
+  steps:
+  - Service both filters and the main brush weekly. Replace the filters every three to six months and the main brush every six to twelve months.
+  refs:
+  - src: ecovacs-n8-pro-manual
+    loc: line 394
+    quote: '              Robot Part                           Maintenance Frequency                               Replacement Frequency'
+  - src: ecovacs-n8-pro-manual
+    loc: line 404
+    quote: '              Main Brush                                Once per week                                     Every 6-12 months'
+  - src: ecovacs-n8-pro-manual
+    loc: line 406
+    quote: '  Sponge Filter/ High Efficiency Filter                 Once per week                                      Every 3-6 months'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-n8-pro-manual
+status: stub
+todo: []

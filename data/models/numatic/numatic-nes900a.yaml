@@ -1,0 +1,112 @@
+kind: model
+tier: B
+id: numatic-nes900a
+brand: numatic
+name: Numatic NES900A
+model_number:
+  v: NES900A
+  src: numatic-auto-nes900a
+  loc: page title
+  quote: NES900A
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Industrial Vacuums
+  src: numatic-auto-nes900a
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > Industrial Vacuums > NES900A'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Industrial Vacuums' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-nes900a
+    loc: line 153, heading line 151, page title
+    quote: Power Cord      10 m
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '25'
+    unit: kg
+    src: numatic-auto-nes900a
+    loc: line 154, heading line 151, page title
+    quote: Weight      25 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 490 mm x 800 mm x 880 mm
+    src: numatic-auto-nes900a
+    loc: line 157, heading line 151, page title
+    quote: Dimensions      490 mm x 800 mm x 880 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Microtex
+    src: numatic-auto-nes900a
+    loc: line 158, heading line 151, page title
+    quote: Filter Type      Microtex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 40 L
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/nes900a/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NES900A
+sources:
+- numatic-auto-nes900a
+status: partial
+consumables:
+- kind: bag
+  name: HepaFlo bags (listed accessory)
+  part_number:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: '604019'
+    retrieved: '2026-11-02'
+    src: numatic-auto-nes900a
+    v: '604019'
+  replacement_name:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists these HepaFlo bags as accessories. It describes MicroFlo bags for fine dust.
+    quote: NVM-4BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-nes900a
+    v: NVM-4BH HepaFlo Filter Bags
+  type_code:
+    conf: high
+    loc: accessory card 6877
+    method: data_layer
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    quote: NVM-4BH HepaFlo Filter Bags
+    retrieved: '2026-11-02'
+    src: numatic-auto-nes900a
+    v: NVM-4BH

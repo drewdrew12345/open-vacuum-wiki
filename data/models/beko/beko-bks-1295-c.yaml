@@ -1,0 +1,109 @@
+kind: model
+tier: A
+id: beko-bks-1295-c
+brand: beko
+name: Beko BKS 1295 C
+model_number:
+  v: BKS 1295 C
+  src: beko-oem-bks-1295-c
+  loc: line 8
+  quote: BKS 1295 C
+  conf: medium
+type: stick
+type_basis:
+  v: Çubuk Süpürge
+  src: beko-oem-bks-1295-c
+  loc: lines 8 and 2
+  quote: BKS 1295 C
+  conf: medium
+sources:
+- beko-oem-bks-1295-c
+status: stub
+family: beko-bks-1295-c-family
+inherit_from_family: false
+specs:
+  motor_power_w:
+    v: '800'
+    unit: W
+    src: beko-oem-bks-1295-c
+    loc: line 159
+    quote: '4. Toz haznesi                                                              Nominal güç      : 800 W'
+    conf: high
+    note: Nominal input.
+  voltage_v:
+    v: 220-240
+    unit: V
+    src: beko-oem-bks-1295-c
+    loc: line 160
+    quote: '5. Fırça                                                                    Besleme gerilimi: 220-240 V~, 50/60 Hz'
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: beko-oem-bks-1295-c
+    loc: line 162
+    quote: '                                                                            Toz hacmi        : 1L'
+    conf: high
+  sound_dba:
+    v: '80'
+    unit: dB(A)
+    src: beko-oem-bks-1295-c
+    loc: line 348
+    quote: ' G   Ses güç seviyesi:(dBA)                                           80 dB(A) re 1pW'
+    conf: high
+    note: Sound power level.
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    v: HEPA Filtre
+    src: beko-oem-bks-1295-c
+    loc: line 251
+    quote: '             HEPA Filtre'
+    conf: high
+maintenance:
+- task: Empty the dust cup and wash the HEPA filter
+  steps:
+  - Release the dust cup, lift out the HEPA filter by its handle and empty the cup.
+  - Tap the top of the filter against a hard surface to loosen the dust, then wash it.
+  - Let the filter dry completely before refitting it. Keep it away from heaters and hair dryers.
+  refs:
+  - src: beko-oem-bks-1295-c
+    loc: line 243
+    quote: 1. Toz haznesi çıkarma düğmesine (3) basın ve toz
+  - src: beko-oem-bks-1295-c
+    loc: line 246
+    quote: '   haznesini (4) çıkarın.                                          UYARI: Filtreler kuruduktan sonra'
+  - src: beko-oem-bks-1295-c
+    loc: line 247
+    quote: 2. Toz haznesinin (4) içinde bulunan HEPA filtreyi,                yerlerine yerleştirin.
+  - src: beko-oem-bks-1295-c
+    loc: line 248
+    quote: '   tutma yerinden çekerek çıkarın.'
+  - src: beko-oem-bks-1295-c
+    loc: line 264
+    quote: 3. Toz haznesini çöpe boşaltın.
+  - src: beko-oem-bks-1295-c
+    loc: line 252
+    quote: '                                                      1. HEPA filtreyi sert bir zemine üst tarafından'
+  - src: beko-oem-bks-1295-c
+    loc: line 253
+    quote: '                                                         vurarak silkeledikten sonra yıkayın.'
+  - src: beko-oem-bks-1295-c
+    loc: line 254
+    quote: '                                                      2. Yıkadıktan sonra HEPA filtreyi kurumaya bırakın.'
+  - src: beko-oem-bks-1295-c
+    loc: line 231
+    quote: '             UYARI: Cihazı temizlemek için                         UYARI: Filtreleri kurutmak için saç'
+  - src: beko-oem-bks-1295-c
+    loc: line 233
+    quote: ' A           kesinlikle benzin, solvent, aşındırıcı                kurutma makinesi, soba vb. sıcak'
+  - src: beko-oem-bks-1295-c
+    loc: line 234
+    quote: '             temizleyiciler, metal nesneler veya                   hava veren cihazlar kullanmayın.'
+  - src: beko-oem-bks-1295-c
+    loc: line 235
+    quote: '             sert fırçalar kullanmayın.                            UYARI: Filtreleri tam olarak'
+  - src: beko-oem-bks-1295-c
+    loc: line 239
+    quote: '                                                                   kurumadan yerine takmayın, aksi'

@@ -1,0 +1,122 @@
+kind: model
+tier: A
+id: bissell-3878h
+brand: bissell
+name: BISSELL QuickWash PowerBrush
+model_number:
+  v: 3878H
+  conf: high
+  quote: Model Number 3878H
+  src: bissell-au-3878h-20261211
+  loc: line 100
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-3878h-20261211
+- bissell-3878h-guide-20261230-76
+status: stub
+region: AU
+family: bissell-3878h-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '600'
+    unit: W
+    src: bissell-au-3878h-20261211
+    loc: lines 135 and 136, model line 100
+    quote: Wattage 600w
+    conf: high
+  clean_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-3878h-20261211
+    loc: lines 141 and 142, model line 100
+    quote: Water Tank Capacity 3.7L
+    conf: high
+  cord_length_ft:
+    v: '6'
+    unit: m
+    src: bissell-au-3878h-20261211
+    loc: lines 137 and 138, model line 100
+    quote: Power cord length 6m
+    conf: high
+consumables:
+- kind: filter
+  name: Red filter
+  standard_fit:
+    v: red filter
+    conf: high
+    src: bissell-3878h-guide-20261230-76
+    loc: line 343
+    quote: ' from the red filter.                          clean brush roll cover.                       aligns with slot on brush roll'
+maintenance:
+- task: Clean the float and nozzle
+  steps:
+  - Switch off and unplug. Lift out the dirty tank, empty it and unscrew the bottom ring. Rinse debris from the float.
+  - Align the arrow with the tank notch and twist the ring to lock it. Lift the nozzle off and rinse or wipe it.
+  - Wipe the red filter and brush cover with a cloth. Align the nozzle with the slot in the cover as you refit it.
+  refs:
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 317
+    quote: ' 1. Turn OFF and unplug             2. Empty dirty water tank.         3. Unscrew ring at bottom of'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 318
+    quote: ' machine. Pull dirty water tank                                        tank to remove float stack.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 319
+    quote: ' up and away to remove.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 324
+    quote: ' 4. Clean and rinse debris from     5. After cleaning, align arrow     6. Pull the nozzle upward and'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 325
+    quote: ' float to prevent dirty water       on float with tank’s notch.        away from the machine. Rinse'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 326
+    quote: ' tank overflow and maintain         Twist ring to lock in place.       or wipe it clean.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 327
+    quote: ' seal integrity.                    Ensure alignment to prevent'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 328
+    quote: '                                    water leakage.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 342
+    quote: ' 7. Use a cloth to remove debris               8. Use a cloth to thoroughly                  9. Reinstall nozzle, ensuring it'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 343
+    quote: ' from the red filter.                          clean brush roll cover.                       aligns with slot on brush roll'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 344
+    quote: '                                                                                             cover.'
+- task: Change the brush belt
+  steps:
+  - Unplug the machine after switching it off. Remove the seven Phillips screws and belt cover.
+  - Lift out the brush roll. Slip the belt off the track and motor shaft. Fit the new belt to the shaft and the brush track.
+  - Seat the roll, line up the mount with the screw posts and replace the cover and seven screws.
+  refs:
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 365
+    quote: ' 1. Turn OFF and unplug                        2. Remove belt cover.                         3. Pull brush roll out and'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 366
+    quote: ' machine. Use a Phillips-head                                                                remove belt from track.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 367
+    quote: ' screwdriver to remove 7 screws.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 372
+    quote: ' 4. Pull belt off of motor shaft.              5. Wrap new belt around                       6. Put belt on brush roll'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 373
+    quote: '                                               motor shaft.                                  track. Put brush roll back into'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 374
+    quote: '                                                                                             position.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 379
+    quote: ' 7. Align brush roll mount to                  8. Reposition belt cover.                     9. Reinstall 7 screws.'
+  - src: bissell-3878h-guide-20261230-76
+    loc: line 380
+    quote: ' screw posts.'

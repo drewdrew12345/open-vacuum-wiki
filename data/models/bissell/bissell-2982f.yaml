@@ -1,0 +1,124 @@
+kind: model
+tier: A
+id: bissell-2982f
+brand: bissell
+name: BISSELL Stain Eraser Turbo
+model_number:
+  v: 2982F
+  conf: high
+  quote: Model Number 2982F
+  src: bissell-au-2982f-20261211
+  loc: line 102
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-2982f-20261211
+- bissell-2982f-guide-20261230-50
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-2982f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '236'
+    unit: ml
+    src: bissell-au-2982f-20261211
+    loc: lines 262 and 263, model line 251
+    quote: Water tank capacity 236ml
+    conf: high
+  runtime_min:
+    v: '20'
+    unit: min
+    src: bissell-au-2982f-20261211
+    loc: line 103, model line 102
+    quote: Run Time 20 mins
+    conf: high
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: bissell-au-2982f-20261211
+    loc: lines 256 and 257, model line 251
+    quote: Recharge time 4.5 Hours
+    conf: high
+maintenance:
+- task: Rinse the lens and roller
+  steps:
+  - Pull out the formula tank and release the suction lens at the top. Stand the cleaner upright on a flat surface and unlatch the roller cover.
+  - Lift out the roller by its handle. Rinse the pieces and let them dry before refitting.
+  refs:
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 505
+    quote: 1. Remove the Formula Tank                                         2. Release the Removable                           3. Sit machine upright on a
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 506
+    quote: by grabbing the sides and                                          Suction Lens by raising the                        flat surface. Pull the latch on
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 507
+    quote: pulling outward.                                                   latch at the top and pulling                       the Brush Roll Cover Plate to
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 508
+    quote: '                                                                   outward.                                           open. Grab the brush by its'
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 509
+    quote: '                                                                   Note: Be sure to empty the                         handle and pull out.'
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 532
+    quote: 4. Rinse all components and                                        5. Sit machine upright.                            6. Replace Brush Roll Cover
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 533
+    quote: allow to dry. See steps for                                        Replace the Brush Roll by                          Plate by first sliding into the top
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 534
+    quote: “Removing & Emptying the                                           carefully lining up the opposite                   and then rotating downward
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 535
+    quote: Dirty Water Tank” on page 8.                                       end as shown.                                      until “clicked” into place.
+- task: Store the machine empty
+  steps:
+  - Drain the dirty tank first. Avoid laying the cleaner on its side with water in the tank. Choose a dry, protected location.
+  refs:
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 580
+    quote: Before storing your machine, ensure the Dirty Water Tank is empty. Machine should not be left on its
+  - src: bissell-2982f-guide-20261230-50
+    loc: line 581
+    quote: side with water in the Dirty Water Tank. Store your machine in a protected, dry area.
+parts:
+- name: Pet scrub brush
+  category: attachment
+  part_number:
+    v: '1624555'
+    src: bissell-au-products-p2
+    loc: store record 8176384606452, fit list
+    quote: '1624555'
+    conf: high
+  notes: 'Store title: Pet Scrub Brush for Stain Eraser Turbo 2982F'
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '1625816'
+    src: bissell-au-products-p2
+    loc: store record 8176375496948, fit list
+    quote: '1625816'
+    conf: high
+  notes: 'Store title: Brush Roll for Stain Eraser Turbo'
+- name: Dirt tank assembly
+  category: recovery_tank
+  part_number:
+    v: '1624549'
+    src: bissell-au-products-p2
+    loc: store record 8175468904692, fit list
+    quote: '1624549'
+    conf: high
+  notes: 'Store title: Dirt Tank Assembly for Stain Eraser Turbo'
+- name: Clean tank assembly
+  category: solution_tank
+  part_number:
+    v: '1625814'
+    src: bissell-au-products-p2
+    loc: store record 8175467397364, fit list
+    quote: '1625814'
+    conf: high
+  notes: 'Store title: Clean Tank Assembly for Stain Eraser Turbo'

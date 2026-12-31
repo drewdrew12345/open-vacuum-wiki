@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: jonr-ed12-pro
+brand: jonr
+name: JONR ED12 Pro
+model_number:
+  v: ED12 Pro
+  conf: high
+  quote: JONR ED12 Pro Hot-Water Wet Dry Vacuum, 15,000Pa Self-Cleaning Hard Floor Cleaner
+  src: jonr-ed12-series-20261224
+  loc: line 87
+type: wet_clean
+type_basis:
+  v: Wet Dry
+  conf: high
+  quote: JONR ED12 Pro Hot-Water Wet Dry Vacuum, 15,000Pa Self-Cleaning Hard Floor Cleaner
+  src: jonr-ed12-series-20261224
+  loc: line 87
+maintenance:
+- task: Clean the dirty water tank and filter
+  steps:
+  - Pour out the dirty water and rinse the tank. Remove the filter from the lid, rinse thoroughly and leave it to dry.
+  refs:
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 473
+    quote: 3.Vierta el agua sucia desde el lado del                      4.Instale el tanque de agua sucia de
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 474
+    quote: tanque de agua sucia y enjuáguelo                             nuevo en la máquina. Escuchará un
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 475
+    quote: bien.                                                         sonido de clic una vez que esté
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 476
+    quote: Retire el ﬁltro de la cubierta del tanque                     instalado correctamente.
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 477
+    quote: de agua sucia, enjuáguelo bien y déjelo                       (Cuando instale el tanque de agua
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 478
+    quote: secar.                                                        sucia, se recomienda sostener el
+- task: Clean the roller and suction opening
+  steps:
+  - Clean and dry the roller after each use. Remove any hair left after self-cleaning. If residue remains, repeat the cycle or remove the roller and rinse it.
+  - Wipe the suction opening with a damp cloth. Do not rinse it.
+  refs:
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 500
+    quote: '        Si encuentra manchas residuales en la boquilla de succión, límpielas con un paño húmedo. No'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 501
+    quote: '        enjuague con agua.'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 502
+    quote: '        Se recomienda limpiar el cepillo rodillo y dejarlo secar después de cada uso para mantenerlo'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 503
+    quote: '        limpio.'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 519
+    quote: '                       3.Si todavía hay cabellos u otros objetos enredados en el'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 520
+    quote: '                       cepillo rodillo después de la autolimpieza, elimínelos.'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 521
+    quote: '                       Para la limpieza de suciedad pesada (como salsa de tomate,'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 522
+    quote: '                       salsa de soya, etc.), si todavía hay residuos de suciedad en el'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 523
+    quote: '                       cepillo rodillo después de la autolimpieza, puede realizar otra'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 524
+    quote: '                       autolimpieza o retirar el cepillo rodillo para enjuagarlo con'
+  - src: jonr-ed12-pro-manual-20261230
+    loc: line 525
+    quote: '                       agua.'
+sources:
+- jonr-ed12-pro-manual-20261230
+- jonr-ed12-series-20261224
+status: stub
+family: jonr-ed12-pro-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  suction_pa:
+    v: 15,000
+    unit: Pa
+    conf: high
+    quote: JONR ED12 Pro Hot-Water Wet Dry Vacuum, 15,000Pa Self-Cleaning Hard Floor Cleaner
+    src: jonr-ed12-series-20261224
+    loc: line 87
+    note: JONR identifies the 15,000 Pa figure as suction on line 88. The catalog gives no test conditions.
+  self_cleaning:
+    v: true
+    conf: high
+    quote: JONR ED12 Pro Hot-Water Wet Dry Vacuum, 15,000Pa Self-Cleaning Hard Floor Cleaner
+    src: jonr-ed12-series-20261224
+    loc: line 87

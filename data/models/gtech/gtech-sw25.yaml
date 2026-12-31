@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: gtech-sw25
+brand: gtech
+name: Gtech SW25
+model_number:
+  v: SW25
+  src: gtech-wayback-sw25-manual
+  loc: line 240
+  quote: SW25 Cordless Power Sweeper with a
+  conf: high
+type: sweeper
+type_basis:
+  v: Cordless Power Sweeper
+  src: gtech-wayback-sw25-manual
+  loc: line 240
+  quote: SW25 Cordless Power Sweeper with a
+  conf: high
+sources:
+- gtech-wayback-sw25-manual
+status: stub
+family: gtech-sw25-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  battery:
+    v: 6V DC 800mAh
+    src: gtech-wayback-sw25-manual
+    loc: line 40
+    quote: '      Battery type                                  6V DC 800mAh'
+    conf: high
+    note: Sweeper battery. The charger output is a different row and is not stored.
+  voltage_v:
+    v: 6
+    src: gtech-wayback-sw25-manual
+    loc: line 40
+    quote: '      Battery type                                  6V DC 800mAh'
+    conf: high
+    unit: V
+    note: Battery voltage.
+  runtime_min:
+    src: gtech-wayback-sw25-manual
+    loc: line 39
+    quote: '      Unit operating cycle with full battery        up to 45 minutes (dependent on ﬂoor surface)'
+    v: '45'
+    conf: high
+    unit: min
+    note: Up to this time on a full charge, depending on the floor surface.
+  charge_time_h:
+    src: gtech-wayback-sw25-manual
+    loc: line 41
+    quote: '      Charging period for fully discharge battery   4 hours'
+    v: '4'
+    conf: high
+    unit: h
+  sound_dba:
+    src: gtech-wayback-sw25-manual
+    loc: line 44
+    quote: '      Sound level                                   75dB(A)'
+    v: '75'
+    conf: high
+    unit: dB
+  weight_kg:
+    src: gtech-wayback-sw25-manual
+    loc: line 45
+    quote: '      Weight                                        1.3Kg'
+    v: '1.3'
+    conf: high
+    unit: kg
+maintenance:
+- task: Clear the brush bar and edge wheel
+  steps:
+  - Remove tangled hair and fibers from the brush bar and edge wheel.
+  refs:
+  - src: gtech-wayback-sw25-manual
+    loc: line 229
+    quote: 5   Remove any hair, fibre and dust from the          1 Empty the Dust Tray.
+  - src: gtech-wayback-sw25-manual
+    loc: line 230
+    quote: '    Edge Wheel and Brush Bar.                         2 Remove any build-up of hair or fibre from'

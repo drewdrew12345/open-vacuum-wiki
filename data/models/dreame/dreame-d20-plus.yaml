@@ -1,0 +1,366 @@
+kind: model
+tier: A
+family: dreame-d20-plus-family
+inherit_from_family: false
+id: dreame-d20-plus
+brand: dreame
+name: Dreame D20 Plus Robot Vacuum
+model_number:
+  v: D20 Plus
+  src: dreame-gap-products-json
+  loc: store record 14780042117492
+  quote: Dreame D20 Plus Robot Vacuum
+  conf: medium
+  note: "US product name. The US regulatory code is unconfirmed."
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-gap-products-json
+  loc: store record 14780042117492
+  quote: Dreame D20 Plus Robot Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 13.8 × 13.8 × 3.8in
+    src: dreame-auto-d20-plus
+    loc: line 832, model line 831
+    quote: Robot Vacuum Dimensions  13.8 × 13.8 × 3.8in
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '7.7'
+    unit: lb
+    src: dreame-auto-d20-plus
+    loc: line 834, model line 831
+    quote: Robot Vacuum Weight  7.7 lbs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '13000'
+    unit: Pa
+    src: dreame-auto-d20-plus
+    loc: line 836, model line 831
+    quote: Maximum Suction  13,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-d20-plus
+    loc: line 845, model line 831
+    quote: Battery Capacity  5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  water_tank_capacity:
+    v: '350'
+    unit: ml
+    src: dreame-auto-d20-plus
+    loc: line 840, model line 831
+    quote: Water Tank Capacity  350ml
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: D20 Plus
+- label: Base Siation Dimensions
+  value: 17.3 × 11.7 × 17.8in
+- label: Base Station Weight
+  value: 8.6 lbs
+- label: Extending Side Brush
+  value: ×
+- label: Main Brush Type
+  value: HyperStream Detangling DuoBrush
+- label: Mop Type
+  value: Detachable Mop Pad
+- label: Dust Box Capacity
+  value: 500ml
+- label: Dust Bag Capacity
+  value: 5L
+- label: Third-Party Voice Control
+  value: √
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/d20-plus-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - D20 Plus
+maintenance:
+- task: Wash the mop pad and drain the tank
+  steps:
+  - These care steps follow Dreame’s European 220–240 V manual. Remove the tank and pad holder. Wash the pad with plain water after each use and let it dry fully before fitting it again. Replace the pad every 3 to 6 months.
+  - Empty unused water regularly. Keep the tank out of direct sunlight.
+  - If water comes out slowly or unevenly, clear the small air hole in the filler cap.
+  refs:
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 227
+    quote: '     Note:                                                                Mop pad                       After each use           Every 3 to 6 months             Cliff sensors'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 253
+    quote: '     • Wash the mop pad after each use, and regularly empty the'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 254
+    quote: '         water tank of unused water.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 265
+    quote: '     1. Remove the water tank and the mop pad holder.              then press it into place.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 268
+    quote: '     2. Remove and clean the mop pad with water only,           Fig. F-2'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 89
+    quote: '     • Do not wipe the robot or the base station with a wet cloth or rinse them with any liquid. After cleaning'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 91
+    quote: '       washable parts, fully dry the parts before reinstalling and using them.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 277
+    quote: '     Note: Do not directly expose the water tank to sunlight.                                                                                                                                     Note: A wet cloth can damage sensitive elements within       3. Reinstall the air duct cover.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 280
+    quote: '     4. If the water flow is slow or unevenly distributed,                                                                        to prevent the dust and debris from accidentally falling out.   cleaning.                                                    Fig. F-10'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 281
+    quote: '        clean the air hole on the water inlet lid.              Note:'
+- task: Clean the dust box and filter
+  steps:
+  - Unplug the base before maintenance. Every 2 weeks, lift the robot cover, press the release clip and take out the dust box.
+  - Remove the filter and empty the box. Tap the filter basket lightly to dislodge dust. Keep brushes, fingers and sharp objects off the filter surface.
+  - Rinse the box and filter with clean water only. Let both dry completely before reassembly.
+  refs:
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 87
+    quote: '     • Plug must be removed from the socket-outlet before cleaning or maintaining the appliance.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 233
+    quote: '                                                                          Dust box''s filter             Once every 2 weeks                                       Bottom of the robot'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 297
+    quote: '        the appropriate cleaning tool to remove any hair        1. Open the robot''s cover and press the clip to                                                                                   Auto-empty Vents                                             the robot at least once every three months.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 298
+    quote: '        tangled in the brushes. After cleaning, push the        remove the dust box.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 300
+    quote: '                                                                2. Remove the dust box filter, and then empty the'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 302
+    quote: '                                                                dust box.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 304
+    quote: '                                                                3. Gently tap the basket of the filter to remove the'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 307
+    quote: '                                                                dirt.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 309
+    quote: '     3. With the screen-printed arrows facing upwards,          Note: Do not attempt to clean the filter with a brush, a finger'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 310
+    quote: '        insert the main brush holder into the slots             or sharp objects to prevent damage.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 312
+    quote: '                                                                4. Rinse the dust box and filter with water and dry'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 313
+    quote: '                                                                them completely before reinstalling.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 264
+    quote: '                                                                   slot, insert it downwards in an inclined way, and              • Rinse the dust box and filter with clean water only. Do not'
+- task: Clear hair from the two main brushes
+  steps:
+  - Every 2 weeks, squeeze the guard clips inward and carefully lift out the brush assembly. Separate the brushes and use the cleaning tool to free trapped hair.
+  - Press both brushes back into the holder until they click. Angle the holder into its slots with the printed arrows facing up.
+  - Seat the front edge of the guard in its slot, then press the guard down until it locks.
+  - Replace the main brushes every 6 to 12 months.
+  refs:
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 230
+    quote: '                                                                          Main brushes                                           Every 6 to 12 months            Bumper                        Once every month'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 233
+    quote: '                                                                          Dust box''s filter             Once every 2 weeks                                       Bottom of the robot'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 288
+    quote: '     1. Press the brush guard clips inwards to remove the                                                                         4. Reinstall the dust tank cover.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 291
+    quote: '        brush guard, and then lift the brushes out of the                                                                         Fig. F-6                                                        with a soft and dry cloth.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 293
+    quote: '        robot.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 295
+    quote: '     2. Pull out the brushes as shown in the figure. Use        Dust Box and Filter'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 297
+    quote: '        the appropriate cleaning tool to remove any hair        1. Open the robot''s cover and press the clip to                                                                                   Auto-empty Vents                                             the robot at least once every three months.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 298
+    quote: '        tangled in the brushes. After cleaning, push the        remove the dust box.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 299
+    quote: '        brushes firmly into the main brush holder until                                                                                                                                           Clean the auto-empty vents of the robot and the'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 301
+    quote: '        they click into place.                                                                                                                                                                    base station with a soft and dry cloth.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 305
+    quote: '     Note: Be careful while pulling out the main brushes to'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 306
+    quote: '     prevent injury.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 309
+    quote: '     3. With the screen-printed arrows facing upwards,          Note: Do not attempt to clean the filter with a brush, a finger'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 310
+    quote: '        insert the main brush holder into the slots             or sharp objects to prevent damage.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 311
+    quote: '        downwards in an inclined way.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 262
+    quote: '     Mopping Module                                             4. Align the front end of the brush guard with the                Note:                                                           Robot Sensors                                                Air Duct'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 264
+    quote: '                                                                   slot, insert it downwards in an inclined way, and              • Rinse the dust box and filter with clean water only. Do not'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 265
+    quote: '     1. Remove the water tank and the mop pad holder.              then press it into place.'
+- task: Change the dock dust bag
+  steps:
+  - Allow 2 to 5 months between bag changes, depending on use.
+  - Pull the bag handle outward to seal the bag before discarding it. Wipe dust off the dock filter with a dry cloth, fit a fresh bag and close the cover.
+  refs:
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 245
+    quote: '                                                                                                        Once every month                   /                     Dust bag                                /              Every 2 to 5 months'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 248
+    quote: '     • Use the app to adjust the mop pad moisture as required.            Edge sensor                                                                          Note: The replacement frequency will depend on your usage of the robot. If an'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 276
+    quote: '                                                                Fig. F-3                                                          1. Remove and discard the dust bag.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 278
+    quote: '                                                                                                                                  Note: Pulling outwards on the handle will seal the dust bag'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 280
+    quote: '     4. If the water flow is slow or unevenly distributed,                                                                        to prevent the dust and debris from accidentally falling out.   cleaning.                                                    Fig. F-10'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 282
+    quote: '                                                                                                                                  2. Remove the dust and debris from the filter with a            Fig. F-7'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 285
+    quote: '                                                                  and tire of the omnidirectional wheel. Do not use excessive     dry cloth.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 288
+    quote: '     1. Press the brush guard clips inwards to remove the                                                                         4. Reinstall the dust tank cover.'
+- task: Wipe the charging contacts and emptying vents
+  steps:
+  - Once a month, wipe the charging contacts and signal area with a soft, dry cloth.
+  - Use the same kind of cloth on the emptying vents of both the robot and the base.
+  refs:
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 238
+    quote: '                                                                          Signaling area'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 241
+    quote: '                                                                          Charging contacts'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 243
+    quote: '                                                                          Auto-empty vents'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 245
+    quote: '                                                                                                        Once every month                   /                     Dust bag                                /              Every 2 to 5 months'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 289
+    quote: '                                                                   and put it back after drying it completely.                                                                                    Clean the charging contacts and the signaling area'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 291
+    quote: '        brush guard, and then lift the brushes out of the                                                                         Fig. F-6                                                        with a soft and dry cloth.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 297
+    quote: '        the appropriate cleaning tool to remove any hair        1. Open the robot''s cover and press the clip to                                                                                   Auto-empty Vents                                             the robot at least once every three months.'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 299
+    quote: '        brushes firmly into the main brush holder until                                                                                                                                           Clean the auto-empty vents of the robot and the'
+  - src: dreame-d20-plus-manual-20261230
+    loc: line 301
+    quote: '        they click into place.                                                                                                                                                                    base station with a soft and dry cloth.'
+sources:
+- dreame-d20-plus-manual-20261230
+- dreame-gap-products-json
+- dreame-auto-catalogue
+- dreame-auto-d20-plus
+status: partial
+consumables:
+- kind: mop_pad
+  name: Flat mop pad
+  part_number:
+    v: '20010100001780'
+    src: dreame-auto-catalogue
+    loc: store record 15124818461044, fit list
+    quote: '20010100001780'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Flat Mop Pad D20 Pro Plus/D20 Plus
+    src: dreame-auto-catalogue
+    loc: store record 15124818461044, fit list
+    quote: Dreame Flat Mop Pad D20 Pro Plus/D20 Plus
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: bag
+  name: 5L dust bag
+  part_number:
+    v: '20010100001779'
+    src: dreame-auto-catalogue
+    loc: store record 15124809187700
+    quote: '20010100001779'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame 5L Dust Bag (D20 Pro Plus/D20 Plus)
+    src: dreame-auto-catalogue
+    loc: store record 15124809187700
+    quote: Dreame 5L Dust Bag (D20 Pro Plus/D20 Plus)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001809'
+    src: dreame-auto-catalogue
+    loc: store record 14916227072372
+    quote: '20010100001809'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame D20 Plus Accessory Cleaning Kit'
+- name: Hyperstream detangling duobrush 1.0
+  category: brush_roll
+  part_number:
+    v: '20010100001362'
+    src: dreame-gap-products-json
+    loc: store record 14664281129332, fit list
+    quote: '20010100001362'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 1.0'

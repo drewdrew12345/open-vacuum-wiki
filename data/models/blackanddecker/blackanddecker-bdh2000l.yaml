@@ -1,0 +1,157 @@
+kind: model
+tier: A
+family: blackanddecker-bdh2000l-family
+inherit_from_family: false
+id: blackanddecker-bdh2000l
+brand: blackanddecker
+name: BLACK+DECKER 20V MAX* Handheld Vacuum BDH2000L
+model_number:
+  v: BDH2000L
+  src: blackanddecker-auto-bdh2000l
+  loc: line 279
+  quote: BDH2000L
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: handheld
+type_basis:
+  v: Hand Vacuum
+  src: blackanddecker-auto-bdh2000l
+  loc: line 348
+  quote: (1) BDH2000L Hand Vacuum.(1) Extendable Crevice Tool. (1) Flip-Up Brush. (1) Washable Filter (VF110). (1) Charging Base.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bdh2000l
+    loc: lines 307 and 308, model line 288
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '3.5'
+    unit: lb
+    src: blackanddecker-auto-bdh2000l
+    loc: lines 325 and 326, model line 288
+    quote: 'Weight: 3.5 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '15'
+    unit: min
+    src: blackanddecker-auto-bdh2000l
+    loc: lines 337 and 338, model line 288
+    quote: 'Run Time: 15 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '589'
+    unit: ml
+    src: blackanddecker-auto-bdh2000l
+    loc: lines 341 and 342, model line 288
+    quote: 'Dustbin Capacity: 589 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '20'
+    unit: V
+    src: blackanddecker-auto-bdh2000l
+    loc: lines 329 and 330, model line 288
+    quote: 'Voltage: 20 V'
+    note: Maximum initial voltage with no load. The nominal voltage is lower.
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: VF110
+    src: blackanddecker-auto-bdh2000l
+    loc: line 340
+    quote: VF110
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'No'
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911297066
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 8.0 IN
+- label: Length
+  value: 14.2 IN
+- label: Width
+  value: 5.6 IN
+- label: Crevice Tools
+  value: Yes - Rotates
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Upholstery Brush
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bdh2000l
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BDH2000L
+maintenance:
+- task: Empty the bowl and wash the filters
+  steps:
+  - Empty the dust bowl. Wash the bowl and filters in warm, soapy water.
+  - Let everything dry completely before refitting the bowl and filters.
+  refs:
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 338
+    quote: "                                        ....................... \aClass II               • Figure G - Empty the dust from the bowl."
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 379
+    quote: '• Figure J - The dust bowls and filters can be washed in              If you need assistance regarding accessories, please call:'
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 380
+    quote: warm soapy water. Allow to dry before placing back into               1‑800‑544‑6986.
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 381
+    quote: the vac.
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 398
+    quote: • Wash the filters regularly using warm, soapy water and              program (see “RBRC™ Seal”). Call your local retailer for
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 399
+    quote: ensure that they are completely dry before using again. The           details. If you bring the batteries to a BLACK+DECKER
+- task: Replace the filters
+  steps:
+  - Fit new filters every 6 to 9 months, or sooner if they show wear or damage.
+  refs:
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 415
+    quote: The filters should be replaced every 6 to 9 months and                The RBRC® (Rechargeable Battery
+  - src: blackanddecker-chv1410l-manual-20261230
+    loc: line 416
+    quote: whenever worn or damaged. Replacement filters are                     Recycling Corp­oration) seal on the
+sources:
+- blackanddecker-chv1410l-manual-20261230
+- blackanddecker-auto-bdh2000l
+- blackanddecker-auto-catalogue
+status: partial
+todo:
+- The product page says no battery is included, but the manual describes a battery pack inside the housing. Confirm the package contents with the seller before ordering.

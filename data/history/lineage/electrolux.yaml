@@ -1,0 +1,43 @@
+kind: lineage_set
+id: lineage-electrolux
+brand: electrolux
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: electrolux-pure-d9
+  to: electrolux
+  rel: brand_of
+  evidence:
+  - src: electrolux-pure-d9-manual
+    loc: p.4
+    quote: Thank you for choosing Electrolux PURED9 vacuum cleaner. Always
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: electrolux-pure-d9
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: HEPA H13 Washable
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (electrolux-pure-d9-manual); type canister'
+- from: electrolux-pure-d9
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: electrolux-pure-d9-manual
+    loc: p.4
+    quote: dust bags! www.s-bag.com
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (electrolux-pure-d9-manual); type canister'
+- from: electrolux-pure-d9
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: electrolux-pure-d9-manual
+    loc: p.1
+    quote: Canister vacuum cleaner
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (electrolux-pure-d9-manual); type canister'

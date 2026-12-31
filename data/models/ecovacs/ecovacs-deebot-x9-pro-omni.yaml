@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: ecovacs-deebot-x9-pro-omni
+brand: ecovacs
+family: ecovacs-deebot-x9-pro-omni
+name: ECOVACS DEEBOT X9 PRO OMNI
+model_number:
+  v: DEEBOT X9 PRO OMNI
+  src: ecovacs-us-deebot-x9-pro-omni-20261121
+  loc: p.1
+  quote: DEEBOT X9 PRO OMNI Robot Vacuum & Mop for Pet Hair (Strong Suction, Auto-Empty, Carpet)
+  conf: high
+  note: marketing name on a body line of the US shop page
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot Vacuum & Mop
+  src: ecovacs-us-deebot-x9-pro-omni-20261121
+  loc: page title
+  quote: DEEBOT X9 PRO OMNI Robot Vacuum & Mop for Pet Hair (Strong Suction, Auto-Empty, Carpet) - ECOVACS US
+  conf: high
+  note: the page's own title names this robot and this form
+region: US
+aliases:
+- v: DEX61-P
+  src: ecovacs-manual-us-x9-pro-omni
+  loc: line 1061
+  quote: ' Model                                                                                                             DEX61-P'
+  conf: high
+  note: regulatory model code on this line of the US instruction manual; the manual does not print the marketing name
+variants: []
+specs:
+  suction_pa:
+    v: '16600'
+    src: ecovacs-us-deebot-x9-pro-omni-20261121
+    loc: lines 250 and 251, heading line 249, page title
+    quote: vacuum level（MAX）（Pa） 16600
+    conf: high
+    note: from the parameter table on ECOVACS's page for this robot
+    unit: Pa
+  battery:
+    v: '6400'
+    src: ecovacs-us-deebot-x9-pro-omni-20261121
+    loc: lines 262 and 263, heading line 249, page title
+    quote: Battery capacity（mAh） 6400
+    conf: high
+    note: from the parameter table on ECOVACS's page for this robot
+    unit: mAh
+  dimensions:
+    v: 353*351.5*98
+    src: ecovacs-us-deebot-x9-pro-omni-20261121
+    loc: lines 281 and 282, heading line 249, page title
+    quote: Deebot dimension (wide/depth/height mm) 353*351.5*98
+    conf: high
+    note: from the parameter table on ECOVACS's page for this robot
+    unit: mm
+consumables:
+- kind: bag
+  name: Dust bag
+  replacement_name:
+    v: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 88, fits line 89
+    quote: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- kind: mop_pad
+  name: Roller mop
+  replacement_name:
+    v: Antibacterial roller mop for X9 PRO OMNI/X8 PRO OMNI/T80 OMNI
+    src: ecovacs-help-us-deebot-t80-omni
+    loc: line 220, fits line 221
+    quote: Antibacterial roller mop for X9 PRO OMNI/X8 PRO OMNI/T80 OMNI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-us-deebot-x9-pro-omni-20261121
+- ecovacs-manual-us-x9-pro-omni
+- ecovacs-help-us-deebot-x9-pro-omni
+- ecovacs-help-us-deebot-t30c
+- ecovacs-help-us-deebot-t80-omni
+status: partial
+todo: []

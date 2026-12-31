@@ -1,0 +1,108 @@
+kind: model
+id: tineco-pure-one-a50s
+brand: tineco
+family: tineco-pure-one-a50s-series
+name: Tineco Pure One A50S
+model_number:
+  v: PURE ONE A50S
+  src: tineco-p4-zb2368-a50s
+  loc: line 1
+  quote: '     PURE ONE A50S'
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: tineco-p4-zb2368-a50s
+  loc: lines 1 and 4
+  quote: '     PURE ONE A50S'
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '500'
+    unit: W
+    src: tineco-p4-zb2368-a50s
+    loc: line 204
+    quote: '   Rated Power                    500W'
+    conf: high
+  battery:
+    v: 25.2V
+    src: tineco-p4-zb2368-a50s
+    loc: line 202
+    quote: '   Voltage                        25.2V'
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: tineco-p4-zb2368-a50s
+    loc: line 206
+    quote: '   Dustbin Capacity               1L'
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-zb2368-a50s
+    loc: line 1167
+    quote: D. HEPA                                               D. HEPA
+    v: HEPA
+    conf: high
+parts:
+- name: Power supply
+  category: electrical
+  replacement_name:
+    v: YLS0261A-T300080
+    src: tineco-p4-zb2368-a50s
+    loc: line 139
+    quote: 28. Use supply unit <YLS0261A-T300080> to charge Tineco battery ZB2377-7S1P-01A
+    conf: high
+  notes: Match the model on the original unit before ordering.
+- name: Battery pack
+  category: battery
+  replacement_name:
+    v: ZB2377-7S1P-01A
+    src: tineco-p4-zb2368-a50s
+    loc: line 139
+    quote: 28. Use supply unit <YLS0261A-T300080> to charge Tineco battery ZB2377-7S1P-01A
+    conf: high
+  notes: This model code identifies the complete pack. Tineco says the individual cells cannot be replaced.
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: tineco-p4-zb2368-a50s
+    loc: line 101
+    quote: '     15. For the purposes of recharging the battery, only use the detachable supply unit'
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.8).
+  refs:
+  - src: tineco-p4-zb2368-a50s
+    loc: line 262
+    quote: '                                  The battery is overheated              Let the battery cool'
+maintenance:
+- task: Clear the filter and roller
+  steps:
+  - Clean the dustbin and filter when full. If the roller indicator blinks because the brush roller is blocked, clear the obstruction.
+  refs:
+  - src: tineco-p4-zb2368-a50s
+    loc: line 239
+    quote: '                                  Dustbin and filter are full            Clean the dustbin and filter'
+  - src: tineco-p4-zb2368-a50s
+    loc: line 250
+    quote: '      Brush roller tangled'
+  - src: tineco-p4-zb2368-a50s
+    loc: line 251
+    quote: '                                  The brush roller is blocked            Remove blockages'
+  - src: tineco-p4-zb2368-a50s
+    loc: line 252
+    quote: '      indicator blinking'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2368-a50s
+status: partial

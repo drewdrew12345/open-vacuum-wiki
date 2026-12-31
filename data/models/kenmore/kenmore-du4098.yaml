@@ -1,0 +1,70 @@
+kind: model
+id: kenmore-du4098
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU4098
+model_number:
+  v: DU4098
+  src: kenmore-du4098-manual
+  quote: 'Model/Modelo/Modèle: DU4098'
+  conf: high
+  loc: line 16
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du4098-manual
+  loc: lines 16 and 8
+  quote: 'Model/Modelo/Modèle: DU4098'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  dust_cup_capacity:
+    src: kenmore-du4098-manual
+    loc: line 229
+    quote: '                    (Capacity: 1.5L) Button                   Accessory'
+    v: '1.5'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-du4098-manual
+    loc: line 176
+    quote: Foam Filter         561055105    561055105
+    v: '561055105'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-du4098-manual
+    loc: line 177
+    quote: Felt Filter         561055106    561055106
+    v: '561055106'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA media exhaust filter
+  part_number:
+    src: kenmore-du4098-manual
+    loc: line 179
+    quote: '                    571022102    571022102'
+    v: '571022102'
+    conf: high
+    note: "The US and Canadian versions use the same filter."
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-du4098-manual
+    loc: line 801
+    quote: empty dust cup after every use.
+inherit_from_family: false
+sources:
+- kenmore-du4098-manual
+status: stub

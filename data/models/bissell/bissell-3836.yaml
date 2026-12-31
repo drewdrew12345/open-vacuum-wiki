@@ -1,0 +1,138 @@
+kind: model
+tier: A
+id: bissell-3836
+brand: bissell
+family: bissell-3836-family
+name: BISSELL CleanView Swivel Pet Vacuum Cleaner 3836
+model_number:
+  v: '3836'
+  conf: high
+  quote: Model No. 3836
+  src: bissell-wb-3836-20241010082313
+  loc: line 16
+type: upright
+type_basis:
+  v: UPRIGHT VACUUM
+  src: bissell-3836-guide
+  loc: lines 3 and 2
+  quote: MODELS 3832, 3836
+  conf: high
+region: US
+variants: []
+specs:
+  brush_roll_design:
+    v: TRIPLE ACTION™ Brush Roll
+    src: bissell-pp-3836
+    loc: line 31
+    quote: With the CleanView® Swivel Pet Vacuum Cleaner's powerful TRIPLE ACTION™ Brush Roll, you can tackle fur and embedded dirt on various surfaces – including carpets and area rugs.
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-pp-3836
+    loc: line 41
+    quote: The XL Easy Empty™ Dirt Tank ensures that you can focus more on cleaning and less on the hassle of emptying. When its generous 1-liter capacity tank is full, it's easy to empty with the touch of a button.
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-pp-3836
+    loc: lines 43 and 44, model line 63
+    quote: Power Cord Length 25'
+    conf: high
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: bissell-pp-3836
+    loc: lines 45 and 46, model line 63
+    quote: Power Rating 8 Amps
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: bissell-pp-3836
+    loc: lines 57 and 58, model line 63
+    quote: Hose Length 8'
+    conf: high
+  cleaning_width_in:
+    v: '13'
+    unit: in
+    src: bissell-pp-3836
+    loc: lines 81 and 82, model line 63
+    quote: Cleaning Path Width 13"
+    conf: high
+  weight_lb:
+    v: '13'
+    unit: lb
+    src: bissell-pp-3836
+    loc: lines 107 and 108, model line 63
+    quote: Weight 13 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor foam filter
+  standard_fit:
+    src: bissell-3836-guide
+    loc: line 218
+    quote: ' button and pull out to remove               filter. Remove foam filter from             and rinse well; mild detergent'
+    v: foam filter
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-3836-guide
+    loc: line 260
+    quote: ' and unscrew six (6) Phillips-               roll. Inspect by placing on its              belt by looping the belt over'
+    v: belt
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Hand-wash the filter in warm water. Rinse it well and give it 24 hours to dry before refitting.
+  refs:
+  - src: bissell-3836-guide
+    loc: line 217
+    quote: ' 1. Press the tank release                   2. Lift release latch to access             3. Hand wash in warm water'
+  - src: bissell-3836-guide
+    loc: line 218
+    quote: ' button and pull out to remove               filter. Remove foam filter from             and rinse well; mild detergent'
+  - src: bissell-3836-guide
+    loc: line 219
+    quote: ' dirt tank.                                  lid.                                        may be used if desired. Let dry'
+  - src: bissell-3836-guide
+    loc: line 220
+    quote: '                                                                                         for 24 hours before reinstalling.'
+inherit_from_family: false
+accuracy: sourced
+attachments:
+- name: Dusting/Brush Crevice Combo Tool
+  standard: true
+  part_number:
+    v: '1624532'
+    src: bissell-pp-3836
+    loc: line 113, box line 112, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+    conf: high
+  ref:
+    src: bissell-pp-3836
+    loc: line 113, box line 112, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+- name: TurboBrush® Pivot Tool
+  standard: true
+  part_number:
+    v: '1635894'
+    src: bissell-pp-3836
+    loc: line 114, box line 112, model line 26
+    quote: TurboBrush® Pivot Tool 1635894
+    conf: high
+  ref:
+    src: bissell-pp-3836
+    loc: line 114, box line 112, model line 26
+    quote: TurboBrush® Pivot Tool 1635894
+sources:
+- bissell-pp-3836
+- bissell-3836-guide
+- bissell-wb-3836-20241010082313
+status: stub

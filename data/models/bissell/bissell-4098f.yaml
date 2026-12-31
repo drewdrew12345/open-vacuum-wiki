@@ -1,0 +1,108 @@
+kind: model
+tier: A
+id: bissell-4098f
+brand: bissell
+name: BISSELL Little Green®
+model_number:
+  v: 4098F
+  conf: high
+  quote: Model Number 4098F
+  src: bissell-au-4098f-20261211
+  loc: line 127
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-4098f-20261211
+- bissell-4098f-guide-20261230-82
+status: stub
+region: AU
+family: bissell-4098f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '350'
+    unit: W
+    src: bissell-au-4098f-20261211
+    loc: lines 158 and 159, model line 157
+    quote: Wattage 350w
+    conf: high
+  clean_tank_capacity:
+    v: '1.4'
+    unit: L
+    src: bissell-au-4098f-20261211
+    loc: lines 166 and 167, model line 157
+    quote: Clean Tank Capacity 1.4L
+    conf: high
+  dirty_tank_capacity:
+    v: '1.3'
+    unit: L
+    src: bissell-au-4098f-20261211
+    loc: lines 168 and 169, model line 157
+    quote: Dirty Water Tank Capacity 1.3L
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-4098f-20261211
+    loc: lines 164 and 165, model line 157
+    quote: Power Cord Length 4.5m
+    conf: high
+maintenance:
+- task: Rinse the dirty tank at MAX
+  steps:
+  - Lift the release latch at the MAX line and take the tank out. Empty and rinse with warm water.
+  - Return the tank and lower the latch.
+  refs:
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 287
+    quote: ' 1. Empty dirty water tank when     2. To remove the dirty water         3. Empty dirty water tank. Rinse'
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 288
+    quote: ' “MAX” fill line is reached. Do     tank, lift up tank release latch     tank with warm water and place'
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 289
+    quote: ' not allow water level to exceed    and remove the tank from             tank back onto machine. Lower'
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 290
+    quote: ' MAX fill line.                     the machine.                         tank release latch into place.'
+- task: Rinse the duckbill gasket
+  steps:
+  - Take the gasket out and rinse it with water. Check its alignment as you put it back.
+  refs:
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 292
+    quote: Cleaning the Duckbill Gasket
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 297
+    quote: ' 1. Remove duckbill gasket and      2. Reinstall gasket, ensuring'
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 298
+    quote: ' rinse with water.                  that it is properly aligned.'
+- task: Clean the tool and lens
+  steps:
+  - Press above the hose grip and pull the tool straight off. Do not twist. Lift the tab to remove the lens.
+  - Rinse both pieces with warm water. Allow them to dry before putting them back.
+  refs:
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 305
+    quote: ' 1. To disconnect tools, push       2. Remove tool lens by pulling       3. Rinse lens and tool with'
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 306
+    quote: ' down on button above hose          tab upward.                          warm water. Allow to dry'
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 307
+    quote: ' grip and pull straight off. Do                                          before reinstalling.'
+  - src: bissell-4098f-guide-20261230-82
+    loc: line 308
+    quote: ' NOT twist tool to remove it.'
+parts:
+- name: Dirty tank assembly
+  category: recovery_tank
+  part_number:
+    v: '2037144'
+    src: bissell-au-products-p1
+    loc: store record 9563698233588, fit list
+    quote: '2037144'
+    conf: high
+  notes: 'Store title: Dirty Tank Assembly for Little Green¨'

@@ -1,0 +1,121 @@
+kind: model
+id: wyze-robot-vacuum
+brand: wyze
+family: wyze-robot-vacuums
+name: Wyze Robot Vacuum
+model_number:
+  v: Robot Vacuum
+  src: wyze-robot-vacuum-page
+  loc: p.1
+  quote: 'Wyze Robot Vacuum | Affordable Robotic, With LIDAR'
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robot Vacuum
+  src: wyze-robot-vacuum-page
+  loc: p.1
+  quote: 'Wyze Robot Vacuum | Affordable Robotic, With LIDAR'
+  conf: high
+  note: storefront title names the machine a robot vacuum
+region: US
+aliases:
+- v: WVCR200SW
+  src: wyze-catalog-products-json-p1
+  loc: p.1
+  quote: '"sku":"WVCR200SW"'
+  conf: medium
+  note: current store variant SKU in wyze.com products.json
+- v: WVCR200S
+  src: wyze-catalog-products-json-p1
+  loc: p.1
+  quote: '"sku":"WVCR200S","requires_shipping"'
+  conf: medium
+  note: SKU on the refurbished listing's brand-new variant; same Robot Vacuum name
+specs:
+  weight_lb:
+    v: '7.2'
+    unit: lb
+    src: wyze-robot-vacuum-page
+    loc: p.1
+    quote: 7.2 pounds
+    conf: high
+  dimensions:
+    v: 13.8in * 13.8in * 3.7in
+    src: wyze-robot-vacuum-page
+    loc: p.1
+    quote: 'Vacuum size (length*depth*height): 13.8in * 13.8in * 3.7in'
+    conf: high
+  runtime_min:
+    v: '110'
+    unit: min
+    src: wyze-robot-vacuum-page
+    loc: p.1
+    quote: Average Battery Time (110 Minutes Standard Mode)
+    conf: high
+    note: Standard mode, as printed
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: wyze-robot-vacuum-page
+    loc: p.1
+    quote: Wyze Robot Vacuum takes about 3.5 hours to charge from 0% battery to fully charged.
+    conf: high
+  suction_pa:
+    v: '2100'
+    src: wyze-support-robot-tech-specs
+    loc: p.1
+    quote: 2100 Pascal
+    conf: high
+  bin_capacity:
+    v: 550ml
+    src: wyze-support-robot-tech-specs
+    loc: p.1
+    quote: 550ml dustbin
+    conf: high
+  battery:
+    v: 3200 mAh lithium-ion battery
+    src: wyze-support-robot-tech-specs
+    loc: p.1
+    quote: 3200 mAh lithium-ion battery
+    conf: high
+  mapping:
+    v: LIDAR
+    src: wyze-support-robot-tech-specs
+    loc: p.1
+    quote: Laser Distance sensor (LIDAR)
+    conf: high
+  motor_power_w:
+    v: '33'
+    unit: W
+    src: wyze-support-robot-tech-specs
+    loc: p.1
+    quote: 'Rated Power: 33W'
+    conf: high
+  voltage_v:
+    v: '14.8'
+    unit: V
+    src: wyze-support-robot-tech-specs
+    loc: p.1
+    quote: 'Rated Voltage: 14.8'
+    conf: high
+cleaning_methods:
+- method: dry_vacuum
+  via: native
+  basis: oem_term
+  oem_term: vacuum
+  claim:
+    v: vacuum
+    src: wyze-robot-vacuum-page
+    loc: p.1
+    quote: Wyze Robot Vacuum
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- wyze-robot-vacuum-page
+- wyze-support-robot-tech-specs
+- wyze-catalog-products-json-p1
+status: partial
+todo:
+- Store headline also prints 2500 Pa; the support tech-spec table and the body suction line both say 2100 Pa, so 2500 is not recorded.

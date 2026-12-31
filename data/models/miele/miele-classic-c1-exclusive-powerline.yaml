@@ -1,0 +1,93 @@
+kind: model
+tier: C
+id: miele-classic-c1-exclusive-powerline
+brand: miele
+name: Miele Classic C1 Exclusive PowerLine - SBCN0
+model_number:
+  v: Classic C1 Exclusive PowerLine
+  src: miele-fs-10015250-20261118
+  loc: p.1
+  quote: Classic C1 Exclusive PowerLine - SBCN0
+  conf: high
+  note: 'Shared Product type SBCN0 is a body code, not a unique model number. Exact sheet line: "Product type                                      SBCN0".'
+type: unknown
+region: US
+variants:
+- label: Mango red
+  number:
+    v: '10015250'
+    src: miele-fs-10015250-20261118
+    loc: line 9
+    quote: '                                Manufacturer material number                      10015250'
+    conf: high
+  color:
+    v: Mango red
+    src: miele-fs-10015250-20261118
+    loc: line 16
+    quote: '                                Color                                             Mango red'
+    conf: high
+  ean:
+    v: '4002515536551'
+    src: miele-fs-10015250-20261118
+    loc: line 10
+    quote: '                                EAN number                                        4002515536551'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean GN
+  type_code:
+    v: GN
+    src: miele-fs-10015250-20261118
+    loc: line 31
+    quote: '                                FilterBag type                                    HyClean GN'
+    conf: high
+  bag_type: miele-gn
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: HEPA AirClean filter
+    src: miele-fs-10015250-20261118
+    loc: line 34
+    quote: '                                Exhaust filter                                    HEPA AirClean filter'
+    conf: high
+parts:
+- name: Floorhead
+  category: floor_tool
+  part_number:
+    v: SBD 350-3
+    src: miele-fs-10015250-20261118
+    loc: line 49
+    quote: '                                Floorhead SBD 350-3                               •'
+    conf: high
+  notes: standard accessory (data sheet)
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015250-20261118
+    loc: line 46
+    quote: '                                Upholstery nozzle                                 •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015250-20261118
+    loc: line 47
+    quote: '                                Crevice nozzle                                    •'
+- name: Dust brush
+  standard: true
+  ref:
+    src: miele-fs-10015250-20261118
+    loc: line 48
+    quote: '                                Dust brush                                        •'
+inherit_from_family: false
+sources:
+- miele-fs-10015250
+- miele-fs-10015250-20261118
+- miele-c1-manual
+status: partial

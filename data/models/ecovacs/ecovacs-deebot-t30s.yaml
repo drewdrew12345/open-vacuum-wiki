@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: ecovacs-deebot-t30s
+brand: ecovacs
+name: ECOVACS DEEBOT T30S
+model_number:
+  v: DEEBOT T30S
+  src: ecovacs-deebot-t30s-product-20261218
+  loc: line 66
+  quote: DEEBOT T30S robot vacuum uses a couple of lasers to create a map of the room and detect obstacles. It also has cliff sensors to prevent it from falling down the stairs.
+  conf: high
+  retrieved: '2026-12-18'
+  note: "US product name."
+type: robot
+type_basis:
+  v: robot
+  src: ecovacs-deebot-t30s-product-20261218
+  loc: line 66
+  quote: DEEBOT T30S robot vacuum uses a couple of lasers to create a map of the room and detect obstacles. It also has cliff sensors to prevent it from falling down the stairs.
+  conf: high
+  retrieved: '2026-12-18'
+family: ecovacs-deebot-t30s-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+sources:
+- ecovacs-deebot-t30s-product-20261218
+- ecovacs-manual-us-t30s
+- ecovacs-help-us-deebot-n20-plus
+status: stub
+consumables:
+- kind: filter
+  name: Robot filter
+  standard_fit:
+    src: ecovacs-deebot-t30s-product-20261218
+    loc: line 238
+    quote: (Filter *1 in) DEEBOT*1 (Dust Bag*1 in) OMNI station*1 mopping pad plate*2 washable mopping pad*2 power cord*1 side brush*1 Main Brush*1 User Manual*1 clean water tank*1 dirty water tank*1
+    v: Filter
+    conf: high
+- kind: bag
+  name: OMNI station dust bag
+  standard_fit:
+    src: ecovacs-deebot-t30s-product-20261218
+    loc: line 238
+    quote: (Filter *1 in) DEEBOT*1 (Dust Bag*1 in) OMNI station*1 mopping pad plate*2 washable mopping pad*2 power cord*1 side brush*1 Main Brush*1 User Manual*1 clean water tank*1 dirty water tank*1
+    v: Dust Bag
+    conf: high
+- kind: mop_pad
+  name: Washable mopping pad
+  standard_fit:
+    src: ecovacs-deebot-t30s-product-20261218
+    loc: line 238
+    quote: (Filter *1 in) DEEBOT*1 (Dust Bag*1 in) OMNI station*1 mopping pad plate*2 washable mopping pad*2 power cord*1 side brush*1 Main Brush*1 User Manual*1 clean water tank*1 dirty water tank*1
+    v: washable mopping pad
+    conf: high
+parts:
+- category: brush_roll
+  name: Main brush
+  replacement_name:
+    v: Anti-Tangle Main Brush for T30/N20 Family
+    src: ecovacs-help-us-deebot-n20-plus
+    loc: line 95, fits line 96
+    quote: Anti-Tangle Main Brush for T30/N20 Family
+    conf: high
+    note: "Listed as compatible by ECOVACS US."
+- category: other
+  name: Side brush
+  replacement_name:
+    v: Side Brushes for T30/N30/N20/ Family
+    src: ecovacs-help-us-deebot-n20-plus
+    loc: line 91, fits line 92
+    quote: Side Brushes for T30/N30/N20/ Family
+    conf: high
+    note: "Listed as compatible by ECOVACS US."
+specs:
+  water_tank_capacity:
+    v: '55'
+    unit: ml
+    src: ecovacs-deebot-t30s-product-20261218
+    loc: lines 152 and 153, model line 56
+    quote: water tank capacity（ml） 55
+    conf: high
+    note: Onboard water tank.
+  clean_tank_capacity:
+    v: '4'
+    unit: L
+    src: ecovacs-deebot-t30s-product-20261218
+    loc: lines 179 and 180, model line 56
+    quote: clean water tank capacity（L） 4
+    conf: high
+    note: Station clean water tank.
+  suction_pa:
+    v: '11000'
+    unit: Pa
+    src: ecovacs-deebot-t30s-product-20261218
+    loc: lines 198 and 199, model line 56
+    quote: vacuum level（MAX）（Pa） 11000
+    conf: high
+    note: Maximum vacuum level.

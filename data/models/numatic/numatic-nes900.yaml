@@ -1,0 +1,85 @@
+kind: model
+tier: B
+id: numatic-nes900
+brand: numatic
+name: Numatic NES900 / NED900
+model_number:
+  v: NES900
+  src: numatic-auto-nes900
+  loc: JSON-LD
+  quote: 'title: NES900 / NED900'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+  note: "the spec table on this page is the twin-motor NED900's, not the single-motor NES"
+type: canister
+type_basis:
+  v: Industrial Vacuums
+  src: numatic-auto-nes900
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > Industrial Vacuums > NED900'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Industrial Vacuums' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-nes900
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '29'
+    unit: kg
+    src: numatic-auto-nes900
+    loc: spec table
+    quote: 'Weight: 29 kg'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "the page covers both models ('NES = single motor NED = twin motor'); its one spec table is the twin-motor NED900's ('Vacuum Motor 2 x 620 W', breadcrumb 'NED900')"
+  dimensions:
+    v: 490 mm x 800 mm x 880 mm
+    src: numatic-auto-nes900
+    loc: spec table
+    quote: 'Dimensions: 490 mm x 800 mm x 880 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Microtex
+    src: numatic-auto-nes900
+    loc: spec table
+    quote: 'Filter Type: Microtex'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 40 L
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 96 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 2 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/ned900/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - NES900
+sources:
+- numatic-auto-nes900
+status: partial

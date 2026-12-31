@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: numatic-hzc390l
+brand: numatic
+name: Numatic HZC390L
+model_number:
+  v: HZC390L
+  src: numatic-live-hzc390l-20261211
+  loc: line 130
+  quote: The HZC390L is engineered to meet the legal requirement when working with high-risk, non-explosive, hazardous dusts and materials, including asbestos.
+  conf: high
+type: canister
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-hzc390l
+    loc: line 153, heading line 151, page title
+    quote: Power Cord      10 m
+    conf: high
+  weight_kg:
+    v: '13'
+    unit: kg
+    src: numatic-auto-hzc390l
+    loc: line 154, heading line 151, page title
+    quote: Weight      13 kg
+    conf: high
+  airflow_ls:
+    v: '48'
+    unit: l/s
+    src: numatic-auto-hzc390l
+    loc: line 156, heading line 151, page title
+    quote: Airflow      48 l/s
+    conf: high
+  dimensions:
+    v: 400 mm x 450 mm x 1010 mm
+    src: numatic-auto-hzc390l
+    loc: line 157, heading line 151, page title
+    quote: Dimensions      400 mm x 450 mm x 1010 mm
+    conf: high
+listed_attributes:
+- label: Capacity
+  value: 13 L
+- label: Cleaning Range
+  value: 26.8 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2500 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/hzc390l/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HZC390L
+sources:
+- numatic-auto-hzc390l
+- numatic-live-hzc390l-20261211
+status: stub
+family: numatic-hzc390l-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-2BH
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-hzc390l
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604016'
+    quote: '604016'
+    src: numatic-auto-hzc390l
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-2BH HepaFlo Filter Bags
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-hzc390l
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+- kind: filter
+  name: Disposable HZ Cartridge Module
+  part_number:
+    v: '909007'
+    quote: '909007'
+    src: numatic-auto-hzc390l
+    loc: accessory card 1143
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: Disposable HZ Cartridge Module
+    quote: Disposable HZ Cartridge Module
+    src: numatic-auto-hzc390l
+    loc: accessory card 1143
+    conf: high
+    note: "Available accessory."

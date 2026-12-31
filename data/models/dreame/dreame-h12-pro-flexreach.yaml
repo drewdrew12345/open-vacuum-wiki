@@ -1,0 +1,84 @@
+kind: model
+tier: A
+id: dreame-h12-pro-flexreach
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H12 Pro FlexReach Wet and Dry Vacuum
+model_number:
+  v: H12 Pro FlexReach
+  src: dreame-h12-pro-flexreach-oem-20261210
+  quote: A durable, high-capacity battery pack frees you of low battery anxiety. Plus, H12 Pro FlexReach works for 50 minutes straight in floor washing mode to clean up both wet and dry messes on surfaces up to 3200ft².
+  conf: high
+  loc: line 672
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-us-h12-pro-flexreach-20261121
+- dreame-auto-catalogue
+- dreame-auto-h12-pro-flexreach
+- dreame-browser-h12-pro-flexreach-wet-and-dry-vacuum-20261105
+- dreame-us-h12-pro-flexreach-20261121-20261209
+- dreame-h12-pro-flexreach-oem-20261210
+specs:
+  runtime_min:
+    v: '50'
+    unit: min
+    src: dreame-us-h12-pro-flexreach-20261121-20261209
+    loc: line 672
+    quote: A durable, high-capacity battery pack frees you of low battery anxiety. Plus, H12 Pro FlexReach works for 50 minutes straight in floor washing mode to clean up both wet and dry messes on surfaces up to 3200ft².
+    conf: high
+    note: Floor washing in Quiet mode in Dreame’s lab. Actual run time can vary.
+  motor_power_w:
+    v: '400'
+    unit: W
+    src: dreame-us-h12-pro-flexreach-20261121
+    loc: line 798, model line 696
+    quote: Rated Power400W
+    conf: high
+  suction_pa:
+    v: '18000'
+    unit: Pa
+    src: dreame-us-h12-pro-flexreach-20261121
+    loc: line 799, model line 696
+    quote: Suction Power18,000Pa
+    conf: high
+  battery:
+    v: 6 x 4,000mAh
+    src: dreame-us-h12-pro-flexreach-20261121
+    loc: line 800, model line 696
+    quote: Battery Capacity6 x 4,000mAh
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-us-h12-pro-flexreach-20261121
+    loc: line 802, model line 696
+    quote: Charging Time4hrs
+    conf: high
+  clean_tank_capacity:
+    v: '780'
+    unit: ml
+    src: dreame-us-h12-pro-flexreach-20261121
+    loc: line 804, model line 696
+    quote: Clean Water Tank780mL
+    conf: high
+status: stub
+type_basis:
+  quote: A durable, high-capacity battery pack frees you of low battery anxiety. Plus, H12 Pro FlexReach works for 50 minutes straight in floor washing mode to clean up both wet and dry messes on surfaces up to 3200ft².
+  src: dreame-h12-pro-flexreach-oem-20261210
+  loc: line 672
+  v: wet and dry
+  conf: high
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001409'
+    src: dreame-auto-catalogue
+    loc: store record 14989152354676
+    quote: '20010100001409'
+    conf: high
+  notes: 'Store title: Dreame Accessory Cleaning Kit for H12 Pro FlexReach/Aero Series'

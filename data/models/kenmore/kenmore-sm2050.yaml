@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: kenmore-sm2050
+brand: kenmore
+name: Kenmore SM2050
+model_number:
+  v: SM2050
+  src: kenmore-sm2050-oem-20261210
+  loc: line 130
+  quote: SM2050
+  conf: high
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: kenmore-sm2050-oem-20261210
+  loc: line 112 and title
+  quote: SM2050
+  conf: high
+sources:
+- kenmore-floorcare-sm2050
+- kenmore-floorcare-use-care-guides
+- kenmore-sm2050-oem-20261210
+status: stub
+family: kenmore-sm2050-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '16'
+    unit: ft
+    src: kenmore-floorcare-sm2050
+    loc: line 178, model line 122
+    quote: Cord Length (ft.)            16'
+    conf: high
+  motor_power_w:
+    v: '1300'
+    unit: W
+    src: kenmore-floorcare-sm2050
+    loc: line 189, model line 122
+    quote: Power Rating            1300 Watts
+    conf: high
+  clean_tank_capacity:
+    v: '12.85'
+    unit: oz
+    src: kenmore-floorcare-sm2050
+    loc: line 190, model line 122
+    quote: Water Tank Capacity (oz)            12.85
+    conf: high

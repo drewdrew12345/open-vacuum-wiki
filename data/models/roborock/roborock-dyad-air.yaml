@@ -1,0 +1,190 @@
+kind: model
+tier: A
+id: roborock-dyad-air
+brand: roborock
+name: Roborock Dyad Air
+model_number:
+  v: Dyad Air
+  src: roborock-dyad-air-us-20261223
+  quote: The Dyad Air automatically adjusts its cleaning power and water flow for a perfect clean when detecting how dirty the floor is. The on-screen LED indicator tells you where the dirt is so you know where to focus.
+  conf: high
+  note: "The US Dyad Air carries model code WD2H2A."
+  loc: line 301
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+specs:
+  combined_cleaning:
+    v: wet and dry messes in a single sweep
+    conf: high
+    quote: Eliminate both wet and dry messes in a single sweep with the Dyad Air, and enjoy an effortless cleaning experience that requires minimal maintenance.
+    src: roborock-dyad-air-us-20261223
+    loc: line 297
+  weight_kg:
+    v: '4.1'
+    unit: kg
+    src: roborock-dyad-air-us-20261223
+    quote: With a lightweight design of just 4.1 kg, the Dyad Air glides effortlessly across your floor, making cleaning easier for you.
+    conf: high
+    loc: line 317
+  dirt_response:
+    v: cleaning power and water flow
+    conf: high
+    quote: The Dyad Air automatically adjusts its cleaning power and water flow for a perfect clean when detecting how dirty the floor is. The on-screen LED indicator tells you where the dirt is so you know where to focus.
+    src: roborock-dyad-air-us-20261223
+    loc: line 301
+  dirt_indicator:
+    v: on-screen LED indicator
+    conf: high
+    quote: The Dyad Air automatically adjusts its cleaning power and water flow for a perfect clean when detecting how dirty the floor is. The on-screen LED indicator tells you where the dirt is so you know where to focus.
+    src: roborock-dyad-air-us-20261223
+    loc: line 301
+  area_per_charge_sqft:
+    v: up to 3875
+    unit: sq ft
+    conf: high
+    quote: The Dyad Air boasts an impressive cleaning reach of up to 3875 sqft on a single charge, maximizing efficiency and convenience.
+    src: roborock-dyad-air-us-20261223
+    loc: line 308
+    note: Roborock gives a maximum area without specifying a cleaning mode.
+listed_attributes:
+- label: Retail box Dimensions
+  value: 28.4x13.4x13.4 inches
+- label: Box Weight
+  value: 23 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-dyad-air-wet-and-dry-vacuum-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Dyad Air
+sources:
+- roborock-auto-dyad-air
+- roborock-auto-catalogue
+- roborock-live-dyad-air-20261211
+- roborock-dyad-air-us-20261223
+- roborock-dyad-air-fcc-20261224
+status: partial
+family: roborock-dyad-air-family
+inherit_from_family: false
+accuracy: sourced
+type_basis:
+  v: wet and dry
+  conf: high
+  note: Roborock describes the Dyad Air cleaning wet and dry messes in a single pass.
+  quote: Eliminate both wet and dry messes in a single sweep with the Dyad Air, and enjoy an effortless cleaning experience that requires minimal maintenance.
+  src: roborock-dyad-air-us-20261223
+  loc: line 297
+issues:
+- symptom: Won’t start and the screen stays dark
+  causes:
+  - cause: Low battery
+    fix: Lock the cleaning head and place the vacuum on the charging dock. Charge it before trying again.
+  notes: For the US Dyad Air (WD2H2A), use only the E060-1P300190VU power supply. Charge indoors on a dry surface between 4°C and 40°C, away from heat. Handle the power supply, plug and terminals only with dry hands.
+  refs:
+  - quote: The screen does not light up and the vacuum
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 388
+  - quote: '                                                 Ŏ Low battery level. Charge it before use.'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 389
+  - quote: cleaner cannot start.
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 390
+  - quote: 1. Lock the cleaning head, and place the
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 281
+  - quote: '   vacuum cleaner onto the charging dock.'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 282
+  - quote: '     Roborock Dyad Air'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 1
+  - quote: '                                                            Wet and Dry Vacuum Cleaner Model: WD2H2A'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 124
+  - quote: '                                                            Power Supply Model: E060-1P300190VU'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 126
+  - quote: Ŏ Recharge only with the Power Supply specified by the manufacturer. A Power Supply that is suitable for one type of battery pack may create a risk of
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 64
+  - quote: '  fire when used with another battery pack.'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 65
+  - quote: Ŏ Do not use outdoors or on wet surfaces when charging. Store indoors. Use indoor only.
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 45
+  - quote: Ŏ Do not handle Power Supply, including Power Supply plug, and Power Supply terminals with wet hands.
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 54
+  - quote: Ŏ Please keep the power supply and docking station away from heat (such as heating plates).
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 90
+  - quote: '  Battery pack charging temperature                                                               4°C ~ 40°C (39 ~ 104°F)'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 102
+- symptom: Cannot connect to Wi-Fi
+  causes:
+  - cause: Weak signal
+    fix: Move the vacuum to a spot with better Wi-Fi reception.
+  - cause: Wi-Fi is disabled
+    fix: Reset Wi-Fi on the vacuum and try again.
+  - cause: Connection error
+    fix: Reset Wi-Fi on the vacuum, install the latest version of the mobile app and try again.
+  notes: If you suspect a router settings problem, contact Roborock customer service for help.
+  refs:
+  - quote: Unable to connect to WiFi.                       Ŏ Abnormal WiFi connection. Reset the WiFi, download the latest mobile app and retry.
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 412
+  - quote: '                                                 Ŏ WiFi disabled. Reset the WiFi and try again.'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 410
+  - quote: '                                                 Ŏ Poor WiFi signal. Move the vacuum cleaner to an area with good WiFi reception.'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 411
+  - quote: '                                                 Ŏ Unable to connect to WiFi. There may be an error with your router settings. Contact Roborock'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 413
+  - quote: '                                                   Customer Service for help with troubleshooting.'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 414
+maintenance:
+- task: Restart the vacuum if the screen is on but the buttons do not respond
+  steps:
+  - Press and hold the power button for 10 seconds to force a restart.
+  refs:
+  - quote: The screen is on, but the buttons do not
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 406
+  - quote: '                                                 Ŏ Press and hold the power button for 10 seconds to force restart the vacuum cleaner.'
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 407
+  - quote: respond.
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 408
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 202
+    quote: A1-3—Clean Tank Release                        A5   Filter                                        Search “Roborock” in the App Store or Google
+    v: Filter
+    conf: high
+  interval:
+    src: roborock-dyad-air-fcc-20261224
+    loc: line 299
+    quote: 'Notes:                                                          Filter            1 month         6–12 months            cold water, and then snap the water'
+    v: 6–12 months
+    conf: high
+parts:
+- name: Soft roller brush
+  category: brush_roll
+  replacement_name:
+    v: Roborock Soft Roller Brush for Dyad Air
+    src: roborock-auto-catalogue
+    loc: store record 7721473802358
+    quote: Roborock Soft Roller Brush for Dyad Air
+    conf: high

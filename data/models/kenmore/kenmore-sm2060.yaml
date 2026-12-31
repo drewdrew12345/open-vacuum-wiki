@@ -1,0 +1,61 @@
+kind: model
+id: kenmore-sm2060
+brand: kenmore
+family: kenmore-sm-series
+name: Kenmore SM2060
+model_number:
+  v: SM2060
+  src: kenmore-sm2060-manual
+  quote: 'Model/Modelo/Modèle: SM2060'
+  conf: high
+  loc: line 11
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: kenmore-sm2060-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: SM2060'
+  conf: high
+subtype: steam_mop
+region: US/CA
+variants: []
+specs:
+  water_tank_capacity:
+    src: kenmore-sm2060-manual
+    loc: line 379
+    quote: approximately 16.9 oz. (500ml) of
+    v: '500'
+    conf: high
+    unit: mL
+    note: Approximate fill amount stated in the guide.
+consumables:
+- kind: mop_pad
+  name: Microfiber Pad
+  part_number:
+    src: kenmore-sm2060-manual
+    loc: line 206
+    quote: Microfiber Pad           731004103       731004103
+    v: '731004103'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Wash the microfiber pads
+  steps:
+  - Wash the microfiber pads after every use and let them air-dry.
+  refs:
+  - src: kenmore-sm2060-manual
+    loc: line 543
+    quote: Microfiber pads should be                      of the microfiber pads, we
+  - src: kenmore-sm2060-manual
+    loc: line 544
+    quote: washed after every use.                        recommend that you air dry
+  - src: kenmore-sm2060-manual
+    loc: line 545
+    quote: '                                               them.'
+inherit_from_family: false
+sources:
+- kenmore-sm2060-manual
+status: stub
+cleaning_methods: []

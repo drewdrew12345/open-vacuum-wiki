@@ -1,0 +1,57 @@
+kind: model
+tier: A
+id: roborock-qrevo-edge
+brand: roborock
+name: Roborock Qrevo Edge
+model_number:
+  v: Qrevo Edge
+  src: roborock-live-qrevo-edge-20261211
+  loc: line 431
+  quote: Roborock Qrevo Edge features brushless motors and an advanced hardware design that minimize noise during operation. With mopping noise levels as low as 55dB*, it provides a notably quiet cleaning experience, keeping your pets calm and undisturbed.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: roborock-live-qrevo-edge-20261211
+  loc: page title
+  quote: Roborock Qrevo Edge Robot Vacuum with Multifunctional Dock 3.0 (Upgrad | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: '18500'
+    unit: Pa
+    src: roborock-live-qrevo-edge-20261211
+    loc: line 379
+    quote: 'The Roborock Qrevo Edge delivers impressive cleaning power with 18,500 Pa HyperForce® suction. Combined with the DuoDivide™ bristle brush, it conquers tough cleaning challenges on carpets and hard floor gaps, ensuring no debris stands a chance.'
+    conf: high
+  battery:
+    v: 6400 mAh lithium-ion battery
+    src: roborock-auto-qrevo-edge
+    loc: line 479, heading line 474, store record 7600014917750
+    quote: 'Battery Type: 6400 mAh lithium-ion battery'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions
+  value: 18.94 x 18.54 x 17.13 inches
+- label: Gross weight
+  value: 38.21 lbs
+- label: Robot Weight
+  value: '8.6 lbs Dock Station: 20.50 lbs'
+- label: Robot Dimensions
+  value: '13.9 x 13.7 x 4.1 inches Dock Station Dimensions : 17.7 x 17.7 x 17.7 inches'
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-qrevo-edge
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Qrevo Edge
+sources:
+- roborock-auto-qrevo-edge
+- roborock-auto-catalogue
+- roborock-live-qrevo-edge-20261211
+status: stub
+family: roborock-qrevo-edge-family
+inherit_from_family: false
+accuracy: sourced

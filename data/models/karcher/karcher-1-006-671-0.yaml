@@ -1,0 +1,63 @@
+kind: model
+tier: A
+id: karcher-1-006-671-0
+brand: karcher
+name: Kärcher BRS 43/500 C 1.006-671.0
+model_number:
+  v: 1.006-671.0
+  src: karcher-de-10066710-20261211
+  quote: 'Bestellnummer: 1.006-671.0'
+  conf: medium
+  loc: line 49
+type: carpet_cleaner
+sources:
+- karcher-int-10066710
+- karcher-de-10066710-20261211
+- karcher-accessory-86012550-de-20261230
+- karcher-accessory-86297740-de-20261230
+- karcher-accessory-86402590-de-20261230
+status: stub
+family: karcher-1-006-671-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_kg:
+    v: '25'
+    unit: kg
+    src: karcher-de-10066710-20261211
+    loc: line 60, model line 49
+    quote: Gewicht ohne Zubehör (kg)     25
+    conf: high
+  dimensions:
+    v: 400 x 470 x 1160
+    unit: mm
+    src: karcher-int-10066710
+    loc: line 140, model line 119
+    quote: Dimensions (L × W × H) (mm)       400 x 470 x 1160
+    conf: high
+parts:
+- name: Replacement spray nozzle
+  category: attachment
+  part_number:
+    v: 8.601-255.0
+    src: karcher-accessory-86012550-de-20261230
+    loc: line 48, device list 1.006-671.0
+    quote: 'Bestellnummer: 8.601-255.0'
+    conf: high
+- name: Roller brush for wool, 430 mm
+  category: brush_roll
+  part_number:
+    v: 8.629-774.0
+    src: karcher-accessory-86297740-de-20261230
+    loc: line 48, device list 1.006-671.0
+    quote: 'Bestellnummer: 8.629-774.0'
+    conf: high
+- name: Standard roller brush, 430 mm
+  category: brush_roll
+  part_number:
+    v: 8.640-259.0
+    src: karcher-accessory-86402590-de-20261230
+    loc: line 48, device list 1.006-671.0
+    quote: 'Bestellnummer: 8.640-259.0'
+    conf: high
+  notes: This machine needs two standard rollers. Check the pack size before ordering.

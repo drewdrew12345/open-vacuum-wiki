@@ -1,0 +1,72 @@
+kind: model
+id: hoover-uh30601
+brand: hoover
+family: hoover-windtunnel-bagged-uh30600
+name: Hoover WindTunnel bagged upright UH30601
+model_number:
+  v: UH30601
+  src: hoover-us-uh30601-20261211
+  quote: 'Model # UH30601'
+  conf: high
+  loc: line 141
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: hoover-us-uh30601-20261211
+  loc: line 141 and title
+  quote: 'Model # UH30601'
+  conf: high
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Type Y HEPA bags, two-pack
+  part_number:
+    src: hoover-uh30601-manual
+    loc: line 127
+    quote: '                Not to be used for               Remove hose and attach the desired accessory. PART # AH10040'
+    v: AH10040
+    conf: high
+  bag_type: hoover-y
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    src: hoover-uh30601-manual
+    loc: line 94
+    quote: '                                                                                                   1.800.944.9200 prior to continuing use.             CLEANING THE EXHAUST FILTER'
+    v: EXHAUST FILTER
+    conf: high
+- kind: filter
+  name: Secondary filter
+  standard_fit:
+    src: hoover-uh30601-manual
+    loc: line 171
+    quote: '                                                                                                                                                       IMPORTANT: The filters must be completely             bag opening inlet, secondary filter and'
+    v: secondary filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Check the filter bag
+  steps:
+  - Change the bag when full. If fine material clogs its pores, change the bag even before it fills.
+  refs:
+  - src: hoover-uh30601-manual
+    loc: line 113
+    quote: '                                                                                                   1. If the bag is full, change the bag.'
+  - src: hoover-uh30601-manual
+    loc: line 117
+    quote: Insert hose into hose port. It will click when                                                     2. If very fine materials have been picked up,      CLEANING THE SECONDARY FILTER
+  - src: hoover-uh30601-manual
+    loc: line 118
+    quote: 'secured.                                                                                           clogging the bag pores; change the bag.                                                              NOTE: From here you can install a new'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-uh30601-manual
+- hoover-us-uh30601-20261211
+status: stub
+todo:
+- The manual also covers UH30601CDI, UH30650 and UH30651.
+tier: A

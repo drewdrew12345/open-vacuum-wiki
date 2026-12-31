@@ -1,0 +1,162 @@
+kind: model
+tier: A
+family: blackanddecker-bdh2000pl-family
+inherit_from_family: false
+id: blackanddecker-bdh2000pl
+brand: blackanddecker
+name: BLACK+DECKER dustbuster PIVOT VAC Cordless Handheld Vacuum, Extendible Crevice Tool, Pivot Nozzle, Strong Suction BDH2000PL
+model_number:
+  v: BDH2000PL
+  src: blackanddecker-auto-bdh2000pl
+  loc: line 279
+  quote: BDH2000PL
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: handheld
+type_basis:
+  v: Handheld
+  src: blackanddecker-auto-bdh2000pl
+  loc: line 348
+  quote: (1) BDH2000PL Handheld Vacuum. (1) Washable Filter (Model PVF110). (1) Pre-Filter. (1) On-Board Brush. (1) On-Board Crevice Tool. (1) Charging Base.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  battery:
+    v: 20V MAX* Lithium Ion
+    src: blackanddecker-auto-bdh2000pl
+    loc: lines 305 and 306, model line 287
+    quote: 'Battery Type: 20V MAX* Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '3'
+    unit: lb
+    src: blackanddecker-auto-bdh2000pl
+    loc: lines 325 and 326, model line 287
+    quote: 'Weight: 3 LB'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '10'
+    unit: min
+    src: blackanddecker-auto-bdh2000pl
+    loc: lines 337 and 338, model line 287
+    quote: 'Run Time: 10 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '466'
+    unit: ml
+    src: blackanddecker-auto-bdh2000pl
+    loc: lines 341 and 342, model line 287
+    quote: 'Dustbin Capacity: 466 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '20'
+    unit: V
+    src: blackanddecker-auto-bdh2000pl
+    loc: lines 329 and 330, model line 287
+    quote: 'Voltage: 20 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Initial maximum without a load. Nominal battery voltage is 18 V.
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: PVF110
+    src: blackanddecker-auto-bdh2000pl
+    loc: line 340
+    quote: PVF110
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Included
+  value: 'Yes'
+- label: Charger Included
+  value: 'Yes'
+- label: Charger Type
+  value: Charging Base
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911324014
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 11.9 IN
+- label: Length
+  value: 7.5 IN
+- label: Width
+  value: 6.2 IN
+- label: Crevice Tools
+  value: Yes - Pivots
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Upholstery Brush
+  value: 'Yes'
+- label: Warranty
+  value: 2 Year Limited Warranty
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/bdh2000pl
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BDH2000PL
+maintenance:
+- task: Clean the filter
+  steps:
+  - Tap out the dust. If needed, wash the filter in warm, soapy water.
+  - Let it dry completely before putting the pleated filter back inside the plastic prefilter.
+  refs:
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 276
+    quote: • Tap the filters vigorously to remove loose
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 277
+    quote: '  dust.'
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 281
+    quote: • If necessary, wash the filter (13) in warm, soapy water as shown in
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 282
+    quote: '  figure I.                                                                       I'
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 283
+    quote: • Make sure that the filter is dry before refitting it to the appliance.
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 284
+    quote: • Refit the pleated filter into the plastic pre-filter.
+- task: Replace worn filters
+  steps:
+  - Change the filters every 6 to 9 months, or sooner if worn or damaged.
+  refs:
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 321
+    quote: The filter should be replaced every
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 322
+    quote: 6 to 9 months and whenever worn or
+  - src: blackanddecker-bdh2000pl-manual-20261230
+    loc: line 323
+    quote: damaged. A replacement filter is available
+sources:
+- blackanddecker-bdh2000pl-manual-20261230
+- blackanddecker-auto-bdh2000pl
+- blackanddecker-auto-catalogue
+status: partial

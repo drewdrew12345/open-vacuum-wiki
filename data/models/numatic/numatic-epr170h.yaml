@@ -1,0 +1,83 @@
+kind: model
+tier: B
+id: numatic-epr170h
+brand: numatic
+name: Numatic EPR170H
+model_number:
+  v: EPR170H
+  src: numatic-auto-epr170h
+  loc: JSON-LD
+  quote: 'title: EPR170H'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Advanced Filtration
+  src: numatic-auto-epr170h
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Advanced Filtration > EPR170 HEPA'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: "maker's category only; 'Advanced Filtration' does not name a machine type and no cached text for this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged in truth audit 16)"
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '41.0'
+    unit: ft
+    src: numatic-auto-epr170h
+    loc: spec table
+    quote: 'Power Cord: 12.5 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 12.5 m
+  weight_kg:
+    v: '8.3'
+    unit: kg
+    src: numatic-auto-epr170h
+    loc: spec table
+    quote: 'Weight: 8.3 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 360 mm x 370 mm x 390 mm
+    src: numatic-auto-epr170h
+    loc: spec table
+    quote: 'Dimensions: 360 mm x 370 mm x 390 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Type H13 (EN1822)
+    src: numatic-auto-epr170h
+    loc: spec table
+    quote: 'Filter Type: Type H13 (EN1822)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 7.2 L
+- label: Cleaning Range
+  value: 31 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 1750 mm
+- label: Vacuum Motor
+  value: 1 x 420 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/epr170h/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - EPR170H
+sources:
+- numatic-auto-epr170h
+status: partial

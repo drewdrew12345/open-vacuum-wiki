@@ -1,0 +1,75 @@
+kind: model
+id: kenmore-du2015
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU2015
+model_number:
+  v: DU2015
+  src: kenmore-du2015-manual
+  quote: 'Model/Modelo/Modèle: DU2015'
+  conf: high
+  loc: line 12
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-du2015-manual
+  loc: lines 12 and 8
+  quote: 'Model/Modelo/Modèle: DU2015'
+  conf: high
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-du2015-manual
+    loc: line 152
+    quote: ' Foam Filter                 561055105    561055105'
+    v: '561055105'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-du2015-manual
+    loc: line 153
+    quote: ' Felt Filter                 561055106    561055106'
+    v: '561055106'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: kenmore-du2015-manual
+    loc: line 154
+    quote: ' HEPA Media Exhaust Filter   561055118    561055118'
+    v: '561055118'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: belt
+  name: Belt
+  part_number:
+    src: kenmore-du2015-manual
+    loc: line 155
+    quote: ' Belt                      KC28SEDCZ000 KC28SEDCZ000'
+    v: KC28SEDCZ000
+    conf: high
+    note: US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-du2015-manual
+    loc: line 603
+    quote: 'NOTE: For best performance, empty'
+  - src: kenmore-du2015-manual
+    loc: line 604
+    quote: dust cup after every use. Never operate
+inherit_from_family: false
+sources:
+- kenmore-du2015-manual
+status: stub

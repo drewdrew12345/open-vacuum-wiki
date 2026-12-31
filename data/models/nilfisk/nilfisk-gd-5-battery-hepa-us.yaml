@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: nilfisk-gd-5-battery-hepa-us
+brand: nilfisk
+name: Nilfisk GD 5 Battery HEPA US
+model_number:
+  v: GD 5 Battery
+  src: nilfisk-gd5-battery-page-20261128
+  loc: line 24
+  quote: The Nilfisk GD 5 Battery vacuum cleaner offers all you need to get the job done faster - leaving the need for cords and power outlets behind you.
+  conf: high
+type: backpack
+family: nilfisk-gd5-battery-hepa-us-family
+inherit_from_family: false
+accuracy: sourced
+aliases:
+- v: '41600874'
+  src: nilfisk-gd5-battery-page-20261128
+  loc: line 20
+  quote: 'Product number: 41600874'
+  conf: high
+  note: "Nilfisk product number."
+specs:
+  voltage_v:
+    v: 36
+    src: nilfisk-gd5-battery-page-20261128
+    loc: line 86
+    quote: Voltage (V)36
+    conf: high
+    unit: V
+    note: "Battery voltage."
+  motor_power_w:
+    v: 650
+    src: nilfisk-gd5-battery-page-20261128
+    loc: line 91
+    quote: Rated power (W)650
+    conf: high
+    unit: W
+    note: "Rated power."
+  battery:
+    v: Lithium lon
+    src: nilfisk-gd5-battery-page-20261128
+    loc: line 93
+    quote: Battery typeLithium lon
+    conf: high
+    note: "Nilfisk spells this battery type “Lithium lon”."
+sources:
+- nilfisk-us-gd5-battery-hepa-20261110
+- nilfisk-gd5-battery-page-20261128
+status: partial
+consumables:
+- kind: filter
+  name: HEPA filter (US)
+  part_number:
+    v: 147 1104 500
+    src: nilfisk-gd5-battery-page-20261128
+    loc: line 67
+    quote: 'Product number: 147 1104 500'
+    conf: high
+- kind: filter
+  name: Pre-filter (US)
+  part_number:
+    v: 147 1095 500
+    src: nilfisk-gd5-battery-page-20261128
+    loc: line 71
+    quote: 'Product number: 147 1095 500'
+    conf: high
+- kind: filter
+  name: 5 L sack filter (US)
+  part_number:
+    v: 147 1100 500
+    src: nilfisk-gd5-battery-page-20261128
+    loc: line 75
+    quote: 'Product number: 147 1100 500'
+    conf: high
+- kind: bag
+  name: 5 L dust bag kit, 5 pieces (US)
+  part_number:
+    v: 147 1098 500
+    src: nilfisk-gd5-battery-page-20261128
+    loc: line 79
+    quote: 'Product number: 147 1098 500'
+    conf: high

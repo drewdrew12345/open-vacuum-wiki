@@ -1,0 +1,103 @@
+kind: family
+id: miele-triflex-hx3
+brand: miele
+name: Triflex HX3
+type: stick
+years: null
+summary: Miele Triflex HX3 cordless sticks. Filter, battery, maintenance and troubleshooting come from Miele's operating instructions; per-model data from Miele US product data sheets.
+models:
+- miele-triflex-hx3-aqua
+- miele-triflex-hx3-plus-aqua
+covered_model_numbers: []
+specs: {}
+consumables:
+- kind: filter
+  name: Fine dust filter (HX-FSF-2)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: HX-FSF-2
+    src: miele-oi-12958310
+    loc: p.24
+    quote: Fine dust filter (HX-FSF-2)
+    conf: high
+  interval:
+    v: approx. 3 years
+    src: miele-oi-12958310
+    loc: p.26
+    quote: after approx. 3 years.
+    conf: high
+parts:
+- name: Replacement lithium-ion battery
+  category: battery
+  part_number:
+    v: HX-LA 10
+    src: miele-oi-12958310
+    loc: p.27
+    quote: ion battery (HX-LA 10) is required.
+    conf: high
+  notes: sales designation in the manual
+attachments: []
+fit: null
+issues:
+- symptom: F2 shown (motor overheating)
+  causes:
+  - cause: Clogged dust container or filters
+    fix: Empty and clean the dust container, pre-filter and fine dust filter; remove the battery for 10 seconds; wait about 30 minutes before switching back on.
+  refs:
+  - src: miele-oi-12958310
+    loc: p.28
+    quote: “Motor overheating” fault
+  - src: miele-oi-12958310
+    loc: p.28
+    quote: Wait for approximately 30 minutes before switching
+- symptom: Roller brush not turning
+  causes:
+  - cause: The electrobrush/roller brush is dirty
+    fix: Cut away threads and hair with scissors; take the roller brush out to remove stubborn dirt.
+  refs:
+  - src: miele-oi-12958310
+    loc: p.29
+    quote: The electrobrush/roller brush is dirty.
+maintenance:
+- task: Run ComfortClean, then empty the dust container
+  interval: null
+  parts_needed: []
+  steps:
+  - Run the ComfortClean filter cleaning (twist the fine dust filter cap) before emptying the dust container, and whenever suction drops.
+  - Empty the dust container before the dust reaches the MAX mark.
+  refs:
+  - src: miele-oi-12958310
+    loc: p.24
+    quote: Always run the interim cleaning function
+  - src: miele-oi-12958310
+    loc: p.24
+    quote: the dust reaches the MAX mark.
+- task: Clean the fine dust filter and pre-filter
+  interval:
+    v: every 3 months
+    src: miele-oi-12958310
+    loc: p.25
+    quote: once every 3 months.
+    conf: high
+    note: '''at least'' as printed'
+  parts_needed: []
+  steps:
+  - Knock the dust out of the fine dust filter over a trash can; do not wash it, do not brush it, no sharp objects.
+  - Clean the pre-filter dry (cloth or the supplied tool); do not wash it.
+  - Replace the fine dust filter (HX-FSF-2) after about 3 years.
+  refs:
+  - src: miele-oi-12958310
+    loc: p.25
+    quote: Do not clean the fine dust filter with
+  - src: miele-oi-12958310
+    loc: p.26
+    quote: Do not clean the pre-filter with water.
+  - src: miele-oi-12958310
+    loc: p.24
+    quote: Fine dust filter (HX-FSF-2)
+sources:
+- miele-oi-12958310
+status: partial
+todo:
+- Manual linked from the mieleusa.com pages of the Triflex HX3 Aqua and Plus Aqua; its text names the series only as 'SWxxx' (back page).

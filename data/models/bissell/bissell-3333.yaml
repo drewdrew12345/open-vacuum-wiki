@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: bissell-3333
+brand: bissell
+name: BISSELL Powerforce Helix Rewind Pet Upright Vacuum 3333
+model_number:
+  v: '3333'
+  src: bissell-3333-oem-20261210
+  loc: line 26
+  quote: Model No. 3333
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: bissell-3333-oem-20261210
+  loc: page title
+  quote: PowerForce® Helix® Rewind Pet 3333 | BISSELL® Upright Vacuum
+  conf: high
+sources:
+- bissell-auto-sitemap
+- bissell-3333-oem-20261210
+- bissell-guide-62-22ad17a0e0-20261230
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: bissell-3333-family
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-3333-oem-20261210
+    loc: lines 44 and 45, model line 64
+    quote: Power Cord Length 25'
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: bissell-3333-oem-20261210
+    loc: lines 58 and 59, model line 64
+    quote: Hose Length 8'
+    conf: high
+  cleaning_width_in:
+    v: '15'
+    unit: in
+    src: bissell-3333-oem-20261210
+    loc: lines 80 and 81, model line 64
+    quote: Cleaning Path Width 15"
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-3333-oem-20261210
+    loc: lines 86 and 87, model line 64
+    quote: Dirty Tank Capacity 1 L
+    conf: high
+  weight_lb:
+    v: '13'
+    unit: lb
+    src: bissell-3333-oem-20261210
+    loc: lines 106 and 107, model line 64
+    quote: Weight 13 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 28
+    quote: 3. Washable Pre-Motor Filter    10. Recline Pedal                               4
+    v: Pre-Motor Filter
+    conf: high
+- kind: belt
+  name: Drive belt
+  standard_fit:
+    src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 183
+    quote: Replace belt and brush if needed.                          2. Lift brush roll straight out. Inspect belt,
+    v: belt
+    conf: high
+maintenance:
+- task: Wash the pre-motor filter
+  steps:
+  - Take the filter out of the tank lid. Hand-wash it in warm water, using mild detergent if needed. Rinse thoroughly and let it dry for 24 hours before replacing it.
+  refs:
+  - src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 163
+    quote: ' 1. Remove dirt tank by              2. To access pre-motor filters,                     3. Remove pre-motor filters'
+  - src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 164
+    quote: ' pressing release button and         lift release latch on front                         from tank lid.'
+  - src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 165
+    quote: ' lift tank away from vacuum.         of tank to lift lid.'
+  - src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 170
+    quote: ' 4. Hand wash in warm water          5. Reinstall pre-motor filter                       6. Remove separator from tank'
+  - src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 171
+    quote: ' and rinse well; mild detergent      back into tank lid.                                 by twisting counterclockwise.'
+  - src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 172
+    quote: ' may be used if desired. Let dry                                                         Pull out through the bottom.'
+  - src: bissell-guide-62-22ad17a0e0-20261230
+    loc: line 173
+    quote: ' for 24 hours before reinstalling.                                                       Rinse and dry with a cloth.'

@@ -1,0 +1,62 @@
+kind: model
+id: bosch-gas-18v-12-mc
+brand: bosch
+family: bosch-gas-18v-12-mc
+name: Bosch GAS 18V-12 MC cordless wet/dry dust extractor
+model_number:
+  v: GAS 18V-12 MC
+  src: bosch-gas18v12-manual
+  loc: line 2
+  quote: '                                 GAS 18V-12 MC'
+  conf: high
+type: wet_dry
+subtype: cordless_tool
+region: AU/EU
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: HEPA pleated main filter
+  standard_fit:
+    src: bosch-gas18v12-manual
+    loc: line 604
+    quote: The main filter (32) is a HEPA pleated filter with extremely       u Always seal the extraction connection with the sealing
+    v: HEPA pleated filter
+    conf: high
+  part_number:
+    v: 2 608 000 771
+    conf: high
+    src: bosch-gas18v12-manual
+    loc: line 1049
+    quote: '                                                            2 608 000 771'
+- kind: bag
+  name: Plastic dust bag
+  part_number:
+    v: 2 608 000 773
+    conf: high
+    src: bosch-gas18v12-manual
+    loc: line 1043
+    quote: '                                                            2 608 000 773'
+    note: "This number is for the individual bag. The accessory set has a different number."
+parts: []
+issues: []
+maintenance:
+- task: Check for filter damage
+  steps:
+  - Replace a damaged filter immediately. Do not use a filter with cracks or holes.
+  refs:
+  - src: bosch-gas18v12-manual
+    loc: line 657
+    quote: '                                                                  u Do not use damaged filters (e.g. no cracks, small'
+  - src: bosch-gas18v12-manual
+    loc: line 659
+    quote: '                                                                     holes, etc.). Replace any damaged filters immedi-'
+  - src: bosch-gas18v12-manual
+    loc: line 661
+    quote: '                                                                     ately.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bosch-gas18v12-manual
+status: stub
+todo: []

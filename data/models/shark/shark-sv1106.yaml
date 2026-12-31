@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: shark-sv1106
+brand: shark
+name: Shark Navigator Freestyle Cordless Upright Vacuum SV1106
+model_number:
+  v: SV1106
+  src: shark-wayback-shark-navigator-freestyle-cordless-upright-vacuum-20190722
+  loc: line 46
+  quote: 'Model #: SV1106'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-wayback-shark-navigator-freestyle-cordless-upright-vacuum-20190722
+  loc: line 46 and title
+  quote: 'Model #: SV1106'
+  conf: high
+family: shark-sv1106-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '14.4'
+    conf: high
+    src: shark-sv1106-manual-20261230
+    loc: line 162
+    quote: "Volts: 14.4                                                                                  in properly to the wall outlet                                                     4\t\aRemove the battery pack by pulling on"
+    unit: V
+  battery:
+    v: Ni-Mh
+    conf: high
+    src: shark-sv1106-manual-20261230
+    loc: line 126
+    quote: '                                                                                                                                                                                The cordless vacuum is powered by Ni-Mh         •    Use only with battery pack supplied.'
+  runtime_min:
+    v: '17'
+    conf: high
+    src: shark-sv1106-manual-20261230
+    loc: line 95
+    quote: '                                                                                                                                                                                        approximately 17 minutes. The             page 8.'
+    unit: min
+    note: "Approximate run time on the lower bare-floor setting."
+parts:
+- name: Battery pack
+  category: battery
+  part_number:
+    v: XBT1106
+    conf: high
+    src: shark-sv1106-manual-20261230
+    loc: line 302
+    quote: '                                                                                      the motorized brush or wrapped           B XBT1106       Battery pack'
+consumables:
+- kind: filter
+  name: Filter pack (2)
+  part_number:
+    v: XF1100
+    conf: high
+    src: shark-sv1106-manual-20261230
+    loc: line 304
+    quote: '                                                                                                                               C XF1100        Filters (2)'
+maintenance:
+- task: Wash the foam filter monthly
+  steps:
+  - Take the vacuum off its charging stand and switch it off before removing the dust cup. Clean the filter monthly.
+  - Avoid forced hot air when drying the filter.
+  refs:
+  - src: shark-sv1106-manual-20261230
+    loc: line 266
+    quote: '                                                                                                                                                                       replace the dust cup filter (See “Replacement Parts” below). Note: It is'
+  - src: shark-sv1106-manual-20261230
+    loc: line 267
+    quote: '                                                                                                                                                                       important to clean the dust cup filter every month.'
+  - src: shark-sv1106-manual-20261230
+    loc: line 204
+    quote: "\t\aCAUTION: Remove the unit from           3\t\aHolding the carry handle, place     5\t\aIf you notice hair or other debris   CLEANING THE FILTER                            • \aDO NOT use a hair dryer or           motorized brush, in the air inlet of"
+  - src: shark-sv1106-manual-20261230
+    loc: line 205
+    quote: '  the charging stand before any              the dust cup inside a trash            wrapped around the metal screen                                                        other forced hot air to dry the      the dustcup or wrapped around the'
+  - src: shark-sv1106-manual-20261230
+    loc: line 207
+    quote: '  servicing.                                 receptacle and press the lower                                                                                                filter.                              brush roll. These areas must be free'
+  - src: shark-sv1106-manual-20261230
+    loc: line 225
+    quote: "1\t\aTurn off the vacuum before                                                       until it clicks. (fig. 8)               runs clear. (fig. 10) Squeeze the       CLEANING THE MOTORIZED                      3\t\aTo clear the air hose, flip back"
+  - src: shark-sv1106-manual-20261230
+    loc: line 226
+    quote: "   removing the dust cup.                 4\t\aSnap the door back in place."
+- task: Rinse and dry the foam filter
+  steps:
+  - Remove the foam filter and rinse it until the water runs clear.
+  - Squeeze out excess water and leave the filter to air-dry for 24 hours before putting it back.
+  refs:
+  - src: shark-sv1106-manual-20261230
+    loc: line 222
+    quote: "                                              door open using the bottom door       seating the lower part of the dust   2\t\aRemove the foam filter (fig. 9) and            affect the filter performance."
+  - src: shark-sv1106-manual-20261230
+    loc: line 224
+    quote: '                                              tabs.                                 cup, then pushing in the top part       rinse under water until the water'
+  - src: shark-sv1106-manual-20261230
+    loc: line 225
+    quote: "1\t\aTurn off the vacuum before                                                       until it clicks. (fig. 8)               runs clear. (fig. 10) Squeeze the       CLEANING THE MOTORIZED                      3\t\aTo clear the air hose, flip back"
+  - src: shark-sv1106-manual-20261230
+    loc: line 227
+    quote: '                                                                                                                            excess water out of the filter and      BRUSH AND CLEARING                             the connector to straighten the'
+  - src: shark-sv1106-manual-20261230
+    loc: line 228
+    quote: "2\t\aPress down on the dust cup                                                                                               let it air dry for 24 hours before      BLOCKAGES                                      air passage (fig. 12) and carefully"
+  - src: shark-sv1106-manual-20261230
+    loc: line 229
+    quote: '   release button (fig. 5) and pull out                                                                                     replacing.                                                                             remove any debris lodged in the'
+sources:
+- shark-sv1106-manual-20261230
+- shark-wayback-shark-navigator-freestyle-cordless-upright-vacuum-20190722
+status: stub

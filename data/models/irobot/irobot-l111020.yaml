@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: irobot-l111020
+brand: irobot
+name: iRobot Roomba 2020 DustCompactor Combo Robot Vacuum & Mop L111020
+model_number:
+  v: L111020
+  src: irobot-live-l111020-20261211
+  quote: 'Item # L111020 l111020'
+  conf: medium
+  loc: line 98
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: irobot-live-l111020-20261211
+  loc: line 98 and title
+  quote: 'Item # L111020 l111020'
+  conf: high
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin when it needs it. Clear the brushes now and then and wipe the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-l111020-20261211
+    loc: line 214, answer to line 213
+    quote: 'A: To keep your robot operating smoothly, you''ll perform basic care and maintenance including wiping out the bin as needed, wiping down charging contacts, occasional brush-cleaning and changing the filter every 3-6 months.'
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4850836-20261230
+- irobot-wayback-l111020-20260830
+- irobot-live-l111020-20261211
+status: stub
+family: irobot-l111020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '8.45'
+    unit: lb
+    src: irobot-live-l111020-20261211
+    loc: line 195, model line 98
+    quote: 'Robot Weight (lb): 8.45'
+    conf: high
+  dimensions:
+    v: 14.1 (L) x 14.09 (W) x 3.98 (H)
+    unit: in
+    src: irobot-live-l111020-20261211
+    loc: line 196, model line 98
+    quote: 'Robot Dimensions (in): 14.1 (L) x 14.09 (W) x 3.98 (H)'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-live-l111020-20261211
+    loc: line 197, model line 98
+    quote: 'Battery Type: Lithium-ion'
+    conf: high
+parts:
+- name: Battery
+  category: battery
+  part_number:
+    v: '4850836'
+    src: irobot-part-4850836-20261230
+    loc: line 95, fit name line 123
+    quote: 'Item # 4850836 4850836'
+    conf: high

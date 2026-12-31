@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: hoover-ch68000v
+brand: hoover
+name: Hoover Commercial Spot Extractor CH68000V
+model_number:
+  v: CH68000V
+  conf: high
+  quote: CH68000V
+  src: hoover-us-ch68000v-20261211
+  loc: line 329
+type: carpet_cleaner
+subtype: portable_spot
+region: US
+listed_attributes:
+- label: Handle Material
+  value: Plastic
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/commercial-powerscrub-ii-carpet-cleaner
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - CH68000V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-ch68000v
+- hoover-us-ch68000v-20261211
+- hoover-p4-ch68000v-manual-1
+status: stub
+family: hoover-ch68000v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: hoover-auto-ch68000v
+    loc: line 358, model line 332
+    quote: Cleaning Path12 In
+    conf: high
+  motor_current_a:
+    v: '10'
+    unit: A
+    src: hoover-auto-ch68000v
+    loc: line 362, model line 332
+    quote: Motor Amps10 Amps
+    conf: high
+maintenance:
+- task: Rinse the nozzle and tank
+  steps:
+  - Rinse the removed nozzle and leave it to air-dry. Unlatch the tank lid, empty the tank, rinse it out and let it dry.
+  refs:
+  - src: hoover-p4-ch68000v-manual-1
+    loc: line 160
+    quote: '                                                                                                           pull the Nozzle forward to remove it from carpet'
+  - src: hoover-p4-ch68000v-manual-1
+    loc: line 161
+    quote: '                                                      3                                                    cleaner. Rinse with water and allow to air dry.'
+  - src: hoover-p4-ch68000v-manual-1
+    loc: line 162
+    quote: '                                                      Unlatch the tank lid and empty it. Rinse and allow'
+  - src: hoover-p4-ch68000v-manual-1
+    loc: line 163
+    quote: '                                                      to air dry.                                          3'

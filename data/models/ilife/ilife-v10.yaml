@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: ilife-v10
+brand: ilife
+name: ILIFE V10
+model_number:
+  v: V10
+  src: ilife-v10-manual-20261212
+  loc: line 23
+  quote: '  Thank you for purchasing the ILIFE V10 Robotic Vacuum Cleaner!'
+  conf: high
+type: robot
+sources:
+- ilife-wayback-cdx-product-urls
+- ilife-v10-manual-20261212
+status: stub
+type_basis:
+  quote: '  Thank you for purchasing the ILIFE V10 Robotic Vacuum Cleaner!'
+  src: ilife-v10-manual-20261212
+  loc: line 23
+  v: Robotic Vacuum
+  conf: high
+family: ilife-v10-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  dimensions:
+    v: 330x330x79
+    unit: mm
+    src: ilife-v10-manual-20261212
+    loc: line 397
+    quote: '         Overall dimension                         330x330x79mm'
+    conf: high
+  weight_kg:
+    v: 2.5
+    unit: kg
+    src: ilife-v10-manual-20261212
+    loc: line 399
+    quote: '            Net weight                                     2.5kg'
+    conf: high
+  bin_capacity:
+    v: 0.5
+    unit: L
+    src: ilife-v10-manual-20261212
+    loc: line 405
+    quote: '         Dustbin capacity                                  0.5L'
+    conf: high
+  battery:
+    src: ilife-v10-manual-20261212
+    loc: line 401
+    quote: '           Battery type                                    Li-ion'
+    v: Li-ion
+    conf: high
+consumables:
+- kind: filter
+  name: Primary filter
+  standard_fit:
+    src: ilife-v10-manual-20261212
+    loc: line 281
+    quote: '                                                       Primary ﬁlter'
+    v: Primary ﬁlter
+    conf: high
+- kind: filter
+  name: High-efficiency filter
+  standard_fit:
+    src: ilife-v10-manual-20261212
+    loc: line 285
+    quote: '                                                       High-efﬁciency ﬁlter'
+    v: High-efﬁciency ﬁlter
+    conf: high
+- kind: filter
+  name: Sponge filter
+  standard_fit:
+    src: ilife-v10-manual-20261212
+    loc: line 283
+    quote: '                                                       Sponge ﬁlter'
+    v: Sponge ﬁlter
+    conf: high
+maintenance:
+- task: Clean the dustbin
+  steps:
+  - Take the dustbin out of the robot, open its upper cover and empty the debris.
+  refs:
+  - src: ilife-v10-manual-20261212
+    loc: line 783
+    quote: '                                                1. Take out the dustbin from the robot,'
+  - src: ilife-v10-manual-20261212
+    loc: line 784
+    quote: '                                                   open the upper cover of the dustbin,'
+  - src: ilife-v10-manual-20261212
+    loc: line 785
+    quote: '                                                   pour out the garbage.'

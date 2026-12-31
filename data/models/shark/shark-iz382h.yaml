@@ -1,0 +1,145 @@
+kind: model
+tier: A
+id: shark-iz382h
+brand: shark
+family: shark-iz382h-family
+name: Shark PowerPro IZ382H
+model_number:
+  v: IZ382H
+  conf: high
+  quote: 'This supports the following models: IZ380H, IZ381H, IZ382H, IZ380HCB1, IZ387H, IZ380HC, IZ388H'
+  src: shark-iz382h-support-20261229
+  loc: line 2
+type: stick
+type_basis:
+  v: Cordless Stick Vacuum
+  conf: high
+  quote: 'This supports the following models: IZ380H, IZ381H, IZ382H, IZ380HCB1, IZ387H, IZ380HC, IZ388H'
+  src: shark-iz382h-support-20261229
+  loc: line 2 and title
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-xhf161h-20261230
+- shark-part-617fj140-20261230
+- shark-bestbuy-search-shark-rocket
+- shark-iz382h-support-20261229
+- shark-lowes-84980721
+status: stub
+consumables:
+- kind: filter
+  name: Pre-Motor Foam and Felt Filter Kit
+  part_number:
+    v: 617FJ140
+    src: shark-part-617fj140-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: 617FJ140'
+    conf: high
+- kind: filter
+  name: HEPA Post-Motor Filter
+  part_number:
+    v: XHF161H
+    src: shark-part-xhf161h-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XHF161H'
+    conf: high
+parts:
+- category: battery
+  name: Lithium-ion battery
+  part_number:
+    v: XSBT600
+    conf: high
+    src: shark-lowes-84980721
+    loc: line 64
+    quote: "      of children. Do not allow the appliance to be   19. When powered on, keep the vacuum                31. \t\aTo prevent unintentional starting, ensure          pack XSBT600."
+maintenance:
+- task: Clean the filters
+  steps:
+  - Switch off the vacuum and remove the battery.
+  - Rinse the pre-motor filters at least monthly and the post-motor filter at least yearly. Use plain water without soap.
+  - Let the filters air-dry for at least 24 hours. Refit them only when completely dry.
+  refs:
+  - src: shark-lowes-84980721
+    loc: line 308
+    quote: '                                          Checking for Blockages in the Handheld                  WARNING: To reduce the risk of shock and unintended operation, turn off'
+  - src: shark-lowes-84980721
+    loc: line 309
+    quote: '                                          Vacuum:                                                 power and remove the battery before servicing.'
+  - src: shark-lowes-84980721
+    loc: line 264
+    quote: Clean the pre-motor filters at least once a month and post-motor filter at least once a year.
+  - src: shark-lowes-84980721
+    loc: line 269
+    quote: '  IMPORTANT: DO NOT use soap when cleaning the filters. Use water only.'
+  - src: shark-lowes-84980721
+    loc: line 262
+    quote: To clean filters, rinse them with water only. Allow all filters to air-dry completely for at least
+  - src: shark-lowes-84980721
+    loc: line 263
+    quote: 24 hours before reinstalling to prevent liquid from being drawn into electric parts.
+- task: Empty and rinse the dust cup
+  steps:
+  - Turn the vacuum off and remove the battery. Press the dust cup release near the nozzle, tilt the cup and lift it free.
+  - Hold it over a bin and push the lid slider forward. Rinse the inside with water.
+  - Lay the cup on its side and air-dry it for at least 24 hours before refitting it.
+  refs:
+  - src: shark-lowes-84980721
+    loc: line 308
+    quote: '                                          Checking for Blockages in the Handheld                  WARNING: To reduce the risk of shock and unintended operation, turn off'
+  - src: shark-lowes-84980721
+    loc: line 309
+    quote: '                                          Vacuum:                                                 power and remove the battery before servicing.'
+  - src: shark-lowes-84980721
+    loc: line 248
+    quote: '                                                                                            To remove the dust cup from the handheld      To clean the interior of the dust cup, rinse it'
+  - src: shark-lowes-84980721
+    loc: line 249
+    quote: '                                                                                            vacuum, press the Dust Cup Release button     with water. Place it on its side to air-dry for at'
+  - src: shark-lowes-84980721
+    loc: line 250
+    quote: '                                                                                            near the handheld vacuum nozzle. Tilt the     least 24 hours before reinstalling.'
+  - src: shark-lowes-84980721
+    loc: line 251
+    quote: '                                                                                            dust cup and lift off to remove.'
+  - src: shark-lowes-84980721
+    loc: line 252
+    quote: '                                                                                            To empty dust and debris, hold the dust cup'
+  - src: shark-lowes-84980721
+    loc: line 253
+    quote: '                                                                                            over the trash, then slide the Lid Release'
+  - src: shark-lowes-84980721
+    loc: line 254
+    quote: '                                                                                            slider forward.'
+- task: Clean the brushroll
+  steps:
+  - Turn off the vacuum and remove the battery. Detach the floor head, press the brushroll release and slide the roll out.
+  - Clear debris from the head and roll. Wipe the roll with a dry towel. If it needs washing, use only water and air-dry it fully for at least 24 hours.
+  - Push the dry roll back into the head until it clicks.
+  refs:
+  - src: shark-lowes-84980721
+    loc: line 308
+    quote: '                                          Checking for Blockages in the Handheld                  WARNING: To reduce the risk of shock and unintended operation, turn off'
+  - src: shark-lowes-84980721
+    loc: line 309
+    quote: '                                          Vacuum:                                                 power and remove the battery before servicing.'
+  - src: shark-lowes-84980721
+    loc: line 279
+    quote: "                                                                                                        1. Turn off the vacuum.                          5.\t\aTap off loose debris and wipe the brushroll"
+  - src: shark-lowes-84980721
+    loc: line 280
+    quote: "                                                                                                        2.\t\aPress the nozzle release button to detach       clean with a dry towel. Hand-wash the"
+  - src: shark-lowes-84980721
+    loc: line 281
+    quote: '                                                                                                           the nozzle from the wand.                        brushroll if needed, using only water,'
+  - src: shark-lowes-84980721
+    loc: line 282
+    quote: "                                                                                                        3.\t\aPress the brushroll release button and          and then let it air-dry completely for at"
+  - src: shark-lowes-84980721
+    loc: line 283
+    quote: '                                                                                                           slide the brushroll out of the nozzle.           least 24 hours.'
+  - src: shark-lowes-84980721
+    loc: line 284
+    quote: "                                                                                                        4.\t\aClear any blockages and remove any           6.\t\aWhen the brushroll is dry, reinstall it by"
+  - src: shark-lowes-84980721
+    loc: line 285
+    quote: '                                                                                                           debris from the brushroll and floor nozzle.      inserting it into the nozzle until it clicks.'

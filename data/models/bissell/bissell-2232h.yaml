@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: bissell-2232h
+brand: bissell
+name: BISSELL PowerFresh Slim Orange
+model_number:
+  v: 2232H
+  conf: high
+  quote: Model Number 2232H
+  src: bissell-au-2232h-20261211
+  loc: line 125
+type: steam_mop
+type_basis:
+  v: STEAM MOP
+  src: bissell-2232h-guide-20261230-39
+  loc: lines 6 and 2
+  quote: 2232H SERIES
+  conf: high
+sources:
+- bissell-au-products-p3
+- bissell-au-2232h-20261211
+- bissell-2232h-guide-20261230-39
+- bissell-au-products-p2
+specs:
+  motor_power_w:
+    v: '1600'
+    unit: W
+    src: bissell-au-2232h-20261211
+    loc: line 126
+    quote: 'Wattage 1600w'
+    conf: high
+  clean_tank_capacity:
+    v: '349'
+    unit: ml
+    src: bissell-au-2232h-20261211
+    loc: lines 195 and 196, model line 186
+    quote: Water tank capacity 349ML
+    conf: high
+  cord_length_ft:
+    v: '7.62'
+    unit: m
+    src: bissell-au-2232h-20261211
+    loc: lines 191 and 192, model line 186
+    quote: Power cord length 7.62M
+    conf: high
+  weight_kg:
+    v: '2.9'
+    unit: kg
+    src: bissell-au-2232h-20261211
+    loc: lines 193 and 194, model line 186
+    quote: Weight 2.9KG
+    conf: high
+status: stub
+region: AU
+family: bissell-2232h-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Powerfresh steam mop pads & scent discs
+  part_number:
+    v: 1016F
+    src: bissell-au-products-p3
+    loc: store record 1707840176180, fit list
+    quote: 1016F
+    conf: high
+  replacement_name:
+    v: PowerFresh Steam Mop Replacement Pads & Scent Discs
+    src: bissell-au-products-p3
+    loc: store record 1707840176180, fit list
+    quote: PowerFresh Steam Mop Replacement Pads & Scent Discs
+    conf: high
+maintenance:
+- task: Wash the mop pad
+  steps:
+  - Switch off and unplug. The pad and base can be hot. Use the release tab to take the pad off the mop head.
+  - Machine wash warm with a bleach-free liquid detergent. Skip bleach and fabric softener. Air dry for best results.
+  refs:
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 499
+    quote: '                                      Carefully remove Mop'
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 500
+    quote: '                                      Pad using the Quick                Mop Pads can be machine'
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 501
+    quote: '                                      Grip Release Tab from              washed in warm water.'
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 502
+    quote: '  Turn machine OFF                    the mop head.                      Use only non-bleach'
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 503
+    quote: '  and unplug from the                                                    liquid detergents. Do not'
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 504
+    quote: '  grounded outlet.                                                       use fabric softeners or'
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 505
+    quote: '                                    NOTE: Mop Pad and lower              bleach. For best results,'
+  - src: bissell-2232h-guide-20261230-39
+    loc: line 506
+    quote: '                                    assembly may be hot.                 air dry.'
+parts:
+- name: Wand assembly
+  category: wand
+  part_number:
+    v: '1613024'
+    src: bissell-au-products-p2
+    loc: store record 8198251675892, fit list
+    quote: '1613024'
+    conf: high
+  notes: 'Store title: Tube/Wand Assembly for PowerFresh Slim'

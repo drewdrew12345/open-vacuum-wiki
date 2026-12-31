@@ -1,0 +1,138 @@
+kind: model
+tier: A
+id: karcher-1-148-356-0
+brand: karcher
+name: Kärcher NT 40/1 Tact Te M ACD Wood 1.148-356.0
+model_number:
+  v: 1.148-356.0
+  src: karcher-pi-11483560-20261211
+  loc: line 8
+  quote: Order no.                                         1.148-356.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-11483560-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                         1.148-356.0
+  conf: high
+family: karcher-1-148-356-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-11483560
+- karcher-pi-11483560-20261211
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-11483560-20261211
+    loc: line 20
+    quote: 'Voltage                              V            220 – 240                                Suction hose type: Electrically conductive'
+    conf: high
+  motor_power_w:
+    v: '1380'
+    unit: W
+    src: karcher-pi-11483560-20261211
+    loc: line 25
+    quote: 'Rated input power                    W            max. 1380                                Quantity of filter bags: 1 Piece(s)'
+    conf: high
+    note: "Maximum."
+  airflow_ls:
+    v: '74'
+    unit: l/s
+    src: karcher-pi-11483560-20261211
+    loc: line 22
+    quote: 'Air flow                             l/s          74                                       Suction tubes length: 500 mm'
+    conf: high
+  sound_dba:
+    v: '69'
+    unit: dBA
+    src: karcher-pi-11483560-20261211
+    loc: line 29
+    quote: Sound pressure level                 dB(A)        69                                       Power tool connection adapter
+    conf: high
+  weight_kg:
+    v: '17.5'
+    unit: kg
+    src: karcher-pi-11483560-20261211
+    loc: line 31
+    quote: Weight without accessories           kg           17.5                                     Push handle
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 650 × 370 × 1100
+    unit: mm
+    src: karcher-pi-11483560-20261211
+    loc: line 33
+    quote: Dimensions (L × W × H)               mm           650 × 370 × 1100
+    conf: high
+  sealed_pressure:
+    src: karcher-pi-11483560-20261211
+    loc: line 23
+    quote: 'Vacuum                               mbar / kPa 273 / 27.3                                 Suction tubes material: Stainless steel'
+    v: '273'
+    conf: high
+    unit: mbar
+  dust_class:
+    src: karcher-pi-11483560-20261211
+    loc: line 41
+    quote: '                                                                                           Dust class: M'
+    v: M
+    conf: high
+  tank_capacity_gal:
+    v: '40'
+    unit: L
+    src: karcher-int-11483560
+    loc: line 164, model line 119
+    quote: Container capacity (l)       40
+    conf: high
+  cord_length_ft:
+    v: '7.5'
+    unit: m
+    src: karcher-int-11483560
+    loc: line 167, model line 119
+    quote: Cable length (m)       7,5
+    conf: high
+status: stub
+consumables:
+- kind: filter
+  name: Wood cartridge filter
+  part_number:
+    src: karcher-pi-11483560-20261211
+    loc: line 80
+    quote: Wood cartridge filter, NT 30/1, NT 40/1, NT         1 2.414-000.0   Wood cartridge filter made from textile material with PTFE coating and a brown label. For safely     
+    v: 2.414-000.0
+    conf: high
+- kind: bag
+  name: Dust disposal bags, 10 per pack
+  part_number:
+    src: karcher-pi-11483560-20261211
+    loc: line 83
+    quote: Plastic bag for dust-free disposal, 10 Piece(s),    2 2.889-231.0   PU plastic bag for dust-free disposal. Pack of 10.                                                   
+    v: 2.889-231.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags, 5 per pack
+  part_number:
+    src: karcher-pi-11483560-20261211
+    loc: line 147
+    quote: Fleece filter bags, 5 Piece(s), NT 40/1, NT 50/1   16 2.889-155.0   Tear-resistant 3-layer fleece filter bags of dust class M, suitable for Kärcher wet and dry vacuum    
+    v: 2.889-155.0
+    conf: high
+- kind: filter
+  name: Ultimate flat pleated filter
+  part_number:
+    src: karcher-pi-11483560-20261211
+    loc: line 151
+    quote: Ultimate flat pleated filter                       17 6.907-455.0   Ultimate flat pleated filter made from PES/PTFE fibre material with a black label. For the toughest   
+    v: 6.907-455.0
+    conf: high
+- kind: filter
+  name: Wet & Dry flat pleated PES filter
+  part_number:
+    src: karcher-pi-11483560-20261211
+    loc: line 153
+    quote: Wet & Dry flat pleated filter, PES fibre           18 6.907-662.0   Wet & Dry flat pleated filter made from PES fibre material with PTFE coating with a blue label.       
+    v: 6.907-662.0
+    conf: high

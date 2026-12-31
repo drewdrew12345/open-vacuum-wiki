@@ -1,0 +1,160 @@
+kind: family
+id: miele-boost-cx1
+brand: miele
+name: Boost CX1
+type: canister
+years: null
+summary: Miele Boost CX1 bagless canisters. Filters, maintenance and troubleshooting come from Miele's US operating instructions (SNxxx); per-model data from Miele US product data sheets.
+models:
+- miele-boost-cx1-cat-and-dog
+covered_model_numbers: []
+specs: {}
+consumables:
+- kind: filter
+  name: Fine dust filter (CX FSF)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: CX FSF
+    src: miele-oi-11882410
+    loc: p.16
+    quote: the CX FSF fine dust filter with a new
+    conf: high
+  interval:
+    v: approx. 3 years
+    src: miele-oi-11882410
+    loc: p.16
+    quote: one after approx. 3 years.
+    conf: high
+- kind: filter
+  name: HEPA AirClean exhaust filter (SF-HA 60)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: SF-HA 60
+    src: miele-oi-11882410
+    loc: p.12
+    quote: '- HEPA AirClean SF-HA 60 (white)'
+    conf: high
+  interval:
+    v: 50 operating hours
+    src: miele-oi-11882410
+    loc: p.13
+    quote: 50 operating hours equates to approxi-
+    conf: high
+    note: the TimeStrip indicator is completely red after about 50 operating hours, about one year of use
+- kind: filter
+  name: Hygiene AirClean exhaust filter (SF-HY 60)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: SF-HY 60
+    src: miele-oi-11882410
+    loc: p.12
+    quote: '- Hygiene AirClean SF-HY 60'
+    conf: high
+  interval:
+    v: about one year
+    src: miele-oi-11882410
+    loc: p.17
+    quote: prox. one year. Make a note of the
+    conf: high
+    derived: 'manual: ''Replace this exhaust filter after approx. one year'' (wording split over two lines)'
+parts: []
+attachments: []
+fit: null
+issues:
+- symptom: Vacuum switches itself off (overheating)
+  causes:
+  - cause: Airways blocked by bulky objects
+    fix: Switch off, unplug, clear the blockage, then let it cool about 20-30 minutes before restarting.
+  refs:
+  - src: miele-oi-11882410
+    loc: p.19
+    quote: mately 20–30 minutes to allow the vacuum cleaner to
+- symptom: Cleaning performance is poor or reduced
+  causes:
+  - cause: The dust container is full
+    fix: Empty and clean the dust container.
+  - cause: The fine dust filter is dirty
+    fix: Clean the fine dust filter and filter mat.
+  - cause: The filter frame or pre-filter is soiled
+    fix: Clean the filter frame and pre-filter.
+  refs:
+  - src: miele-oi-11882410
+    loc: p.19
+    quote: The dust container is full.
+  - src: miele-oi-11882410
+    loc: p.19
+    quote: The fine dust filter is dirty.
+  - src: miele-oi-11882410
+    loc: p.19
+    quote: The filter frame/pre-filter is soiled.
+maintenance:
+- task: Empty the dust container
+  interval: null
+  parts_needed: []
+  steps:
+  - Empty the dust container before the dust reaches the max mark.
+  - Lift the dust container handle to unlatch it, then lift the container out and empty it over a trash can.
+  refs:
+  - src: miele-oi-11882410
+    loc: p.15
+    quote: Empty the dust container before the
+  - src: miele-oi-11882410
+    loc: p.15
+    quote: the dust container (Fig. 25).
+- task: Wash the fine dust filter and filter mat
+  interval:
+    v: once a month
+    src: miele-oi-11882410
+    loc: p.15
+    quote: once a month and allow a drying time of
+    conf: high
+  parts_needed: []
+  steps:
+  - Remove the dust container, take the fine dust filter off its back and separate the filter mat.
+  - Knock the dust out over a trash can and brush the pleated side with the cleaning tool's long brushes.
+  - Rinse the pleated side and the filter mat under cold running water; no dish soap, no brushes when wet.
+  - Let both dry for at least 24 hours before refitting.
+  refs:
+  - src: miele-oi-11882410
+    loc: p.15
+    quote: tion power. Clean both filters with water
+  - src: miele-oi-11882410
+    loc: p.16
+    quote: Rinse the pleated side of the fine dust
+  - src: miele-oi-11882410
+    loc: p.16
+    quote: Do not use liquid dish soap or clean-
+  - src: miele-oi-11882410
+    loc: p.16
+    quote: room for a minimum of 24 hours with
+- task: Clean the filter frame and pre-filter
+  interval: null
+  parts_needed: []
+  steps:
+  - Clean the filter frame (behind the side flap) and the pre-filter with the cleaning tool whenever necessary; no sharp objects.
+  refs:
+  - src: miele-oi-11882410
+    loc: p.16
+    quote: Clean both parts whenever necessary.
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - SF-HA 60 or SF-HY 60 exhaust filter
+  steps:
+  - Open the exhaust filter compartment flap, pull the old filter out by its tab and push the new one back and up until it clicks.
+  - For a HEPA AirClean filter, press the TimeStrip indicator to restart it.
+  refs:
+  - src: miele-oi-11882410
+    loc: p.2
+    quote: Replacing the exhaust filter
+  - src: miele-oi-11882410
+    loc: p.17
+    quote: Pull the exhaust filter removal tab up
+sources:
+- miele-oi-11882410
+status: partial
+todo:
+- Manual linked from the mieleusa.com page of the Boost CX1 Cat & Dog (11735550); its text names the series only as 'SNxxx' (back page), not the model name.

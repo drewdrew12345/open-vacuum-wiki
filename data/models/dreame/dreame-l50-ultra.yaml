@@ -1,0 +1,108 @@
+kind: model
+tier: A
+id: dreame-l50-ultra
+brand: dreame
+family: dreame-l50-ultra
+name: Dreame L50 Ultra Robot Vacuum
+model_number:
+  v: L50 Ultra
+  src: dreame-gap-products-json
+  quote: Dreame L50 Ultra Robot Vacuum
+  conf: high
+  loc: store record 14735041331572
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-gap-products-json
+  quote: Dreame L50 Ultra Robot Vacuum
+  conf: high
+  loc: store record 14735041331572
+region: US
+specs:
+  suction_pa:
+    v: '19500'
+    unit: Pa
+    src: dreame-us-l50-ultra-20261118-20261209
+    quote: L50 Ultra's 19,500Pa* high-power suction captures dirt, hair, and dust from hard floors and carpets, smoothly gliding over surfaces and conquering tiny and large debris.
+    conf: high
+    loc: line 747
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Replace the dust bag, brush and filter
+  steps:
+  - Change the 3.2 L dust bag when it is full. Dreame says that can take up to 100 days, depending on use.
+  - Fit a new brush and filter every 6 to 12 months. The right time depends on pets, floor type and use. The app shows when a part is due.
+  refs:
+  - src: dreame-us-l50-ultra-20261118-20261209
+    loc: line 1017, answer to line 1014
+    quote: '· Dust bag (3.2L): up to 100 days* of hands-free emptying, depending on use.'
+  - src: dreame-us-l50-ultra-20261118-20261209
+    loc: line 1018, answer to line 1014
+    quote: '· Brush & filter: replace every 6–12 months, based on pets, floor type, and frequency.'
+  - src: dreame-us-l50-ultra-20261118-20261209
+    loc: line 1019, answer to line 1014
+    quote: '· Quick tip: Check consumables in the app; it will prompt you when parts are due.'
+sources:
+- dreame-us-l50-ultra-20261118
+- dreame-auto-catalogue
+- dreame-us-l50-ultra-20261118-20261209
+- dreame-gap-products-json
+status: stub
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001360'
+    src: dreame-gap-products-json
+    loc: store record 14694378668404
+    quote: '20010100001360'
+    conf: high
+  replacement_name:
+    v: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    src: dreame-gap-products-json
+    loc: store record 14694378668404
+    quote: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    conf: high
+- kind: bag
+  name: 3.2L dust bag
+  part_number:
+    v: '20010100000840'
+    src: dreame-gap-products-json
+    loc: store record 8884713455821, fit list
+    quote: '20010100000840'
+    conf: high
+  replacement_name:
+    v: Dreame 3.2L Dust Bag (X/L/Aqua/Matrix Series)
+    src: dreame-gap-products-json
+    loc: store record 8884713455821, fit list
+    quote: Dreame 3.2L Dust Bag (X/L/Aqua/Matrix Series)
+    conf: high
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001357'
+    src: dreame-gap-products-json
+    loc: store record 14633497756020
+    quote: '20010100001357'
+    conf: high
+  notes: 'Dreame names the L50 Ultra in the kit title alongside the L60 Ultra PE, X50 Ultra and L40s Ultra.'
+- name: Auto-lifting side brush 1.0
+  category: other
+  part_number:
+    v: '20010100001070'
+    src: dreame-gap-products-json
+    loc: store record 14694376505716, fit list
+    quote: '20010100001070'
+    conf: high
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 1.0'
+- name: Hyperstream detangling duobrush 1.0
+  category: brush_roll
+  part_number:
+    v: '20010100001362'
+    src: dreame-gap-products-json
+    loc: store record 14664281129332, fit list
+    quote: '20010100001362'
+    conf: high
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 1.0'

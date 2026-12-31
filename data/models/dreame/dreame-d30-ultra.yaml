@@ -1,0 +1,171 @@
+kind: model
+tier: A
+family: dreame-d30-ultra-family
+inherit_from_family: false
+id: dreame-d30-ultra
+brand: dreame
+name: Dreame D30 Ultra Robot Vacuum
+model_number:
+  v: D30 Ultra
+  src: dreame-auto-parts
+  loc: store record 14927771664756
+  quote: Dreame D30 Ultra Robot Vacuum
+  conf: medium
+  note: "US product name. The US regulatory code is unconfirmed."
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-parts
+  loc: store record 14927771664756
+  quote: Dreame D30 Ultra Robot Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 13.78in(350mm) x 13.78in(350mm) x 3.81in(97mm)
+    src: dreame-auto-d30-ultra
+    loc: line 877, model line 837
+    quote: Robot Vacuum Dimensions13.78in(350mm) x 13.78in(350mm) x 3.81in(97mm)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '3.89'
+    unit: kg
+    src: dreame-auto-d30-ultra
+    loc: line 879, model line 837
+    quote: Robot Vacuum Weight3.89kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '25000'
+    unit: Pa
+    src: dreame-auto-d30-ultra
+    loc: line 881, model line 837
+    quote: Maximum Suction25,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-d30-ultra
+    loc: line 888, model line 837
+    quote: Battery Capacity5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: D30 Ultra
+- label: Base Station Dimensions
+  value: 17.99in(457mm) x 13.38in(340mm) x 23.23in(590mm)
+- label: Base Station Weight
+  value: 8.86kg
+- label: MopExtend RoboSwing
+  value: ✓
+- label: AceClean DryBoard
+  value: ✓
+- label: Mop Lifting Height
+  value: 0.41in(10.5mm)
+- label: Threshold Crossing
+  value: 0.79in(20mm)
+- label: Mop Drying
+  value: ✓ Air Drying
+- label: TriCut Brush
+  value: ✓
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Dust Box Capacity
+  value: 300ml
+- label: Clean/Used Water Tank Capacity
+  value: 4.5L/4.0L
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/d30-ultra-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - D30 Ultra
+maintenance:
+- task: Clean the main brush and dust box filter
+  steps:
+  - Clean the main brush and dust box filter every 2 weeks.
+  - Replace the brush every 6 to 12 months and the filter every 3 to 6 months.
+  refs:
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 432
+    quote: '      Szczotka główna                                          Co 6 do 12 miesięcy        Okno zderzaka                  Raz na miesiąc'
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 434
+    quote: '      Filtr pojemnika na kurz        Raz na 2 tygodnie                                    Zderzak                                                             /'
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 435
+    quote: '                                                               Co 3 do 6 miesięcy'
+- task: Wash the dust box and filter
+  steps:
+  - Rinse the dust box and filter with clean water only. Let both dry completely before reinstalling them.
+  refs:
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 489
+    quote: '                                                                                                                          4. Wypłucz wodą pojemnik na kurz i filtr, wysusz je'
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 491
+    quote: '                                                                                                                             całkowicie przed ponownym zainstalowaniem.'
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 494
+    quote: Rys. E-2                                                                                                                  • Pojemnik na kurz i filtr płucz tylko czystą wodą. Nie używaj
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 495
+    quote: '                                                            Uwaga:                                                           detergentu.'
+- task: Change the dust bag
+  steps:
+  - Replace the dust bag every 2 to 4 months.
+  refs:
+  - src: dreame-d30-ultra-manual-20261230
+    loc: line 443
+    quote: '      Obszar sygnalizacji stacji                                                          Worek na kurz                                            Co 2 do 4 miesięcy   '
+sources:
+- dreame-d30-ultra-manual-20261230
+- dreame-auto-parts
+- dreame-auto-catalogue
+- dreame-auto-d30-ultra
+status: partial
+parts:
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame TriCut Brush'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285
+    quote: '20010100000717'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Dreame names the D30 Ultra in the fit list for this side brush.'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Rubber Brush'

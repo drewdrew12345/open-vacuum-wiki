@@ -1,0 +1,52 @@
+kind: model
+id: dyson-dc65
+brand: dyson
+family: dyson-ball
+name: Dyson DC65 upright
+model_number:
+  v: DC65
+  src: dyson-wayback-dc65-support-20261110
+  quote: Download a PDF version of your Dyson DC65 upright vacuum user manual
+  conf: high
+  loc: line 220
+type: upright
+type_basis:
+  v: upright vacuum
+  src: dyson-wayback-dc65-support-20261110
+  quote: Download a PDF version of your Dyson DC65 upright vacuum user manual
+  conf: high
+  note: Dyson identifies the DC65 as an upright in the manual download text.
+  loc: line 220
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Pre-filter
+  part_number:
+    v: 920640-01
+    src: dyson-wayback-dc65-support-20261110
+    loc: line 205
+    quote: Part No. 920640-01
+    conf: high
+    note: Dyson names DC65 on line 183 and describes the replacement pre-filter on line 206.
+parts: []
+issues: []
+maintenance:
+- task: Wash the filter
+  steps:
+  - Rinse under cold running water without detergent until the water clears. Squeeze out excess water, lay the filter on its side and dry it for at least 24 hours before refitting.
+  refs:
+  - src: dyson-wayback-dc65-support-20261110
+    loc: line 214
+    quote: Rinse under a cold tap until the water runs clear – you don't need any detergents. Squeeze out excess water and leave to dry on its side (at least 24 hours) before refitting.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dyson-dc65-manual
+- dyson-wayback-dc65-support-20261110
+status: stub
+todo:
+- The manual names the model only in its online-help web addresses (e.g. www.dyson.com/DC65gettingstarted).
+- No weight, cord length, bin capacity, power or launch year in the manual text; none claimed.
+- No part numbers in the manual text.

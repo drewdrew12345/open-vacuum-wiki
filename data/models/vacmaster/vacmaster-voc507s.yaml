@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: vacmaster-voc507s
+brand: vacmaster
+name: Vacmaster 5-Gallon* 3 Peak HP† Stainless Steel Wet/Dry Vacuum
+model_number:
+  v: VOC507S
+  src: vacmaster-voc507s-oem-20261210
+  quote: '                 VOC507S'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-voc507s-oem-20261210
+status: stub
+family: vacmaster-voc507s-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-voc507s-oem-20261210
+    loc: line 566
+    quote: ' 15    VFF51              Foam Wet Filter                       1'
+    v: VFF51
+    conf: high
+- kind: filter
+  name: Reusable Cloth Filter
+  part_number:
+    src: vacmaster-voc507s-oem-20261210
+    loc: line 567
+    quote: ' 16    VRC51              Reusable Cloth Filter                 1'
+    v: VRC51
+    conf: high
+- kind: bag
+  name: High efficiency dust filter bags 3-pack
+  part_number:
+    v: VHBS
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629383959, fit list
+    quote: VHBS
+    conf: high
+  replacement_name:
+    v: Vacmaster High Efficiency Dust Filter Bags 3-pack for 5-6 Gallon Wet/Dry Vacuums, Compatible with Shop-Vac®, VHBS
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629383959, fit list
+    quote: Vacmaster High Efficiency Dust Filter Bags 3-pack for 5-6 Gallon Wet/Dry Vacuums, Compatible with Shop-Vac®, VHBS
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-voc507s-oem-20261210
+    loc: line 504
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water. (Fig. 4)
+  - src: vacmaster-voc507s-oem-20261210
+    loc: line 505
+    quote: 3. Allow filter to air dry before installing and using again.
+specs:
+  tank_capacity_gal:
+    v: '5'
+    unit: gal
+    src: vacmaster-voc507s-oem-20261210
+    loc: line 10
+    quote: '                 5 Gallon'
+    conf: high
+    note: Nominal tank size.

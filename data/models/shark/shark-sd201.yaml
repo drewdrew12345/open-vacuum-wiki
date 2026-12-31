@@ -1,0 +1,83 @@
+kind: model
+tier: C
+id: shark-sd201
+brand: shark
+name: Shark Steam Pickup Hard Floor Cleaner SD201
+model_number:
+  v: SD201
+  src: shark-browser-product-sd201-20261105
+  loc: product heading (Model line)
+  quote: 'Model: SD201'
+  conf: high
+  note: model number as printed under the product heading on Shark's own product page (saved HTML)
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: shark-browser-product-sd201-20261105
+  loc: product description
+  quote: Shark® Steam Pickup™ 3-in-1 Steam Mop picks up debris
+  conf: medium
+  note: the heading says Hard Floor Cleaner; the page's own description calls it a 3-in-1 Steam Mop (Shark files it under Steam Mops)
+variants:
+- label: Black w/ Stone Metallic
+  number:
+    v: SD201
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Model: SD201'
+    conf: high
+  color:
+    v: Black w/ Stone Metallic
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Color: Black w/ Stone Metallic'
+    conf: high
+specs:
+  weight_lb:
+    v: '7.01'
+    unit: lb
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Weight: 7.01 lbs'
+    conf: high
+  cleaning_width_in:
+    v: '9.3'
+    unit: in
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Cleaning Path Width: 9.3 in'
+    conf: high
+  dimensions:
+    v: 6.5 in L x 9.3 in W x 44.5 in H
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Product Dimensions: 6.5 in L x 9.3 in W x 44.5 in H'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Voltage: 120 volts'
+    conf: high
+  motor_power_w:
+    v: '1230'
+    unit: W
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Wattage: 1,230 watts'
+    conf: high
+    derived: comma stripped from printed 1,230
+  motor_current_a:
+    v: '10.25'
+    unit: A
+    src: shark-browser-product-sd201-20261105
+    loc: Product Details specs
+    quote: 'Amperage: 10.25 amps'
+    conf: high
+sources:
+- shark-browser-page-sd201-20261105
+- shark-browser-product-sd201-20261105
+status: partial
+todo:
+- 'Cord length omitted: Shark product page prints both Cord Length: 264 in and Cord Length: 25 ft (264 in = 22 ft, not 25 ft). See reports/open-questions.md.'

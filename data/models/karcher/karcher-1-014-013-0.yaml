@@ -1,0 +1,154 @@
+kind: model
+tier: A
+id: karcher-1-014-013-0
+brand: karcher
+name: Kärcher BV 7/1 HEPA 1.014-013.0
+model_number:
+  v: '1.014-013.0'
+  src: karcher-live-1-014-013-0-20261211
+  loc: line 44
+  quote: 'Order number: 1.014-013.0'
+  conf: high
+type: backpack
+type_basis:
+  v: Backpack vacuum
+  src: karcher-live-1-014-013-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 1.014-013.0'
+  conf: high
+region: US
+specs:
+  cord_length_ft:
+    v: '50'
+    unit: ft
+    src: karcher-auto-1-014-013-0
+    loc: line 50, model line 44
+    quote: Length of cord (ft)     50
+    conf: high
+  airflow_cfm:
+    v: '112'
+    unit: CFM
+    src: karcher-auto-1-014-013-0
+    loc: line 52, model line 44
+    quote: Air flow (cfm)     112
+    conf: high
+  dimensions:
+    v: 8.5 x 8.8 x 19.8
+    unit: in
+    src: karcher-auto-1-014-013-0
+    loc: line 58, model line 44
+    quote: Dimensions (L x W x H) (in)     8.5 x 8.8 x 19.8
+    conf: high
+listed_attributes:
+- label: Inner Diameter ( in )
+  value: '1.5'
+- label: Waterlift ( in )
+  value: '104'
+- label: Amps ( W )
+  value: '1295'
+- label: Debris bag size ( gal )
+  value: '1.5'
+- label: Weight (with accessories) ( lb )
+  value: '21'
+- label: Weight incl. packaging ( lb )
+  value: '21'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/bv-7-1-hepa-p10140130
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.014-013.0
+  - BV 7/1 HEPA
+sources:
+- karcher-auto-1-014-013-0
+- karcher-live-1-014-013-0-20261211
+- karcher-accessory-86198760-us-20261230
+- karcher-accessory-86198840-us-20261230
+- karcher-accessory-86198850-us-20261230
+- karcher-accessory-86198900-us-20261230
+- karcher-accessory-86198910-us-20261230
+- karcher-accessory-86429140-us-20261230
+- karcher-accessory-86429150-us-20261230
+- karcher-accessory-86429160-us-20261230
+- karcher-accessory-86429170-us-20261230
+status: stub
+family: karcher-1-014-013-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Crevice tool
+  category: attachment
+  part_number:
+    v: 8.619-876.0
+    src: karcher-accessory-86198760-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.619-876.0'
+    conf: high
+- name: Sidewinder carpet tool, 15 in
+  category: floor_tool
+  part_number:
+    v: 8.642-914.0
+    src: karcher-accessory-86429140-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.642-914.0'
+    conf: high
+- name: Sidewinder hard floor brush, 15 in
+  category: floor_tool
+  part_number:
+    v: 8.642-915.0
+    src: karcher-accessory-86429150-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.642-915.0'
+    conf: high
+- name: Sidewinder carpet tool, 18 in
+  category: floor_tool
+  part_number:
+    v: 8.642-916.0
+    src: karcher-accessory-86429160-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.642-916.0'
+    conf: high
+- name: Sidewinder hard floor brush, 18 in
+  category: floor_tool
+  part_number:
+    v: 8.642-917.0
+    src: karcher-accessory-86429170-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.642-917.0'
+    conf: high
+consumables:
+- kind: filter
+  name: White membrane filter
+  part_number:
+    v: 8.619-884.0
+    src: karcher-accessory-86198840-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.619-884.0'
+    conf: high
+- kind: bag
+  name: Paper filter bags, 10 per pack
+  part_number:
+    v: 8.619-885.0
+    src: karcher-accessory-86198850-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.619-885.0'
+    conf: high
+    note: Kärcher lists two ten-packs for this machine. Check the number on your bag before ordering.
+- kind: filter
+  name: Multicolor membrane filter
+  part_number:
+    v: 8.619-890.0
+    src: karcher-accessory-86198900-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.619-890.0'
+    conf: high
+- kind: bag
+  name: Paper filter bags, 10 per pack
+  part_number:
+    v: 8.619-891.0
+    src: karcher-accessory-86198910-us-20261230
+    loc: line 43, device list 1.014-013.0
+    quote: 'Order number: 8.619-891.0'
+    conf: high
+    note: Kärcher lists two ten-packs for this machine. Check the number on your bag before ordering.

@@ -1,0 +1,151 @@
+kind: model
+tier: A
+id: craftsman-cmcvh001c1
+brand: craftsman
+family: craftsman-cmcvh001c1-family
+name: Craftsman CMCVH001C1 handheld vacuum kit
+model_number:
+  v: CMCVH001C1
+  src: craftsman-cmcvh001c1-product-20261229
+  loc: line 25
+  quote: CMCVH001C1
+  conf: high
+  note: Kit number. The included hand vacuum has a separate tool code.
+type: handheld
+type_basis:
+  v: cordless handheld vacuum
+  src: craftsman-cmcvh001c1-product-20261229
+  loc: lines 25 and 78
+  quote: CMCVH001C1
+  conf: high
+inherit_from_family: false
+sources:
+- craftsman-cmcvh001c1-product-20261229
+- craftsman-cmcvh001c1-guide-20261230-13
+status: stub
+consumables:
+- kind: filter
+  name: Dust bowl filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 54
+    quote: ' 4 Filter (Fig. E)                4 Filtre (Fig. E)                       4 Filtro (Fig. E)'
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    v: pre-filter
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 540
+    quote: ' 3. You may charge a partially used pack whenever you              3. Twist and pull to remove the pre-filter 9 from the filter.'
+maintenance:
+- task: Clean the filter and pre-filter
+  steps:
+  - Pull the filter out of the bowl. Twist the pre-filter loose and shake or lightly brush dust off the filter.
+  - Wash the pre-filter regularly with warm soapy water. Let it dry fully and check that both filters are seated before use.
+  refs:
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 539
+    quote: '        pack and charger to your local service center.             2. Remove the filter 4 by pulling it out of the dust bowl.'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 540
+    quote: ' 3. You may charge a partially used pack whenever you              3. Twist and pull to remove the pre-filter 9 from the filter.'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 548
+    quote: '                                                                  NOTE: It is very important that the filter and pre-filter are'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 549
+    quote: '                                                                  correctly positioned before use.'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 583
+    quote: '                                                                    • Remove the pre-filter 9 and shake or lightly brush loose'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 584
+    quote: On/Off Switch (Fig. H)                                                  dust off the filter.
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 587
+    quote: • To switch the vac off, slide the On/Off switch 1 back.            • Wash the pre-filter regularly using warm, soapy water.
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 588
+    quote: '                                                                        Ensure that it is completely dry before using again.'
+- task: Clean the dust bowl
+  steps:
+  - Empty the bowl and wash it with warm soapy water as needed. Dry it before reattaching. Keep the motor unit out of water.
+  refs:
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 571
+    quote: Installing and Removing the Battery Pack                            • Refer to Filter to remove the dust bowl 3 .
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 572
+    quote: (Fig. G)                                                            • The dust bowl can be washed in warm soapy water.
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 573
+    quote: 'NOTE: For best results, make sure your battery pack is                   Ensure that it is dry before re-attaching.'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 575
+    quote: 'To install the battery pack 5 into the tool handle, align the       IMPORTANT: Never immerse the product in water.'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 585
+    quote: 'NOTE: This product is for dry pick‑up only.                         • Empty the dust from the dust bowl 3 and wash'
+  - src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 586
+    quote: • To switch the vac on, slide the On/Off switch 1 forward.              if necessary.
+parts:
+- category: battery
+  name: Compatible 20V Max battery pack
+  part_number:
+    v: CMCB201
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 2158
+    quote: '                                  Blocs‑piles        CMCB201, CMCB2011, CMCB202, CMCB204, CMCB2015, CMCB205, CMCB206'
+- category: battery
+  name: Compatible 20V Max battery pack
+  part_number:
+    v: CMCB2011
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 2158
+    quote: '                                  Blocs‑piles        CMCB201, CMCB2011, CMCB202, CMCB204, CMCB2015, CMCB205, CMCB206'
+- category: battery
+  name: Compatible 20V Max battery pack
+  part_number:
+    v: CMCB202
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 2158
+    quote: '                                  Blocs‑piles        CMCB201, CMCB2011, CMCB202, CMCB204, CMCB2015, CMCB205, CMCB206'
+- category: battery
+  name: Compatible 20V Max battery pack
+  part_number:
+    v: CMCB204
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 2158
+    quote: '                                  Blocs‑piles        CMCB201, CMCB2011, CMCB202, CMCB204, CMCB2015, CMCB205, CMCB206'
+- category: battery
+  name: Compatible 20V Max battery pack
+  part_number:
+    v: CMCB2015
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 2158
+    quote: '                                  Blocs‑piles        CMCB201, CMCB2011, CMCB202, CMCB204, CMCB2015, CMCB205, CMCB206'
+- category: battery
+  name: Compatible 20V Max battery pack
+  part_number:
+    v: CMCB205
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 2158
+    quote: '                                  Blocs‑piles        CMCB201, CMCB2011, CMCB202, CMCB204, CMCB2015, CMCB205, CMCB206'
+- category: battery
+  name: Compatible 20V Max battery pack
+  part_number:
+    v: CMCB206
+    conf: high
+    src: craftsman-cmcvh001c1-guide-20261230-13
+    loc: line 2158
+    quote: '                                  Blocs‑piles        CMCB201, CMCB2011, CMCB202, CMCB204, CMCB2015, CMCB205, CMCB206'

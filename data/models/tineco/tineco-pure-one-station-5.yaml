@@ -1,0 +1,103 @@
+kind: model
+id: tineco-pure-one-station-5
+brand: tineco
+family: tineco-pure-one-station-5-series
+name: Tineco Pure One Station 5
+model_number:
+  v: PURE ONE STATION 5
+  src: tineco-p4-zb2377-station-5
+  loc: line 1
+  quote: '     PURE ONE STATION 5'
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: tineco-p4-zb2377-station-5
+  loc: lines 1 and 3
+  quote: '     PURE ONE STATION 5'
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '500'
+    unit: W
+    src: tineco-p4-zb2377-station-5
+    loc: line 193
+    quote: '   Rated Power                                 500W'
+    conf: high
+  battery:
+    v: 25.2V
+    src: tineco-p4-zb2377-station-5
+    loc: line 191
+    quote: '   Voltage                                     25.2V'
+    conf: high
+  dust_cup_capacity:
+    v: '0.45'
+    unit: L
+    src: tineco-p4-zb2377-station-5
+    loc: line 195
+    quote: '   Dustbin Capacity                            0.45L'
+    conf: high
+consumables: []
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: TINECO charger AA2401
+    src: tineco-p4-zb2377-station-5
+    loc: line 139
+    quote: 29. For use only with TINECO charger AA2401.
+    conf: high
+  notes: Match the model on the original unit before ordering.
+- name: Battery pack
+  category: battery
+  replacement_name:
+    v: ZB2377-7S1P-01A
+    src: tineco-p4-zb2377-station-5
+    loc: line 140
+    quote: 30. For use only with TINECO battery ZB2377-7S1P-01A.
+    conf: high
+  notes: This model code identifies the complete pack. Tineco says the individual cells cannot be replaced.
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: tineco-p4-zb2377-station-5
+    loc: line 100
+    quote: '     15. For the purposes of recharging the battery, only use the detachable supply unit'
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.8).
+  refs:
+  - src: tineco-p4-zb2377-station-5
+    loc: line 232
+    quote: '                                  Auto protection for overheating        Restart after cooling down'
+maintenance:
+- task: Clean the charging pads
+  steps:
+  - If the battery fails to charge, lift the vacuum and reseat it on the base. Wipe the charging pads with a dry cloth.
+  refs:
+  - src: tineco-p4-zb2377-station-5
+    loc: line 246
+    quote: '                                                                         Pull the vacuum up and place it'
+  - src: tineco-p4-zb2377-station-5
+    loc: line 247
+    quote: '                                  Vacuum is not properly placed on       back on the docking base again'
+  - src: tineco-p4-zb2377-station-5
+    loc: line 248
+    quote: '      Battery won’t charge'
+  - src: tineco-p4-zb2377-station-5
+    loc: line 249
+    quote: '                                  the docking base                       Wipe the charging pads with a'
+  - src: tineco-p4-zb2377-station-5
+    loc: line 250
+    quote: '                                                                         dry cloth'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2377-station-5
+status: partial

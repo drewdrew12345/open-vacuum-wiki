@@ -1,0 +1,25 @@
+proscenic:
+  label: Proscenic
+  needs: 'proscenic.com Shopify products.json is intermittently Cloudflare-challenged for the identified crawler; curl-saved catalogue + User Manual / All Machines pages cover the current range; historic/discontinued robots and sticks come from Manua.ls + ManualsLib + Wayback CDX (discovery checklist -> Tier C only). Coverage 2 (2026-11-18 ET; store folder proscenic-coverage-2-2026-11-18/ is a UTC stamp): live products.json is now Allowed (current machines already present); Wayback id_ OEM PDPs from the 2020 .html catalogue and 2022 WooCommerce /product/ tree added M8 / M7 Pro / M6 Pro / P11 Smart / P10 / P8 Max / P8 Plus / I9 / I7 / 820S / 811GB / U6. P11 Smart / P8 Max / P8 Plus typed unknown (Cordless Vacuum Cleaner does not name stick). 830T / 880L / D550 / Floobot X1 / Floobot M9 / DustZero S3 held vs existing keys. A8/A9 air purifiers. manuals.plus HTTP 403, Wikipedia 404, miot-spec empty — not bypassed. Discovery only; no specs taken.'
+  checklist: tools/gap_checklists/proscenic.yaml
+  covered:
+    Q8 Max+: proscenic-q8-max-plus (store titles Q8 Max+; existing page model_number Q8 Max Plus)
+    Q8 Max: proscenic-q8-max-plus (Q8 Max User Manual / Q8 Max+ are the same Max line; Max+ is the auto-empty store SKU already present)
+    M8 PRO: proscenic-m8-pro (ManualsLib / Manua.ls print M8 PRO; page id uses M8 Pro)
+    F20 A: proscenic-f20-a (User Manual prints F20 A; page id proscenic-f20-a)
+    F20A: proscenic-f20-a (Wayback slug proscenic-f20a)
+    Wash Vac F20: proscenic-f20 (ManualsLib Wash Vac F20; accessory titles name F20)
+    🚀 New Arrival: proscenic-p18 (Shopify titles the P18 as New Arrival - Proscenic P18 Cordless Vacuum; model_token mis-reads the emoji prefix)
+  type_map:
+  - re: robot vacuum
+    type: robot
+  - re: wet dry vacuum
+    type: wet_clean
+    subtype: wet_dry_hard_floor
+  - re: cordless vacuum
+    type: stick
+  sources:
+  - kind: shopify
+    base: https://proscenic.com
+    types: robot vacuum|wet dry vacuum|cordless vacuum
+    exclude: refurb|mop|\*|accessor|filter|battery|adapter|brush|tank|solution|window|pad|bag

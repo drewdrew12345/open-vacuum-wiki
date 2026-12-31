@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: midea-v12
+brand: midea
+name: Midea V12
+model_number:
+  v: V12
+  src: midea-v12-manual-20261218
+  loc: line 5
+  quote: '                                                                                                         V12'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: midea-v12-manual-20261218
+  loc: lines 5 and 1
+  quote: '                                                                                                         V12'
+  conf: high
+sources:
+- midea-manua-ls-vacuum-cleaners
+- midea-v12-manual-20261218
+status: stub
+family: midea-v12-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 14.4
+    src: midea-v12-manual-20261218
+    loc: line 280
+    quote: '3. Host Rated Voltage: 14.4V'
+    conf: high
+    unit: V
+    note: Host rated voltage. Charging voltage and the docking station supply are different rows and are not stored.
+  motor_power_w:
+    v: 65
+    src: midea-v12-manual-20261218
+    loc: line 281
+    quote: '4. Host Rated Power: 65W'
+    conf: high
+    unit: W
+    note: Host rated power.
+  battery:
+    v: 5200mAh 74.88Wh
+    src: midea-v12-manual-20261218
+    loc: line 291
+    quote: '14. Battery Capacity: 5200mAh 74.88Wh'
+    conf: high
+    note: Host battery capacity.
+  battery_wh:
+    v: 74.88
+    src: midea-v12-manual-20261218
+    loc: line 291
+    quote: '14. Battery Capacity: 5200mAh 74.88Wh'
+    conf: high
+    unit: Wh
+    note: Battery energy printed next to the milliamp-hour capacity.
+consumables:
+- kind: bag
+  name: Disposable dust bag
+  standard_fit:
+    src: midea-v12-manual-20261218
+    loc: line 817
+    quote: 2. Pull the used disposable dust bag out of              4. Place a new dust bag, sliding the paper
+    v: disposable dust bag
+    conf: high
+- kind: mop_pad
+  name: Mopping cloth
+  standard_fit:
+    src: midea-v12-manual-20261218
+    loc: line 343
+    quote: '   Side Brush x2         Mopping Holder x2       Mopping Cloth x2        Cleaning Brush'
+    v: Mopping Cloth
+    conf: high
+- kind: filter
+  name: Filter mesh
+  standard_fit:
+    src: midea-v12-manual-20261218
+    loc: line 804
+    quote: '                                  Filter Mesh'
+    v: Filter Mesh
+    conf: high
+maintenance:
+- task: Clean the filter mesh
+  steps:
+  - You can wash the filter mesh in water. Let it dry before returning it to the dust bin.
+  refs:
+  - src: midea-v12-manual-20261218
+    loc: line 797
+    quote: 3. Press the buckle on the cover plate of the            4. Pinch the filter mesh and lift it up.
+  - src: midea-v12-manual-20261218
+    loc: line 798
+    quote: '   dust bin to open the filter mesh cover.                  You can wash the filter mesh in water,'
+  - src: midea-v12-manual-20261218
+    loc: line 799
+    quote: '                                                            but make sure it is dry before putting it'
+  - src: midea-v12-manual-20261218
+    loc: line 800
+    quote: '                                                            back in the dust bin. To ensure optimal'

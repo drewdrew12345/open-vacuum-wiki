@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: oreck-bb1200db-2
+brand: oreck
+name: Oreck Compact Canister Vacuum BB1200DB
+model_number:
+  v: BB1200DB
+  conf: high
+  quote: Oreck’s BB1200DB Compact Canister Vacuum Cleaner is versatile enough to clean any surface from carpet to hard floors, and even above floors.
+  src: oreck-bb1200db-20261211
+  loc: line 75
+type: canister
+sources:
+- oreck-products-json-20261105
+- oreck-bb1200db-20261211
+- oreck-p4-bb1200db-oreck-user-manual
+status: stub
+family: oreck-bb1200db-2-family
+inherit_from_family: false
+accuracy: sourced
+type_basis:
+  v: canister
+  conf: high
+  quote: Oreck’s BB1200DB Compact Canister Vacuum Cleaner is versatile enough to clean any surface from carpet to hard floors, and even above floors.
+  src: oreck-bb1200db-20261211
+  loc: line 75
+consumables:
+- kind: bag
+  name: Twelve filter bags with one micro filter
+  part_number:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 180
+    quote: However, some states do not allow limitations on how long an                 Bags (12 pk. with 1 Micro Filter)        Part No. PKBB12DW
+    v: PKBB12DW
+    conf: high
+  interval:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 98
+    quote: '  practice is to change filter bag every 30 days even if it is not full.                     such as cigarettes, matches, or hot ashes.'
+    v: 30 days
+    conf: high
+- kind: filter
+  name: Micro filter
+  part_number:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 182
+    quote: '                                                                             Replacement Micro Filter                 Part No. 72005-01'
+    v: 72005-01
+    conf: high
+- kind: filter
+  name: HEPA filter
+  part_number:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 184
+    quote: '                                                                             Replacement HEPA Filter                  Part No. HF1000'
+    v: HF1000
+    conf: high
+  interval:
+    src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 281
+    quote: '       together with friction. Twist and push to be sure they lock                      Replace the HEPA filter every 6 months. Replace more'
+    v: 6 months
+    conf: high
+maintenance:
+- task: Change the bag and HEPA filter
+  steps:
+  - Unplug the cleaner before servicing. Change the bag every 30 days even if it has space left. Replace the HEPA filter every six months or sooner when collecting fine particles or cleaning very dirty areas.
+  refs:
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 87
+    quote: '          WARNING: Unplug cord from electrical                                               heated surfaces.'
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 88
+    quote: '          outlet before servicing.                                                         • Do not unplug by pulling on cord. To unplug, grasp the'
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 98
+    quote: '  practice is to change filter bag every 30 days even if it is not full.                     such as cigarettes, matches, or hot ashes.'
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 281
+    quote: '       together with friction. Twist and push to be sure they lock                      Replace the HEPA filter every 6 months. Replace more'
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 282
+    quote: '       tightly when installing. Twist and pull to remove.                               often if vacuum is used to pick up fine particles or in'
+  - src: oreck-p4-bb1200db-oreck-user-manual
+    loc: line 283
+    quote: '                                                                                        extremely dirty areas.'

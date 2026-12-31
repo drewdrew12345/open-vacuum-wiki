@@ -1,0 +1,148 @@
+kind: model
+tier: A
+id: beko-bks-7680
+brand: beko
+name: Beko BKS 7680
+model_number:
+  v: BKS 7680
+  src: beko-oem-bks-7680
+  loc: line 7
+  quote: BKS 7680
+  conf: medium
+type: robot
+type_basis:
+  v: Robot Süpürge
+  src: beko-oem-bks-7680
+  loc: lines 7 and 1
+  quote: BKS 7680
+  conf: medium
+sources:
+- beko-oem-bks-7680
+status: stub
+family: beko-bks-7680-family
+inherit_from_family: false
+specs:
+  motor_power_w:
+    v: '60'
+    unit: W
+    src: beko-oem-bks-7680
+    loc: line 275
+    quote: '16. Büyük tekerlek                         Güç              : 60 W'
+    conf: high
+  battery:
+    v: 21.6V Li-Ion, 2850 mAh
+    src: beko-oem-bks-7680
+    loc: line 279
+    quote: '20. Uzaktan kumanda                        Batarya          : 21.6V Li-Ion, 2850 mAh'
+    conf: high
+  runtime_min:
+    v: '80'
+    unit: min
+    src: beko-oem-bks-7680
+    loc: line 280
+    quote: '21. Sanal duvar                            Kullanım süresi : 80 dk‘ya kadar'
+    conf: high
+    note: Up to 80 minutes.
+  charge_time_h:
+    v: 3-5
+    unit: h
+    src: beko-oem-bks-7680
+    loc: line 364
+    quote: '   çalıştırın.                                           – Şarj işlemi 3-5 saat arası sürer.'
+    conf: high
+  bin_capacity:
+    v: 0,8
+    unit: L
+    src: beko-oem-bks-7680
+    loc: line 277
+    quote: '18. Şarj ünitesi                           Toz hacmi        : 0,8 L'
+    conf: high
+consumables:
+- kind: filter
+  name: Sponge filter
+  standard_fit:
+    v: Filtre süngeri
+    src: beko-oem-bks-7680
+    loc: line 728
+    quote: '                                      Filtre süngeri'
+    conf: high
+maintenance:
+- task: Rinse the sponge filter
+  steps:
+  - Remove the bin, open its lid and take the filters out. Shake the sponge out, rinse it under running water and squeeze gently.
+  - Let it dry fully before refitting. Keep it away from hair dryers, heaters and other heat sources.
+  refs:
+  - src: beko-oem-bks-7680
+    loc: line 698
+    quote: 1. Toz haznesi çıkarma düğmesine basın ve toz
+  - src: beko-oem-bks-7680
+    loc: line 699
+    quote: '   haznesini çıkartın.                                  5. Sünger filtreyi silkeledikten sonra akan suyun'
+  - src: beko-oem-bks-7680
+    loc: line 700
+    quote: '                                                           altında tutarak yıkayın.'
+  - src: beko-oem-bks-7680
+    loc: line 701
+    quote: '                                                        6. Yıkadıktan sonra süngeri hafifçe sıkıp kurumaya'
+  - src: beko-oem-bks-7680
+    loc: line 702
+    quote: '                                                           bırakın.'
+  - src: beko-oem-bks-7680
+    loc: line 706
+    quote: '                                                                    UYARI: Filtreyi kurutmak için saç'
+  - src: beko-oem-bks-7680
+    loc: line 707
+    quote: '                                                                    kurutma makinesi, soba vb. sıcak'
+  - src: beko-oem-bks-7680
+    loc: line 708
+    quote: '                                                                    hava veren cihazlar kullanmayın.'
+  - src: beko-oem-bks-7680
+    loc: line 709
+    quote: '                                                                    UYARI: Filtreyi tam olarak'
+  - src: beko-oem-bks-7680
+    loc: line 713
+    quote: '                                                                    kurumadan yerine takmayın, aksi'
+  - src: beko-oem-bks-7680
+    loc: line 715
+    quote: 2. Toz haznesi kapağını ok yönünde açın.                            kokusu yayılabilir, arka kısmından su
+  - src: beko-oem-bks-7680
+    loc: line 725
+    quote: 3. Filtreleri çıkarın.
+- task: Clean the roller and side brushes
+  steps:
+  - Turn the robot over and unlock the roller cover. Take out the roll, clean it and return it to its seat.
+  - Unscrew the side brushes with the L-shaped driver. Shake them out, rinse under running water and let them dry before reattaching.
+  refs:
+  - src: beko-oem-bks-7680
+    loc: line 739
+    quote: 4.2 Rulo fırçanın temizlenmesi 4.4. Saklama
+  - src: beko-oem-bks-7680
+    loc: line 740
+    quote: 1. Cihazı ters çevirin rulo fırça kapak kilidini açın ve •• Cihazı uzun süre kullanmayı düşünmüyorsanız,
+  - src: beko-oem-bks-7680
+    loc: line 741
+    quote: '   rulo fırçayı çıkarın.                                     dikkatli bir şekilde saklayın.'
+  - src: beko-oem-bks-7680
+    loc: line 752
+    quote: 2. Rulo fırçayı temizleyin ve yerine yerleştirin.       cihazı fiziksel hasarlara karşı koruyacaktır.
+  - src: beko-oem-bks-7680
+    loc: line 756
+    quote: 1. Yan fırçaların (13) vidalarının L tipi tornavida     çalışmayabilir veya kalıcı hasar oluşabilir.
+  - src: beko-oem-bks-7680
+    loc: line 757
+    quote: '   (25) ile yerinden sökün.'
+  - src: beko-oem-bks-7680
+    loc: line 758
+    quote: 2. Yan fırçaları (13) silkeledikten sonra akan suyun
+  - src: beko-oem-bks-7680
+    loc: line 759
+    quote: '   altında tutarak yıkayın.'
+  - src: beko-oem-bks-7680
+    loc: line 760
+    quote: 3. Yıkadıktan sonra kurumaya bırakın.
+  - src: beko-oem-bks-7680
+    loc: line 761
+    quote: 4. 3x8 yan fırça vidalarını (27) L tipi tornavida
+  - src: beko-oem-bks-7680
+    loc: line 762
+    quote: '   (25) ile yan fırçaların üzerine takın ve yerine'

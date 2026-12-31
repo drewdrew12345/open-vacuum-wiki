@@ -1,0 +1,55 @@
+kind: model
+id: tineco-ifloor-3-breeze
+brand: tineco
+family: tineco-ifloor-3-breeze-series
+name: Tineco iFLOOR 3 Breeze series
+model_number:
+  v: iFLOOR 3 BREEZE
+  src: tineco-p4-cl2011-ifloor-3-breeze
+  loc: p.1
+  quote: iFLOOR 3 BREEZE SERIES
+  conf: high
+type: wet_clean
+type_basis:
+  v: 'Compact Cordless Floor Washer'
+  src: tineco-p4-cl2011-ifloor-3-breeze
+  loc: p.1
+  quote: 'Compact Cordless Floor Washer'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '190'
+    unit: W
+    src: tineco-p4-cl2011-ifloor-3-breeze
+    loc: p.10
+    quote: Rated Power 190W
+    conf: high
+  battery:
+    v: 21.6V
+    src: tineco-p4-cl2011-ifloor-3-breeze
+    loc: p.10
+    quote: Voltage 21.6V
+    conf: high
+consumables: []
+parts: []
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.8).
+  refs:
+  - src: tineco-p4-cl2011-ifloor-3-breeze
+    loc: p.8
+    quote: is overheating, making unusual noises,
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2011-ifloor-3-breeze
+status: stub
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

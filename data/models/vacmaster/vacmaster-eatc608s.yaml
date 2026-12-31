@@ -1,0 +1,147 @@
+kind: model
+tier: A
+id: vacmaster-eatc608s
+brand: vacmaster
+name: Vacmaster 6-Gallon* 8 Amp Ash Vacuum
+model_number:
+  v: EATC608S
+  src: vacmaster-eatc608s-oem-20261210
+  quote: '                EATC608S'
+  conf: high
+  loc: line 12
+type: ash_vacuum
+type_basis:
+  v: Ash vacuum
+  src: vacmaster-eatc608s-oem-20261210
+  loc: lines 12 and 44
+  quote: '                EATC608S'
+  conf: high
+specs:
+  tank_capacity_gal:
+    v: '6'
+    src: vacmaster-eatc608s-oem-20261210
+    loc: line 10
+    quote: '                 6 Gallon'
+    conf: high
+    unit: gal
+    note: Drum volume printed on the manual cover.
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-eatc608s-oem-20261210
+status: stub
+family: vacmaster-eatc608s-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Ash filter assembly
+  part_number:
+    v: AVPF3
+    src: vacmaster-eatc608s-oem-20261210
+    loc: line 519
+    quote: '  2    AVPF3              Ash Filter Assembly                 1'
+    conf: high
+    note: The manual names EATC608S on line 12. The assembly is item 2 in its parts list.
+maintenance:
+- task: Empty the drum after each use
+  steps:
+  - Turn the vacuum off and unplug it. Lift off the power head.
+  - Empty the drum completely in a safe, well-ventilated area and brush off the ash filter. Stay with the vacuum and the filter while they cool down.
+  refs:
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 151
+    quote: '      VACUUM CLEANER MAY BE DAMAGED. COMPLETELY EMPTY THE VACUUM'
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 152
+    quote: '      CLEANER AND BRUSH OFF THE ASH FILTER IN A SAFE, WELL VENTILATED AREA'
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 153
+    quote: '      AFTER VACUUMING. LET BOTH ITEMS (VACUUM CLEANER AND ASH FILTER) COOL'
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 154
+    quote: '      DOWN UNDER SUPERVISION.'
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 381
+    quote: 5. Once you have finished vacuuming, flip the switch to the "O" (OFF) position and unplug the cord
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 382
+    quote: '   from the power outlet.'
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 447
+    quote: '      WARNING: ALWAYS DISCONNECT THE PLUG FROM THE POWER OUTLET'
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 448
+    quote: '      BEFORE REMOVING THE POWER HEAD FROM COLLECTION TANK.'
+- task: Check that the ash is cold before you start
+  steps:
+  - Wait until the fire is out and the ash has cooled. Anything above 100°F (40°C) may damage the vacuum.
+  - Keep checking the hose, filter and vacuum for heat while it runs. If they get warmer, switch off at once and unplug. Take the vacuum outside and remove the power head.
+  refs:
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 143
+    quote: have cooled down before you begin cleaning. It is not recommend to quickly extinguish the fire
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 144
+    quote: with water. Please make sure that ashes are cold before you vacuum. Temperature exceeding
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 145
+    quote: 100°F (40°C) may damage the vacuum cleaner and the components included. Continuously check
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 146
+    quote: hose, ash filter, and vacuum cleaner for excessive temperatures during operation. If you notice
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 147
+    quote: a temperature rise, switch off the vacuum cleaner immediately and disconnect it from the power
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 148
+    quote: outlet. Take the vacuum outside and remove the power head.
+- task: Clean the ash filter
+  steps:
+  - Unplug the vacuum, take off the power head and lift the filter out of the drum.
+  - Tap or brush the ash off gently, outside your living space. Vacmaster recommends a new filter for best performance.
+  - Never run the vacuum with a torn filter or with no filter fitted.
+  refs:
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 118
+    quote: • Do not use this vacuum with a torn filter or without the filter installed.
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 451
+    quote: 1. Verify that the power cord is disconnected from the outlet (Fig. 1).
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 452
+    quote: 2. Remove the power head (Fig. 2).
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 453
+    quote: 3. Carefully remove the filter from the collection tank (Fig. 3).
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 454
+    quote: 4. Clean the ash or dirt from the filter by gently tapping or brushing the ash or dirt off (Fig. 4).
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 467
+    quote: IMPORTANT! CLEANING SHOULD NOT BE DONE INDOORS IN LIVING AREAS. FOR
+  - src: vacmaster-eatc608s-oem-20261210
+    loc: line 468
+    quote: OPTIMAL PERFORMANCE A NEW FILTER IS RECOMMENDED.
+parts:
+- name: Ash vacuum hose
+  category: hose
+  part_number:
+    v: '551166105'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371628630295, fit list
+    quote: '551166105'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Vacmaster Ash Vacuum Hose, 4 Feet, for Select Ash Vacuums, VAH4'
+- name: Aluminum wand
+  category: wand
+  part_number:
+    v: '551104116'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371635282199, fit list
+    quote: '551104116'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Vacmaster Aluminum Wand for Ash Vacuum, 551104116'

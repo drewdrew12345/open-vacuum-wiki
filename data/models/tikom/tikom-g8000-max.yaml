@@ -1,0 +1,335 @@
+kind: model
+tier: A
+id: tikom-g8000-max
+brand: tikom
+name: Tikom G8000 Max
+model_number:
+  v: G8000 Max
+  conf: high
+  quote: '                                        Model No                   G8000 Max'
+  src: tikom-g8000-max-manual-20261224
+  loc: line 2144
+type: robot
+type_basis:
+  v: robot
+  conf: high
+  quote: '                                        Model No                   G8000 Max'
+  src: tikom-g8000-max-manual-20261224
+  loc: lines 2144 and 118
+sources:
+- tikom-download-center-20261224
+- tikom-g8000-max-manual-20261224
+status: partial
+family: tikom-g8000-max-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  high_pile_rug_avoid_above_mm:
+    v: 16
+    unit: mm
+    conf: high
+    note: Tikom advises against cleaning high-pile rugs thicker than 0.63 in. This warning concerns rug thickness only.
+    quote: 8. Avoid cleaning high-pile rugs thicker than 0.63 in / 16 mm, as they may cause the robot
+    src: tikom-g8000-max-manual-20261224
+    loc: line 666
+  robot_body_diameter_in:
+    v: 12.69
+    unit: in
+    conf: high
+    quote: '                                           Size               12.69 in / 322.50 mm'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 2167
+  robot_body_height_mm:
+    v: 78
+    unit: mm
+    conf: high
+    note: The robot is 3.07 inches high.
+    quote: '                                                                 3.07 in / 78 mm'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 2169
+  charge_time_h:
+    v: 6-6.5
+    unit: h
+    conf: high
+    note: Time to a full charge.
+    quote: '  1 It takes 6-6.5 hours to reach a full charge.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 602
+  mapping:
+    v: Gyroscope
+    conf: high
+    note: The live map tracks the cleaning path only.
+    quote: '                                        Navigation                 Gyroscope'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 2146
+  scheduled_cleaning:
+    v: true
+    conf: high
+    quote: Through the app, you can schedule the Robot to start cleaning at a specific time.
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1138
+    note: Set the cleaning time in the app.
+  selective_room_cleaning:
+    v: false
+    conf: high
+    quote: As a result, it does not support features like selective room cleaning or display your house
+    src: tikom-g8000-max-manual-20261224
+    loc: line 916
+  wifi_band:
+    v: only supports 2.4GHz Wi-Fi
+    conf: high
+    quote: 5. Our robot only supports 2.4GHz Wi-Fi. If your Wi-Fi router has the 2.4GHz and 5GHz
+    src: tikom-g8000-max-manual-20261224
+    loc: line 771
+  water_tank_capacity:
+    v: 300
+    unit: ml
+    conf: high
+    quote: '                                   Water Tank Capacity               300ml'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 2152
+  bin_capacity:
+    v: 450
+    unit: ml
+    conf: high
+    quote: '                                     Dust Bin Capacity               450ml'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 2150
+  battery:
+    v: DC 14.4V 2600mAh
+    conf: high
+    quote: '                                          Battery              DC 14.4V 2600mAh'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 2153
+  control_method:
+    v: Tuya Smart app
+    conf: high
+    quote: 'Start the Tuya Smart app and go to the robot control screen (see the example below):'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 855
+  dock:
+    v: Charging Station
+    conf: high
+    quote: '  2   The robot will find and return to the Charging Station when the battery gets low,'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 604
+  suction_pa:
+    v: 5000
+    unit: Pa
+    conf: high
+    quote: '                                      Suction Power                 5000Pa'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 2148
+  cliff_sensors:
+    v: Anti-drop Sensor
+    conf: high
+    quote: '     Anti-drop Sensor'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 302
+    note: On the underside of the robot.
+consumables:
+- kind: filter
+  name: Dust bin filter
+  standard_fit:
+    v: HEPA Filter
+    conf: high
+    quote: '                                                                  HEPA Filter'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 351
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    v: Mopping Cloth
+    conf: high
+    quote: '                                                                  Mopping Cloth'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 367
+maintenance:
+- task: Wash the dust bin and water tank while keeping the filter dry
+  steps:
+  - Unplug the charging station from the wall before cleaning the robot.
+  - Remove the dust bin and water tank. Press the button on the bin cover to empty the dust, then open the rubber inlet cover to drain the water tank. Open the filter cover and remove the HEPA filter.
+  - Keep water off the HEPA filter. Washing it can damage the filter and reduce suction.
+  - Use clean water to wash the dust bin and water tank. Let both air-dry completely before reassembly.
+  refs:
+  - quote: '   The Power Adapter of Charging Station must be removed from the socket before'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 125
+  - quote: '   cleaning robot or maintaining robot.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 126
+  - quote: ' 1. Take out the Dust Bin and      2. Press the Release Button on the'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1434
+  - quote: '    Water Tank from the Robot.        Dust Bin Cover to open the'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1435
+  - quote: '                                      Dust Bin and empty the dust into'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1436
+  - quote: '                                      a trash bin.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1437
+  - quote: ' 3. Open the rubber cover of the   4. Open the filter cover of the dust bin,'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1442
+  - quote: '    Water Inlet and empty any         then remove the HEPA filter.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1443
+  - quote: '    remaining water from the'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1444
+  - quote: '    water tank.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1445
+  - quote: '     2   You can wash the Dust Bin & Water Tank with clean water.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1479
+  - quote: '         Ensure they are completely air-dried before reassembling.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1480
+  - quote: '     3   Avoid washing the HEPA Filter with water, as this may damage the filter and'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1481
+  - quote: '         reduce suction power.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1482
+  - quote: 4.2 Clean Dust Bin, Filter & Water Tank
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1432
+issues:
+- symptom: No water comes out during mopping
+  causes:
+  - cause: The mop cloth holder may be loose
+    fix: Unplug the charging station from the wall, then refit the holder securely.
+  - cause: The water tank contacts may need cleaning
+    fix: Unplug the charging station from the wall. Wipe the metal contacts on the side of the tank with a dry cloth.
+  notes: The diagram on page 32 shows where to find the contacts.
+  refs:
+  - quote: '   The Power Adapter of Charging Station must be removed from the socket before'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 125
+  - quote: '   cleaning robot or maintaining robot.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 126
+  - quote: 'If no water is dispensed during mopping:'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1292
+  - quote: 1 Check and reinstall the mopping cloth holder to ensure it is properly attached.
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1293
+  - quote: 2 Use a dry cloth to clean the metal contacts on the side of the water tank.
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1295
+- symptom: The robot misses a scheduled cleaning
+  causes:
+  - cause: The robot is off or the time is incorrect
+    fix: Check that the robot is on. Verify the time of day and the scheduled cleaning time in the app.
+  - cause: Battery below 20%
+    fix: Check the battery before the scheduled start. The G8000 Max needs at least 20% charge.
+  - cause: An error alarm may be blocking the run
+    fix: Check for an alarm and look up the message in section 5.1 on page 43.
+  refs:
+  - quote: '                        1. Ensure that the robot is turned on.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1751
+  - quote: '                        2. You can set the time of day and scheduled cleaning time via the app'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1752
+  - quote: '                        3. Make sure the scheduled time has been set correctly.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1753
+  - quote: '                        4. Check if the robot''s power is sufficient to start cleaning; scheduled'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1754
+  - quote: '                           cleaning will only start when the remaining power is 20% or above.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1755
+  - quote: '                        6. Check if the robot has an error alarm (for details, please refer to'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1758
+  - quote: '                           "5.1 Error & Alarm" on page 43); it may prevent the'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1759
+  - quote: '                           scheduled cleaning from starting.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1760
+- symptom: The robot repeats one room or skips other rooms
+  causes:
+  - cause: Objects on the floor can interfere with navigation
+    fix: Before cleaning, clear away socks and toys and secure loose power cords.
+  - cause: Round furniture or appliance bases may disrupt the route
+    fix: Use the boundary strip to block off problem areas around round bases, such as those on fans and bar stools.
+  - cause: Moving the robot or charging station can affect mapping
+    fix: Leave the robot and station in place during the run.
+  - cause: Thick rugs can interfere with operation
+    fix: Avoid cleaning high-pile rugs thicker than 16 mm.
+  refs:
+  - quote: '                         If the robot''s navigation is disrupted by foreign objects, it may clean'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1786
+  - quote: '                         the same room repeatedly or miss certain rooms entirely. Therefore,'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1787
+  - quote: '                         before starting a cleaning session, please ensure your home'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1789
+  - quote: '                         environment complies with the guidelines in "3.2 Important Tips'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1791
+  - quote: '                         Before Usage" on page 13. Pay special attention to points 1, 4, 8, and'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1793
+  - quote: '                         9, as they significantly impact the robot''s navigation performance.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 1794
+  - quote: 1. Please remove any objects from the floor that may entangle the robot vacuum, such as
+    src: tikom-g8000-max-manual-20261224
+    loc: line 626
+  - quote: '   pet waste, socks, clothing, tissues, toys, slippery surfaces, and power cords. You can use'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 627
+  - quote: '   the provided Cable Ties to organize your wires and power cords.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 628
+  - quote: 4. The round bases of certain bar chairs, tables, fans, and lamps may affect the robot's
+    src: tikom-g8000-max-manual-20261224
+    loc: line 642
+  - quote: '   mapping and navigation. Please remove these items or use the provided Boundary'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 643
+  - quote: '   Strip to block these areas during cleaning.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 644
+  - quote: 8. Avoid cleaning high-pile rugs thicker than 0.63 in / 16 mm, as they may cause the robot
+    src: tikom-g8000-max-manual-20261224
+    loc: line 666
+  - quote: '   to malfunction.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 667
+  - quote: 9. Do not pick up or move the robot while it is cleaning, or relocate the charging station,
+    src: tikom-g8000-max-manual-20261224
+    loc: line 669
+  - quote: '   as this may affect the robot''s mapping ability and return to the charging station.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 670
+- symptom: The robot gets stuck under furniture
+  causes:
+  - cause: A gap close to the robot’s height can trap it
+    fix: Check for gaps close to 78 mm (3.07 in). To keep the robot out, use the supplied tape to secure the boundary strip flat on the floor across the opening.
+  refs:
+  - quote: 5. Avoid gaps close to 3.07 inch / 78 mm (the thickness of the robot's body) to prevent the
+    src: tikom-g8000-max-manual-20261224
+    loc: line 645
+  - quote: '   robot from getting stuck. Use the Boundary Strip to block off narrow spaces if needed.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 646
+  - quote: 10. To prevent the robot from cleaning unwanted areas, apply the supplied Boundary Strip
+    src: tikom-g8000-max-manual-20261224
+    loc: line 681
+  - quote: '   with provided adhesive tape to create a virtual barrier. Ensure the strips are placed'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 682
+  - quote: '   FLAT on the floor.'
+    src: tikom-g8000-max-manual-20261224
+    loc: line 683

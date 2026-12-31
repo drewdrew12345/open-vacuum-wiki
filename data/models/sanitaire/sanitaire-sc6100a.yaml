@@ -1,0 +1,75 @@
+kind: model
+tier: A
+id: sanitaire-sc6100a
+brand: sanitaire
+name: Sanitaire RESTORE Upright Carpet Extractor SC6100A
+model_number:
+  v: SC6100A
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+  loc: line 141
+  quote: Your Sanitaire Commercial Carpet Extractor - SC6100A comes with no assembly required!
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: carpet extractor
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+  loc: line 141
+  quote: Your Sanitaire Commercial Carpet Extractor - SC6100A comes with no assembly required!
+  conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manua-ls-brand
+- sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: sanitaire-sc6100a-family
+consumables:
+- kind: filter
+  name: Intake screen filter
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 74
+    quote: '                                                                               »»Do not use without intake screen filter in place.'
+    v: intake screen filter
+    conf: high
+- kind: filter
+  name: Upper body filter
+  standard_fit:
+    src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 421
+    quote: '                              Upper body filter is clogged                          Use fingers to remove any debris from'
+    v: Upper body filter
+    conf: high
+maintenance:
+- task: Empty the dirty water tank
+  steps:
+  - Raise the handle to lift out the tank. Push the handle all the way forward to unlatch the top. Lift the top off and pour the dirty water into a sink.
+  refs:
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 234
+    quote: 8. Remove the Dirty Water Tank by pulling
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 235
+    quote: '   the handle to the upright position and lift'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 236
+    quote: '   up. Carry the tank like a bucket to a utility'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 237
+    quote: '   sink or outside where you will dispose of'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 238
+    quote: '   the dirty water.                                               9.'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 239
+    quote: 9. Unlatch the top of the tank from the
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 240
+    quote: '   bottom by pushing the handle all the way'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 241
+    quote: '   forward and lifting the top off. Pour dirty'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8140-sc6100
+    loc: line 242
+    quote: '   water into the sink.'

@@ -1,0 +1,128 @@
+kind: model
+tier: B
+id: lindhaus-lw46-dual-core
+brand: lindhaus
+name: Lindhaus LW46 Dual Core
+model_number:
+  v: LW46 Dual Core
+  src: lindhaus-gap-lw46-dual-core
+  loc: og:title
+  quote: 'title: LW46 Dual Core - Lindhaus'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-03'
+  note: model name as printed in the title of the manufacturer's own page
+type: floor_scrubber
+type_basis:
+  v: Scrubber-drier
+  src: lindhaus-gap-lw46-dual-core
+  loc: JSON-LD BreadcrumbList
+  quote: 'breadcrumb: Scrubber-drier'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-03'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  cleaning_width_in:
+    v: '20.5'
+    unit: in
+    src: lindhaus-gap-lw46-dual-core
+    loc: spec table
+    quote: 'Working width - vacuum: 20.5 in'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  motor_power_w:
+    v: '650'
+    unit: W
+    src: lindhaus-gap-lw46-dual-core
+    loc: spec table
+    quote: 'Input power: 650 W'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  cord_length_ft:
+    v: '49.2'
+    unit: ft
+    src: lindhaus-gap-lw46-dual-core
+    loc: spec table
+    quote: 'Power cord length: 49.2 ft'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  water_lift_in:
+    v: '57.1'
+    unit: in H2O
+    src: lindhaus-gap-lw46-dual-core
+    loc: spec table
+    quote: 'Water lift: 57.1 inH2O'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  airflow_cfm:
+    v: '80.5'
+    unit: CFM
+    src: lindhaus-gap-lw46-dual-core
+    loc: spec table
+    quote: 'Air flow: 80.5 CFM'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  sound_dba:
+    v: '69'
+    unit: dB(A)
+    src: lindhaus-gap-lw46-dual-core
+    loc: spec table
+    quote: 'Noise level: 69 dB(A)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+listed_attributes:
+- label: Working width - brush
+  value: 18.1 in
+- label: Working capacity
+  value: 16000 ft²/h
+- label: Solution tank capacity
+  value: 2.6 gal
+- label: Recovery tank capacity
+  value: 3,4 gal
+- label: Brush rotation speed
+  value: 1200 rpm
+- label: Base height
+  value: 9 in
+- label: Weight on handle with full tank
+  value: 0 lbs
+- label: Voltage/Frequency
+  value: 24 DC V/Hz
+- label: Rotafil high-efficiency suction motor
+  value: 450 W
+- label: Rotafil top-performance brush motor
+  value: 200 W
+- label: Battery charger
+  value: 100-240/50-60 V/Hz
+- label: Working time with fully charged battery
+  value: 90 min
+- label: Battery recharging time
+  value: 180 min
+- label: Electronic overload control
+  value: Standard
+- label: Electronic pump control
+  value: Standard
+- label: Water dosing
+  value: Pump
+- label: Protection class
+  value: IPX4
+- label: Total weight
+  value: 133 lbs
+- label: Dimensions WxLxH
+  value: 505x600x1200 H (19.9x23.6x47.2 H) in
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/lw46-dual-core/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - LW46 Dual Core
+sources:
+- lindhaus-gap-lw46-dual-core
+status: partial

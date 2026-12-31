@@ -1,0 +1,181 @@
+kind: model
+tier: A
+id: vacmaster-vhb305m
+brand: vacmaster
+name: Vacmaster 3.2-Gallon* 2.5 Peak HP† Wet/Dry Vacuum
+model_number:
+  v: VHB305M
+  src: vacmaster-vhb305m-oem-20261210
+  quote: '                 VHB305M 1101'
+  conf: high
+  loc: line 12
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: vacmaster-operator-manuals-wayback-20261204
+  loc: line 113
+  quote: VHB305M | 3.2g Wall Mountable Wet/Dry Vac
+  conf: high
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '3.2'
+    src: vacmaster-vhb305m-oem-20261210
+    loc: line 10
+    quote: '                   3.2Gal/12L'
+    conf: high
+    unit: 'gal'
+  motor_current_a:
+    v: '5.5'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 171
+    quote: 'Motor: 5.5Amp, 120V~60Hz'
+    conf: high
+    unit: A
+  voltage_v:
+    v: '120'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 171
+    quote: 'Motor: 5.5Amp, 120V~60Hz'
+    conf: high
+    unit: V
+  peak_hp:
+    v: '2.5'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 172
+    quote: 'Peak HP: 2.5†'
+    conf: high
+    unit: HP
+    note: Laboratory peak rating. Operating horsepower is lower.
+  airflow_cfm:
+    v: '58'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 174
+    quote: 'CFM: 58‡'
+    conf: high
+    unit: CFM
+    note: Measured at the end of the included hose.
+  water_lift_in:
+    v: '52'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 175
+    quote: 'Water Lift (in): 52‡'
+    conf: high
+    unit: in
+    note: Measured at the end of the included hose.
+  hose_diameter:
+    v: '32'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 177
+    quote: 'Hose Diameter (mm): 32'
+    conf: high
+    unit: mm
+  hose_length_ft:
+    v: '6'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 178
+    quote: 'Hose Length (ft): 6'
+    conf: high
+    unit: ft
+  cord_length_ft:
+    v: '12'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 179
+    quote: 'Power Cord Length (ft): 12'
+    conf: high
+    unit: ft
+  weight_lb:
+    v: '7.93'
+    src: vacmaster-vhb305m-us-product-20261229
+    loc: line 180
+    quote: 'Tool Weight (lbs): 7.93'
+    conf: high
+    unit: lb
+    note: Tool weight.
+sources:
+- vacmaster-cleva-collection-p13-20261204
+- vacmaster-operator-manuals-wayback-20261204
+- vacmaster-vhb305m-oem-20261210
+- vacmaster-vhb305m-us-product-20261229
+status: stub
+family: vacmaster-vhb305m-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: '551009111'
+    src: vacmaster-vhb305m-oem-20261210
+    loc: line 518
+    quote: ' 18      551009111      Foam Wet Filter                        1.0'
+    conf: high
+    note: "For the VHB305M 1101 version."
+- kind: filter
+  name: Reusable cloth filter
+  part_number:
+    v: '551012110'
+    src: vacmaster-vhb305m-oem-20261210
+    loc: line 519
+    quote: ' 19      551012110      Reusable Cloth Filter                  1.0'
+    conf: high
+    note: "For the VHB305M 1101 version."
+maintenance:
+- task: Wash the reusable cloth filter
+  steps:
+  - Use the reusable cloth filter for dry pickup only. Switch off all controls, then unplug the vacuum and disconnect the hose. Undo the latches, remove the power head and turn it upside down.
+  - Carefully remove the filter from its cage. Outside living areas, tap or brush away dust. Wash with mild soap and water, rinse with clean water and air-dry for 24 hours.
+  - Check for tears and small holes. Replace a damaged filter immediately. Slide the dry filter over the entire cage.
+  - Align the power head with the tank latches and snap it into place. Insert the larger end of the hose into the vacuum port.
+  refs:
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 112
+    quote: • Tum off all controls before unplugging.
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 314
+    quote: DO NOT USE THE REUSABLE CLOTH FILTER FOR LIQUID VACUUMING.
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 381
+    quote: 1. Verify that the power cord is disconnected from the outlet. (fig.1)
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 382
+    quote: 2. Disconnect the hose from the vacuum. (fig.2)
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 383
+    quote: 3. Undo the latches and remove the power head from the collection tank. (fig. 3)
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 417
+    quote: 2. Remove power head and place in upside down position.
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 424
+    quote: 2. Carefully remove the reusable cloth filter from the filter cage. (fig. 4) Clean the filter by gently
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 425
+    quote: '   tapping or brushing dirt off. Cleaning should not be done indoors in living areas.'
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 426
+    quote: 3. Use a mild soap and water solution to wash reusable cloth filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 427
+    quote: 4. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 396
+    quote: removing it for cleaning and replacing it. Check the filters for tears or small holes, a small hole can
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 397
+    quote: let dust pass through and out of the cleaner. Do not use a filter with holes or tears. If a hole or tear
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 398
+    quote: is found, replace the filter immediately.
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 418
+    quote: 3. Slide reusable cloth filter down over the filter cage making sure the whole cage is covered. (fig.2
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 263
+    quote: 9. Place the power head back on the collection tank, aligning the top section with the latches, and
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 264
+    quote: '    snap into place. (fig. 9 & 10)'
+  - src: vacmaster-vhb305m-oem-20261210
+    loc: line 265
+    quote: 10. Insert the larger end of the hose into the desired port. (fig. 11)

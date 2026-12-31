@@ -1,0 +1,94 @@
+kind: model
+tier: A
+id: bosch-bbs932guc
+brand: bosch
+name: Bosch BBS932GUC Cordless vacuum cleaner Unlimited 9 Graphite
+model_number:
+  v: BBS932GUC
+  conf: high
+  quote: '           BBS932GUC'
+  src: bosch-us-spec-bbs932guc-20261211
+  loc: line 22
+type: stick
+region: US
+listed_attributes:
+- label: Type
+  value: Unlimited
+- label: Filtration system
+  value: Bagless
+- label: Number of batteries
+  value: '1'
+- label: Charging time
+  value: 00:51 h
+- label: Battery cell type
+  value: Accu Li-Ion
+- label: 10 years motor guarantee
+  value: 'Yes'
+- label: Performance levels
+  value: '3'
+- label: Auto mode
+  value: 'Yes'
+- label: Quick charger
+  value: 'Yes'
+- label: Battery capacity
+  value: 3.00 Ah
+- label: '2 in 1: handheld and handstick in one appliance'
+  value: 'No'
+- label: Carpet brush
+  value: electric
+- label: Optical charging indicator
+  value: 'Yes'
+- label: Intellig. Performance Control
+  value: 'No'
+auto:
+  extractor: extract_b/1:bosch_jsonld
+  page_url: https://www.bosch-home.com/us/en/product/vacuum-cleaners/cordless-vacuum-cleaners/unlimited/unlimited9/BBS932GUC
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BBS932GUC
+sources:
+- bosch-auto-bbs932guc
+- bosch-us-spec-bbs932guc-20261211
+status: stub
+family: bosch-bbs932guc-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '60'
+    unit: min
+    src: bosch-auto-bbs932guc
+    loc: lines 68 and 69, model line 46
+    quote: Maximum runtime 60 min
+    conf: high
+  voltage_v:
+    v: '18'
+    unit: V
+    src: bosch-auto-bbs932guc
+    loc: lines 72 and 73, model line 46
+    quote: Voltage 18.0 V
+    conf: high
+  dimensions:
+    v: 1300x250x216 mm
+    src: bosch-auto-bbs932guc
+    loc: lines 102 and 103, model line 46
+    quote: Dimensions 1300x250x216 mm
+    conf: high
+parts:
+- category: battery
+  name: Compatible 3 Ah battery
+  part_number:
+    src: bosch-us-spec-bbs932guc-20261211
+    loc: line 41
+    quote: '                                                                                                                            3 Ah Battery                           BHZUB3AHUC'
+    v: BHZUB3AHUC
+    conf: high
+- category: battery
+  name: Compatible 4 Ah battery
+  part_number:
+    src: bosch-us-spec-bbs932guc-20261211
+    loc: line 43
+    quote: ' even invisible dust, down to                                                          Precise Brush,                       4 Ah Battery                           BHZUB4AHUC'
+    v: BHZUB4AHUC
+    conf: high

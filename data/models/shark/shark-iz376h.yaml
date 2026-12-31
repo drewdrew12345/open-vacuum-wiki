@@ -1,0 +1,95 @@
+kind: model
+tier: A
+id: shark-iz376h
+brand: shark
+name: Shark IZ376H
+model_number:
+  v: IZ376H
+  src: shark-us-iz376h-20261211
+  loc: line 319
+  quote: Item No. IZ376H
+  conf: high
+type: stick
+sources:
+- shark-amazon-b0fb59fn5m-20261202
+- shark-us-iz376h-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: shark-iz376h-family
+specs:
+  weight_lb:
+    v: '7.89'
+    unit: lb
+    src: shark-us-iz376h-20261211
+    loc: line 400, model line 399
+    quote: 'Weight :   7.89 lbs'
+    conf: high
+  cleaning_width_in:
+    v: '10.4'
+    unit: in
+    src: shark-us-iz376h-20261211
+    loc: line 402, model line 399
+    quote: 'Cleaning Path Width :   10.4 in'
+    conf: high
+  runtime_min:
+    v: '40'
+    unit: min
+    src: shark-us-iz376h-20261211
+    loc: line 407, model line 399
+    quote: 'Battery Life (mins) :   40.00'
+    conf: high
+    note: Up to 40 minutes with the handheld unit in standard mode.
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: shark-us-iz376h-20261211
+    loc: line 409, model line 399
+    quote: 'Voltage :   21.6 volts'
+    conf: high
+  motor_power_w:
+    v: '181'
+    unit: W
+    src: shark-us-iz376h-20261211
+    loc: line 410, model line 399
+    quote: 'Wattage :   181 watts'
+    conf: high
+  motor_current_a:
+    v: '8.37'
+    unit: A
+    src: shark-us-iz376h-20261211
+    loc: line 411, model line 399
+    quote: 'Amperage :   8.37 amps'
+    conf: high
+  dimensions:
+    v: 12.4 in L x 10.39 in W x 44.88 in H
+    src: shark-us-iz376h-20261211
+    loc: line 403, model line 399
+    quote: 'Product Dimensions :   12.4 in L x 10.39 in W x 44.88 in H'
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA post-motor filter
+  part_number:
+    v: XHF161H
+    src: shark-us-iz376h-20261211
+    loc: line 373
+    quote: 'Model: XHF161H'
+    conf: high
+- kind: filter
+  name: Handheld pre-motor filters
+  part_number:
+    v: 1175DC376H
+    src: shark-us-iz376h-20261211
+    loc: line 380
+    quote: 'Model: 1175DC376H'
+    conf: high
+parts:
+- category: brush_roll
+  name: PowerFins nozzle brush roll
+  part_number:
+    v: 1174DC376H
+    src: shark-us-iz376h-20261211
+    loc: line 365
+    quote: 'Model: 1174DC376H'
+    conf: high

@@ -1,0 +1,46 @@
+kind: model
+tier: A
+id: roborock-h60-hub
+brand: roborock
+name: Roborock H60 Hub
+model_number:
+  v: H60 Hub
+  src: roborock-live-h60-hub-20261211
+  loc: line 327
+  quote: With an impressive 115AW max suction power, the Roborock H60 Hub easily lifts dirt, dust, and debris from both carpets and hard floors. Certified by TÜV Rheinland3, its strong performance guarantees a deep, thorough clean every time.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: roborock-live-h60-hub-20261211
+  loc: page title
+  quote: Roborock H60 Hub Cordless Stick Vacuum Cleaner | Roborock US Official Store
+  conf: high
+region: US
+specs: {}
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 'Size: 32.1×15.4×13.6 inches; Weight: 23.3 lbs'
+- label: Size of the Product
+  value: 'With dock: 14.1×10.3×41.7 inches, Only Vacuum Cleaner: 11.5×9.8×45.1 inches, Power cord length: 4.9 ft'
+- label: Weight of the Product
+  value: 'With dock: 16.1 lbs; Only Vacuum Cleaner: 3.7 lbs'
+- label: Capacity
+  value: 'Dust Cup of the Vacuum Cleaner: 0.13 gal ; Dust Bag of the Dock: 0.53 gal'
+- label: Battery
+  value: 'Battery: 15,000 mAh total (2500 mAh × 6) ; Charging Time: 3 h 30 min'
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-h60-hub
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - H60 Hub
+sources:
+- roborock-auto-h60-hub
+- roborock-auto-catalogue
+- roborock-live-h60-hub-20261211
+status: stub
+family: roborock-h60-hub-family
+inherit_from_family: false
+accuracy: sourced

@@ -1,0 +1,145 @@
+kind: model
+tier: A
+id: prolux-tritan
+brand: prolux
+name: "Prolux Tritan"
+model_number:
+  v: "Tritan"
+  src: prolux-tritan-pdp-20261213
+  loc: line 74
+  quote: "PROLUX TRITAN - Lightweight canister vacuum with incredible suction. GV challenges you to find another vacuum at this price that compares!"
+  conf: high
+  note: "One body line on the manufacturer's page names this model."
+type: canister
+type_basis:
+  v: "canister vacuum"
+  src: prolux-tritan-pdp-20261213
+  loc: line 74
+  quote: "PROLUX TRITAN - Lightweight canister vacuum with incredible suction. GV challenges you to find another vacuum at this price that compares!"
+  conf: high
+  note: "The same line names the model and the machine form."
+specs:
+  motor_current_a:
+    v: '12'
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 48
+    quote: '     •    Powerful – 12 amp motor has an amazing 98 inches of water lift suction.'
+    unit: A
+  water_lift_in:
+    v: '98'
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 48
+    quote: '     •    Powerful – 12 amp motor has an amazing 98 inches of water lift suction.'
+    unit: in
+  cord_length_ft:
+    v: '23'
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 50
+    quote: '     •    Automatic cord rewind with 23 foot long cord.'
+    unit: ft
+  hose_length_ft:
+    v: '6'
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 51
+    quote: '     •    6 foot long hose and 3 foot extendable wand allow the vacuum a vacuum radius of 34 feet'
+    unit: ft
+  operating_radius_ft:
+    v: '34'
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 51
+    quote: '     •    6 foot long hose and 3 foot extendable wand allow the vacuum a vacuum radius of 34 feet'
+    unit: ft
+  filtration:
+    v: washable HEPA Filter
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 53
+    quote: '     •    Multi-level filtration with washable HEPA Filter.'
+  voltage_v:
+    v: 110-120
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 73
+    quote: 4. Make sure the power supply is 110-120V~ 60Hz
+    unit: V
+    note: Supply range in the instructions.
+consumables:
+- kind: filter
+  name: Washable HEPA outlet filter
+  standard_fit:
+    v: HEPA Filter
+    conf: high
+    src: prolux-tritan-manual-20261230
+    loc: line 53
+    quote: '     •    Multi-level filtration with washable HEPA Filter.'
+  replacement_name:
+    v: HEPA filter for Prolux Tritan Vacuum
+    conf: high
+    src: prolux-tritan-hepa-20261230
+    loc: line 61
+    quote: HEPA filter for Prolux Tritan Vacuum
+- kind: filter
+  name: Pre-motor filter
+  replacement_name:
+    v: Prolux Tritan Canister Pre Motor Filter
+    conf: high
+    src: prolux-tritan-premotor-20261230
+    loc: line 59
+    quote: Prolux Tritan Canister Pre Motor Filter
+- kind: bag
+  name: Bag and post-filter set
+  replacement_name:
+    v: 6 Pack of HEPA Bags and 2 Post Filters for the Prolux Tritan Canister Vacuum Cleaner
+    conf: high
+    src: prolux-tritan-bags-post-20261230
+    loc: line 61
+    quote: 6 Pack of HEPA Bags and 2 Post Filters for the Prolux Tritan Canister Vacuum Cleaner
+maintenance:
+- task: Change a full bag
+  steps:
+  - When the full-bag indicator turns red, open the front cover. Take out the holder and remove the full bag.
+  refs:
+  - src: prolux-tritan-manual-20261230
+    loc: line 177
+    quote: '1. Change the dust bag: when the Dust full indicator turns to be red, it is time to clear the'
+  - src: prolux-tritan-manual-20261230
+    loc: line 178
+    quote: '   dust or replace with a new bag. (Fig1)'
+  - src: prolux-tritan-manual-20261230
+    loc: line 179
+    quote: 2. Open the front cover by clipping. (Fig2,3)
+  - src: prolux-tritan-manual-20261230
+    loc: line 180
+    quote: 3. Take out the bag holder then remove the full dust bag. (Fig4,5)
+- task: Service the filters
+  steps:
+  - Remove and rinse the motor protection filter once a year. Let it dry before reuse. Replace a damaged filter.
+  - Unclip the outlet cover to wash or change the HEPA filter.
+  refs:
+  - src: prolux-tritan-manual-20261230
+    loc: line 181
+    quote: 4. The motor protection filter should be removed and rinsed once a year, and can use it after
+  - src: prolux-tritan-manual-20261230
+    loc: line 182
+    quote: '   dry. If the filter is damage, a new filter should be replaced. (Fig6,7)'
+  - src: prolux-tritan-manual-20261230
+    loc: line 183
+    quote: '5. Wash or exchange the outlet filter (HEPA): clip down and remove the outlet cover by'
+  - src: prolux-tritan-manual-20261230
+    loc: line 184
+    quote: '   hands for wash or exchange of filter. (fig8,9)'
+sources:
+- prolux-tritan-manual-20261230
+- prolux-tritan-pdp-20261213
+- prolux-tritan-hepa-20261230
+- prolux-tritan-premotor-20261230
+- prolux-tritan-bags-post-20261230
+status: stub
+family: prolux-tritan-family
+inherit_from_family: false
+accuracy: sourced

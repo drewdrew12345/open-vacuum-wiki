@@ -1,0 +1,69 @@
+kind: model
+id: kenmore-kw4010
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW4010
+model_number:
+  v: KW4010
+  src: kenmore-kw4010-manual
+  quote: 'Model/Modelo/Modèle: KW4010'
+  conf: high
+  loc: line 11
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: kenmore-kw4010-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: KW4010'
+  conf: high
+subtype: upright_extractor
+region: US/CA
+variants: []
+specs:
+  brush_deck:
+    v: two brushrolls
+    src: kenmore-kw4010-manual
+    loc: line 772
+    quote: 4. The two brushrolls are connected
+    conf: high
+consumables:
+- kind: belt
+  name: Drive belt
+  part_number:
+    v: '671004104'
+    src: kenmore-kw4010-manual
+    loc: line 226
+    quote: Belt                     671004104       671004104
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the foam filter
+  steps:
+  - Every three months, wash the filter in cold water without soap or detergent. Squeeze out water by hand and let it air-dry completely. Do not use a dishwasher.
+  refs:
+  - src: kenmore-kw4010-manual
+    loc: line 907
+    quote: '                                      3. Wash with cold water only, DO'
+  - src: kenmore-kw4010-manual
+    loc: line 908
+    quote: '     WARNING                             NOT use detergent or soap.'
+  - src: kenmore-kw4010-manual
+    loc: line 909
+    quote: Clean filter every 3 months.             Squeeze by hand and allow to
+  - src: kenmore-kw4010-manual
+    loc: line 910
+    quote: Foam filters may appear dirty            air dry before reinstalling.
+  - src: kenmore-kw4010-manual
+    loc: line 915
+    quote: '   and the dirty water tank.          DO NOT wash in the dishwasher.'
+  - src: kenmore-kw4010-manual
+    loc: line 916
+    quote: '                                      DO NOT install foam filter if damp.'
+inherit_from_family: false
+sources:
+- kenmore-kw4010-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

@@ -1,0 +1,92 @@
+kind: model
+tier: C
+id: miele-classic-c1-capri-powerline
+brand: miele
+name: Miele Classic C1 Capri PowerLine - SBAN0
+model_number:
+  v: Classic C1 Capri PowerLine
+  src: miele-fs-10015200
+  loc: p.1
+  quote: Classic C1 Capri PowerLine - SBAN0
+  conf: high
+  note: 'Shared Product type SBAN0 is a body code, not a unique model number. Exact sheet line: "Product type                                       SBAN0".'
+type: unknown
+region: US
+variants:
+- label: Lava grey
+  number:
+    v: '10015200'
+    src: miele-fs-10015200
+    loc: line 10
+    quote: '                                        Manufacturer material number                       10015200'
+    conf: high
+  color:
+    v: Lava grey
+    src: miele-fs-10015200
+    loc: line 19
+    quote: '                                        Color                                              Lava grey'
+    conf: high
+  ean:
+    v: '4002515536513'
+    src: miele-fs-10015200
+    loc: line 12
+    quote: '                                        EAN number                                         4002515536513'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean GN
+  type_code:
+    v: GN
+    src: miele-fs-10015200
+    loc: line 34
+    quote: '                                        FilterBag type                                     HyClean GN'
+    conf: high
+  bag_type: miele-gn
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: AirClean filter
+    src: miele-fs-10015200
+    loc: line 37
+    quote: '                                        Exhaust filter                                     AirClean filter'
+    conf: high
+parts:
+- name: Parquet brush
+  category: floor_tool
+  part_number:
+    v: SBB 300-3
+    src: miele-fs-10015200
+    loc: line 52
+    quote: '                                        Parquet brush SBB 300-3                            •'
+    conf: high
+  notes: standard accessory (data sheet)
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015200
+    loc: line 49
+    quote: '                                        Upholstery nozzle                                  •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015200
+    loc: line 50
+    quote: '                                        Crevice nozzle                                     •'
+- name: Dust brush
+  standard: true
+  ref:
+    src: miele-fs-10015200
+    loc: line 51
+    quote: '                                        Dust brush                                         •'
+inherit_from_family: false
+sources:
+- miele-fs-10015200
+- miele-c1-manual
+status: partial

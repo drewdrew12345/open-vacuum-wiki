@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: dreame-h12
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H12 Wet and Dry Vacuum
+model_number:
+  v: H12
+  src: dreame-global-h12-20261109-20261206
+  loc: line 403
+  quote: H12 Wet and Dry Vacuum
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry Vacuum
+  src: dreame-global-h12-20261109-20261206
+  loc: line 403
+  quote: H12 Wet and Dry Vacuum
+  conf: high
+region: Global
+specs:
+  motor_power_w:
+    v: '200'
+    unit: W
+    src: dreame-global-h12-20261109-20261206
+    loc: lines 404 and 405, model line 403
+    quote: Rated Power 200W
+    conf: high
+  weight_kg:
+    v: '4.75'
+    unit: kg
+    src: dreame-global-h12-20261109-20261206
+    loc: lines 406 and 407, model line 403
+    quote: Machine Weight 4.75kg
+    conf: high
+  battery:
+    v: 6x 4,000mAh
+    src: dreame-global-h12-20261109-20261206
+    loc: lines 408 and 409, model line 403
+    quote: Battery Capacity 6x 4,000mAh
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: dreame-global-h12-20261109-20261206
+    loc: lines 410 and 411, model line 403
+    quote: Maximum Runtime 35min
+    conf: high
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: dreame-global-h12-20261109-20261206
+    loc: lines 412 and 413, model line 403
+    quote: Charging Time 5h
+    conf: high
+  clean_tank_capacity:
+    v: '900'
+    unit: ml
+    src: dreame-global-h12-20261109-20261206
+    loc: lines 414 and 415, model line 403
+    quote: Clean Water Tank 900mL
+    conf: high
+  dirty_tank_capacity:
+    v: '500'
+    unit: ml
+    src: dreame-global-h12-20261109-20261206
+    loc: lines 416 and 417, model line 403
+    quote: Used Water Tank 500mL
+    conf: high
+maintenance:
+- task: Replace the filter monthly
+  steps:
+  - Fit a new filter once a month.
+  refs:
+  - src: dreame-global-h12-20261109-20261206
+    loc: line 382
+    quote: Please replace the filter every one month.
+sources:
+- dreame-global-h12-20261109
+- dreame-global-h12-20261109-20261206
+status: stub

@@ -1,0 +1,24 @@
+kind: lineage_set
+id: lineage-xiaomi
+brand: xiaomi
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: xiaomi-robot-vacuum-s10
+  to: xiaomi
+  rel: brand_of
+  evidence:
+  - src: xiaomi-s10-manual
+    loc: p.1
+    quote: Manual de usuario de Xiaomi Robot Vacuum S10 · 17 Manuel
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: xiaomi-robot-vacuum-s10
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: xiaomi-s10-manual
+    loc: p.1
+    quote: Robot Vacuum S10 User Manual · 01
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (xiaomi-s10-manual); type robot'

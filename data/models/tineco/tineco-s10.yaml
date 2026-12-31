@@ -1,0 +1,123 @@
+kind: model
+id: tineco-s10
+brand: tineco
+family: tineco-s10-series
+name: Tineco S10
+model_number:
+  v: S10
+  src: tineco-p4-zb2210-s10
+  loc: line 1
+  quote: '    S10 SERIES'
+  conf: high
+type: stick
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '450'
+    unit: W
+    src: tineco-p4-zb2210-s10
+    loc: line 192
+    quote: '   Rated Power                                  450W'
+    conf: high
+  battery:
+    v: 21.6V
+    src: tineco-p4-zb2210-s10
+    loc: line 190
+    quote: '   Voltage                                      21.6V'
+    conf: high
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: tineco-p4-zb2210-s10
+    loc: line 194
+    quote: '   Dustbin Capacity                             0.6L'
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: tineco-p4-zb2210-s10
+    loc: line 196
+    quote: '   Charging Time                                ~4 hrs for one battery'
+    conf: high
+consumables:
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-zb2210-s10
+    loc: line 614
+    quote: '     Dustbin and Mesh Filter'
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: tineco-p4-zb2210-s10
+    loc: line 609
+    quote: '     • Use the cleaning tool to thoroughly clean the pre-filter when the indicator light shows a blocked'
+    v: pre-filter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-zb2210-s10
+    loc: line 611
+    quote: '       months. Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: HEPA filter
+    conf: high
+  interval:
+    src: tineco-p4-zb2210-s10
+    loc: line 611
+    quote: '       months. Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: 12 months
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: YLS0241A-T260060
+    src: tineco-p4-zb2210-s10
+    loc: line 200
+    quote: • For use only with TINECO charger YLS0241A-T260060/KL-WA260060-J.
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: KL-WA260060-J
+    src: tineco-p4-zb2210-s10
+    loc: line 200
+    quote: • For use only with TINECO charger YLS0241A-T260060/KL-WA260060-J.
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.21).
+  refs:
+  - src: tineco-p4-zb2210-s10
+    loc: line 746
+    quote: '                               Auto protection for overheating        Restart after cooling down'
+maintenance:
+- task: Clean the bin and filters
+  steps:
+  - Clean the bin and filters after use. Wash and dry the pre-filter monthly and replace it every six months. Wash and dry the HEPA filter every three months and replace it yearly.
+  refs:
+  - src: tineco-p4-zb2210-s10
+    loc: line 608
+    quote: EN   • Clean the dustbin and filters after each use.
+  - src: tineco-p4-zb2210-s10
+    loc: line 609
+    quote: '     • Use the cleaning tool to thoroughly clean the pre-filter when the indicator light shows a blocked'
+  - src: tineco-p4-zb2210-s10
+    loc: line 610
+    quote: '       air channel. To maintain high performance, wash and dry the pre-filter monthly, replacing it every 6'
+  - src: tineco-p4-zb2210-s10
+    loc: line 611
+    quote: '       months. Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2210-s10
+status: partial

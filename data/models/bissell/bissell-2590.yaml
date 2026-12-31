@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: bissell-2590
+brand: bissell
+name: BISSELL Crosswave Cordless Max Multi Surface Wet Dry Vac 2590
+model_number:
+  v: '2590'
+  conf: high
+  quote: Model No. 2590
+  src: bissell-wb-2590-20250324192343
+  loc: line 18
+type: wet_clean
+subtype: wet_dry_hard_floor
+sources:
+- bissell-part-1618639-20261230
+- bissell-part-1618638-20261230
+- bissell-auto-sitemap
+- bissell-wb-2590-20250324192343
+status: stub
+family: bissell-2590-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '30'
+    unit: min
+    src: bissell-wb-2590-20250324192343
+    loc: lines 28 and 29, model line 34
+    quote: Run Time 30 min
+    conf: high
+  cleaning_width_in:
+    v: '10.5'
+    unit: in
+    src: bissell-wb-2590-20250324192343
+    loc: lines 40 and 41, model line 34
+    quote: Cleaning Path Width 10.5"
+    conf: high
+  weight_lb:
+    v: '11.5'
+    unit: lb
+    src: bissell-wb-2590-20250324192343
+    loc: lines 51 and 52, model line 34
+    quote: Weight 11.5 lbs
+    conf: high
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '1618638'
+    src: bissell-part-1618638-20261230
+    loc: line 24, part data series 2590
+    quote: Model No. 1618638
+    conf: high
+    note: "For the 2590 series. Check the full model code before ordering."
+- name: Area rug brush roll
+  category: brush_roll
+  part_number:
+    v: '1618639'
+    src: bissell-part-1618639-20261230
+    loc: line 24, part data series 2590
+    quote: Model No. 1618639
+    conf: high

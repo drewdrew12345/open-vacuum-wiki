@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: rowenta-rh1871
+brand: rowenta
+name: Rowenta X-Force 8.80 RH1871
+model_number:
+  v: RH1871
+  src: rowenta-rh1871-page-20261127
+  quote: '|  Ref: RH1871E0'
+  conf: high
+  note: Model number on a body line of this model's Rowenta product page.
+  loc: line 100
+type: stick
+sources:
+- rowenta-be-7211005441
+- rowenta-rh1871-page-20261127
+status: partial
+accuracy: sourced
+inherit_from_family: false
+family: rowenta-rh1871-family
+specs:
+  weight_kg:
+    v: 2.1
+    conf: high
+    unit: kg
+    note: Value on one row of this model's Rowenta product page.
+    quote: Poids total de l'aspirateur       2,1 kg
+    src: rowenta-rh1871-page-20261127
+    loc: line 171
+  battery:
+    v: Lithium-ion
+    conf: high
+    note: Value on one row of this model's Rowenta product page.
+    quote: Type de batterie       Lithium-ion
+    src: rowenta-rh1871-page-20261127
+    loc: line 164
+  filtration:
+    v: filtration >=99.9%
+    conf: high
+    note: Filtration figure on this row of the product page.
+    quote: Niveau de filtration de la poussière       filtration >=99.9%
+    src: rowenta-rh1871-page-20261127
+    loc: line 192
+  voltage_v:
+    v: 18.5
+    conf: high
+    unit: V
+    note: Battery voltage printed on this row. A separate supply-voltage row, when the page has one, is not stored.
+    quote: Tension       18.5V
+    src: rowenta-rh1871-page-20261127
+    loc: line 165
+aliases:
+- v: RH1871E0
+  conf: high
+  note: Commercial reference printed for this same model on the Rowenta product page.
+  quote: '|  Ref: RH1871E0'
+  src: rowenta-rh1871-page-20261127
+  loc: line 100

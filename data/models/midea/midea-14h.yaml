@@ -1,0 +1,60 @@
+kind: model
+tier: A
+id: midea-14h
+brand: midea
+name: Midea 14H
+model_number:
+  v: 14H
+  src: midea-oem-14h-20261128
+  loc: line 80
+  quote: 14H
+  conf: high
+aliases:
+- v: VCS43A14H
+  src: midea-oem-kz-14hb-20261128
+  loc: line 76
+  quote: Midea VCS43A14H канистрлі шаңсорғышы 2400 Вт қозғалтқышпен жабдықталған, ол жоғары өнімділікті қамтамасыз етеді. HEPA сүзгісімен жабдықталған бұл шаңсорғыш микробтарды сүзгіден өткізеді.
+  conf: high
+type: canister
+type_basis:
+  v: Canister Vacuum Cleaner
+  src: midea-oem-14h-20261128
+  loc: lines 80 and 58
+  quote: 14H
+  conf: high
+sources:
+- midea-ge-14h-20261109
+- midea-kz-vcs43a14h-20261118
+- midea-oem-14h-20261128
+- midea-oem-kz-14hb-20261128
+status: partial
+family: midea-sheet-14h
+specs:
+  voltage_v:
+    v: 220-240
+    src: midea-oem-14h-20261128
+    loc: line 99
+    quote: Voltage(volts) 220-240V~
+    conf: high
+    unit: V
+  motor_power_w:
+    v: '2200'
+    src: midea-oem-14h-20261128
+    loc: line 100
+    quote: MAX POWER 2200W
+    conf: high
+    unit: W
+  filtration:
+    v: HEPA
+    src: midea-oem-14h-20261128
+    loc: line 101
+    quote: Exhoust Filter HEPA
+    conf: high
+  hose_length_ft:
+    v: '4.92'
+    src: midea-oem-14h-20261128
+    loc: line 102
+    quote: Hose Length 1.5m
+    conf: high
+    unit: ft
+    derived: converted from 1.5 m

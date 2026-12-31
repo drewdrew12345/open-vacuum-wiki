@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: bosch-bch3k2851
+brand: bosch
+name: Bosch Flexxo BCH3K2851
+model_number:
+  v: BCH3K2851
+  src: bosch-bch3k2851-spec-fr-20261211
+  loc: line 59
+  quote: BCH3K2851
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bch3k2851-spec-fr-20261211
+  loc: lines 59 and 12
+  quote: BCH3K2851
+  conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p4
+- bosch-bch3k2851-spec-fr-20261211
+status: stub
+family: bosch-bch3k2851-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  sound_dba:
+    v: '82'
+    unit: dB
+    conf: high
+    quote: '                                                                                 Niveau sonore: .........................................................82 dB(A) re 1 pW'
+    src: bosch-bch3k2851-spec-fr-20261211
+    loc: line 34
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '55'
+    unit: min
+    conf: high
+    quote: '                                                                                 Autonomie maximale2: ..............................................................55 min'
+    src: bosch-bch3k2851-spec-fr-20261211
+    loc: line 36
+    note: Maximum run time applies only without a powered accessory attached.
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bch3k2851-spec-fr-20261211
+    loc: line 82
+  voltage_v:
+    src: bosch-bch3k2851-spec-fr-20261211
+    loc: line 2
+    quote: Flexxo Gen2 28Vmax, Bleu                                                         rechargeable. Super pratique grâce à son
+    v: '28'
+    conf: high
+    unit: V
+    note: Maximum voltage.
+  battery:
+    src: bosch-bch3k2851-spec-fr-20261211
+    loc: line 21
+    quote: '                                                                                 Type de batterie: ........................................................................ Li-Ion'
+    v: Li-Ion
+    conf: high
+  charge_time_h:
+    src: bosch-bch3k2851-spec-fr-20261211
+    loc: line 83
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h

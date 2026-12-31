@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: irobot-q314020
+brand: irobot
+name: iRobot Roomba 105X Vac Robot Q314020
+model_number:
+  v: 'Q314020'
+  src: irobot-live-q314020-20261211
+  loc: line 97
+  quote: 'Item # Q314020 q314020'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: irobot-live-q314020-20261211
+  loc: line 97 and title
+  quote: 'Item # Q314020 q314020'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '6.27'
+    unit: lb
+    src: irobot-auto-q314020
+    loc: line 192, model line 95
+    quote: 'Robot Weight (lb): 6.27'
+    conf: high
+  dimensions:
+    v: 13.23 (L) x 13.19 (W) x 4.09 (H)
+    unit: in
+    src: irobot-auto-q314020
+    loc: line 193, model line 95
+    quote: 'Robot Dimensions (in): 13.23 (L) x 13.19 (W) x 4.09 (H)'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-auto-q314020
+    loc: line 194, model line 95
+    quote: 'Battery Type: Lithium-ion'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions (in)
+  value: 14.06 (L) x 6.5 (W) x 17.32 (H)
+auto:
+  extractor: extract_b/1:irobot_sfcc
+  page_url: https://www.irobot.com/en_US/roomba-105x-vac-robot/Q314020.html
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Q314020
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin when it needs it. Clear the brushes now and then and wipe the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-q314020-20261211
+    loc: line 206, answer to line 205
+    quote: To keep your robot operating smoothly, you'll perform basic care and maintenance including wiping out the bin as needed, wiping down charging contacts, occasional brush-cleaning and changing the filter every 3-6 months.
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-auto-q314020
+- irobot-live-q314020-20261211
+status: stub
+family: irobot-q314020-family
+inherit_from_family: false
+accuracy: sourced

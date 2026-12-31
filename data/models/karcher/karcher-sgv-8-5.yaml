@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: karcher-sgv-8-5
+brand: karcher
+name: Kärcher SGV 8/5
+model_number:
+  v: SGV 8/5
+  src: karcher-int-sgv85-20261211
+  loc: line 120
+  quote: 'The user-friendly SGV 8/5 is a steam cleaner and wet vacuum cleaner in one. Featuring seven operating modes, an informative display and lots of accessories.'
+  conf: high
+type: steam_mop
+subtype: steam_cleaner
+type_basis:
+  v: steam cleaner
+  src: karcher-int-sgv85-20261211
+  loc: line 120
+  quote: 'The user-friendly SGV 8/5 is a steam cleaner and wet vacuum cleaner in one. Featuring seven operating modes, an informative display and lots of accessories.'
+  conf: high
+  note: Same sentence calls this machine a steam cleaner.
+family: karcher-sgv-8-5-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-sgv85-20261211
+specs:
+  dimensions:
+    v: '640 x 495 x 965'
+    unit: mm
+    src: karcher-int-sgv85-20261211
+    loc: line 174
+    quote: 'Dimensions (L × W × H) (mm)       640 x 495 x 965'
+    conf: high
+  voltage_v:
+    v: '220 - 240'
+    unit: V
+    src: karcher-int-sgv85-20261211
+    loc: line 169
+    quote: 'Voltage (V)       220 - 240'
+    conf: high
+  clean_tank_capacity:
+    v: '5,6'
+    unit: L
+    src: karcher-int-sgv85-20261211
+    loc: line 166
+    quote: 'Fresh water tank (l)       5,6'
+    conf: high
+  dirty_tank_capacity:
+    v: '5'
+    unit: L
+    src: karcher-int-sgv85-20261211
+    loc: line 167
+    quote: 'Dirty water tank (l)       5'
+    conf: high
+  cord_length_ft:
+    v: '7.5'
+    unit: m
+    src: karcher-int-sgv85-20261211
+    loc: line 168, model line 119
+    quote: Cable length (m)       7,5
+    conf: high
+  weight_kg:
+    v: '40'
+    unit: kg
+    src: karcher-int-sgv85-20261211
+    loc: line 172, model line 119
+    quote: Weight without accessories (kg)       40
+    conf: high
+status: partial

@@ -1,0 +1,2393 @@
+# Miele family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: miele
+note: 'Family checklist for Miele vacuums. Built 2026-11-04 from the Manua.ls Miele vacuum manuals index (6 pages plus the robot and broom categories; product names only),
+  Amazon.com search listings (5 searches; listing titles only) and Miele US product data sheets on media.miele.com (name and product category line only). www.mieleusa.com is
+  not crawlable (robots.txt answers 403, so the crawler treats the host as blocked), Manualslib answers 403, the Wayback CDX API was offline, and Best Buy, Wikipedia and RTINGS
+  named no Miele vacuum not already listed here. Every new row is a Tier C page: the model name, a type only where the source''s own words name it (data sheet category line
+  or listing title), no aliases, never a spec. Trailing Miele type codes (SGFE0, SBAN0, ...) and manual numbers are dropped from Manua.ls titles. A name without a PowerLine/EcoLine
+  suffix is listed as unconfirmed when the same name with the suffix is a page or row, because listings drop the suffix; bare series names are unconfirmed where the source
+  lists the series'' trims. Historic S-series numbers are kept as their own rows because the number is the model designation. Accessories (SEB/STB/SBD/SBB floorheads, HX-SEB,
+  SA SF) are excluded. Present rows for existing pages that no third-party source names cite the page''s own Miele data sheet. Coverage-2 (2026-11-05) added further Tier C
+  stubs from newly found media.miele.com US product data sheets (name and product category line only), plus historic/regional model names from Vacuum Store Denver retired-models
+  page and Central Vacuum Stores series comparison (retailer blogs; discovery only). www.mieleusa.com remains 403 to the crawler; vacuum-cleaner-advisor.com returned a captcha
+  (skipped); Amazon upright/stick search pages returned no usable listing titles to this crawler. Coverage-4 (2026-11-06) added 23 Tier C stubs from the Miele Australia and New Zealand online shops (shop.miele.com.au / shop.miele.co.nz; robots.txt allows product pages; product titles only), VacuumStore.com''s Miele parts finder and the S4/S5 model names in the Central Vacuum Stores series comparison (retailer pages; discovery only); the Guard S1 series-level unconfirmed entry is resolved by the Miele AU shop page. Miele UK/DE/CA/IE/IN/FR/NL/AT/CH sites and mieleusa.com answer the crawler 403 (skipped); the other unconfirmed entries are suffix-less spellings of listed rows and stay unconfirmed. Coverage-5 (2026-11-06) added 15 Tier C stubs from the manuals.co.uk Miele vacuum manuals index (pages 1-5; product names only). Manua.ls page 7 listed no new names. VacuumStore, Denver and Central Vacuum Stores names were already listed or suffix-less. Remaining unconfirmed entries are suffix-less spellings, series-level titles, colourways, HS19 and SFBE1 and stay unconfirmed. www.mieleusa.com remains 403 to the crawler; shop.miele.co.za robots.txt Disallow: /; Wayback CDX for media.miele.com timed out (skipped); AU/NZ/ZA media.miele.com data-sheet URL templates 404; leftover US FS numeric IDs were not fully probed this run (no pdftotext in the environment). Coverage-6 (2026-11-09) added historic S-series and a handful of named trims from the Vacuums R-Us Miele parts-diagram models API (pages 1-11; type=model, schematic_count>=1; discovery only). www.miele.co.uk robots.txt disallows this crawler (skipped); manuals.plus HTTP 403 (skipped, not bypassed); www.miele.com/en-us and /en/int returned 404; AU shop current range already listed. Colourways of existing numbers (AQUARIUS capriblau=S5580, Monte Verde=S 538), SGxx type codes, Compact C10-C9 pagination artifacts, electrobrush accessories, and dash-revision/SIL near-names stay unconfirmed. Coverage-7 (2026-11-10 ET): added 8 historic Tier C stubs from Internet Archive item titles confirmed against hosted DjVu OCR. Types only where the cited S6 Series brochure body prints canister (not the contents heading); S 230 i type left unknown because the manual text never says canister or cylinder. Independent review held S 5001 (series title over s-5210/s-5211), S4002 (series title over existing S4xxx), S 8900 (HS15 series title over s8930/s-8960/s8990), S 560 (''S 560 - S 578'' range over s570/571/572/578), and Triflex HX2 Gala Edition (125th-anniversary edition of triflex-hx2); distinctness unresolved, not an alias. Series titles S 2001 (lists existing S 2111 / S 2121 / S 2181), Series S 190, S 6000 HS14, S 7000 HS08, S 5000 (hosted OCR is an Electrolux washer, not a Miele vacuum), S 2000, S 700, HS09 type code, G 694 SC (Touchtronic dishwasher), AU colourways, VRU type codes, suffix/dash/colour/regional variants, and product names that map to existing model numbers stay unconfirmed. www.mieleusa.com / UK/DE/CA/IE/FR/NL/AT/CH remain 403; shop.miele.co.za Disallow:/; ManualsLib / manuals.plus / Appliance Factory Parts HTTP 403 (not bypassed); Amazon 503. Retailer specs never treated as validated. Coverage-8 (2026-11-10 ET): added 6 Tier C stubs from the live Miele South Africa Guard L1 Comfort product page, Wayback id_ copies of discontinued ZA Complete C3 Pure Black / Comfort / Comfort Parquet PowerLine and Blizzard CX1 Jubilee PowerLine pages, and an Internet Archive S6 Poti item title confirmed against hosted DjVu OCR. Types only where the cited page title prints cylinder / bagless cylinder; S6 Poti type left unknown because the manual text never says canister or cylinder. Trailing ZA type codes (SGMA3, SGDA0, SKRR3) dropped from sales names. Live Complete C3 Pure Black PowerLine HTTP 410 then Wayback id_ 20241104013223 (requested 20241204151527 redirected to that capture of the same product URL; CDX assigns 20241204151527 to the &info=accessory variant; not bypassed). Held Complete C3 Comfort Edition PowerLine, Complete C3 Series 120 Parquet PowerLine, Blizzard CX1 Red Edition PowerLine SKRF3, Pure Black SGDA3 type-code suffix, HS11/HS12/HS17 type codes, IL colourways, and SEB / Triflex HX SEB accessories; distinctness unresolved, not an alias. shop.miele.co.za Disallow:/; manua.ls p8/p9 redirected to the brand homepage; mieleusa/UK/DE/CA/IE/FR/NL/AT/CH 403 — not bypassed.'
+sources:
+  miele-amazon-search-miele-canister-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=miele+canister+vacuum
+  miele-amazon-search-miele-cordless-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=miele+cordless+vacuum
+  miele-amazon-search-miele-robot-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=miele+robot+vacuum
+  miele-amazon-search-miele-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=miele+vacuum
+  miele-fs-10014530:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10014530_USE_US-en-US.pdf
+  miele-fs-10014650:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10014650_USE_US-en-US.pdf
+  miele-fs-10014680:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10014680_USE_US-en-US.pdf
+  miele-fs-10015060:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015060_USE_US-en-US.pdf
+  miele-fs-10015130:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015130_USE_US-en-US.pdf
+  miele-fs-10015200:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015200_USE_US-en-US.pdf
+  miele-fs-10796470:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10796470_USE_US-en-US.pdf
+  miele-fs-10796540:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10796540_USE_US-en-US.pdf
+  miele-fs-10796560:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10796560_USE_US-en-US.pdf
+  miele-fs-10796700:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10796700_USE_US-en-US.pdf
+  miele-fs-10796890:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10796890_USE_US-en-US.pdf
+  miele-fs-10796900:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10796900_USE_US-en-US.pdf
+  miele-fs-12704580:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_12704580_USE_US-en-US.pdf
+  miele-manua-ls-brooms:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/brooms/miele
+  miele-manua-ls-vc-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/miele
+  miele-manua-ls-vc-p2:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/miele?p=2
+  miele-manua-ls-vc-p3:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/miele?p=3
+  miele-manua-ls-vc-p4:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/miele?p=4
+  miele-manua-ls-vc-p5:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/miele?p=5
+  miele-manua-ls-vc-p6:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/miele?p=6
+  miele-scout-rx3-spec:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/gb/FS_11830070_GBE_GB-en-GB.pdf
+  miele-fs-10015220:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015220_USE_US-en-US.pdf
+  miele-fs-10015230:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015230_USE_US-en-US.pdf
+  miele-fs-10015250:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015250_USE_US-en-US.pdf
+  miele-fs-10015260:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015260_USE_US-en-US.pdf
+  miele-fs-10015280:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015280_USE_US-en-US.pdf
+  miele-fs-10015290:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015290_USE_US-en-US.pdf
+  miele-fs-10015300:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015300_USE_US-en-US.pdf
+  miele-fs-10015310:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015310_USE_US-en-US.pdf
+  miele-fs-10015320:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015320_USE_US-en-US.pdf
+  miele-fs-10015330:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015330_USE_US-en-US.pdf
+  miele-fs-10015350:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015350_USE_US-en-US.pdf
+  miele-fs-10015360:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015360_USE_US-en-US.pdf
+  miele-fs-10015370:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015370_USE_US-en-US.pdf
+  miele-fs-10015390:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10015390_USE_US-en-US.pdf
+  miele-fs-10829420:
+    kind: maker_document
+    era: current
+    url: https://media.miele.com/downloads/n-/us/FS_10829420_USE_US-en-US.pdf
+  miele-denver-retired-2016:
+    kind: retailer_listing
+    era: historic
+    url: https://vacuumstoredenver.wordpress.com/2016/05/09/miele-vacuums-retired-models/
+  miele-cvs-series-comparison-2013:
+    kind: retailer_listing
+    era: historic
+    url: https://centralvacuumstores.wordpress.com/2013/04/04/miele-vacuum-series-comparison/
+  miele-au-shop-guard-s1:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.com.au/en/vacuum-cleaners/bagged-cylinder-vacuum-cleaners/guard-s1-zid12697050/
+  miele-au-shop-guard-s1-junior:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.com.au/en/vacuum-cleaners/bagged-cylinder-vacuum-cleaners/guard-s1-junior-zid12697040/
+  miele-vacuumstore-parts-finder:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumstore.com/shop/Parts-Finder/Miele-Parts-Finder.htm
+  miele-nz-shop-s-6330:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.co.nz/en/vacuum-cleaners/s-6330-cylinder-vacuum-cleaner-zid09139810/
+  miele-nz-shop-s-8360-hepa:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.co.nz/en/vacuum-cleaners/s-8360-hepa-cylinder-vacuum-cleaner-zid09165960/
+  miele-nz-shop-s-8960:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.co.nz/en/vacuum-cleaners/s-8960-efficiency-electrobrush-cylinder-vacuum-cleaner-zid09738110/
+  miele-nz-shop-s381:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.co.nz/en/vacuum-cleaners/s381-cylinder-vacuum-cleaner-zid09084570/
+  miele-nz-shop-s8790:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.co.nz/en/vacuum-cleaners/s8790-hepa-cylinder-vacuum-cleaner-zid09166200/
+  miele-nz-shop-swing-h1-elektro:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.co.nz/en/vacuum-cleaners/swing-h1-elektro-powerline-sacd0-upright-vacuum-cleaners-zid09983350/
+  miele-nz-shop-swing-h1-cd-autumn:
+    kind: maker_document
+    era: current
+    url: https://shop.miele.co.nz/en/vacuum-cleaners/swing-h1-cat-dog-autumn-red-zid09983330/
+  miele-manuals-co-uk-vc-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/miele
+  miele-manuals-co-uk-vc-p2:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/miele?p=2
+  miele-manuals-co-uk-vc-p3:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/miele?p=3
+  miele-manuals-co-uk-vc-p4:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/miele?p=4
+  miele-manuals-co-uk-vc-p5:
+    kind: manual_library
+    era: both
+    url: https://www.manuals.co.uk/vacuum-cleaners/miele?p=5
+  miele-vacuumsrus-api-p1:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=1
+  miele-vacuumsrus-api-p2:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=2
+  miele-vacuumsrus-api-p3:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=3
+  miele-vacuumsrus-api-p4:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=4
+  miele-vacuumsrus-api-p5:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=5
+  miele-vacuumsrus-api-p6:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=6
+  miele-vacuumsrus-api-p7:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=7
+  miele-vacuumsrus-api-p10:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=miele&per_page=100&page=10
+  miele-ia-s556-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-2e13579c-aca0-4f66-90af-1bb77b6bfb52
+  miele-ia-s556-ocr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsonline-id-2e13579c-aca0-4f66-90af-1bb77b6bfb52/2e13579c-aca0-4f66-90af-1bb77b6bfb52_djvu.txt
+  miele-ia-s183-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsbase-id-461386
+  miele-ia-s183-ocr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsbase-id-461386/461386_djvu.txt
+  miele-ia-s230i-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/miele-s230i
+  miele-ia-s230i-ocr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/miele-s230i/Canister_Vacuum_S230_us_djvu.txt
+  miele-ia-s179i-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-90f99a85-a2b0-43b3-ab7e-e3e5fc7ceafc
+  miele-ia-s179i-ocr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsonline-id-90f99a85-a2b0-43b3-ab7e-e3e5fc7ceafc/90f99a85-a2b0-43b3-ab7e-e3e5fc7ceafc_djvu.txt
+  miele-ia-s6continuum-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualsonline-id-1fa2e323-2f0b-46e7-9752-0e038e8dc17d
+  miele-ia-s6continuum-ocr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsonline-id-1fa2e323-2f0b-46e7-9752-0e038e8dc17d/1fa2e323-2f0b-46e7-9752-0e038e8dc17d_djvu.txt
+  miele-za-guard-l1-comfort-20261110:
+    kind: maker_document
+    era: current
+    url: https://www.miele.co.za/domestic/vacuum-cleaners-1784.htm?mat=12734300&name=Guard_L1_Comfort
+  miele-za-c3-pure-black-pl-wb-20261110:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20241104013223id_/https://www.miele.co.za/domestic/vacuum-cleaners-1784.htm?mat=11121570&name=Complete_C3_Pure_Black_PowerLine
+  miele-za-c3-comfort-pl-wb-20261110:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20191113141050id_/https://www.miele.co.za/domestic/vacuum-cleaners-1784.htm?mat=10796670&name=Complete_C3_Comfort_PowerLine_-_SGMA3
+  miele-za-c3-comfort-parquet-pl-wb-20261110:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20161003063220id_/http://www.miele.co.za:80/domestic/vacuum-cleaners-1784.htm?mat=10434500&name=Complete_C3_Comfort_Parquet_PowerLine_-_SGDA0
+  miele-za-blizzard-jubilee-pl-wb-20261110:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20191119031405id_/https://www.miele.co.za/domestic/vacuum-cleaners-1784.htm?mat=11121590&name=Blizzard_CX1_Jubilee_PowerLine_-_SKRR3
+  miele-ia-s6poti-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzz-id-1263381
+  miele-ia-s6poti-ocr-20261110:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzz-id-1263381/1263381_djvu.txt
+families:
+- family: Blizzard CX1 bagless canisters
+  models:
+  - model: Blizzard CX1 Blue PowerLine
+    name: Miele Blizzard CX1 Blue PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Blizzard CX1 Cat & Dog Flex
+    name: Miele Blizzard CX1 Cat & Dog Flex
+    src: miele-manua-ls-vc-p1
+  - model: Blizzard CX1 Cat & Dog PowerLine
+    name: Miele Blizzard CX1 Cat & Dog PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Blizzard CX1 Cat & Dog Pro PowerLine
+    name: Miele Blizzard CX1 Cat & Dog Pro PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Blizzard CX1 Comfort EcoLine
+    name: Miele Blizzard CX1 Comfort EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: Blizzard CX1 Comfort PowerLine
+    name: Miele Blizzard CX1 Comfort PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Blizzard CX1 Comfort XL
+    name: Miele Blizzard CX1 Comfort XL
+    src: miele-manua-ls-vc-p4
+  - model: Blizzard CX1 EcoLine
+    name: Miele Blizzard CX1 EcoLine
+    src: miele-manua-ls-vc-p4
+  - model: Blizzard CX1 Electro+ PowerLine
+    name: Miele Blizzard CX1 Electro+ PowerLine
+    src: miele-manua-ls-vc-p4
+  - model: Blizzard CX1 Excellence EcoLine
+    name: Miele Blizzard CX1 Excellence EcoLine
+    src: miele-manua-ls-vc-p2
+  - model: Blizzard CX1 Excellence PowerLine
+    name: Miele Blizzard CX1 Excellence PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Blizzard CX1 Lightning PowerLine
+    name: Miele Blizzard CX1 Lightning PowerLine
+    src: miele-fs-10796540
+  - model: Blizzard CX1 Multi Floor PowerLine
+    name: Miele Blizzard CX1 Multi Floor PowerLine
+    src: miele-manua-ls-vc-p4
+  - model: Blizzard CX1 Parquet Flex
+    name: Miele Blizzard CX1 Parquet Flex
+    src: miele-manua-ls-vc-p5
+  - model: Blizzard CX1 Parquet PowerLine
+    name: Miele Blizzard CX1 Parquet PowerLine
+    src: miele-manua-ls-vc-p3
+  - model: Blizzard CX1 PowerLine
+    name: Miele Blizzard CX1 PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Blizzard CX1 PureSuction PowerLine
+    name: Miele Blizzard CX1 PureSuction PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Blizzard CX1 Red EcoLine
+    name: Miele Blizzard CX1 Red EcoLine
+    src: miele-manua-ls-vc-p4
+  - model: Blizzard CX1 Red PowerLine
+    name: Miele Blizzard CX1 Red PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Blizzard CX1 TurboTeam PowerLine
+    name: Miele Blizzard CX1 TurboTeam PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Blizzard CX1 HomeCare PowerLine
+    name: Miele Blizzard CX1 HomeCare PowerLine
+    src: miele-fs-10829420
+  - model: Blizzard CX1 Flex
+    name: Miele Blizzard CX1 Flex
+    src: miele-manuals-co-uk-vc-p1
+  - model: Blizzard CX1 Jubilee EcoLine
+    name: Miele Blizzard CX1 Jubilee EcoLine
+    src: miele-manuals-co-uk-vc-p1
+  - model: Blizzard CX1 Total Solution PowerLine
+    name: Miele Blizzard CX1 Total Solution PowerLine
+    src: miele-manuals-co-uk-vc-p1
+  unconfirmed:
+  - Blizzard CX1 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+  - Blizzard CX1 Cat & Dog (same name without the motor-line suffix; probably Blizzard CX1 Cat & Dog PowerLine (an existing page); not added separately)
+  - Blizzard CX1 Comfort (same name without the motor-line suffix; probably Blizzard CX1 Comfort PowerLine (a row in this checklist); not added separately)
+  - Blizzard CX1 PureSuction (same name without the motor-line suffix; probably Blizzard CX1 PureSuction PowerLine (an existing page); not added separately)
+  - Blizzard CX1 Turbo Team (Amazon.com listing name; folded into the Blizzard CX1 TurboTeam PowerLine row (the US listing names drop the PowerLine suffix); not added separately)
+  - CX1 Powerline (manual title without the series name; probably the Blizzard CX1 PowerLine row; not added)
+- family: Boost CX1 bagless canisters
+  models:
+  - model: Boost CX1 125 Edition
+    name: Miele Boost CX1 125 Edition
+    src: miele-manua-ls-vc-p2
+  - model: Boost CX1 125 Gala Edition
+    name: Miele Boost CX1 125 Gala Edition
+    src: miele-manua-ls-vc-p3
+  - model: Boost CX1 Active
+    name: Miele Boost CX1 Active
+    src: miele-manua-ls-vc-p4
+  - model: Boost CX1 Cat & Dog
+    name: Miele Boost CX1 Cat & Dog
+    src: miele-manua-ls-vc-p1
+  - model: Boost CX1 Parquet PowerLine
+    name: Miele Boost CX1 Parquet PowerLine
+    src: miele-manua-ls-vc-p4
+  - model: Boost CX1 PowerLine
+    name: Miele Boost CX1 PowerLine
+    src: miele-manua-ls-vc-p3
+  - model: Boost CX1 Pulse
+    name: Miele Boost CX1 Pulse
+    src: miele-manua-ls-vc-p5
+  unconfirmed:
+  - Boost CX1 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+  - Boost CX1 Cat & Dog PowerLine (same name as the existing miele-boost-cx1-cat-and-dog page plus a motor-line suffix; probably the same machine; not added)
+  - Boost CX1 Parquet (same name without the motor-line suffix; probably Boost CX1 Parquet PowerLine (a row in this checklist); not added separately)
+- family: Classic C1 canisters
+  models:
+  - model: Classic C1 Capri PowerLine
+    name: Miele Classic C1 Capri PowerLine
+    src: miele-fs-10015200
+  - model: Classic C1 Cat & Dog PowerLine
+    name: Miele Classic C1 Cat & Dog PowerLine
+    src: miele-manua-ls-vc-p4
+  - model: Classic C1 easy red PowerLine
+    name: Miele Classic C1 easy red PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Classic C1 EcoLine
+    name: Miele Classic C1 EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: Classic C1 Hardfloor EcoLine
+    name: Miele Classic C1 Hardfloor EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: Classic C1 HomeCare PowerLine
+    name: Miele Classic C1 HomeCare PowerLine
+    src: miele-manua-ls-vc-p3
+  - model: Classic C1 Jubilee PowerLine
+    name: Miele Classic C1 Jubilee PowerLine
+    src: miele-manua-ls-vc-p4
+  - model: Classic C1 Junior EcoLine
+    name: Miele Classic C1 Junior EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: Classic C1 Junior PowerLine
+    name: Miele Classic C1 Junior PowerLine
+    src: miele-manua-ls-vc-p4
+  - model: Classic C1 Olympus PowerLine
+    name: Miele Classic C1 Olympus PowerLine
+    src: miele-fs-10015130
+  - model: Classic C1 PowerLine
+    name: Miele Classic C1 PowerLine
+    src: miele-fs-10796700
+  - model: Classic C1 Pure Suction HomeCare PowerLine
+    name: Miele Classic C1 Pure Suction HomeCare PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Classic C1 Pure Suction PowerLine
+    name: Miele Classic C1 Pure Suction PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Classic C1 Turbo Team PowerLine
+    name: Miele Classic C1 Turbo Team PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Classic C1 Delphi PowerLine
+    name: Miele Classic C1 Delphi PowerLine
+    src: miele-fs-10015220
+  - model: Classic C1 Centennial Edition PowerLine
+    name: Miele Classic C1 Centennial Edition PowerLine
+    src: miele-fs-10015230
+  - model: Classic C1 Exclusive PowerLine
+    name: Miele Classic C1 Exclusive PowerLine
+    src: miele-fs-10015250
+  - model: Classic C1 Titan PowerLine
+    name: Miele Classic C1 Titan PowerLine
+    src: miele-fs-10015260
+  - model: Classic C1 Flex
+    name: Miele Classic C1 Flex
+    src: miele-manuals-co-uk-vc-p2
+  - model: Classic C1 Ecoline Plus
+    name: Miele Classic C1 Ecoline Plus
+    src: miele-vacuumsrus-api-p1
+  unconfirmed:
+  - Classic C1 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+  - Classic C1 Cat & Dog (same name without the motor-line suffix; probably Classic C1 Cat & Dog PowerLine (an existing page); not added separately)
+  - Classic C1 Home Care (same name without the motor-line suffix; probably Classic C1 Home Care PowerLine (an existing page); not added separately)
+  - Classic C1 Junior (same name without the motor-line suffix; probably Classic C1 Junior PowerLine (a row in this checklist); not added separately)
+  - Classic C1 Pure Suction (same name without the motor-line suffix; probably Classic C1 Pure Suction PowerLine (an existing page); not added separately)
+  - Classic C1 Turbo Team (same name without the motor-line suffix; probably Classic C1 Turbo Team PowerLine (an existing page); not added separately)
+- family: Compact C1 canisters
+  models:
+  - model: Compact C1 Cat & Dog PowerLine
+    name: Miele Compact C1 Cat & Dog PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Compact C1 Ecoline
+    name: Miele Compact C1 Ecoline
+    src: miele-manua-ls-vc-p1
+  - model: Compact C1 Hardfloor EcoLine
+    name: Miele Compact C1 Hardfloor EcoLine
+    src: miele-manua-ls-vc-p5
+  - model: Compact C1 HomeCare PowerLine
+    name: Miele Compact C1 HomeCare PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Compact C1 Pure Suction PowerLine
+    name: Miele Compact C1 Pure Suction PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Compact C1 Turbo PowerLine
+    name: Miele Compact C1 Turbo PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Compact C1 Turbo Team
+    name: Miele Compact C1 Turbo Team
+    src: miele-manua-ls-vc-p4
+  - model: Compact C1 Young Style PowerLine
+    name: Miele Compact C1 Young Style PowerLine
+    src: miele-manua-ls-vc-p3
+  unconfirmed:
+  - Compact C1 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+  - Compact C1 Pure Suction (same name without the motor-line suffix; probably Compact C1 Pure Suction PowerLine (a row in this checklist); not added separately)
+  - Compact C1 Young Style (same name without the motor-line suffix; probably Compact C1 Young Style PowerLine (a row in this checklist); not added separately)
+- family: Compact C2 canisters
+  models:
+  - model: Compact C2 Cat & Dog
+    name: Miele Compact C2 Cat & Dog
+    src: miele-manua-ls-vc-p2
+  - model: Compact C2 Flex
+    name: Miele Compact C2 Flex
+    src: miele-manua-ls-vc-p4
+  - model: Compact C2 Parquet XL
+    name: Miele Compact C2 Parquet XL
+    src: miele-manua-ls-vc-p5
+  - model: Compact C2 PowerLine
+    name: Miele Compact C2 PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Compact C2 Total Care
+    name: Miele Compact C2 Total Care
+    src: miele-manua-ls-vc-p2
+  - model: Compact C2 Quartz PowerLine
+    name: Miele Compact C2 Quartz PowerLine
+    src: miele-fs-10015280
+  - model: Compact C2 Onyx PowerLine
+    name: Miele Compact C2 Onyx PowerLine
+    src: miele-fs-10015290
+  - model: Compact C2 Topaz PowerLine
+    name: Miele Compact C2 Topaz PowerLine
+    src: miele-fs-10015300
+  - model: Compact C2 Jasper PowerLine
+    name: Miele Compact C2 Jasper PowerLine
+    src: miele-fs-10015310
+  - model: Compact C2 HomeCare PowerLine
+    name: Miele Compact C2 HomeCare PowerLine
+    src: miele-fs-10015320
+  - model: Compact C2 Electro+
+    name: Miele Compact C2 Electro+
+    src: miele-cvs-series-comparison-2013
+  unconfirmed:
+  - Compact C2 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+- family: Complete C1 canisters
+  models:
+  - model: Complete C1 EcoLine
+    name: Miele Complete C1 EcoLine
+    src: miele-manua-ls-vc-p4
+  - model: Complete C1 Tango EcoLine
+    name: Miele Complete C1 Tango EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C1 Tango EcoLine Plus
+    name: Miele Complete C1 Tango EcoLine Plus
+    src: miele-manua-ls-vc-p4
+  - model: Complete C1 Tango Red Edition
+    name: Miele Complete C1 Tango Red Edition
+    src: miele-manua-ls-vc-p4
+  unconfirmed:
+  - Complete C1 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+  - Complete C1 Tango (same name without the motor-line suffix; probably Complete C1 Tango EcoLine (a row in this checklist); not added separately)
+- family: Complete C2 canisters
+  models:
+  - model: Complete C2 Black Pearl PowerLine
+    name: Miele Complete C2 Black Pearl PowerLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C2 Cat & Dog PowerLine
+    name: Miele Complete C2 Cat & Dog PowerLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C2 EcoLine
+    name: Miele Complete C2 EcoLine
+    src: miele-manua-ls-vc-p4
+  - model: Complete C2 Flex
+    name: Miele Complete C2 Flex
+    src: miele-manua-ls-vc-p2
+  - model: Complete C2 Hardfloor PowerLine
+    name: Miele Complete C2 Hardfloor PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Complete C2 Jubilee PowerLine
+    name: Miele Complete C2 Jubilee PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C2 Parquet EcoLine
+    name: Miele Complete C2 Parquet EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C2 Power 1600
+    name: Miele Complete C2 Power 1600
+    src: miele-manua-ls-vc-p3
+  - model: Complete C2 PowerLine
+    name: Miele Complete C2 PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Complete C2 Tango EcoLine
+    name: Miele Complete C2 Tango EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C2 LE
+    name: Miele Complete C2 LE
+    src: miele-vacuumstore-parts-finder
+  - model: Complete C2 Allergy EcoLine
+    name: Miele Complete C2 Allergy EcoLine
+    src: miele-manuals-co-uk-vc-p1
+  - model: Complete C2 Powerline Celebration
+    name: Miele Complete C2 Powerline Celebration
+    src: miele-vacuumsrus-api-p1
+  unconfirmed:
+  - Complete C2 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+  - Complete C2 Black Pearl (same name without the motor-line suffix; probably Complete C2 Black Pearl PowerLine (a row in this checklist); not added separately)
+  - Complete C2 Cat & Dog (same name without the motor-line suffix; probably Complete C2 Cat & Dog PowerLine (a row in this checklist); not added separately)
+  - Complete C2 Hardfloor (same name without the motor-line suffix; probably Complete C2 Hardfloor PowerLine (an existing page); not added separately)
+  - Complete C2 Parquet (same name without the motor-line suffix; probably Complete C2 Parquet EcoLine (a row in this checklist); not added separately)
+  - Complete C2 Tango (same name without the motor-line suffix; probably Complete C2 Tango EcoLine (a row in this checklist); not added separately)
+  - SFBE1 (manual title is a bare Miele type code; the source does not say which model it is; not added)
+- family: Complete C3 canisters
+  models:
+  - model: Complete C3 125 Edition
+    name: Miele Complete C3 125 Edition
+    src: miele-manua-ls-vc-p3
+  - model: Complete C3 Active Parquet
+    name: Miele Complete C3 Active Parquet
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 Active PowerLine
+    name: Miele Complete C3 Active PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Alize PowerLine
+    name: Miele Complete C3 Alize PowerLine
+    src: miele-fs-10014680
+  - model: Complete C3 Allergy PowerLine
+    name: Miele Complete C3 Allergy PowerLine
+    src: miele-fs-10796900
+  - model: Complete C3 Black Diamond EcoLine
+    name: Miele Complete C3 Black Diamond EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Boost EcoLine
+    name: Miele Complete C3 Boost EcoLine
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 Boost Parquet EcoLine
+    name: Miele Complete C3 Boost Parquet EcoLine
+    src: miele-manua-ls-vc-p2
+  - model: Complete C3 Brilliant EcoLine Plus
+    name: Miele Complete C3 Brilliant EcoLine Plus
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 C&D Carpet PowerLine
+    name: Miele Complete C3 C&D Carpet PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 Calima PowerLine
+    name: Miele Complete C3 Calima PowerLine
+    src: miele-fs-10014530
+  - model: Complete C3 Cat & Dog Flex
+    name: Miele Complete C3 Cat & Dog Flex
+    src: miele-manua-ls-vc-p2
+  - model: Complete C3 Cat&Dog PowerLine
+    name: Miele Complete C3 Cat&Dog PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Celebration EcoLine Plus
+    name: Miele Complete C3 Celebration EcoLine Plus
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Comfort EcoLine
+    name: Miele Complete C3 Comfort EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Comfort Parquet EcoLine
+    name: Miele Complete C3 Comfort Parquet EcoLine
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 Comfort XL
+    name: Miele Complete C3 Comfort XL
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 EcoLine
+    name: Miele Complete C3 EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C3 EcoLine Plus
+    name: Miele Complete C3 EcoLine Plus
+    src: miele-manua-ls-vc-p2
+  - model: Complete C3 Electro EcoLine
+    name: Miele Complete C3 Electro EcoLine
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 Excellence EcoLine
+    name: Miele Complete C3 Excellence EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Excellence Hardfloor EcoLine
+    name: Miele Complete C3 Excellence Hardfloor EcoLine
+    src: miele-manua-ls-vc-p2
+  - model: Complete C3 Flex
+    name: Miele Complete C3 Flex
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 HomeCare PowerLine
+    name: Miele Complete C3 HomeCare PowerLine
+    src: miele-fs-10014650
+  - model: Complete C3 HomeCare+ PowerLine
+    name: Miele Complete C3 HomeCare+ PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 Jubilee EcoLine
+    name: Miele Complete C3 Jubilee EcoLine
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 Jubilee PowerLine
+    name: Miele Complete C3 Jubilee PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Kona PowerLine
+    name: Miele Complete C3 Kona PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Marin PowerLine
+    name: Miele Complete C3 Marin PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 Medicair PowerLine
+    name: Miele Complete C3 Medicair PowerLine
+    src: miele-fs-10796890
+  - model: Complete C3 Parquet EcoLine
+    name: Miele Complete C3 Parquet EcoLine
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 Parquet PowerLine
+    name: Miele Complete C3 Parquet PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Parquet XL
+    name: Miele Complete C3 Parquet XL
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 Performance EcoLine
+    name: Miele Complete C3 Performance EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C3 Power
+    name: Miele Complete C3 Power
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Power Parquet
+    name: Miele Complete C3 Power Parquet
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 PowerLine
+    name: Miele Complete C3 PowerLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 PowerLine Comfort TotalCare
+    name: Miele Complete C3 PowerLine Comfort TotalCare
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 PowerLine Original
+    name: Miele Complete C3 PowerLine Original
+    src: miele-manua-ls-vc-p5
+  - model: Complete C3 PowerLine Turbo
+    name: Miele Complete C3 PowerLine Turbo
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 Pure Red EcoLine
+    name: Miele Complete C3 Pure Red EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: Complete C3 Score PowerLine
+    name: Miele Complete C3 Score PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: Complete C3 Select
+    name: Miele Complete C3 Select
+    src: miele-manua-ls-vc-p3
+  - model: Complete C3 Silence EcoLine
+    name: Miele Complete C3 Silence EcoLine
+    src: miele-manua-ls-vc-p2
+  - model: Complete C3 Silence Flex
+    name: Miele Complete C3 Silence Flex
+    src: miele-manua-ls-vc-p4
+  - model: Complete C3 Special PowerLine
+    name: Miele Complete C3 Special PowerLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C3 Total Solution PowerLine
+    name: Miele Complete C3 Total Solution PowerLine
+    src: miele-manua-ls-vc-p3
+  - model: Complete C3 TotalCare EcoLine
+    name: Miele Complete C3 TotalCare EcoLine
+    src: miele-manua-ls-vc-p2
+  - model: Complete C3 SoftCarpet
+    name: Miele Complete C3 SoftCarpet
+    src: miele-cvs-series-comparison-2013
+  - model: Complete C3 LE
+    name: Miele Complete C3 LE
+    src: miele-vacuumstore-parts-finder
+  - model: Complete C3 Extra PowerLine
+    name: Miele Complete C3 Extra PowerLine
+    src: miele-manuals-co-uk-vc-p3
+  - model: Complete C3 Limited Edition EcoLine
+    name: Miele Complete C3 Limited Edition EcoLine
+    src: miele-manuals-co-uk-vc-p3
+  - model: Complete C3 XXL PowerLine
+    name: Miele Complete C3 XXL PowerLine
+    src: miele-manuals-co-uk-vc-p3
+  - model: Complete C3 Cat & Dog Pro PowerLine
+    name: Miele Complete C3 Cat & Dog Pro PowerLine
+    src: miele-manuals-co-uk-vc-p3
+  - model: Complete C3 C&D Hardfloor PowerLine
+    name: Miele Complete C3 C&D Hardfloor PowerLine
+    src: miele-manuals-co-uk-vc-p4
+  - model: Complete C3 PowerLine Pure Red
+    name: Miele Complete C3 PowerLine Pure Red
+    src: miele-manuals-co-uk-vc-p3
+  - model: Complete C3 Comfort Boost
+    name: Miele Complete C3 Comfort Boost
+    src: miele-vacuumsrus-api-p2
+  unconfirmed:
+  - Complete C3 Active (same name without the motor-line suffix; probably Complete C3 Active PowerLine (a row in this checklist); not added separately)
+  - Complete C3 Alize (same name without the motor-line suffix; probably Complete C3 Alize PowerLine (an existing page); not added separately)
+  - Complete C3 Allergy (same name without the motor-line suffix; probably Complete C3 Allergy PowerLine (a row in this checklist); not added separately)
+  - Complete C3 Black Diamond (same name without the motor-line suffix; probably Complete C3 Black Diamond EcoLine (a row in this checklist); not added separately)
+  - Complete C3 Brilliant (same name without the motor-line suffix; probably Complete C3 Brilliant EcoLine Plus (a row in this checklist); not added separately)
+  - Complete C3 C&D Flex ('C&D' abbreviation; probably the Complete C3 Cat & Dog Flex row; not added)
+  - Complete C3 Calima (same name without the motor-line suffix; probably Complete C3 Calima PowerLine (an existing page); not added separately)
+  - Complete C3 Cat&Dog (same name without the motor-line suffix; probably Complete C3 Cat&Dog PowerLine (an existing page); not added separately)
+  - Complete C3 Celebration (same name without the motor-line suffix; probably Complete C3 Celebration EcoLine Plus (a row in this checklist); not added separately)
+  - Complete C3 Excellence (same name without the motor-line suffix; probably Complete C3 Excellence EcoLine (a row in this checklist); not added separately)
+  - Complete C3 HomeCare (same name without the motor-line suffix; probably Complete C3 HomeCare PowerLine (an existing page); not added separately)
+  - Complete C3 HomeCare+ (same name without the motor-line suffix; probably Complete C3 HomeCare+ PowerLine (an existing page); not added separately)
+  - Complete C3 Kona (same name without the motor-line suffix; probably Complete C3 Kona PowerLine (an existing page); not added separately)
+  - Complete C3 Marin (same name without the motor-line suffix; probably Complete C3 Marin PowerLine (an existing page); not added separately)
+  - Complete C3 Parquet (same name without the motor-line suffix; probably Complete C3 Parquet PowerLine (a row in this checklist); not added separately)
+  - Complete C3 Silence (same name without the motor-line suffix; probably Complete C3 Silence EcoLine (a row in this checklist); not added separately)
+  - Complete C3 Total Care (same name without the motor-line suffix; probably Complete C3 TotalCare EcoLine (a row in this checklist); not added separately)
+  - Complete C3 for Soft Carpet (VacuumStore parts-finder spelling; probably Complete C3 SoftCarpet (an existing page); not added separately)
+- family: Duoflex HX1 cordless sticks
+  models:
+  - model: Duoflex HX1
+    name: Miele Duoflex HX1
+    src: miele-manua-ls-vc-p1
+  - model: Duoflex HX1 CarCare
+    name: Miele Duoflex HX1 CarCare
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Duoflex HX1 Cat & Dog
+    name: Miele Duoflex HX1 Cat & Dog
+    src: miele-manua-ls-vc-p1
+  - model: Duoflex HX1 Extra
+    name: Miele Duoflex HX1 Extra
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Duoflex HX1 Hardfloor
+    name: Miele Duoflex HX1 Hardfloor
+    src: miele-manua-ls-vc-p4
+  - model: Duoflex HX1 Total Care
+    name: Miele Duoflex HX1 Total Care
+    src: miele-amazon-search-miele-cordless-vacuum
+  unconfirmed:
+  - Duoflex HX1 Nordic Blue (colour name of a Duoflex HX1 listing (Amazon.com); probably the existing miele-duoflex-hx1 page in another colour; not added)
+- family: Dynamic U1 uprights
+  models:
+  - model: Dynamic U1 Allergy
+    name: Miele Dynamic U1 Allergy
+    src: miele-manua-ls-vc-p6
+  - model: Dynamic U1 Cat & Dog PowerLine
+    name: Miele Dynamic U1 Cat & Dog PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Dynamic U1 FreshAir
+    name: Miele Dynamic U1 FreshAir
+    src: miele-fs-10796560
+  - model: Dynamic U1 PowerLine
+    name: Miele Dynamic U1 PowerLine
+    src: miele-manua-ls-vc-p4
+  - model: Dynamic U1 Twist
+    name: Miele Dynamic U1 Twist
+    src: miele-fs-10015330
+  - model: Dynamic U1 Jazz
+    name: Miele Dynamic U1 Jazz
+    src: miele-fs-10015350
+  - model: Dynamic U1 Salsa
+    name: Miele Dynamic U1 Salsa
+    src: miele-fs-10015360
+  - model: Dynamic U1 AutoEco
+    name: Miele Dynamic U1 AutoEco
+    src: miele-fs-10015370
+  - model: Dynamic U1 HomeCare
+    name: Miele Dynamic U1 HomeCare
+    src: miele-fs-10015390
+  - model: Dynamic U1 Maverick
+    name: Miele Dynamic U1 Maverick
+    src: miele-cvs-series-comparison-2013
+  - model: Dynamic U1 LE
+    name: Miele Dynamic U1 LE
+    src: miele-vacuumstore-parts-finder
+  unconfirmed:
+  - Dynamic U1 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+- family: Guard L1 / M1 / S1 canisters
+  models:
+  - model: Guard L1
+    name: Miele Guard L1
+    src: miele-amazon-search-miele-canister-vacuum
+  - model: Guard L1 Allergy
+    name: Miele Guard L1 Allergy
+    src: miele-manua-ls-vc-p1
+  - model: Guard L1 AllFloor
+    name: Miele Guard L1 AllFloor
+    src: miele-amazon-search-miele-canister-vacuum
+  - model: Guard L1 Cat & Dog
+    name: Miele Guard L1 Cat & Dog
+    src: miele-manua-ls-vc-p1
+  - model: Guard L1 Cat & Dog Flex
+    name: Miele Guard L1 Cat & Dog Flex
+    src: miele-manua-ls-vc-p1
+  - model: Guard L1 Comfort XL
+    name: Miele Guard L1 Comfort XL
+    src: miele-manua-ls-vc-p2
+  - model: Guard L1 Electro
+    name: Miele Guard L1 Electro
+    src: miele-fs-12704580
+  - model: Guard L1 Flex
+    name: Miele Guard L1 Flex
+    src: miele-manua-ls-vc-p1
+  - model: Guard L1 Parquet XL
+    name: Miele Guard L1 Parquet XL
+    src: miele-manua-ls-vc-p2
+  - model: Guard L1 Performance
+    name: Miele Guard L1 Performance
+    src: miele-manua-ls-vc-p3
+  - model: Guard L1 Select
+    name: Miele Guard L1 Select
+    src: miele-manua-ls-vc-p1
+  - model: Guard L1 Silence
+    name: Miele Guard L1 Silence
+    src: miele-manua-ls-vc-p1
+  - model: Guard M1
+    name: Miele Guard M1
+    src: miele-amazon-search-miele-canister-vacuum
+  - model: Guard M1 Cat & Dog
+    name: Miele Guard M1 Cat & Dog
+    src: miele-amazon-search-miele-vacuum
+  - model: Guard M1 Flex
+    name: Miele Guard M1 Flex
+    src: miele-manua-ls-vc-p1
+  - model: Guard M1 Parquet Flex
+    name: Miele Guard M1 Parquet Flex
+    src: miele-manua-ls-vc-p2
+  - model: Guard M1 Parquet XL
+    name: Miele Guard M1 Parquet XL
+    src: miele-amazon-search-miele-vacuum
+  - model: Guard M1 Performance
+    name: Miele Guard M1 Performance
+    src: miele-manua-ls-vc-p2
+  - model: Guard M1 Select
+    name: Miele Guard M1 Select
+    src: miele-manua-ls-vc-p1
+  - model: Guard M1 Silence
+    name: Miele Guard M1 Silence
+    src: miele-manua-ls-vc-p1
+  - model: Guard S1 Flex
+    name: Miele Guard S1 Flex
+    src: miele-manua-ls-vc-p1
+  - model: Guard S1 Parquet XL
+    name: Miele Guard S1 Parquet XL
+    src: miele-manua-ls-vc-p2
+  - model: Guard S1 Performance
+    name: Miele Guard S1 Performance
+    src: miele-manua-ls-vc-p5
+  - model: Guard S1
+    name: Miele Guard S1
+    src: miele-au-shop-guard-s1
+  - model: Guard S1 Junior
+    name: Miele Guard S1 Junior
+    src: miele-au-shop-guard-s1-junior
+- family: Historic S-series, Electronic and Parkett & Co. (third-party manual titles)
+  models:
+  - model: Electronic 2210
+    name: Miele Electronic 2210
+    src: miele-manua-ls-vc-p4
+  - model: Electronic 7700
+    name: Miele Electronic 7700
+    src: miele-manua-ls-vc-p6
+  - model: Electronic 8300
+    name: Miele Electronic 8300
+    src: miele-manua-ls-vc-p5
+  - model: Parkett & Co. 6000
+    name: Miele Parkett & Co. 6000
+    src: miele-manua-ls-vc-p2
+  - model: S 160
+    name: Miele S 160
+    src: miele-manua-ls-vc-p3
+  - model: S 163 Electronic
+    name: Miele S 163 Electronic
+    src: miele-manua-ls-vc-p1
+  - model: S 168 Allergy HEPA mini
+    name: Miele S 168 Allergy HEPA mini
+    src: miele-manua-ls-vc-p4
+  - model: S 176i
+    name: Miele S 176i
+    src: miele-manua-ls-vc-p5
+  - model: S 177i
+    name: Miele S 177i
+    src: miele-manua-ls-vc-p4
+  - model: S 184
+    name: Miele S 184
+    src: miele-manua-ls-vc-p5
+  - model: S 185
+    name: Miele S 185
+    src: miele-manua-ls-vc-p5
+  - model: S 194 ELECTRO
+    name: Miele S 194 ELECTRO
+    src: miele-manua-ls-vc-p3
+  - model: S 2110
+    name: Miele S 2110
+    src: miele-manua-ls-vc-p4
+  - model: S 2111
+    name: Miele S 2111
+    src: miele-manua-ls-vc-p2
+  - model: S 2120
+    name: Miele S 2120
+    src: miele-manua-ls-vc-p3
+  - model: S 2121
+    name: Miele S 2121
+    src: miele-manua-ls-vc-p2
+  - model: S 2130
+    name: Miele S 2130
+    src: miele-manua-ls-vc-p5
+  - model: S 2131
+    name: Miele S 2131
+    src: miele-manua-ls-vc-p5
+  - model: S 2131 EcoLine
+    name: Miele S 2131 EcoLine
+    src: miele-manua-ls-vc-p5
+  - model: S 318i
+    name: Miele S 318i
+    src: miele-manua-ls-vc-p4
+  - model: S 388
+    name: Miele S 388
+    src: miele-manua-ls-vc-p4
+  - model: S 4212
+    name: Miele S 4212
+    src: miele-manua-ls-vc-p2
+  - model: S 4282
+    name: Miele S 4282
+    src: miele-manua-ls-vc-p2
+  - model: S 4512
+    name: Miele S 4512
+    src: miele-manua-ls-vc-p4
+  - model: S 4582
+    name: Miele S 4582
+    src: miele-manua-ls-vc-p4
+  - model: S 4782
+    name: Miele S 4782
+    src: miele-manua-ls-vc-p5
+  - model: S 4812 Hybrid
+    name: Miele S 4812 Hybrid
+    src: miele-manua-ls-vc-p5
+  - model: S 5210
+    name: Miele S 5210
+    src: miele-manua-ls-vc-p3
+  - model: S 5211
+    name: Miele S 5211
+    src: miele-manua-ls-vc-p1
+  - model: S 5281
+    name: Miele S 5281
+    src: miele-manua-ls-vc-p1
+  - model: S 5381
+    name: Miele S 5381
+    src: miele-manua-ls-vc-p2
+  - model: S 5381 EcoLine
+    name: Miele S 5381 EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: S 5481
+    name: Miele S 5481
+    src: miele-manua-ls-vc-p3
+  - model: S 5781
+    name: Miele S 5781
+    src: miele-manua-ls-vc-p4
+  - model: S 5981
+    name: Miele S 5981
+    src: miele-manua-ls-vc-p5
+  - model: S 6210
+    name: Miele S 6210
+    src: miele-manua-ls-vc-p3
+  - model: S 6230
+    name: Miele S 6230
+    src: miele-manua-ls-vc-p1
+  - model: S 6240 EcoLine
+    name: Miele S 6240 EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: S 6730
+    name: Miele S 6730
+    src: miele-manua-ls-vc-p3
+  - model: S 7580
+    name: Miele S 7580
+    src: miele-manua-ls-vc-p2
+  - model: S 770
+    name: Miele S 770
+    src: miele-manua-ls-vc-p5
+  - model: S 771
+    name: Miele S 771
+    src: miele-manua-ls-vc-p3
+  - model: S 771 Parkett Special
+    name: Miele S 771 Parkett Special
+    src: miele-manua-ls-vc-p2
+  - model: S 771 Tango
+    name: Miele S 771 Tango
+    src: miele-manua-ls-vc-p3
+  - model: S 771 Tango Premium
+    name: Miele S 771 Tango Premium
+    src: miele-manua-ls-vc-p5
+  - model: S 8310
+    name: Miele S 8310
+    src: miele-manua-ls-vc-p1
+  - model: S 8310 PARQUET SPECIAL
+    name: Miele S 8310 PARQUET SPECIAL
+    src: miele-manua-ls-vc-p5
+  - model: S 8330 PURE AIR
+    name: Miele S 8330 PURE AIR
+    src: miele-manua-ls-vc-p1
+  - model: S 8340 EcoLine
+    name: Miele S 8340 EcoLine
+    src: miele-manua-ls-vc-p1
+  - model: S 8340 PowerLine
+    name: Miele S 8340 PowerLine
+    src: miele-manua-ls-vc-p2
+  - model: S 8360 EcoLine
+    name: Miele S 8360 EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: S 8730 Special
+    name: Miele S 8730 Special
+    src: miele-manua-ls-vc-p3
+  - model: S2 My Miele
+    name: Miele S2 My Miele
+    src: miele-manua-ls-vc-p4
+  - model: S380
+    name: Miele S380
+    src: miele-manua-ls-vc-p4
+  - model: S6 Amarillo
+    name: Miele S6 Amarillo
+    src: miele-manua-ls-vc-p4
+  - model: S6 Brilliant Light
+    name: Miele S6 Brilliant Light
+    src: miele-manua-ls-vc-p3
+  - model: S8 Brilliant Light XL
+    name: Miele S8 Brilliant Light XL
+    src: miele-manua-ls-vc-p5
+  - model: S8 Cat & Dog
+    name: Miele S8 Cat & Dog
+    src: miele-manua-ls-vc-p1
+  - model: S8 Medicair
+    name: Miele S8 Medicair
+    src: miele-manua-ls-vc-p4
+  - model: S8 Parkett & Co.
+    name: Miele S8 Parkett & Co.
+    src: miele-manua-ls-vc-p3
+  - model: S8 Silence Ecoline Plus
+    name: Miele S8 Silence Ecoline Plus
+    src: miele-manua-ls-vc-p2
+  - model: S8 Silence Plus
+    name: Miele S8 Silence Plus
+    src: miele-manua-ls-vc-p3
+  - model: S8 UniQ
+    name: Miele S8 UniQ
+    src: miele-manua-ls-vc-p1
+  - model: S194 Quickstep
+    name: Miele S194 Quickstep
+    src: miele-denver-retired-2016
+  - model: S2121 Capri
+    name: Miele S2121 Capri
+    src: miele-denver-retired-2016
+  - model: S2121 Delphi
+    name: Miele S2121 Delphi
+    src: miele-denver-retired-2016
+  - model: S2121 HomeCare
+    name: Miele S2121 HomeCare
+    src: miele-denver-retired-2016
+  - model: S2121 Olympus
+    name: Miele S2121 Olympus
+    src: miele-denver-retired-2016
+  - model: S2181 Titan
+    name: Miele S2181 Titan
+    src: miele-denver-retired-2016
+  - model: S6270 Onyx
+    name: Miele S6270 Onyx
+    src: miele-denver-retired-2016
+  - model: S6270 Quartz
+    name: Miele S6270 Quartz
+    src: miele-denver-retired-2016
+  - model: S6270 Topaz
+    name: Miele S6270 Topaz
+    src: miele-denver-retired-2016
+  - model: S6290 HomeCare
+    name: Miele S6290 HomeCare
+    src: miele-denver-retired-2016
+  - model: S6290 Jasper
+    name: Miele S6290 Jasper
+    src: miele-denver-retired-2016
+  - model: S7210 Twist
+    name: Miele S7210 Twist
+    src: miele-denver-retired-2016
+  - model: S7260 Cat & Dog
+    name: Miele S7260 Cat & Dog
+    src: miele-denver-retired-2016
+  - model: S7280 Jazz
+    name: Miele S7280 Jazz
+    src: miele-denver-retired-2016
+  - model: S7280 Salsa
+    name: Miele S7280 Salsa
+    src: miele-denver-retired-2016
+  - model: S7580 AutoEco
+    name: Miele S7580 AutoEco
+    src: miele-denver-retired-2016
+  - model: S7580 HomeCare
+    name: Miele S7580 HomeCare
+    src: miele-denver-retired-2016
+  - model: S7580 Swing
+    name: Miele S7580 Swing
+    src: miele-denver-retired-2016
+  - model: S8380 Cat & Dog
+    name: Miele S8380 Cat & Dog
+    src: miele-denver-retired-2016
+  - model: S8390 Calima
+    name: Miele S8390 Calima
+    src: miele-denver-retired-2016
+  - model: S8390 FreshAir
+    name: Miele S8390 FreshAir
+    src: miele-denver-retired-2016
+  - model: S8390 HomeCare
+    name: Miele S8390 HomeCare
+    src: miele-denver-retired-2016
+  - model: S8390 Kona
+    name: Miele S8390 Kona
+    src: miele-denver-retired-2016
+  - model: S8590 Alize
+    name: Miele S8590 Alize
+    src: miele-denver-retired-2016
+  - model: S8590 Marin
+    name: Miele S8590 Marin
+    src: miele-denver-retired-2016
+  - model: S8990 UniQ
+    name: Miele S8990 UniQ
+    src: miele-denver-retired-2016
+  - model: S 6330
+    name: Miele S 6330
+    src: miele-nz-shop-s-6330
+  - model: S 8360 HEPA
+    name: Miele S 8360 HEPA
+    src: miele-nz-shop-s-8360-hepa
+  - model: S 8960 Efficiency Electrobrush
+    name: Miele S 8960 Efficiency Electrobrush
+    src: miele-nz-shop-s-8960
+  - model: S381
+    name: Miele S381
+    src: miele-nz-shop-s381
+  - model: S8790 HEPA
+    name: Miele S8790 HEPA
+    src: miele-nz-shop-s8790
+  - model: S2180
+    name: Miele S2180
+    src: miele-vacuumstore-parts-finder
+  - model: S5280
+    name: Miele S5280
+    src: miele-vacuumstore-parts-finder
+  - model: S5580
+    name: Miele S5580
+    src: miele-vacuumstore-parts-finder
+  - model: S7280 FreshAir
+    name: Miele S7280 FreshAir
+    src: miele-vacuumstore-parts-finder
+  - model: Ariel
+    name: Miele Ariel
+    src: miele-cvs-series-comparison-2013
+  - model: Pisces
+    name: Miele Pisces
+    src: miele-cvs-series-comparison-2013
+  - model: Libra
+    name: Miele Libra
+    src: miele-cvs-series-comparison-2013
+  - model: Callisto
+    name: Miele Callisto
+    src: miele-cvs-series-comparison-2013
+  - model: Earth
+    name: Miele Earth
+    src: miele-cvs-series-comparison-2013
+  - model: Leo
+    name: Miele Leo
+    src: miele-cvs-series-comparison-2013
+  - model: Capricorn
+    name: Miele Capricorn
+    src: miele-cvs-series-comparison-2013
+  - model: S 360
+    name: Miele S 360
+    src: miele-manuals-co-uk-vc-p3
+  - model: Premium 8000
+    name: Miele Premium 8000
+    src: miele-manuals-co-uk-vc-p3
+  - model: Solaris
+    name: Miele Solaris
+    src: miele-vacuumsrus-api-p10
+- family: Scout RX1 / RX2 / RX3 robots
+  models:
+  - model: Scout RX1
+    name: Miele Scout RX1
+    src: miele-manua-ls-vc-p1
+  - model: Scout RX2 Home Vision
+    name: Miele Scout RX2 Home Vision
+    src: miele-manua-ls-vc-p1
+  - model: Scout RX2 Runner
+    name: Miele Scout RX2 Runner
+    src: miele-manua-ls-vc-p2
+  - model: Scout RX3
+    name: Miele Scout RX3
+    src: miele-amazon-search-miele-robot-vacuum
+  - model: Scout RX3 Home Vision
+    name: Miele Scout RX3 Home Vision
+    src: miele-manua-ls-vc-p3
+  - model: Scout RX3 Home Vision HD
+    name: Miele Scout RX3 Home Vision HD
+    src: miele-scout-rx3-spec
+  - model: Scout RX3 Runner
+    name: Miele Scout RX3 Runner
+    src: miele-manua-ls-vc-p5
+  unconfirmed:
+  - Scout RX2 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+- family: Swing H1 sticks
+  models:
+  - model: Swing H1 Allergy PowerLine
+    name: Miele Swing H1 Allergy PowerLine
+    src: miele-manua-ls-vc-p5
+  - model: Swing H1 EcoLine
+    name: Miele Swing H1 EcoLine
+    src: miele-manua-ls-vc-p3
+  - model: Swing H1 Electro EcoLine Plus
+    name: Miele Swing H1 Electro EcoLine Plus
+    src: miele-manua-ls-vc-p4
+  - model: Swing H1 Excellence EcoLine
+    name: Miele Swing H1 Excellence EcoLine
+    src: miele-manua-ls-vc-p6
+  - model: Swing H1 Mondia Ecoline
+    name: Miele Swing H1 Mondia Ecoline
+    src: miele-manua-ls-vc-p5
+  - model: Swing H1 Parquet Plus EcoLine
+    name: Miele Swing H1 Parquet Plus EcoLine
+    src: miele-manua-ls-brooms
+  - model: Swing H1 Quickstep PowerLine
+    name: Miele Swing H1 Quickstep PowerLine
+    src: miele-fs-10015060
+  - model: Swing H1 Tactical PowerLine
+    name: Miele Swing H1 Tactical PowerLine
+    src: miele-fs-10796470
+  - model: Swing H1 Young EcoLine
+    name: Miele Swing H1 Young EcoLine
+    src: miele-manua-ls-vc-p5
+  - model: Swing H1 Elektro PowerLine
+    name: Miele Swing H1 Elektro PowerLine
+    src: miele-nz-shop-swing-h1-elektro
+  - model: Swing H1 Cat & Dog Autumn Red
+    name: Miele Swing H1 Cat & Dog Autumn Red
+    src: miele-nz-shop-swing-h1-cd-autumn
+  unconfirmed:
+  - Swing H1 (series-level manual title (Manua.ls); the series' trims are listed separately; not added as its own page)
+  - Swing H1 Quick Step (Amazon.com listing name; the Swing H1 Quickstep PowerLine row (Miele US data sheet 10015060) is the same name with the motor-line suffix; not added
+    separately)
+- family: Triflex HX1 / HX2 / HX3 cordless sticks
+  models:
+  - model: Triflex HX1
+    name: Miele Triflex HX1
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX1 Cat & Dog
+    name: Miele Triflex HX1 Cat & Dog
+    src: miele-manua-ls-vc-p1
+  - model: Triflex HX1 Facelift
+    name: Miele Triflex HX1 Facelift
+    src: miele-manua-ls-vc-p3
+  - model: Triflex HX1 Facelift Active
+    name: Miele Triflex HX1 Facelift Active
+    src: miele-manua-ls-vc-p4
+  - model: Triflex HX1 Flash
+    name: Miele Triflex HX1 Flash
+    src: miele-manua-ls-vc-p3
+  - model: Triflex HX1 Performance
+    name: Miele Triflex HX1 Performance
+    src: miele-manua-ls-vc-p1
+  - model: Triflex HX1 Plus
+    name: Miele Triflex HX1 Plus
+    src: miele-manua-ls-vc-p2
+  - model: Triflex HX1 Power
+    name: Miele Triflex HX1 Power
+    src: miele-manua-ls-vc-p1
+  - model: Triflex HX1 Pro
+    name: Miele Triflex HX1 Pro
+    src: miele-manua-ls-vc-p1
+  - model: Triflex HX1 Runner
+    name: Miele Triflex HX1 Runner
+    src: miele-manua-ls-vc-p2
+  - model: Triflex HX1 Select
+    name: Miele Triflex HX1 Select
+    src: miele-manua-ls-vc-p1
+  - model: Triflex HX2
+    name: Miele Triflex HX2
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX2 Cat & Dog
+    name: Miele Triflex HX2 Cat & Dog
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX2 Cat & Dog Plus
+    name: Miele Triflex HX2 Cat & Dog Plus
+    src: miele-manua-ls-vc-p5
+  - model: Triflex HX2 Flash
+    name: Miele Triflex HX2 Flash
+    src: miele-manua-ls-vc-p3
+  - model: Triflex HX2 Lotus
+    name: Miele Triflex HX2 Lotus
+    src: miele-manua-ls-vc-p3
+  - model: Triflex HX2 Performance
+    name: Miele Triflex HX2 Performance
+    src: miele-manua-ls-vc-p3
+  - model: Triflex HX2 Pro
+    name: Miele Triflex HX2 Pro
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX2 Racer
+    name: Miele Triflex HX2 Racer
+    src: miele-manua-ls-vc-p6
+  - model: Triflex HX2 Runner
+    name: Miele Triflex HX2 Runner
+    src: miele-manua-ls-vc-p2
+  - model: Triflex HX2 Sprinter
+    name: Miele Triflex HX2 Sprinter
+    src: miele-manua-ls-vc-p3
+  - model: Triflex HX3
+    name: Miele Triflex HX3
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX3 Aqua
+    name: Miele Triflex HX3 Aqua
+    src: miele-manua-ls-vc-p1
+  - model: Triflex HX3 Cat & Dog
+    name: Miele Triflex HX3 Cat & Dog
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX3 Hard Floor
+    name: Miele Triflex HX3 Hard Floor
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX3 Plus
+    name: Miele Triflex HX3 Plus
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX3 Plus Aqua
+    name: Miele Triflex HX3 Plus Aqua
+    src: miele-amazon-search-miele-cordless-vacuum
+  - model: Triflex HX1 Pro Infinity
+    name: Miele Triflex HX1 Pro Infinity
+    src: miele-manuals-co-uk-vc-p1
+  - model: Triflex HX1 Active
+    name: Miele Triflex HX1 Active
+    src: miele-manuals-co-uk-vc-p3
+  - model: TriFlex HX1 HomeCare
+    name: Miele TriFlex HX1 HomeCare
+    src: miele-vacuumsrus-api-p3
+  unconfirmed:
+  - Triflex HS19 (manual title is a Miele generation code rather than a sales name; which Triflex model it is is not stated by the source; not added)
+
+- family: Historic S-series (Vacuums R-Us parts diagrams)
+  models:
+  - model: S 217
+    name: Miele S 217
+    src: miele-vacuumsrus-api-p3
+  - model: S 218
+    name: Miele S 218
+    src: miele-vacuumsrus-api-p3
+  - model: S 219
+    name: Miele S 219
+    src: miele-vacuumsrus-api-p3
+  - model: S 371
+    name: Miele S 371
+    src: miele-vacuumsrus-api-p3
+  - model: S 510
+    name: Miele S 510
+    src: miele-vacuumsrus-api-p3
+  - model: S 511
+    name: Miele S 511
+    src: miele-vacuumsrus-api-p3
+  - model: S 512
+    name: Miele S 512
+    src: miele-vacuumsrus-api-p3
+  - model: S 513
+    name: Miele S 513
+    src: miele-vacuumsrus-api-p3
+  - model: S 514
+    name: Miele S 514
+    src: miele-vacuumsrus-api-p3
+  - model: S 515-1
+    name: Miele S 515-1
+    src: miele-vacuumsrus-api-p3
+  - model: S 516
+    name: Miele S 516
+    src: miele-vacuumsrus-api-p3
+  - model: S 517-1
+    name: Miele S 517-1
+    src: miele-vacuumsrus-api-p3
+  - model: S 518
+    name: Miele S 518
+    src: miele-vacuumsrus-api-p3
+  - model: S 534
+    name: Miele S 534
+    src: miele-vacuumsrus-api-p3
+  - model: S 536
+    name: Miele S 536
+    src: miele-vacuumsrus-api-p3
+  - model: S 538
+    name: Miele S 538
+    src: miele-vacuumsrus-api-p3
+  - model: S 718
+    name: Miele S 718
+    src: miele-vacuumsrus-api-p3
+  - model: S 724
+    name: Miele S 724
+    src: miele-vacuumsrus-api-p3
+  - model: S 812
+    name: Miele S 812
+    src: miele-vacuumsrus-api-p3
+  - model: S 834
+    name: Miele S 834
+    src: miele-vacuumsrus-api-p3
+  - model: S 836
+    name: Miele S 836
+    src: miele-vacuumsrus-api-p3
+  - model: S 838
+    name: Miele S 838
+    src: miele-vacuumsrus-api-p3
+  - model: S110
+    name: Miele S110
+    src: miele-vacuumsrus-api-p3
+  - model: S120
+    name: Miele S120
+    src: miele-vacuumsrus-api-p3
+  - model: S125
+    name: Miele S125
+    src: miele-vacuumsrus-api-p3
+  - model: S126
+    name: Miele S126
+    src: miele-vacuumsrus-api-p3
+  - model: S128
+    name: Miele S128
+    src: miele-vacuumsrus-api-p3
+  - model: S129
+    name: Miele S129
+    src: miele-vacuumsrus-api-p3
+  - model: S135
+    name: Miele S135
+    src: miele-vacuumsrus-api-p3
+  - model: S138
+    name: Miele S138
+    src: miele-vacuumsrus-api-p3
+  - model: S140
+    name: Miele S140
+    src: miele-vacuumsrus-api-p3
+  - model: S141
+    name: Miele S141
+    src: miele-vacuumsrus-api-p3
+  - model: S142
+    name: Miele S142
+    src: miele-vacuumsrus-api-p3
+  - model: S143
+    name: Miele S143
+    src: miele-vacuumsrus-api-p3
+  - model: S144
+    name: Miele S144
+    src: miele-vacuumsrus-api-p3
+  - model: S147
+    name: Miele S147
+    src: miele-vacuumsrus-api-p3
+  - model: S148
+    name: Miele S148
+    src: miele-vacuumsrus-api-p3
+  - model: S157
+    name: Miele S157
+    src: miele-vacuumsrus-api-p3
+  - model: S158
+    name: Miele S158
+    src: miele-vacuumsrus-api-p3
+  - model: S164
+    name: Miele S164
+    src: miele-vacuumsrus-api-p3
+  - model: S166
+    name: Miele S166
+    src: miele-vacuumsrus-api-p3
+  - model: S180
+    name: Miele S180
+    src: miele-vacuumsrus-api-p3
+  - model: S182
+    name: Miele S182
+    src: miele-vacuumsrus-api-p3
+  - model: S192
+    name: Miele S192
+    src: miele-vacuumsrus-api-p3
+  - model: S193
+    name: Miele S193
+    src: miele-vacuumsrus-api-p3
+  - model: S195
+    name: Miele S195
+    src: miele-vacuumsrus-api-p3
+  - model: S200
+    name: Miele S200
+    src: miele-vacuumsrus-api-p3
+  - model: S204
+    name: Miele S204
+    src: miele-vacuumsrus-api-p3
+  - model: S220
+    name: Miele S220
+    src: miele-vacuumsrus-api-p4
+  - model: S221
+    name: Miele S221
+    src: miele-vacuumsrus-api-p4
+  - model: S222
+    name: Miele S222
+    src: miele-vacuumsrus-api-p4
+  - model: S223
+    name: Miele S223
+    src: miele-vacuumsrus-api-p4
+  - model: S224
+    name: Miele S224
+    src: miele-vacuumsrus-api-p4
+  - model: S225
+    name: Miele S225
+    src: miele-vacuumsrus-api-p4
+  - model: S226
+    name: Miele S226
+    src: miele-vacuumsrus-api-p4
+  - model: S227
+    name: Miele S227
+    src: miele-vacuumsrus-api-p4
+  - model: S227I
+    name: Miele S227I
+    src: miele-vacuumsrus-api-p4
+  - model: S228
+    name: Miele S228
+    src: miele-vacuumsrus-api-p4
+  - model: S228I
+    name: Miele S228I
+    src: miele-vacuumsrus-api-p4
+  - model: S229
+    name: Miele S229
+    src: miele-vacuumsrus-api-p4
+  - model: S229I
+    name: Miele S229I
+    src: miele-vacuumsrus-api-p4
+  - model: S231
+    name: Miele S231
+    src: miele-vacuumsrus-api-p4
+  - model: S231I
+    name: Miele S231I
+    src: miele-vacuumsrus-api-p4
+  - model: S232I
+    name: Miele S232I
+    src: miele-vacuumsrus-api-p4
+  - model: S233
+    name: Miele S233
+    src: miele-vacuumsrus-api-p4
+  - model: S234I
+    name: Miele S234I
+    src: miele-vacuumsrus-api-p4
+  - model: S236I
+    name: Miele S236I
+    src: miele-vacuumsrus-api-p4
+  - model: S237I
+    name: Miele S237I
+    src: miele-vacuumsrus-api-p4
+  - model: S238I
+    name: Miele S238I
+    src: miele-vacuumsrus-api-p4
+  - model: S240I
+    name: Miele S240I
+    src: miele-vacuumsrus-api-p4
+  - model: S242
+    name: Miele S242
+    src: miele-vacuumsrus-api-p4
+  - model: S246I
+    name: Miele S246I
+    src: miele-vacuumsrus-api-p4
+  - model: S247I
+    name: Miele S247I
+    src: miele-vacuumsrus-api-p4
+  - model: S248I
+    name: Miele S248I
+    src: miele-vacuumsrus-api-p4
+  - model: S249I
+    name: Miele S249I
+    src: miele-vacuumsrus-api-p4
+  - model: S250I
+    name: Miele S250I
+    src: miele-vacuumsrus-api-p4
+  - model: S251G
+    name: Miele S251G
+    src: miele-vacuumsrus-api-p4
+  - model: S251I
+    name: Miele S251I
+    src: miele-vacuumsrus-api-p4
+  - model: S252I
+    name: Miele S252I
+    src: miele-vacuumsrus-api-p4
+  - model: S254I
+    name: Miele S254I
+    src: miele-vacuumsrus-api-p4
+  - model: S255I
+    name: Miele S255I
+    src: miele-vacuumsrus-api-p4
+  - model: S256I
+    name: Miele S256I
+    src: miele-vacuumsrus-api-p4
+  - model: S269I
+    name: Miele S269I
+    src: miele-vacuumsrus-api-p4
+  - model: S270I
+    name: Miele S270I
+    src: miele-vacuumsrus-api-p4
+  - model: S271I
+    name: Miele S271I
+    src: miele-vacuumsrus-api-p4
+  - model: S272I
+    name: Miele S272I
+    src: miele-vacuumsrus-api-p4
+  - model: S274I
+    name: Miele S274I
+    src: miele-vacuumsrus-api-p4
+  - model: S275I
+    name: Miele S275I
+    src: miele-vacuumsrus-api-p4
+  - model: S276I
+    name: Miele S276I
+    src: miele-vacuumsrus-api-p4
+  - model: S278I
+    name: Miele S278I
+    src: miele-vacuumsrus-api-p4
+  - model: S280I
+    name: Miele S280I
+    src: miele-vacuumsrus-api-p4
+  - model: S282I
+    name: Miele S282I
+    src: miele-vacuumsrus-api-p4
+  - model: S290
+    name: Miele S290
+    src: miele-vacuumsrus-api-p4
+  - model: S291
+    name: Miele S291
+    src: miele-vacuumsrus-api-p4
+  - model: S300I
+    name: Miele S300I
+    src: miele-vacuumsrus-api-p4
+  - model: S301I
+    name: Miele S301I
+    src: miele-vacuumsrus-api-p4
+  - model: S310I
+    name: Miele S310I
+    src: miele-vacuumsrus-api-p4
+  - model: S311I
+    name: Miele S311I
+    src: miele-vacuumsrus-api-p4
+  - model: S312I
+    name: Miele S312I
+    src: miele-vacuumsrus-api-p4
+  - model: S313I
+    name: Miele S313I
+    src: miele-vacuumsrus-api-p4
+  - model: S314I
+    name: Miele S314I
+    src: miele-vacuumsrus-api-p4
+  - model: S315I
+    name: Miele S315I
+    src: miele-vacuumsrus-api-p4
+  - model: S316I
+    name: Miele S316I
+    src: miele-vacuumsrus-api-p4
+  - model: S321I
+    name: Miele S321I
+    src: miele-vacuumsrus-api-p4
+  - model: S322I
+    name: Miele S322I
+    src: miele-vacuumsrus-api-p4
+  - model: S323I
+    name: Miele S323I
+    src: miele-vacuumsrus-api-p4
+  - model: S324I
+    name: Miele S324I
+    src: miele-vacuumsrus-api-p4
+  - model: S326I
+    name: Miele S326I
+    src: miele-vacuumsrus-api-p4
+  - model: S328I
+    name: Miele S328I
+    src: miele-vacuumsrus-api-p4
+  - model: S334I
+    name: Miele S334I
+    src: miele-vacuumsrus-api-p4
+  - model: S336I
+    name: Miele S336I
+    src: miele-vacuumsrus-api-p4
+  - model: S338I
+    name: Miele S338I
+    src: miele-vacuumsrus-api-p4
+  - model: S342I
+    name: Miele S342I
+    src: miele-vacuumsrus-api-p4
+  - model: S344I
+    name: Miele S344I
+    src: miele-vacuumsrus-api-p4
+  - model: S346I
+    name: Miele S346I
+    src: miele-vacuumsrus-api-p4
+  - model: S347I
+    name: Miele S347I
+    src: miele-vacuumsrus-api-p4
+  - model: S348I
+    name: Miele S348I
+    src: miele-vacuumsrus-api-p4
+  - model: S356I
+    name: Miele S356I
+    src: miele-vacuumsrus-api-p4
+  - model: S370
+    name: Miele S370
+    src: miele-vacuumsrus-api-p4
+  - model: S372
+    name: Miele S372
+    src: miele-vacuumsrus-api-p4
+  - model: S373
+    name: Miele S373
+    src: miele-vacuumsrus-api-p4
+  - model: S374
+    name: Miele S374
+    src: miele-vacuumsrus-api-p4
+  - model: S378
+    name: Miele S378
+    src: miele-vacuumsrus-api-p4
+  - model: S382
+    name: Miele S382
+    src: miele-vacuumsrus-api-p4
+  - model: S384
+    name: Miele S384
+    src: miele-vacuumsrus-api-p4
+  - model: S400I
+    name: Miele S400I
+    src: miele-vacuumsrus-api-p4
+  - model: S402I
+    name: Miele S402I
+    src: miele-vacuumsrus-api-p4
+  - model: S408I
+    name: Miele S408I
+    src: miele-vacuumsrus-api-p4
+  - model: S410I
+    name: Miele S410I
+    src: miele-vacuumsrus-api-p4
+  - model: S411I
+    name: Miele S411I
+    src: miele-vacuumsrus-api-p4
+  - model: S412I
+    name: Miele S412I
+    src: miele-vacuumsrus-api-p5
+  - model: S414I
+    name: Miele S414I
+    src: miele-vacuumsrus-api-p5
+  - model: S420I
+    name: Miele S420I
+    src: miele-vacuumsrus-api-p5
+  - model: S4211
+    name: Miele S4211
+    src: miele-vacuumsrus-api-p5
+  - model: S4213
+    name: Miele S4213
+    src: miele-vacuumsrus-api-p5
+  - model: S421I
+    name: Miele S421I
+    src: miele-vacuumsrus-api-p5
+  - model: S4221
+    name: Miele S4221
+    src: miele-vacuumsrus-api-p5
+  - model: S4222
+    name: Miele S4222
+    src: miele-vacuumsrus-api-p5
+  - model: S422I
+    name: Miele S422I
+    src: miele-vacuumsrus-api-p5
+  - model: S424I
+    name: Miele S424I
+    src: miele-vacuumsrus-api-p5
+  - model: S4260
+    name: Miele S4260
+    src: miele-vacuumsrus-api-p5
+  - model: S4261
+    name: Miele S4261
+    src: miele-vacuumsrus-api-p5
+  - model: S4262
+    name: Miele S4262
+    src: miele-vacuumsrus-api-p5
+  - model: S426I
+    name: Miele S426I
+    src: miele-vacuumsrus-api-p5
+  - model: S4280
+    name: Miele S4280
+    src: miele-vacuumsrus-api-p5
+  - model: S4281
+    name: Miele S4281
+    src: miele-vacuumsrus-api-p5
+  - model: S428I
+    name: Miele S428I
+    src: miele-vacuumsrus-api-p5
+  - model: S434I
+    name: Miele S434I
+    src: miele-vacuumsrus-api-p5
+  - model: S436I
+    name: Miele S436I
+    src: miele-vacuumsrus-api-p5
+  - model: S438I
+    name: Miele S438I
+    src: miele-vacuumsrus-api-p5
+  - model: S442I
+    name: Miele S442I
+    src: miele-vacuumsrus-api-p5
+  - model: S444I
+    name: Miele S444I
+    src: miele-vacuumsrus-api-p5
+  - model: S445I
+    name: Miele S445I
+    src: miele-vacuumsrus-api-p5
+  - model: S446I
+    name: Miele S446I
+    src: miele-vacuumsrus-api-p5
+  - model: S447I
+    name: Miele S447I
+    src: miele-vacuumsrus-api-p5
+  - model: S448I
+    name: Miele S448I
+    src: miele-vacuumsrus-api-p5
+  - model: S4510
+    name: Miele S4510
+    src: miele-vacuumsrus-api-p5
+  - model: S4511
+    name: Miele S4511
+    src: miele-vacuumsrus-api-p5
+  - model: S4560
+    name: Miele S4560
+    src: miele-vacuumsrus-api-p5
+  - model: S4561
+    name: Miele S4561
+    src: miele-vacuumsrus-api-p5
+  - model: S4562
+    name: Miele S4562
+    src: miele-vacuumsrus-api-p5
+  - model: S456I
+    name: Miele S456I
+    src: miele-vacuumsrus-api-p5
+  - model: S4580
+    name: Miele S4580
+    src: miele-vacuumsrus-api-p5
+  - model: S4581
+    name: Miele S4581
+    src: miele-vacuumsrus-api-p5
+  - model: S4712
+    name: Miele S4712
+    src: miele-vacuumsrus-api-p5
+  - model: S4780
+    name: Miele S4780
+    src: miele-vacuumsrus-api-p5
+  - model: S4781
+    name: Miele S4781
+    src: miele-vacuumsrus-api-p5
+  - model: S500
+    name: Miele S500
+    src: miele-vacuumsrus-api-p5
+  - model: S5212
+    name: Miele S5212
+    src: miele-vacuumsrus-api-p5
+  - model: S5220
+    name: Miele S5220
+    src: miele-vacuumsrus-api-p5
+  - model: S5221
+    name: Miele S5221
+    src: miele-vacuumsrus-api-p5
+  - model: S5222
+    name: Miele S5222
+    src: miele-vacuumsrus-api-p5
+  - model: S524
+    name: Miele S524
+    src: miele-vacuumsrus-api-p5
+  - model: S526
+    name: Miele S526
+    src: miele-vacuumsrus-api-p5
+  - model: S5260
+    name: Miele S5260
+    src: miele-vacuumsrus-api-p5
+  - model: S5261
+    name: Miele S5261
+    src: miele-vacuumsrus-api-p5
+  - model: S528
+    name: Miele S528
+    src: miele-vacuumsrus-api-p5
+  - model: S5282
+    name: Miele S5282
+    src: miele-vacuumsrus-api-p5
+  - model: S5310
+    name: Miele S5310
+    src: miele-vacuumsrus-api-p5
+  - model: S5311
+    name: Miele S5311
+    src: miele-vacuumsrus-api-p5
+  - model: S5321
+    name: Miele S5321
+    src: miele-vacuumsrus-api-p5
+  - model: S5360
+    name: Miele S5360
+    src: miele-vacuumsrus-api-p5
+  - model: S5361
+    name: Miele S5361
+    src: miele-vacuumsrus-api-p5
+  - model: S5380
+    name: Miele S5380
+    src: miele-vacuumsrus-api-p5
+  - model: S5410
+    name: Miele S5410
+    src: miele-vacuumsrus-api-p5
+  - model: S5411
+    name: Miele S5411
+    src: miele-vacuumsrus-api-p5
+  - model: S5421
+    name: Miele S5421
+    src: miele-vacuumsrus-api-p5
+  - model: S544
+    name: Miele S544
+    src: miele-vacuumsrus-api-p5
+  - model: S548
+    name: Miele S548
+    src: miele-vacuumsrus-api-p5
+  - model: S5480
+    name: Miele S5480
+    src: miele-vacuumsrus-api-p5
+  - model: S5510
+    name: Miele S5510
+    src: miele-vacuumsrus-api-p5
+  - model: S5520
+    name: Miele S5520
+    src: miele-vacuumsrus-api-p5
+  - model: S5560
+    name: Miele S5560
+    src: miele-vacuumsrus-api-p5
+  - model: S558
+    name: Miele S558
+    src: miele-vacuumsrus-api-p5
+  - model: S570
+    name: Miele S570
+    src: miele-vacuumsrus-api-p5
+  - model: S571
+    name: Miele S571
+    src: miele-vacuumsrus-api-p5
+  - model: S5710
+    name: Miele S5710
+    src: miele-vacuumsrus-api-p5
+  - model: S5711
+    name: Miele S5711
+    src: miele-vacuumsrus-api-p5
+  - model: S572
+    name: Miele S572
+    src: miele-vacuumsrus-api-p5
+  - model: S5760
+    name: Miele S5760
+    src: miele-vacuumsrus-api-p5
+  - model: S578
+    name: Miele S578
+    src: miele-vacuumsrus-api-p6
+  - model: S5780
+    name: Miele S5780
+    src: miele-vacuumsrus-api-p6
+  - model: S5980
+    name: Miele S5980
+    src: miele-vacuumsrus-api-p6
+  - model: S6220
+    name: Miele S6220
+    src: miele-vacuumsrus-api-p6
+  - model: S624
+    name: Miele S624
+    src: miele-vacuumsrus-api-p6
+  - model: S6250
+    name: Miele S6250
+    src: miele-vacuumsrus-api-p6
+  - model: S626
+    name: Miele S626
+    src: miele-vacuumsrus-api-p6
+  - model: S6260
+    name: Miele S6260
+    src: miele-vacuumsrus-api-p6
+  - model: S6280
+    name: Miele S6280
+    src: miele-vacuumsrus-api-p6
+  - model: S6310
+    name: Miele S6310
+    src: miele-vacuumsrus-api-p6
+  - model: S6320
+    name: Miele S6320
+    src: miele-vacuumsrus-api-p6
+  - model: S634
+    name: Miele S634
+    src: miele-vacuumsrus-api-p6
+  - model: S6340
+    name: Miele S6340
+    src: miele-vacuumsrus-api-p6
+  - model: S6350
+    name: Miele S6350
+    src: miele-vacuumsrus-api-p6
+  - model: S636
+    name: Miele S636
+    src: miele-vacuumsrus-api-p6
+  - model: S6360
+    name: Miele S6360
+    src: miele-vacuumsrus-api-p6
+  - model: S638
+    name: Miele S638
+    src: miele-vacuumsrus-api-p6
+  - model: S6390
+    name: Miele S6390
+    src: miele-vacuumsrus-api-p6
+  - model: S644
+    name: Miele S644
+    src: miele-vacuumsrus-api-p6
+  - model: S646
+    name: Miele S646
+    src: miele-vacuumsrus-api-p6
+  - model: S648
+    name: Miele S648
+    src: miele-vacuumsrus-api-p6
+  - model: S658
+    name: Miele S658
+    src: miele-vacuumsrus-api-p6
+  - model: S6710
+    name: Miele S6710
+    src: miele-vacuumsrus-api-p6
+  - model: S6760
+    name: Miele S6760
+    src: miele-vacuumsrus-api-p6
+  - model: S6780
+    name: Miele S6780
+    src: miele-vacuumsrus-api-p6
+  - model: S6790
+    name: Miele S6790
+    src: miele-vacuumsrus-api-p6
+  - model: S710
+    name: Miele S710
+    src: miele-vacuumsrus-api-p6
+  - model: S711
+    name: Miele S711
+    src: miele-vacuumsrus-api-p6
+  - model: S712
+    name: Miele S712
+    src: miele-vacuumsrus-api-p6
+  - model: S714
+    name: Miele S714
+    src: miele-vacuumsrus-api-p6
+  - model: S715
+    name: Miele S715
+    src: miele-vacuumsrus-api-p6
+  - model: S716-1
+    name: Miele S716-1
+    src: miele-vacuumsrus-api-p6
+  - model: S717
+    name: Miele S717
+    src: miele-vacuumsrus-api-p6
+  - model: S726
+    name: Miele S726
+    src: miele-vacuumsrus-api-p6
+  - model: S728
+    name: Miele S728
+    src: miele-vacuumsrus-api-p6
+  - model: S734
+    name: Miele S734
+    src: miele-vacuumsrus-api-p6
+  - model: S736
+    name: Miele S736
+    src: miele-vacuumsrus-api-p6
+  - model: S738
+    name: Miele S738
+    src: miele-vacuumsrus-api-p6
+  - model: S744
+    name: Miele S744
+    src: miele-vacuumsrus-api-p6
+  - model: S745
+    name: Miele S745
+    src: miele-vacuumsrus-api-p6
+  - model: S748
+    name: Miele S748
+    src: miele-vacuumsrus-api-p6
+  - model: S749
+    name: Miele S749
+    src: miele-vacuumsrus-api-p6
+  - model: S7510
+    name: Miele S7510
+    src: miele-vacuumsrus-api-p6
+  - model: S758
+    name: Miele S758
+    src: miele-vacuumsrus-api-p6
+  - model: S760
+    name: Miele S760
+    src: miele-vacuumsrus-api-p6
+  - model: S761
+    name: Miele S761
+    src: miele-vacuumsrus-api-p6
+  - model: S762
+    name: Miele S762
+    src: miele-vacuumsrus-api-p6
+  - model: S764
+    name: Miele S764
+    src: miele-vacuumsrus-api-p6
+  - model: S766
+    name: Miele S766
+    src: miele-vacuumsrus-api-p6
+  - model: S768
+    name: Miele S768
+    src: miele-vacuumsrus-api-p6
+  - model: S772
+    name: Miele S772
+    src: miele-vacuumsrus-api-p6
+  - model: S774
+    name: Miele S774
+    src: miele-vacuumsrus-api-p6
+  - model: S778
+    name: Miele S778
+    src: miele-vacuumsrus-api-p6
+  - model: S826
+    name: Miele S826
+    src: miele-vacuumsrus-api-p6
+  - model: S828
+    name: Miele S828
+    src: miele-vacuumsrus-api-p6
+  - model: S8320
+    name: Miele S8320
+    src: miele-vacuumsrus-api-p6
+  - model: S8370
+    name: Miele S8370
+    src: miele-vacuumsrus-api-p6
+  - model: S844
+    name: Miele S844
+    src: miele-vacuumsrus-api-p6
+  - model: S846
+    name: Miele S846
+    src: miele-vacuumsrus-api-p6
+  - model: S848
+    name: Miele S848
+    src: miele-vacuumsrus-api-p6
+  - model: S849
+    name: Miele S849
+    src: miele-vacuumsrus-api-p6
+  - model: S8510
+    name: Miele S8510
+    src: miele-vacuumsrus-api-p7
+  - model: S8520
+    name: Miele S8520
+    src: miele-vacuumsrus-api-p7
+  - model: S8530
+    name: Miele S8530
+    src: miele-vacuumsrus-api-p7
+  - model: S858
+    name: Miele S858
+    src: miele-vacuumsrus-api-p7
+  - model: S8710
+    name: Miele S8710
+    src: miele-vacuumsrus-api-p7
+  - model: S8930
+    name: Miele S8930
+    src: miele-vacuumsrus-api-p7
+  - model: S920
+    name: Miele S920
+    src: miele-vacuumsrus-api-p7
+  - model: S926
+    name: Miele S926
+    src: miele-vacuumsrus-api-p7
+  - model: S928
+    name: Miele S928
+    src: miele-vacuumsrus-api-p7
+  - model: S930
+    name: Miele S930
+    src: miele-vacuumsrus-api-p7
+  - model: S938
+    name: Miele S938
+    src: miele-vacuumsrus-api-p7
+  unconfirmed:
+  - AQUARIUS capriblau (VRU colour listing of existing S5580; schematic title aquarius-capriblau-s5580; not added, not aliased)
+  - Monte Verde (VRU colour listing of S 538; recorded as a note on miele-s-538; not a separate page)
+  - SGxx / SKCxx / SEAx / SFAx type-code rows (VRU lists Miele type codes as models; trailing type codes are not sales names; not added)
+  - Compact C10-C9 (VRU pagination artifacts of Compact C1 type-code rows; not added)
+  - colour/edition-only names without a distinct model number (Autumn Red, Black Diamond, Calima, Cat & Dog, Allergy, Comfort Ecoline, and similar trim/colour labels)
+  - numeric dash revisions of listed S-numbers (S 511-1, S223-2, S710-1, S 310 I-2, S278I-SIL, and compact duplicates); recorded as notes on the base row, not aliases
+  - chassis numbers of existing named trims (S163, S168, S194, S2181, S6240, S6270, S6290, S7210, S7260, S7280, S8330, S8340, S8360, S8380, S8390, S8590, S8730, S8790, S8960, S8990)
+  - electrobrush / floorhead accessories (S012-S025, SEB*, STB*, SH* electrobrush type codes)
+  - already-keyed spaced/compact duplicates of listed S-numbers (S217 vs S 217)
+
+- family: Historic manuals and leftover named trims (Internet Archive OCR + Vacuums R-Us, coverage 7)
+  note: Coverage 7 discovery-only grouping. Types only where the cited S6 Series brochure body prints canister (not the contents heading). Family name does not validate type.
+  models:
+  - model: S 556
+    name: Miele S 556
+    src:
+    - miele-ia-s556-20261110
+    - miele-ia-s556-ocr-20261110
+  - model: S183
+    name: Miele S183
+    src:
+    - miele-ia-s183-20261110
+    - miele-ia-s183-ocr-20261110
+  - model: S 230 i
+    name: Miele S 230 i
+    src:
+    - miele-ia-s230i-20261110
+    - miele-ia-s230i-ocr-20261110
+  - model: S179i
+    name: Miele S179i
+    src:
+    - miele-ia-s179i-20261110
+    - miele-ia-s179i-ocr-20261110
+  - model: S6 Continuum
+    name: Miele S6 Continuum
+    src:
+    - miele-ia-s6continuum-20261110
+    - miele-ia-s6continuum-ocr-20261110
+  - model: S6 Contour
+    name: Miele S6 Contour
+    src: miele-ia-s6continuum-ocr-20261110
+  - model: S6 Dimension
+    name: Miele S6 Dimension
+    src: miele-ia-s6continuum-ocr-20261110
+  - model: S6 Dimension Plus
+    name: Miele S6 Dimension Plus
+    src: miele-ia-s6continuum-ocr-20261110
+  unconfirmed:
+  - S 5001 (IA title / OCR cover Vacuum cleaner S 5001) — series title over existing s-5210 / s-5211; distinctness unresolved, not an alias
+  - S4002 (IA title / OCR cover S 4002) — series title over the existing S4xxx models; distinctness unresolved, not an alias
+  - S 8900 (IA title / OCR cover Vacuum cleaner S 8900, HS15) — series title (HS15) over existing s8930 / s-8960 / s8990; distinctness unresolved, not an alias
+  - S 560 (IA title / OCR) — 'S 560 - S 578' range label over existing s570 / s571 / s572 / s578; distinctness unresolved, not an alias
+  - Triflex HX2 Gala Edition (Vacuums R-Us schematic landing) — 125th-anniversary edition of existing triflex-hx2; distinctness unresolved, not an alias
+  - S 2001 (IA title / OCR cover Vacuum Cleaner S 2001) — OCR later lists existing S 2111 / S 2121 / S 2181; series of existing members; distinctness unresolved, not an alias
+  - Series S 190 (IA title / OCR cover Series S 190) — series-level title of existing S192–S195 members; distinctness unresolved, not an alias
+  - S 6000 (IA title / OCR cover Vacuum Cleaner S 6000 HS14) — series-level title of existing S6xxx members; distinctness unresolved, not an alias
+  - S 7000 (IA title / OCR cover Upright Vacuum Cleaner S 7000 HS08) — series-level title of existing S7xxx members; distinctness unresolved, not an alias
+  - S 5000 (IA title Miele S 5000 Vacuum Cleaner User Manual) — hosted OCR is an Electrolux EWF 10771 W washing machine, not a Miele vacuum; title/OCR mismatch; not added
+  - S 2000 (IA title Miele Vacuum Cleaner S 2000 User Guide) — series-level title of the existing S 2000-range members; distinctness unresolved, not an alias
+  - S 700 (IA title Miele Vacuum Cleaner S 700 User Guide) — series-level title of existing S7xx members; distinctness unresolved, not an alias
+  - HS09 (IA title Miele HS09 Vacuum Cleaner User Manual) — Miele type code, not a sales name; distinctness unresolved, not an alias
+  - G 694 SC (IA title Miele Carpet Cleaner G 694 SC User Guide) — hosted OCR is Touchtronic G 694 SC / G 894 SC dishwasher (HG01); not a vacuum; not added
+  - SOUL5 / TRIFLEX HX2+125 Gala E. (Vacuums R-Us related type-code/suffix forms of Triflex HX2 Gala Edition) — suffix/type-code variants; distinctness unresolved, not an alias
+  - 217-3 / 213-2 dash revisions of listed S-numbers — dash revisions; distinctness unresolved, not an alias
+  - SGDE0 / STB 101 — type code / accessory, not a whole-machine sales name; not added
+  - AU shop leftover colourways (Graphite Grey, Obsidian Black, Rose Gold, and similar) — colourways of existing numbers; distinctness unresolved, not an alias
+  - Vacuums R-Us leftover type codes (SGxx / SFxx / SEAx) and colourways already held in coverage 6 — not added
+  - Suffix-less Manua.ls / manuals.co.uk product names that map to existing model numbers — held, not added
+  - www.mieleusa.com / UK/DE/CA/IE/FR/NL/AT/CH robots 403; shop.miele.co.za Disallow:/; ManualsLib / manuals.plus / Appliance Factory Parts HTTP 403; Amazon 503 — not bypassed
+  - Live AU/NZ shop current range already listed; sampled media.miele.com FS PDFs were existing names or non-vacuums
+
+- family: ZA OEM current/historic named trims and leftover S6 names (coverage 8)
+  note: Coverage 8 discovery-only grouping. Types only where the cited ZA product-page title prints cylinder or bagless cylinder. Family name does not validate type.
+  models:
+  - model: Guard L1 Comfort
+    name: Miele Guard L1 Comfort
+    src: miele-za-guard-l1-comfort-20261110
+  - model: Complete C3 Pure Black PowerLine
+    name: Miele Complete C3 Pure Black PowerLine
+    src: miele-za-c3-pure-black-pl-wb-20261110
+  - model: Complete C3 Comfort PowerLine
+    name: Miele Complete C3 Comfort PowerLine
+    src: miele-za-c3-comfort-pl-wb-20261110
+  - model: Complete C3 Comfort Parquet PowerLine
+    name: Miele Complete C3 Comfort Parquet PowerLine
+    src: miele-za-c3-comfort-parquet-pl-wb-20261110
+  - model: Blizzard CX1 Jubilee PowerLine
+    name: Miele Blizzard CX1 Jubilee PowerLine
+    src: miele-za-blizzard-jubilee-pl-wb-20261110
+  - model: S6 Poti
+    name: Miele S6 Poti
+    src:
+    - miele-ia-s6poti-20261110
+    - miele-ia-s6poti-ocr-20261110
+  unconfirmed:
+  - Complete C3 Comfort Edition PowerLine (Wayback ZA title Complete C3 Comfort Edition PowerLine - SGDA0) — named edition of filed Comfort PowerLine / existing Complete C3 PowerLine SGDA0; distinctness unresolved, not an alias
+  - Complete C3 Series 120 Parquet PowerLine (Wayback ZA title / FS metadata Complete C3 Series 120 PowerLine) — 120th-anniversary edition of existing complete-c3-parquet-powerline; distinctness unresolved, not an alias
+  - Blizzard CX1 Red Edition PowerLine SKRF3 (ZA CDX / Wayback name) — named edition of existing blizzard-cx1-red-powerline; distinctness unresolved, not an alias
+  - Complete C3 Pure Black PowerLine SGDA3 (Wayback ZA type-code suffix of filed Pure Black PowerLine) — type-code suffix; distinctness unresolved, not an alias
+  - Complete C3 Comfort PowerLine SGMA0 (earlier type-code capture of filed SGMA3 Comfort PowerLine) — type-code revision; distinctness unresolved, not an alias
+  - HS11 / HS12 / HS17 (IA titles) — Miele type codes, not sales names; distinctness unresolved, not an alias
+  - Triflex HX SEB (Miele Israel short-brush product page) — electrobrush accessory, not a whole-machine sales name; not added
+  - IL Duoflex HX1 Nordic / Sunset colourways of existing duoflex-hx1; IL Blizzard CX1 Red suffix-less of existing red-powerline / red-ecoline; distinctness unresolved, not an alias
+  - AU shop leftover colourways (Graphite Grey, Obsidian Black, Rose Gold, Boost CX1 Cat & Dog Obsidian Black, and similar) — colourways of existing numbers; distinctness unresolved, not an alias
+  - manua.ls vacuum index p8/p9 redirected to the brand homepage this run (not a manuals listing; not bypassed)
+  - Live Complete C3 Pure Black PowerLine https://www.miele.co.za/domestic/vacuum-cleaners-1784.htm?mat=11121570&name=Complete_C3_Pure_Black_PowerLine HTTP 410 Gone this run (17653 B; not cited, not bypassed); requested Wayback id_ 20241204151527 redirected to 20241104013223 of the same product URL (CDX assigns 20241204151527 to the &info=accessory variant); SID cites 20241104013223
+  - shop.miele.co.za Disallow:/; shop.miele.se/no/fi Disallow:/; www.mieleusa.com / UK/DE/CA/IE/FR/NL/AT/CH robots 403; ManualsLib / manuals.plus / Appliance Factory Parts HTTP 403; Amazon 503 — not bypassed
+  - Sampled leftover US FS mats around Guard L1 Comfort 12734300 were 404 or existing Guard L1 / Cat & Dog names; AU/NZ FS templates for 12734300 404

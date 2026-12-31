@@ -1,0 +1,130 @@
+kind: model
+tier: A
+id: eureka-neu182a
+brand: eureka
+name: Eureka NEU182A PowerSpeed Bagless Upright Vacuum Cleaner, Lite, Blue
+model_number:
+  v: NEU182A
+  src: eureka-auto-catalogue
+  loc: store record 9612549095714
+  quote: NEU182A
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-catalogue
+  loc: store record 9612549095714
+  quote: Eureka NEU182A PowerSpeed Bagless Upright Vacuum Cleaner, Lite, Blue
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  motor_power_w:
+    v: '960'
+    unit: W
+    src: eureka-auto-neu182a
+    loc: lines 207 and 208, model line 149
+    quote: Wattage 960 watts
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 13"L x 14"W x 44"H
+    src: eureka-auto-neu182a
+    loc: lines 213 and 214, model line 149
+    quote: Product Dimensions 13"L x 14"W x 44"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '10'
+    unit: lb
+    src: eureka-auto-neu182a
+    loc: lines 215 and 216, model line 149
+    quote: Item Weight 10 pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  hose_length_ft:
+    v: '4.9'
+    unit: ft
+    src: eureka-auto-neu182a
+    loc: lines 209 and 210, model line 149
+    quote: Hose Length 4.9 Feet
+    conf: high
+listed_attributes:
+- label: Included Components
+  value: Crevice Tool, Dusting Brush, Owner's Manual
+- label: Is Cordless?
+  value: 'No'
+- label: Capacity
+  value: 2.6 Liters
+- label: Recommended Uses For Product
+  value: Carpet, Hard Floor
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-neu182a-powerspeed
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU182A
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu182a
+- eureka-p4-neu180-series
+- eureka-p4-neu280
+status: partial
+family: eureka-neu180-series
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Washable foam filter
+  part_number:
+    src: eureka-p4-neu180-series
+    loc: line 608
+    quote: '                                  E0202 (all)'
+    v: E0202
+    conf: high
+- kind: belt
+  name: Drive belt
+  part_number:
+    src: eureka-p4-neu180-series
+    loc: line 617
+    quote: Belt                              E0205 (all)
+    v: E0205
+    conf: high
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: eureka-p4-neu180-series
+    loc: line 611
+    quote: Brushroll                       E0203B (all)
+    v: E0203B
+    conf: high
+maintenance:
+- task: Clear the brushroll
+  steps:
+  - Switch off the vacuum and unplug it. Inspect the roller for debris and cut away heavy thread or string with scissors.
+  refs:
+  - src: eureka-p4-neu180-series
+    loc: line 405
+    quote: '    Make sure vacuum is turned off'
+  - src: eureka-p4-neu180-series
+    loc: line 406
+    quote: '    and power cord is unplugged.'
+  - src: eureka-p4-neu180-series
+    loc: line 414
+    quote: • To avoid unnecessary service
+  - src: eureka-p4-neu180-series
+    loc: line 415
+    quote: '  calls, check brushroll for debris.'
+  - src: eureka-p4-neu180-series
+    loc: line 417
+    quote: • Use scissors to clip heavy
+  - src: eureka-p4-neu180-series
+    loc: line 418
+    quote: '  threads or strings.'

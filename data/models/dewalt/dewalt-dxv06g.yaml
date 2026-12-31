@@ -1,0 +1,142 @@
+kind: model
+tier: A
+id: dewalt-dxv06g
+brand: dewalt
+family: dewalt-dxv06g-family
+name: DEWALT DXV06G
+model_number:
+  v: DXV06G
+  conf: high
+  quote: DXV06G
+  src: dewalt-dxv06g-20261128
+  loc: line 25
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  conf: high
+  note: The DEWALT product title gives the wet/dry type and a gallon rating. Line 25 identifies the model.
+  quote: DXV06G
+  src: dewalt-dxv06g-20261128
+  loc: line 25 and title
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '6'
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 9
+    quote: 6 GALLON (23 L) WALL-MOUNTED WET/DRY VACUUM
+    unit: gal
+  voltage_v:
+    v: '120'
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 207
+    quote: details are subject to change without prior notice. The             Power           120V / 60Hz / 9A
+    unit: V
+  rated_current_a:
+    v: '9'
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 207
+    quote: details are subject to change without prior notice. The             Power           120V / 60Hz / 9A
+    unit: A
+  hose_diameter:
+    v: 1-7/8
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 210
+    quote: '                                                                    Hose            Flexible 1-7/8'''' x 5'' to 20'''
+    unit: in
+  hose_length_ft:
+    v: 5' to 20'
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 210
+    quote: '                                                                    Hose            Flexible 1-7/8'''' x 5'' to 20'''
+  cord_length_ft:
+    v: '10'
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 211
+    quote: '                                                                    Power cord      SJTW18AWG / 10ft. Length'
+    unit: ft
+consumables:
+- kind: filter
+  name: Clean Connect filter
+  part_number:
+    v: DXVC4001
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 72
+    quote: '  5       Lid latches                       19        Clean connect™ filter（DXVC4001）'
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: DXVA20-1200A
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 73
+    quote: '  6       Dust tank                         20        Foam filter（DXVA20-1200A）'
+- kind: bag
+  name: Disposable dust bag
+  part_number:
+    v: DXVA19-4103
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 74
+    quote: ' 7  Vacuum port                             21        Disposable dust bag（DXVA19-4103）'
+parts:
+- name: Flexible hose
+  category: hose
+  part_number:
+    v: DXVA19-2601
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 78
+    quote: ' 11 Flexible hose（DXVA19-2601）              25 Wall mount                  WARNING: Read all safety warnings and all'
+- name: Extension wands
+  category: wand
+  part_number:
+    v: DXVA19-1202
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 79
+    quote: ' 12 Extension wands（DXVA19-1202）                                           instructions. Failure to follow the warnings and'
+- name: Floor nozzle
+  category: floor_tool
+  part_number:
+    v: DXVA19-1900D
+    conf: high
+    src: dewalt-dxv06g-manual-20261230
+    loc: line 81
+    quote: ' 14 Floor nozzle（DXVA19-1900D）'
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Unplug the vacuum. Shake or brush loose dirt off the cartridge, or rinse it from the inside.
+  - If rinsed, let the filter dry completely before refitting it. Allow about 24 hours.
+  refs:
+  - src: dewalt-dxv06g-manual-20261230
+    loc: line 202
+    quote: Remove the plug from the socket before performing                  PRODUCT SPECIFICATIONS
+  - src: dewalt-dxv06g-manual-20261230
+    loc: line 203
+    quote: maintenance. Before using the machine make sure that                Model            DXV06G
+  - src: dewalt-dxv06g-manual-20261230
+    loc: line 284
+    quote: '  seconds. The LED will flash and the vacuum unit will         4. To clean the cartridge filter, shake or brush off'
+  - src: dewalt-dxv06g-manual-20261230
+    loc: line 285
+    quote: '  make a sound (about 0.5 seconds) which is caused                excess dirt or rinse (from the inside of the filter)'
+  - src: dewalt-dxv06g-manual-20261230
+    loc: line 286
+    quote: '  by the motor rotation - this indicates that the remote is       with water, dry completely (approximately 24'
+  - src: dewalt-dxv06g-manual-20261230
+    loc: line 287
+    quote: ' no longer paired to this unit, and that the remote                hours) and re-install.'
+sources:
+- dewalt-dxv06g-manual-20261230
+- dewalt-dxv06g-20261128
+status: stub

@@ -1,0 +1,79 @@
+kind: model
+id: shark-nv352
+brand: shark
+family: shark-navigator-lift-away-nv350
+name: Shark Navigator Lift-Away NV352
+model_number:
+  v: NV352
+  src: shark-nv350-series-guide
+  loc: p.3
+  quote: NV352
+  conf: high
+aliases:
+- v: 'NV352B'
+  src: shark-nv350-series-guide
+  loc: p.3
+  quote: 'NV352B'
+  conf: high
+  note: 'listed under "This manual covers model numbers"'
+type: upright
+type_basis:
+  v: 'Upright Vacuum'
+  src: shark-nv350-series-guide
+  loc: p.1
+  quote: 'Upright Vacuum'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-nv350-series-guide
+    loc: p.3
+    quote: 'Voltage: 120V'
+    conf: high
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: shark-nv350-series-guide
+    loc: p.3
+    quote: 'Watts: 1200W'
+    conf: high
+consumables: []
+parts: []
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.8).
+  refs:
+  - src: shark-nv350-series-guide
+    loc: p.8
+    quote: your vacuum overheats, the thermostat will automatically turn the suction
+maintenance:
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Emptying the dust cup” section (p.6) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-nv350-series-guide
+    loc: p.6
+    quote: Emptying The Dust Cup
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Cleaning the pre-motor filters” section (p.6) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-nv350-series-guide
+    loc: p.6
+    quote: Cleaning The Pre-Motor Filters
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-nv350-series-guide
+status: partial
+todo: []

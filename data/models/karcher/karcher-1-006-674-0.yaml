@@ -1,0 +1,67 @@
+kind: model
+tier: A
+id: karcher-1-006-674-0
+brand: karcher
+name: Kärcher Puzzi 64/35 E 1.006-674.0
+model_number:
+  v: 1.006-674.0
+  src: karcher-pi-10066740-20261210
+  loc: p.3
+  quote: 1.006-674.0         Puzzi™ 64/35 E, seventeen-gallon spray carpet extractor with 1850 W heater
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet extractor
+  src: karcher-pi-10066740-20261210
+  loc: p.3
+  quote: 1.006-674.0         Puzzi™ 64/35 E, seventeen-gallon spray carpet extractor with 1850 W heater
+  conf: high
+region: US
+specs:
+  tank_capacity_gal:
+    v: '17'
+    unit: gal
+    src: karcher-pi-10066740-20261210
+    loc: p.3
+    quote: 1.006-674.0         Puzzi™ 64/35 E, seventeen-gallon spray carpet extractor with 1850 W heater
+    conf: medium
+    note: "The solution tank holds 17 gal. Recovery capacity is 14 gal."
+    derived: numeral for the printed word seventeen
+  airflow_cfm:
+    v: '111'
+    unit: CFM
+    src: karcher-auto-1-006-674-0
+    loc: line 49, model line 44
+    quote: Air flow (cfm)     111
+    conf: high
+  dimensions:
+    v: 32.5 x 22 x 42.25
+    unit: in
+    src: karcher-auto-1-006-674-0
+    loc: line 54, model line 44
+    quote: Dimensions (L x W x H) (in)     32.5 x 22 x 42.25
+    conf: high
+listed_attributes:
+- label: Area performance ( ft²/hr )
+  value: '1000'
+- label: Waterlift ( in )
+  value: '74'
+- label: Fresh / waste water tank ( gal )
+  value: 17 / 14
+- label: Color
+  value: anthracite
+- label: Weight (with accessories) ( lb )
+  value: '139'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/puzzi-64-35-e-p10066740
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - 1.006-674.0
+  - Puzzi 64/35 E
+sources:
+- karcher-auto-1-006-674-0
+- karcher-pi-10066740-20261210
+status: stub
+family: karcher-sheet-10066740

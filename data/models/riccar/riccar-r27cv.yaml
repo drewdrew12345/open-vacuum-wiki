@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: riccar-r27cv
+brand: riccar
+name: Riccar Clean Air Cordless Power Upright Vacuum R27CV
+model_number:
+  v: R27CV
+  src: riccar-live-r27cv-20261211
+  loc: line 76
+  quote: The Riccar R27CV Cordless Upright Vacuum delivers powerful, full-size cleaning with premium HEPA filtration, versatile above-floor reach, and up to 55 minutes of cord-free runtime for effortless whole-home cleaning. And there's no cord to slow you down.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: riccar-live-r27cv-20261211
+  loc: line 76
+  quote: The Riccar R27CV Cordless Upright Vacuum delivers powerful, full-size cleaning with premium HEPA filtration, versatile above-floor reach, and up to 55 minutes of cord-free runtime for effortless whole-home cleaning. And there's no cord to slow you down.
+  conf: high
+region: US
+specs:
+  filtration:
+    v: HEPA
+    src: riccar-live-r27cv-20261211
+    loc: line 76
+    quote: The Riccar R27CV Cordless Upright Vacuum delivers powerful, full-size cleaning with premium HEPA filtration, versatile above-floor reach, and up to 55 minutes of cord-free runtime for effortless whole-home cleaning. And there's no cord to slow you down.
+    conf: high
+    retrieved: '2026-12-11'
+    note: Filtration as printed in the sentence that names this model. Runtime on this sentence is qualified as up to 55 minutes and is not recorded as an exact runtime.
+  runtime_min:
+    v: '55'
+    unit: min
+    src: riccar-auto-r27cv
+    loc: line 95, model line 67
+    quote: Battery Runtime   Up to 55 minutes
+    conf: high
+  charge_time_h:
+    v: '3'
+    conf: high
+    src: riccar-r27cv-guide-20261230-349
+    loc: line 497
+    quote: '     Charge time: 180 minutes (3 hours)'
+    unit: h
+listed_attributes:
+- label: Bare Floor Squeegee
+  value: 'No'
+- label: Brushroll
+  value: 2 Speeds
+- label: Floor Type
+  value: Carpet, Hard Floor, Bare Floor, Hardwood, Area Rugs, Stairs, Vinyl
+- label: Headlight
+  value: 'Yes'
+- label: Power
+  value: Battery
+- label: Tools and Attachments
+  value: Crevice Tool, Upholstery Tool, Dusting Brush, Hose, Wand
+- label: Vacuum Type
+  value: Upright
+- label: Warranty
+  value: 3 Years
+- label: Wheels
+  value: Rubber non-marking
+auto:
+  extractor: extract_b/1:riccar_magento
+  page_url: https://www.riccar.com/clean-air-cordless-power-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R27CV
+sources:
+- riccar-auto-r27cv
+- riccar-live-r27cv-20261211
+- riccar-r27cv-guide-20261230-349
+status: stub
+family: riccar-r27cv-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Charcoal-infused HEPA vacuum bags
+  part_number:
+    v: R27HC-6
+    conf: high
+    src: riccar-r27cv-guide-20261230-349
+    loc: line 703
+    quote: '• Genuine Charcoal-Infused HEPA Vacuum Bags: R27HC-6'
+- kind: filter
+  name: HEPA media and granulated charcoal filter set
+  part_number:
+    v: RF27
+    conf: high
+    src: riccar-r27cv-guide-20261230-349
+    loc: line 705
+    quote: "• Genuine Filter Set \a(HEPA media and granulated charcoal): RF27"
+maintenance:
+- task: Check the bag and filters
+  steps:
+  - Change the bag monthly or when the full-bag light comes on. Do not wash and reuse the filters.
+  - Have an authorized Riccar retailer check the cleaner annually.
+  refs:
+  - src: riccar-r27cv-guide-20261230-349
+    loc: line 710
+    quote: • Change the vacuum bag once a month or when the full bag light is illuminated
+  - src: riccar-r27cv-guide-20261230-349
+    loc: line 711
+    quote: '  to maximize cleaning performance.'
+  - src: riccar-r27cv-guide-20261230-349
+    loc: line 597
+    quote: '     NOTE: Filters cannot be washed and'
+  - src: riccar-r27cv-guide-20261230-349
+    loc: line 598
+    quote: '     reused.'
+  - src: riccar-r27cv-guide-20261230-349
+    loc: line 717
+    quote: • Have your vacuum checked annually by an Authorized Riccar Retailer.

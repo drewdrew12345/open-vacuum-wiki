@@ -1,0 +1,117 @@
+kind: model
+tier: A
+id: vacmaster-cc0101
+brand: vacmaster
+name: Vacmaster CC0101
+model_number:
+  v: CC0101
+  src: vacmaster-cc0101-oem-20261210
+  quote: 'Model: CC0101'
+  conf: high
+  loc: line 109
+type: canister
+type_basis:
+  v: Canister Vac
+  src: vacmaster-operator-manuals-wayback
+  loc: line 155
+  quote: CC0101 | Bagless Canister Vac
+  conf: high
+specs:
+  voltage_v:
+    v: '120'
+    src: vacmaster-cc0101-oem-20261210
+    loc: line 110
+    quote: 'Rated Voltage: 120V AC'
+    conf: high
+    unit: V
+    note: "Rated voltage."
+  motor_current_a:
+    v: '8.5'
+    src: vacmaster-cc0101-oem-20261210
+    loc: line 112
+    quote: 'Nominal Current: 8.5A'
+    conf: high
+    unit: A
+    note: "Nominal current."
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-cc0101-oem-20261210
+- vacmaster-cleva-us-vacmaster-collection
+status: stub
+family: vacmaster-cc0101-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    src: vacmaster-cc0101-oem-20261210
+    loc: line 161
+    quote: '                HEPA Filter                          591018155'
+    v: '591018155'
+    conf: high
+- kind: filter
+  name: Air Outlet Filter
+  part_number:
+    src: vacmaster-cc0101-oem-20261210
+    loc: line 162
+    quote: '              Air Outlet Filter                      591018156'
+    v: '591018156'
+    conf: high
+- kind: filter
+  name: Exhaust Foam Filter
+  part_number:
+    src: vacmaster-cc0101-oem-20261210
+    loc: line 163
+    quote: '            Exhaust Foam Filter                      591018119'
+    v: '591018119'
+    conf: high
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the cup after each use. Refit the cup and filters before running the vacuum.
+  refs:
+  - src: vacmaster-cc0101-oem-20261210
+    loc: line 357
+    quote: 'Note: For best performance, empty dust cup after every use. Never operate'
+  - src: vacmaster-cc0101-oem-20261210
+    loc: line 358
+    quote: vacuum cleaner without dust cup and filter in place.
+parts:
+- name: Floor nozzle
+  category: floor_tool
+  part_number:
+    v: '591018185'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371631907095, fit list
+    quote: '591018185'
+    conf: high
+  notes: 'Store title: Vacmaster Floor Nozzle for CC0101 Canister Vacuum, 591018185'
+- name: Hose
+  category: hose
+  part_number:
+    v: '591018168'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371631972631, fit list
+    quote: '591018168'
+    conf: high
+  notes: 'Store title: Vacmaster Hose for CC0101 Canister Vacuum, 591018168'
+- name: Dusting brush
+  category: attachment
+  part_number:
+    v: '591018181'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371631677719, fit list
+    quote: '591018181'
+    conf: high
+  notes: 'Store title: Vacmaster Dusting Brush for CC0101 Canister Vacuum, 591018181'
+- name: Crevice tool
+  category: attachment
+  part_number:
+    v: '591018183'
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371631579415, fit list
+    quote: '591018183'
+    conf: high
+  notes: 'Store title: Vacmaster Crevice Tool for CC0101 Canister Vacuum, 591018183'

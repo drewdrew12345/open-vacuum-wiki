@@ -1,0 +1,132 @@
+kind: model
+tier: A
+id: bissell-23v8f
+brand: bissell
+name: BISSELL Steam Mop Select 23V8F
+model_number:
+  v: 23V8F
+  conf: high
+  quote: Model Number 23V8F
+  src: bissell-au-23v8f-20261211
+  loc: line 128
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: bissell-au-23v8f-20261211
+  loc: page title
+  quote: Steam Mop Select | 23V8F – BISSELL® Australia
+  conf: high
+sources:
+- bissell-manua-ls-steam
+- bissell-au-23v8f-20261211
+- bissell-23v8f-guide-20261230-41
+specs:
+  motor_power_w:
+    v: '1600'
+    unit: W
+    src: bissell-au-23v8f-20261211
+    loc: line 130
+    quote: 'Wattage 1600w'
+    conf: high
+  clean_tank_capacity:
+    v: '500'
+    unit: ml
+    src: bissell-au-23v8f-20261211
+    loc: lines 170 and 171, model line 163
+    quote: Water tank capacity 500ml
+    conf: high
+  cord_length_ft:
+    v: '5.5'
+    unit: m
+    src: bissell-au-23v8f-20261211
+    loc: lines 168 and 169, model line 163
+    quote: Power cord length 5.5m
+    conf: high
+status: stub
+family: bissell-23v8f-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Steam mop select pads
+  part_number:
+    v: '3961'
+    src: bissell-au-products-p3
+    loc: store record 1707844370484, fit list
+    quote: '3961'
+    conf: high
+  replacement_name:
+    v: Steam Mop Select Replacement Pads - 2 Pack
+    src: bissell-au-products-p3
+    loc: store record 1707844370484, fit list
+    quote: Steam Mop Select Replacement Pads - 2 Pack
+    conf: high
+parts:
+- name: Water tank assembly
+  category: solution_tank
+  part_number:
+    v: '2037734'
+    src: bissell-au-products-p3
+    loc: store record 1707848237108, fit list
+    quote: '2037734'
+    conf: high
+  notes: 'Store title: Water Tank Assembly for Steam Mop Select'
+- name: Handle assembly
+  category: other
+  part_number:
+    v: 203-7738
+    conf: high
+    src: bissell-23v8f-guide-20261230-41
+    loc: line 411
+    quote: '        1               203-7738            Handle Assembly'
+- name: Tank cap and insert
+  category: other
+  part_number:
+    v: 203-7735
+    conf: high
+    src: bissell-23v8f-guide-20261230-41
+    loc: line 413
+    quote: '        3               203-7735            Cap and Insert Assembly'
+maintenance:
+- task: Remove the pad before storing
+  steps:
+  - Unplug and remove the pad carefully while the head is hot. Empty the tank for storage.
+  - Machine wash the pad warm with liquid detergent. Avoid fabric softener and air dry for best results.
+  refs:
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 339
+    quote: '    1. Unplug power cord from outlet.                           CAUTION:'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 340
+    quote: '                                                                Upright storage of the Steam'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 341
+    quote: '    2. Carefully remove mop pad from flip                       Mop Select with a wet mop'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 342
+    quote: '       head, as mop pad and lower assembly                      pad may result in the formation'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 343
+    quote: '       may be hot.                                              of white marks on your floor. To'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 345
+    quote: '    3. Any water remaining in the water tank                    area with vinegar.'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 346
+    quote: '       should be emptied prior to machine'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 347
+    quote: '       storage.'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 348
+    quote: '    4. Mop pad can be machine washed in'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 349
+    quote: '       warm water. Use only liquid detergents.'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 350
+    quote: '       Do not use fabric softeners. For best'
+  - src: bissell-23v8f-guide-20261230-41
+    loc: line 351
+    quote: '       results, air dry.'
+region: AU

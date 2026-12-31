@@ -1,0 +1,56 @@
+kind: model
+tier: A
+id: lefant-m210-omni
+brand: lefant
+family: lefant-m210-omni-family
+name: Lefant M210 Omni
+model_number:
+  v: M210 Omni
+  conf: high
+  quote: Measuring just 28 cm in diameter and 8.5 cm in height, the slim M210 Omni reaches beneath beds, sofas and other furniture with sufficient clearance.
+  src: lefant-m210-omni-support-20261229
+  loc: line 143
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  conf: high
+  quote: Measuring just 28 cm in diameter and 8.5 cm in height, the slim M210 Omni reaches beneath beds, sofas and other furniture with sufficient clearance.
+  src: lefant-m210-omni-support-20261229
+  loc: line 143 and title
+inherit_from_family: false
+accuracy: sourced
+sources:
+- lefant-gap-products-json
+- lefant-m210-omni-support-20261229
+status: stub
+specs:
+  robot_body_height_mm:
+    v: '85'
+    src: lefant-m210-omni-support-20261229
+    loc: line 143
+    quote: Measuring just 28 cm in diameter and 8.5 cm in height, the slim M210 Omni reaches beneath beds, sofas and other furniture with sufficient clearance.
+    conf: high
+    unit: mm
+    derived: 8.5 cm × 10 mm per cm = 85 mm.
+  robot_body_diameter_in:
+    v: '11.0'
+    src: lefant-m210-omni-support-20261229
+    loc: line 143
+    quote: Measuring just 28 cm in diameter and 8.5 cm in height, the slim M210 Omni reaches beneath beds, sofas and other furniture with sufficient clearance.
+    conf: high
+    unit: in
+    derived: 28 cm divided by 2.54 cm per inch, rounded to the nearest tenth of an inch.
+  suction_pa:
+    v: '20000'
+    unit: Pa
+    src: lefant-m210-omni-support-20261229
+    loc: line 165, model line 111
+    quote: Maximum Suction     20,000 Pa
+    conf: high
+  dust_cup_capacity:
+    v: '800'
+    unit: ml
+    src: lefant-m210-omni-support-20261229
+    loc: line 171, model line 111
+    quote: Dustbin Capacity     800 ml
+    conf: high

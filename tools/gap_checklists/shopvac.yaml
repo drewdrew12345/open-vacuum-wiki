@@ -1,0 +1,2597 @@
+# shopvac family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: shopvac
+note: 'Family checklist for Shop-Vac (Shop-Vac Corporation / Cleva North America storefront). Coverage 1 (2026-11-05) SKU-mode
+  lane: shopvac.com products.json vacuum machine rows + ManualsLib/Manua.ls indexes. Coverage 2 (2026-11-06): paginated shopvac.com
+  products.json (limit=250, 5 pages) re-read — no additional live machine SKUs beyond coverage 1 except filter-named handhelds
+  and a Wayback Bucket MAX page; OEM Parts List collection JSON (unique series codes not already filed); Amazon.com search
+  listing titles for five numeric SKUs (discovery only, no specs); Wayback CDX of /products/* used to recover the Bucket MAX
+  snapshot. Coverage 3 (2026-11-07): live products.json re-read (5 pages) found no new machine SKUs; Wayback CDX of
+  shopvac.com/products/* (limit=5000) plus archived Shopify product bodies yielded 9 OOS SKUs not on the live catalog;
+  Wayback 2000 OEM info pages (1x1, AllAround, Original 301/401/601, QSP Pro, QPV, BullDog, Industrial Automotive)
+  yielded 54 historic model numbers not already filed. ManualsLib/fccid.io/ereplacementparts/repairclinic HTTP 403,
+  CPSC /*search?* and /*recalls?* Disallow, Lowe’s robots 403, shopvac.ca 599 disallow_all, Walmart /search Disallow,
+  Home Depot /s/ and later /b/Shop-Vac HTTP 403 — not bypassed. Type only where the cited title clearly names wet/dry,
+  handheld, backpack, stick, carpet/spot, or steam; Industrial/Vac/Pump Vac does not imply wet/dry; JSON Wet\/Dry
+  escaping is not used as a type quote. Retailer specs never used as validated specs. No electrical/family inheritance
+  without exact-model proof. Coverage 4 (2026-11-13): live shopvac.com product page for SKU 5430445 (12 Gallon 5.5 Peak HP
+  3-in-1 Detachable Leaf Blower) prints Item: #5430445 under the heading, Wet Dry Vacs, and that the detachable blower
+  converts the vacuum into a dedicated blower. Prior coverage had excluded this SKU on title-only leaf-blower wording.
+  Pet brush 5430575 remains an accessory. Remaining live catalog leftover SKUs are filters, air movers, pool, fans,
+  heat guns, and chippers. ManualsLib/fccid.io 403 not re-tried. Coverage 5 (2026-11-18): live products.json recapture
+  (5 pages) found no new whole-machine SKUs. Wayback CDX of shopvac.com/products/* recovered three OOS Shopify Item
+  numbers (5987100, 9593406, 5982505) from archived OEM product headings plus Item: # lines; copy-of-5902800 is the
+  already-filed 5989405 listing. 2000 OEM where-to-buy tables added Mighty Mini Plus 115-00-6, Blower Vac 333-32/33/34,
+  and OnDemand 985-64 (type unknown; Blower Vac / On Demand does not imply wet/dry). Same 2000 Backpack Vac info page
+  prints BP20TS Catalog Number 285-00-10 (alias of existing shopvac-bp20ts). Dealer parts-diagram index recapture added
+  17 series codes not on the OEM Parts List JSON. 103-00 air cleaner, 801-75 sawdust kit, 1560300 mop bucket, PN-200
+  power nozzle, 405EDI Shop Sweep, MV35 mulcher, spin scrubbers, and remaining live non-vacuum leftovers still excluded.
+  985-64 vs 925-64 and 333-34 vs parts-list 3334 held unaliased without exact-model proof. ManualsLib/fccid.io 403 not
+  re-tried.'
+sources:
+  shopvac-fccid-search:
+    kind: regulatory
+    era: both
+    url: https://fccid.io/search.php?q=Shop-Vac+vacuum
+  shopvac-manua-ls-manuals:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/shop-vac
+  shopvac-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/shop-vac/vacuum-cleaner.html
+  shopvac-products-json:
+    kind: maker_document
+    era: current
+    url: https://www.shopvac.com/products.json
+  shopvac-wayback-products-2000:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000510142943/http://www.shopvac.com:80/2000/products/index.shtml
+  shopvac-wikipedia:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Shop-Vac
+  shopvac-wayback-bucket-max-5430093:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20251009180352/https://www.shopvac.com/products/shop-vac-bucket-max-2-5-peak-hp-wet-dry-vacuum
+  shopvac-filter-handheld-rechargeable-vacs:
+    kind: maker_document
+    era: current
+    url: https://www.shopvac.com/products/shop-vac-cartridge-filter-for-handheld-rechargeable-vacs
+  shopvac-filter-kit-5430524-5430573:
+    kind: maker_document
+    era: current
+    url: https://www.shopvac.com/products/shop-vac%C2%AE-filter-replacement-kit-for-5430524-5430525-5430526-5430573
+  shopvac-amazon-search-wet-dry-vacuum:
+    kind: retailer_listing
+    era: both
+    url: https://www.amazon.com/s?k=shop-vac+wet+dry+vacuum
+  shopvac-parts-list-json-p1:
+    kind: parts_diagram
+    era: both
+    url: https://www.shopvac.com/collections/parts-list/products.json?limit=250&page=1
+  shopvac-parts-list-json-p2:
+    kind: parts_diagram
+    era: both
+    url: https://www.shopvac.com/collections/parts-list/products.json?limit=250&page=2
+  shopvac-parts-list-json-p3:
+    kind: parts_diagram
+    era: both
+    url: https://www.shopvac.com/collections/parts-list/products.json?limit=250&page=3
+  shopvac-parts-list-json-p4:
+    kind: parts_diagram
+    era: both
+    url: https://www.shopvac.com/collections/parts-list/products.json?limit=250&page=4
+  shopvac-wayback-cdx-products:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/cdx/search/cdx?url=shopvac.com/products/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000
+  shopvac-evacuumsandmore-parts-diagrams:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-shop-vac
+  shopvac-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/shop-vac
+
+  shopvac-products-json-p1-20261107:
+    kind: maker_document
+    era: current
+    url: https://www.shopvac.com/products.json?limit=250&page=1
+  shopvac-wayback-2000-201-01:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20010121161200id_/http://www.shopvac.com:80/2000/products/info/1x1/201-01.shtml
+  shopvac-wayback-2000-201-02:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20010121161100id_/http://www.shopvac.com:80/2000/products/info/1x1/201-02.shtml
+  shopvac-wayback-2000-201-06:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20010121161400id_/http://www.shopvac.com:80/2000/products/info/1x1/201-06.shtml
+  shopvac-wayback-2000-301-01:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000622012202id_/http://www.shopvac.com:80/2000/products/info/original/301-01.shtml
+  shopvac-wayback-2000-301-02:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001017211838id_/http://www.shopvac.com:80/2000/products/info/original/301-02.shtml
+  shopvac-wayback-2000-301-03:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000622033426id_/http://www.shopvac.com:80/2000/products/info/original/301-03.shtml
+  shopvac-wayback-2000-301-04:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120012100id_/http://www.shopvac.com:80/2000/products/info/original/301-04.shtml
+  shopvac-wayback-2000-401-01:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000622061913id_/http://www.shopvac.com:80/2000/products/info/original/401-01.shtml
+  shopvac-wayback-2000-401-02:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120022800id_/http://www.shopvac.com:80/2000/products/info/original/401-02.shtml
+  shopvac-wayback-2000-401-03:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120030700id_/http://www.shopvac.com:80/2000/products/info/original/401-03.shtml
+  shopvac-wayback-2000-401-04:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001211202600id_/http://www.shopvac.com:80/2000/products/info/original/401-04.shtml
+  shopvac-wayback-2000-401-05:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120041600id_/http://www.shopvac.com:80/2000/products/info/original/401-05.shtml
+  shopvac-wayback-2000-401-06:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120050100id_/http://www.shopvac.com:80/2000/products/info/original/401-06.shtml
+  shopvac-wayback-2000-401-07:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120054300id_/http://www.shopvac.com:80/2000/products/info/original/401-07.shtml
+  shopvac-wayback-2000-401-08:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001202203400id_/http://www.shopvac.com:80/2000/products/info/original/401-08.shtml
+  shopvac-wayback-2000-401-09:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001009154027id_/http://www.shopvac.com:80/2000/products/info/original/401-09.shtml
+  shopvac-wayback-2000-401-10:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120082100id_/http://www.shopvac.com:80/2000/products/info/original/401-10.shtml
+  shopvac-wayback-2000-401-11:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120091100id_/http://www.shopvac.com:80/2000/products/info/original/401-11.shtml
+  shopvac-wayback-2000-401-12:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001120094600id_/http://www.shopvac.com:80/2000/products/info/original/401-12.shtml
+  shopvac-wayback-2000-401-13:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000706194738id_/http://www.shopvac.com:80/2000/products/info/original/401-13.shtml
+  shopvac-wayback-2000-401-14:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000706193021id_/http://www.shopvac.com:80/2000/products/info/original/401-14.shtml
+  shopvac-wayback-2000-601-01:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000706203736id_/http://www.shopvac.com:80/2000/products/info/original/601-01.shtml
+  shopvac-wayback-2000-601-02:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000706212720id_/http://www.shopvac.com:80/2000/products/info/original/601-02.shtml
+  shopvac-wayback-2000-601-03:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000706223706id_/http://www.shopvac.com:80/2000/products/info/original/601-03.shtml
+  shopvac-wayback-2000-601-04:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000706224316id_/http://www.shopvac.com:80/2000/products/info/original/601-04.shtml
+  shopvac-wayback-2000-925-30:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001212201900id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-30.shtml
+  shopvac-wayback-2000-925-31:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001212211000id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-31.shtml
+  shopvac-wayback-2000-925-32:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001212225800id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-32.shtml
+  shopvac-wayback-2000-925-33:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001212234100id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-33.shtml
+  shopvac-wayback-2000-925-34:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001213003200id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-34.shtml
+  shopvac-wayback-2000-925-35:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001018142418id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-35.shtml
+  shopvac-wayback-2000-925-37:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000817202914id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-37.shtml
+  shopvac-wayback-2000-925-45:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001213025800id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-45.shtml
+  shopvac-wayback-2000-925-64:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000510070718id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-64.shtml
+  shopvac-wayback-2000-925-65:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001213044600id_/http://www.shopvac.com:80/2000/products/info/qsp_pro/925-65.shtml
+  shopvac-wayback-2000-925-86:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001211071500id_/http://www.shopvac.com:80/2000/products/info/bulldog/925-86.shtml
+  shopvac-wayback-2000-925-91:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000510044327id_/http://www.shopvac.com:80/2000/products/info/qpv/925-91.shtml
+  shopvac-wayback-2000-925-92:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001018101619id_/http://www.shopvac.com:80/2000/products/info/qpv/925-92.shtml
+  shopvac-wayback-2000-925-93:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001018125019id_/http://www.shopvac.com:80/2000/products/info/qpv/925-93.shtml
+  shopvac-wayback-2000-925-94:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000517232349id_/http://www.shopvac.com:80/2000/products/info/qpv/925-94.shtml
+  shopvac-wayback-2000-925-95:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000518160227id_/http://www.shopvac.com:80/2000/products/info/qpv/925-95.shtml
+  shopvac-wayback-2000-925-96:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000524212503id_/http://www.shopvac.com:80/2000/products/info/qpv/925-96.shtml
+  shopvac-wayback-2000-925-97:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000524180724id_/http://www.shopvac.com:80/2000/products/info/qpv/925-97.shtml
+  shopvac-wayback-2000-925-98:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000602142910id_/http://www.shopvac.com:80/2000/products/info/qpv/925-98.shtml
+  shopvac-wayback-2000-925-99:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000510054937id_/http://www.shopvac.com:80/2000/products/info/qpv/925-99.shtml
+  shopvac-wayback-2000-971-01:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000709191608id_/http://www.shopvac.com:80/2000/products/info/allaround/971-01.shtml
+  shopvac-wayback-2000-971-02:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000712152809id_/http://www.shopvac.com:80/2000/products/info/allaround/971-02.shtml
+  shopvac-wayback-2000-971-03:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20001025015442id_/http://www.shopvac.com:80/2000/products/info/allaround/971-03.shtml
+  shopvac-wayback-2000-971-04:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000902124458id_/http://www.shopvac.com:80/2000/products/info/allaround/971-04.shtml
+  shopvac-wayback-2000-971-05:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000517221900id_/http://www.shopvac.com:80/2000/products/info/allaround/971-05.shtml
+  shopvac-wayback-2000-971-06:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000518151411id_/http://www.shopvac.com:80/2000/products/info/allaround/971-06.shtml
+  shopvac-wayback-2000-bulldog-index:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000524164756id_/http://www.shopvac.com:80/2000/products/info/bulldog/index.shtml
+  shopvac-wayback-2000-industrial-index:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000602132147id_/http://www.shopvac.com:80/2000/products/info/industrial/index.shtml
+  shopvac-wayback-cdx-2000-20261107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=shopvac.com/2000/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000
+  shopvac-wayback-oos-5811600:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706002459id_/https://www.shopvac.com/products/5811600-shop-vac%C2%AE-16-gallon-6-5-peak-hp-wet-dry-utility-vacuum-with-svx2%C2%AE-motor-technology
+  shopvac-wayback-oos-5811810:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706105614id_/https://www.shopvac.com/products/5811810-shop-vac%C2%AE-eagle-eye-18-gallon-3-0-peak-hp-2-stage-wet-dry-vac
+  shopvac-wayback-oos-5982600:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706002419id_/https://www.shopvac.com/products/5982600-shop-vac%C2%AE-6-gallon-3-0-peak-hp-wet-dry-utility-vacuum
+  shopvac-wayback-oos-5982800:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706015339id_/https://www.shopvac.com/products/5982800-shop-vac%C2%AE-8-gallon-4-0-peak-hp-wet-dry-utility-vacuum
+  shopvac-wayback-oos-9258010:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706020440id_/https://www.shopvac.com/products/9258010-shop-vac%C2%AE-8-gallon-6-0-peak-hp-industrial-wet-dry-vac
+  shopvac-wayback-oos-9315011:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706020327id_/https://www.shopvac.com/products/9315011-shop-vac%C2%AE-12-gallon-6-0-peak-hp-wet-dry-vacuum-with-detachable-blower
+  shopvac-wayback-oos-9602010:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706004046id_/https://www.shopvac.com/products/9602010-shop-vac%C2%AE-20-gallon-6-0-peak-hp-industrial-pump-vac
+  shopvac-wayback-oos-9620400:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220814170426id_/https://www.shopvac.com/products/9620400-shop-vac-14-gallon-6-5-peak-hp-hardware-wet-dry-vac
+  shopvac-wayback-oos-9621210:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706092956id_/https://www.shopvac.com/products/9621210-shop-vac%C2%AE-12-gallon-6-5-peak-hp-single-stage-professional-wet-dry-vac
+  shopvac-5430445-pdp-20261113:
+    kind: maker_document
+    era: current
+    url: https://www.shopvac.com/products/shop-vac%C2%AE-12-gallon-3-in-1-detachable-leaf-blower
+  shopvac-wayback-oos-5987100:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220706011441id_/https://www.shopvac.com/products/shop-vac%C2%AE-8-gallon-3-5-peak-hp-high-performance-wet-dry-vacuum
+  shopvac-wayback-oos-9593406:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220817003045id_/https://www.shopvac.com/products/shop-vac%C2%AE-16-gallon-3-0-peak-hp-contractor-series-wet-dry-vacuum-with-two-stage-long-life-motor
+  shopvac-wayback-oos-5982505:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20220807163210id_/https://www.shopvac.com/products/shop-vac%C2%AE-5-gallon-2-0-peak-hp-wet-dry-utility-vacuum
+  shopvac-wayback-2000-buy-mini:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000408183735id_/http://www.shopvac.com:80/2000/products/buy/buy_mini.shtml
+  shopvac-wayback-2000-buy-blower:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000417124110id_/http://www.shopvac.com:80/2000/products/buy/buy_blower.shtml
+  shopvac-wayback-2000-buy-ondemand:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000409101245id_/http://www.shopvac.com:80/2000/products/buy/buy_ondemand.shtml
+  shopvac-wayback-2000-backpack-index:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20000524204331id_/http://www.shopvac.com:80/2000/products/info/backpack/index.shtml
+  shopvac-evacuumsandmore-parts-diagrams-20261118:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-shop-vac
+families:
+- family: Corded wet/dry tanks (shopvac.com SKUs)
+  models:
+  - model: '5430151'
+    name: Shop-Vac 1.5 Gallon 2.0 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '2021024'
+    name: Shop-Vac 12 Gallon 6.0 Peak HP Stainless Steel Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430541'
+    name: Shop-Vac 6 Gallon Ultra Quiet 4.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430542'
+    name: Shop-Vac 5 Gallon Ultra Quiet Stainless Steel 4.5Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430523'
+    name: Shop-Vac2.5 Gallon 2.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: 5430206-1
+    name: Shop-Vac Wet/Dry Rechargeable Vacuum Cleaner & Mop
+    src: shopvac-products-json
+  - model: '5973136'
+    name: Shop-Vac 14 Gallon 6.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430095'
+    name: Shop-Vac 2.5 Gallon 2.0 Peak HP Square Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430098'
+    name: Shop-Vac Ultra Quiet 12 Gallon 5.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5873806'
+    name: Shop-Vac 10 Gallon* 6.0 Peak HP** Contractor Series Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '8257806'
+    name: Shop-Vac 16 Gallon Stainless Steel 6.5 Peak HP SVX2
+    src: shopvac-products-json
+  - model: '5430162'
+    name: Shop-Vac 5 Gallon 4 Peak HP Stainless Steel Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430115'
+    name: Shop-Vac 10 Gallon 4.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430113'
+    name: Shop-Vac 6 Gallon 4.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430112'
+    name: Shop-Vac 4 Gallon 4.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430097'
+    name: Shop-Vac 6 Gallon 5.0 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430096'
+    name: Shop-Vac 4 Gallon 4.0 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5983389'
+    name: Shop-Vac 16 Gallon 6.5 Peak HP SVX2 Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '2035089'
+    name: Shop-Vac 5 Gallon 2.5 Peak HP Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5430148'
+    name: Shop-Vac 4 Gallon 2.5 Peak HP Stainless Steel Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5920689'
+    name: Shop-Vac 6 Gallon 3.5 Peak HP Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5890489'
+    name: Shop-Vac 4 Gallon 4.0 Peak HP Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5983089'
+    name: Shop-Vac 12 Gallon 5.5 Peak HP Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '4041400'
+    name: Shop-Vac 5 Gallon* Ash Dry Vacuum
+    src: shopvac-products-json
+  - model: '9653606'
+    name: Shop-Vac 6 Gallon* 3.5 Peak HP** Contractor Series Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '9627406'
+    name: Shop-Vac 22 Gallon 6.5 PHP SVX2 Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '8252605'
+    name: Shop-Vac 16 Gallon 6.5 Peak HP Wet/Dry Utility Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '5871205'
+    name: Shop-Vac 12 Gallon 5.0 PHP Pump Vac
+    src: shopvac-products-json
+  - model: '5761311'
+    name: The Shop-Vac 12 Gallon* 6.0 Peak HP** Stainless Steel Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5761011'
+    name: The Shop-Vac 10-Gallon* 4.5 Peak HP** Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5922805'
+    name: Shop-Vac 8 Gallon 4.5 Peak HP Wet/Dry Utility Vacuum
+    src: shopvac-products-json
+  - model: '5982038'
+    name: Shop-Vac 10 Gallon* 4.5 Peak HP** Wet / Dry Vacuum
+    src: shopvac-products-json
+  - model: '9627806'
+    name: Shop-Vac 16 Gallon* 6.5 Peak HP** Stainless Steel Contractor Series Wet/Dry Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '5981338'
+    name: Shop-Vac 12 Gallon* 5.5 Peak HP** Stainless Steel Wet/Dry Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '5981238'
+    name: Shop-Vac 12 Gallon* 5.5 Peak HP** Wet/Dry Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '5985038'
+    name: Shop-Vac 6 Gallon 3.5 Peak HP** Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5989305'
+    name: Shop-Vac 5 Gallon 4.5 Peak HP Stainless Steel Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5989405'
+    name: Shop-Vac 8 Gallon 6.0 Peak HP Stainless Steel Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5760611'
+    name: The Shop-Vac 6 Gallon* 3.5 Peak HP** Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '8251405'
+    name: Shop-Vac 14 Gallon 6.5 Peak HP Wet/Dry Utility Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '8251205'
+    name: Shop-Vac 12 Gallon 5.5 Peak HP Wet/Dry Utility Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '9700606'
+    name: Shop-Vac 3.0 Peak HP** Two-Stage Wet/Dry Head Assembly for 55 Gallon* Drum
+    src: shopvac-products-json
+  - model: '9627706'
+    name: Shop-Vac 12 Gallon* 6.5 Peak HP** Contractor Series Stainless Steel Wet/Dry Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '9627306'
+    name: Shop-Vac 18 Gallon* 6.5 Peak HP** Contractor Series Wet/Dry Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '9627106'
+    name: Shop-Vac 12 Gallon* 5.5 Peak HP** Contractor Series Wet/Dry Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '9627006'
+    name: Shop-Vac 10-Gallon* 4.5 Peak HP** Contractor Series Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '9601806'
+    name: Shop-Vac 18 Gallon* 6.0 Peak HP** Wet/Dry Vacuum With Built In Pump
+    src: shopvac-products-json
+  - model: '9258106'
+    name: Shop-Vac 10 Gallon* 6.0 Peak HP** Industrial Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '9258006'
+    name: Shop-Vac 8 Gallon* 6.0 Peak HP** Industrial Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5989505'
+    name: Shop-Vac 12 Gallon 5.5 Peak HP SVX2 Stainless Steel Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5985005'
+    name: Shop-Vac 6 Gallon 3.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5982105'
+    name: Shop-Vac 10 Gallon 5.5 Peak HP Wet/Dry Utility Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '5914411'
+    name: Shop-Vac 4 Gallon 5.5 Peak HP Wet/Dry Vacuum with SVX2 Motor Technology
+    src: shopvac-products-json
+  - model: '5872911'
+    name: Shop-Vac 5 Gallon 6.0 Peak HP Portable Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '9303511'
+    name: Shop-Vac 2.5 Gallon 2.5 Peak HP Wet/Dry Portable Vacuum
+    src: shopvac-products-json
+  - model: '2021005'
+    name: Shop Vac 1 Gallon 1.0 Peak HP Micro Wet/Dry Vacuum
+    src: shopvac-products-json
+  unconfirmed:
+  - shopvac.com Part List product titles name hundreds of historic series codes; unique vacuum series not already on
+    ManualsLib/Manua.ls/store SKUs were added as Coverage 2 OEM parts-list series (type unknown; JSON Wet\/Dry escaping
+    is not used as a type quote). Duplicate tank-size rows of a series already filed were not duplicated.
+- family: Mattress vacuums (shopvac.com SKUs)
+  models:
+  - model: '5430656'
+    name: Shop-Vac Cordless Mattress Vacuum Cleaner
+    src: shopvac-products-json
+  - model: '5430326'
+    name: Shop-Vac Mattress Vacuum Cleaner
+    src: shopvac-products-json
+- family: Handheld and cordless car vacuums (shopvac.com SKUs)
+  models:
+  - model: '5430742'
+    name: Shop-Vac DolphPower Cordless Handheld Vacuum-Black
+    src: shopvac-products-json
+  - model: '5430630'
+    name: Shop-Vac Cordless Mini Car Vacuum
+    src: shopvac-products-json
+  - model: '5430604'
+    name: Shop-Vac S4 Handheld Car Vacuum, Air Duster & Inflater - Champagne
+    src: shopvac-products-json
+  - model: '5430573'
+    name: Shop-Vac 12V Handheld Car Vacuum
+    src: shopvac-products-json
+  - model: '5430581'
+    name: Shop-Vac DolphPower Cordless Handheld Vacuum - Purple
+    src: shopvac-products-json
+  - model: '5430468'
+    name: Shop-Vac DolphPower Cordless Handheld Vacuum - Blue
+    src: shopvac-products-json
+  - model: 5430605P
+    name: Shop-Vac S4 Cordless Mini Car Vacuum - Purple
+    src: shopvac-products-json
+  - model: 5430505P
+    name: Shop-Vac S4 20V Cordless Handheld Vacuum - Extension - Purple
+    src: shopvac-products-json
+  - model: 5430520P
+    name: Shop-Vac S4 20V Cordless Handheld Vacuum - Purple
+    src: shopvac-products-json
+  - model: 5430603P
+    name: Shop-Vac S3 20V Cordless Handheld Vacuum - Purple
+    src: shopvac-products-json
+  - model: 5430602P
+    name: Shop-Vac S3 Handheld Cordless Car Vacuum - purple
+    src: shopvac-products-json
+  - model: 5430503P
+    name: Shop-Vac S2 12V Handheld Cordless Portable Car Vacuum - Purple
+    src: shopvac-products-json
+  - model: 5430501P
+    name: Shop-Vac S1 12V Handheld Cordless Vacuum - Purple
+    src: shopvac-products-json
+  - model: SV5430502P
+    name: Shop-Vac S1 12V Portable Car Vacuum - Purple
+    src: shopvac-products-json
+  - model: '5430605'
+    name: Shop-Vac S4 Cordless Mini Car Vacuum
+    src: shopvac-products-json
+  - model: 5430604P
+    name: Shop-Vac S4 Handheld Car Vacuum, Air Duster & Inflater - Purple
+    src: shopvac-products-json
+  - model: '5430505'
+    name: Shop-Vac S4 20V Cordless Handheld Vacuum - Extension - Champagne
+    src: shopvac-products-json
+  - model: '5430520'
+    name: Shop-Vac S4 20V Cordless Handheld Vacuum - Champagne
+    src: shopvac-products-json
+  - model: '5430506'
+    name: Shop-Vac S4 20V Handheld Rotatable Nozzle Cordless Vacuum
+    src: shopvac-products-json
+  - model: '5430603'
+    name: Shop-Vac S3 20V Cordless Handheld Vacuum - Champagne
+    src: shopvac-products-json
+  - model: '5430602'
+    name: Shop-Vac S3 Handheld Cordless Car Vacuum
+    src: shopvac-products-json
+  - model: 5430504P
+    name: Shop-Vac S2 12V Cordless Handheld Vacuum
+    src: shopvac-products-json
+  - model: '5430503'
+    name: Shop-Vac S2 12V Handheld Cordless Portable Car Vacuum
+    src: shopvac-products-json
+  - model: SV5430502
+    name: Shop-Vac S1 12V Portable Car Vacuum
+    src: shopvac-products-json
+  - model: '5430501'
+    name: Shop-Vac 12V Handheld Cordless Vacuum - Champagne
+    src: shopvac-products-json
+  - model: '5430525'
+    name: Shop-Vac Wet/Dry Handheld Vacuum - Green
+    src: shopvac-products-json
+  - model: '5430524'
+    name: Shop-Vac Wet/Dry Handheld Vacuum
+    src: shopvac-products-json
+  - model: '5430175'
+    name: Shop-Vac DC 12V Handheld Car Vacuum Cleaner
+    src: shopvac-products-json
+  - model: '5430231'
+    name: Shop-Vac 2-in-1 Cordless Car Vacuum
+    src: shopvac-products-json
+  - model: '5430087'
+    name: Shop-Vac Cordless Rechargeable Lithium 20V Handheld
+    src: shopvac-products-json
+  - model: 5430506P
+    name: Shop-Vac S4 20V Handheld Cordless Rotatable Nozzle Vacuum - Purple
+    src: shopvac-products-json
+- family: Backpack vacuums (shopvac.com SKUs)
+  models:
+  - model: '5430299'
+    name: Shop-Vac Commercial 1.5 Gallon Backpack Vacuum
+    src: shopvac-products-json
+- family: Carpet and spot cleaners (shopvac.com SKUs)
+  models:
+  - model: '5430270'
+    name: Shop-Vac Portable Carpet Steam Cleaner
+    src: shopvac-products-json
+  - model: '5430225'
+    name: Shop-Vac Carpet & Upholstery Steam Cleaner
+    src: shopvac-products-json
+  - model: '5430211'
+    name: Shop-Vac 3-in-1 Cordless Spot Cleaner
+    src: shopvac-products-json
+  - model: '5430197'
+    name: Shop-Vac Portable Spot Cleaner
+    src: shopvac-products-json
+- family: Wall-mounted / HangUp wet/dry (shopvac.com SKUs)
+  models:
+  - model: '9522236'
+    name: Shop-Vac 5 Gallon 5.5 Peak HP Wall Mounted Garage Vac
+    src: shopvac-products-json
+  - model: '9522205'
+    name: Shop-Vac 5 Gallon 5.5 PHP HangUp Wet/Dry Vac
+    src: shopvac-products-json
+- family: Cordless wet/dry tanks (shopvac.com SKUs)
+  models:
+  - model: '5430123'
+    name: Shop-Vac 5 Gallon 4.7 Peak HP Stainless Steel Cordless Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430082'
+    name: Shop-Vac 2 Gallon 20V Cordless Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430122'
+    name: Shop-Vac 20V 2.5 Gallon Cordless Wet/Dry Vacuum
+    src: shopvac-products-json
+  - model: '5430029'
+    name: Shop-Vac Cordless 1 Gallon Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5430031'
+    name: Shop-Vac Rechargeable 20V Cordless 10 Gallon Lithium-Ion Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5430024'
+    name: Shop-Vac 5 Gallon Cordless Ash Vac
+    src: shopvac-products-json
+  - model: '5430030'
+    name: Shop-Vac 6 Gallon Cordless Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5430081'
+    name: Shop-Vac 1 Gallon Cordless Wet/Dry Vac
+    src: shopvac-products-json
+  - model: '5430022'
+    name: Shop-Vac Cordless 2-in-1 Wet/Dry Vac and Blower
+    src: shopvac-products-json
+  - model: '5430023'
+    name: Shop-Vac 20V Cordless Wet/Dry Vacuum
+    src: shopvac-products-json
+- family: Pet grooming vacuums (shopvac.com SKUs)
+  models:
+  - model: '5430235'
+    name: Shop-Vac 4-in-1 Pet Grooming & Vacuum
+    src: shopvac-products-json
+- family: Blower/vacuum combos (shopvac.com SKUs)
+  models:
+  - model: '5430230'
+    name: Shop-Vac Portable 2-in-1 Cordless Blower/Vacuum
+    src: shopvac-products-json
+  - model: '5430234'
+    name: Shop-Vac 3-in-1 Electric Leaf Blower, Vacuum & Mulcher
+    src: shopvac-products-json
+- family: Stick vacuums (shopvac.com SKUs)
+  models:
+  - model: '5430034'
+    name: Shop-Vac Cordless Stick Vac
+    src: shopvac-products-json
+- family: ManualsLib Shop-Vac vacuum models / series
+  models:
+  - model: J200A
+    name: Shop-Vac J200A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QPS25
+    name: Shop-Vac QPS25
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14-350A
+    name: Shop-Vac SS14-350A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92L2S100M
+    name: Shop-Vac 92L2S100M
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS16-500A
+    name: Shop-Vac SS16-500A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EA16-SQ550
+    name: Shop-Vac EA16-SQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SC16-SQ550
+    name: Shop-Vac SC16-SQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87L450
+    name: Shop-Vac 87L450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 12R Series
+    name: Shop-Vac 12R Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 12RT Series
+    name: Shop-Vac 12RT Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 14RT Series
+    name: Shop-Vac 14RT Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 14RT300D
+    name: Shop-Vac 14RT300D
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 16LT Series
+    name: Shop-Vac 16LT Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 24 Series
+    name: Shop-Vac 24 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 24LSR Series
+    name: Shop-Vac 24LSR Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 2TM Series
+    name: Shop-Vac 2TM Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 333 Series
+    name: Shop-Vac 333 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '3942010'
+    name: Shop-Vac 3942010
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 3HM Series
+    name: Shop-Vac 3HM Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 40 Series
+    name: Shop-Vac 40 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 4000 SERIES
+    name: Shop-Vac 4000 SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '4045'
+    name: Shop-Vac 4045
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 4045AH
+    name: Shop-Vac 4045AH
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 405 SERIES
+    name: Shop-Vac 405 SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '5801611'
+    name: Shop-Vac 5801611
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '5872511'
+    name: Shop-Vac 5872511
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '5892210'
+    name: Shop-Vac 5892210
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '5910411'
+    name: Shop-Vac 5910411
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '5922611'
+    name: Shop-Vac 5922611
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 5HM Series
+    name: Shop-Vac 5HM Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 5HM400
+    name: Shop-Vac 5HM400
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 5HM450
+    name: Shop-Vac 5HM450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 5HM500
+    name: Shop-Vac 5HM500
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '6000610'
+    name: Shop-Vac 6000610
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '6001010'
+    name: Shop-Vac 6001010
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '6004511'
+    name: Shop-Vac 6004511
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 600BH Series
+    name: Shop-Vac 600BH Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 600BH150
+    name: Shop-Vac 600BH150
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 6045 Series
+    name: Shop-Vac 6045 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 6045AH
+    name: Shop-Vac 6045AH
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 85S series
+    name: Shop-Vac 85S series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 85S200
+    name: Shop-Vac 85S200
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 86L
+    name: Shop-Vac 86L
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 86M
+    name: Shop-Vac 86M
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 86S
+    name: Shop-Vac 86S
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87556-50
+    name: Shop-Vac 87556-50
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87L Series
+    name: Shop-Vac 87L Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87L650C
+    name: Shop-Vac 87L650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87M Series
+    name: Shop-Vac 87M Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87MT Series
+    name: Shop-Vac 87MT Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87MT650C
+    name: Shop-Vac 87MT650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 87P series
+    name: Shop-Vac 87P series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 90L Series
+    name: Shop-Vac 90L Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 90LN650C
+    name: Shop-Vac 90LN650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 90P series
+    name: Shop-Vac 90P series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 90PN575A
+    name: Shop-Vac 90PN575A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92 Series
+    name: Shop-Vac 92 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '9258210'
+    name: Shop-Vac 9258210
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92L Series
+    name: Shop-Vac 92L Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92L400B
+    name: Shop-Vac 92L400B
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92L500A
+    name: Shop-Vac 92L500A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92LSQ650
+    name: Shop-Vac 92LSQ650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92M2S100
+    name: Shop-Vac 92M2S100
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92MSQ650
+    name: Shop-Vac 92MSQ650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92P series
+    name: Shop-Vac 92P series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92P600CM
+    name: Shop-Vac 92P600CM
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 92P650C
+    name: Shop-Vac 92P650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '9520210'
+    name: Shop-Vac 9520210
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 954 Series
+    name: Shop-Vac 954 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '9593010'
+    name: Shop-Vac 9593010
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '9593410'
+    name: Shop-Vac 9593410
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: 970C
+    name: Shop-Vac 970C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: '9751411'
+    name: Shop-Vac 9751411
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: AL5E30RH
+    name: Shop-Vac AL5E30RH
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: BH87 Series
+    name: Shop-Vac BH87 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: BLB series
+    name: Shop-Vac BLB series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: BLB450
+    name: Shop-Vac BLB450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: BMB series
+    name: Shop-Vac BMB series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: BP series
+    name: Shop-Vac BP series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: CAV150
+    name: Shop-Vac CAV150
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: CAV850
+    name: Shop-Vac CAV850
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: CH87 Series
+    name: Shop-Vac CH87 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: CH87-600C
+    name: Shop-Vac CH87-600C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: CH87-650C
+    name: Shop-Vac CH87-650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Classic 30
+    name: Shop-Vac Classic 30
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Cordless Stick Vac
+    name: Shop-Vac Cordless Stick Vac
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: DOMESTIC 500A
+    name: Shop-Vac DOMESTIC 500A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: E4 Series
+    name: Shop-Vac E4 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: E87 Series
+    name: Shop-Vac E87 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EA Series
+    name: Shop-Vac EA Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EA14-SQ550
+    name: Shop-Vac EA14-SQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EA16-C650
+    name: Shop-Vac EA16-C650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EA16-SQ650
+    name: Shop-Vac EA16-SQ650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EAL Series
+    name: Shop-Vac EAL Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EAL12-SQ550
+    name: Shop-Vac EAL12-SQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EAL16-SQ650
+    name: Shop-Vac EAL16-SQ650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: EAL18-2S300F
+    name: Shop-Vac EAL18-2S300F
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: ESLSQ550
+    name: Shop-Vac ESLSQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: ESS Series
+    name: Shop-Vac ESS Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: ESSSQ550
+    name: Shop-Vac ESSSQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: H87 SERIES
+    name: Shop-Vac H87 SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: H87S Series
+    name: Shop-Vac H87S Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: H87S550A
+    name: Shop-Vac H87S550A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: H87S650C
+    name: Shop-Vac H87S650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: INDUSTRIAL 600A
+    name: Shop-Vac INDUSTRIAL 600A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: J Series
+    name: Shop-Vac J Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: K Series
+    name: Shop-Vac K Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: K250
+    name: Shop-Vac K250
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: K250-C
+    name: Shop-Vac K250-C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: KA Series
+    name: Shop-Vac KA Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: KA450
+    name: Shop-Vac KA450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: L Series
+    name: Shop-Vac L Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: L250
+    name: Shop-Vac L250
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: LB SERIES
+    name: Shop-Vac LB SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: LB600C
+    name: Shop-Vac LB600C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: LB650C
+    name: Shop-Vac LB650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: MAC SERIES
+    name: Shop-Vac MAC SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: MAZ SERIES
+    name: Shop-Vac MAZ SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: MC SERIES
+    name: Shop-Vac MC SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: MC150A
+    name: Shop-Vac MC150A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: MZ SERIES
+    name: Shop-Vac MZ SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: ODFL Series
+    name: Shop-Vac ODFL Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: P Series
+    name: Shop-Vac P Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: P11S Series
+    name: Shop-Vac P11S Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: P12S Series
+    name: Shop-Vac P12S Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Pro 30
+    name: Shop-Vac Pro 30
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Pro Super 20
+    name: Shop-Vac Pro Super 20
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QF Series
+    name: Shop-Vac QF Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QPL Series
+    name: Shop-Vac QPL Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QPL60
+    name: Shop-Vac QPL60
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-52
+    name: Shop-Vac QSP 925-52
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-53
+    name: Shop-Vac QSP 925-53
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-54
+    name: Shop-Vac QSP 925-54
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-55
+    name: Shop-Vac QSP 925-55
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-57
+    name: Shop-Vac QSP 925-57
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-58
+    name: Shop-Vac QSP 925-58
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-59
+    name: Shop-Vac QSP 925-59
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-60
+    name: Shop-Vac QSP 925-60
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-67
+    name: Shop-Vac QSP 925-67
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-68
+    name: Shop-Vac QSP 925-68
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-69
+    name: Shop-Vac QSP 925-69
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-70
+    name: Shop-Vac QSP 925-70
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-71
+    name: Shop-Vac QSP 925-71
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP 925-72
+    name: Shop-Vac QSP 925-72
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QSP Series
+    name: Shop-Vac QSP Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: QU Series
+    name: Shop-Vac QU Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SC14 Series
+    name: Shop-Vac SC14 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SC16 Series
+    name: Shop-Vac SC16 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SC16-SQ650
+    name: Shop-Vac SC16-SQ650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SE series
+    name: Shop-Vac SE series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SE16-SQ550
+    name: Shop-Vac SE16-SQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIE QLH
+    name: Shop-Vac SERIE QLH
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 586
+    name: Shop-Vac SERIES 586
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 587
+    name: Shop-Vac SERIES 587
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 610
+    name: Shop-Vac SERIES 610
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 850
+    name: Shop-Vac SERIES 850
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Series 90LN
+    name: Shop-Vac Series 90LN
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 924
+    name: Shop-Vac SERIES 924
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 925
+    name: Shop-Vac SERIES 925
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 950
+    name: Shop-Vac SERIES 950
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 962
+    name: Shop-Vac SERIES 962
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 965
+    name: Shop-Vac SERIES 965
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 970
+    name: Shop-Vac SERIES 970
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 984
+    name: Shop-Vac SERIES 984
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES 991
+    name: Shop-Vac SERIES 991
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Series B150
+    name: Shop-Vac Series B150
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SERIES L
+    name: Shop-Vac SERIES L
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SH Series
+    name: Shop-Vac SH Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SH14-C350
+    name: Shop-Vac SH14-C350
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SH14-C450 Series
+    name: Shop-Vac SH14-C450 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SH14-C600
+    name: Shop-Vac SH14-C600
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Shop Sweep 405EDI
+    name: Shop-Vac Shop Sweep 405EDI
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Shop-Pac SP Series
+    name: Shop-Vac Shop-Pac SP Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SL Series
+    name: Shop-Vac SL Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SL14-350A
+    name: Shop-Vac SL14-350A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SL14-450
+    name: Shop-Vac SL14-450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SL14-600C
+    name: Shop-Vac SL14-600C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SL14-C450
+    name: Shop-Vac SL14-C450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SM12
+    name: Shop-Vac SM12
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SM14
+    name: Shop-Vac SM14
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SM16
+    name: Shop-Vac SM16
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SP Series
+    name: Shop-Vac SP Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SP600C
+    name: Shop-Vac SP600C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SP650C
+    name: Shop-Vac SP650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS11 Series
+    name: Shop-Vac SS11 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS11-450
+    name: Shop-Vac SS11-450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS12 Series
+    name: Shop-Vac SS12 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS12-200A
+    name: Shop-Vac SS12-200A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS12-300A
+    name: Shop-Vac SS12-300A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS12-350A
+    name: Shop-Vac SS12-350A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14 Series
+    name: Shop-Vac SS14 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14-300A
+    name: Shop-Vac SS14-300A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14-400
+    name: Shop-Vac SS14-400
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14-450
+    name: Shop-Vac SS14-450
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14-500A
+    name: Shop-Vac SS14-500A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14-SQ550
+    name: Shop-Vac SS14-SQ550
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS14-SQ650
+    name: Shop-Vac SS14-SQ650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS16 Series
+    name: Shop-Vac SS16 Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS16-500
+    name: Shop-Vac SS16-500
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS16-650C
+    name: Shop-Vac SS16-650C
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SS16-SQ650
+    name: Shop-Vac SS16-SQ650
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SSP16 SERIES
+    name: Shop-Vac SSP16 SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Super 30
+    name: Shop-Vac Super 30
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SV5430023
+    name: Shop-Vac SV5430023
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SV5430034
+    name: Shop-Vac SV5430034
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SV5430122
+    name: Shop-Vac SV5430122
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: SVX2
+    name: Shop-Vac SVX2
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Ultra 45
+    name: Shop-Vac Ultra 45
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: UMB Series
+    name: Shop-Vac UMB Series
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: VN92 SERIES
+    name: Shop-Vac VN92 SERIES
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: VN92500A
+    name: Shop-Vac VN92500A
+    src: shopvac-manualslib-vacuum-cleaner
+  - model: Wet Dry
+    name: Shop-Vac Wet Dry
+    src: shopvac-manualslib-vacuum-cleaner
+- family: Manua.ls Shop-Vac manuals (extras)
+  models:
+  - model: SSP16
+    name: Shop-Vac SSP16
+    src: shopvac-manua-ls-manuals
+  - model: '9625910'
+    name: Shop-Vac 9625910
+    src: shopvac-manua-ls-manuals
+  - model: '5987400'
+    name: Shop-Vac 5987400
+    src: shopvac-manua-ls-manuals
+  - model: '9625110'
+    name: Shop-Vac 9625110
+    src: shopvac-manua-ls-manuals
+  - model: '5985000'
+    name: Shop-Vac 5985000
+    src: shopvac-manua-ls-manuals
+  - model: '5985200'
+    name: Shop-Vac 5985200
+    src: shopvac-manua-ls-manuals
+  - model: '5989500'
+    name: Shop-Vac 5989500
+    src: shopvac-manua-ls-manuals
+- family: Coverage 2 OEM SKUs (Wayback + filter fitment)
+  models:
+  - model: '5430093'
+    name: Shop-Vac Bucket MAX 2.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-wayback-bucket-max-5430093
+  - model: '5430020'
+    name: Shop-Vac 5430020
+    src: shopvac-filter-handheld-rechargeable-vacs
+  - model: '5430021'
+    name: Shop-Vac 5430021
+    src: shopvac-filter-handheld-rechargeable-vacs
+  - model: '5430526'
+    name: Shop-Vac 5430526
+    src: shopvac-filter-kit-5430524-5430573
+- family: Coverage 2 Amazon listing SKUs (discovery only)
+  models:
+  - model: '5430114'
+    name: Shop-Vac 8 Gallon 4.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-amazon-search-wet-dry-vacuum
+  - model: '5430194'
+    name: Shop-Vac 5430194 Ultra Quiet Wet/Dry Vacuum
+    src: shopvac-amazon-search-wet-dry-vacuum
+  - model: '5801411'
+    name: Shop-Vac 5801411 14-Gallon 5.5 Peak HP Wet/Dry Vac
+    src: shopvac-amazon-search-wet-dry-vacuum
+  - model: '5920588'
+    name: Shop-Vac 5 Gallon 4.5 Peak HP Wet/Dry Vacuum
+    src: shopvac-amazon-search-wet-dry-vacuum
+  - model: '5989400'
+    name: Shop-Vac 8 Gallon 6.0 Peak HP Stainless Wet/Dry Vac
+    src: shopvac-amazon-search-wet-dry-vacuum
+- family: Coverage 2 OEM parts-list series codes
+  models:
+  - model: 90L400
+    name: Shop-Vac 90L400
+    src: shopvac-parts-list-json-p1
+  - model: 90S250B
+    name: Shop-Vac 90S250B
+    src: shopvac-parts-list-json-p1
+  - model: 87MT550A
+    name: Shop-Vac 87MT550A
+    src: shopvac-parts-list-json-p1
+  - model: 87M350
+    name: Shop-Vac 87M350
+    src: shopvac-parts-list-json-p1
+  - model: 92L650C
+    name: Shop-Vac 92L650C
+    src: shopvac-parts-list-json-p1
+  - model: '984'
+    name: Shop-Vac 984
+    src: shopvac-parts-list-json-p1
+  - model: 87P650C
+    name: Shop-Vac 87P650C
+    src: shopvac-parts-list-json-p1
+  - model: 970B
+    name: Shop-Vac 970B
+    src: shopvac-parts-list-json-p1
+  - model: 950B
+    name: Shop-Vac 950B
+    src: shopvac-parts-list-json-p1
+  - model: 87P600C
+    name: Shop-Vac 87P600C
+    src: shopvac-parts-list-json-p1
+  - model: 92P350
+    name: Shop-Vac 92P350
+    src: shopvac-parts-list-json-p1
+  - model: 92L2S250
+    name: Shop-Vac 92L2S250
+    src: shopvac-parts-list-json-p1
+  - model: SH14-C450
+    name: Shop-Vac SH14-C450
+    src: shopvac-parts-list-json-p1
+  - model: 92P600A
+    name: Shop-Vac 92P600A
+    src: shopvac-parts-list-json-p1
+  - model: 92L625C
+    name: Shop-Vac 92L625C
+    src: shopvac-parts-list-json-p1
+  - model: 92LSQ550
+    name: Shop-Vac 92LSQ550
+    src: shopvac-parts-list-json-p1
+  - model: SH14-C650
+    name: Shop-Vac SH14-C650
+    src: shopvac-parts-list-json-p1
+  - model: 92L2S300M
+    name: Shop-Vac 92L2S300M
+    src: shopvac-parts-list-json-p1
+  - model: SL14-400
+    name: Shop-Vac SL14-400
+    src: shopvac-parts-list-json-p1
+  - model: QPSH400
+    name: Shop-Vac QPSH400
+    src: shopvac-parts-list-json-p1
+  - model: 92M2S100M
+    name: Shop-Vac 92M2S100M
+    src: shopvac-parts-list-json-p1
+  - model: 92L600C
+    name: Shop-Vac 92L600C
+    src: shopvac-parts-list-json-p1
+  - model: 92L600A
+    name: Shop-Vac 92L600A
+    src: shopvac-parts-list-json-p1
+  - model: 90M300
+    name: Shop-Vac 90M300
+    src: shopvac-parts-list-json-p1
+  - model: 85L450
+    name: Shop-Vac 85L450
+    src: shopvac-parts-list-json-p1
+  - model: 16LTP550A
+    name: Shop-Vac 16LTP550A
+    src: shopvac-parts-list-json-p1
+  - model: 14L300A
+    name: Shop-Vac 14L300A
+    src: shopvac-parts-list-json-p1
+  - model: 92M300
+    name: Shop-Vac 92M300
+    src: shopvac-parts-list-json-p1
+  - model: 92L650A
+    name: Shop-Vac 92L650A
+    src: shopvac-parts-list-json-p1
+  - model: 92L2S300
+    name: Shop-Vac 92L2S300
+    src: shopvac-parts-list-json-p1
+  - model: 87P600A
+    name: Shop-Vac 87P600A
+    src: shopvac-parts-list-json-p1
+  - model: EA14-C550A
+    name: Shop-Vac EA14-C550A
+    src: shopvac-parts-list-json-p1
+  - model: SZ14-400B
+    name: Shop-Vac SZ14-400B
+    src: shopvac-parts-list-json-p1
+  - model: SSP16-500A
+    name: Shop-Vac SSP16-500A
+    src: shopvac-parts-list-json-p1
+  - model: SS16-450
+    name: Shop-Vac SS16-450
+    src: shopvac-parts-list-json-p1
+  - model: SS14-600C
+    name: Shop-Vac SS14-600C
+    src: shopvac-parts-list-json-p1
+  - model: SL14-300A
+    name: Shop-Vac SL14-300A
+    src: shopvac-parts-list-json-p1
+  - model: SE16-SQ650
+    name: Shop-Vac SE16-SQ650
+    src: shopvac-parts-list-json-p1
+  - model: QULP550
+    name: Shop-Vac QULP550
+    src: shopvac-parts-list-json-p1
+  - model: QUL650
+    name: Shop-Vac QUL650
+    src: shopvac-parts-list-json-p1
+  - model: QPMH450
+    name: Shop-Vac QPMH450
+    src: shopvac-parts-list-json-p1
+  - model: QPL650
+    name: Shop-Vac QPL650
+    src: shopvac-parts-list-json-p1
+  - model: QPL45A
+    name: Shop-Vac QPL45A
+    src: shopvac-parts-list-json-p1
+  - model: MACM-250
+    name: Shop-Vac MACM-250
+    src: shopvac-parts-list-json-p1
+  - model: J150A
+    name: Shop-Vac J150A
+    src: shopvac-parts-list-json-p1
+  - model: H87S600Cr
+    name: Shop-Vac H87S600Cr
+    src: shopvac-parts-list-json-p1
+  - model: BMB200
+    name: Shop-Vac BMB200
+    src: shopvac-parts-list-json-p1
+  - model: BLB650C
+    name: Shop-Vac BLB650C
+    src: shopvac-parts-list-json-p1
+  - model: 92P650A
+    name: Shop-Vac 92P650A
+    src: shopvac-parts-list-json-p1
+  - model: 92P550A
+    name: Shop-Vac 92P550A
+    src: shopvac-parts-list-json-p1
+  - model: 92M650C
+    name: Shop-Vac 92M650C
+    src: shopvac-parts-list-json-p1
+  - model: 92M650B
+    name: Shop-Vac 92M650B
+    src: shopvac-parts-list-json-p1
+  - model: 92L550A
+    name: Shop-Vac 92L550A
+    src: shopvac-parts-list-json-p1
+  - model: 92L350
+    name: Shop-Vac 92L350
+    src: shopvac-parts-list-json-p1
+  - model: 90S200
+    name: Shop-Vac 90S200
+    src: shopvac-parts-list-json-p1
+  - model: 90LN550A
+    name: Shop-Vac 90LN550A
+    src: shopvac-parts-list-json-p1
+  - model: 90L550A
+    name: Shop-Vac 90L550A
+    src: shopvac-parts-list-json-p1
+  - model: 87P350
+    name: Shop-Vac 87P350
+    src: shopvac-parts-list-json-p1
+  - model: 86L450
+    name: Shop-Vac 86L450
+    src: shopvac-parts-list-json-p1
+  - model: 84M150
+    name: Shop-Vac 84M150
+    src: shopvac-parts-list-json-p1
+  - model: 2010A
+    name: Shop-Vac 2010A
+    src: shopvac-parts-list-json-p1
+  - model: 16RT500A
+    name: Shop-Vac 16RT500A
+    src: shopvac-parts-list-json-p1
+  - model: 16RHT650C
+    name: Shop-Vac 16RHT650C
+    src: shopvac-parts-list-json-p1
+  - model: 16LT550A
+    name: Shop-Vac 16LT550A
+    src: shopvac-parts-list-json-p1
+  - model: 16LHT650C
+    name: Shop-Vac 16LHT650C
+    src: shopvac-parts-list-json-p1
+  - model: 14RT300
+    name: Shop-Vac 14RT300
+    src: shopvac-parts-list-json-p1
+  - model: 12RT300
+    name: Shop-Vac 12RT300
+    src: shopvac-parts-list-json-p1
+  - model: '3200'
+    name: Shop-Vac 3200
+    src: shopvac-parts-list-json-p1
+  - model: B150
+    name: Shop-Vac B150
+    src: shopvac-parts-list-json-p1
+  - model: 87L400
+    name: Shop-Vac 87L400
+    src: shopvac-parts-list-json-p1
+  - model: E4S-C550
+    name: Shop-Vac E4S-C550
+    src: shopvac-parts-list-json-p1
+  - model: SZ12-350A
+    name: Shop-Vac SZ12-350A
+    src: shopvac-parts-list-json-p1
+  - model: HSQ100
+    name: Shop-Vac HSQ100
+    src: shopvac-parts-list-json-p1
+  - model: VN92650C
+    name: Shop-Vac VN92650C
+    src: shopvac-parts-list-json-p1
+  - model: VN92550A
+    name: Shop-Vac VN92550A
+    src: shopvac-parts-list-json-p1
+  - model: VN91550
+    name: Shop-Vac VN91550
+    src: shopvac-parts-list-json-p1
+  - model: VN90550A
+    name: Shop-Vac VN90550A
+    src: shopvac-parts-list-json-p1
+  - model: UMB450
+    name: Shop-Vac UMB450
+    src: shopvac-parts-list-json-p1
+  - model: UMB350
+    name: Shop-Vac UMB350
+    src: shopvac-parts-list-json-p1
+  - model: UM2S250
+    name: Shop-Vac UM2S250
+    src: shopvac-parts-list-json-p1
+  - model: ULSR001G
+    name: Shop-Vac ULSR001G
+    src: shopvac-parts-list-json-p1
+  - model: ULSR001
+    name: Shop-Vac ULSR001
+    src: shopvac-parts-list-json-p1
+  - model: ULB650
+    name: Shop-Vac ULB650
+    src: shopvac-parts-list-json-p1
+  - model: ULB550
+    name: Shop-Vac ULB550
+    src: shopvac-parts-list-json-p1
+  - model: UL2S300
+    name: Shop-Vac UL2S300
+    src: shopvac-parts-list-json-p1
+  - model: UL2S250
+    name: Shop-Vac UL2S250
+    src: shopvac-parts-list-json-p1
+  - model: STV200-P
+    name: Shop-Vac STV200-P
+    src: shopvac-parts-list-json-p1
+  - model: SSP16-650C
+    name: Shop-Vac SSP16-650C
+    src: shopvac-parts-list-json-p1
+  - model: SSP16-600C
+    name: Shop-Vac SSP16-600C
+    src: shopvac-parts-list-json-p1
+  - model: SSP16-550A
+    name: Shop-Vac SSP16-550A
+    src: shopvac-parts-list-json-p1
+  - model: SS16-SQ550
+    name: Shop-Vac SS16-SQ550
+    src: shopvac-parts-list-json-p1
+  - model: SS16-550A
+    name: Shop-Vac SS16-550A
+    src: shopvac-parts-list-json-p1
+  - model: SS14-550A
+    name: Shop-Vac SS14-550A
+    src: shopvac-parts-list-json-p1
+  - model: SS12-275
+    name: Shop-Vac SS12-275
+    src: shopvac-parts-list-json-p1
+  - model: SS12-250
+    name: Shop-Vac SS12-250
+    src: shopvac-parts-list-json-p1
+  - model: SS11-300A
+    name: Shop-Vac SS11-300A
+    src: shopvac-parts-list-json-p1
+  - model: SQ650
+    name: Shop-Vac SQ650
+    src: shopvac-parts-list-json-p2
+  - model: SP550A
+    name: Shop-Vac SP550A
+    src: shopvac-parts-list-json-p2
+  - model: SMK-SQ650
+    name: Shop-Vac SMK-SQ650
+    src: shopvac-parts-list-json-p2
+  - model: SM16-SQ650
+    name: Shop-Vac SM16-SQ650
+    src: shopvac-parts-list-json-p2
+  - model: SM16-SQ550
+    name: Shop-Vac SM16-SQ550
+    src: shopvac-parts-list-json-p2
+  - model: SM14-500A
+    name: Shop-Vac SM14-500A
+    src: shopvac-parts-list-json-p2
+  - model: SM14-400
+    name: Shop-Vac SM14-400
+    src: shopvac-parts-list-json-p2
+  - model: SM12-300A
+    name: Shop-Vac SM12-300A
+    src: shopvac-parts-list-json-p2
+  - model: SL16-575A
+    name: Shop-Vac SL16-575A
+    src: shopvac-parts-list-json-p2
+  - model: SEP16-600C
+    name: Shop-Vac SEP16-600C
+    src: shopvac-parts-list-json-p2
+  - model: SE16-650C
+    name: Shop-Vac SE16-650C
+    src: shopvac-parts-list-json-p2
+  - model: QXL30ATS
+    name: Shop-Vac QXL30ATS
+    src: shopvac-parts-list-json-p2
+  - model: QXL25ATS
+    name: Shop-Vac QXL25ATS
+    src: shopvac-parts-list-json-p2
+  - model: QULP650
+    name: Shop-Vac QULP650
+    src: shopvac-parts-list-json-p2
+  - model: QULP600
+    name: Shop-Vac QULP600
+    src: shopvac-parts-list-json-p2
+  - model: QUL625
+    name: Shop-Vac QUL625
+    src: shopvac-parts-list-json-p2
+  - model: QUL550
+    name: Shop-Vac QUL550
+    src: shopvac-parts-list-json-p2
+  - model: QSH35
+    name: Shop-Vac QSH35
+    src: shopvac-parts-list-json-p2
+  - model: QSH30
+    name: Shop-Vac QSH30
+    src: shopvac-parts-list-json-p2
+  - model: QPSH300
+    name: Shop-Vac QPSH300
+    src: shopvac-parts-list-json-p2
+  - model: QPMH500
+    name: Shop-Vac QPMH500
+    src: shopvac-parts-list-json-p2
+  - model: QPL625
+    name: Shop-Vac QPL625
+    src: shopvac-parts-list-json-p2
+  - model: QPL50A
+    name: Shop-Vac QPL50A
+    src: shopvac-parts-list-json-p2
+  - model: QPL45
+    name: Shop-Vac QPL45
+    src: shopvac-parts-list-json-p2
+  - model: QPL40
+    name: Shop-Vac QPL40
+    src: shopvac-parts-list-json-p2
+  - model: QLH20ATS
+    name: Shop-Vac QLH20ATS
+    src: shopvac-parts-list-json-p2
+  - model: QL625-IC
+    name: Shop-Vac QL625-IC
+    src: shopvac-parts-list-json-p2
+  - model: QL60ODF
+    name: Shop-Vac QL60ODF
+    src: shopvac-parts-list-json-p2
+  - model: QL60OD
+    name: Shop-Vac QL60OD
+    src: shopvac-parts-list-json-p2
+  - model: QL60CIC
+    name: Shop-Vac QL60CIC
+    src: shopvac-parts-list-json-p2
+  - model: QL60BIC
+    name: Shop-Vac QL60BIC
+    src: shopvac-parts-list-json-p2
+  - model: QL30CIC
+    name: Shop-Vac QL30CIC
+    src: shopvac-parts-list-json-p2
+  - model: QL20ATSP
+    name: Shop-Vac QL20ATSP
+    src: shopvac-parts-list-json-p2
+  - model: QL20ATS
+    name: Shop-Vac QL20ATS
+    src: shopvac-parts-list-json-p2
+  - model: QAS60
+    name: Shop-Vac QAS60
+    src: shopvac-parts-list-json-p2
+  - model: QAMF60
+    name: Shop-Vac QAMF60
+    src: shopvac-parts-list-json-p2
+  - model: QAM70
+    name: Shop-Vac QAM70
+    src: shopvac-parts-list-json-p2
+  - model: QAL80A
+    name: Shop-Vac QAL80A
+    src: shopvac-parts-list-json-p2
+  - model: QAL80
+    name: Shop-Vac QAL80
+    src: shopvac-parts-list-json-p2
+  - model: P14-600B
+    name: Shop-Vac P14-600B
+    src: shopvac-parts-list-json-p2
+  - model: P12S-2S100
+    name: Shop-Vac P12S-2S100
+    src: shopvac-parts-list-json-p2
+  - model: P11S-2S100
+    name: Shop-Vac P11S-2S100
+    src: shopvac-parts-list-json-p2
+  - model: MACS-200D
+    name: Shop-Vac MACS-200D
+    src: shopvac-parts-list-json-p2
+  - model: MAC12-250
+    name: Shop-Vac MAC12-250
+    src: shopvac-parts-list-json-p2
+  - model: MAC12-225D
+    name: Shop-Vac MAC12-225D
+    src: shopvac-parts-list-json-p2
+  - model: MAC12-200D
+    name: Shop-Vac MAC12-200D
+    src: shopvac-parts-list-json-p2
+  - model: MAC11-250
+    name: Shop-Vac MAC11-250
+    src: shopvac-parts-list-json-p2
+  - model: LB550B
+    name: Shop-Vac LB550B
+    src: shopvac-parts-list-json-p2
+  - model: K14-600B
+    name: Shop-Vac K14-600B
+    src: shopvac-parts-list-json-p2
+  - model: K14-550A
+    name: Shop-Vac K14-550A
+    src: shopvac-parts-list-json-p2
+  - model: K14-550
+    name: Shop-Vac K14-550
+    src: shopvac-parts-list-json-p2
+  - model: K14-450
+    name: Shop-Vac K14-450
+    src: shopvac-parts-list-json-p2
+  - model: K14-400
+    name: Shop-Vac K14-400
+    src: shopvac-parts-list-json-p2
+  - model: K12-300A
+    name: Shop-Vac K12-300A
+    src: shopvac-parts-list-json-p2
+  - model: K12-200A
+    name: Shop-Vac K12-200A
+    src: shopvac-parts-list-json-p2
+  - model: K11-300A
+    name: Shop-Vac K11-300A
+    src: shopvac-parts-list-json-p2
+  - model: H96V1800
+    name: Shop-Vac H96V1800
+    src: shopvac-parts-list-json-p2
+  - model: H87S600C
+    name: Shop-Vac H87S600C
+    src: shopvac-parts-list-json-p2
+  - model: H87S500Ar
+    name: Shop-Vac H87S500Ar
+    src: shopvac-parts-list-json-p2
+  - model: H87S450
+    name: Shop-Vac H87S450
+    src: shopvac-parts-list-json-p2
+  - model: EAL18-2S30
+    name: Shop-Vac EAL18-2S30
+    src: shopvac-parts-list-json-p2
+  - model: EAL18-2S25
+    name: Shop-Vac EAL18-2S25
+    src: shopvac-parts-list-json-p2
+  - model: EAL16-SQ65
+    name: Shop-Vac EAL16-SQ65
+    src: shopvac-parts-list-json-p2
+  - model: EAL12-SQ55
+    name: Shop-Vac EAL12-SQ55
+    src: shopvac-parts-list-json-p2
+  - model: E87S450
+    name: Shop-Vac E87S450
+    src: shopvac-parts-list-json-p2
+  - model: E87R250B
+    name: Shop-Vac E87R250B
+    src: shopvac-parts-list-json-p2
+  - model: DUB650C
+    name: Shop-Vac DUB650C
+    src: shopvac-parts-list-json-p2
+  - model: C75A
+    name: Shop-Vac C75A
+    src: shopvac-parts-list-json-p2
+  - model: BP20TS
+    name: Shop-Vac BP20TS
+    src: shopvac-parts-list-json-p2
+  - model: BMB550
+    name: Shop-Vac BMB550
+    src: shopvac-parts-list-json-p2
+  - model: BMB250B
+    name: Shop-Vac BMB250B
+    src: shopvac-parts-list-json-p2
+  - model: BMB250
+    name: Shop-Vac BMB250
+    src: shopvac-parts-list-json-p2
+  - model: BLB650
+    name: Shop-Vac BLB650
+    src: shopvac-parts-list-json-p2
+  - model: BLB600C
+    name: Shop-Vac BLB600C
+    src: shopvac-parts-list-json-p2
+  - model: BLB550
+    name: Shop-Vac BLB550
+    src: shopvac-parts-list-json-p2
+  - model: BLB500
+    name: Shop-Vac BLB500
+    src: shopvac-parts-list-json-p2
+  - model: BLB350
+    name: Shop-Vac BLB350
+    src: shopvac-parts-list-json-p2
+  - model: AM1800A
+    name: Shop-Vac AM1800A
+    src: shopvac-parts-list-json-p2
+  - model: AC235A
+    name: Shop-Vac AC235A
+    src: shopvac-parts-list-json-p2
+  - model: AC235
+    name: Shop-Vac AC235
+    src: shopvac-parts-list-json-p2
+  - model: 991B
+    name: Shop-Vac 991B
+    src: shopvac-parts-list-json-p2
+  - model: 984SR001G
+    name: Shop-Vac 984SR001G
+    src: shopvac-parts-list-json-p2
+  - model: 984SR001
+    name: Shop-Vac 984SR001
+    src: shopvac-parts-list-json-p2
+  - model: 984B
+    name: Shop-Vac 984B
+    src: shopvac-parts-list-json-p2
+  - model: 92M2S250
+    name: Shop-Vac 92M2S250
+    src: shopvac-parts-list-json-p3
+  - model: 92L625A
+    name: Shop-Vac 92L625A
+    src: shopvac-parts-list-json-p3
+  - model: 92L400
+    name: Shop-Vac 92L400
+    src: shopvac-parts-list-json-p3
+  - model: 92L2A300M
+    name: Shop-Vac 92L2A300M
+    src: shopvac-parts-list-json-p3
+  - model: 87P500A
+    name: Shop-Vac 87P500A
+    src: shopvac-parts-list-json-p3
+  - model: 87M300
+    name: Shop-Vac 87M300
+    src: shopvac-parts-list-json-p3
+  - model: 87L650
+    name: Shop-Vac 87L650
+    src: shopvac-parts-list-json-p3
+  - model: 87L600C
+    name: Shop-Vac 87L600C
+    src: shopvac-parts-list-json-p3
+  - model: 87L600
+    name: Shop-Vac 87L600
+    src: shopvac-parts-list-json-p3
+  - model: 87L500A
+    name: Shop-Vac 87L500A
+    src: shopvac-parts-list-json-p3
+  - model: 87L350
+    name: Shop-Vac 87L350
+    src: shopvac-parts-list-json-p3
+  - model: 86ST450
+    name: Shop-Vac 86ST450
+    src: shopvac-parts-list-json-p3
+  - model: 86S250B
+    name: Shop-Vac 86S250B
+    src: shopvac-parts-list-json-p3
+  - model: 86S200
+    name: Shop-Vac 86S200
+    src: shopvac-parts-list-json-p3
+  - model: 86S150
+    name: Shop-Vac 86S150
+    src: shopvac-parts-list-json-p3
+  - model: 86MTSQ550
+    name: Shop-Vac 86MTSQ550
+    src: shopvac-parts-list-json-p3
+  - model: 86MT600C
+    name: Shop-Vac 86MT600C
+    src: shopvac-parts-list-json-p3
+  - model: 86MT550A
+    name: Shop-Vac 86MT550A
+    src: shopvac-parts-list-json-p3
+  - model: 86MT500A
+    name: Shop-Vac 86MT500A
+    src: shopvac-parts-list-json-p3
+  - model: 86M350
+    name: Shop-Vac 86M350
+    src: shopvac-parts-list-json-p3
+  - model: 86M300
+    name: Shop-Vac 86M300
+    src: shopvac-parts-list-json-p3
+  - model: 86M200
+    name: Shop-Vac 86M200
+    src: shopvac-parts-list-json-p3
+  - model: 86L650C
+    name: Shop-Vac 86L650C
+    src: shopvac-parts-list-json-p3
+  - model: 86L650
+    name: Shop-Vac 86L650
+    src: shopvac-parts-list-json-p3
+  - model: 86L550
+    name: Shop-Vac 86L550
+    src: shopvac-parts-list-json-p3
+  - model: 86L500A
+    name: Shop-Vac 86L500A
+    src: shopvac-parts-list-json-p3
+  - model: 86L500
+    name: Shop-Vac 86L500
+    src: shopvac-parts-list-json-p3
+  - model: 86L400
+    name: Shop-Vac 86L400
+    src: shopvac-parts-list-json-p3
+  - model: 86L350
+    name: Shop-Vac 86L350
+    src: shopvac-parts-list-json-p3
+  - model: 86L300
+    name: Shop-Vac 86L300
+    src: shopvac-parts-list-json-p3
+  - model: 86L250B
+    name: Shop-Vac 86L250B
+    src: shopvac-parts-list-json-p3
+  - model: 86L250
+    name: Shop-Vac 86L250
+    src: shopvac-parts-list-json-p3
+  - model: 86EM350
+    name: Shop-Vac 86EM350
+    src: shopvac-parts-list-json-p3
+  - model: 86EM300
+    name: Shop-Vac 86EM300
+    src: shopvac-parts-list-json-p3
+  - model: 85M300
+    name: Shop-Vac 85M300
+    src: shopvac-parts-list-json-p3
+  - model: 85L600
+    name: Shop-Vac 85L600
+    src: shopvac-parts-list-json-p3
+  - model: 85L575
+    name: Shop-Vac 85L575
+    src: shopvac-parts-list-json-p3
+  - model: 85L550
+    name: Shop-Vac 85L550
+    src: shopvac-parts-list-json-p3
+  - model: 85L500
+    name: Shop-Vac 85L500
+    src: shopvac-parts-list-json-p3
+  - model: 85L400
+    name: Shop-Vac 85L400
+    src: shopvac-parts-list-json-p3
+  - model: 85L350
+    name: Shop-Vac 85L350
+    src: shopvac-parts-list-json-p3
+  - model: 85L300
+    name: Shop-Vac 85L300
+    src: shopvac-parts-list-json-p3
+  - model: 85L250B
+    name: Shop-Vac 85L250B
+    src: shopvac-parts-list-json-p3
+  - model: 84M250B
+    name: Shop-Vac 84M250B
+    src: shopvac-parts-list-json-p3
+  - model: 84M250
+    name: Shop-Vac 84M250
+    src: shopvac-parts-list-json-p3
+  - model: 84M200
+    name: Shop-Vac 84M200
+    src: shopvac-parts-list-json-p3
+  - model: 84L450
+    name: Shop-Vac 84L450
+    src: shopvac-parts-list-json-p3
+  - model: 84L400
+    name: Shop-Vac 84L400
+    src: shopvac-parts-list-json-p3
+  - model: 84L350
+    name: Shop-Vac 84L350
+    src: shopvac-parts-list-json-p3
+  - model: 84L300
+    name: Shop-Vac 84L300
+    src: shopvac-parts-list-json-p3
+  - model: 84L250B
+    name: Shop-Vac 84L250B
+    src: shopvac-parts-list-json-p3
+  - model: 84L250
+    name: Shop-Vac 84L250
+    src: shopvac-parts-list-json-p3
+  - model: 84L200
+    name: Shop-Vac 84L200
+    src: shopvac-parts-list-json-p3
+  - model: 84EM200
+    name: Shop-Vac 84EM200
+    src: shopvac-parts-list-json-p3
+  - model: 610B
+    name: Shop-Vac 610B
+    src: shopvac-parts-list-json-p3
+  - model: 4040H
+    name: Shop-Vac 4040H
+    src: shopvac-parts-list-json-p3
+  - model: 4030H
+    name: Shop-Vac 4030H
+    src: shopvac-parts-list-json-p3
+  - model: 4020H
+    name: Shop-Vac 4020H
+    src: shopvac-parts-list-json-p3
+  - model: 3HM300A
+    name: Shop-Vac 3HM300A
+    src: shopvac-parts-list-json-p3
+  - model: 3332.5B
+    name: Shop-Vac 3332.5B
+    src: shopvac-parts-list-json-p3
+  - model: 2TM350A
+    name: Shop-Vac 2TM350A
+    src: shopvac-parts-list-json-p3
+  - model: 2TM250A
+    name: Shop-Vac 2TM250A
+    src: shopvac-parts-list-json-p3
+  - model: 2E200
+    name: Shop-Vac 2E200
+    src: shopvac-parts-list-json-p3
+  - model: 2E150
+    name: Shop-Vac 2E150
+    src: shopvac-parts-list-json-p3
+  - model: 24M2S400
+    name: Shop-Vac 24M2S400
+    src: shopvac-parts-list-json-p3
+  - model: 24LSR002
+    name: Shop-Vac 24LSR002
+    src: shopvac-parts-list-json-p3
+  - model: 24L2S400
+    name: Shop-Vac 24L2S400
+    src: shopvac-parts-list-json-p3
+  - model: 2015A
+    name: Shop-Vac 2015A
+    src: shopvac-parts-list-json-p3
+  - model: 16RTP550A
+    name: Shop-Vac 16RTP550A
+    src: shopvac-parts-list-json-p3
+  - model: 16RT600C
+    name: Shop-Vac 16RT600C
+    src: shopvac-parts-list-json-p3
+  - model: 16RHTSQ650
+    name: Shop-Vac 16RHTSQ650
+    src: shopvac-parts-list-json-p3
+  - model: 14RT400A
+    name: Shop-Vac 14RT400A
+    src: shopvac-parts-list-json-p3
+  - model: 14RT350
+    name: Shop-Vac 14RT350
+    src: shopvac-parts-list-json-p3
+  - model: 14RT300A
+    name: Shop-Vac 14RT300A
+    src: shopvac-parts-list-json-p3
+  - model: 14R300A
+    name: Shop-Vac 14R300A
+    src: shopvac-parts-list-json-p3
+  - model: 14LT400
+    name: Shop-Vac 14LT400
+    src: shopvac-parts-list-json-p3
+  - model: 12S250B
+    name: Shop-Vac 12S250B
+    src: shopvac-parts-list-json-p3
+  - model: 12S200A
+    name: Shop-Vac 12S200A
+    src: shopvac-parts-list-json-p3
+  - model: 12S175A
+    name: Shop-Vac 12S175A
+    src: shopvac-parts-list-json-p3
+  - model: 12B300A
+    name: Shop-Vac 12B300A
+    src: shopvac-parts-list-json-p3
+  - model: 12B300
+    name: Shop-Vac 12B300
+    src: shopvac-parts-list-json-p3
+  - model: 12B275B
+    name: Shop-Vac 12B275B
+    src: shopvac-parts-list-json-p3
+  - model: 12B225A
+    name: Shop-Vac 12B225A
+    src: shopvac-parts-list-json-p3
+  - model: 3334.5
+    name: Shop-Vac 3334.5
+    src: shopvac-parts-list-json-p4
+  - model: '3334'
+    name: Shop-Vac 3334
+    src: shopvac-parts-list-json-p4
+  - model: '3225'
+    name: Shop-Vac 3225
+    src: shopvac-parts-list-json-p4
+  - model: '3150'
+    name: Shop-Vac 3150
+    src: shopvac-parts-list-json-p4
+  - model: '2015'
+    name: Shop-Vac 2015
+    src: shopvac-parts-list-json-p4
+  - model: '2010'
+    name: Shop-Vac 2010
+    src: shopvac-parts-list-json-p4
+  unconfirmed:
+  - Shop-Air drum/floor fans, air circulators (SAIR/WAIR and 119D/149D/2413D-style), mop-bucket/wringer, power-nozzle
+    accessory PN-200, heat guns, pool skimmers, and Shop Sweep push sweepers without Vac in the parts-list title were not added.
+  - Duplicate tank-size rows of a series code already on main (or already added) were not duplicated.
+
+- family: Coverage 3 Wayback OOS shopvac.com SKUs
+  models:
+  - model: '5811600'
+    name: Shop-Vac 16 Gallon 6.5 Peak HP Wet/Dry Utility Vacuum with SVX2
+    src: shopvac-wayback-oos-5811600
+  - model: '5811810'
+    name: Shop-Vac Eagle Eye 18 Gallon 3.0 Peak HP 2-Stage Wet/Dry Vac
+    src: shopvac-wayback-oos-5811810
+  - model: '5982600'
+    name: Shop-Vac 6 Gallon 3.0 Peak HP Wet/Dry Utility Vacuum
+    src: shopvac-wayback-oos-5982600
+  - model: '5982800'
+    name: Shop-Vac 8 Gallon 4.0 Peak HP Wet/Dry Utility Vacuum
+    src: shopvac-wayback-oos-5982800
+  - model: '9258010'
+    name: Shop-Vac 8 Gallon 6.0 Peak HP Industrial Wet/Dry Vac
+    src: shopvac-wayback-oos-9258010
+  - model: '9315011'
+    name: Shop-Vac 12 Gallon 6.0 Peak HP Wet/Dry Vacuum with Detachable Blower
+    src: shopvac-wayback-oos-9315011
+  - model: '9602010'
+    name: Shop-Vac 20 Gallon 6.0 Peak HP Industrial Pump Vac
+    src: shopvac-wayback-oos-9602010
+  - model: '9620400'
+    name: Vac'NVac by Shop-Vac 14 Gallon 5.0 Peak HP Wet/Dry Utility Vacuum
+    src: shopvac-wayback-oos-9620400
+  - model: '9621210'
+    name: Shop-Vac 12 Gallon 6.5 Peak HP Single Stage Professional Wet/Dry Vac
+    src: shopvac-wayback-oos-9621210
+- family: Coverage 3 historic 1x1 (Wayback 2000)
+  models:
+  - model: 201-01
+    name: Shop-Vac 1x1 201-01
+    src: shopvac-wayback-2000-201-01
+  - model: 201-02
+    name: Shop-Vac 1x1 201-02
+    src: shopvac-wayback-2000-201-02
+  - model: 201-06
+    name: Shop-Vac 1x1 201-06
+    src: shopvac-wayback-2000-201-06
+- family: Coverage 3 historic AllAround (Wayback 2000)
+  models:
+  - model: 971-01
+    name: Shop-Vac AllAround 971-01
+    src: shopvac-wayback-2000-971-01
+  - model: 971-02
+    name: Shop-Vac AllAround 971-02
+    src: shopvac-wayback-2000-971-02
+  - model: 971-03
+    name: Shop-Vac AllAround 971-03
+    src: shopvac-wayback-2000-971-03
+  - model: 971-04
+    name: Shop-Vac AllAround 971-04
+    src: shopvac-wayback-2000-971-04
+  - model: 971-05
+    name: Shop-Vac AllAround 971-05
+    src: shopvac-wayback-2000-971-05
+  - model: 971-06
+    name: Shop-Vac AllAround 971-06
+    src: shopvac-wayback-2000-971-06
+- family: Coverage 3 historic Original Series (Wayback 2000)
+  models:
+  - model: 301-01
+    name: Shop-Vac Original 301-01
+    src: shopvac-wayback-2000-301-01
+  - model: 301-02
+    name: Shop-Vac Original 301-02
+    src: shopvac-wayback-2000-301-02
+  - model: 301-03
+    name: Shop-Vac Original 301-03
+    src: shopvac-wayback-2000-301-03
+  - model: 301-04
+    name: Shop-Vac Original 301-04
+    src: shopvac-wayback-2000-301-04
+  - model: 401-01
+    name: Shop-Vac Original 401-01
+    src: shopvac-wayback-2000-401-01
+  - model: 401-02
+    name: Shop-Vac Original 401-02
+    src: shopvac-wayback-2000-401-02
+  - model: 401-03
+    name: Shop-Vac Original 401-03
+    src: shopvac-wayback-2000-401-03
+  - model: 401-04
+    name: Shop-Vac Original 401-04
+    src: shopvac-wayback-2000-401-04
+  - model: 401-05
+    name: Shop-Vac Original 401-05
+    src: shopvac-wayback-2000-401-05
+  - model: 401-06
+    name: Shop-Vac Original 401-06
+    src: shopvac-wayback-2000-401-06
+  - model: 401-07
+    name: Shop-Vac Original 401-07
+    src: shopvac-wayback-2000-401-07
+  - model: 401-08
+    name: Shop-Vac Original 401-08
+    src: shopvac-wayback-2000-401-08
+  - model: 401-09
+    name: Shop-Vac Original 401-09
+    src: shopvac-wayback-2000-401-09
+  - model: 401-10
+    name: Shop-Vac Original 401-10
+    src: shopvac-wayback-2000-401-10
+  - model: 401-11
+    name: Shop-Vac Original 401-11
+    src: shopvac-wayback-2000-401-11
+  - model: 401-12
+    name: Shop-Vac Original 401-12
+    src: shopvac-wayback-2000-401-12
+  - model: 401-13
+    name: Shop-Vac Original 401-13
+    src: shopvac-wayback-2000-401-13
+  - model: 401-14
+    name: Shop-Vac Original 401-14
+    src: shopvac-wayback-2000-401-14
+  - model: 601-01
+    name: Shop-Vac Original 601-01
+    src: shopvac-wayback-2000-601-01
+  - model: 601-02
+    name: Shop-Vac Original 601-02
+    src: shopvac-wayback-2000-601-02
+  - model: 601-03
+    name: Shop-Vac Original 601-03
+    src: shopvac-wayback-2000-601-03
+  - model: 601-04
+    name: Shop-Vac Original 601-04
+    src: shopvac-wayback-2000-601-04
+- family: Coverage 3 historic QSP Pro / OnDemand (Wayback 2000)
+  models:
+  - model: 925-30
+    name: Shop-Vac QSP Pro 925-30
+    src: shopvac-wayback-2000-925-30
+  - model: 925-31
+    name: Shop-Vac QSP Pro 925-31
+    src: shopvac-wayback-2000-925-31
+  - model: 925-32
+    name: Shop-Vac QSP Pro 925-32
+    src: shopvac-wayback-2000-925-32
+  - model: 925-33
+    name: Shop-Vac QSP Pro 925-33
+    src: shopvac-wayback-2000-925-33
+  - model: 925-34
+    name: Shop-Vac QSP Pro 925-34
+    src: shopvac-wayback-2000-925-34
+  - model: 925-35
+    name: Shop-Vac QSP Pro 925-35
+    src: shopvac-wayback-2000-925-35
+  - model: 925-37
+    name: Shop-Vac QSP Pro 925-37
+    src: shopvac-wayback-2000-925-37
+  - model: 925-45
+    name: Shop-Vac QSP Pro 925-45
+    src: shopvac-wayback-2000-925-45
+  - model: 925-64
+    name: Shop-Vac QSP Pro 925-64
+    src: shopvac-wayback-2000-925-64
+  - model: 925-65
+    name: Shop-Vac QSP Pro 925-65
+    src: shopvac-wayback-2000-925-65
+- family: Coverage 3 historic QPV (Wayback 2000)
+  models:
+  - model: 925-91
+    name: Shop-Vac QPV 925-91
+    src: shopvac-wayback-2000-925-91
+  - model: 925-92
+    name: Shop-Vac QPV 925-92
+    src: shopvac-wayback-2000-925-92
+  - model: 925-93
+    name: Shop-Vac QPV 925-93
+    src: shopvac-wayback-2000-925-93
+  - model: 925-94
+    name: Shop-Vac QPV 925-94
+    src: shopvac-wayback-2000-925-94
+  - model: 925-95
+    name: Shop-Vac QPV 925-95
+    src: shopvac-wayback-2000-925-95
+  - model: 925-96
+    name: Shop-Vac QPV 925-96
+    src: shopvac-wayback-2000-925-96
+  - model: 925-97
+    name: Shop-Vac QPV 925-97
+    src: shopvac-wayback-2000-925-97
+  - model: 925-98
+    name: Shop-Vac QPV 925-98
+    src: shopvac-wayback-2000-925-98
+  - model: 925-99
+    name: Shop-Vac QPV 925-99
+    src: shopvac-wayback-2000-925-99
+- family: Coverage 3 historic BullDog (Wayback 2000)
+  models:
+  - model: 925-86
+    name: Shop-Vac BullDog 925-86
+    src: shopvac-wayback-2000-925-86
+  - model: 971-15
+    name: Shop-Vac BullDog 971-15
+    src: shopvac-wayback-2000-bulldog-index
+- family: Coverage 3 historic Industrial Automotive (Wayback 2000)
+  models:
+  - model: 925-18
+    name: Shop-Vac 925-18
+    src: shopvac-wayback-2000-industrial-index
+  - model: 925-19
+    name: Shop-Vac 925-19
+    src: shopvac-wayback-2000-industrial-index
+- family: Historic product lines (Wayback 2000)
+  models: []
+  unconfirmed:
+  - Coverage 3 filed discrete 2000 catalog numbers from OEM info pages (1x1 201-01/02/06; AllAround 971-01..06; Original
+    301-01..04, 401-01..14, 601-01..04; QSP Pro 925-30/31/32/33/34/35/37/45/64/65; QPV 925-91..99; BullDog 925-86 and
+    971-15; Industrial Automotive 925-18/19). QSP 925-52..72 skipped — already filed as shopvac-qsp92552 etc.
+  - Remaining 2000 index names without a discrete model/SKU string in the archived snapshot (Pro Series, OnDemandVac
+    family names, Original 505/707/808/870 series) still not added as Tier C rows.
+  - 2000 PDF catalogs (allaround.pdf, qpv.pdf HTTP 599; qsp.pdf 404) not retrieved; not used.
+- family: FCC filings
+  models: []
+  unconfirmed:
+  - fccid.io 'Shop-Vac vacuum' search returned HTTP 403 HostBlocked this run (not bypassed). Coverage 1 already recorded
+    radio accessories (e.g. smart remote SV5430180C), not a vacuum model catalog; not used for Tier C rows.
+- family: Retailer / blocked sources
+  models: []
+  unconfirmed:
+  - Amazon.com search listing titles were used in Coverage 2 for five numeric SKUs (5430114, 5430194, 5801411, 5920588,
+    5989400) as discovery only; listing horsepower/gallon wording was not copied as specs.
+  - Amazon slug 5989300 is the storefront URL of existing 5989305, not a distinct SKU — not added.
+  - CPSC search is Disallow in robots.txt — not fetched.
+  - ManualsLib Shop-Vac vacuum-cleaner index returned HTTP 403 HostBlocked this run — not bypassed; Coverage 1 cache remains.
+- family: Coverage 4 live shopvac.com SKU
+  models:
+  - model: '5430445'
+    name: Shop-Vac 12 Gallon 5.5 Peak HP 3-in-1 Detachable Leaf Blower
+    src: shopvac-5430445-pdp-20261113
+  unconfirmed:
+  - Pet brush accessory SKU 5430575 (no vacuum in title) still excluded
+  - Remaining live products.json SKUs that are filters, air movers, pool sweeps, fans, heat guns, or chippers still excluded
+- family: Coverage 5 Wayback OOS shopvac.com SKUs
+  models:
+  - model: '5987100'
+    name: Shop-Vac 8 Gallon 3.5 Peak HP High Performance Wet/Dry Vacuum
+    src: shopvac-wayback-oos-5987100
+  - model: '9593406'
+    name: Shop-Vac 16 Gallon 3.0 Peak HP Contractor Series Wet/Dry Vacuum
+    src: shopvac-wayback-oos-9593406
+  - model: '5982505'
+    name: Shop-Vac 5 Gallon 2.0 Peak HP Wet/Dry Utility Vacuum
+    src: shopvac-wayback-oos-5982505
+  unconfirmed:
+  - 'copy-of-5902800 archived URL prints Item: #5989405 (already filed); 5902800 is not a distinct SKU'
+  - 'ultra-quiet-12-gallon-4-5 handle prints Item: #5430098 (already filed)'
+  - 'copy-of 8-gallon-4-5 utility handle prints Item: #5922805 (already filed)'
+- family: Coverage 5 historic 2000 Mighty Mini / Blower / OnDemand
+  models:
+  - model: 115-00-6
+    name: Shop-Vac Mighty Mini Plus 115-00-6
+    src: shopvac-wayback-2000-buy-mini
+  - model: 333-32
+    name: Shop-Vac 333-32 6 Gallon 2.0 HP Blower Vac
+    src: shopvac-wayback-2000-buy-blower
+  - model: 333-33
+    name: Shop-Vac 333-33 10 Gallon 2.0 HP Blower Vac
+    src: shopvac-wayback-2000-buy-blower
+  - model: 333-34
+    name: Shop-Vac 333-34 12 Gallon 2.0 HP Blower Vac
+    src: shopvac-wayback-2000-buy-blower
+  - model: 985-64
+    name: Shop-Vac 985-64 8 Gallon On Demand
+    src: shopvac-wayback-2000-buy-ondemand
+  unconfirmed:
+  - 333-34 vs parts-list 3334 / 333 Series — no exact-model proof they are the same machine
+  - 985-64 vs already-filed QSP Pro / OnDemand 925-64 — no exact-model proof they are the same machine
+  - OnDemand index 000-00 placeholder skipped
+- family: Coverage 5 eVacuumsandmore parts-diagram series
+  models:
+  - model: 8045A
+    name: Shop-Vac 8045A
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: 464D
+    name: Shop-Vac 464D
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: 950A
+    name: Shop-Vac 950A
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: 984A
+    name: Shop-Vac 984A
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QL20TS
+    name: Shop-Vac QL20TS
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QMH45A
+    name: Shop-Vac QMH45A
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QPS35
+    name: Shop-Vac QPS35
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QPV10.5B
+    name: Shop-Vac QPV10.5B
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QS20A
+    name: Shop-Vac QS20A
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QS30A
+    name: Shop-Vac QS30A
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: 305A
+    name: Shop-Vac 305A
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: SV500
+    name: Shop-Vac SV500
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: SV700
+    name: Shop-Vac SV700
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: 852B
+    name: Shop-Vac 852B
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: 86L500C
+    name: Shop-Vac 86L500C
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QL600D
+    name: Shop-Vac QL600D
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  - model: QL600DF
+    name: Shop-Vac QL600DF
+    src: shopvac-evacuumsandmore-parts-diagrams-20261118
+  unconfirmed:
+  - 1560300 mop bucket with wringer, PN-200 power nozzle for stick vac, 405EDI Shop Sweep, and MV35 mulcher not added
+  - 86L500C vs already-filed 86L500, 950A vs 950B, 984A vs 984 — no exact-model proof they are the same machine
+excluded:
+- Existing wiki pages shopvac-ss11 / shopvac-ss14 / shopvac-ss16 (series codes SS11/SS14/SS16) not duplicated.
+- shopvac.com accessories, filters, hoses, bags, nozzles, adapters, replacement brushes, air movers, fans, heat guns, spin
+  scrubbers, pool skimmers, leaf-blower-only SKUs, Shop-Air products, mop buckets, power-nozzle accessories, and Shop Sweep
+  push sweepers without Vac in the title excluded. Unique vacuum series codes from OEM Parts List collection JSON were added
+  as Coverage 2 stubs (type unknown).
+- Pet brush accessory SKU 5430575 (no vacuum in title) excluded.
+- 'Coverage 4: SKU 5430445 promoted from the live product page (Item: #5430445 plus Wet Dry Vacs / converts the vacuum); no longer excluded on title-only leaf-blower wording.'
+- ManualsLib Air Cleaner / Blower / Dryer / Fan / Heating System / Other (Shop-Sweep) categories excluded from the vacuum checklist.
+- Vacmaster / Cleva Vacmaster collection not claimed as Shop-Vac (separate brand lane).
+- Retailer specs never used as validated specs; Amazon listing titles used for five SKUs as discovery only.
+- Coverage 3: video-page SKUs SV5430116/0106/0203/0186/0107/0738/0743/0731 skipped (Product Video pages, not proven vacuums).
+- Coverage 3: aftermarket Amazon filter-fitment SKUs skipped (not Shop-Vac vacuum listings).
+- 'Coverage 3: BP20TS catalog number 285-00-10 not added as a separate page. Coverage 5 aliased 285-00-10 onto shopvac-bp20ts from the 2000 OEM Backpack Vac info page (Catalog Number: 285-00-10).'
+- Coverage 3: Industrial Pump Vac 9602010 filed type unknown (Industrial/Pump Vac does not imply wet/dry).
+- Coverage 3: live shopvac.com products.json 2026-11-07 re-read found no new machine SKUs beyond coverage 1/2.
+- Coverage 5: live shopvac.com products.json 2026-11-18 recapture found no new whole-machine SKUs. 103-00 Portable Air Cleaner and 801-75 Sawdust Collection System (2000 AMS) excluded as non-vacuums. Spinner/air-mover/chipper/pool leftovers still excluded.
+- 5430666 is a clothes steamer with suction for ironing. See reports/not-vacuums.csv.

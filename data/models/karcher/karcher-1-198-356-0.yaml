@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: karcher-1-198-356-0
+brand: karcher
+name: Kärcher CVH 3 Plus Filter 1.198-356.0
+model_number:
+  v: 1.198-356.0
+  src: karcher-pi-11983560-20261211
+  loc: line 8
+  quote: Order no.                                      1.198-356.0
+  conf: high
+type: handheld
+type_basis:
+  v: handheld vacuum cleaner
+  src: karcher-pi-11983560-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                      1.198-356.0
+  conf: high
+family: karcher-1-198-356-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-11983560
+- karcher-pi-11983560-20261211
+specs:
+  voltage_v:
+    v: '7.2'
+    unit: V
+    src: karcher-pi-11983560-20261211
+    loc: line 29
+    quote: Battery voltage                     V          7.2
+    conf: high
+  motor_power_w:
+    v: '70'
+    unit: W
+    src: karcher-pi-11983560-20261211
+    loc: line 23
+    quote: Rated input power                   W          max. 70                  Parking station with charging unit
+    conf: high
+    note: "Maximum."
+  weight_kg:
+    v: '0.6'
+    unit: kg
+    src: karcher-pi-11983560-20261211
+    loc: line 42
+    quote: Weight without accessories          kg         0.6
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 330 × 76 × 76
+    unit: mm
+    src: karcher-pi-11983560-20261211
+    loc: line 44
+    quote: Dimensions (L × W × H)              mm         330 × 76 × 76
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: karcher-pi-11983560-20261211
+    loc: line 27
+    quote: Battery type                                   Lithium-ion battery
+    conf: high
+  filtration:
+    v: HEPA filter
+    src: karcher-pi-11983560-20261211
+    loc: line 21
+    quote: 'Container                           ml         150                      HEPA filter type: HEPA filter (EN 1822:1998)'
+    conf: high
+  dust_cup_capacity:
+    src: karcher-pi-11983560-20261211
+    loc: line 21
+    quote: 'Container                           ml         150                      HEPA filter type: HEPA filter (EN 1822:1998)'
+    v: '150'
+    conf: high
+    unit: mL
+  runtime_min:
+    src: karcher-pi-11983560-20261211
+    loc: line 24
+    quote: Runtime min. mode                   min        20
+    v: '20'
+    conf: high
+    unit: min
+    note: Minimum power mode.
+status: stub
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: karcher-pi-11983560-20261211
+    loc: line 21
+    quote: 'Container                           ml         150                      HEPA filter type: HEPA filter (EN 1822:1998)'
+    v: HEPA filter
+    conf: high

@@ -1,0 +1,135 @@
+kind: model
+id: tineco-go-h2o-hammerhead-extreme
+brand: tineco
+family: tineco-go-h2o-hammerhead-extreme-series
+name: Tineco GO H2O HammerHead Extreme
+model_number:
+  v: GO H2O HammerHead Extreme
+  src: tineco-p4-go-h2o-hammerhead-extreme-series
+  loc: line 1
+  quote: '    GO H2O HammerHead Extreme series'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Cordless Floor Washer
+  src: tineco-p4-go-h2o-hammerhead-extreme-series
+  loc: lines 1 and 2
+  quote: '    GO H2O HammerHead Extreme series'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 2000mAh
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 297
+    quote: '   Voltage                             25.2V    2000mAh Li-ion'
+    conf: high
+  motor_power_w:
+    v: '170'
+    unit: W
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 299
+    quote: '   Rated Power                         170W'
+    conf: high
+  charge_time_h:
+    v: 3-3.5
+    unit: h
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 301
+    quote: '   Charging Time                       3-3.5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '1.0'
+    unit: L
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 303
+    quote: '   CWT Capacity                        1.0L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 305
+    quote: '   DWT Capacity                        0.8L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 297
+    quote: '   Voltage                             25.2V    2000mAh Li-ion'
+    v: '25.2'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 405
+    quote: '                                Dry filter and filter net can block large particles and'
+    v: Dry filter
+    conf: high
+  interval:
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 409
+    quote: '                                * Replace every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 405
+    quote: '                                Dry filter and filter net can block large particles and'
+    v: filter net
+    conf: high
+parts:
+- name: Charging dock
+  category: electrical
+  replacement_name:
+    v: charger dock AA2542B
+    src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 317
+    quote: '*For use only with charger dock AA2542B.'
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery flat or not seated
+    fix: Charge / reseat the battery.
+  refs:
+  - src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 724
+    quote: '                           Battery low                               Charge the appliance, or restart'
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.19).
+  refs:
+  - src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 704
+    quote: '                           Auto protection for overheating'
+maintenance:
+- task: Maintain the dry filter
+  steps:
+  - Lift the filter out by the recesses at the sides. Rinse under running water and let the parts dry completely before refitting them to the dirty tank lid. Replace the filter every six months.
+  refs:
+  - src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 407
+    quote: '                                * Please install the dry filter before use, or it may lead to weak'
+  - src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 409
+    quote: '                                * Replace every 6 months.'
+  - src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 640
+    quote: • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and
+  - src: tineco-p4-go-h2o-hammerhead-extreme-series
+    loc: line 641
+    quote: '  must be completely dry before recombining with the lid of the DWT.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-go-h2o-hammerhead-extreme-series
+status: partial

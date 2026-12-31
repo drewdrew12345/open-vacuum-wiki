@@ -1,0 +1,91 @@
+kind: model
+tier: A
+id: bissell-35151
+brand: bissell
+name: BISSELL Crosswave Hydrosteam Plus Multi Surface Wet Dry Vac 35151
+model_number:
+  v: '35151'
+  src: bissell-wayback-35151-20250714
+  quote: Model No. 35151
+  conf: high
+  loc: line 18
+type: wet_clean
+type_basis:
+  v: Wet Dry Vac
+  src: bissell-wayback-35151-20250714
+  loc: line 18, title and line 33
+  quote: Model No. 35151
+  conf: high
+subtype: wet_dry_hard_floor
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-35151-20250714
+- bissell-35151-guide-20261229-12
+status: stub
+family: bissell-35151-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wayback-35151-20250714
+    loc: lines 45 and 46, model line 55
+    quote: Power Cord Length 25'
+    conf: high
+  dirty_tank_capacity:
+    v: '17'
+    unit: oz
+    src: bissell-wayback-35151-20250714
+    loc: lines 63 and 64, model line 55
+    quote: Dirty Tank Capacity 17 oz.
+    conf: high
+  clean_tank_capacity:
+    v: '28'
+    unit: oz
+    src: bissell-wayback-35151-20250714
+    loc: lines 67 and 68, model line 55
+    quote: Clean Tank Capacity 28 oz.
+    conf: high
+  weight_lb:
+    v: '12.5'
+    unit: lb
+    src: bissell-wayback-35151-20250714
+    loc: lines 74 and 75, model line 55
+    quote: Weight 12.5 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: bissell-35151-guide-20261229-12
+    loc: line 370
+    quote: ' 4. Remove filter from lid. Open               5. Wash filter in warm water                  6. Rinse the bottom of the tank'
+    v: filter
+    conf: high
+maintenance:
+- task: Wash the filter after each use
+  steps:
+  - Unplug the machine. Take the filter out of the lid and clear the screen. Wash the filter with warm water and mild detergent. Leave the parts to air-dry for 24 hours before using the machine again.
+  refs:
+  - src: bissell-35151-guide-20261229-12
+    loc: line 59
+    quote: • Do not leave appliance when it is plugged in. Unplug from outlet when     gasoline, kerosene, etc.) or use in areas where they may be present.
+  - src: bissell-35151-guide-20261229-12
+    loc: line 60
+    quote: '  not in use and before servicing.                                        • Do not pick up anything that is burning or smoking, such as cigarettes,'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 370
+    quote: ' 4. Remove filter from lid. Open               5. Wash filter in warm water                  6. Rinse the bottom of the tank'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 371
+    quote: ' screen and remove debris.                     and mild detergent. Clean                     cover to remove wet debris.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 372
+    quote: '                                               and dry filter after each use.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 378
+    quote: ' 7. Let parts air dry for 24                   8. Reinstall brush roll following             9. Insert bottom of tank first.'
+  - src: bissell-35151-guide-20261229-12
+    loc: line 379
+    quote: ' hours before next use.                        steps on page 3. Reinstall filter,            Pivot top toward the machine'

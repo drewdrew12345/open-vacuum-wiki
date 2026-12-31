@@ -1,0 +1,66 @@
+kind: model
+tier: A
+id: vacmaster-vza306p
+brand: vacmaster
+name: Vacmaster VZA306P
+model_number:
+  v: VZA306P
+  src: vacmaster-vza306p-oem-20261211
+  quote: '                 VZA306P 0201'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '3'
+    src: vacmaster-vza306p-oem-20261211
+    loc: line 10
+    quote: '                   3 Gallon'
+    conf: high
+    unit: gal
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-operator-manuals-wayback
+- vacmaster-vza306p-oem-20261211
+status: stub
+family: vacmaster-vza306p-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    src: vacmaster-vza306p-oem-20261211
+    loc: line 499
+    quote: '  2      551590102                  HEPA filter            1.0'
+    v: '551590102'
+    conf: high
+- kind: filter
+  name: Pre-Filter Assembly
+  part_number:
+    src: vacmaster-vza306p-oem-20261211
+    loc: line 502
+    quote: '  5      551590105             Pre-Filter Assembly         1.0'
+    v: '551590105'
+    conf: high
+- kind: bag
+  name: Dust Collection Bag
+  part_number:
+    src: vacmaster-vza306p-oem-20261211
+    loc: line 512
+    quote: ' 15      551590111            Dust Collection Bag          5.0'
+    v: '551590111'
+    conf: high
+    note: The parts list gives a quantity of five. The number does not specify the retail pack size.
+maintenance:
+- task: Dry the pre-filter
+  steps:
+  - Avoid scrubbing or brushing the pre-filter. Air-dry for 24 hours and never reinstall it damp.
+  refs:
+  - src: vacmaster-vza306p-oem-20261211
+    loc: line 366
+    quote: '   with clean water. Do not scrub or brush the pre-filter. Allow the pre-filter to air dry for 24 hours'
+  - src: vacmaster-vza306p-oem-20261211
+    loc: line 367
+    quote: '   before re-installing. DO NOT install pre-filter if it is damp, or it will damage the machine.'

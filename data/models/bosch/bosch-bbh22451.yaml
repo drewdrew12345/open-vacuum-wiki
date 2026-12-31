@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: bosch-bbh22451
+brand: bosch
+name: Bosch BBH22451
+model_number:
+  v: BBH22451
+  src: bosch-bbh22451-spec-fr-20261211
+  loc: line 33
+  quote: BBH22451
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbh22451-spec-fr-20261211
+  loc: lines 33 and 5
+  quote: BBH22451
+  conf: high
+specs:
+  weight_kg:
+    v: 3.2
+    unit: kg
+    src: bosch-bbh22451-spec-fr-20261211
+    loc: line 60
+    quote: '- Poids net : 3,2 kg'
+    conf: high
+  voltage_v:
+    v: '24'
+    unit: V
+    conf: high
+    quote: '- Voltage : 24 V'
+    src: bosch-bbh22451-spec-fr-20261211
+    loc: line 44
+  runtime_min:
+    v: '50'
+    unit: min
+    conf: high
+    quote: '- Grande autonomie : jusqu''à 50 min'
+    src: bosch-bbh22451-spec-fr-20261211
+    loc: line 46
+  dust_cup_capacity:
+    v: '0.3'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.3 l'
+    src: bosch-bbh22451-spec-fr-20261211
+    loc: line 52
+  battery:
+    src: bosch-bbh22451-spec-fr-20261211
+    loc: line 45
+    quote: '- Batteries NiMH longue durée'
+    v: NiMH
+    conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p6
+- bosch-bbh22451-spec-fr-20261211
+status: stub
+family: bosch-bbh22451-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bbh22451-spec-fr-20261211
+    loc: line 54
+    quote: '- Filtre lavable'
+    v: Filtre lavable
+    conf: high

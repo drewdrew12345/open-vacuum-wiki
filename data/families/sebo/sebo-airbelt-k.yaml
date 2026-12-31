@@ -1,0 +1,240 @@
+kind: family
+id: sebo-airbelt-k
+brand: sebo
+name: SEBO AIRBELT K
+type: canister
+years: null
+summary: Mid-size canister. K3 Premium uses the ET-1 power head; K2 Turbo an air turbo head; K2 Kombi a combination nozzle.
+models:
+- sebo-airbelt-k2-turbo
+- sebo-airbelt-k2-kombi
+- sebo-airbelt-k3-premium
+covered_model_numbers:
+- v: 9678AM
+  src: sebo-k-parts
+  loc: p.1
+  quote: '#9678AM AIRBELT K2 Turbo - Black Cherry (USA)'
+  conf: high
+- v: 9677FC
+  src: sebo-k-parts
+  loc: p.1
+  quote: '#9677FC AIRBELT K2 Kombi - White (Canada)'
+  conf: high
+- v: 90687AM
+  src: sebo-k-parts
+  loc: p.2
+  quote: '#90687AM AIRBELT K3 Premium - Red (USA)'
+  conf: high
+specs:
+  motor_power_w:
+    v: 1250
+    unit: W
+    src: sebo-k-manual
+    loc: p.2
+    quote: Vacuum motor 1250 watts (10.6 amps)
+    conf: high
+  water_lift_in:
+    v: 95
+    unit: in
+    src: sebo-k-manual
+    loc: p.2
+    quote: Water lift (at motor) 95 inches
+    conf: high
+  airflow_cfm:
+    v: 120
+    unit: CFM
+    src: sebo-k-manual
+    loc: p.2
+    quote: Airflow (at motor) 120 CFM
+    conf: high
+  bag_capacity:
+    v: '.8'
+    unit: gal
+    src: sebo-k-manual
+    loc: p.2
+    quote: Filter bag capacity .8 gallons
+    conf: high
+  sound_dba:
+    v: 63
+    unit: dBA
+    src: sebo-k-manual
+    loc: p.2
+    quote: Sound level 63 dBA
+    conf: high
+  weight_lb:
+    v: 12
+    unit: lb
+    src: sebo-k-manual
+    loc: p.2
+    quote: Body weight 12 lbs.
+    conf: high
+  cord_length_ft:
+    v: 25
+    unit: ft
+    src: sebo-k-manual
+    loc: p.2
+    quote: Cord length 25 feet
+    conf: high
+  operating_radius_ft:
+    v: 37
+    unit: ft
+    src: sebo-k-manual
+    loc: p.2
+    quote: Range 37 feet
+    conf: high
+consumables:
+- kind: bag
+  name: AeraPure filter bag (K)
+  type_code: null
+  bag_type: sebo-k-bag
+  part_number:
+    v: 6629AM
+    src: sebo-k-manual
+    loc: p.13
+    quote: 'Part #6629AM'
+    conf: high
+  interval: null
+- kind: filter
+  name: K filter set (exhaust filter + pre-motor microfilter)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: 6696AM
+    src: sebo-k-manual
+    loc: p.13
+    quote: 'Part #6696AM'
+    conf: high
+  interval:
+    v: 10 to 20 bags
+    src: sebo-k-manual
+    loc: p.13
+    quote: After 10 to 20 bags have been used, change the pre-motor microfilter (52).
+    conf: high
+parts:
+- name: Vac motor 1250W includes motor
+  category: motor
+  part_number:
+    v: 6631ER
+    src: sebo-k-parts
+    loc: p.1
+    quote: 6631ER Vac motor 1250W includes motor
+    conf: high
+- name: Cord reel with lever & leaf spring
+  category: cord
+  part_number:
+    v: 665603E
+    src: sebo-k-parts
+    loc: p.1
+    quote: 665603E Cord reel w/lever & leaf spring (12&13)
+    conf: high
+- name: 7’ hose w/couplings & handle K2
+  category: hose
+  part_number:
+    v: 6447GS
+    src: sebo-k-parts
+    loc: p.1
+    quote: 6447GS 7’ hose w/couplings & handle K2
+    conf: high
+- name: AeraPure filter bag
+  category: bag
+  part_number:
+    v: 6629AM
+    src: sebo-k-parts
+    loc: p.1
+    quote: 6629AM AeraPure™ filter bag
+    conf: high
+- name: Pre-motor microfilter & exhaust
+  category: filter
+  part_number:
+    v: 6696AM
+    src: sebo-k-parts
+    loc: p.1
+    quote: 6696AM Pre-motor microfilter & exhaust
+    conf: high
+- name: K Service Box (8 bags + exhaust filter + pre-motor microfilter)
+  category: bag
+  part_number:
+    v: 6695AM
+    src: sebo-k-manual
+    loc: p.13
+    quote: 'a Pre-motor Microfilter Part #6695AM'
+    conf: high
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: sebo-hose-handle
+  wand_to_tool: sebo-wand-tool
+  power_nozzle_connection: null
+  notes: OEM documents give no hose/wand diameters; cross-brand fit is unverified until measured.
+issues:
+- symptom: Won't turn on
+  causes:
+  - cause: Telescopic tube not inserted properly (the switch circuit runs through it)
+    fix: Re-insert the tube fully into the hose handle.
+  - cause: Dead outlet or worn cord
+    fix: Try another outlet; replace the cord if worn.
+  refs:
+  - src: sebo-k-manual
+    loc: p.15
+    quote: Does not turn on 1. Telescopic tube not inserted properly.
+- symptom: Bag-full/clog light on, machine may shut off
+  causes:
+  - cause: Full bag
+    fix: Fit a new bag. Check the indicator at full power only; it misreads at low power.
+  - cause: Clog in hose, tube, head or bag inlet
+    fix: Clear the clog, starting with the hose.
+  - cause: Dirty exhaust or pre-motor filter
+    fix: Replace the filter(s).
+  refs:
+  - src: sebo-k-manual
+    loc: p.15
+    quote: Bag full or clog light on 1. Bag full.
+  - src: sebo-k-manual
+    loc: p.13
+    quote: works correctly only at full power
+maintenance:
+- task: Change the bag
+  interval: null
+  parts_needed:
+  - 6629AM
+  steps:
+  - Stand the canister upright, press the release catch and lower the bag cover.
+  - Slide the green sealing plate out and cap the bag.
+  - Push a new plate into the holder slots until it locks; close the cover.
+  refs:
+  - src: sebo-k-manual
+    loc: p.13
+    quote: Changing the Filter Bag - Figure 17
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - 6696AM
+  steps:
+  - Lay the canister flat; lift the catch in the upholstery-nozzle recess and remove the printed top cover.
+  - Pull the filter out by its handle and fit the new one, handle toward the nozzle recess.
+  - Hook the cover tabs in and snap it down.
+  refs:
+  - src: sebo-k-manual
+    loc: p.13
+    quote: Changing the Exhaust Filter - Figure 18
+- task: Replace the pre-motor microfilter
+  interval:
+    v: 10 to 20 bags
+    src: sebo-k-manual
+    loc: p.13
+    quote: After 10 to 20 bags have been used, change the pre-motor microfilter (52).
+    conf: high
+  parts_needed:
+  - 6696AM
+  steps:
+  - Open the bag cover and remove the bag.
+  - Slide the inner cover up and out, swap the filter.
+  - Refit cover and bag, close until it snaps.
+  refs:
+  - src: sebo-k-manual
+    loc: p.13
+    quote: Changing the Pre-motor Microfilter - Figures 17 &19
+sources:
+- sebo-k-manual
+- sebo-k-parts
+status: full

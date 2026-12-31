@@ -1,0 +1,85 @@
+kind: model
+tier: B
+id: dreame-aero-ultra-steam
+brand: dreame
+name: Dreame Aero Ultra Steam
+model_number:
+  v: Aero Ultra Steam
+  src: dreame-auto-aero-ultra-steam
+  loc: og:title
+  quote: 'title: Dreame Aero Ultra Steam Wet Dry Vacuum'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry Vacuum
+  src: dreame-auto-aero-ultra-steam
+  loc: og:title
+  quote: 'title: Dreame Aero Ultra Steam Wet Dry Vacuum'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+specs:
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-auto-aero-ultra-steam
+    loc: spec table
+    quote: 'Charging Time: 4 Hours'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  runtime_min:
+    v: '100'
+    unit: min
+    src: dreame-auto-aero-ultra-steam
+    loc: spec table
+    quote: 'Max Floor Washing Time: 100min (Eco Mode) | 30min (Hot Water/Steam Mode)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: Eco mode; the page gives 30 min in Hot Water/Steam mode
+listed_attributes:
+- label: Rated Power
+  value: 400W
+- label: Main Body
+  value: 6.5kg
+- label: Dimension (Main Body)
+  value: 275 x 265 x 1,180mm
+- label: Dimension (with Charging Base)
+  value: 357 x 317 x 1,242mm
+- label: Suction Power
+  value: 30kPa
+- label: Max Floor Washing Time
+  value: 100min (Eco Mode) | 30min (Hot Water/Steam Mode)
+- label: Floor Washing Modes
+  value: Steam, Hot Water, Smart, Eco, Suction
+- label: Cleaning Solution Box
+  value: 100ml
+- label: Dirt Detection
+  value: Yes (Multispectral Sensor)
+- label: Suction Power
+  value: 30,000Pa
+- label: Suction Modes
+  value: Smart/Steam/ Suction/ Hot Water/ Eco/FoamWash
+- label: Ultra-Slim Lie-Flat
+  value: √ (3.88in)
+- label: Brush Wash
+  value: 392℉ Steam + 203℉ Hot Wash
+- label: Drying
+  value: 203℉ High-Heat Drying
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Aero Ultra Steam
+sources:
+- dreame-auto-aero-ultra-steam
+- dreame-browser-aero-ultra-steam-wet-dry-vacuum-20261105
+status: stub

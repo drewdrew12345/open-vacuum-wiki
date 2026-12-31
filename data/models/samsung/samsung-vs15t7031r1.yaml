@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: samsung-vs15t7031r1
+brand: samsung
+family: samsung-jet-70-turbo
+name: Samsung Jet 70 Turbo VS15T7031R1
+model_number:
+  v: VS15T7031R1
+  src: samsung-fr-vs15t7031r1-20261121
+  loc: product heading
+  quote: Aspirateur balai Jet 70 turbo Menthe Samsung - VS15T7031R1
+  conf: high
+  note: Product heading on Samsung's page for this model. The line also names the form.
+aliases:
+- v: VS15T7031R1/EF
+  src: samsung-fr-vs15t7031r1-20261121
+  loc: product sku
+  quote: VS15T7031R1/EF
+  conf: high
+  note: France suffix printed on the product ratings line.
+type: stick
+type_basis:
+  v: Aspirateur balai
+  src: samsung-fr-vs15t7031r1-20261121
+  loc: product heading
+  quote: Aspirateur balai Jet 70 turbo Menthe Samsung - VS15T7031R1
+  conf: high
+  note: Samsung France's heading names this model and Aspirateur balai on one line. A balai is a stick, not a handheld. Puissance
+    d'aspiration on this page is 150 AW, a different row from max consumption, and is not stored.
+region: FR
+specs:
+  motor_power_w:
+    v: '410'
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: 410 W
+    conf: high
+    note: Puissance de consommation maximale value line. Autonomie is printed as three rows (5, 20 and 40 min), so no single
+      runtime is stored.
+    unit: W
+  sound_dba:
+    v: '86'
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: 86 dBA
+    conf: high
+    note: Noise level value line. Suction power is a different row and is not stored as motor power.
+    unit: dBA
+  dust_cup_capacity:
+    v: '0.8'
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: 0.8 L
+    conf: high
+    note: Dustbin capacity value line.
+    unit: L
+  battery:
+    v: Li-ion
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: Li-ion
+    conf: high
+    note: Type de batterie value line.
+  voltage_v:
+    v: '21.6'
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: 21.6 V
+    conf: high
+    note: Battery voltage value line. Charging time is printed in minutes and is not converted into hours.
+    unit: V
+  weight_kg:
+    v: '2.6'
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: 2.6 kg
+    conf: high
+    note: Poids net value line. Poids emballé 4.9 kg is a different row.
+    unit: kg
+  dimensions:
+    v: 250X1123X215 mm
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: 250X1123X215 mm
+    conf: high
+    note: Dimensions du produit value line. The row does not name the axes.
+  filtration:
+    v: Multicouches
+    src: samsung-fr-vs15t7031r1-20261121
+    loc: Specifications
+    quote: Multicouches
+    conf: high
+    note: Filtration value line.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- samsung-fr-vs15t7031r1-20261121
+- samsung-manua-ls-vacuum-cleaners
+status: partial

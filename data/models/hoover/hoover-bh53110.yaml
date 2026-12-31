@@ -1,0 +1,77 @@
+kind: model
+id: hoover-bh53110
+brand: hoover
+family: hoover-fusion-cordless
+name: Hoover FUSION cordless stick vacuum BH53110
+model_number:
+  v: BH53110
+  src: hoover-bh53110-manual
+  loc: line 188
+  quote: '                      BH53110/CDI'
+  conf: high
+type: stick
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Filter
+  type_code: null
+  bag_type: null
+  interval: null
+  part_number:
+    src: hoover-bh53110-manual
+    loc: line 12
+    quote: '          Filter: 440011434'
+    v: '440011434'
+    conf: high
+parts:
+- category: battery
+  name: Compatible battery
+  part_number:
+    src: hoover-bh53110-manual
+    loc: line 13
+    quote: '          Battery: BH04000, BH04010, BH04020'
+    v: BH04000
+    conf: high
+- category: battery
+  name: Compatible battery
+  part_number:
+    src: hoover-bh53110-manual
+    loc: line 13
+    quote: '          Battery: BH04000, BH04010, BH04020'
+    v: BH04010
+    conf: high
+- category: battery
+  name: Compatible battery
+  part_number:
+    src: hoover-bh53110-manual
+    loc: line 13
+    quote: '          Battery: BH04000, BH04010, BH04020'
+    v: BH04020
+    conf: high
+issues: []
+maintenance:
+- task: Rinse the filter
+  steps:
+  - After four to six full dirt cups, or at least monthly, rinse the filter for two minutes with clear warm water. Allow 24 hours for drying and refit only when dry.
+  refs:
+  - src: hoover-bh53110-manual
+    loc: line 545
+    quote: '           You may have a clogged filter. Your filter should be rinsed every 4-6 times you   outdoors, or dropped into water, take it to a service center prior to continuing use.'
+  - src: hoover-bh53110-manual
+    loc: line 546
+    quote: '           fill the dirt cup or at least once a month. Remove the filter. Rinse with clear'
+  - src: hoover-bh53110-manual
+    loc: line 547
+    quote: '           warm water for two minutes. Let it dry for 24 hours or until completely dry'
+  - src: hoover-bh53110-manual
+    loc: line 548
+    quote: '           before reinstalling it.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-bh53110-manual
+status: stub
+todo:
+- Models differ only in the tools included; the same manual covers all three.

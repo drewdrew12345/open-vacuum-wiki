@@ -1,0 +1,120 @@
+kind: model
+tier: A
+id: karcher-1-628-214-0
+brand: karcher
+name: Kärcher KWD 4 V-20/5/22 + Nozzles 1.628-214.0
+model_number:
+  v: 1.628-214.0
+  src: karcher-pi-16282140-enint-20261211
+  loc: line 12
+  quote: Order no.                                       1.628-214.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry
+  src: karcher-pi-16282140-enint-20261211
+  loc: lines 12 and 69
+  quote: Order no.                                       1.628-214.0
+  conf: high
+sources:
+- karcher-int-16282140
+- karcher-pi-16282140-enint-20261211
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 38
+    quote: Voltage                             V           220 – 240
+    conf: high
+  motor_power_w:
+    v: '1100'
+    unit: W
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 24
+    quote: 'Rated input power                   W           1100                            Suction hose type: With curved handle'
+    conf: high
+  sound_dba:
+    v: '73'
+    unit: dBA
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 42
+    quote: Sound pressure level                dB(A)       73
+    conf: high
+  weight_kg:
+    v: '6.8'
+    unit: kg
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 44
+    quote: Weight without accessories          kg          6.8                             Equipment
+    conf: high
+    note: "Without accessories."
+  dimensions:
+    v: 384 × 365 × 526
+    unit: mm
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 46
+    quote: 'Dimensions (L × W × H)              mm          384 × 365 × 526                 Fleece filter bag: 3-layer'
+    conf: high
+  tank_capacity_gal:
+    v: '20'
+    unit: L
+    src: karcher-int-16282140
+    loc: line 153, model line 118
+    quote: Container capacity (l)       20
+    conf: high
+  cord_length_ft:
+    v: '5'
+    unit: m
+    src: karcher-int-16282140
+    loc: line 156, model line 118
+    quote: Power cable (m)       5
+    conf: high
+status: stub
+family: karcher-1-628-214-0-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: KFI 4410 flat pleated filter
+  part_number:
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 97
+    quote: Flat pleated filter KFI 4410                        1 2.863-005.0   Flat pleated filter for vacuuming fine and coarse dirt and liquids without having to change the        
+    v: 2.863-005.0
+    conf: high
+- kind: bag
+  name: KFI 487 fleece filter bags (optional)
+  part_number:
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 99
+    quote: Fleece filter bags KFI 487                          2 2.863-006.0   The tear-resistant KFI 487 fleece filter bags are suitable for vacuuming dry and damp dirt. Suitable 
+    v: 2.863-006.0
+    conf: high
+- kind: filter
+  name: KFI 4440 renovation flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 101
+    quote: Flat-pleated filter Renovation KFI 4440             3 2.863-354.0   Special flat pleated filters for vacuuming fine dust generated during renovation work and when         
+    v: 2.863-354.0
+    conf: high
+- kind: bag
+  name: KFI 489 renovation fleece filter bags (optional)
+  part_number:
+    src: karcher-pi-16282140-enint-20261211
+    loc: line 103
+    quote: Fleece filter bags Renovation KFI 489               4 2.863-355.0   Special fleece filter bag for vacuuming fine dust generated during renovation work and when using 
+    v: 2.863-355.0
+    conf: high
+maintenance:
+- task: Switch between wet and dry pickup
+  steps:
+  - Leave the KFI 4410 flat pleated filter in place when switching between fine dirt, coarse dirt and liquids.
+  refs:
+  - src: karcher-pi-16282140-enint-20261211
+    loc: line 97
+    quote: Flat pleated filter KFI 4410                        1 2.863-005.0   Flat pleated filter for vacuuming fine and coarse dirt and liquids without having to change the        
+  - src: karcher-pi-16282140-enint-20261211
+    loc: line 98
+    quote: '                                                                    filter.'

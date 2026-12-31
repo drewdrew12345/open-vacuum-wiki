@@ -1,0 +1,114 @@
+kind: model
+id: nilfisk-sc500
+brand: nilfisk
+family: nilfisk-sc500
+name: Nilfisk SC500 walk-behind scrubber dryer
+model_number:
+  v: SC500
+  src: nilfisk-sc500-ifu
+  loc: line 1
+  quote: SC500
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: autolaveuse
+  src: nilfisk-sc500-ifu
+  loc: line 1947
+  quote: ' L’autolaveuse SC500 est conçue et fabriquée pour le nettoyage (lavage et séchage) de sols lisses et solides, en milieux civils et'
+  conf: high
+subtype: walk_behind
+region: AU/EU
+variants: []
+specs:
+  voltage_v:
+    v: '24'
+    unit: V
+    src: nilfisk-sc500-ifu
+    loc: line 4067
+    quote: ' System voltage                                                                                                    24 V'
+    conf: high
+  motor_power_w:
+    v: '280'
+    unit: W
+    src: nilfisk-sc500-ifu
+    loc: line 663
+    quote: ' Motorleistung Ansauganlage                                                                                       280 W'
+    conf: high
+    note: "Vacuum motor power."
+  run_time_h:
+    v: '3.5'
+    unit: h
+    src: nilfisk-sc500-ifu
+    loc: line 4070
+    quote: ' Operating time (standard batteries) (*)                                                                          3.5 hour'
+    conf: high
+    note: "With standard batteries."
+  solution_tank:
+    src: nilfisk-sc500-ifu
+    loc: line 4033
+    quote: ' Solution tank capacity                                                                                           45 litres'
+    v: '45'
+    conf: high
+    unit: L
+  recovery_tank:
+    src: nilfisk-sc500-ifu
+    loc: line 4034
+    quote: ' Recovery tank capacity                                                                                           45 litres'
+    v: '45'
+    conf: high
+    unit: L
+  sound_dba:
+    src: nilfisk-sc500-ifu
+    loc: line 4051
+    quote: ' Sound pressure level at workstation (ISO 11201, ISO 4871, EN 60335-2-72) (LpA)               63 ± 3 dB(A)                        65 ± 3 dB(A)'
+    v: '63'
+    conf: high
+    unit: dB
+    note: Workstation sound pressure, ±3 dB.
+consumables:
+- kind: filter
+  name: Solution filter strainer
+  standard_fit:
+    src: nilfisk-sc500-ifu
+    loc: line 4966
+    quote: 4.   Remove the transparent cover (D) and the gasket (E), then remove the filter strainer (F). Wash and rinse them, then refit them
+    v: filter strainer
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the solution filter
+  steps:
+  - Park on a level floor, switch off and remove the key if fitted. Close the solution tank valve.
+  - Remove the cover, gasket and strainer. Wash and rinse them, refit them carefully and reopen the valve.
+  refs:
+  - src: nilfisk-sc500-ifu
+    loc: line 4961
+    quote: SOLUTION FILTER CLEANING
+  - src: nilfisk-sc500-ifu
+    loc: line 4962
+    quote: 1.   Drive the machine on a level floor.
+  - src: nilfisk-sc500-ifu
+    loc: line 4963
+    quote: 2.   Ensure that the machine is off and the operator key (41) has been removed.
+  - src: nilfisk-sc500-ifu
+    loc: line 4964
+    quote: 3.   Close the detergent solution tank valve (A, Fig. 13). The valve is closed when it is in position (B) and it is open when it is in
+  - src: nilfisk-sc500-ifu
+    loc: line 4965
+    quote: '     position (C).'
+  - src: nilfisk-sc500-ifu
+    loc: line 4966
+    quote: 4.   Remove the transparent cover (D) and the gasket (E), then remove the filter strainer (F). Wash and rinse them, then refit them
+  - src: nilfisk-sc500-ifu
+    loc: line 4967
+    quote: '     carefully onto the filter support (G).'
+  - src: nilfisk-sc500-ifu
+    loc: line 4968
+    quote: 5.   Open the valve (A).
+inherit_from_family: false
+accuracy: sourced
+sources:
+- nilfisk-sc500-ifu
+status: stub
+todo: []

@@ -1,0 +1,162 @@
+kind: model
+tier: A
+id: eufy-clean-l50
+brand: eufy
+family: eufy-clean-l50
+name: eufy Clean L50
+model_number:
+  v: L50
+  src: eufy-clean-l50-l60-manual-en
+  loc: line 1
+  quote: L50 (T2265) & L60 (T2267)
+  conf: high
+type: robot
+subtype: robot_vacuum
+aliases:
+- v: T2265
+  src: eufy-clean-l50-l60-manual-en
+  loc: line 1
+  quote: L50 (T2265) & L60 (T2267)
+  conf: high
+specs:
+  wifi_band:
+    v: 2.4GHz
+    src: eufy-clean-l50-l60-manual-en
+    loc: line 254
+    quote: '       • Note that L50 (T2265) only supports the 2.4GHz frequency band, while L60 (T2267) supports both'
+    conf: high
+    note: Only the 2.4 GHz band is supported on L50.
+sources:
+- eufy-clean-l50-l60-manual-en
+status: stub
+type_basis:
+  v: Robotic Vacuum Cleaner
+  src: eufy-clean-l50-l60-manual-en
+  loc: lines 1 and 2
+  quote: L50 (T2265) & L60 (T2267)
+  conf: high
+consumables:
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    v: Filter
+    src: eufy-clean-l50-l60-manual-en
+    loc: line 405
+    quote: '            Filter                Once a week             Every 3 months'
+    conf: high
+  interval:
+    v: Every 3 months
+    src: eufy-clean-l50-l60-manual-en
+    loc: line 405
+    quote: '            Filter                Once a week             Every 3 months'
+    conf: high
+maintenance:
+- task: Clean the filter weekly
+  steps:
+  - Power off and unplug the adapter before maintenance. Release the box from both sides and shake out debris. Take out the filter and clean it with the cleaning tool.
+  - If wet, let the filter air dry completely. Check the box clicks in on both sides. Replace the filter every three months.
+  refs:
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 388
+    quote: Prior to cleaning and maintaining, power off the device and unplug the power adapter. Any other servicing should
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 405
+    quote: '            Filter                Once a week             Every 3 months'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 427
+    quote: 1 Press the release buttons on both sides to detach the dust box from RoboVac.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 432
+    quote: 2 Open the lid of the dust box.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 437
+    quote: 3 Empty the dust box and shake it to get rid of the remains.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 444
+    quote: 4 Take out the filter and clean it with the cleaning tool.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 449
+    quote: 5 Reinstall the dust box onto RoboVac.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 457
+    quote: '      • When reinstalling the dust box, make sure you hear two clicks on both sides to confirm the dust'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 458
+    quote: '        box has been fixed in place.'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 543
+    quote: '                                     • Check if the filter is wet due to water or other liquid on the floor. Air-dry the'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 544
+    quote: ' Suction power is weak.                filter completely before use.'
+- task: Clean the main brush weekly
+  steps:
+  - Release the guard. Lift out the roll and clear hair and dust from the brush and its slot. Refit the fixed end first.
+  - Replace the roller every six to twelve months. Check the guard monthly and replace every three to six months or when worn.
+  refs:
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 411
+    quote: '                                  Once a month            Every 3-6 months (or when visibly worn)'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 412
+    quote: '            Brush Guard'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 414
+    quote: '            Rolling Brush         Once a week             Every 6-12 months'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 462
+    quote: 1 Turn over the main unit, push the release tabs with both hands to unlock the brush guard, as shown.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 467
+    quote: 2 Take out the rolling brush. Clean the hair entangled on the rolling brush and debris with a scissor or cleaning
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 468
+    quote: '   tool.'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 473
+    quote: 3 Use a cleaning tool to brush off the dust in the slot as well.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 480
+    quote: 4 Reinstall the rolling brush by inserting the fixed protruding end first.
+- task: Clean the side brush monthly
+  steps:
+  - Remove the brush with a screwdriver, untangle hair and clean the brush with water. Replace every three to six months or when worn.
+  refs:
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 408
+    quote: '            Side Brush            Once a month            Every 3-6 months (or when visibly worn)'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 487
+    quote: 1 Remove the side brush with a screwdriver.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 488
+    quote: 2 Carefully unwind and pull off any hair or substances that are wrapped between the main unit and the side
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 489
+    quote: '    brush.'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 490
+    quote: 3 Clean the side brush with water.
+- task: Clean the sensors, charging pins and swivel wheel monthly
+  steps:
+  - Brush dust off the sensors and charging pins with a cleaning brush.
+  - Clean the swivel wheel on the same schedule.
+  refs:
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 417
+    quote: '            Sensors               Once a month            -'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 420
+    quote: '            Charging Pins         Once a month            -'
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 501
+    quote: Clean the Sensors and Charging Pins
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 502
+    quote: To maintain the best performance, clean the sensors and charging pins regularly.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 503
+    quote: • Dust off the sensors and charging contact pins using a soft fry cloth or cleaning brush.
+  - src: eufy-clean-l50-l60-manual-en
+    loc: line 423
+    quote: '            Swivel Wheel          Once a month            -'

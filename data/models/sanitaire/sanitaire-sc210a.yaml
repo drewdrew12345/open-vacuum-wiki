@@ -1,0 +1,36 @@
+kind: model
+tier: A
+id: sanitaire-sc210a
+brand: sanitaire
+name: Sanitaire Manual Sweeper with Clear Window SC210A
+model_number:
+  v: SC210A
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8167-sc210a
+  loc: line 2
+  quote: '                                         Modelo #: SC210A                                                                                                Modèle no: SC210A'
+  conf: high
+type: sweeper
+type_basis:
+  v: sweeper
+  src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8167-sc210a
+  loc: lines 2 and 1
+  quote: '                                         Modelo #: SC210A                                                                                                Modèle no: SC210A'
+  conf: high
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8167-sc210a
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: sanitaire-sc210a-family
+maintenance:
+- task: Clean the sweeper brush
+  steps:
+  - Clear out hair, string and other debris, especially at the ends of the brush.
+  refs:
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8167-sc210a
+    loc: line 99
+    quote: '   Clean strings, hair and other debris from the brush, paying special attention'
+  - src: sanitaire-oem-s-files-1-0033-0625-8530-files-ug161-8167-sc210a
+    loc: line 100
+    quote: '   to the brush ends. Cleaning can be performed while the brush is in or out of'

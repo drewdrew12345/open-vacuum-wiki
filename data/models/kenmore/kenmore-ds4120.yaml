@@ -1,0 +1,71 @@
+kind: model
+id: kenmore-ds4120
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore Elite DS4120
+model_number:
+  v: DS4120
+  src: kenmore-ds4120-manual
+  quote: 'Model/Modelo/Modèle: DS4120'
+  conf: high
+  loc: line 15
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-ds4120-manual
+  loc: lines 15 and 9
+  quote: 'Model/Modelo/Modèle: DS4120'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  power_configuration:
+    src: kenmore-ds4120-manual
+    loc: line 9
+    quote: Cordless Stick Vacuum with
+    v: Cordless
+    conf: high
+  charge_time_h:
+    src: kenmore-ds4120-manual
+    loc: line 398
+    quote: '                                         approximately 4 hours of'
+    v: '4'
+    conf: high
+    unit: h
+    note: Approximate full recharge time.
+consumables:
+- kind: filter
+  name: HEPA Media Filter
+  part_number:
+    src: kenmore-ds4120-manual
+    loc: line 265
+    quote: HEPA Media Filter           561051107 561051107
+    v: '561051107'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: kenmore-ds4120-manual
+    loc: line 267
+    quote: Brushroll                   571018102 571018102    To order a
+    v: '571018102'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-ds4120-manual
+    loc: line 571
+    quote: For best performance, empty the
+  - src: kenmore-ds4120-manual
+    loc: line 572
+    quote: dust cup after every use or once
+inherit_from_family: false
+sources:
+- kenmore-ds4120-manual
+status: stub

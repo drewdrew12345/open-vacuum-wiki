@@ -1,0 +1,74 @@
+kind: model
+id: bissell-4499
+brand: bissell
+family: bissell-4499-family
+name: BISSELL Revolution Expressclean Upright Carpet Cleaner 4499
+model_number:
+  v: '4499'
+  src: bissell-4499-ug-20261212
+  loc: line 4
+  quote: 4499, 4500, 6353, 7176 SERIES
+  conf: high
+type: carpet_cleaner
+subtype: upright_extractor
+inherit_from_family: false
+accuracy: sourced
+specs:
+  solution_tank:
+    v: '1'
+    unit: gal
+    src: bissell-4499-ug-20261212
+    loc: line 210
+    quote: ' Large Area: 1 gallon'
+    conf: high
+    note: Water fill line for the large-area setting, before adding cleaning formula.
+sources:
+- bissell-auto-sitemap
+- bissell-4499-ug-20261212
+status: stub
+tier: A
+type_basis:
+  v: carpet cleaner
+  src: bissell-4499-ug-20261212
+  loc: lines 4 and 225
+  quote: 4499, 4500, 6353, 7176 SERIES
+  conf: high
+consumables:
+- kind: belt
+  name: Flat belt
+  standard_fit:
+    src: bissell-4499-ug-20261212
+    loc: line 460
+    quote: ' 4. Pull brush roll assembly         5. Remove flat belt from motor       6. Place cogged belt around'
+    v: flat belt
+    conf: high
+- kind: belt
+  name: Cogged belt
+  standard_fit:
+    src: bissell-4499-ug-20261212
+    loc: line 460
+    quote: ' 4. Pull brush roll assembly         5. Remove flat belt from motor       6. Place cogged belt around'
+    v: cogged belt
+    conf: high
+- kind: filter
+  name: Red filter below the dirty water tank
+  standard_fit:
+    src: bissell-4499-ug-20261212
+    loc: line 371
+    quote: '                                    filter under the dirty water       machine and push top in until'
+    v: filter
+    conf: high
+maintenance:
+- task: Clean the brush roll chamber
+  steps:
+  - Wipe out the brush roll chamber with a cloth and clean the spray bar.
+  refs:
+  - src: bissell-4499-ug-20261212
+    loc: line 393
+    quote: ' 4. Open hose door. Rinse          5. Clean brush roll chamber   6. Install Catch & Clean tray'
+  - src: bissell-4499-ug-20261212
+    loc: line 394
+    quote: ' nozzle with warm water.           with a cloth. Lean machine    into the nozzle by aligning the'
+  - src: bissell-4499-ug-20261212
+    loc: line 395
+    quote: ' Remove debris with Cleanout       back and clean spray bar.     arrows on the nozzle with the'

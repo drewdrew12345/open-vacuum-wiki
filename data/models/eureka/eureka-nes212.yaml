@@ -1,0 +1,80 @@
+kind: model
+tier: B
+id: eureka-nes212
+brand: eureka
+name: Eureka Blaze NES212 2-in-1 Lightweight Stick Vacuum for Versatile Cleaning
+model_number:
+  v: NES212
+  src: eureka-auto-nes212
+  loc: line 124
+  quote: Blaze NES212
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: eureka-auto-nes212
+  loc: line 124 and title
+  quote: Blaze NES212
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 26.8"L x 6"W x 4.9"H
+    src: eureka-auto-nes212
+    loc: lines 191 and 192, model line 149
+    quote: Product Dimensions 26.8"L x 6"W x 4.9"H
+    conf: low
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: 'Doubtful: the longest side is only 26.8 in, too short for a standing stick vacuum. It was probably measured folded, without the wand or in its box.'
+  sound_dba:
+    v: '80'
+    unit: dB
+    src: eureka-auto-nes212
+    loc: lines 195 and 196, model line 149
+    quote: Lowest Noise 80 dB
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '4'
+    unit: lb
+    src: eureka-auto-nes212
+    loc: lines 197 and 198, model line 149
+    quote: Item Weight 4 Pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  motor_current_a:
+    v: '2'
+    unit: A
+    src: eureka-auto-nes212
+    loc: lines 199 and 200, model line 149
+    quote: Amperage 2 Amps
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 4 Pounds
+- label: Motor Horsepower
+  value: 0.32 horsepower
+- label: Cordless
+  value: 'No'
+- label: Dust Cup Capacity
+  value: 3L
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/blaze-2
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NES212
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nes212
+status: partial

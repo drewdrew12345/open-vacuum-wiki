@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: dreame-x30-ultra
+brand: dreame
+family: dreame-x30-ultra
+name: Dreame X30 Ultra Robot Vacuum
+model_number:
+  v: 'X30 Ultra'
+  src: dreame-x30-ultra-pdp-20261211
+  loc: 'line 685'
+  quote: 'X30 Ultra can automatically wash the mop with 140℉ hot water, helping scrub tough dirt from mop pads for your touchless experience.'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: dreame-x30-ultra-pdp-20261211
+  loc: page title
+  quote: Dreame X30 Ultra Robot Vacuum Cleaner and Mop | Dreame US
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-x30-ultra-pdp-20261211
+- dreame-auto-catalogue
+status: stub
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001065'
+    src: dreame-gap-products-json
+    loc: store record 8884699758797
+    quote: '20010100001065'
+    conf: high
+  replacement_name:
+    v: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    src: dreame-gap-products-json
+    loc: store record 8884699758797
+    quote: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    conf: high
+parts:
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+  notes: 'Store title: Dreame TriCut Brush'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: '20010100000717'
+    conf: high
+  replacement_name:
+    v: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE
+    conf: high
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+  notes: 'Store title: Dreame Rubber Brush'
+specs:
+  mop_cleaning:
+    v: 140℉ hot water
+    src: dreame-x30-ultra-pdp-20261211
+    loc: line 685
+    quote: X30 Ultra can automatically wash the mop with 140℉ hot water, helping scrub tough dirt from mop pads for your touchless experience.
+    conf: high
+    note: For automatic mop washing, Dreame measured up to 140°F at the water outlet in lab conditions. Water temperature can vary.
+  mopping:
+    v: MopExtend™ RoboSwing
+    src: dreame-x30-ultra-pdp-20261211
+    loc: line 701
+    quote: With the latest MopExtend™ RoboSwing technology4, X30 Ultra twists and delves as deep as 1.57in (4cm)5, reaching further hidden debris.
+    conf: high
+    note: Enable mop extension in the Dreamehome app. Dreame measured up to 1.57 inches of reach in lab tests.

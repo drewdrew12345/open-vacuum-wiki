@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: vacmaster-vcm811pf
+brand: vacmaster
+name: Vacmaster 8-Gallon 3.5 Peak HP Wet/Dry Vac
+model_number:
+  v: VCM811PF
+  src: vacmaster-vcm811pf-oem-20261210
+  quote: '                                    VCM811PF 1101'
+  conf: high
+  loc: line 16
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vcm811pf-oem-20261210
+status: stub
+family: vacmaster-vcm811pf-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '8'
+    unit: gal
+    conf: high
+    quote: '                              8 Gallon / 8 Galones / 30 L'
+    src: vacmaster-vcm811pf-oem-20261210
+    loc: line 14
+  blower:
+    src: vacmaster-vcm811pf-oem-20261210
+    loc: line 486
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature follow the instructions
+    v: blowing capabilities
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vcm811pf-oem-20261210
+    loc: line 679
+    quote: ' 6     551030114          Cartridge Filter                       1'
+    v: '551030114'
+    conf: high
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: vacmaster-vcm811pf-oem-20261210
+    loc: line 692
+    quote: 19     551002118          Foam Filter                            1
+    v: '551002118'
+    conf: high
+maintenance:
+- task: Empty the collection tank
+  steps:
+  - Empty the tank, then clean and dry it inside and out.
+  refs:
+  - src: vacmaster-vcm811pf-oem-20261210
+    loc: line 464
+    quote: ' off and remove plug from power supply. Empty the collection tank, clean, and dry the inside and'
+  - src: vacmaster-vcm811pf-oem-20261210
+    loc: line 465
+    quote: ' outside before storage.'

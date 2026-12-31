@@ -1,0 +1,97 @@
+kind: model
+tier: A
+id: kenmore-bc4039
+brand: kenmore
+name: Kenmore BC4039
+model_number:
+  v: BC4039
+  src: kenmore-bc4039-oem-20261210
+  loc: line 132
+  quote: BC4039
+  conf: high
+type: canister
+sources:
+- kenmore-floorcare-bc4039
+- kenmore-bc4039-oem-20261210
+- kenmore-bc4039-guide-20261230-358
+status: stub
+family: kenmore-bc4039-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: '53292'
+    src: kenmore-bc4039-oem-20261210
+    loc: line 169
+    quote: 'This model uses bag #53292, which may be purchased here.'
+    conf: high
+- kind: filter
+  name: HEPA media exhaust filter
+  part_number:
+    v: '52731'
+    src: kenmore-bc4039-oem-20261210
+    loc: line 171
+    quote: This model uses HEPA media exhaust filter number 52731 (591021101), which may be purchased here.
+    conf: high
+- kind: bag
+  name: Dust bags (two-pack)
+  part_number:
+    v: 20-53291
+    conf: high
+    src: kenmore-bc4039-guide-20261230-358
+    loc: line 204
+    quote: Dust Bag (2-pack)               20-53291     20-53291
+- kind: filter
+  name: Motor safety filter
+  part_number:
+    v: 20-81002
+    conf: high
+    src: kenmore-bc4039-guide-20261230-358
+    loc: line 207
+    quote: Motor Safety Filter             20-81002     20-81002
+maintenance:
+- task: Check the motor safety filter
+  steps:
+  - When dirty, hand wash the motor safety filter in warm soapy water. Rinse thoroughly and dry it completely. Do not use a dishwasher.
+  refs:
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 957
+    quote: MOTOR SAFETY FILTER                      3. Wash filter in warm soapy
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 958
+    quote: Check motor safety filter                   water, rinse, then dry. Do not
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 959
+    quote: occasionally and clean when                 clean in dishwasher or install
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 960
+    quote: dirty.                                      while damp.
+- task: Replace the exhaust filter
+  steps:
+  - Replace the cartridge once dirt covers the entire surface evenly. Do not wash this filter.
+  refs:
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 986
+    quote: The exhaust filter cartridge must
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 987
+    quote: be replaced when dirty. Replace
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 988
+    quote: the filter when the entire surface
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 989
+    quote: area is covered evenly. The filter
+  - src: kenmore-bc4039-guide-20261230-358
+    loc: line 990
+    quote: CANNOT be washed as it will lose
+specs:
+  suction_wand:
+    v: Telescoping wand
+    src: kenmore-bc4039-oem-20261210
+    loc: line 143
+    quote: 'EXTENDED REACH: Telescoping wand extends for 9.5’ of cleaning reach for a floor-to-ceiling clean. Detachable handle is perfect for cleaning furniture, car interiors and tight spaces.'
+    conf: high
+    note: Kenmore gives 9.5 feet of cleaning reach with the wand.

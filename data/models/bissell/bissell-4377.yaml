@@ -1,0 +1,159 @@
+kind: model
+tier: A
+id: bissell-4377
+brand: bissell
+name: BISSELL Cleanview Max Allergen Upright Vacuum 4377
+model_number:
+  v: '4377'
+  src: bissell-4377-oem-20261210
+  loc: line 26
+  quote: Model No. 4377
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: bissell-4377-oem-20261210
+  loc: line 26 and title
+  quote: Model No. 4377
+  conf: high
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-4377-oem-20261210
+    loc: line 115
+    quote: Cord length25 ft
+    conf: high
+    retrieved: '2026-12-10'
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: bissell-4377-oem-20261210
+    loc: lines 48 and 49, model line 62
+    quote: Power Rating 8 Amps
+    conf: high
+  cleaning_width_in:
+    v: '12.1'
+    unit: in
+    src: bissell-4377-oem-20261210
+    loc: lines 78 and 79, model line 62
+    quote: Cleaning Path Width 12.1"
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-4377-oem-20261210
+    loc: lines 86 and 87, model line 62
+    quote: Dirty Tank Capacity 1L
+    conf: high
+  weight_lb:
+    v: '13.5'
+    unit: lb
+    src: bissell-4377-oem-20261210
+    loc: lines 102 and 103, model line 62
+    quote: Weight 13.5 lbs
+    conf: high
+    note: "The figures differ. BISSELL’s detailed specifications give 13.5 lb. The product summary says 14 lb."
+attachments:
+- name: TURBOERASER® Pet Tool
+  standard: true
+  part_number:
+    v: '1604116'
+    src: bissell-4377-oem-20261210
+    loc: line 113, box line 112, model line 26
+    quote: TURBOERASER® Pet Tool 1604116
+    conf: high
+  ref:
+    src: bissell-4377-oem-20261210
+    loc: line 113, box line 112, model line 26
+    quote: TURBOERASER® Pet Tool 1604116
+- name: Dusting/Brush Crevice Combo Tool
+  standard: true
+  part_number:
+    v: '1624532'
+    src: bissell-4377-oem-20261210
+    loc: line 114, box line 112, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+    conf: high
+  ref:
+    src: bissell-4377-oem-20261210
+    loc: line 114, box line 112, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+sources:
+- bissell-auto-sitemap
+- bissell-4377-oem-20261210
+- bissell-4377-guide-20261229-21
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: bissell-4377-family
+consumables:
+- kind: filter
+  name: Foam pre-motor filter
+  standard_fit:
+    src: bissell-4377-guide-20261229-21
+    loc: line 223
+    quote: ' 1. Press the dirt tank release              2. Lift release latch to access             3. Wash pre-motor filter in'
+    v: pre-motor filter
+    conf: high
+- kind: filter
+  name: Pleated HEPA filter
+  standard_fit:
+    src: bissell-4377-guide-20261229-21
+    loc: line 213
+    quote: For optimal performance, replace the HEPA filter every 6 months.
+    v: HEPA filter
+    conf: high
+  interval:
+    src: bissell-4377-guide-20261229-21
+    loc: line 213
+    quote: For optimal performance, replace the HEPA filter every 6 months.
+    v: 6 months
+    conf: high
+maintenance:
+- task: Clean the two filters
+  steps:
+  - Wash the foam filter in warm water and let it dry fully. Tap dust from the pleated HEPA filter against the side of a trash container. Keep that filter dry and replace it every six months or sooner if needed.
+  refs:
+  - src: bissell-4377-guide-20261229-21
+    loc: line 86
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months or as needed.'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 213
+    quote: For optimal performance, replace the HEPA filter every 6 months.
+  - src: bissell-4377-guide-20261229-21
+    loc: line 223
+    quote: ' 1. Press the dirt tank release              2. Lift release latch to access             3. Wash pre-motor filter in'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 224
+    quote: ' button to remove dirt tank.                 filter. Remove foam pre-motor               warm water; mild detergent'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 225
+    quote: '                                             filter from lid.                            may be used if desired. Let'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 226
+    quote: '                                                                                         air dry completely before'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 227
+    quote: '                                                                                         installing. A wet filter will affect'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 242
+    quote: ' 4. With the foam pre-motor                  5. Install both pre-motor                   6. Install dirt tank onto'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 243
+    quote: ' filter removed, rotate the HEPA             filters and close lid until it              machine and press firmly until'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 244
+    quote: ' filter to remove. Remove debris             clicks into place.                          it clicks into place.'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 245
+    quote: ' from filter by tapping on the'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 246
+    quote: ' side of a trash container. This'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 247
+    quote: ' pleated filter should NOT be'
+  - src: bissell-4377-guide-20261229-21
+    loc: line 248
+    quote: ' washed.'

@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: rowenta-rh1129
+brand: rowenta
+name: Rowenta X-Nano Essential RH1129
+model_number:
+  v: RH1129
+  src: rowenta-rh1129-page-20261127
+  quote: 'Référence : RH1129WO'
+  conf: high
+  loc: line 60
+type: stick
+sources:
+- rowenta-ch-7211004797
+- rowenta-rh1129-page-20261127
+status: partial
+accuracy: sourced
+inherit_from_family: false
+family: rowenta-rh1129-family
+specs:
+  motor_power_w:
+    v: 100
+    conf: high
+    unit: W
+    quote: Puissance     100 W
+    src: rowenta-rh1129-page-20261127
+    loc: line 103
+  battery:
+    v: Lithium-ion
+    conf: high
+    quote: Type de batterie     Lithium-ion
+    src: rowenta-rh1129-page-20261127
+    loc: line 114
+  runtime_min:
+    v: 40
+    conf: high
+    unit: min
+    note: "Up to 40 minutes with the hand vacuum. Rowenta describes Eco mode in the product overview and the standard setting in the specifications."
+    quote: Autonomie maximum (en mode cleanette et aspiration puissance standard)     Jusqu'à 40 min
+    src: rowenta-rh1129-page-20261127
+    loc: line 112
+  filtration:
+    v: filtration >=94%
+    conf: high
+    quote: Niveau de filtration de la poussière     filtration >=94%
+    src: rowenta-rh1129-page-20261127
+    loc: line 135
+  voltage_v:
+    v: 14.4
+    conf: high
+    unit: V
+    note: "Battery voltage."
+    quote: Tension     14.4 V
+    src: rowenta-rh1129-page-20261127
+    loc: line 115
+aliases:
+- v: RH1129WO
+  conf: high
+  note: "Commercial reference."
+  quote: 'Référence : RH1129WO'
+  src: rowenta-rh1129-page-20261127
+  loc: line 60

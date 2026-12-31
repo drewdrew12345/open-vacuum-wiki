@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: proscenic-850t
+brand: proscenic
+name: Proscenic 850T
+model_number:
+  v: 850T
+  src: proscenic-850t-manual-20261218
+  loc: line 1
+  quote: '    850T Robot Vacuum'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: proscenic-850t-manual-20261218
+  loc: line 1
+  quote: '    850T Robot Vacuum'
+  conf: high
+sources:
+- proscenic-user-manual-page-20261105
+- proscenic-850t-manual-20261218
+status: stub
+family: proscenic-850t-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: 28
+    src: proscenic-850t-manual-20261218
+    loc: line 582
+    quote: ' Rated power               28W'
+    conf: high
+    unit: W
+    note: Rated power in the product specification.
+  runtime_min:
+    v: 100
+    src: proscenic-850t-manual-20261218
+    loc: line 584
+    quote: ' Max. cleaning duration    100min'
+    conf: high
+    unit: min
+    note: Maximum cleaning duration in the product specification.
+consumables:
+- kind: filter
+  name: HEPA filter
+  replacement_name:
+    v: Proscenic 850T HEPA Filter*3
+    src: proscenic-gap-products-json
+    loc: store record 8052513407161
+    quote: Proscenic 850T HEPA Filter*3
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  replacement_name:
+    v: Proscenic 850T Mop Pad*3
+    src: proscenic-gap-products-json
+    loc: store record 8052513308857
+    quote: Proscenic 850T Mop Pad*3
+    conf: high
+maintenance:
+- task: Service the filter
+  steps:
+  - Clean the filter weekly and replace it every two months.
+  refs:
+  - src: proscenic-850t-manual-20261218
+    loc: line 554
+    quote: 'Recommended cleaning/change frequency:'
+  - src: proscenic-850t-manual-20261218
+    loc: line 556
+    quote: ' Parts                     Cleaning Frequency              Change Frequency'
+  - src: proscenic-850t-manual-20261218
+    loc: line 560
+    quote: ' Filter                    Once a week                     Every 2 months'
+parts:
+- name: Side brush
+  category: other
+  replacement_name:
+    v: Proscenic 850T Side Brush*2
+    src: proscenic-gap-products-json
+    loc: store record 8052513767609
+    quote: Proscenic 850T Side Brush*2
+    conf: high

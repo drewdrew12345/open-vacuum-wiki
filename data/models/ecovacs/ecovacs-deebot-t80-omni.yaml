@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: ecovacs-deebot-t80-omni
+brand: ecovacs
+family: ecovacs-deebot-t80-omni
+name: ECOVACS DEEBOT T80 OMNI
+model_number:
+  v: DEEBOT T80 OMNI
+  src: ecovacs-us-deebot-t80-omni-20261121
+  loc: p.1
+  quote: DEEBOT T80 OMNI Robot Vacuum & Mop with AI (Strong Suction, Carpet, Slim Design)
+  conf: high
+  note: marketing name on a body line of the US shop page
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot Vacuum & Mop
+  src: ecovacs-us-deebot-t80-omni-20261121
+  loc: page title
+  quote: DEEBOT T80 OMNI Robot Vacuum & Mop with AI (Strong Suction, Carpet, Slim Design) - ECOVACS US
+  conf: high
+  note: the page's own title names this robot and this form
+region: US
+aliases:
+- v: DEX68
+  src: ecovacs-manual-us-t80-omni
+  loc: line 1008
+  quote: ' Model                                                                                                              DEX68'
+  conf: high
+  note: regulatory model code on this line of the US instruction manual; the manual does not print the marketing name
+variants: []
+specs:
+  suction_pa:
+    v: '18000'
+    src: ecovacs-us-deebot-t80-omni-20261121
+    loc: lines 239 and 240, heading line 238, page title
+    quote: vacuum level（MAX）（Pa） 18000
+    conf: high
+    note: from the parameter table on ECOVACS's page for this robot
+    unit: Pa
+  mopping:
+    v: OZMO ROLLER Mopping
+    src: ecovacs-us-deebot-t80-omni-20261121
+    loc: line 113
+    quote: '*¹"16 times" refers to the DEEBOT T80 OMNI''s OZMO ROLLER Mopping exerting 16 times the cleaning pressure compared to dual-plate mopping. The data is from the ECOVACS laboratory. Specific results are subject to actual home use.'
+    conf: high
+    note: span of the footnote that names this model's mop; the comparison in that footnote is not stored
+consumables:
+- kind: bag
+  name: Dust bag
+  replacement_name:
+    v: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 88, fits line 89
+    quote: Antibacterial* Dust Bag for X9/X8/T80S OMNI/T80 OMNI/T50 Family/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- kind: mop_pad
+  name: Roller mop
+  replacement_name:
+    v: Antibacterial roller mop for X9 PRO OMNI/X8 PRO OMNI/T80 OMNI
+    src: ecovacs-help-us-deebot-t80-omni
+    loc: line 220, fits line 221
+    quote: Antibacterial roller mop for X9 PRO OMNI/X8 PRO OMNI/T80 OMNI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+parts:
+- category: brush_roll
+  name: Main brush
+  replacement_name:
+    v: Anti-Tangle Main Brush for X8 PRO OMNI/T80 OMNI/T50 PRO OMNI/T50 OMNI/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 92, fits line 93
+    quote: Anti-Tangle Main Brush for X8 PRO OMNI/T80 OMNI/T50 PRO OMNI/T50 OMNI/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- category: other
+  name: Side brush
+  replacement_name:
+    v: ARClean Anti-Tangle Side Brush for T80 OMNI/T30C
+    src: ecovacs-help-us-deebot-t30c
+    loc: line 104, fits line 105
+    quote: ARClean Anti-Tangle Side Brush for T80 OMNI/T30C
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-us-deebot-t80-omni-20261121
+- ecovacs-manual-us-t80-omni
+- ecovacs-help-us-deebot-t80-omni
+- ecovacs-help-us-deebot-t30c
+status: partial
+todo: []

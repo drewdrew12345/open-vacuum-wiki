@@ -1,0 +1,129 @@
+kind: model
+tier: A
+id: shark-rv850brn
+brand: shark
+name: Shark RV850BRN
+model_number:
+  v: RV850BRN
+  src: shark-id-rv850brn-20261211
+  loc: line 50
+  quote: 'Model #: RV850BRN'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-id-rv850brn-20261211
+  loc: page title
+  quote: Shark ION™ Robot Vacuum R85 with Wi-Fi (RV850BRN) | Shark®
+  conf: high
+maintenance:
+- task: Empty the bin after use and check the robot weekly
+  steps:
+  - Empty the dust bin after every use.
+  - Once a week, clean the bin filter, check the main and side brushes, and take out the front wheel to clean it. Switch the robot off first.
+  refs:
+  - src: shark-id-rv850brn-20261211
+    loc: line 182, answer to line 181
+    quote: 'CAUTION: Turn off power before performing any maintenance.'
+  - src: shark-id-rv850brn-20261211
+    loc: line 184, answer to line 181
+    quote: 'Dust Bin: empty after each use'
+  - src: shark-id-rv850brn-20261211
+    loc: line 185, answer to line 181
+    quote: 'Main Brushroll: check weekly'
+  - src: shark-id-rv850brn-20261211
+    loc: line 186, answer to line 181
+    quote: 'Side Brushes: check weekly'
+  - src: shark-id-rv850brn-20261211
+    loc: line 187, answer to line 181
+    quote: 'Dust Bin Filter: clean weekly'
+  - src: shark-id-rv850brn-20261211
+    loc: line 188, answer to line 181
+    quote: 'Front Caster Wheel: remove and clean weekly'
+- task: Clean the dust bin filter
+  steps:
+  - Take the bin out and pull hair off its comb. Pull the filter out by its tabs.
+  - Tap the filter or brush the dust out of its pleats. Never wash it.
+  - Fit a new filter every two months.
+  refs:
+  - src: shark-id-rv850brn-20261211
+    loc: line 235, answer to line 234
+    quote: With the dust bin out of the unit, clear hair from the Anti-Tangle Comb on the dust bin.
+  - src: shark-id-rv850brn-20261211
+    loc: line 236, answer to line 234
+    quote: Pull the filter using the tabs out of the dust bin.
+  - src: shark-id-rv850brn-20261211
+    loc: line 237, answer to line 234
+    quote: Tap the filters clean or use a soft brush to remove dust trapped between the pleats. The filter is NOT washable.
+  - src: shark-id-rv850brn-20261211
+    loc: line 171, answer to line 167
+    quote: 'Dust Bin Filter: every 2 months'
+- task: Clear hair from the brushroll
+  steps:
+  - Lift off the access door and take the brushroll out. Cut hair away with scissors or the supplied cleaning tool.
+  - Fit a new main brushroll every 6 to 12 months.
+  refs:
+  - src: shark-id-rv850brn-20261211
+    loc: line 839, answer to line 838
+    quote: Remove the brushroll from the unit by lifting off the brushroll access door, then pulling out the brushroll.
+  - src: shark-id-rv850brn-20261211
+    loc: line 839, answer to line 838
+    quote: Use scissors or the cleaning tool provided with your unit to cut away any debris or hair.
+  - src: shark-id-rv850brn-20261211
+    loc: line 169, answer to line 167
+    quote: 'Main Brushroll: every 6-12 months'
+- task: Clean the side brushes
+  steps:
+  - Unwind any string and hair, then wipe the brushes with a damp cloth. Let them air-dry before refitting.
+  - Replace them once they look worn.
+  refs:
+  - src: shark-id-rv850brn-20261211
+    loc: line 403, answer to line 401
+    quote: Carefully unwind and remove string and hair from side brushes. Check and clean underneath the side brushes as well.
+  - src: shark-id-rv850brn-20261211
+    loc: line 404, answer to line 401
+    quote: Gently wipe side brushes with a damp cloth. Be sure to let them air-dry completely before replacing them.
+  - src: shark-id-rv850brn-20261211
+    loc: line 170, answer to line 167
+    quote: 'Side Brushes: when visibly worn'
+- task: Wash the dust bin
+  steps:
+  - Take the filter out first. Wash the bin with plain water and let it air-dry fully before it goes back.
+  refs:
+  - src: shark-id-rv850brn-20261211
+    loc: line 523, answer to line 522
+    quote: To wash the dust bin, first remove the filter from the top of the robot. Wash the dust bin with water only, and allow to air-dry completely before reinstalling.
+sources:
+- shark-part-rvbat850-20261230
+- shark-browser-support-search-20261105
+- shark-id-rv850brn-20261211
+status: stub
+family: shark-rv850brn-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Robot Li-ion Battery
+  category: battery
+  part_number:
+    v: RVBAT850
+    src: shark-part-rvbat850-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: RVBAT850'
+    conf: high
+specs:
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: shark-id-rv850brn-20261211
+    loc: line 225, answer to line 224
+    quote: Your Shark ION™ Robot needs about 3 hours to fully charge.
+    conf: high
+    note: Approximate time to fully charge the robot.
+  dust_cup_capacity:
+    v: '0.66'
+    unit: dry qt
+    src: shark-id-rv850brn-20261211
+    loc: line 504, answer to line 503
+    quote: 0.66 dry quarts to the MAX FILL line.
+    conf: high
+    note: To the max fill line.

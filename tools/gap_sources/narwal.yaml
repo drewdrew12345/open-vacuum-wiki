@@ -1,0 +1,16 @@
+narwal:
+  label: Narwal
+  type_map:
+  - re: robot
+    type: robot
+    subtype: robot_vacuum_mop
+  - re: wet dry
+    type: wet_clean
+    subtype: wet_dry_hard_floor
+  - re: cordless
+    type: stick
+  sources:
+  - kind: shopify
+    base: https://us.narwal.com
+    ptypes: ^(?:Robot Vacuum Cleaner|Vacuum Mop|Cordless vacuum)$
+    exclude: kit|buddle|bundle|warranty|refurb|filter|brush|bag|pad

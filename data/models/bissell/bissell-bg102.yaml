@@ -1,0 +1,98 @@
+kind: model
+tier: A
+id: bissell-bg102
+brand: bissell
+name: BISSELL BG102
+model_number:
+  v: BG102
+  src: bissell-comm-bg102-spec-20261121
+  loc: p.1
+  quote: '      Model:                      BG102'
+  conf: high
+type: upright
+sources:
+- bissell-comm-bg102-spec-20261121
+- bissell-comm-bg102-page-20261121
+- bissell-manua-ls-vc-p1
+- bissell-comm-bg102-page-20261127
+status: partial
+family: bissell-commercial-upright
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: 'Model: BG102 Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 16.5 lbs. Power Cord:  50 feet Bag:  Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 01112016475'
+  src: bissell-comm-bg102-page-20261127
+  loc: line 162 and title
+  v: Upright Vacuum
+  conf: high
+specs:
+  motor_power_w:
+    quote: 'Model: BG102 Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 16.5 lbs. Power Cord:  50 feet Bag:  Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 01112016475'
+    src: bissell-comm-bg102-page-20261127
+    loc: line 162
+    v: '870'
+    conf: high
+    unit: W
+  width_in:
+    quote: 'Model: BG102 Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 16.5 lbs. Power Cord:  50 feet Bag:  Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 01112016475'
+    src: bissell-comm-bg102-page-20261127
+    loc: line 162
+    v: '16'
+    conf: high
+    unit: in
+  weight_lb:
+    quote: 'Model: BG102 Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 16.5 lbs. Power Cord:  50 feet Bag:  Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 01112016475'
+    src: bissell-comm-bg102-page-20261127
+    loc: line 162
+    v: '16.5'
+    conf: high
+    unit: lb
+  cord_length_ft:
+    quote: 'Model: BG102 Motor: 870 watt Motor Hood: Chrome Handle: Comfort Grip Vacuum Width: 16 inches Weight: 16.5 lbs. Power Cord:  50 feet Bag:  Non-Stick Roller Brush: Aluminum Brush Drive: Belt Carpet Height Adjustment: Yes Magnet bar: Yes UPC: 01112016475'
+    src: bissell-comm-bg102-page-20261127
+    loc: line 162
+    v: '50'
+    conf: high
+    unit: ft
+consumables:
+- kind: bag
+  name: Shakeout cloth bag
+  standard_fit:
+    src: bissell-comm-bg102-spec-20261121
+    loc: line 6
+    quote: '     • Non-Stick cloth bag. (Shakeout)'
+    v: Non-Stick cloth bag
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-comm-bg102-spec-20261121
+    loc: line 32
+    quote: '      Brush Drive:                Belt'
+    v: belt
+    conf: high
+- kind: bag
+  name: Teflex Bag Assembly
+  replacement_name:
+    src: bissell-comm-bg102-page-20261127
+    loc: line 209
+    quote: Teflex Bag Assembly (BG101 & BG102)
+    v: Teflex Bag Assembly
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    v: BGOR-23
+    src: bissell-comm-bg102-page-20261127
+    loc: line 189
+    quote: Belt BGOR-23
+    conf: high
+parts:
+- name: 16" Brush Roller Assembly
+  category: brush_roll
+  part_number:
+    v: '2038334'
+    src: bissell-comm-bg102-page-20261127
+    loc: line 204
+    quote: 16" Brush Roller Assembly 2038334
+    conf: high

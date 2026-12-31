@@ -1,0 +1,64 @@
+kind: model
+tier: C
+id: miele-swing-h1-quickstep-powerline
+brand: miele
+name: Miele Swing H1 Quickstep PowerLine - SAAO0
+model_number:
+  v: Swing H1 Quickstep PowerLine
+  src: miele-fs-10015060
+  loc: p.1
+  quote: Swing H1 Quickstep PowerLine - SAAO0
+  conf: high
+  note: 'Shared Product type SAAO0 is a body code, not a unique model number. Exact sheet line: "Product type                                       SAAO0".'
+type: unknown
+region: US
+variants:
+- label: Obsidian Black
+  number:
+    v: '10015060'
+    src: miele-fs-10015060
+    loc: line 9
+    quote: '                              Manufacturer material number                       10015060'
+    conf: high
+  color:
+    v: Obsidian Black
+    src: miele-fs-10015060
+    loc: line 16
+    quote: '                              Color                                              Obsidian Black'
+    conf: high
+  ean:
+    v: '4002515536292'
+    src: miele-fs-10015060
+    loc: line 10
+    quote: '                              EAN number                                         4002515536292'
+    conf: high
+consumables:
+- kind: bag
+  name: KK
+  type_code:
+    v: KK
+    src: miele-fs-10015060
+    loc: line 29
+    quote: '                              FilterBag type                                     KK'
+    conf: high
+  bag_type: miele-kk
+  part_number: null
+  interval: null
+parts: []
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015060
+    loc: line 46
+    quote: '                              Upholstery nozzle                                  •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015060
+    loc: line 47
+    quote: '                              Crevice nozzle                                     •'
+inherit_from_family: false
+sources:
+- miele-fs-10015060
+status: partial

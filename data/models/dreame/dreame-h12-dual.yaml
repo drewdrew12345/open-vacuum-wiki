@@ -1,0 +1,119 @@
+kind: model
+tier: A
+id: dreame-h12-dual
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H12 Dual Wet and Dry Vacuum
+model_number:
+  v: H12 Dual
+  src: dreame-h12-dual-oem-20261210
+  quote: Product Name H12 Dual Wet and Dry Vacuum
+  conf: high
+  loc: line 380
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: Global
+maintenance:
+- task: Rinse and replace the filter
+  steps:
+  - Clean the used water tank after each use.
+  - Rinse a dirty filter with clean water. Let it dry completely before reuse.
+  - Replace the filter every 3 to 6 months.
+  refs:
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 446
+    quote: '                                                                                             •   Cleaning the Used Water Tank after each use is recommended.'
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 447
+    quote: '                                                                                             •   Replacing the filter every 3 to 6 months is recommended.'
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 448
+    quote: '                                                                                             •   When the filter is dirty and needs washing, rinse it with water. It must be completely dry before use.'
+- task: Maintain the brush roller
+  steps:
+  - Replace the brush roller every 3 to 6 months.
+  refs:
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 470
+    quote: '                                                                                                                            •   Replacing the brush roller every 3 to 6 months is recommended.'
+- task: Clean the suction inlet
+  steps:
+  - Wipe the inlet. Do not rinse the brush assembly.
+  refs:
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 457
+    quote: '      Cleaning the Tube and the Dirt Sensor                                                                                 3. Wipe the suction inlet with a dry cloth                  4. After cleaning the brush roller, re-install'
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 458
+    quote: '                                                                                                                            or wet tissue. Do not rinse the brush                       the brush roller and the brush roller cover.'
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 459
+    quote: '      Remove the Used Water Tank, wipe the tube and the dirt                                                                assembly with water.                                        You will hear a click to indicate that they'
+  - src: dreame-h12-dual-manual-20261230
+    loc: line 460
+    quote: '      sensor with a wet cloth before use.                                                                                                                                               are installed in place.'
+sources:
+- dreame-h12-dual-manual-20261230
+- dreame-global-h12-dual-20261109
+- dreame-global-h12-dual-20261109-20261209
+- dreame-h12-dual-oem-20261210
+status: stub
+type_basis:
+  v: Wet and Dry
+  src: dreame-h12-dual-oem-20261210
+  loc: line 380
+  quote: Product Name H12 Dual Wet and Dry Vacuum
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: dreame-global-h12-dual-20261109-20261209
+    loc: line 381, model line 380
+    quote: Rated Power 300W
+    conf: high
+  weight_kg:
+    v: '5.1'
+    unit: kg
+    src: dreame-global-h12-dual-20261109-20261209
+    loc: line 383, model line 380
+    quote: Machine Weight 5.1kg
+    conf: high
+  clean_tank_capacity:
+    v: '900'
+    unit: ml
+    src: dreame-global-h12-dual-20261109-20261209
+    loc: line 384, model line 380
+    quote: Clean Water Tank 900mL
+    conf: high
+  dirty_tank_capacity:
+    v: '700'
+    unit: ml
+    src: dreame-global-h12-dual-20261109-20261209
+    loc: line 385, model line 380
+    quote: Used Water Tank 700mL
+    conf: high
+  battery:
+    v: 6x 4000mAh
+    src: dreame-global-h12-dual-20261109-20261209
+    loc: line 386, model line 380
+    quote: Battery Capacity 6x 4000mAh
+    conf: high
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: dreame-global-h12-dual-20261109-20261209
+    loc: line 387, model line 380
+    quote: Charging Time 4.5H
+    conf: high
+consumables:
+- kind: floor_detergent
+  name: Multi-surface cleaning solution
+  replacement_name:
+    v: Dreame Multi-Surface Cleaning Solution for H12 Series/G10 Series(2-Pack,500ml Each)
+    src: dreame-gap-products-json
+    loc: store record 14743919296884, fit list
+    quote: Dreame Multi-Surface Cleaning Solution for H12 Series/G10 Series(2-Pack,500ml Each)
+    conf: high

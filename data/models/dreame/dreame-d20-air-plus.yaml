@@ -1,0 +1,215 @@
+kind: model
+tier: A
+family: dreame-d20-air-plus-family
+inherit_from_family: false
+id: dreame-d20-air-plus
+brand: dreame
+name: Dreame D20 Air Plus
+model_number:
+  v: D20 Air Plus
+  src: dreame-auto-parts
+  loc: store record 15103384846708
+  quote: Dreame D20 Air Plus Robot Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-auto-parts
+  loc: store record 15103384846708
+  quote: Dreame D20 Air Plus Robot Vacuum
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+specs:
+  dimensions:
+    v: 325*325*94.7mm
+    src: dreame-auto-d20-air-plus
+    loc: line 900, model line 899
+    quote: Robot Vacuum Dimensions 325*325*94.7mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '2.59'
+    unit: kg
+    src: dreame-auto-d20-air-plus
+    loc: line 903, model line 899
+    quote: Robot Vacuum Weight 2.59kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '20000'
+    unit: Pa
+    src: dreame-auto-d20-air-plus
+    loc: line 904, model line 899
+    quote: Maximum Suction 20,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 3200mAh
+    src: dreame-auto-d20-air-plus
+    loc: line 913, model line 899
+    quote: Battery Capacity 3200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  water_tank_capacity:
+    v: '280'
+    unit: ml
+    src: dreame-auto-d20-air-plus
+    loc: line 909, model line 899
+    quote: Water Tank Capacity 280mL
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: D20 Air Plus
+- label: Base Station Dimensions
+  value: 293*201*266.5mm
+- label: Base Station Weight
+  value: 2.65kg
+- label: Main Brush Type
+  value: Rubber-Bristle Integrated Brush (Comb Teeth Anti-Tangling)
+- label: Mop Type
+  value: Flat Mop
+- label: Dust Box Capacity
+  value: 220mL
+- label: Dust Bag Capacity
+  value: 4L
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/d20-air-plus-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - D20 Air Plus
+maintenance:
+- task: Wash the mop pad
+  steps:
+  - These care steps follow Dreame’s European 220–240 V manual. After each use, wash the pad in plain water. Let it dry completely before fitting it again.
+  - Replace the pad every 3 to 6 months.
+  refs:
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 227
+    quote: '          Mop pad                After each use                Every 3 to 6 months             Cliff sensors'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 230
+    quote: '                                                                                               Dust box                                                                                                                          2. Clean the mop pad with water only and dry it       Fig. E-8'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 232
+    quote: '                                                                                                                        Clean it as needed          /                                                                               completely before reinstalling.'
+- task: Clean the dust box and HEPA filter
+  steps:
+  - Unplug the base before cleaning. Release the combined tank and dust box, then drain the water tank.
+  - Take the HEPA filter out of its holder. Rinse the dust box and filter with clean water only, without detergent.
+  - Keep the surrounding parts out of the rinse water and wipe off any splashes. Let the box and filter air-dry fully before refitting them.
+  refs:
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 73
+    quote: '         · Plug must be removed from the socket-outlet before cleaning or maintaining the appliance.                  possible.'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 247
+    quote: '                                                                                                                                                                          1. Press the release clip to remove the 2-in-1 water'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 249
+    quote: '                                                                                                                                                                             tank with dust box, and then empty the water                                                              Battery'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 251
+    quote: '                                                                                                                                                                             tank.'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 255
+    quote: '          Return-to-base                                                                                                                                                  3. Open the filter holder to remove the HEPA filter'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 261
+    quote: '          Bottom of the                                                                                                                                                   4. Rinse the dust box and HEPA filter with water'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 263
+    quote: '          robot                                                                                                                                                              and air dry them completely before reinstalling.'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 267
+    quote: '                                                                                                                                                                          • Do not rinse the parts outside the dust box. If'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 269
+    quote: '                                                                                                                                                                            there are any water stains, please wipe them dry'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 1035
+    quote: '      Pièces                                                                                                                                                                                                                                   • Rincez le bac à poussière et le filtre uniquement'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 1037
+    quote: '                                                                                                                                                                                                                                                 à l’eau claire. N’utilisez aucun détergent.'
+- task: Maintain the brushes
+  steps:
+  - Remove and clean the side brush every 2 weeks.
+  - Plan to replace the main brush every 6 to 12 months, depending on use.
+  refs:
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 231
+    quote: '          Main brush                                           Every 6 to 12 months'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 233
+    quote: '                                                                                               Main wheels                                                                Remove and clean the side brush.'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 235
+    quote: '          Side brush             Once every 2 weeks                                                                                                                       Fig. E-2'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 242
+    quote: '                                                                                             Note: The replacement frequency will depend on your usage of the robot.      Fig. E-3'
+- task: Check the dock bag and emptying vents
+  steps:
+  - Dreame suggests changing the bag every 2 to 5 months, depending on use.
+  - If the dock stops emptying the robot, check whether the bag is full. If it has space left, clear any blockage in the vents on the robot, dock or dust box.
+  refs:
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 242
+    quote: '                                                                                             Note: The replacement frequency will depend on your usage of the robot.      Fig. E-3'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 343
+    quote: '                            • Check whether the dust bag in the dust tank is         Model                       RLF41GD                                         Model                                RCFD0301'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 345
+    quote: '                              full.'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 347
+    quote: '                            • If the dust bag is not full, check whether there is    Charging Time               Approx. 4.5 hours                               Rated Input                          220-240 V    50-60 Hz'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 349
+    quote: '                              any obstruction at the auto-empty vents of the'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 351
+    quote: '                              robot, the base station, or the dust box. If any,      Rated Voltage               14.4 V                                          Rated Output                         20 V    1A'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 353
+    quote: '                              clean the blocked part in time.'
+  - src: dreame-d20-air-plus-manual-20261230
+    loc: line 1057
+    quote: '                                                                                                 Sac à poussière           /                             Tous les 2 à 5 mois       Roue omnidirectionnelle'
+sources:
+- dreame-d20-air-plus-manual-20261230
+- dreame-auto-parts
+- dreame-auto-d20-air-plus
+- dreame-gap-products-json
+status: partial
+consumables:
+- kind: bag
+  name: 4L dust bag
+  part_number:
+    v: '20010100001018'
+    src: dreame-gap-products-json
+    loc: store record 14733910114676
+    quote: '20010100001018'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame 4L Dust Bag (D10 Plus Gen 2/D20 Air Plus)
+    src: dreame-gap-products-json
+    loc: store record 14733910114676
+    quote: Dreame 4L Dust Bag (D10 Plus Gen 2/D20 Air Plus)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'

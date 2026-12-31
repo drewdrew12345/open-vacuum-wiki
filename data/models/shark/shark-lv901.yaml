@@ -1,0 +1,96 @@
+kind: model
+tier: A
+id: shark-lv901
+brand: shark
+name: Shark LV901
+model_number:
+  v: LV901
+  src: shark-id-lv901-20261211
+  loc: line 40
+  quote: 'Model #: LV901'
+  conf: high
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: shark-id-lv901-20261211
+  loc: page title
+  quote: Shark® Cordless Pet Perfect® XL Lithium-Ion Handheld Vacuum (LV901) | Shark®
+  conf: high
+sources:
+- shark-wayback-list-cordless-vacuums-20190720
+- shark-manual-lv900-lv901-series
+- shark-id-lv901-20261211
+status: stub
+family: shark-lv901-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust cup filter
+  standard_fit:
+    src: shark-manual-lv900-lv901-series
+    loc: line 209
+    quote: '                                                                                   C Filtre du récipient à poussière               I   Brosse motorisée'
+    v: Filtre du récipient à poussière
+    conf: high
+maintenance:
+- task: Clean the dust cup filter
+  steps:
+  - Remove the filter and empty the cup. Rinse the filter by hand in cold water. Let it air-dry completely before refitting. Never use a hair dryer or clothes dryer.
+  refs:
+  - src: shark-manual-lv900-lv901-series
+    loc: line 231
+    quote: "                                                                                                                                                                          2\t\a Retirez soigneusement le filtre du récipient à poussière et videz le récipient à poussière."
+  - src: shark-manual-lv900-lv901-series
+    loc: line 233
+    quote: "                        POUR UN USAGE DOMESTIQUE SEULEMENT                                                                                                                3\t\a Rincez le filtre à la main avec de l’eau froide, et laissez-le sécher complètement avant de le"
+  - src: shark-manual-lv900-lv901-series
+    loc: line 234
+    quote: '                                                                                                                                                                              réinstaller. Faites-le sécher à l’air libre seulement. N’UTILISEZ PAS de séchoir à cheveux ou'
+  - src: shark-manual-lv900-lv901-series
+    loc: line 235
+    quote: '                                                                                                                                                                              de sécheuse à linge.'
+- task: Empty the dust cup after each use
+  steps:
+  - Empty the cup every time you vacuum, and whenever debris reaches the max fill line.
+  - Tap the filter over a trash bin between washes to knock loose dust off.
+  refs:
+  - src: shark-id-lv901-20261211
+    loc: line 201, answer to line 200
+    quote: For optimal performance, the dust cup should be emptied each time you vacuum and when the dust cup appears full or debris reaches the Max Fill line.
+  - src: shark-id-lv901-20261211
+    loc: line 173, answer to line 172
+    quote: Between cleanings, tap the filters over a trash bin to remove any excess dust or other particles.
+- task: Let the washed filter dry for 24 hours
+  steps:
+  - Use no soap when you wash the filter. Give it at least 24 hours to air-dry completely.
+  refs:
+  - src: shark-id-lv901-20261211
+    loc: line 182, answer to line 181
+    quote: Do not use soap.
+  - src: shark-id-lv901-20261211
+    loc: line 182, answer to line 181
+    quote: Let air-dry completely (at least 24 hours) before reinstalling.
+specs:
+  weight_lb:
+    v: '2.65'
+    unit: lb
+    src: shark-id-lv901-20261211
+    loc: line 123, answer to line 122
+    quote: The vacuum weighs 2.65 lbs. without accessories.
+    conf: high
+    note: Without accessories.
+  dimensions:
+    v: 6.35" L X 4.78" W X 15.4" H
+    src: shark-id-lv901-20261211
+    loc: line 132, answer to line 131
+    quote: 6.35" L X 4.78" W X 15.4" H
+    conf: high
+  dust_cup_capacity:
+    v: '0.56'
+    unit: dry qt
+    src: shark-id-lv901-20261211
+    loc: line 141, answer to line 140
+    quote: The dust cup holds 0.56 dry quarts up to the Max Fill line.
+    conf: high
+    note: To the max fill line.

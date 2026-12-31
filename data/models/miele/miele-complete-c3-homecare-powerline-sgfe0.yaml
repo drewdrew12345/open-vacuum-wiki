@@ -1,0 +1,128 @@
+kind: model
+id: miele-complete-c3-homecare-powerline-sgfe0
+brand: miele
+family: miele-complete-c3
+name: Miele Complete C3 HomeCare PowerLine - SGFE0
+model_number:
+  v: SGFE0
+  src: miele-fs-10014650-20261209
+  quote: '                                                                                            PowerLine – SGFE0'
+  conf: high
+  loc: line 8
+type: canister
+type_basis:
+  v: canister vacuum cleaners
+  src: miele-fs-10014650-20261209
+  loc: lines 8 and 2
+  quote: '                                                                                            PowerLine – SGFE0'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  motor_power_w:
+    v: '1200'
+    src: miele-fs-10014650-20261209
+    loc: line 43
+    quote: '                                         Power                                              1200'
+    conf: high
+  weight_lb:
+    v: '18'
+    src: miele-fs-10014650-20261209
+    loc: line 47
+    quote: '                                         Weight in lbs (kg)                                 18 (8.1)'
+    conf: high
+    unit: lb
+  weight_kg:
+    v: '8.1'
+    src: miele-fs-10014650-20261209
+    loc: line 47
+    quote: '                                         Weight in lbs (kg)                                 18 (8.1)'
+    conf: high
+    unit: kg
+  filtration:
+    src: miele-fs-10014650
+    loc: line 35
+    quote: '  minus foot controls                    Exhaust filter                                     HEPA AirClean filter'
+    v: HEPA AirClean filter
+    conf: high
+  bag_capacity:
+    src: miele-fs-10014650
+    loc: line 33
+    quote: '  filter: *Ideal for allergy sufferers   FilterBag™ volume in qt (US) (l)                   4.8 (4.5) qt (US) (l)'
+    v: '4.8'
+    conf: high
+    unit: qt
+    note: US quarts.
+  operating_radius_ft:
+    src: miele-fs-10014650
+    loc: line 29
+    quote: '  floors and low-pile carpet.            Operating radius in ft (m)                         36 (11)'
+    v: '36'
+    conf: high
+  cord_length_ft:
+    src: miele-fs-10014650
+    loc: line 30
+    quote: • Long, flexible crevice nozzle for      Cord length in ft (m)                              24 (7.5)
+    v: '24'
+    conf: high
+    unit: ft
+consumables:
+- kind: bag
+  name: HyClean GN dust bag
+  standard_fit:
+    src: miele-fs-10014650
+    loc: line 32
+    quote: • Maximum air hygiene with HEPA          FilterBag type                                     HyClean GN
+    v: HyClean GN
+    conf: high
+  type_code:
+    v: GN
+    conf: high
+    src: miele-fs-10014650
+    loc: line 32
+    quote: • Maximum air hygiene with HEPA          FilterBag type                                     HyClean GN
+- kind: filter
+  name: HEPA AirClean filter
+  standard_fit:
+    src: miele-fs-10014650
+    loc: line 35
+    quote: '  minus foot controls                    Exhaust filter                                     HEPA AirClean filter'
+    v: HEPA AirClean filter
+    conf: high
+  part_number:
+    v: SF-HA 50
+    conf: high
+    src: miele-c3-manual-sgxe0
+    loc: line 1038
+    quote: For vacuuming upholstery, mattresses        (SF-HA 50)
+    note: "HEPA AirClean 50 exhaust filter."
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: miele-fs-10014650
+    loc: line 37
+    quote: '    According to EN 60312-1              Motor protection filter                            •'
+    v: Motor protection filter
+    conf: high
+parts: []
+inherit_from_family: true
+sources:
+- miele-fs-10014650
+- miele-fs-11181050
+- miele-c3-manual-sgxe0
+- miele-fs-10014650-20261209
+status: partial
+maintenance:
+- task: Check the bag indicator
+  steps:
+  - Replace the bag when the bag change indicator marker turns red.
+  refs:
+  - src: miele-c3-manual-sgxe0
+    loc: line 741
+    quote: '                                             Change the FilterBag when the color'
+  - src: miele-c3-manual-sgxe0
+    loc: line 743
+    quote: '                                             marker in the FilterBag change indicator'
+  - src: miele-c3-manual-sgxe0
+    loc: line 745
+    quote: '                                             turns red.'

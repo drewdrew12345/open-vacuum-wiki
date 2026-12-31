@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: karcher-1-394-262-0
+brand: karcher
+name: Kärcher HV 1/1 Bp Fs 1.394-262.0
+model_number:
+  v: HV 1/1 Bp Fs
+  src: karcher-pi-13942620-en-20261211
+  loc: line 2
+  quote: 'Light, powerful, versatile and ideal for building service contractors: our battery powered handheld vacuum cleaner HV 1/1 Bp Fs.'
+  conf: high
+aliases:
+- v: 1.394-262.0
+  src: karcher-pi-13942620-en-20261211
+  loc: line 61
+  quote: '                                             HV 1/1 Bp Fs, 1.394-262.0, 2026-11-19'
+  conf: high
+type: handheld
+type_basis:
+  v: handheld
+  src: karcher-pi-13942620-en-20261211
+  loc: line 2
+  quote: 'Light, powerful, versatile and ideal for building service contractors: our battery powered handheld vacuum cleaner HV 1/1 Bp Fs.'
+  conf: high
+family: karcher-1-394-262-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-13942620
+- karcher-pi-13942620-en-20261211
+status: stub
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    src: karcher-pi-13942620-en-20261211
+    loc: line 82
+    quote: Cartridge filter                                    1 6.414-034.0   Cartridge filter made from paper and plastic. Perfect for our battery powered dry vacuum cleaner     
+    v: 6.414-034.0
+    conf: high
+- kind: filter
+  name: Prefilter
+  part_number:
+    src: karcher-pi-13942620-en-20261211
+    loc: line 86
+    quote: Prefilter, 1 Piece(s), HV 1/1                       2 5.745-094.0   Powerful prefilter for use in our battery powered handheld vacuum cleaner HV 1/1 Bp. Reliably        
+    v: 5.745-094.0
+    conf: high
+parts:
+- category: battery
+  name: Battery Power 18/25
+  part_number:
+    src: karcher-pi-13942620-en-20261211
+    loc: line 115
+    quote: Battery Power 18/25                                 9 2.445-034.0   18 V / 2.5 Ah Kärcher Battery Power exchangeable battery with innovative Real Time Technology        
+    v: 2.445-034.0
+    conf: high
+- category: battery
+  name: Battery Power+ 18/30
+  part_number:
+    src: karcher-pi-13942620-en-20261211
+    loc: line 126
+    quote: 'Battery Power+ 18/30                               13 2.445-042.0   With Real Time Technology displayed on an LCD screen: very powerful Battery Power+ 18-volt         '
+    v: 2.445-042.0
+    conf: high
+specs:
+  dust_cup_capacity:
+    v: '0.9'
+    unit: L
+    src: karcher-int-13942620
+    loc: line 135, model line 119
+    quote: Container capacity (l)       0,9
+    conf: high
+  sound_dba:
+    v: '70'
+    unit: dB(A)
+    src: karcher-int-13942620
+    loc: line 136, model line 119
+    quote: Sound pressure level (dB(A))       70
+    conf: high
+  airflow_ls:
+    v: '33'
+    unit: l/s
+    src: karcher-int-13942620
+    loc: line 137, model line 119
+    quote: Air flow (l/s)       33
+    conf: high
+  weight_kg:
+    v: '1.8'
+    unit: kg
+    src: karcher-int-13942620
+    loc: line 144, model line 119
+    quote: Weight without accessories (kg)       1,8
+    conf: high
+  dimensions:
+    v: 313 x 115 x 315
+    unit: mm
+    src: karcher-int-13942620
+    loc: line 146, model line 119
+    quote: Dimensions (L × W × H) (mm)       313 x 115 x 315
+    conf: high

@@ -1,0 +1,123 @@
+kind: model
+tier: A
+id: karcher-9-848-457-0
+brand: karcher
+name: Kärcher BR 85/100 W Bp Classic + Li-ion 9.848-457.0
+model_number:
+  v: '9.848-457.0'
+  src: karcher-live-9-848-457-0-20261211
+  loc: line 44
+  quote: 'Order number: 9.848-457.0'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor scrubber
+  src: karcher-live-9-848-457-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 9.848-457.0'
+  conf: high
+region: US
+specs:
+  sound_dba:
+    v: '65'
+    unit: dB(A)
+    src: karcher-auto-9-848-457-0
+    loc: line 57, model line 44
+    quote: Sound pressure level (dB(A))     65
+    conf: high
+  dimensions:
+    v: 59 x 33 x 42
+    unit: in
+    src: karcher-auto-9-848-457-0
+    loc: line 58, model line 44
+    quote: Dimensions (L x W x H) (in)     59 x 33 x 42
+    conf: high
+listed_attributes:
+- label: Drive type
+  value: Battery
+- label: Vacuum working width ( in )
+  value: '43'
+- label: Fresh / waste water tank ( gal )
+  value: 26.4 / 26.4
+- label: Battery ( V )
+  value: '24'
+- label: Voltage (power supply for battery charger) ( V )
+  value: '24'
+- label: Brush speed ( rpm )
+  value: '1200'
+- label: Brush contact pressure ( lb )
+  value: '88'
+- label: Aisle turning width ( in )
+  value: '65'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/br-85-100-w-bp-classic-li-ion-p98484570
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 9.848-457.0
+  - BR 85/100 W Bp Classic + Li-ion
+sources:
+- karcher-auto-9-848-457-0
+- karcher-live-9-848-457-0-20261211
+- karcher-accessory-40371400-us-20261230
+- karcher-accessory-44440150-us-20261230
+- karcher-accessory-69077340-us-20261230
+- karcher-accessory-69077350-us-20261230
+- karcher-accessory-69077360-us-20261230
+- karcher-accessory-97530880-us-20261230
+status: stub
+family: karcher-9-848-457-0-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: squeegee_blade
+  name: Oil-resistant squeegee blade kit, 1230 mm
+  part_number:
+    v: 4.037-140.0
+    src: karcher-accessory-40371400-us-20261230
+    loc: line 43, device list 9.848-457.0
+    quote: 'Order number: 4.037-140.0'
+    conf: high
+parts:
+- name: Suction hose for removing water from corners or containers
+  category: attachment
+  part_number:
+    v: 4.444-015.0
+    src: karcher-accessory-44440150-us-20261230
+    loc: line 43, device list 9.848-457.0
+    quote: 'Order number: 4.444-015.0'
+    conf: high
+- name: Orange roller brush R85
+  category: brush_roll
+  part_number:
+    v: 6.907-734.0
+    src: karcher-accessory-69077340-us-20261230
+    loc: line 43, device list 9.848-457.0
+    quote: 'Order number: 6.907-734.0'
+    conf: high
+- name: Green roller brush R85
+  category: brush_roll
+  part_number:
+    v: 6.907-735.0
+    src: karcher-accessory-69077350-us-20261230
+    loc: line 43, device list 9.848-457.0
+    quote: 'Order number: 6.907-735.0'
+    conf: high
+- name: Black roller brush R85
+  category: brush_roll
+  part_number:
+    v: 6.907-736.0
+    src: karcher-accessory-69077360-us-20261230
+    loc: line 43, device list 9.848-457.0
+    quote: 'Order number: 6.907-736.0'
+    conf: high
+- name: Squeegee storage holder
+  category: other
+  part_number:
+    v: 9.753-088.0
+    src: karcher-accessory-97530880-us-20261230
+    loc: line 43, device list 9.848-457.0
+    quote: 'Order number: 9.753-088.0'
+    conf: high
+  notes: Attaches to the Home Base rail for squeegee storage.

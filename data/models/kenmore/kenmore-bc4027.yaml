@@ -1,0 +1,148 @@
+kind: model
+id: kenmore-bc4027
+brand: kenmore
+family: kenmore-bc-series
+name: Kenmore BC4027
+model_number:
+  v: BC4027
+  src: kenmore-bc4027-manual
+  quote: 'Model/Modelo: BC4027'
+  conf: high
+  loc: line 14
+type: canister
+type_basis:
+  v: Canister Vacuum
+  src: kenmore-web-pet-friendly-bagged-canister-with-ultra-plush-system
+  loc: line 103 and title
+  quote: BC4027
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '26'
+    unit: ft
+    src: kenmore-web-pet-friendly-bagged-canister-with-ultra-plush-system
+    loc: line 172, model line 119
+    quote: Cord Length (ft.)            26'
+    conf: high
+  weight_lb:
+    v: '24'
+    unit: lb
+    src: kenmore-web-pet-friendly-bagged-canister-with-ultra-plush-system
+    loc: line 201, model line 119
+    quote: Item Weight (lbs.)            24
+    conf: high
+consumables:
+- kind: belt
+  name: Belt
+  part_number:
+    v: 20-53013
+    src: kenmore-bc4027-manual
+    loc: line 203
+    quote: Belt                                20-53013
+    conf: high
+- kind: bag
+  name: Dust Bag (2-pack)
+  part_number:
+    v: 20-53291
+    src: kenmore-bc4027-manual
+    loc: line 204
+    quote: Dust Bag (2-pack)                   20-53291
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack)
+  part_number:
+    v: 20-53292
+    src: kenmore-bc4027-manual
+    loc: line 205
+    quote: Dust Bag (6-pack)                   20-53292
+    conf: high
+- kind: filter
+  name: Exhaust Filter
+  part_number:
+    v: 20-52731
+    src: kenmore-bc4027-manual
+    loc: line 206
+    quote: Exhaust Filter                      20-52731
+    conf: high
+- kind: filter
+  name: Motor Safety Filter
+  part_number:
+    v: 20-81002
+    src: kenmore-bc4027-manual
+    loc: line 207
+    quote: Motor Safety Filter                 20-81002
+    conf: high
+parts:
+- name: PowerMate Agitator Assembly
+  category: brush_roll
+  part_number:
+    v: KC84REAVZ000
+    src: kenmore-bc4027-manual
+    loc: line 208
+    quote: PowerMate Agitator Assembly®         KC84REAVZ000
+    conf: high
+issues: []
+maintenance:
+- task: Change the bag and service both filters
+  steps:
+  - Use a fresh bag each time. Change it more often when picking up fine dust, which can clog the bag before it fills.
+  - When the motor safety filter is dirty, wash it by hand with warm soapy water. Rinse it and let it dry fully before refitting. Keep it out of the dishwasher.
+  - Replace the exhaust filter when dirt covers the surface evenly. Do not wash it.
+  refs:
+  - src: kenmore-bc4027-manual
+    loc: line 746
+    quote: '                                                      NEVER REUSE A DUST BAG. Very fine'
+  - src: kenmore-bc4027-manual
+    loc: line 747
+    quote: '                                                      materials, such as carpet freshener, face'
+  - src: kenmore-bc4027-manual
+    loc: line 748
+    quote: '                                                      powder, fine dust, plaster, soot, new'
+  - src: kenmore-bc4027-manual
+    loc: line 749
+    quote: '                                                      carpet lint, etc. can clog the bag and'
+  - src: kenmore-bc4027-manual
+    loc: line 750
+    quote: '                                                      cause it to burst before it is full, which'
+  - src: kenmore-bc4027-manual
+    loc: line 751
+    quote: 5. Check the motor safety filter and clean            may damage the vacuum cleaner motor.
+  - src: kenmore-bc4027-manual
+    loc: line 752
+    quote: or, if necessary, replace. See MOTOR                  Change bag more often when vacuuming
+  - src: kenmore-bc4027-manual
+    loc: line 753
+    quote: SAFETY FILTER CLEANING (page 18).                     these materials.
+  - src: kenmore-bc4027-manual
+    loc: line 771
+    quote: Check motor safety filter occasionally and            3. Wash filter in warm soapy water, rinse,
+  - src: kenmore-bc4027-manual
+    loc: line 772
+    quote: clean when dirty.                                     then dry. Do not clean in dishwasher or
+  - src: kenmore-bc4027-manual
+    loc: line 773
+    quote: '                                                      install while damp.'
+  - src: kenmore-bc4027-manual
+    loc: line 798
+    quote: The exhaust filter cartridge must be
+  - src: kenmore-bc4027-manual
+    loc: line 799
+    quote: replaced when dirty. Replace the filter
+  - src: kenmore-bc4027-manual
+    loc: line 800
+    quote: when the entire surface area is covered            5. To replace the exhaust filter cover place
+  - src: kenmore-bc4027-manual
+    loc: line 801
+    quote: evenly. The filter CANNOT be washed as             the two tabs on the filter cover into the
+  - src: kenmore-bc4027-manual
+    loc: line 802
+    quote: it will lose its dust trapping ability.            canister.
+inherit_from_family: false
+sources:
+- kenmore-bc4027-manual
+- kenmore-web-pet-friendly-bagged-canister-with-ultra-plush-system
+status: stub
+todo:
+- "Kenmore’s table lists 52730. The FAQ says 52731 and the manual gives 20-52731 for the exhaust filter."

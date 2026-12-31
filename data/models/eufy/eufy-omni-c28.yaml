@@ -1,0 +1,113 @@
+kind: model
+tier: A
+id: eufy-omni-c28
+brand: eufy
+family: eufy-omni-c28
+name: eufy Robot Vacuum Omni C28 White
+model_number:
+  v: Omni C28
+  src: eufy-omni-c28-manual-en
+  loc: line 1
+  quote: 1. About Your Omni C28
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robot Vacuum
+  src: eufy-omni-c28-eu-doc-en
+  loc: line 7
+  quote: Name of the Product                   eufy Robot Vacuum Omni C28
+  conf: high
+aliases:
+- v: T211A
+  src: eufy-omni-c28-eu-doc-en
+  loc: line 9
+  quote: Model No.                             T211A
+  conf: high
+- v: C28
+  src: eufy-omni-c28-eu-doc-en
+  loc: line 7
+  quote: Name of the Product                   eufy Robot Vacuum Omni C28
+  conf: high
+  note: "Retail model code."
+specs:
+  dimensions:
+    v: 349.8*327*110.6 mm
+    src: eufy-omni-c28-manual-en
+    loc: line 717
+    quote: '                    Dimensions         349.8*327*110.6 mm'
+    conf: high
+  weight_lb:
+    v: '11'
+    src: eufy-omni-c28-manual-en
+    loc: line 720
+    quote: '                    Weight             11 lbs'
+    conf: high
+    unit: lb
+  battery:
+    v: 5200mAh
+    src: eufy-omni-c28-manual-en
+    loc: line 723
+    quote: '                    Battery            Li-ion 5200mAh DC14.6V'
+    conf: high
+  voltage_v:
+    v: 20V
+    src: eufy-omni-c28-manual-en
+    loc: line 726
+    quote: '                    Input              20V⎓1.8A'
+    conf: high
+sources:
+- eufy-omni-c28-manual-en
+- eufy-omni-c28-eu-doc-en
+- amazon-replacement-eufy-omni-c28-filter-20261229
+- amazon-replacement-eufy-omni-dust-bags-20261229
+status: partial
+consumables:
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: eufy Replacement Washable Filter for C28
+    src: amazon-replacement-eufy-omni-c28-filter-20261229
+    loc: line 211
+    quote: eufy Replacement Washable Filter for C28
+    conf: high
+- kind: bag
+  name: Dust bags
+  replacement_name:
+    v: eufy Dust Bag, 3 pieces, 3L
+    src: amazon-replacement-eufy-omni-dust-bags-20261229
+    loc: line 211
+    quote: eufy Dust Bag, 3 pieces, 3L, Leak-Proof, Effective Filtration, Safe, Compatible with E35, C30, C28, E25 and E28
+    conf: high
+maintenance:
+- task: Clean the dustbin and filter
+  steps:
+  - Empty the dustbin every 30 hours. Tap dust off the filter and rinse both pieces with water. Avoid brushes, detergent and hot water. Air-dry both completely before refitting.
+  refs:
+  - src: eufy-omni-c28-manual-en
+    loc: line 464
+    quote: '  Module          Components                     Cleaning Frequency'
+  - src: eufy-omni-c28-manual-en
+    loc: line 471
+    quote: '                  Dustbin                        Every 30 hours                  -'
+  - src: eufy-omni-c28-manual-en
+    loc: line 532
+    quote: ❸ Empty the dustbin.
+  - src: eufy-omni-c28-manual-en
+    loc: line 533
+    quote: ❹ Tap the filter to remove dust.
+  - src: eufy-omni-c28-manual-en
+    loc: line 534
+    quote: ❺ Rinse the dustbin and filter thoroughly with water.
+  - src: eufy-omni-c28-manual-en
+    loc: line 535
+    quote: ❻ Air-dry the dustbin and filter completely before next use.
+  - src: eufy-omni-c28-manual-en
+    loc: line 536
+    quote: ❼ Place the filter back into the dustbin.
+  - src: eufy-omni-c28-manual-en
+    loc: line 552
+    quote: '      • Do not use the filter if it is not completely dry, otherwise it may affect the cleaning performance.'
+  - src: eufy-omni-c28-manual-en
+    loc: line 553
+    quote: '      • Do not use a brush, hot water, or any detergent to clean the filter.'

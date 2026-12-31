@@ -1,0 +1,64 @@
+kind: model
+id: lindhaus-valzer-eco-green
+brand: lindhaus
+family: lindhaus-valzer
+name: Lindhaus Valzer eco Green (corded)
+model_number:
+  v: Valzer eco Green
+  src: lindhaus-us-valzer-eco-green-20261209
+  quote: Valzer eco Green ×
+  conf: high
+  loc: line 180
+type: upright
+type_basis:
+  v: upright vacuum
+  src: lindhaus-us-valzer-eco-green-20261209
+  loc: line 180 and title
+  quote: Valzer eco Green ×
+  conf: high
+region: US
+variants: []
+sources:
+- lindhaus-us-valzer-eco-green
+- lindhaus-valzer-digital-eco-green-manual
+- lindhaus-us-valzer-eco-green-20261209
+consumables:
+- kind: bag
+  name: Lindhaus filter bag
+  type_code:
+    src: lindhaus-valzer-digital-eco-green-manual
+    loc: line 637
+    quote: Lindhaus LB3 original bag.                                                                                                  Installez le nouveau filtre Hepa dans
+    v: LB3
+    conf: high
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: lindhaus-valzer-digital-eco-green-manual
+    loc: line 639
+    quote: Install the new Hepa filter in the                                                                                          la grille rouge. La grille doit être
+    v: Hepa filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the motor protection filter
+  steps:
+  - Replace the vacuum inlet HEPA filter after every eighth bag change.
+  refs:
+  - src: lindhaus-valzer-digital-eco-green-manual
+    loc: line 620
+    quote: '     VACUUM INLET HEPA                                                                                                      MOTEUR                                    MOTOR'
+  - src: lindhaus-valzer-digital-eco-green-manual
+    loc: line 621
+    quote: '               FILTER                                   MOTORE'
+  - src: lindhaus-valzer-digital-eco-green-manual
+    loc: line 630
+    quote: Replace the filter every 8 time                                                                                             changements de sac filtre..
+  - src: lindhaus-valzer-digital-eco-green-manual
+    loc: line 631
+    quote: that the filter bag is changed.         sacco filtro.                            Den Filter nach jedem achten                                                         Se suministra un filtro Hepa
+inherit_from_family: false
+accuracy: sourced
+status: stub
+todo: []

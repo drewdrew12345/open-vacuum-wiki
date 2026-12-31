@@ -1,0 +1,72 @@
+kind: model
+id: kenmore-kw4012
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW4012
+model_number:
+  v: KW4012
+  src: kenmore-kw4012-manual
+  quote: 'Model/Modelo: KW4012'
+  conf: high
+  loc: line 9
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: kenmore-kw4012-manual
+  loc: lines 9 and 7
+  quote: 'Model/Modelo: KW4012'
+  conf: high
+subtype: upright_extractor
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: "Belt (US)"
+  part_number:
+    src: kenmore-kw4012-manual
+    loc: line 234
+    quote: Belt                           671004114
+    v: '671004114'
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: kenmore-kw4012-manual
+    loc: line 194
+    quote: 1 Carpet Cleaner                     4 Foam Filters (one foam filter is
+    v: Foam Filters
+    conf: high
+    note: One is installed in the cleaner. The guide lists four in the box.
+parts: []
+issues: []
+maintenance:
+- task: Clean the foam filter
+  steps:
+  - Every three months, wash the foam filter in cold water without soap or detergent. Squeeze out the water by hand and air-dry before refitting.
+  refs:
+  - src: kenmore-kw4012-manual
+    loc: line 908
+    quote: '          CLEANING FOAM FILTER'
+  - src: kenmore-kw4012-manual
+    loc: line 909
+    quote: '                                      3. Wash with cold water only, DO'
+  - src: kenmore-kw4012-manual
+    loc: line 910
+    quote: '     WARNING                             NOT use detergent or soap.'
+  - src: kenmore-kw4012-manual
+    loc: line 911
+    quote: '                                         Squeeze by hand and allow to'
+  - src: kenmore-kw4012-manual
+    loc: line 912
+    quote: Clean filter every 3 months.
+  - src: kenmore-kw4012-manual
+    loc: line 913
+    quote: Foam filters may appear dirty            air dry before reinstalling.
+inherit_from_family: false
+sources:
+- kenmore-kw4012-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

@@ -1,0 +1,131 @@
+kind: model
+tier: A
+id: alton-em18115
+brand: alton
+name: "Alton EM18115"
+model_number:
+  v: "EM18115"
+  src: alton-em18115-manual-20261213
+  loc: line 730
+  quote: " Modelo                  EM18115"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "Model number as printed in the manufacturer's manual."
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: alton-em18115-manual-20261213
+  loc: lines 730 and 2
+  quote: " Modelo                  EM18115"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "The manual cover names this machine a wet/dry vacuum."
+sources:
+- alton-em18115-manual-20261213
+status: stub
+family: alton-em18115-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 5
+    unit: gal
+    src: alton-em18115-manual-20261213
+    loc: line 199
+    quote: "Remove the plug from the socket before performing             Tank Capacity 5 Gallon"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Tank capacity from the English specification row."
+  motor_current_a:
+    v: 8
+    unit: A
+    src: alton-em18115-manual-20261213
+    loc: line 200
+    quote: "maintenance. Before using the machine make sure               Power            120 V / 60 Hz / 8 A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Motor current from the English power row."
+  voltage_v:
+    v: 120
+    unit: V
+    src: alton-em18115-manual-20261213
+    loc: line 200
+    quote: "maintenance. Before using the machine make sure               Power            120 V / 60 Hz / 8 A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Supply voltage from the English power row."
+  hose_diameter:
+    v: "1-1/4"
+    unit: in
+    src: alton-em18115-manual-20261213
+    loc: line 203
+    quote: "Specifications and details are subject to change              Hose             1-1/4 in. x 5 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose diameter from the English hose row."
+  hose_length_ft:
+    v: 5
+    unit: ft
+    src: alton-em18115-manual-20261213
+    loc: line 203
+    quote: "Specifications and details are subject to change              Hose             1-1/4 in. x 5 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose length from the English hose row."
+  cord_length_ft:
+    v: 10
+    unit: ft
+    src: alton-em18115-manual-20261213
+    loc: line 204
+    quote: "without prior notice. The accessories shown in the            Power cord       SJTW18AWG / 10 ft. Length"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Power-cord length from the English power-cord row. The extension-cord gauge table is not this cord."
+  blower:
+    v: true
+    src: alton-em18115-manual-20261213
+    loc: line 401
+    quote: "The vac contains a blowing feature. It has the            from touching the moving impeller."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "The manual states this vacuum has a blowing feature."
+consumables:
+- kind: bag
+  name: Disposable dry filter bag
+  part_number:
+    src: alton-em18115-manual-20261213
+    loc: line 63
+    quote: 1   Handle             13 Disposable filter bag (19-3100) - For dry pick up only
+    v: 19-3100
+    conf: high
+- kind: filter
+  name: Wet pickup foam filter
+  part_number:
+    src: alton-em18115-manual-20261213
+    loc: line 64
+    quote: 2   Power switch       14 Foam filter (19-1600) - For wet pick up
+    v: 19-1600
+    conf: high
+- kind: filter
+  name: Reusable dry filter with clamp ring
+  part_number:
+    src: alton-em18115-manual-20261213
+    loc: line 65
+    quote: 3   Lid latch          15 Reusable dry filter with clamp ring (19-1500) - For dry pick up only
+    v: 19-1500
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Wash with water and mild soap. Let the filter dry completely for about 24 hours before reinstalling it.
+  refs:
+  - src: alton-em18115-manual-20261213
+    loc: line 444
+    quote: 1. Wash foam filter with water and mild soap.                                               qualified electrician may
+  - src: alton-em18115-manual-20261213
+    loc: line 445
+    quote: 2. Dry completely (approximately 24 hours) and                                              need to be contacted)
+  - src: alton-em18115-manual-20261213
+    loc: line 446
+    quote: '   re-install.                                             Loss of        1. Full tank      1. Drain and clean tank'

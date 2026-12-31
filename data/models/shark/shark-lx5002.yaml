@@ -1,0 +1,52 @@
+kind: model
+tier: A
+id: shark-lx5002
+brand: shark
+family: shark-lx5002-family
+name: Shark PowerDetect Transformer LX5002
+model_number:
+  v: LX5002
+  conf: high
+  quote: 'This supports the following models: LX5000, LX5000WM, LX5002, LX5002GN, LX5005, UV5000, LX5002C, LX5000TTK'
+  src: shark-lx5002-support-20261229
+  loc: line 2
+type: upright
+type_basis:
+  v: Upright Vacuum
+  conf: high
+  quote: 'This supports the following models: LX5000, LX5000WM, LX5002, LX5002GN, LX5005, UV5000, LX5002C, LX5000TTK'
+  src: shark-lx5002-support-20261229
+  loc: line 2 and title
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-1659hl5000-20261230
+- shark-part-1658hl5000-20261230
+- shark-part-1648hl5000-20261230
+- shark-lx5002-support-20261229
+status: stub
+consumables:
+- kind: filter
+  name: HEPA Filter
+  part_number:
+    v: 1648HL5000
+    src: shark-part-1648hl5000-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: 1648HL5000'
+    conf: high
+- kind: filter
+  name: Handheld Vacuum Pre-Motor Filter
+  part_number:
+    v: 1658HL5000
+    src: shark-part-1658hl5000-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: 1658HL5000'
+    conf: high
+- kind: filter
+  name: Hand Vac HEPA Filter
+  part_number:
+    v: 1659HL5000
+    src: shark-part-1659hl5000-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: 1659HL5000'
+    conf: high

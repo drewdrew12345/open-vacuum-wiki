@@ -1,0 +1,112 @@
+kind: model
+id: xiaomi-robot-vacuum-s10
+brand: xiaomi
+family: xiaomi-robot-vacuum-s10
+name: Xiaomi Robot Vacuum S10 (B106GL)
+model_number:
+  v: B106GL
+  src: xiaomi-s10-manual
+  loc: line 10694
+  quote: 'Model: B106GL'
+  conf: high
+type: robot
+region: EU
+variants: []
+specs:
+  voltage_v:
+    v: '14.8'
+    unit: V
+    src: xiaomi-s10-manual
+    loc: line 509
+    quote: ' Rated Voltage                        14.8 V                                                                    Electronic Co.,Ltd.'
+    conf: high
+    note: Rated voltage of the robot.
+  battery:
+    v: '3000'
+    unit: mAh
+    src: xiaomi-s10-manual
+    loc: line 515
+    quote: '                                      3000 mAh (rated capacity)                  Output Voltage                 20.0                  V'
+    conf: high
+    note: Rated capacity. Xiaomi also lists the nominal capacity separately.
+consumables:
+- kind: filter
+  name: Dust compartment filter
+  standard_fit:
+    src: xiaomi-s10-manual
+    loc: line 420
+    quote: '  Filter                     Weekly                     Every 3–6 months                                        charging dock and try again.'
+    v: Filter
+    conf: high
+  interval:
+    src: xiaomi-s10-manual
+    loc: line 420
+    quote: '  Filter                     Weekly                     Every 3–6 months                                        charging dock and try again.'
+    v: 3–6 months
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    src: xiaomi-s10-manual
+    loc: line 424
+    quote: '  Mop pad                    After each use             Every 3–6 months (or                                    contacts are free of dust and other debris.'
+    v: Mop pad
+    conf: high
+  interval:
+    src: xiaomi-s10-manual
+    loc: line 424
+    quote: '  Mop pad                    After each use             Every 3–6 months (or                                    contacts are free of dust and other debris.'
+    v: 3–6 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the filter and mop pad
+  steps:
+  - Clean the filter weekly with the cleaning brush. Avoid frequent rinsing. Let the filter dry fully before putting it back.
+  - Clean the mop pad after each use. Replace both items every three to six months, or the pad sooner if worn.
+  refs:
+  - src: xiaomi-s10-manual
+    loc: line 358
+    quote: '                                                                                            3. Clean the filter with the cleaning brush.'
+  - src: xiaomi-s10-manual
+    loc: line 369
+    quote: ' areas, you can set restricted areas in the app to prevent the robot vacuum from            Note: The filter can be rinsed with water. Make sure it is completely dry before'
+  - src: xiaomi-s10-manual
+    loc: line 370
+    quote: ' entering those areas.                                                                      reinstalling. Frequent rinses are not recommended.'
+  - src: xiaomi-s10-manual
+    loc: line 420
+    quote: '  Filter                     Weekly                     Every 3–6 months                                        charging dock and try again.'
+  - src: xiaomi-s10-manual
+    loc: line 424
+    quote: '  Mop pad                    After each use             Every 3–6 months (or                                    contacts are free of dust and other debris.'
+  - src: xiaomi-s10-manual
+    loc: line 425
+    quote: '                                                        upon worn)                                              The ambient temperature is too low (below'
+- task: Maintain the brushes
+  steps:
+  - Clean the side brush every two weeks and replace it after three to six months. Clean the main brush weekly and replace it after six to twelve months.
+  refs:
+  - src: xiaomi-s10-manual
+    loc: line 413
+    quote: '  Components                 Maintenance                Replacement                     Issues                  Possible Causes and Solutions'
+  - src: xiaomi-s10-manual
+    loc: line 414
+    quote: '                             Frequency                  Frequency                       The robot vacuum        There are too many obstructions around'
+  - src: xiaomi-s10-manual
+    loc: line 415
+    quote: '  Side brush                                                                            does not return to      the charging dock. Place the charging dock'
+  - src: xiaomi-s10-manual
+    loc: line 416
+    quote: '                             Every two weeks            Every 3–6 months'
+  - src: xiaomi-s10-manual
+    loc: line 418
+    quote: '  Brush                      Weekly                     Every 6–12 months                                       The robot vacuum is too far away from the'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- xiaomi-s10-manual
+status: stub
+todo:
+- 1.2 A in the spec table is the charger output current, not motor current; dropped.

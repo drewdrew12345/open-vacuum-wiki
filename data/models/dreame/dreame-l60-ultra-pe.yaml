@@ -1,0 +1,144 @@
+kind: model
+tier: B
+id: dreame-l60-ultra-pe
+brand: dreame
+name: Dreame L60 Ultra PE
+model_number:
+  v: L60 Ultra PE
+  src: dreame-auto-l60-ultra-pe
+  loc: line 847
+  quote: Product Name L60 Ultra PE
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-l60-ultra-pe
+  loc: line 666
+  quote: 'Choice: Dreame L60 Ultra PE Robot Vacuum'
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+specs:
+  dimensions:
+    v: 13.78 × 13.78 × 4.09in (350 × 350 × 103.8 mm)
+    src: dreame-auto-l60-ultra-pe
+    loc: line 848, model line 847
+    quote: Robot Vacuum Dimensions 13.78 × 13.78 × 4.09in (350 × 350 × 103.8 mm)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.91'
+    unit: lb
+    src: dreame-auto-l60-ultra-pe
+    loc: line 850, model line 847
+    quote: Robot Vacuum Weight 8.91lb (4.04 kg)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '30000'
+    unit: Pa
+    src: dreame-auto-l60-ultra-pe
+    loc: line 855, model line 847
+    quote: Maximum Suction (Pa) 30,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5,200mAh
+    src: dreame-auto-l60-ultra-pe
+    loc: line 860, model line 847
+    quote: Battery Capacity (mAh) 5,200mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: L60 Ultra PE
+- label: Base Station Dimensions
+  value: 17.99 × 13.39 × 23.23 in (457 × 340 × 590 mm)
+- label: Base Station Weight
+  value: 20.31lb (9.21 kg)
+- label: Obstacle Crossing Height
+  value: 1.57in (4 cm) (double-layer step), 0.87in (2.2 cm) (single-layer step)
+- label: Main Brush Type
+  value: HyperStream Detangling DuoBrush
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Dust Box Capacity
+  value: 250ml
+- label: Voice Control
+  value: Built-In & Third-Party
+- label: Clean/Used Water Tank Capacity
+  value: 4.5L/4.0L
+- label: Auto Mop Cleaning with Hot Water
+  value: ✓ (212°F (100°C))
+- label: Dirt Detection/Mop Rewashing and Floor Remopping
+  value: ✓（AI Detection）
+- label: Self-Cleaning Washboard
+  value: ✓ (AceClean DryBoard)
+- label: Auto Solution Adding
+  value: ✓ (Single Compartment)
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/l60-ultra-pe-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - L60 Ultra PE
+sources:
+- dreame-auto-l60-ultra-pe
+- amazon-replacement-dreame-matrix10-filter-20261229
+status: partial
+consumables:
+- kind: filter
+  name: Dust box filter
+  replacement_name:
+    v: Dreame Dust Box Filter
+    src: amazon-replacement-dreame-matrix10-filter-20261229
+    loc: line 650
+    quote: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    conf: high
+    method: page_title
+    retrieved: '2026-12-29'
+    note: Dreame names L60 Ultra PE in the compatibility list on line 631.
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001357'
+    src: dreame-gap-products-json
+    loc: store record 14633497756020
+    quote: '20010100001357'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame L60 Ultra PE/X50 Ultra/L50 Ultra/L40s Ultra Robot Vacuum Accessory Cleaning Kit'
+- name: Auto-lifting side brush 1.0
+  category: other
+  part_number:
+    v: '20010100001070'
+    src: dreame-gap-products-json
+    loc: store record 14694376505716, fit list
+    quote: '20010100001070'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 1.0'
+- name: Hyperstream detangling duobrush 1.0
+  category: brush_roll
+  part_number:
+    v: '20010100001362'
+    src: dreame-gap-products-json
+    loc: store record 14664281129332, fit list
+    quote: '20010100001362'
+    conf: high
+    note: The fit list in the product description names this model.
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 1.0'

@@ -1,0 +1,404 @@
+# ProTeam family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: proteam
+note: 'Family checklist for ProTeam commercial vacuums (Emerson-owned; historically independent, often cited with Tacony-era janitorial distribution). Coverage 1 (2026-11-05):
+  Manua.ls ProTeam manuals index, ManualsLib vacuum-cleaner index, Amazon listing titles for backpack / ProGuard wet dry. Coverage 2 (2026-11-06): Vacuums R-Us parts-diagram
+  models API (44 names), Vacuums and More ProTeam parts-diagrams index, Amazon listing titles (gofit / quietpro / proclean), Wayback Machine id_ copies of archived proteam.emerson.com
+  shop pages and a GoFree Flex Pro brochure PDF. Coverage 3 (2026-11-07): USA Clean Pro-Team models index (shop.usaclean.com/parts-and-supplies/pro-team/; retailer/parts listing;
+  discovery only). Dealer-index headings added as Tier C discovery stubs where keys did not match an existing page: Alpine, Aviation HipVac, Lil Hummer, ProLux 1200XP/1400/1400X/1800X,
+  Sequoia. Not claimed as proven whole-vacuum identities. QuietPro CN vs existing QuietPro CN HEPA distinctness is UNRESOLVED (USA Clean dealer heading/page only; Amazon bag-fitment /
+  Vacuums and More collapsed QUIETPROCN / ManualsLib QuietPro CN HEPA already filed as proteam-quietpro-cn-hepa; not proven as a distinct non-HEPA machine; held back like PROLUX 1400XP /
+  PROFORCE 1400XP; not a second page; not aliased). GoFree Pro vs GoFree Flex Pro / Flex Pro II distinctness is UNRESOLVED (USA Clean prints GOFREE PRO as its own heading; held back like
+  PROLUX 1400XP / PROFORCE 1400XP; not a second page; not aliased). ProLux as a ProTeam line rests only on the USA Clean dealer heading. PROLUX 1400XP held back as an unresolved possible duplicate of
+  existing proteam-1400xp / 1400xp (same treatment as PROFORCE 1400XP). PROFORCE 1400XP left unconfirmed (letter-digit key differs from existing proteam-1400xp; retailer_listing cannot back an
+  aliases claim). Sequoia filed from the USA Clean model heading (supersedes coverage-2 bag-fitment unconfirmed). Live proteam.emerson.com returned HTTP 200 as a
+  Salesforce SPA (JS route labels only; not used as a printed model list; not bypassed). ManualsLib HTTP 403, Appliance Factory Parts HTTP 403, fccid.io HTTP 403, vacshopusa.com
+  robots.txt HTTP 403 (skipped, not bypassed). ManualsLib Wayback CDX returned 0 bytes. CPSC RecallTitle=ProTeam returned []. Wikipedia /wiki/ProTeam 404; Wikipedia API robots Disallow.
+  proteam.com Wayback is an unrelated sports memorabilia store. Every new row is Tier C: the model number or name as printed; a type only where the cited wording names backpack /
+  upright / canister on that same machine; never a retailer or index spec; no family/electrical inheritance. Kit SKU product pages, air movers, collapsed SUPER COACH / GOVAC / PRO VAC
+  headings, Rug-Boss, Sniper extractor SKUs, and captcha-walled Emerson discontinued names remain excluded or unconfirmed.'
+sources:
+  proteam-amazon-search-backpack-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=proteam+backpack+vacuum
+  proteam-amazon-search-proguard-wet-dry:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=proteam+proguard+wet+dry
+  proteam-manua-ls-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/proteam
+  proteam-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/proteam/vacuum-cleaner.html
+  proteam-vacuumsrus-api-20261106:
+    kind: parts_diagram
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=proteam&per_page=100&page=1
+  proteam-evacuumsandmore-parts-diagrams-20261106:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-proteam
+  proteam-amazon-search-gofit-20261106:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=proteam+gofit
+  proteam-amazon-search-quietpro-20261106:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=proteam+quietpro
+  proteam-amazon-search-proclean-20261106:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=proteam+proclean
+  proteam-wayback-provac-cn-20180519:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20180519064346id_/http://proteam.emerson.com:80/en/shop/proteam/103220-provac-cn-commercial-canister-vacuum-cleaner-en
+  proteam-wayback-gofit6-cordless-8ah-20240529:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20240529234532id_/https://proteam.emerson.com/en-us/shop/proteam/proteam-gofit6cordless8ah
+  proteam-wayback-gofree-flex-pro-brochure-20171229:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20171229121138id_/http://proteam.emerson.com/documents/gofree-flex-pro-brochure-en-us-195058.pdf
+  proteam-usaclean-models-20261107:
+    kind: parts_diagram
+    era: both
+    url: https://shop.usaclean.com/parts-and-supplies/pro-team/
+families:
+- family: GoFit series
+  models:
+  - model: GoFit 3
+    name: ProTeam GoFit 3
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-backpack-vacuum
+  - model: GoFit 6
+    name: ProTeam GoFit 6
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-backpack-vacuum
+  - model: GoFit 6 PLUS
+    name: ProTeam GoFit 6 PLUS
+    src: proteam-manua-ls-brand
+  - model: GoFit 10
+    name: ProTeam GoFit 10
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-backpack-vacuum
+  - model: GoFit 3 PH
+    name: ProTeam GoFit 3 PH
+    src:
+    - proteam-manualslib-vacuum-cleaner
+    - proteam-amazon-search-backpack-vacuum
+  - model: GoFit 6 PH
+    name: ProTeam GoFit 6 PH
+    src:
+    - proteam-manualslib-vacuum-cleaner
+    - proteam-amazon-search-backpack-vacuum
+  - model: GoFit 3 Cordless
+    name: ProTeam GoFit 3 Cordless
+    src: proteam-amazon-search-backpack-vacuum
+  - model: GoFit 6 Cordless
+    name: ProTeam GoFit 6 Cordless
+    src: proteam-wayback-gofit6-cordless-8ah-20240529
+  - model: GoFit 6 HEPA
+    name: ProTeam GoFit 6 HEPA
+    src: proteam-amazon-search-gofit-20261106
+  unconfirmed:
+  - GoFit 6 Cordless 4Ah / 8Ah shop SKUs (proteam-gofit6cordless4ah / 8ah; filed as GoFit 6 Cordless)
+- family: Super Coach / Coach / QuarterVac family
+  models:
+  - model: Super Coach Pro 6
+    name: ProTeam Super Coach Pro 6
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-backpack-vacuum
+  - model: Super Coach Pro 10
+    name: ProTeam Super Coach Pro 10
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-backpack-vacuum
+  - model: Super CoachVac
+    name: ProTeam Super CoachVac
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: Super CoachVac HEPA
+    name: ProTeam Super CoachVac HEPA
+    src: proteam-manualslib-vacuum-cleaner
+  - model: CoachVac
+    name: ProTeam CoachVac
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: Super QuarterVac
+    name: ProTeam Super QuarterVac
+    src: proteam-manua-ls-brand
+  - model: Super QuarterVac HEPA
+    name: ProTeam Super QuarterVac HEPA
+    src: proteam-manualslib-vacuum-cleaner
+  - model: QuarterVac
+    name: ProTeam QuarterVac
+    src: proteam-manualslib-vacuum-cleaner
+  - model: Super HalfVac HEPA
+    name: ProTeam Super HalfVac HEPA
+    src: proteam-manualslib-vacuum-cleaner
+  - model: Super HalfVac Pro
+    name: ProTeam Super HalfVac Pro
+    src: proteam-manualslib-vacuum-cleaner
+  - model: HalfVac
+    name: ProTeam HalfVac
+    src: proteam-vacuumsrus-api-20261106
+  unconfirmed:
+  - Super Coach Pro 10 107303 / 107304 / 107537 / 107538 (Manua.ls kit SKU product pages of Super Coach Pro 10)
+  - Super Coach Pro 6 107308 / 107497 / 107533 (Manua.ls kit SKU product pages of Super Coach Pro 6)
+  - Super Coach Pro 10 HEPA (Amazon titles 107537 as HEPA; OEM archived shop slug is Super Coach Pro 10 kit SKU)
+  - Hipstyle (dealer page / Super HalfVac Pro 6 quart hipstyle portable; form factor of Super HalfVac Pro, not a separate model)
+- family: Historic backpacks and specialty
+  models:
+  - model: AviationVac
+    name: ProTeam AviationVac
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: AVIATION HIPVAC
+    name: ProTeam Aviation HipVac
+    src: proteam-usaclean-models-20261107
+  - model: MegaVac
+    name: ProTeam MegaVac
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: RunningVac
+    name: ProTeam RunningVac
+    src: proteam-manualslib-vacuum-cleaner
+  - model: TailVac
+    name: ProTeam TailVac
+    src: proteam-manualslib-vacuum-cleaner
+  - model: SIERRA
+    name: ProTeam Sierra
+    src: proteam-manualslib-vacuum-cleaner
+  - model: ALPINE
+    name: ProTeam Alpine
+    src: proteam-usaclean-models-20261107
+  - model: LIL HUMMER
+    name: ProTeam Lil Hummer
+    src: proteam-usaclean-models-20261107
+  - model: SEQUOIA
+    name: ProTeam Sequoia
+    src: proteam-usaclean-models-20261107
+  - model: Everest 10 Qt. Backpack
+    name: ProTeam Everest
+    src: proteam-vacuumsrus-api-20261106
+  - model: PROCLEAN
+    name: ProTeam PROCLEAN
+    src: proteam-evacuumsandmore-parts-diagrams-20261106
+  - model: 1400xp
+    name: ProTeam 1400xp
+    src: proteam-vacuumsrus-api-20261106
+  - model: RPT100
+    name: ProTeam RPT100
+    src: proteam-vacuumsrus-api-20261106
+  unconfirmed:
+  - Lil Hummer II / Lil Hummer XL (Amazon bag titles only; not independently printed as dedicated vacuum model headings)
+  - Alpine HP / Tailwind 1000H / CX / Wombat / Cascade / VX2000 (Emerson discontinued-products search snippets; Salesforce SPA/captcha; not independently fetched; not filed)
+- family: ProForce / ProGen / ProCare
+  models:
+  - model: ProForce 1200XP
+    name: ProTeam ProForce 1200XP
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: ProForce 1200XP HEPA
+    name: ProTeam ProForce 1200XP HEPA
+    src: proteam-manua-ls-brand
+  - model: ProForce 1500XP
+    name: ProTeam ProForce 1500XP
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: ProForce 1500XP HEPA
+    name: ProTeam ProForce 1500XP HEPA
+    src: proteam-manua-ls-brand
+  - model: 1500 ProForce
+    name: ProTeam ProForce 1500
+    src: proteam-evacuumsandmore-parts-diagrams-20261106
+  - model: 15XP ProCare
+    name: ProTeam ProCare 15XP
+    src: proteam-evacuumsandmore-parts-diagrams-20261106
+  - model: ProGen 12
+    name: ProTeam ProGen 12
+    src: proteam-manualslib-vacuum-cleaner
+  - model: ProGen 15
+    name: ProTeam ProGen 15
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: ProCare 15XP HEPA
+    name: ProTeam ProCare 15XP HEPA
+    src: proteam-manualslib-vacuum-cleaner
+  unconfirmed:
+  - ProGen 1073290 / 1073300 (ManualsLib service-manual SKUs associated with ProGen 12)
+  - ProForce 1500 HEPA (archived bid-spec filename; PDF body prints ProForce 1500XP)
+  - 1200XP / 1500XP / 1500XP HEPA / 15XP as Vacuums R-Us bare codes of ProForce / ProCare pages already listed
+  - PROFORCE 1400XP (USA Clean heading; letter-digit key proforce1400xp differs from existing proteam-1400xp / 1400xp; retailer_listing cannot back an aliases claim; not a second page)
+- family: ProLux
+  models:
+  - model: PROLUX 1200XP
+    name: ProTeam ProLux 1200XP
+    src: proteam-usaclean-models-20261107
+  - model: PROLUX 1400
+    name: ProTeam ProLux 1400
+    src: proteam-usaclean-models-20261107
+  - model: PROLUX 1400X
+    name: ProTeam ProLux 1400X
+    src: proteam-usaclean-models-20261107
+  - model: PROLUX 1800X
+    name: ProTeam ProLux 1800X
+    src: proteam-usaclean-models-20261107
+  unconfirmed:
+  - ProLux as a ProTeam line rests only on the USA Clean dealer heading (no OEM catalog proof in this lane)
+  - PROLUX 1400XP (USA Clean heading; unresolved possible duplicate of existing proteam-1400xp / 1400xp; held back like PROFORCE 1400XP; not a second page)
+  - ProLux 1400 vs 1400X (USA Clean prints dedicated headings; filed as two discovery stubs; no OEM spec proof they share a chassis)
+- family: ProGuard wet/dry
+  models:
+  - model: ProGuard 4
+    name: ProTeam ProGuard 4
+    src: proteam-manua-ls-brand
+  - model: ProGuard 4 Portable
+    name: ProTeam ProGuard 4 Portable
+    src:
+    - proteam-amazon-search-proguard-wet-dry
+    - proteam-manualslib-vacuum-cleaner
+  - model: ProGuard 10
+    name: ProTeam ProGuard 10
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-proguard-wet-dry
+  - model: ProGuard 10 HEPA
+    name: ProTeam ProGuard 10 HEPA
+    src: proteam-manualslib-vacuum-cleaner
+  - model: ProGuard 15
+    name: ProTeam ProGuard 15
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-proguard-wet-dry
+  - model: ProGuard 16 MD
+    name: ProTeam ProGuard 16 MD
+    src:
+    - proteam-manualslib-vacuum-cleaner
+    - proteam-amazon-search-proguard-wet-dry
+  - model: ProGuard 20
+    name: ProTeam ProGuard 20
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-proguard-wet-dry
+  - model: ProGuard LI 3 Cordless
+    name: ProTeam ProGuard LI 3 Cordless
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  unconfirmed:
+  - ProGuard LI 3 1071270 / ProGuard 4 Portable 1071280 (ManualsLib SKU-suffixed pages of named models already listed)
+  - ProGuard 16 (Vacuums R-Us; bare of existing ProGuard 16 MD)
+  - ProGuard 15/20 (combined multi-model parts-diagram row)
+  - ProGuard 3 (archived owners-manual filename; likely ProGuard LI 3 Cordless already listed)
+- family: Other current (LineVacer, FreeFlex, ProVac, QuietPro, GoFree, GoCart, GoVac)
+  models:
+  - model: LineVacer
+    name: ProTeam LineVacer
+    src: proteam-manualslib-vacuum-cleaner
+  - model: LineVacer HEPA
+    name: ProTeam LineVacer HEPA
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: LineVacer ULPA
+    name: ProTeam LineVacer ULPA
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: FreeFlex
+    name: ProTeam FreeFlex
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: GoFree Flex Pro II
+    name: ProTeam GoFree Flex Pro II
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: GoFree Flex Pro
+    name: ProTeam GoFree Flex Pro
+    src:
+    - proteam-wayback-gofree-flex-pro-brochure-20171229
+    - proteam-evacuumsandmore-parts-diagrams-20261106
+  - model: ProVac FS 6
+    name: ProTeam ProVac FS 6
+    src:
+    - proteam-manua-ls-brand
+    - proteam-amazon-search-backpack-vacuum
+  - model: QuietPro BP
+    name: ProTeam QuietPro BP
+    src:
+    - proteam-manua-ls-brand
+    - proteam-manualslib-vacuum-cleaner
+  - model: QuietPro BP HEPA
+    name: ProTeam QuietPro BP HEPA
+    src: proteam-manualslib-vacuum-cleaner
+  - model: QuietPro CN HEPA
+    name: ProTeam QuietPro CN HEPA
+    src: proteam-manualslib-vacuum-cleaner
+  - model: ProVac CN
+    name: ProTeam ProVac CN
+    src: proteam-wayback-provac-cn-20180519
+  - model: ProVac BP
+    name: ProTeam ProVac BP
+    src: proteam-amazon-search-quietpro-20261106
+  - model: GoCartVac
+    name: ProTeam GoCartVac
+    src: proteam-manualslib-vacuum-cleaner
+  - model: GoVac BP
+    name: ProTeam GoVac BP
+    src: proteam-manualslib-vacuum-cleaner
+  unconfirmed:
+  - GoFree Flex Pro 1073160 / 1073960 / 1074000 / GFFP12 (SKU/code pages of GoFree Flex Pro already listed)
+  - GOFREE PRO (USA Clean heading; unresolved possible duplicate of existing GoFree Flex Pro / GoFree Flex Pro II; distinctness UNRESOLVED; held back like PROLUX 1400XP / PROFORCE 1400XP; not a second page; not aliased)
+  - QuietPro CN (USA Clean dealer heading / parts page prints QUIETPRO CN; Amazon bag-fitment titles print QuietPro CN; Vacuums and More index prints collapsed QUIETPROCN with no HEPA suffix; Vacuums R-Us API and ManualsLib print QuietPro CN HEPA already filed as proteam-quietpro-cn-hepa; distinctness UNRESOLVED; not proven as a distinct non-HEPA machine; held back like PROLUX 1400XP / PROFORCE 1400XP; not a second page; not aliased)
+  - ProVac FS 6 with Power Nozzle (ManualsLib kit variant of ProVac FS 6)
+  - LineVacer HEPA 100667 / 100687 (ManualsLib SKU pages of LineVacer HEPA)
+  - Vac Station (ManualsLib lists a Vac Station manual; unclear if a vacuum model vs dock/accessory)
+  - PROVAC / PVCN / RV / SQVH / SCVH (Vacuums R-Us codes of named models already listed)
+  - FF107499 / FF107503 (FreeFlex cordless/corded SKUs of FreeFlex already listed)
+  - 1073120 (Vacuums R-Us SKU associated with ProVac FS 6)
+  - SUPER COACH (USA Clean collapsed heading of Super CoachVac / Super Coach Pro already listed; not aliased)
+  - GOVAC (USA Clean collapsed heading of GoVac BP already listed; not aliased)
+  - PRO VAC (USA Clean collapsed heading of ProVac* already listed; not aliased)
+  - Rug-Boss (USA Clean empty "still adding parts" page; not proven as a whole vacuum vs attachment)
+  - Sniper 2-150 / 2-200 / 2-500 / 3-150 / 3-200 / 3-500 (aftermarket extractor-hose listings; not proven whole vacuums)
+  - ProClean HEPA 103157 (USA Clean SKU-suffixed empty page of PROCLEAN already listed)
+excluded:
+- 'ProBlitz / ProBlitz XP (ManualsLib + Emerson category: air mover, not a vacuum)'
+- 'ManualsLib typos / OCR duplicates: runingvac, suoer halfvac pro, quite pro cn hepa, super quatervac hepa'
+- Bare part/SKU manuals without a model name (100315, 100667, 1076420, etc.)
+- proteam.com Wayback (sports-memorabilia store, unrelated brand)
+- proteaminc.com (IT consulting firm, unrelated)
+- ProTeam Emerson live product pages (Salesforce SPA / community; not used as a printed model list)
+- 'Power Nozzle (Vacuums and More parts-diagram row: attachment, not a vacuum)'
+- ManualsLib live index HTTP 403 this run (not bypassed)
+- Appliance Factory Parts HTTP 403 this run (not bypassed)
+- fccid.io HTTP 403 this run (not bypassed)
+- CPSC RecallTitle=ProTeam empty [] this run
+- Wikipedia /wiki/ProTeam 404 this run
+- Wikipedia API robots Disallow this run (not bypassed)
+- ManualsLib Wayback CDX 0 bytes this run
+- Wayback id_ copies of bid-specifications-everest / provac-bp / gofit-6-cordless parts-list PDFs HTTP 404 this run
+- vacshopusa.com robots.txt HTTP 403 this run (not bypassed)
+- fcc.gov /oet/ea/fccid and apps.fcc.gov GenericSearch robots Disallow this run (not bypassed)
+- Amazon search proteam+prolux empty body this run
+- Emerson live discontinued-products Salesforce SPA / captcha this run (search snippets not independently fetched; not used as a catalog)

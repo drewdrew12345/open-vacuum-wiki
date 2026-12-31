@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: roborock-q7-max-plus
+brand: roborock
+name: Roborock Q7 Max+
+model_number:
+  v: Q7 Max+
+  src: roborock-auto-q7-max-plus
+  loc: og:title
+  quote: Roborock Q7 Max+ Robot Vacuum with Auto-Empty Dock Pure
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-auto-catalogue
+  loc: store record 6710295724150
+  quote: Roborock Q7 Max+ Robot Vacuum with Auto-Empty Dock Pure
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+region: US
+specs:
+  weight_lb:
+    v: '8.38'
+    src: roborock-auto-q7-max-plus
+    loc: line 428, heading line 425, store record 6710295724150
+    quote: 'Robot Weight: 8.38 lbs.'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+  dimensions:
+    v: 13.90×13.78×3.80 inches
+    src: roborock-auto-q7-max-plus
+    loc: line 429, heading line 425, store record 6710295724150
+    quote: 'Robot Dimensions: 13.90×13.78×3.80 inches'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5200 mAh
+    src: roborock-auto-q7-max-plus
+    loc: line 430, heading line 425, store record 6710295724150
+    quote: 'Battery Type: 5200 mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail box Dimensions
+  value: 20.24×16.93×15.79 inches
+- label: Box Weight
+  value: 25.79 lbs.
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-q7-max-plus
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Q7 Max+
+sources:
+- roborock-auto-q7-max-plus
+- roborock-auto-catalogue
+status: partial
+family: roborock-q7-max-plus-family
+inherit_from_family: false
+accuracy: sourced

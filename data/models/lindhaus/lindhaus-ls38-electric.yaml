@@ -1,0 +1,202 @@
+kind: model
+id: lindhaus-ls38-electric
+brand: lindhaus
+family: lindhaus-ls38
+name: Lindhaus LS38 Electric vacuum sweeper
+model_number:
+  v: LS38 Electric
+  src: lindhaus-ls38-electric-oem-20261210
+  quote: 'LS38 Electric combines power, versatility and maneuverability in a compact size: with two high-speed (“Twin Force”) counter-rotating rollers, high-efficiency vacuum motor and high performance on hard floors and carpeting, it is perfect for demanding professional environments.'
+  conf: high
+  loc: line 108
+type: sweeper
+type_basis:
+  v: sweeper
+  src: lindhaus-ls38-electric-oem-20261210
+  loc: line 97
+  quote: LS38 Electric is a corded upright vacuum cleaner/sweeper that combines power, light weight and range.
+  conf: high
+  note: Lindhaus describes the LS38 Electric as a corded upright vacuum cleaner and sweeper.
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- lindhaus-us-ls38-electric
+- lindhaus-us-ls38-electric-20261209
+- lindhaus-ls38-electric-oem-20261210
+- lindhaus-ls38-electric-guide-20261230-643
+status: stub
+tier: A
+consumables:
+- kind: bag
+  name: Dust bag
+  standard_fit:
+    v: dust bag
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 582
+    quote: '     dust bag.                             all’interno.                                                                           l’intérieur                           interior'
+  replacement_name:
+    v: WRAPP. 8 BAGS + 2 MICROF.+1 Mtr. PROT FILTERS
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 746
+    quote: 98     WRAP. OF 20 SCREW 3,5X16             168    WRAPP. 8 BAGS + 2 MICROF.+1 Mtr. PROT FILTERS
+    note: The set at position 168 contains eight bags, two microfilters and one motor protection filter.
+- kind: filter
+  name: Motor inlet filter
+  standard_fit:
+    v: VACUUM INLET FILTER
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 585
+    quote: '     VACUUM INLET FILTER                   FILTRO PROTEZIONE                          MOTORSCHUTZFILTER                               FILTRE PROTECTION MOTEUR                      FILTRO PROTECCIÓN MOTOR'
+  replacement_name:
+    v: FILTER MOTOR PROT. WRAP. 10 PCS.
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 745
+    quote: 95     CABLE DOUBLE PLUG                    166    FILTER MOTOR PROT. WRAP. 10 PCS.
+    note: Position 166 in the LS38 parts diagram.
+- kind: filter
+  name: Electrostatic exhaust filter
+  standard_fit:
+    v: electrostatic exhaust filter
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 599
+    quote: The electrostatic exhaust filter          Il filtro elettrostatico blocca le          Zweck dieses elektrostatischen Filters ist      Le filtre électrostatique bloque les          El filtro electrostático retiene
+  replacement_name:
+    v: MICROFILTER WRAP. 10 PCS.
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 737
+    quote: 82     WRAP. OF 20 NUT M5                   150    MICROFILTER WRAP. 10 PCS.
+    note: Position 150 in the LS38 parts diagram.
+- kind: belt
+  name: Brush drive belt
+  replacement_name:
+    v: DRIVE BELT BRUSHES
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 724
+    quote: 19     DRIVE BELT BRUSHES                   126    GASKET KIT
+    note: Position 19 in the LS38 parts diagram.
+- kind: belt
+  name: Motor drive belt
+  replacement_name:
+    v: DRIVE BELT MOTOR
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 725
+    quote: 20     DRIVE BELT MOTOR                     129    SUPPORT JOINT LEFT
+    note: Position 20 in the LS38 parts diagram.
+maintenance:
+- task: Check the full bag indicator
+  steps:
+  - When the indicator reaches the red zone or pickup drops, unplug the sweeper and replace the bag. If the lid will not close, check how the bag is seated.
+  refs:
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 527
+    quote: '      ALWAYS DISCONNECT                       STACCARE SEMPRE LA                       DAS NETZKABEL IMMER AUS                    DEBRANCHER TOUJOURS LE                   DESCONECTAR SIEMPRE EL'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 528
+    quote: '       THE POWER CORD                         SPINA DALLA PRESA DI                       DER STECKDOSE ZIEHEN,                     CÂBLE D’ALIMENTATION                        CABLE ANTES DE'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 529
+    quote: '      BEFORE PERFORMING                        CORRENTE PRIMA DI                       BEVOR WARTUNGSARBEITEN                          AVANT TOUTES                          REALIZAR CUALQUIER'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 530
+    quote: '         ANY MACHINE                           ESEGUIRE QUALSIASI                       DURCHGEFÜHRT WERDEN                           MAINTENANCES                             MANTENIMIENTO.'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 531
+    quote: '         MAINTENANCE.                            MANUTENZIONE.'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 570
+    quote: '     If the bag is not installed           Se il sacco filtro non è montato            Falls der Filterbeutel nicht richtig       Si le sac filtre n’est pas installé      Si no se instala la bolsa filtro'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 571
+    quote: '     correctly, the top cover cannot       correttamente, non si chiude il             montiert ist, schliesst sich die obere     correctement, le couvercle ne se         correctamente, no se cerrará la'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 572
+    quote: '     be closed                             coperchio superiore                         Abdeckung nicht.                           fermera pas.                             tapa superior'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 574
+    quote: '     The bag should be replaced any        Il sacco si sostituisce ogni qual volta     Den Staubbeutel jedesmal ersetzen,         Le sac se remplace chaque fois que       La bolsa se cambia cada vez que el'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 575
+    quote: '     time the full bag indication moves    l’indicatore sacco pieno si sposta sulla    sobald die Beutelfüllanzeige in die rote   le voyant sac plein se déplace dans la   indicador bolsa llena indica rojo o si'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 576
+    quote: '     on the RED zone or if a               zona rossa o se notate una riduzione        Zone rübergeht oder wenn die Leistung      zone rouge ou si vvous remarquez         notan que el rendimiento de su'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 577
+    quote: '     performance reduction of your         delle prestazioni della Vs. macchina.       der Maschine nachlässt.                    une diminution d’aspiration de votre     aspirador ha disminuido.'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 578
+    quote: '     machine is noticeble                                                                                                         machine.'
+- task: Replace the two filters on separate schedules
+  steps:
+  - Change the inlet filter every eight bags. Replace the electrostatic exhaust filter above the motor housing every four bags, sooner in dusty conditions.
+  refs:
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 585
+    quote: '     VACUUM INLET FILTER                   FILTRO PROTEZIONE                          MOTORSCHUTZFILTER                               FILTRE PROTECTION MOTEUR                      FILTRO PROTECCIÓN MOTOR'
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 590
+    quote: Replace the filter every eight time       stadio di filtraggio.                       Nach jedem achten Staubbeutelwechsel            Remplacer le filtre tous les 8                Se debe limpiar este filtro cada 8
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 591
+    quote: that the dust bag is changed.             Sostituire il filtro ogni 8° cambio         sollte der Filter ausgetauscht werden.          changements de sac.                           cambios de bolsa.
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 599
+    quote: The electrostatic exhaust filter          Il filtro elettrostatico blocca le          Zweck dieses elektrostatischen Filters ist      Le filtre électrostatique bloque les          El filtro electrostático retiene
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 603
+    quote: electrostatic exhaust filter is located   prodotta dal motore.                        Kohlemikrostaub, der vom Motor                  par le moteur.                                producida por el motor.
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 604
+    quote: on top of the motor housing.              Il microfiltro è situato Sopra              produziert wird. Der Mikrofilter befindet       Le microfiltre est situé sur le logement      El microfiltro está situado sobre el
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 606
+    quote: Replace the filter every forth time                                                   sich oberhalb des Motorgehäuses. Der            du moteur.                                    alojamiento del motor.
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 608
+    quote: you change the bag (more often in                                                     Mikrofilter sollte nach jedem vierten           Remplacer le microfiltre tous les 4           Cambiarlo cada 4 bolsas que use
+  - src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 610
+    quote: very dusty environments).                 in applicazioni molto polverose). Per       Staubbeutelwechsel ersetzt werden,              changements du sac filtre (plus souvent       (más a menudo en lugares muy
+parts:
+- category: brush_roll
+  name: Front roller with black bristles
+  replacement_name:
+    v: FRONT BRUSH (black bristles)
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 728
+    quote: 50     FRONT BRUSH (black bristles)         132    MAIN SWITCH
+    note: Position 50 in the LS38 parts diagram.
+- category: brush_roll
+  name: Rear roller with white bristles
+  replacement_name:
+    v: REAR BRUSH (white bristles)
+    conf: high
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 729
+    quote: 53     REAR BRUSH (white bristles)          134    BATTERY SUPPORT
+    note: Position 53 in the LS38 parts diagram.
+specs:
+  motor_power_w:
+    v: '400'
+    unit: W
+    src: lindhaus-ls38-electric-guide-20261230-643
+    loc: line 654
+    quote: '- LS38 Electric Input power 400 W                    - LS38 Electric Potenza assorbita 400 W                  - LS38 Electric Leistungsaufnahme 400W                   - LS38 Electric Puissance absorbée 400 W                  - Rotor montado sobre 2 cojinetes.'
+    conf: high
+    note: Input power of the electric sweeper.
+  power_configuration:
+    v: corded
+    src: lindhaus-us-ls38-electric
+    loc: line 97
+    quote: LS38 Electric is a corded upright vacuum cleaner/sweeper that combines power, light weight and range.
+    conf: high

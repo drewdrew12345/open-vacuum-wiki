@@ -1,0 +1,85 @@
+kind: model
+tier: A
+id: miele-guard-l1-12811590
+brand: miele
+family: miele-guard-l1
+name: Miele Guard L1 (12811590)
+model_number:
+  v: SUFE0
+  conf: high
+  note: Miele lists SUFE0 as the product type. Check the material number and EAN to identify this version of the Guard L1.
+  quote: '                                               Product type                                      SUFE0'
+  src: miele-fs-12811590-us-20261223
+  loc: line 13
+type: canister
+type_basis:
+  v: canister
+  conf: high
+  quote: '                                               Product type                                      SUFE0'
+  src: miele-fs-12811590-us-20261223
+  loc: lines 13 and 11
+region: US
+variants:
+- label: Nordic blue
+  number:
+    v: '12811590'
+    conf: high
+    note: "Miele material number."
+    quote: '                                               Manufacturer material number                      12811590'
+    src: miele-fs-12811590-us-20261223
+    loc: line 8
+  color:
+    v: Nordic blue
+    conf: high
+    quote: '                                               Color                                             Nordic blue'
+    src: miele-fs-12811590-us-20261223
+    loc: line 15
+  ean:
+    v: '4002516890720'
+    conf: high
+    quote: '                                               EAN number                                        4002516890720'
+    src: miele-fs-12811590-us-20261223
+    loc: line 9
+specs:
+  width_in:
+    v: 19 5/8
+    conf: high
+    note: "Machine width."
+    unit: in
+    quote: '                                               Width in inches (mm)                              19 5/8 (500)'
+    src: miele-fs-12811590-us-20261223
+    loc: line 40
+parts:
+- name: Floorhead
+  category: floor_tool
+  part_number:
+    v: SBD 365-3
+    conf: high
+    quote: '                                               Floorhead SBD 365-3                               •'
+    src: miele-fs-12811590-us-20261223
+    loc: line 48
+  notes: Standard accessory for material 12811590.
+- name: Electrobrush
+  category: power_head
+  part_number:
+    v: SEB 228
+    conf: high
+    quote: '                                               SEB 228 electrobrush                              •'
+    src: miele-fs-12811590-us-20261223
+    loc: line 49
+  notes: Standard accessory for material 12811590.
+inherit_from_family: false
+sources:
+- miele-fs-12811590-us-20261223
+status: partial
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HyClean Pure TU
+  type_code:
+    v: TU
+    src: miele-fs-12811590-us-20261223
+    loc: line 29
+    quote: '  ergonomic Comfort handle                     FilterBag type                                    HyClean Pure TU'
+    conf: high
+  bag_type: miele-tu

@@ -1,0 +1,87 @@
+kind: model
+tier: A
+id: oreck-xl2100rhs
+brand: oreck
+name: Oreck Commercial XL Upright XL2100RHS
+model_number:
+  v: 'XL2100RHS'
+  src: oreck-live-xl2100rhs-20261211
+  loc: line 63
+  quote: 'Model #:XL2100RHS'
+  conf: high
+type: upright
+subtype: commercial
+region: US
+specs: {}
+listed_attributes:
+- label: Assembled Unit Depth
+  value: 9.25 In
+- label: Assembled Unit Height
+  value: 47.75 In
+- label: Assembled Unit Width
+  value: 12.5 In
+- label: Brushed Edge Cleaning
+  value: 'Yes'
+- label: Brushroll Window
+  value: 'No'
+- label: Color
+  value: Gray
+- label: Fingertip Controls
+  value: 'Yes'
+- label: Handle
+  value: Fixed
+- label: Lightweight
+  value: 'Yes'
+- label: Motor Warranty
+  value: 1 Year(s)
+- label: Safety Rated
+  value: ETL
+- label: Vac Bag Capacity
+  value: 9 Quarts
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://oreck.com/products/oreck-commercial-xl2100rhs
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - XL2100RHS
+sources:
+- oreck-auto-catalogue
+- oreck-auto-xl2100rhs
+- oreck-live-xl2100rhs-20261211
+- oreck-p4-75279-11-xl2100rhs
+status: stub
+family: oreck-xl2100rhs-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Regular dust bag pack
+  part_number:
+    src: oreck-p4-75279-11-xl2100rhs
+    loc: line 102
+    quote: 1.   Dust Bag, Pack, Regular                      PK800025               • Product contains chemicals known to the State of California
+    v: PK800025
+    conf: high
+- kind: belt
+  name: Drive belts, three-pack
+  part_number:
+    src: oreck-p4-75279-11-xl2100rhs
+    loc: line 104
+    quote: 2.   Belts, 3 Pack                                0300604                  harm.
+    v: '0300604'
+    conf: high
+  interval:
+    src: oreck-p4-75279-11-xl2100rhs
+    loc: line 260
+    quote: '  6. REPLACE THE BELT EVERY 6 MONTHS.                                        in the upright and locked position. Do not let the unit run while'
+    v: 6 MONTHS
+    conf: high
+maintenance:
+- task: Replace the belt
+  steps:
+  - Install a new belt every six months.
+  refs:
+  - src: oreck-p4-75279-11-xl2100rhs
+    loc: line 260
+    quote: '  6. REPLACE THE BELT EVERY 6 MONTHS.                                        in the upright and locked position. Do not let the unit run while'

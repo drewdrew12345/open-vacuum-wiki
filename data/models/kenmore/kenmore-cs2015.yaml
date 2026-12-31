@@ -1,0 +1,189 @@
+kind: model
+tier: A
+id: kenmore-cs2015
+brand: kenmore
+name: Kenmore CS2015
+model_number:
+  v: CS2015
+  src: kenmore-cs2015-oem-20261210
+  loc: line 132
+  quote: CS2015
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-cs2015-oem-20261210
+  loc: line 114 and title
+  quote: CS2015
+  conf: high
+sources:
+- kenmore-floorcare-cs2015
+- kenmore-cs2015-oem-20261210
+- kenmore-cs2015-guide-20261230-359
+status: stub
+family: kenmore-cs2015-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam filter
+  part_number:
+    v: '571043105'
+    conf: high
+    src: kenmore-cs2015-guide-20261230-359
+    loc: line 185
+    quote: '  Foam Filter         571043105    571043105'
+- kind: filter
+  name: Felt filter
+  part_number:
+    v: '571043104'
+    conf: high
+    src: kenmore-cs2015-guide-20261230-359
+    loc: line 186
+    quote: '  Felt Filter         571043104    571043104'
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    v: '571043102'
+    conf: high
+    src: kenmore-cs2015-guide-20261230-359
+    loc: line 187
+    quote: '  Exhaust Filter      571043102    571043102'
+parts:
+- name: Wand
+  category: wand
+  part_number:
+    v: '571043107'
+    conf: high
+    src: kenmore-cs2015-guide-20261230-359
+    loc: line 188
+    quote: '  Wand                571043107    571043107'
+- name: Motorized nozzle
+  category: power_head
+  part_number:
+    v: '571043112'
+    conf: high
+    src: kenmore-cs2015-guide-20261230-359
+    loc: line 189
+    quote: '  Motorized Nozzle    571043112    571043112'
+maintenance:
+- task: Clean the pre-filter every two weeks
+  steps:
+  - Tap dust into the trash. Wash the pre-filter every two weeks with cold water only, without soap or detergent. Let it dry for 24 hours before refitting.
+  refs:
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 669
+    quote: '            CLEANING PRE-FILTER'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 670
+    quote: The pre-filter is located inside          dry 24 hours before putting back
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 671
+    quote: the dust cup. Clean the pre-filter        into vacuum cleaner.
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 677
+    quote: hair. It is also recommended to           4. Place the clean and dry pre-
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 678
+    quote: wash the pre-filter every 2 weeks.           filter back to the dust cup.
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 700
+    quote: 3. Clean pre-filter by gently
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 701
+    quote: '   tapping over a trash container.'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 705
+    quote: 'NOTE: If necessary, rinse with'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 706
+    quote: cold water only. DO NOT use
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 707
+    quote: detergent or soap. Allow parts to
+- task: Wash the foam and felt filters monthly
+  steps:
+  - Hand wash in cold water without soap or detergent. Squeeze out excess water and air dry for 24 hours. Do not install damp filters.
+  refs:
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 710
+    quote: CLEANING FOAM AND FELT FILTERS
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 711
+    quote: It is recommended to clean the             DO NOT wash in the dishwasher.
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 712
+    quote: foam and felt filters with cold
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 713
+    quote: water every month.                         DO NOT install foam and felt
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 714
+    quote: '                                           filters if damp.'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 741
+    quote: 3. Wash with cold water only. DO
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 742
+    quote: '   NOT use detergent or soap.'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 743
+    quote: '   Squeeze by hand and allow to'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 744
+    quote: '   air dry. Allow all filters to dry 24'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 745
+    quote: '   hours before putting back into'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 746
+    quote: '   vacuum cleaner.'
+- task: Wash the exhaust filter
+  steps:
+  - Depending on use, wash the exhaust filter about every nine months. Use cold water only, without detergent or a dishwasher.
+  - Squeeze out the water by hand and air dry for 24 hours before refitting.
+  refs:
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 757
+    quote: '        CLEANING EXHAUST FILTER'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 758
+    quote: It is recommended to clean the
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 759
+    quote: exhaust filter with cold water
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 762
+    quote: every 9 months depending on
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 763
+    quote: usage.                                     DO NOT wash in the dishwasher.
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 764
+    quote: Regularly clean and replace                DO NOT install the filter if damp.
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 795
+    quote: 3. Wash with cold water only. DO
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 796
+    quote: '   NOT use detergent or soap.                          Low'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 797
+    quote: '   Squeeze by hand and allow to                        Slot'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 798
+    quote: '   air dry. Allow all filters to dry 24'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 799
+    quote: '   hours before putting back into'
+  - src: kenmore-cs2015-guide-20261230-359
+    loc: line 800
+    quote: '   vacuum cleaner.'
+specs:
+  dust_cup_capacity:
+    v: '0.85'
+    unit: L
+    src: kenmore-cs2015-guide-20261230-359
+    loc: line 203
+    quote: '                             0.85L)'
+    conf: high

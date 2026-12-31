@@ -1,0 +1,69 @@
+kind: model
+tier: B
+id: eureka-nen185
+brand: eureka
+name: Eureka Power Nozzle Bagless Corded HEPA Filter Multisurface in Gray Canister Vacuum NEN185
+model_number:
+  v: NEN185
+  src: eureka-auto-nen185
+  loc: spec table
+  quote: 'Model Number: NEN185'
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Canister
+  src: eureka-auto-catalogue
+  loc: product Power Nozzle Bagless Corded HEPA Filter Multisurface in Gray Canister Vacuum
+  quote: 'title: Power Nozzle Bagless Corded HEPA Filter Multisurface in Gray Canister Vacuum'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  motor_power_w:
+    v: '1000'
+    unit: W
+    src: eureka-auto-nen185
+    loc: spec table
+    quote: 'Wattage: 1000 watts'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 16.93"L x 13.39"W x 41.33"H
+    src: eureka-auto-nen185
+    loc: spec table
+    quote: 'Product Dimensions: 16.93"L x 13.39"W x 41.33"H'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '16.53'
+    unit: lb
+    src: eureka-auto-nen185
+    loc: spec table
+    quote: 'Item Weight: 16.53 pounds'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 2 Liters
+- label: Hose Length
+  value: 6 Feet
+- label: Recommended Uses For Product
+  value: Carpet, Hard Floor
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/power-nozzle-bagless-corded-hepa-filter-multisurface-in-gray-canister-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEN185
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nen185
+status: partial

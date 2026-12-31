@@ -1,0 +1,172 @@
+kind: model
+tier: A
+id: bissell-2066f
+brand: bissell
+name: BISSELL ProHeat 2X Revolution Pet | 2066F
+model_number:
+  v: 2066F
+  conf: high
+  quote: Model Number 2066F
+  src: bissell-au-2066f-20261211
+  loc: line 98
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-2066f-20261211
+- bissell-2066f-guide-20261230-33
+- bissell-au-products-p2
+- bissell-au-products-p3
+specs:
+  water_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-2066f-20261211
+    loc: line 99
+    quote: 'Water Tank Capacity 3.7L'
+    conf: high
+  clean_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-2066f-20261211
+    loc: line 99, model line 98
+    quote: Water Tank Capacity 3.7L
+    conf: high
+status: stub
+region: AU
+family: bissell-2066f-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Brush belt
+  part_number:
+    v: '1611130'
+    src: bissell-au-2066f-20261211
+    loc: line 562
+    quote: '1611130'
+    conf: high
+- kind: belt
+  name: Flat pump belt
+  part_number:
+    v: '1606428'
+    src: bissell-au-2066f-20261211
+    loc: line 570
+    quote: '1606428'
+    conf: high
+- kind: belt
+  name: Cogged pump belt
+  part_number:
+    v: '1611129'
+    src: bissell-au-2066f-20261211
+    loc: line 578
+    quote: '1611129'
+    conf: high
+parts:
+- name: Brush roll assembly
+  category: brush_roll
+  part_number:
+    v: '1613166'
+    src: bissell-au-2066f-20261211
+    loc: line 602
+    quote: '1613166'
+    conf: high
+- name: Spraying crevice tool
+  category: attachment
+  part_number:
+    v: '2036655'
+    src: bissell-au-products-p1
+    loc: store record 1707843420212, fit list
+    quote: '2036655'
+    conf: high
+  notes: 'Store title: Spraying Crevice Tool (2036655)'
+- name: Front nozzle assembly
+  category: floor_tool
+  part_number:
+    v: '1613164'
+    src: bissell-au-products-p1
+    loc: store record 4429770653748, fit list
+    quote: '1613164'
+    conf: high
+  notes: 'Store title: Front Nozzle Assembly - ProHeat 2X Revolution Pet'
+- name: Dirt tank cap
+  category: other
+  part_number:
+    v: '1606413'
+    src: bissell-au-products-p2
+    loc: store record 8159965675764, fit list
+    quote: '1606413'
+    conf: high
+  notes: 'Store title: Dirt Tank Cap for ProHeat 2x Revolution'
+- name: Hose assembly, 10 ft
+  category: hose
+  part_number:
+    v: '1612906'
+    src: bissell-au-products-p3
+    loc: store record 4497432248372, fit list
+    quote: '1612906'
+    conf: high
+  notes: 'Store title: Revolution Hose Assembly, 10ft'
+maintenance:
+- task: Flush after carpet cleaning
+  steps:
+  - Rinse and refill the clean tank with warm tap water. Secure the cap and refit the tank.
+  - Switch on and hold the spray trigger for 15 seconds while moving back and forth on carpet. Release the trigger and recover the water. Empty the clean tank and let it dry.
+  refs:
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 586
+    quote: '                                                                        To flush and rinse machine:'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 587
+    quote: '      1           First, fill the Clean'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 588
+    quote: '                  Water Tank with'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 589
+    quote: '                                                2                       Turn the machine ON and press'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 590
+    quote: '                  warm tap water                                        the Spray Trigger for 15 seconds'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 591
+    quote: '                  and then empty it                                     while making back and forth'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 592
+    quote: '                  all to rinse. Then fill                               passes on a section of carpet.'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 593
+    quote: '                  again with warm                                       Release the trigger and suck up'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 594
+    quote: '                  tap water and                                         the water.'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 595
+    quote: '                  return the tank to                                    Empty the Clean Water Tank and'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 596
+    quote: '                  the machine. Twist                                    let dry before storing. Wipe your'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 597
+    quote: '                  cap back on tightly.                                  machine’s exterior with a soft cloth.'
+- task: Wipe the red filter
+  steps:
+  - When emptying the dirty tank, clear debris from the red filter underneath. Reseal the rubber tab around its edges.
+  refs:
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 556
+    quote: 4                                                        5                      Clean the red filter
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 557
+    quote: '                       For quick empty:                                         below the Dirty Water'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 558
+    quote: '                       Pull the Rubber Tab and                                  Tank by wiping off'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 559
+    quote: '                       tilt to pour. When closing                               any remaining dirt'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 560
+    quote: '                       the tab, make sure all                                   or debris.'
+  - src: bissell-2066f-guide-20261230-33
+    loc: line 561
+    quote: '                       edges are sealed tight.'

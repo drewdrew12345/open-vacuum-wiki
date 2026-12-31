@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: bissell-2831
+brand: bissell
+name: BISSELL Cleanview Pet Slim Corded Stick Vacuum 2831
+model_number:
+  v: '2831'
+  src: bissell-2831-oem-20261210
+  loc: line 26
+  quote: Model No. 2831
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: bissell-2831-oem-20261210
+  loc: page title
+  quote: CleanView® Pet Slim Corded 2831 | BISSELL® Stick Vacuum
+  conf: high
+sources:
+- bissell-part-1623102-20261231
+- bissell-part-1625226-20261230
+- bissell-auto-sitemap
+- bissell-2831-oem-20261210
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: bissell-2831-family
+specs:
+  motor_current_a:
+    v: '4.2'
+    unit: A
+    src: bissell-2831-oem-20261210
+    loc: lines 44 and 45, model line 56
+    quote: Power Rating 4.2 Amps
+    conf: high
+  cleaning_width_in:
+    v: '10'
+    unit: in
+    src: bissell-2831-oem-20261210
+    loc: lines 65 and 66, model line 56
+    quote: Cleaning Path Width 10"
+    conf: high
+  dust_cup_capacity:
+    v: '0.5'
+    unit: L
+    src: bissell-2831-oem-20261210
+    loc: lines 69 and 70, model line 56
+    quote: Dirty Tank Capacity 0.5 L
+    conf: high
+  weight_lb:
+    v: '9.25'
+    unit: lb
+    src: bissell-2831-oem-20261210
+    loc: lines 83 and 84, model line 56
+    quote: Weight 9.25 lbs
+    conf: high
+parts:
+- name: Black brush roll with red bristles
+  category: brush_roll
+  part_number:
+    v: '1625226'
+    src: bissell-part-1625226-20261230
+    loc: line 24, part data series 2831
+    quote: Model No. 1625226
+    conf: high
+consumables:
+- kind: filter
+  name: Corded Slim filter
+  part_number:
+    v: '1623102'
+    src: bissell-part-1623102-20261231
+    loc: line 24, part data series 2831
+    quote: Model No. 1623102
+    conf: high

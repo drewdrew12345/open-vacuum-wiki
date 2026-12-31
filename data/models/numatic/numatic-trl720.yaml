@@ -1,0 +1,148 @@
+kind: model
+tier: A
+id: numatic-trl720
+brand: numatic
+name: Numatic TRL720
+model_number:
+  v: TRL720
+  src: numatic-trl720-exp-20261218
+  loc: line 2
+  quote: '   TRL720 (150ah/200ah/250ah/300ah) / Telematics'
+  conf: high
+  retrieved: '2026-12-18'
+type: floor_scrubber
+type_basis:
+  v: Scrubber Dryer
+  src: numatic-trl720-exp-20261218
+  loc: lines 2 and 4
+  quote: '   TRL720 (150ah/200ah/250ah/300ah) / Telematics'
+  conf: high
+  retrieved: '2026-12-18'
+region: UK
+inherit_from_family: false
+accuracy: sourced
+sources:
+- numatic-trl720-exp-20261218
+- numatic-trl720-page
+status: stub
+family: numatic-trl720-family
+parts:
+- category: battery
+  name: NX1K LFP battery
+  part_number:
+    src: numatic-trl720-exp-20261218
+    loc: line 57
+    quote: '    1                                          NX1K LFP BATTERY TYPE (LI-ION)                                                    911948'
+    v: '911948'
+    conf: high
+- name: 360mm PadLoc Drive Board
+  category: pad_driver
+  part_number:
+    v: '606400'
+    quote: '606400'
+    src: numatic-trl720-page
+    loc: accessory card 288
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 360mm PadLoc Drive Board
+    quote: 360mm PadLoc Drive Board
+    src: numatic-trl720-page
+    loc: accessory card 288
+    conf: high
+    note: "Available accessory."
+- name: 370mm Polyscrub Brush
+  category: other
+  part_number:
+    v: '903449'
+    quote: '903449'
+    src: numatic-trl720-page
+    loc: accessory card 7038
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 370mm Polyscrub Brush
+    quote: 370mm Polyscrub Brush
+    src: numatic-trl720-page
+    loc: accessory card 7038
+    conf: high
+    note: "Available accessory."
+- name: 370mm Nyloscrub Brush
+  category: other
+  part_number:
+    v: '903994'
+    quote: '903994'
+    src: numatic-trl720-page
+    loc: accessory card 7043
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 370mm Nyloscrub Brush
+    quote: 370mm Nyloscrub Brush
+    src: numatic-trl720-page
+    loc: accessory card 7043
+    conf: high
+    note: "Available accessory."
+- name: 370mm Ten-Tec Brush
+  category: other
+  part_number:
+    v: '918293'
+    quote: '918293'
+    src: numatic-trl720-page
+    loc: accessory card 7510
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 370mm Ten-Tec Brush
+    quote: 370mm Ten-Tec Brush
+    src: numatic-trl720-page
+    loc: accessory card 7510
+    conf: high
+    note: "Available accessory."
+consumables:
+- kind: filter
+  name: Float basket filter
+  part_number:
+    src: numatic-trl720-exp-20261218
+    loc: line 58
+    quote: '    2                                                 FLOAT BASKET FILTER                                                        909396'
+    v: '909396'
+    conf: high
+- kind: filter
+  name: Red tank filter
+  part_number:
+    src: numatic-trl720-exp-20261218
+    loc: line 59
+    quote: '    3                                                   TANK FILTER (RED)                                                        908342'
+    v: '908342'
+    conf: high
+- kind: squeegee_blade
+  name: 944mm Replacement Blade Set
+  part_number:
+    v: '900519'
+    quote: '900519'
+    src: numatic-trl720-page
+    loc: accessory card 6355
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 944mm Replacement Blade Set
+    quote: 944mm Replacement Blade Set
+    src: numatic-trl720-page
+    loc: accessory card 6355
+    conf: high
+    note: "Available accessory."
+specs:
+  battery:
+    src: numatic-trl720-exp-20261218
+    loc: line 57
+    quote: '    1                                          NX1K LFP BATTERY TYPE (LI-ION)                                                    911948'
+    v: LFP
+    conf: high
+  brush_rpm:
+    src: numatic-trl720-exp-20261218
+    loc: line 9
+    quote: Speed 150
+    v: '150'
+    conf: high
+    unit: rpm

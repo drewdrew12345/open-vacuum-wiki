@@ -1,0 +1,136 @@
+kind: model
+id: sebo-automatic-x7
+brand: sebo
+family: sebo-automatic-x7-x8
+name: SEBO AUTOMATIC X7
+model_number:
+  v: 91503AM
+  src: sebo-x7x8-parts
+  quote: '                                                                                  #91503AM, #91503FC AUTOMATIC X7 Red Machine'
+  conf: high
+  loc: line 4
+type: upright
+subtype: commercial
+region: US/CA
+variants:
+- label: Red (dark red/silver) (USA)
+  number:
+    v: 91503AM
+    src: sebo-x7x8-parts
+    quote: '                                                                                  #91503AM, #91503FC AUTOMATIC X7 Red Machine'
+    conf: high
+    loc: line 4
+  color: null
+  ean: null
+- label: Red (dark red/silver) (Canada)
+  number:
+    v: 91503FC
+    src: sebo-x7x8-parts
+    quote: '                                                                                  #91503AM, #91503FC AUTOMATIC X7 Red Machine'
+    conf: high
+    loc: line 4
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-x7x8-manual
+- sebo-x7x8-parts
+status: full
+consumables:
+- kind: bag
+  name: Filter bag pack
+  part_number:
+    src: sebo-x7x8-parts
+    loc: line 62
+    quote: '                                                                             23    60 5093AM     AeraPure™ filter bag pack'
+    v: 5093AM
+    conf: high
+- kind: filter
+  name: Pre-motor microfilter
+  part_number:
+    src: sebo-x7x8-parts
+    loc: line 63
+    quote: '                                                                                   61 5036AM     Pre-motor microfilter'
+    v: 5036AM
+    conf: high
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    src: sebo-x7x8-parts
+    loc: line 107
+    quote: '                                                                            101   52038AM    Exhaust microfilter'
+    v: 52038AM
+    conf: high
+- kind: belt
+  name: Omega belt
+  part_number:
+    src: sebo-x7x8-parts
+    loc: line 142
+    quote: '                                                                            132   5463       Opti belt/Omega 2MR-310-6'
+    v: '5463'
+    conf: high
+- kind: belt
+  name: Belt 219 3M HTD
+  part_number:
+    src: sebo-x7x8-parts
+    loc: line 143
+    quote: '                                                 161                  113   133   5110       Belt 219 3M HTDII-6'
+    v: '5110'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roller
+  part_number:
+    src: sebo-x7x8-parts
+    loc: line 136
+    quote: '                                                                            128   5010AM     Brush roller, blue bristles'
+    v: 5010AM
+    conf: high
+maintenance:
+- task: Seat the new bag
+  steps:
+  - Push the new bag’s sealing plate into the holder. Put the cover back, push it forward and press down the release flap to lock it.
+  refs:
+  - src: sebo-x7x8-manual
+    loc: line 576
+    quote: seal the bag. Slide the sealing plate (38) of a new bag
+  - src: sebo-x7x8-manual
+    loc: line 577
+    quote: into the holder and push it in firmly. Re-insert cover                        8
+  - src: sebo-x7x8-manual
+    loc: line 578
+    quote: into bag housing, push it forward, then lock it in place
+  - src: sebo-x7x8-manual
+    loc: line 579
+    quote: by pushing down the cover release flap. You may find
+specs:
+  water_lift_in:
+    v: '91.5'
+    unit: in
+    src: sebo-x7x8-manual
+    loc: line 60
+    quote: '    Water lift (at motor)   91.5 inches                                                                                             M'
+    conf: high
+    note: Measured at the motor.
+  airflow_cfm:
+    v: '100.2'
+    unit: CFM
+    src: sebo-x7x8-manual
+    loc: line 65
+    quote: '    Airflow (at motor)      100.2 CFM                                                                                                                           Logement sac poussiére'
+    conf: high
+    note: Measured at the motor.
+  bag_capacity:
+    v: '1.4'
+    unit: gal
+    src: sebo-x7x8-manual
+    loc: line 71
+    quote: '    Filter bag capacity     1.4 gal.                                                                                                    Reed contact swivel switch'
+    conf: high
+  sound_dba:
+    v: '69'
+    unit: dBA
+    src: sebo-x7x8-manual
+    loc: line 78
+    quote: '    Sound level             69 dBA                                                                                                                                                                                                               Hall sensor'
+    conf: high

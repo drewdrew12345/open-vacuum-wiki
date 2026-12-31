@@ -1,0 +1,112 @@
+kind: model
+id: tineco-go-pet-cyclone
+brand: tineco
+family: tineco-go-pet-cyclone-series
+name: Tineco Go Pet Cyclone series
+model_number:
+  v: GO PET CYCLONE
+  src: tineco-p4-zb2452-go-pet-cyclone
+  loc: line 1
+  quote: '    GO PET CYCLONE SERIES'
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: tineco-p4-zb2452-go-pet-cyclone
+  loc: lines 1 and 2
+  quote: '    GO PET CYCLONE SERIES'
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 192
+    quote: '   Rated Power                                 300W'
+    conf: high
+  battery:
+    v: 21.6V
+    src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 190
+    quote: '   Voltage                                     21.6V'
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 194
+    quote: '   Dust Bin Capacity                           1L'
+    conf: high
+consumables: []
+parts:
+- category: battery
+  name: Compatible battery 01A
+  part_number:
+    src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 141
+    quote: 30. For use only with TINECO Battery ZB2342-6S1P-01A or ZB2342-6S1P-01B.
+    v: ZB2342-6S1P-01A
+    conf: high
+- category: battery
+  name: Compatible battery 01B
+  part_number:
+    src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 141
+    quote: 30. For use only with TINECO Battery ZB2342-6S1P-01A or ZB2342-6S1P-01B.
+    v: ZB2342-6S1P-01B
+    conf: high
+issues:
+- symptom: Won't start
+  causes:
+  - cause: No power
+    fix: Charge the battery.
+  - cause: Battery still connected to the adapter
+    fix: Disconnect the battery from the adapter.
+  refs:
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 219
+    quote: '                                  No power                               Charge the battery'
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 221
+    quote: '      The appliance does not'
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 223
+    quote: '      turn on'
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 224
+    quote: '                                  The battery is still connected to      Disconnect the battery from the'
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 225
+    quote: '                                  the adapter                            adapter'
+- symptom: Red battery light flashes rapidly
+  causes:
+  - cause: Overheated battery
+    fix: Let the battery cool.
+  refs:
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 247
+    quote: '      Rapid blinking red light'
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 248
+    quote: '                                  The battery is overheated              Let the battery cool'
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 249
+    quote: '      on battery'
+maintenance:
+- task: Check the bin and filters when suction drops
+  steps:
+  - If the dustbin and filters are full, clean both.
+  refs:
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 227
+    quote: '                                  Dust bin and filters are full          Clean the dust bin and filters'
+  - src: tineco-p4-zb2452-go-pet-cyclone
+    loc: line 231
+    quote: '      Weak suction power                                                 in position'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2452-go-pet-cyclone
+status: partial

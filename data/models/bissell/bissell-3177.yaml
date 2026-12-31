@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: bissell-3177
+brand: bissell
+name: BISSELL ICONpet Turbo Edge Cordless Vacuum 3177
+model_number:
+  v: '3177'
+  src: bissell-us-guide-3177-20261211
+  loc: p.1
+  quote: SERIES 3177
+  conf: high
+type: stick
+sources:
+- bissell-part-1627583-20261231
+- bissell-wb-ca-guide-3177-20261109
+- bissell-us-guide-3177-20261211
+status: stub
+type_basis:
+  v: stick vacuum
+  conf: high
+  quote: SERIES 3177
+  src: bissell-us-guide-3177-20261211
+  loc: lines 2 and 207
+family: bissell-3177-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-Motor Filters
+  standard_fit:
+    src: bissell-us-guide-3177-20261211
+    loc: line 356
+    quote: Pre-Motor Filters
+    v: Pre-Motor Filters
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-3177-20261211
+    loc: line 370
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+maintenance:
+- task: Wash the pre-motor filter
+  steps:
+  - After each use, rinse the pre-motor filter in warm water and squeeze out the dirt. Leave it to dry for 24 hours and refit only when dry.
+  refs:
+  - src: bissell-us-guide-3177-20261211
+    loc: line 356
+    quote: Pre-Motor Filters
+  - src: bissell-us-guide-3177-20261211
+    loc: line 357
+    quote: For best cleaning performance, always clean your pre-motor filter after each use.
+  - src: bissell-us-guide-3177-20261211
+    loc: line 362
+    quote: ' 1. Turn OFF machine and                       2. Pull filter from the top of                3. Rinse under warm water'
+  - src: bissell-us-guide-3177-20261211
+    loc: line 363
+    quote: ' remove dirt tank from the                     the tank. Remove the filter                   and squeeze to remove dirt.'
+  - src: bissell-us-guide-3177-20261211
+    loc: line 364
+    quote: ' hand vacuum.                                  from the filter frame housing.                Lay out for 24 hours, until'
+  - src: bissell-us-guide-3177-20261211
+    loc: line 365
+    quote: '                                               Tap the filter against the side               completely dry. Replace'
+specs:
+  charge_time_h:
+    src: bissell-us-guide-3177-20261211
+    loc: line 207
+    quote: Before first use, make sure to fully charge your stick vacuum for 4 hours to get a full charge. You can
+    v: '4'
+    conf: high
+    unit: h
+    note: Initial charge.
+  runtime_min:
+    src: bissell-us-guide-3177-20261211
+    loc: line 258
+    quote: '                                      time of up to 50 minutes.'
+    v: '50'
+    conf: high
+    unit: min
+    note: Up to this time in low mode.
+parts:
+- name: Stick vacuum brush roll
+  category: brush_roll
+  part_number:
+    v: '1627583'
+    src: bissell-part-1627583-20261231
+    loc: line 24, part data series 3177
+    quote: Model No. 1627583
+    conf: high

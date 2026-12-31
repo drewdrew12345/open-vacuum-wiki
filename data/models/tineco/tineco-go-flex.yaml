@@ -1,0 +1,91 @@
+kind: model
+id: tineco-go-flex
+brand: tineco
+family: tineco-go-flex-series
+name: Tineco Go Flex
+model_number:
+  v: GO FLEX
+  src: tineco-p4-zb1758m-go-flex
+  quote: '    GO FLEX'
+  conf: high
+  loc: line 1
+type: stick
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 175
+    quote: '        Voltage                                      21.6V'
+    conf: high
+  dust_cup_capacity:
+    v: '0.4'
+    unit: L
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 179
+    quote: '        Dustbin Capacity                             0.4L'
+    conf: high
+  charge_time_h:
+    v: 5-6
+    unit: h
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 181
+    quote: '        Charging time                                5-6 hrs'
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 471
+    quote: '     • To maintain optimal performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+    v: pre-filter
+    conf: high
+  interval:
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 471
+    quote: '     • To maintain optimal performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 472
+    quote: '       Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: HEPA filter
+    conf: high
+  interval:
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 472
+    quote: '       Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: 12 months
+    conf: high
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-zb1758m-go-flex
+    loc: line 475
+    quote: '     Dustbin and Mesh Filter'
+    v: Mesh Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash and replace the filters
+  steps:
+  - Wash and dry the pre-filter monthly. Replace it every six months. Wash and dry the HEPA filter every three months and replace it once a year.
+  refs:
+  - src: tineco-p4-zb1758m-go-flex
+    loc: line 471
+    quote: '     • To maintain optimal performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+  - src: tineco-p4-zb1758m-go-flex
+    loc: line 472
+    quote: '       Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb1758m-go-flex
+status: stub

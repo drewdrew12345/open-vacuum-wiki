@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: vacmaster-vjc809pf
+brand: vacmaster
+name: Vacmaster 8g Wet/Dry Vac
+model_number:
+  v: VJC809PF
+  src: vacmaster-vjc809pf-oem-20261210
+  quote: '           Model No. VJC809PF'
+  conf: high
+  loc: line 10
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-operator-manuals-wayback
+- vacmaster-vjc809pf-oem-20261210
+status: stub
+family: vacmaster-vjc809pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vjc809pf-oem-20261210
+    loc: line 495
+    quote: ' 5    Cartridge Filter             VCFS                     1'
+    v: VCFS
+    conf: high
+- kind: filter
+  name: Foam Sleeve Filter
+  part_number:
+    src: vacmaster-vjc809pf-oem-20261210
+    loc: line 502
+    quote: 12    Foam Sleeve Filter           VFF51                    1
+    v: VFF51
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vjc809pf-oem-20261210
+    loc: line 443
+    quote: 2. Use a mild soap and water solution to wash foam sleeve filter and rinse with clean water. (fig. 4)
+  - src: vacmaster-vjc809pf-oem-20261210
+    loc: line 444
+    quote: 3. Allow filter to air dry before installing and using again.

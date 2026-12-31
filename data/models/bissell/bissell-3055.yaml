@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: bissell-3055
+brand: bissell
+name: BISSELL Crosswave X7 Cordless Pet Pro 3055
+model_number:
+  v: "3055"
+  src: bissell-3055-ug-20261218
+  loc: line 2
+  quote: 3055 SERIES
+  conf: high
+  retrieved: '2026-12-18'
+type: wet_clean
+type_basis:
+  v: hard floor
+  src: bissell-3055-ug-20261218
+  loc: lines 2 and 162
+  quote: 3055 SERIES
+  conf: high
+  retrieved: '2026-12-18'
+sources:
+- bissell-part-3350-20261231
+- bissell-3055-ug-20261218
+status: stub
+family: bissell-3055-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+consumables:
+- kind: filter
+  name: Tank filter
+  standard_fit:
+    src: bissell-3055-ug-20261218
+    loc: line 408
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and performance.'
+    v: filter
+    conf: high
+  interval:
+    src: bissell-3055-ug-20261218
+    loc: line 409
+    quote: Replace the filter every 3 months.
+    v: 3 months
+    conf: high
+- kind: filter
+  name: CrossWave X7 washable filter
+  part_number:
+    v: '3350'
+    src: bissell-part-3350-20261231
+    loc: line 24, part data series 3055
+    quote: Model No. 3350
+    conf: high
+maintenance:
+- task: Maintain the tank filter
+  steps:
+  - Clean the filter after every use and dry it thoroughly. Replace it every three months.
+  refs:
+  - src: bissell-3055-ug-20261218
+    loc: line 408
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and performance.'
+  - src: bissell-3055-ug-20261218
+    loc: line 409
+    quote: Replace the filter every 3 months.

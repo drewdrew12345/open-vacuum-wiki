@@ -1,0 +1,66 @@
+kind: model
+tier: A
+id: roborock-f25-pro-turbo
+brand: roborock
+name: Roborock F25 Pro Turbo Wet Dry Vacuum with HyperScrub One-Tap Deep Cleaning
+model_number:
+  v: F25 Pro Turbo
+  src: roborock-auto-f25-pro-turbo
+  loc: og:title
+  quote: Roborock F25 Pro Turbo Wet Dry Vacuum with HyperScrub One-Tap Deep Cleaning
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the product title; the store SKU is an internal code and the regulatory model number is not on the page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet Dry
+  src: roborock-auto-catalogue
+  loc: store record 8296428568694
+  quote: Roborock F25 Pro Turbo Wet Dry Vacuum with HyperScrub One-Tap Deep Cleaning
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  battery:
+    v: 4000 mAh
+    src: roborock-auto-f25-pro-turbo
+    loc: line 380, heading line 375, store record 8296428568694
+    quote: 'Battery Capacity (mAh): 4000 mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Size (Wet & Dry Vacuum Cleaner)
+  value: 10.4 × 9.5 × 43.5 in (263 × 242 × 1104 mm)
+- label: Product Size (Vacuum Cleaner with Dock)
+  value: 12.5 × 13.8 × 45.8 in (316 × 350 × 1163 mm)
+- label: Package Size
+  value: 29.0 × 11.2 × 13.3 in (736 × 283 × 338 mm)
+- label: Net Weight (Wet Dry Vacuum Cleaner & Dock)
+  value: 13.9 lb (6.3 kg)
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.roborock.com/products/roborock-f25-pro-turbo
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 Pro Turbo
+maintenance:
+- task: Clean the dirty water tank after each use
+  steps:
+  - Clean the dirty water tank straight after every use.
+  refs:
+  - src: roborock-auto-f25-pro-turbo
+    loc: line 389
+    quote: 7. Please clean the dirty water tank promptly after each use.
+sources:
+- roborock-auto-catalogue
+- roborock-auto-f25-pro-turbo
+status: stub
+family: roborock-f25-pro-turbo-family
+inherit_from_family: false
+accuracy: sourced

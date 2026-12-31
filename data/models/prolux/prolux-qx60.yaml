@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: prolux-qx60
+brand: prolux
+name: "Prolux QX60"
+model_number:
+  v: "QX60"
+  src: "prolux-qx60-manual-20261218"
+  loc: "line 3"
+  quote: "                       Prolux QX60 Canister Vacuum"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "Model number as printed in the manufacturer's manual."
+type: canister
+type_basis:
+  v: "canister"
+  src: "prolux-qx60-manual-20261218"
+  loc: "line 3"
+  quote: "                       Prolux QX60 Canister Vacuum"
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "This line names the model and the machine form."
+sources:
+- prolux-qx60-manual-20261218
+status: stub
+family: prolux-qx60-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  motor_current_a:
+    v: 12
+    unit: "A"
+    src: "prolux-qx60-manual-20261218"
+    loc: "line 73"
+    quote: "● 12 Amp Motor - Deep cleaning with 116 CFM of Airflow on MAX power (Most"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Motor current printed for this vacuum."
+  filtration:
+    v: "HEPA"
+    src: "prolux-qx60-manual-20261218"
+    loc: "line 80"
+    quote: "● 3 Stages of Filtration - HEPA Dust Bag Filter, Pre Motor Micron filter and HEPA"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Filtration stages printed for this vacuum."
+  cord_length_ft:
+    v: 25
+    unit: "ft"
+    src: "prolux-qx60-manual-20261218"
+    loc: "line 84"
+    quote: "● 25’ Self Retracting Power Cord."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Power-cord length printed for this vacuum."
+  hose_length_ft:
+    v: 6
+    unit: "ft"
+    src: "prolux-qx60-manual-20261218"
+    loc: "line 92"
+    quote: "● Durable Hose - 6 Foot crush proof electric hose with heavy duty ends and handle control"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Hose length printed for this vacuum."
+consumables:
+- kind: bag
+  name: HEPA dust bag
+  standard_fit:
+    src: prolux-qx60-manual-20261218
+    loc: line 80
+    quote: ● 3 Stages of Filtration - HEPA Dust Bag Filter, Pre Motor Micron filter and HEPA
+    v: HEPA Dust Bag
+    conf: high
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: prolux-qx60-manual-20261218
+    loc: line 548
+    quote: -Motor protection filter prevents larger particles from destroying the motor in case the dust filter bag is
+    v: Motor protection filter
+    conf: high
+- kind: filter
+  name: H12 HEPA exhaust filter
+  standard_fit:
+    src: prolux-qx60-manual-20261218
+    loc: line 550
+    quote: -H12 HEPA exhaust filter removes microscopic particles from the exhaust air. Clean at least every 6
+    v: H12 HEPA exhaust filter
+    conf: high
+maintenance:
+- task: Maintain the exhaust filter
+  steps:
+  - Clean the H12 HEPA exhaust filter at least every six months without washing it. Replace it annually.
+  refs:
+  - src: prolux-qx60-manual-20261218
+    loc: line 550
+    quote: -H12 HEPA exhaust filter removes microscopic particles from the exhaust air. Clean at least every 6
+  - src: prolux-qx60-manual-20261218
+    loc: line 551
+    quote: months. Replace once a year.
+  - src: prolux-qx60-manual-20261218
+    loc: line 555
+    quote: 'ATTENTION: These filters are not washable. The exhaust filter may not be re-used. Never run the'

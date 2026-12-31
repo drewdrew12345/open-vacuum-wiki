@@ -1,0 +1,28 @@
+aerus:
+  label: Aerus
+  brand_words:
+  - Aerus
+  - Lux
+  - Electrolux USA
+  - Electrolux Corp
+  needs: 'aerus.com is parked (no catalogue). Live aerusvacuums.com TLS failed from the identified crawler; current Lux canister/upright/central/Floor Pro names come from Wayback snapshots of aerusvacuums.com. Historic Lux numbered models and Centra Lux E130L come from ManualsLib (discovery checklist -> Tier C only). Coverage 2 recapture 2026-11-09: new dated Wayback id_ / Wikipedia observations of the OEM US/Canadian Model History brochures and 2001-2006 product pages. Model V deferred to existing electrolux-model-v (Electrolux Corp USA). U110/U129 body codes and Prolux remain unconfirmed. ManualsLib/AFP HTTP 403 prior run (not bypassed). Air/water/laundry Beyond products are out of scope for vacuum coverage.'
+  checklist: tools/gap_checklists/aerus.yaml
+  covered:
+    LUX CLASSIC: aerus-lux-classic (maker Wayback Lux Classic canister)
+    LUX GUARDIAN PLATINUM: aerus-lux-guardian-platinum (maker Wayback Lux Guardian Platinum canister)
+    LUX LEGACY: aerus-lux-legacy (maker Wayback Lux Legacy canister)
+    LUX GUARDIAN ULTRA: aerus-guardian-ultra (2009 canisters Guardian Ultra; ManualsLib LUX GUARDIAN ULTRA)
+    LUX COMMERCIAL: aerus-lux-commercial (maker Wayback Lux Commercial upright)
+    LUX FLOOR PRO: aerus-lux-floor-pro (maker Wayback Lux Floor Pro shampooer)
+    Lite CORDLESS: aerus-lite-cordless (maker Wayback Lite Cordless by Aerus)
+    legacy: aerus-lux-legacy (Vacuums R-Us Aerus legacy parts page; same Legacy canister line)
+    Centra LUX: aerus-centralux (maker Wayback CentraLux central)
+  type_map:
+  - re: canister
+    type: canister
+  - re: upright
+    type: upright
+  - re: central
+    type: central
+  - re: shampoo
+    type: carpet_cleaner

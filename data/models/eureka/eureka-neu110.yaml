@@ -1,0 +1,81 @@
+kind: model
+tier: B
+id: eureka-neu110
+brand: eureka
+name: Eureka Blaze NEU110
+model_number:
+  v: NEU110
+  src: eureka-auto-catalogue
+  loc: store record 9534484152610
+  quote: NEU110
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: eureka-auto-catalogue
+  loc: store record 9534484152610
+  quote: Eureka Blaze NEU110 – Super-Light Stick, 3-in-1 Clean.
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  cleaning_width_in:
+    v: '10.5'
+    unit: in
+    src: eureka-auto-neu110
+    loc: lines 207 and 208, model line 149
+    quote: Cleaning Path 10.5 in
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Foam
+    src: eureka-auto-neu110
+    loc: lines 209 and 210, model line 149
+    quote: Filter Type Foam
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Dimensions (in) W*D*H
+  value: 10.08 x 10.70 x 40.63 Inches
+- label: Volts
+  value: 120 V
+- label: Assembled Product Weight
+  value: 7.7 lb
+- label: Running Amps (A)
+  value: 6 Amps
+- label: Air Watts (w)
+  value: 70 W
+- label: Dust Cup Capacity (Max Fill)
+  value: 0.27 gal
+- label: Power Type
+  value: Corded Electric
+- label: Recommended Surface
+  value: Carpet, Hardwood
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/neu110
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU110
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu110
+status: stub
+consumables:
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    v: Foam
+    conf: high
+    src: eureka-auto-neu110
+    loc: line 210
+    quote: Foam
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: The label immediately above this value is Filter Type.

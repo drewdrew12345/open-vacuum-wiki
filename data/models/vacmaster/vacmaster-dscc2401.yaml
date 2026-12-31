@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: vacmaster-dscc2401
+brand: vacmaster
+name: Vacmaster 600 Series 24V Cordless Carpet & Upholstery Spot Cleaner
+model_number:
+  v: DSCC2401
+  src: vacmaster-dscc2401-oem-20261210
+  quote: '                    DSCC2401 0101'
+  conf: high
+  loc: line 11
+type: carpet_cleaner
+subtype: portable_spot
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-dscc2401-oem-20261210
+specs:
+  voltage_v:
+    v: '24'
+    unit: V
+    src: vacmaster-dscc2401-oem-20261210
+    loc: line 219
+    quote: 'Voltage: 24V MAX DC'
+    conf: high
+  battery:
+    v: Lithium-Ion
+    src: vacmaster-dscc2401-oem-20261210
+    loc: line 230
+    quote: 'Battery Type: Lithium-Ion'
+    conf: high
+  battery_system:
+    src: vacmaster-dscc2401-oem-20261210
+    loc: line 228
+    quote: 'Model: 24LB2004-CN'
+    v: 24LB2004-CN
+    conf: high
+    note: Battery model in the technical data.
+status: stub
+family: vacmaster-dscc2401-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: battery
+  name: Battery Pack
+  part_number:
+    src: vacmaster-dscc2401-oem-20261210
+    loc: line 291
+    quote: '         Battery Pack                       221043108'
+    v: '221043108'
+    conf: high
+    note: "Replacement part number. The battery model code is separate."
+maintenance:
+- task: Rinse the dirty water tank
+  steps:
+  - Rinse the dirty water tank with clean water after every use.
+  refs:
+  - src: vacmaster-dscc2401-oem-20261210
+    loc: line 653
+    quote: water tank. In order to keep the spot cleaner functioning properly, rinse out the
+  - src: vacmaster-dscc2401-oem-20261210
+    loc: line 654
+    quote: dirty water tank with clean water after each use.

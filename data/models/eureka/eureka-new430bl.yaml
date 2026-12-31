@@ -1,0 +1,79 @@
+kind: model
+id: eureka-new430bl
+brand: eureka
+family: eureka-new430bl-series
+name: Eureka RapidWash 430 NEW430BL
+model_number:
+  v: NEW430BL
+  src: eureka-p4-eureka-rapidwash-new430bl-manual
+  quote: Product Model           NEW430BL            Voltage                   22.2V
+  conf: high
+  loc: line 470
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 22.2V
+    src: eureka-p4-eureka-rapidwash-new430bl-manual
+    quote: Product Model           NEW430BL            Voltage                   22.2V
+    conf: high
+    loc: line 470
+  voltage_v:
+    v: '22.2'
+    src: eureka-p4-eureka-rapidwash-new430bl-manual
+    loc: line 470
+    quote: Product Model           NEW430BL            Voltage                   22.2V
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Wet and dry vacuum filter
+  standard_fit:
+    src: eureka-p4-eureka-rapidwash-new430bl-manual
+    loc: line 353
+    quote: '            • It is recommended to clean filter/roll brush              again or the roll brush can be removed and cleaned'
+    v: filter
+    conf: high
+  interval:
+    src: eureka-p4-eureka-rapidwash-new430bl-manual
+    loc: line 354
+    quote: '              after every use and reaplce after 3-6 months.             with water.'
+    v: 3-6 months
+    conf: high
+parts:
+- name: Roller brush replacement kit
+  category: other
+  replacement_name:
+    v: NEW430BL Accessories Kit – Roller Brush Replacement for Stick Vacuum
+    quote: NEW430BL Accessories Kit – Roller Brush Replacement for Stick Vacuum
+    src: eureka-auto-parts
+    loc: store record 9585835901218
+    conf: high
+- name: Brush roll and two sponge filters kit
+  category: other
+  replacement_name:
+    v: Eureka NEW430BL Accessories Kit – Brush Roll & 2 Sponge Filters Replacement Set
+    quote: Eureka NEW430BL Accessories Kit – Brush Roll & 2 Sponge Filters Replacement Set
+    src: eureka-auto-parts
+    loc: store record 9585834328354
+    conf: high
+issues: []
+maintenance:
+- task: Maintain the filter and roll brush
+  steps:
+  - Clean the filter and brush roll after each use and replace both every three to six months.
+  refs:
+  - src: eureka-p4-eureka-rapidwash-new430bl-manual
+    loc: line 353
+    quote: '            • It is recommended to clean filter/roll brush              again or the roll brush can be removed and cleaned'
+  - src: eureka-p4-eureka-rapidwash-new430bl-manual
+    loc: line 354
+    quote: '              after every use and reaplce after 3-6 months.             with water.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-p4-eureka-rapidwash-new430bl-manual
+- eureka-auto-parts
+status: stub

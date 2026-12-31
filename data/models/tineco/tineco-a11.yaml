@@ -1,0 +1,123 @@
+kind: model
+tier: A
+id: tineco-a11
+brand: tineco
+name: Tineco A11
+model_number:
+  v: A11
+  src: tineco-p4-a11-pet-ex-zb1769w-01
+  loc: line 1
+  quote: '    A11 SERIES'
+  conf: high
+  retrieved: '2026-12-18'
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: tineco-p4-a11-pet-ex-zb1769w-01
+  loc: lines 1 and 2
+  quote: '    A11 SERIES'
+  conf: high
+  retrieved: '2026-12-18'
+region: US
+sources:
+- tineco-p4-a11-pet-ex-zb1769w-01
+- tineco-ca-store-rollers-20261230
+status: stub
+family: tineco-a11-series
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 21.6
+    unit: V
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 176
+    quote: '        Voltage                                      21.6V'
+    conf: high
+    retrieved: '2026-12-18'
+  dust_cup_capacity:
+    v: 0.6
+    unit: L
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 180
+    quote: '        Dustbin Capacity                             0.6L'
+    conf: high
+    retrieved: '2026-12-18'
+  charge_time_h:
+    v: 3-4
+    unit: h
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 506
+    quote: '     • A full charge takes approximately 3-4 hours for one battery.'
+    conf: high
+    retrieved: '2026-12-18'
+    note: "Approximate charge time for one battery."
+  motor_power_w:
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 178
+    quote: '        Rated Power                                  450W'
+    v: '450'
+    conf: high
+    unit: W
+consumables:
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 561
+    quote: Dustbin and Mesh Filter
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 557
+    quote: '  performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+    v: pre-filter
+    conf: high
+  interval:
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 557
+    quote: '  performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 558
+    quote: '  Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: HEPA filter
+    conf: high
+  interval:
+    src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 558
+    quote: '  Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+    v: 12 months
+    conf: high
+maintenance:
+- task: Clean the bin and filters
+  steps:
+  - Empty and clean the bin and clean the filters after use. Wash the pre-filter monthly and replace it every six months.
+  - Wash the HEPA filter every three months and replace it yearly. Dry both filters after washing.
+  refs:
+  - src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 555
+    quote: • Clean the dustbin and filters after each use.
+  - src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 557
+    quote: '  performance, wash and dry the pre-filter monthly, replacing it every 6 months.'
+  - src: tineco-p4-a11-pet-ex-zb1769w-01
+    loc: line 558
+    quote: '  Wash and dry the HEPA filter every 3 months, replacing it every 12 months.'
+parts:
+- name: Accessories kit
+  category: other
+  part_number:
+    v: 9VSKA121100
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 6999999742114
+    quote: 9VSKA121100
+    conf: high
+  notes: 'Store title: Tineco PURE ONE S15/S12/S11/X/A11/A10 STATION 5 Series Accessories Kit'

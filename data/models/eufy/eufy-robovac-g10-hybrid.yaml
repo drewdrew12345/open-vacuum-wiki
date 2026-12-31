@@ -1,0 +1,120 @@
+kind: model
+tier: A
+id: eufy-robovac-g10-hybrid
+brand: eufy
+name: eufy RoboVac G10 Hybrid
+model_number:
+  v: T2150
+  src: eufy-robovac-g10-hybrid-manual-en
+  loc: line 7
+  quote: T2150/T2151 51005001723 V01
+  conf: high
+  retrieved: '2026-12-18'
+type: robot
+type_basis:
+  v: robot
+  src: eufy-robovac-g10-hybrid-manual-en
+  loc: lines 7 and 527
+  quote: T2150/T2151 51005001723 V01
+  conf: high
+  retrieved: '2026-12-18'
+  note: "Supports Find My Robot."
+aliases:
+- v: T2151
+  src: eufy-robovac-g10-hybrid-manual-en
+  loc: line 7
+  quote: T2150/T2151 51005001723 V01
+  conf: high
+  retrieved: '2026-12-18'
+  note: "The manual also lists this model code."
+specs:
+  voltage_v:
+    v: 14.4
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 911
+    quote: '                                                                                                             Battery Voltage                       14.4 V'
+    conf: high
+    retrieved: '2026-12-18'
+    note: "Robot battery voltage."
+    unit: V
+  battery:
+    v: 2600 mAh
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 915
+    quote: '     channel 11. Refer to your local regulatory agency to determine which channels are                                                             Li-ion 2600 mAh'
+    conf: high
+    retrieved: '2026-12-18'
+  bin_capacity:
+    v: 450
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 916
+    quote: '     accessible.                                                                                             Dust Collector Capacity               450 ml'
+    conf: high
+    retrieved: '2026-12-18'
+    unit: ml
+  water_tank_capacity:
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 917
+    quote: '   - A future software release will support access to channels above 11 for users                            Water Tank Capacity                   130 ml'
+    v: '130'
+    conf: high
+    unit: ml
+family: eufy-robovac-g10-hybrid-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+sources:
+- eufy-robovac-g10-hybrid-manual-en
+status: partial
+consumables:
+- kind: filter
+  name: Dust collector filter
+  standard_fit:
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 646
+    quote: • RoboVac is attached to the Charging Base to ensure there is enough power.          Filter              Once every week                     Every 2 months
+    v: Filter
+    conf: high
+  interval:
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 646
+    quote: • RoboVac is attached to the Charging Base to ensure there is enough power.          Filter              Once every week                     Every 2 months
+    v: 2 months
+    conf: high
+- kind: filter
+  name: Water tank filter elements
+  standard_fit:
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 312
+    quote: '                                                                  Filter Elements (x4)        Cable Ties (x5)          Owner’s Manual &'
+    v: Filter Elements
+    conf: high
+  interval:
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 654
+    quote: '                                                                                     Filter Elements     -                                   Every 6 months (or when'
+    v: 6 months
+    conf: high
+    note: Replace earlier if yellow.
+- kind: mop_pad
+  name: Mopping Cloth
+  standard_fit:
+    src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 663
+    quote: '                                                                                     Mopping Cloth       After each use                      -'
+    v: Mopping Cloth
+    conf: high
+maintenance:
+- task: Maintain the filter and mopping cloth
+  steps:
+  - Clean the filter weekly, or twice weekly in homes with pets. Replace it every two months. Clean the mopping cloth after each use.
+  refs:
+  - src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 646
+    quote: • RoboVac is attached to the Charging Base to ensure there is enough power.          Filter              Once every week                     Every 2 months
+  - src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 647
+    quote: • RoboVac is connected with the EufyHome app.                                                            (Twice a week if you have a pet)
+  - src: eufy-robovac-g10-hybrid-manual-en
+    loc: line 663
+    quote: '                                                                                     Mopping Cloth       After each use                      -'

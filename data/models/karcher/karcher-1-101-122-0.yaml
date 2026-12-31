@@ -1,0 +1,103 @@
+kind: model
+tier: A
+id: karcher-1-101-122-0
+brand: karcher
+name: Kärcher Puzzi 30/4 E 1.101-122.0
+model_number:
+  v: 1.101-122.0
+  src: karcher-de-11011220-20261211
+  quote: 'Bestellnummer: 1.101-122.0'
+  conf: medium
+  loc: line 49
+type: carpet_cleaner
+sources:
+- karcher-int-11011220
+- karcher-de-11011220-20261211
+- karcher-accessory-40250040-de-20261230
+- karcher-accessory-41300000-de-20261230
+- karcher-accessory-41300070-de-20261230
+- karcher-accessory-41300090-nl-20261230
+- karcher-accessory-47620140-de-20261230
+- karcher-accessory-47620170-de-20261230
+status: stub
+family: karcher-1-101-122-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_ls:
+    v: '74'
+    unit: l/s
+    src: karcher-de-11011220-20261211
+    loc: line 56, model line 49
+    quote: Luftmenge (l/s)     74
+    conf: high
+  weight_kg:
+    v: '28'
+    unit: kg
+    src: karcher-de-11011220-20261211
+    loc: line 67, model line 49
+    quote: Gewicht ohne Zubehör (kg)     28
+    conf: high
+  cord_length_ft:
+    v: '15'
+    unit: m
+    src: karcher-int-11011220
+    loc: line 149, model line 119
+    quote: Cable length (m)       15
+    conf: high
+  dimensions:
+    v: 580 x 460 x 930
+    unit: mm
+    src: karcher-int-11011220
+    loc: line 152, model line 119
+    quote: Dimensions (L × W × H) (mm)       580 x 460 x 930
+    conf: high
+parts:
+- name: Puzzi spray and suction tube, 775 mm
+  category: wand
+  part_number:
+    v: 4.025-004.0
+    src: karcher-accessory-40250040-de-20261230
+    loc: line 48, device list 1.101-122.0
+    quote: 'Bestellnummer: 4.025-004.0'
+    conf: high
+- name: Puzzi spray and suction gun
+  category: attachment
+  part_number:
+    v: 4.130-000.0
+    src: karcher-accessory-41300000-de-20261230
+    loc: line 48, device list 1.101-122.0
+    quote: 'Bestellnummer: 4.130-000.0'
+    conf: high
+- name: Puzzi carpet cleaning kit with floor nozzle, 240 mm
+  category: attachment
+  part_number:
+    v: 4.130-007.0
+    src: karcher-accessory-41300070-de-20261230
+    loc: line 48, device list 1.101-122.0
+    quote: 'Bestellnummer: 4.130-007.0'
+    conf: high
+- name: Flexible Puzzi floor nozzle, 350 mm
+  category: floor_tool
+  part_number:
+    v: 4.130-009.0
+    src: karcher-accessory-41300090-nl-20261230
+    loc: line 49, device list 1.101-122.0
+    quote: 'Bestelnummer: 4.130-009.0'
+    conf: high
+- name: Hard-floor adapter for floor nozzle, 240 mm
+  category: attachment
+  part_number:
+    v: 4.762-014.0
+    src: karcher-accessory-47620140-de-20261230
+    loc: line 48, device list 1.101-122.0
+    quote: 'Bestellnummer: 4.762-014.0'
+    conf: high
+- name: Hard-floor adapter, 350 mm
+  category: attachment
+  part_number:
+    v: 4.762-017.0
+    src: karcher-accessory-47620170-de-20261230
+    loc: line 48, device list 1.101-122.0
+    quote: 'Bestellnummer: 4.762-017.0'
+    conf: high

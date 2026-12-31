@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: roborock-dyad-pro-combo-5-in-1
+brand: roborock
+name: Roborock Dyad Pro Combo 5-in-1
+model_number:
+  v: Dyad Pro Combo 5-in-1
+  src: roborock-auto-dyad-pro-combo-5-in-1
+  loc: og:title
+  quote: Roborock Dyad Pro Combo 5-in-1 Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry
+  src: roborock-auto-catalogue
+  loc: store record 6892826198134
+  quote: Roborock Dyad Pro Combo 5-in-1 Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+region: US
+specs:
+  weight_lb:
+    v: '12.1'
+    src: roborock-auto-dyad-pro-combo-5-in-1
+    loc: line 391, heading line 388, store record 6892826198134
+    quote: 'Robot Weight: 12.1lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+  battery:
+    v: 5200mAh Lithium Ion
+    src: roborock-auto-dyad-pro-combo-5-in-1
+    loc: line 393, heading line 388, store record 6892826198134
+    quote: 'Battery Type: 5200mAh Lithium Ion'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail box Dimensions
+  value: 32.7*13.8*14.8 inches
+- label: Box Weight
+  value: 34.4 lbs
+- label: Robot Dimensions
+  value: 'Vacuum&Dock: 44.7inch*14.2inch*12.8inch'
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-dyad-pro-combo-5-in-1-vacuum-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Dyad Pro Combo 5-in-1
+sources:
+- roborock-auto-dyad-pro-combo-5-in-1
+- roborock-auto-catalogue
+status: stub
+family: roborock-dyad-pro-combo-5-in-1-family
+inherit_from_family: false
+accuracy: sourced

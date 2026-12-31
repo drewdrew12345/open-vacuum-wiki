@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: roborock-f25-xt
+brand: roborock
+name: Roborock F25 XT
+model_number:
+  v: F25 XT
+  src: roborock-auto-f25-xt
+  loc: og:title
+  quote: Roborock F25 XT Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+  note: model name as printed in the title of the manufacturer's own page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry
+  src: roborock-auto-catalogue
+  loc: store record 8068284645494
+  quote: Roborock F25 XT Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category or product name
+region: US
+specs:
+  weight_lb:
+    v: '13.67'
+    src: roborock-auto-f25-xt
+    loc: line 389, heading line 386, store record 8068284645494
+    quote: 'Robot Weight: 13.67 lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+  dimensions:
+    v: 10.31*9.53*43.31 inches
+    src: roborock-auto-f25-xt
+    loc: line 390, heading line 386, store record 8068284645494
+    quote: 'Robot Dimensions: 10.31*9.53*43.31 inches'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 4000mAh
+    src: roborock-auto-f25-xt
+    loc: line 391, heading line 386, store record 8068284645494
+    quote: 'Battery Type: 4000mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail box Dimensions
+  value: 13.23*12.20*28.78 inches
+- label: Box Weight
+  value: 18.3 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-f25-xt-wet-and-dry-vacuum-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 XT
+sources:
+- roborock-auto-f25-xt
+- roborock-auto-catalogue
+status: partial
+family: roborock-f25-xt-family
+inherit_from_family: false
+accuracy: sourced

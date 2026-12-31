@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: bissell-bg697b
+brand: bissell
+name: BISSELL BG697B EasySweep+
+model_number:
+  v: BG697B
+  src: bissell-comm-bg697b-spec-20261121
+  loc: line 58
+  quote: '                                               Model #                      BG697B'
+  conf: high
+type: sweeper
+region: US
+sources:
+- bissell-comm-bg697b-spec-20261121
+- bissell-comm-bg697b-page-20261121
+- bissell-comm-col-power-sweepers
+- bissell-comm-bg697b-page-20261127
+status: stub
+family: bissell-commercial-sweeper
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: BISSELL Commercial BG697B 38" EasySweep+ Battery Sweeper Specification Sheet
+  src: bissell-comm-bg697b-page-20261127
+  loc: line 164
+  v: Battery Sweeper
+  conf: high
+specs:
+  dust_cup_capacity:
+    v: '13.2'
+    unit: gal
+    src: bissell-comm-bg697b-page-20261127
+    loc: line 160, model line 155
+    quote: 'Container Capacity: 13.2 Gallons'
+    conf: high
+  runtime_min:
+    v: '120'
+    conf: high
+    src: bissell-comm-bg697b-spec-20261121
+    loc: line 64
+    quote: '                                               Runtime                      120 minutes battery runtime'
+    unit: min
+  weight_lb:
+    v: '44'
+    conf: high
+    src: bissell-comm-bg697b-spec-20261121
+    loc: line 62
+    quote: '                                               Weight                       44 lbs.'
+    unit: lb
+  cleaning_width_in:
+    v: '38'
+    conf: high
+    src: bissell-comm-bg697b-spec-20261121
+    loc: line 60
+    quote: '                                               Sweeping Cleaning Width      38”'
+    unit: in
+consumables:
+- kind: filter
+  name: Filter set
+  part_number:
+    v: '452265'
+    src: bissell-comm-bg697b-page-20261127
+    loc: line 176
+    quote: Set Filter 452265
+    conf: high
+parts:
+- name: Brush Roll
+  category: brush_roll
+  part_number:
+    v: '458946'
+    src: bissell-comm-bg697b-page-20261127
+    loc: line 183
+    quote: Brush Roll 458946
+    conf: high
+- name: Battery, 12 V 12 Ah
+  category: battery
+  part_number:
+    v: '456447'
+    src: bissell-comm-bg697b-page-20261127
+    loc: line 191
+    quote: Set Battery 12V 12Ah 456447
+    conf: high

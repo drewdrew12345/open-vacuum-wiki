@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: shark-bh100
+brand: shark
+name: Shark BH100
+model_number:
+  v: BH100
+  src: shark-manual-bh100-series
+  loc: line 4
+  quote: BH100 Series • Série • Serie
+  conf: medium
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: shark-manual-bh100-series
+  loc: lines 4 and 1
+  quote: BH100 Series • Série • Serie
+  conf: high
+sources:
+- shark-browser-support-handheld-vacuums-20261104
+- shark-browser-support-handheld-expanded-20261105
+- shark-manual-bh100-series
+status: stub
+family: shark-bh100-family
+inherit_from_family: false
+specs:
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: shark-manual-bh100-series
+    loc: line 127
+    quote: '         NOTE: Full charge takes approximately 4.5 hours.'
+    conf: high
+    note: Approximate time for a full charge.
+consumables:
+- kind: filter
+  name: Dust cup filter
+  standard_fit:
+    v: filter
+    src: shark-manual-bh100-series
+    loc: line 187
+    quote: "filter out of the housing. To clean the filter,          to remove any remaining debris. Allow the        1. \aTurn off the vacuum."
+    conf: high
+maintenance:
+- task: Rinse the filter and cup
+  steps:
+  - Squeeze the tabs to release the filter. Rinse with water alone. Wipe loose debris from the cup and rinse it.
+  - Air dry both pieces for at least 24 hours and check that they are completely dry before reassembly.
+  refs:
+  - src: shark-manual-bh100-series
+    loc: line 185
+    quote: cup out of the hand vac. Press the tabs on               away any dust and debris with a dry cloth,
+  - src: shark-manual-bh100-series
+    loc: line 186
+    quote: both sides of the filter housing and pull the            then rinse it out with water. Use a damp cloth
+  - src: shark-manual-bh100-series
+    loc: line 187
+    quote: "filter out of the housing. To clean the filter,          to remove any remaining debris. Allow the        1. \aTurn off the vacuum."
+  - src: shark-manual-bh100-series
+    loc: line 188
+    quote: "rinse it with water only and allow it to air-dry         dust cup to air-dry completely for at least      2.\t\aCheck all intake openings to the dust cup"
+  - src: shark-manual-bh100-series
+    loc: line 189
+    quote: for at least 24 hours before reinstalling. To            24 hours before reinstalling it.                     and remove any debris or blockages.

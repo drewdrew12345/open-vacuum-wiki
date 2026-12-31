@@ -1,0 +1,103 @@
+kind: lineage_set
+id: lineage-panasonic
+brand: panasonic
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: panasonic-canister
+  to: panasonic
+  rel: brand_of
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.4
+    quote: welcome you to the Panasonic family of products. Thank you for
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: panasonic-canister
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.36
+    quote: exhaust filter cover installed. HEPA EXHAUST FILTER ➢ The exhaust filter
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (panasonic-mc-cg902-manual); type canister'
+- from: panasonic-canister
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.2
+    quote: Exterior and Tools.............................................................................................. 38 POWER NOZZLE CARE .........................................................................................................
+      38 Removing Belt
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (panasonic-mc-cg902-manual); type canister'
+- from: panasonic-canister
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.2
+    quote: Clogs ................................................................................................................. 30 Changing Dust Bag............................................................................................................
+      32 Motor Safety Filter Cleaning
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (panasonic-mc-cg902-manual); type canister'
+- from: panasonic-canister
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.2
+    quote: Canister
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (panasonic-mc-cg902-manual); type canister'
+- from: panasonic-mc-cg902
+  to: panasonic
+  rel: brand_of
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.4
+    quote: welcome you to the Panasonic family of products. Thank you for
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: panasonic-mc-cg902
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.36
+    quote: exhaust filter cover installed. HEPA EXHAUST FILTER ➢ The exhaust filter
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (panasonic-mc-cg902-manual); type canister'
+- from: panasonic-mc-cg902
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.2
+    quote: Exterior and Tools.............................................................................................. 38 POWER NOZZLE CARE .........................................................................................................
+      38 Removing Belt
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (panasonic-mc-cg902-manual); type canister'
+- from: panasonic-mc-cg902
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.32
+    quote: micron dust bag type C-5
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type canister'
+- from: panasonic-mc-cg902
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: panasonic-mc-cg902-manual
+    loc: p.2
+    quote: Canister
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in the page''s own model-specific source (panasonic-mc-cg902-manual); type canister'

@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: dirtdevil-bd11000v
+brand: dirtdevil
+name: Dirt Devil DogWalker BD11000V
+model_number:
+  v: BD11000V
+  conf: high
+  quote: 'Model #:BD11000V'
+  src: dirtdevil-us-bd11000v-20261210
+  loc: line 89
+type: handheld
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-us-bd11000v-20261210
+- dirtdevil-p4-961152319-r1-dd-dogwalker-lo-mnl
+status: stub
+family: dirtdevil-bd11000v-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dirt cup filter
+  standard_fit:
+    v: FILTER
+    conf: high
+    src: dirtdevil-p4-961152319-r1-dd-dogwalker-lo-mnl
+    loc: line 156
+    quote: '                                                      REMOVING THE FILTER                              that we are unable to repair your product or ship'
+maintenance:
+- task: Wash the removable filter
+  steps:
+  - Use the tab to remove the filter and wash it when needed.
+  refs:
+  - src: dirtdevil-p4-961152319-r1-dd-dogwalker-lo-mnl
+    loc: line 156
+    quote: '                                                      REMOVING THE FILTER                              that we are unable to repair your product or ship'
+  - src: dirtdevil-p4-961152319-r1-dd-dogwalker-lo-mnl
+    loc: line 160
+    quote: '                                                      Pull the tab, remove the filter, and wash when                                                          OR CONSEQUENTIAL DAMAGES OF ANY KIND OR'
+  - src: dirtdevil-p4-961152319-r1-dd-dogwalker-lo-mnl
+    loc: line 162
+    quote: '                                                      needed.                                          a refund or store credit (if applicable) of the        THROUGH OWNER, WHETHER BASED IN CONTRACT,'

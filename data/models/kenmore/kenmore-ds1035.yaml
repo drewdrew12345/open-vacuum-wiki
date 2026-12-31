@@ -1,0 +1,78 @@
+kind: model
+id: kenmore-ds1035
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore DS1035
+model_number:
+  v: DS1035
+  src: kenmore-ds1035-manual
+  quote: 'Model/Modelo/Modèle: DS1035'
+  conf: high
+  loc: line 15
+type: stick
+type_basis:
+  v: Stick Vac
+  src: kenmore-ds1035-manual
+  loc: lines 15 and 9
+  quote: 'Model/Modelo/Modèle: DS1035'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  power_configuration:
+    src: kenmore-ds1035-manual
+    loc: line 8
+    quote: StratusTM 24V 2-in-1 Cordless
+    v: Cordless
+    conf: high
+  voltage_v:
+    src: kenmore-ds1035-manual
+    loc: line 8
+    quote: StratusTM 24V 2-in-1 Cordless
+    v: '24'
+    conf: high
+    unit: V
+  charge_time_h:
+    src: kenmore-ds1035-manual
+    loc: line 351
+    quote: unit is turned OFF.                         take up to 5.5 hours to charge
+    v: '5.5'
+    conf: high
+    unit: h
+    note: Allow up to this time for a fully discharged battery.
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    src: kenmore-ds1035-manual
+    loc: line 233
+    quote: '  Filter                561120106    561120106'
+    v: '561120106'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Brush Roll
+  part_number:
+    src: kenmore-ds1035-manual
+    loc: line 238
+    quote: '  Brush Roll            561120104    561120104     To order a'
+    v: '561120104'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-ds1035-manual
+    loc: line 519
+    quote: For best performance, empty dust
+  - src: kenmore-ds1035-manual
+    loc: line 520
+    quote: cup after every use. Never operate
+inherit_from_family: false
+sources:
+- kenmore-ds1035-manual
+status: stub

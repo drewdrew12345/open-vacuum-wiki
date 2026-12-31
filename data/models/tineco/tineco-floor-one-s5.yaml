@@ -1,0 +1,130 @@
+kind: model
+id: tineco-floor-one-s5
+brand: tineco
+family: tineco-floor-one-s5-series
+name: Tineco Floor One S5 series
+model_number:
+  v: FLOOR ONE S5
+  src: tineco-p4-cl2019-floor-one-s5
+  loc: line 1
+  quote: '    FLOOR ONE S5 SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: 'Smart Cordless Floor Washer'
+  src: tineco-p4-cl2019-floor-one-s5
+  loc: lines 1 and 3
+  quote: '    FLOOR ONE S5 SERIES'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 4000mAh
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 273
+    quote: '        Voltage                                      21.6V     4000mAh Lion'
+    conf: high
+  motor_power_w:
+    v: '220'
+    unit: W
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 275
+    quote: '        Rated Power                                  220W'
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 277
+    quote: '        Running Time                                 AUTO: ~35 mins MAX: ~28 mins'
+    conf: high
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 279
+    quote: '        Charging Time                                4-5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 283
+    quote: '        CWT Capacity                                 ~0.8L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.7'
+    unit: L
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 285
+    quote: '        DWT Capacity                                 ~0.7L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 273
+    quote: '        Voltage                                      21.6V     4000mAh Lion'
+    v: '21.6'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 401
+    quote: '                                  Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2019-floor-one-s5
+    loc: line 402
+    quote: '                                  Dry filter and filter net can block large particles and debris,'
+    v: filter net
+    conf: high
+parts:
+- name: Brush roller and filter kit
+  category: other
+  part_number:
+    v: 9FWAR100000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 7994912080034, fit list
+    quote: 9FWAR100000
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Tineco FLOOR ONE S5 / iFloor 5 Breeze Complete/ iFloor 5 Replacement Brush Roller Kit-2x Brush Roller & 2x HEPA Assy'
+issues: []
+maintenance:
+- task: Care for the dry filter and roller
+  steps:
+  - After each use, clean and dry the dirty water tank, filters, brush roller and cover.
+  - Lift the dry filter out by the recesses at its sides. Rinse under running water and let it dry completely before fitting it to the tank lid.
+  - Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-cl2019-floor-one-s5
+    loc: line 779
+    quote: • For optimal performance and to prevent odors, always clean and dry DWT, filters, brush roller, brush   EN
+  - src: tineco-p4-cl2019-floor-one-s5
+    loc: line 780
+    quote: '  roller cover completely after each use.'
+  - src: tineco-p4-cl2019-floor-one-s5
+    loc: line 825
+    quote: '     • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and'
+  - src: tineco-p4-cl2019-floor-one-s5
+    loc: line 826
+    quote: '       must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2019-floor-one-s5
+    loc: line 906
+    quote: '     • To maintain optimal performance, replace the brush roller every 6 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2019-floor-one-s5
+- tineco-ca-store-rollers-20261230
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

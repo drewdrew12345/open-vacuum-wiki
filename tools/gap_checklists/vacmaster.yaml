@@ -1,0 +1,853 @@
+# Vacmaster family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: vacmaster
+note: >
+  Family checklist for Vacmaster wet/dry and related vacuums (Cleva / Cleva North America). Coverage 1
+  (2026-11-05): (1) us.cleva.com Shopify products.json for the Vacmaster collection (machine product
+  titles only; Armor All vendor rows excluded); (2) Wayback Machine snapshot of
+  vacmaster.com/operator-manual-downloads (live URL now redirects to us.cleva.com/pages/support); (3)
+  ManualsLib Vacmaster vacuum-cleaner manuals index (product names / titles only); (4) Manua.ls
+  Vacmaster vacuum cleaner manuals index (product names only). Coverage 2: Cleva UK and Cleva Europe
+  products.json (printed SKUs / Model No.); Wayback CDX of vacmaster.com/model/* plus archived
+  product snapshots for historic US numbers; Amazon.com search listing titles; Vacuums and More
+  parts-diagram index (already-listed machines only); Manua.ls brand and vacuum-sealer indexes (food
+  sealers out of scope). Coverage 3 (2026-11-06): Wayback snapshots of discontinued Cleva UK machine
+  product pages (Captura UB0212EUK / UB0213EUK, Joey VSA2111EU, Orson VSC2501EU / Orson Complete
+  VSC2502EU, Respira UC0412EUK) plus the archived vacmaster.com/model/vbv809 machine page (distinct
+  printed number from listed VBV809PF). Live Cleva US/UK/EU products.json re-read (regional/revision
+  SKUs of bases already listed not duplicated). www.cleva.com Disallow: /; ManualsLib HTTP 403 this
+  run (not bypassed). Coverage 4 (2026-11-07): live Cleva US/UK/EU products.json recapture found
+  one new whole-machine SKU (VJN912PFN FLT+ 9-Gallon Wet/Dry Vac product page); Wayback snapshots
+  of discontinued Cleva UK machine pages for WD 20 (VK1520SIWC-H13), WD 50 (VJE1650SW), and D 10
+  (CDM0610P-01). Joey Compact archived page prints VSD1801EU (regional of listed VSD1801); WD 15
+  20V Max prints listed DVTB2015. www.cleva.com Disallow: /; ManualsLib HTTP 403 this run (not
+  bypassed).   Shop-Vac SKUs are a separate lane. Coverage 5 (2026-11-17 ET; store folder
+  vacmaster-coverage-5-2026-11-18/ is a UTC stamp): live Cleva US/UK/EU products.json recapture
+  found no new whole-machine bases (revision/regional suffixes of pages already listed not
+  duplicated; WD18 AG+ prints listed VBVB1518PF-01). Internet Archive OCR of the VF1515HJ
+  operator manual (prior accessory-title-only hold) plus White International AU dealer brochure
+  PDF for historic/regional wet/dry numbers. vacmasterfans.com DNS NXDOMAIN; www.cleva.com
+  Disallow: /; ManualsLib/manuals.plus/partswarehouse HTTP 403; vacmastervacs.ca HTTP 423;
+  au.cleva.com products.json empty body; Lowe's robots.txt HTTP 403 — not bypassed. Every new
+  row is Tier C: model number as printed, type only where the cited title/category wording names
+  wet/dry, stick, upright, canister, robot, handheld, carpet/spot, hard floor, ash, or steam;
+  never a spec. Retailer specs never treated as validated.
+sources:
+  vacmaster-cleva-us-vacmaster-collection:
+    kind: maker_document
+    era: current
+    url: https://us.cleva.com/collections/vacmaster/products.json
+  vacmaster-operator-manuals-wayback:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20251017200540/https://vacmaster.com/operator-manual-downloads
+  vacmaster-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/vacmaster/vacuum-cleaner.html
+  vacmaster-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/vacmaster
+  vacmaster-cleva-uk-products-json-p1:
+    kind: maker_document
+    era: current
+    url: https://www.cleva-uk.com/products.json?limit=250&page=1
+  vacmaster-cleva-uk-products-json-p2:
+    kind: maker_document
+    era: current
+    url: https://www.cleva-uk.com/products.json?limit=250&page=2
+  vacmaster-cleva-eu-products-json:
+    kind: maker_document
+    era: current
+    url: https://eu.cleva.com/products.json?limit=250&page=1
+  vacmaster-wayback-cdx-model:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/cdx/search/cdx?url=vacmaster.com/model/*&output=txt&fl=timestamp,original&collapse=urlkey&filter=statuscode:200&limit=5000
+  vacmaster-wayback-eav508s:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241011152745/https://vacmaster.com/products/5-gallon-ash-vac-eav508s-1102/
+  vacmaster-wayback-vj507:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20191103164320/http://www.vacmaster.com/vj507-lightweight-wet-dry-vac-5-gallon/
+  vacmaster-wayback-vk811siwd:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20190401023303/http://www.vacmaster.com/vk811siwd-industrial-heavy-duty-stainless-steel-wet-dry-vac-8-gallon/
+  vacmaster-wayback-model-vbv1612:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130609125934/http://www.vacmaster.com/model/vbv1612
+  vacmaster-wayback-model-vbv1612p:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130609124912/http://www.vacmaster.com/model/vbv1612p
+  vacmaster-wayback-model-vj1412p:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130701071629/http://www.vacmaster.com/model/vj1412p
+  vacmaster-wayback-model-vj809:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130609124612/http://www.vacmaster.com/model/vj809
+  vacmaster-wayback-model-vjc1610pf:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130609131117/http://www.vacmaster.com/model/vjc1610pf
+  vacmaster-wayback-model-vj607-1:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20141013043725/http://vacmaster.com/model/vj607-1
+  vacmaster-wayback-captura-ub0212euk:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220523085115/https://www.cleva-uk.com/products/vacmaster-captura-upright-vacuum-cleaner
+  vacmaster-wayback-captura-pet-ub0213euk:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220120150547/https://www.cleva-uk.com/products/vacmaster-captura-pet-upright-vacuum-cleaner
+  vacmaster-wayback-joey-vsa2111eu:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20201123220036/https://www.cleva-uk.com/products/vacmaster-joey-cordless-vacuum-cleaner
+  vacmaster-wayback-orson-vsc2501eu:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20201001064353/https://www.cleva-uk.com/products/vacmaster-orson-cordless-vacuum-cleaner
+  vacmaster-wayback-orson-complete-vsc2502eu:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20200814051011/https://www.cleva-uk.com/products/vacmaster-orson-complete-cordless-vacuum-cleaner
+  vacmaster-wayback-respira-uc0412euk:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220523085030/https://www.cleva-uk.com/products/vacmaster-respira-upright-vacuum-cleaner-1
+  vacmaster-wayback-model-vbv809:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130609131142/http://www.vacmaster.com/model/vbv809
+  vacmaster-cleva-us-vjn912pfn:
+    kind: maker_document
+    era: current
+    url: https://us.cleva.com/products/vacmaster-vjn912pfn-0201
+  vacmaster-cleva-us-vjn912pfn-20261107:
+    kind: maker_document
+    era: current
+    url: https://us.cleva.com/products/vacmaster-vjn912pfn-0201
+  vacmaster-wayback-wd-20-vk1520siwc-h13:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20190718151036/https://www.cleva-uk.com/products/vacmaster-wd-20
+  vacmaster-wayback-wd-20-vk1520siwc-h13-20261107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20190718151036/https://www.cleva-uk.com/products/vacmaster-wd-20
+  vacmaster-wayback-wd-50-vje1650sw:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20191015151411/https://www.cleva-uk.com/products/vacmaster-wd-50
+  vacmaster-wayback-wd-50-vje1650sw-20261107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20191015151411/https://www.cleva-uk.com/products/vacmaster-wd-50
+  vacmaster-wayback-d10-cdm0610p-01:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20200922141156/https://www.cleva-uk.com/products/vacmaster-d-10
+  vacmaster-wayback-d10-cdm0610p-01-20261107:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20200922141156/https://www.cleva-uk.com/products/vacmaster-d-10
+  vacmaster-ia-vf1515hj-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/details/manualzilla-id-7425653
+  vacmaster-ia-vf1515hj-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7425653/7425653_djvu.txt
+  vacmaster-whiteint-au-brochure-20261118:
+    kind: retailer_listing
+    era: historic
+    url: https://www.whiteint.com.au/documents/Trade/Vacmaster%20blue%20low%20res.pdf
+  vacmaster-amazon-search-vacmaster-vacuum:
+    kind: retailer_listing
+    era: both
+    url: https://www.amazon.com/s?k=vacmaster+vacuum
+  vacmaster-evacuumsandmore-parts-diagrams:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams-vacmaster
+  vacmaster-manua-ls-brand:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacmaster
+  vacmaster-manua-ls-vacuum-sealers:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-sealers/vacmaster
+families:
+- family: Robot vacuums
+  models:
+  - model: C12
+    name: Vacmaster C12 Robot Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: V10I
+    name: "Vacmaster 3-in-1 Robot Vacuum with Self-Empty Station, V10i"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+  - model: V12
+    name: Vacmaster V12 Robot Vac
+    src: vacmaster-operator-manuals-wayback
+- family: Canister vacuums
+  models:
+  - model: CC0101
+    name: Vacmaster CC0101
+    src:
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: CC0501
+    name: Vacmaster Ultra Silent Bagless Canister Vacuum
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: CC0201EHUK
+    name: Vacmaster Vortica Pet | Cylinder Vacuum Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: CDM0610P-01
+    name: Vacmaster D 10
+    src: vacmaster-wayback-d10-cdm0610p-01-20261107
+- family: Handheld vacuums
+  models:
+  - model: DHVB1401
+    name: Vacmaster 14.8V Cordless Handheld Vacuum with Motorized Nozzle
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+- family: Carpet and spot cleaners
+  models:
+  - model: DSCC2401
+    name: "Vacmaster 600 Series 24V Cordless Carpet & Upholstery Spot Cleaner"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: SCA0801
+    name: Vacmaster EasyClean SCA0801
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: SCB1001H
+    name: "Vacmaster 500 Series Heated Carpet & Upholstery Spot Cleaner"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: SCB301
+    name: "Vacmaster 400 Series Portable Carpet & Upholstery Spot Cleaner"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: SCB302
+    name: "Vacmaster 400 Series Portable Carpet & Upholstery Spot Cleaner"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: SCM301
+    name: "Vacmaster® 30 Series Mini Carpet & Upholstery Cleaner"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manua-ls-vacuum-cleaners
+  - model: SCM0501-01
+    name: Vacmaster Spotlet | Small Carpet Spot Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: CA0712UK
+    name: Vacmaster EasyClean UCT | Upright Carpet Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: DSCB2402-01
+    name: Vacmaster EasyClean Go MX 24V | Cordless Carpet Spot Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: SCC1201H-01
+    name: Vacmaster EasyClean Thermo | Heated Carpet Spot Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: SCB0501-01
+    name: Vacmaster EasyClean Up | Compact Carpet Spot Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: CA0701UK
+    name: Vacmaster EasyClean UCM | Upright Carpet Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+- family: Cordless wet/dry
+  models:
+  - model: DVOM202P
+    name: "Vacmaster 2.5-Gallon* 20V Cordless Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manua-ls-vacuum-cleaners
+  - model: DVOM204S
+    name: Vacmaster 20V Cordless 4-Gallon Wet/Dry Vac
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manua-ls-vacuum-cleaners
+  - model: DVTB2010
+    name: Vacmaster DVTB2010
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: DVTB2015
+    name: Vacmaster DVTB2015
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: DVTB204
+    name: Vacmaster 4g 20v Wet/Dry Vac
+    src:
+    - vacmaster-operator-manuals-wayback
+    - vacmaster-manualslib-vacuum-cleaner
+  - model: DVTB244
+    name: Vacmaster Professional® 24V MAX Cordless Wet/Dry Vac
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+- family: Ash vacuums
+  models:
+  - model: EAT606S
+    name: Vacmaster EAT606S 5.8g Ash Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: EAT718S
+    name: Vacmaster EAT718S
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: EATC608S
+    name: "Vacmaster 6-Gallon* 8 Amp Ash Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: EAV508S
+    name: Vacmaster 5 Gallon* Ash Vac EAV508S 1102
+    src: vacmaster-wayback-eav508s
+- family: Hard-floor cleaners
+  models:
+  - model: HA2202
+    name: Vacmaster Cordless Hard Floor Cleaner
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manua-ls-vacuum-cleaners
+  - model: HA2203UK
+    name: Vacmaster EasyClean HVA | Hard Floor Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+- family: Small/mid and other wet/dry
+  models:
+  - model: MVOA407S
+    name: Vacmaster 4g Stainless Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VBVB1223PF
+    name: Vacmaster VBVB1223PF
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VBVB1518PF
+    name: Vacmaster VBVB1518PF
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VBVB611PF
+    name: "Vacmaster 6-Gallon* 5 Peak HP† Wet/Dry Vacuum with Detachable Blower"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VCM408PF
+    name: Vacmaster 4-Gallon 3.5 Peak HP Wet/Dry Vac
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VDK611PF
+    name: Vacmaster Professional 6-Gallon 4.5 Peak HP Wet/Dry Vacuum with Self-Cleaning Filter System
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VF408
+    name: "Vacmaster 4-Gallon* 5 Peak HP† Household Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VF408B
+    name: Vacmaster VF408B
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VF409
+    name: "Vacmaster 4-Gallon* 5 Peak HP† Household Wet/Dry Vac"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VF410P
+    name: Vacmaster 4g Jobsite Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJC507P
+    name: Vacmaster VJC507P
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VJC607PF
+    name: Vacmaster 6g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJF607PF
+    name: Vacmaster VJF607PF
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VJF608PF
+    name: "Vacmaster Professional 6-Gallon* 4 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VJF910PF
+    name: Vacmaster VJF910PF
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VO407S-A
+    name: Vacmaster 4g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VO407S
+    name: Vacmaster 4g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VOA407S
+    name: Vacmaster 4g Stainless Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VOC507PF
+    name: "Vacmaster 5-Gallon* 3 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VOC507S 1001
+    name: Vacmaster 5g Camo Stainless Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VOC507S
+    name: "Vacmaster 5-Gallon* 3 Peak HP† Stainless Steel Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VOC508S
+    name: "Vacmaster 5-Gallon* 4 Peak HP† Household Wet/Dry Vacuum"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VP321
+    name: Vacmaster VP321
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ1115P
+    name: Vacmaster VQ1115P
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ1115S
+    name: Vacmaster VQ1115S
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ407S-A
+    name: Vacmaster VQ407S-A 4g wet/dry vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VQ407S
+    name: Vacmaster VQ407S 4g wet/dry vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VQ607SFD
+    name: Vacmaster 6g Stainless Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VZA0708P
+    name: Vacmaster VZA0708P
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VZA306P
+    name: Vacmaster VZA306P
+    src:
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: VJ507
+    name: Vacmaster VJ507, Lightweight Wet/Dry Vac, 5 Gallon
+    src: vacmaster-wayback-vj507
+  - model: VJ607-1
+    name: Vacmaster VJ607-1 Lightweight Wet/Dry Vac
+    src:
+    - vacmaster-wayback-model-vj607-1
+    - vacmaster-wayback-cdx-model
+  - model: VQ1030SIWDC-110
+    name: Vacmaster Power WDL30 PTO | 110V L Class Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: VQ1216PF-01
+    name: Vacmaster Multi WD16 | Wet & Dry Vacuum Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: VOC1218PF-01
+    name: Vacmaster WD18 AG | Garden & Artificial Grass Vacuum Cleaner
+    src: vacmaster-cleva-uk-products-json-p2
+- family: Steam mops
+  models:
+  - model: SMF1501
+    name: Vacmaster 2-in-1 Steam Mop
+    src: vacmaster-cleva-us-vacmaster-collection
+- family: Upright vacuums
+  models:
+  - model: UB0302E
+    name: Vacmaster Captura™ Bagged Upright Vacuum Cleaner
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: UB0402
+    name: Vacmaster Ultra-Lightweight Bagged Upright Vacuum
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: UB0212EUK
+    name: Vacmaster Captura® Upright Vacuum Cleaner
+    src: vacmaster-wayback-captura-ub0212euk
+  - model: UB0213EUK
+    name: Vacmaster Captura™ Pet Upright Vacuum Cleaner
+    src: vacmaster-wayback-captura-pet-ub0213euk
+  - model: UC0101
+    name: Vacmaster UC0101 Bagless Upright
+    src:
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: UC0501
+    name: Vacmaster RESPIRA UC0501
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: UC0902EHUK
+    name: Vacmaster Respira Lift Off Pet | Upright Vacuum Cleaner
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: UC0413EUK
+    name: Vacmaster Respira Pet | Upright Vacuum Cleaner
+    src: vacmaster-cleva-uk-products-json-p2
+  - model: UC0412EUK
+    name: Vacmaster Respira® Upright Vacuum Cleaner
+    src: vacmaster-wayback-respira-uc0412euk
+- family: Large wet/dry (8–20 gal)
+  models:
+  - model: VBV1210
+    name: "Vacmaster 12-Gallon* 5 Peak HP† Wet/Dry Vacuum with Detachable Blower"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VBV1412P
+    name: Vacmaster 14g Wet/Dry Vac W/Detachable Blower
+    src: vacmaster-operator-manuals-wayback
+  - model: VBV809PF
+    name: Vacmaster 8g Wet/Dry Vac w/Detachable Blower
+    src: vacmaster-operator-manuals-wayback
+  - model: VBVA1010PF
+    name: "Vacmaster 10-Gallon* 4 Peak HP† Wet/Dry Vacuum With Detachable Blower"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VBVCM1211
+    name: Vacmaster 12-Gallon 6 Peak HP Wet/Dry Vac with Detachable Blower
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VCM811PF
+    name: Vacmaster 8-Gallon 3.5 Peak HP Wet/Dry Vac
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VDK811PW
+    name: "Vacmaster Professional 8-Gallon* 4.5 Peak HP† Wet/Dry Vacuum With Self-Cleaning Filter System"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VJ1211P
+    name: Vacmaster VJ1211P
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VJC1210PF
+    name: Vacmaster 12g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJC1412PWT
+    name: Vacmaster 14g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJC1612PF
+    name: Vacmaster 16g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJC809PF
+    name: Vacmaster 8g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJF912PF
+    name: "Vacmaster Professional 9-GALLON* 4.5 PEAK HP† WET/DRY VACUUM"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VOC1210PF
+    name: Vacmaster 12g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VOC809PF
+    name: "Vacmaster 8-Gallon* 4 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VOC812SF
+    name: "Vacmaster 8-Gallon* Premium Stainless Steel Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+  - model: VQ1220PF
+    name: Vacmaster VQ1220PF
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ1220PFC
+    name: Vacmaster VQ1220PFC
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ1220SC
+    name: Vacmaster VQ1220SC
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ1420SWD
+    name: Vacmaster VQ1420SWD
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ1530SFDC
+    name: Vacmaster VQ1530SFDC
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VQ810SWD
+    name: Vacmaster VQ810SWD
+    src:
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: VBV1612
+    name: Vacmaster VBV1612 Wet/Dry Vac with Detachable Blower
+    src:
+    - vacmaster-wayback-model-vbv1612
+    - vacmaster-wayback-cdx-model
+  - model: VBV1612P
+    name: Vacmaster VBV1612P Professional Wet/Dry Vacuum with Detachable Blower
+    src:
+    - vacmaster-wayback-model-vbv1612p
+    - vacmaster-wayback-cdx-model
+  - model: VJ1412P
+    name: Vacmaster VJ1412P Professional Wet/Dry Vac
+    src:
+    - vacmaster-wayback-model-vj1412p
+    - vacmaster-wayback-cdx-model
+  - model: VJ809
+    name: Vacmaster VJ809 Workshop Wet/Dry Vac
+    src:
+    - vacmaster-wayback-model-vj809
+    - vacmaster-wayback-cdx-model
+  - model: VBV809
+    name: Vacmaster VBV809 Wet/Dry Vac with Detachable Blower
+    src:
+    - vacmaster-wayback-model-vbv809
+    - vacmaster-wayback-cdx-model
+  - model: VJC1610PF
+    name: Vacmaster VJC1610PF Professional Wet/Dry Vac
+    src:
+    - vacmaster-wayback-model-vjc1610pf
+    - vacmaster-wayback-cdx-model
+  - model: VJF1235PF-01LC
+    name: Vacmaster WD L35 | 240V Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: VJF1223PF-01LC
+    name: Vacmaster WD L23 | 240V Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: VJH1245PF-01L
+    name: Vacmaster WD L45 | 240V Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p1
+  - model: VDK1138SWC-110
+    name: Vacmaster WD M38 PCF | 110V M Class Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p2
+  - model: VK1620SWC-01L
+    name: Vacmaster WD L20 | 240V Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p2
+  - model: VDK1538SWC-01M
+    name: Vacmaster WD M38 PCF | 240V M Class Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p2
+  - model: VDK1430SFC-01L
+    name: Vacmaster WD L30 PCF | 240V Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p2
+  - model: VK1630SWC-01L
+    name: Vacmaster WD L30 | 240V Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p2
+  - model: VK1638SWC-01L
+    name: Vacmaster WD L38 | 240V Dust Extractor
+    src: vacmaster-cleva-uk-products-json-p2
+  - model: VJE1650SW
+    name: Vacmaster WD 50
+    src: vacmaster-wayback-wd-50-vje1650sw-20261107
+  - model: VK1520SIWC-H13
+    name: Vacmaster WD 20
+    src: vacmaster-wayback-wd-20-vk1520siwc-h13-20261107
+- family: Beast Series / Professional wet/dry
+  models:
+  - model: VFB411
+    name: Vacmaster Professional 4-Gallon 5 Peak HP Wet/Dry Vac
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VFB511B
+    name: "Vacmaster Professional Beast Series™ 5-Gallon* 6 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VFB511H
+    name: "Vacmaster Professional Beast Series™ 5-Gallon* 5.5 Peak HP† Wet/Dry Vacuum"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VJE1412SW
+    name: "Vacmaster Professional Beast Series™ 14-Gallon* 6.5 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VJH1211PF
+    name: "Vacmaster Professional Beast Series™ 12-Gallon* 6 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VJH1612PF
+    name: "Vacmaster Professional Beast Series™ 16-Gallon* 6.5 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VJH2012PF
+    name: Vacmaster VJH2012PF
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VJN1012PF
+    name: "Vacmaster Professional Beast Series™ FLT+™ 10-Gallon* 6.5 Peak HP† Wet/Dry Vacuum"
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VJN912PFN
+    name: "Vacmaster Professional® FLT+™ 9-Gallon Wet/Dry Vac"
+    src: vacmaster-cleva-us-vjn912pfn-20261107
+- family: Compact / wall-mount wet/dry (1.5–5 gal)
+  models:
+  - model: VH105
+    name: "Vacmaster 1.5-Gallon* 2 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VHB305M
+    name: "Vacmaster 3.2-Gallon* 2.5 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VHB307WM
+    name: Vacmaster 3.2g Wall Mountable Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJ205
+    name: Vacmaster 2.5g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJ206F
+    name: Vacmaster 2.5G Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VJ206H
+    name: Vacmaster 2.5G Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VOM205P
+    name: "Vacmaster 2.5-Gallon* 2 Peak HP† Wall Mountable Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VOMCM205P
+    name: Vacmaster VOMCM205P
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VP205
+    name: "Vacmaster 2.5-Gallon* 2 Peak HP† Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VWM510
+    name: "Vacmaster 5-Gallon* 5 Peak HP† Remote Control Wall Mount Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VWMB508
+    name: "Vacmaster 5-Gallon* 5 Peak HP† Remote Control Wall Mount Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VWM1518R
+    name: Vacmaster Wall Mount 18 Remote | Wet & Dry Vacuum Cleaner
+    src: vacmaster-cleva-eu-products-json
+- family: HEPA / industrial wet/dry
+  models:
+  - model: VK1011SIWTH
+    name: Vacmaster 10g Wet/Dry HEPA Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VK1611SIWDT
+    name: Vacmaster 16g Wet/Dry Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VK811PH
+    name: "Vacmaster Professional 8-Gallon* HEPA Certified Wet/Dry Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VK811SIWD
+    name: Vacmaster VK811SIWD, Industrial Heavy-Duty Stainless Steel Wet/Dry Vac, 8 Gallon
+    src: vacmaster-wayback-vk811siwd
+- family: Shampoo / 3-in-1 wet-dry
+  models:
+  - model: VK1330PWR
+    name: Vacmaster VK1330PWR
+    src: vacmaster-manualslib-vacuum-cleaner
+  - model: VK609PFR
+    name: "Vacmaster Professional 6-Gallon* 5.5 Peak HP† 3-in-1 Wet/Dry/Upholstery Shampoo Vacuum Cleaner"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VK809PIWR
+    name: Vacmaster 8g Wet/Dry/Shampoo Vac
+    src: vacmaster-operator-manuals-wayback
+  - model: VK809PWR
+    name: "Vacmaster Professional 8-Gallon* 5.5 Peak HP† 3-in-1 Wet/Dry/Upholstery Shampoo Vac"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-operator-manuals-wayback
+  - model: VK1323PFR
+    name: Vacmaster 1300W 23L 3-in-1 | Wet & Dry Vacuum Cleaner and Carpet Shampooer
+    src: vacmaster-cleva-eu-products-json
+- family: Stick and 2-in-1 stick/hand vacuums
+  models:
+  - model: VSB1801NA
+    name: Vacmaster VSB1801NA Swivel-Stick
+    src:
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: VSD1001
+    name: Vacmaster 10.8V 2-in-1 Cordless Stick Vacuum
+    src: vacmaster-cleva-us-vacmaster-collection
+  - model: VSD1801
+    name: "Vacmaster 18V Swivel-Stick™ Cordless 2-in-1 Stick & Hand Vacuum"
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: VSG2101
+    name: Vacmaster VSG2101
+    src:
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: VSH01
+    name: Vacmaster VSH01 Corded Stick
+    src:
+    - vacmaster-manualslib-vacuum-cleaner
+    - vacmaster-operator-manuals-wayback
+  - model: VSJ01
+    name: Vacmaster 2-in-1 Stick Vacuum
+    src:
+    - vacmaster-cleva-us-vacmaster-collection
+    - vacmaster-manualslib-vacuum-cleaner
+  - model: VSE2101EU
+    name: Vacmaster Orson Lite 24V | Cordless Vacuum Cleaner
+    src: vacmaster-cleva-eu-products-json
+  - model: VSA2111EU
+    name: Vacmaster Joey Cordless Vacuum Cleaner
+    src: vacmaster-wayback-joey-vsa2111eu
+  - model: VSC2501EU
+    name: Vacmaster Orson Cordless Vacuum Cleaner
+    src: vacmaster-wayback-orson-vsc2501eu
+  - model: VSC2502EU
+    name: Vacmaster Orson Complete Cordless Vacuum Cleaner
+    src: vacmaster-wayback-orson-complete-vsc2502eu
+  unconfirmed:
+  - Armor All AA* SKUs on the Cleva store / manuals index (licensed brand — not Vacmaster)
+  - Shop-Vac item numbers (separate lane; Cleva filter titles mention Shop-Vac compatibility only)
+  - PE401 water pump accessory (not a vacuum)
+  - Air movers AM201 / AM201R / AM1202* and air purifiers AP272 (out of scope for vacuum machine pages)
+  - Food vacuum sealers on Manua.ls vacuum-sealers (VP* / PRO* / SV5 / SV10 / BS116) — not cleaning vacuums; VP321 stays as the existing misfiled ManualsLib row and is not expanded
+  - EU Cleva Europe Multi 20 PTO / Power 30 PTO marketing names that match existing VQ1220* / VQ1530SFDC pages (VQ1220PF 03, VQ1220PFC-01/-03, VQ1220SC-03, VQ1530SFDC-01/-03)
+  - Revision-only product pages sharing a base model already listed (e.g. VJH1211PF 0201 vs 0205 kept as one base model; VWM1518R 03 / VK1323PFR 03 kept as VWM1518R / VK1323PFR; VJE1650SW-01 accessory-title suffix of listed VJE1650SW)
+  - "Regional SKUs of pages already listed: V10iUK/V10iEU, VSD1801UK/VSD1801EU, HA2202UK, HA2203EU, CA0712EU, CA0701EU, SCA0801-01, VZA0708P-01/-03, VBVB1518PF-01, VBVB1223PF 03, VK1330PWR 03, VK1620SWC 03, VK1638SWC 03"
+  - "Accessory-title-only numbers with no machine product page on the cited catalogs: VSA1402UK, VSA1802UK, VSA2110UK, DVT2015, VSJ02, VSC2012EU"
+  - Bag-kit / clean-kit SKUs (-D / -CC / DSCB2402-BM) of machines already listed
+  - Wayback /model/ slugs that the archived product pages name as filters, bags, or tools (VCFF, VCFS, VFF51, V21A, V2BA, V2BC, V2CT, V2EW, V2FB, V2H7, V2UN, and similar short codes) — not complete machines
+- family: Coverage 5 AU dealer brochure + VF1515HJ OEM OCR
+  models:
+  - model: VF1515HJ
+    name: Vacmaster VF1515HJ Wet and Dry Vacuum Cleaner
+    src: vacmaster-ia-vf1515hj-ocr-20261118
+  - model: VQ1220SFD
+    name: Vacmaster VQ1220SFD
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VQ1423SWDC
+    name: Vacmaster VQ1423SWDC
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VQ1230PF
+    name: Vacmaster VQ1230PF
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VQ1530PFC
+    name: Vacmaster VQ1530PFC
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VQ1530SWD
+    name: Vacmaster VQ1530SWD
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VQ1530SWDC
+    name: Vacmaster VQ1530SWDC
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VJ1010
+    name: Vacmaster VJ1010
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VWM1218R
+    name: Vacmaster VWM1218R
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VBV1330PF
+    name: Vacmaster VBV1330PF
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: VBV1553PWD
+    name: Vacmaster VBV1553PWD
+    src: vacmaster-whiteint-au-brochure-20261118
+  - model: EAT18SH
+    name: Vacmaster EAT18SH
+    src: vacmaster-whiteint-au-brochure-20261118
+  unconfirmed:
+  - AT18D on the White International AU brochure is an unpowered ash-can accessory (collects ash when connected to the suction hose of a powered vacuum cleaner) — not a vacuum machine
+  - VBV1330 / VBV1553WD table-of-contents shortenings of listed VBV1330PF / VBV1553PWD on the same brochure (not added as separate pages; not aliased)
+  - VSJ02 / VSC2012EU appear only on live Cleva accessory/filter titles (no machine product page this run)
+  - WD18 AG+ live UK product page prints Model No. VBVB1518PF-01 (regional of listed VBVB1518PF)
+  - Wayback WD 15 20V Max recapture still prints listed DVTB2015; Orson Lite snapshot prints listed VSE2101EU; Respira Lift Off snapshot is the listed Pet SKU
+  - vacmaster.com/model/v12cc archived page is an accessory nozzle, not a complete machine
+  - Vacmaster Pro160 IA manuals are food vacuum sealers (out of scope)
+  - vacmasterfans.com DNS NXDOMAIN; au.cleva.com products.json empty; vacmastervacs.ca HTTP 423; manuals.plus / partswarehouse / Lowe's HTTP 403 — not bypassed

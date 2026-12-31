@@ -1,0 +1,105 @@
+kind: model
+id: kenmore-ds5020
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore DS5020
+model_number:
+  v: DS5020
+  src: kenmore-ds5020-manual
+  quote: 'Model/Modelo/Modèle: DS5020'
+  conf: high
+  loc: line 11
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-ds5020-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: DS5020'
+  conf: high
+region: US/CA
+variants: []
+specs:
+  power_configuration:
+    src: kenmore-ds5020-manual
+    loc: line 8
+    quote: Cordless Stick Vacuum
+    v: Cordless
+    conf: high
+  charge_time_h:
+    src: kenmore-ds5020-manual
+    loc: line 436
+    quote: '                                         NOTE: It may take up to 4-5'
+    v: 4-5
+    conf: high
+    unit: h
+    note: Allow up to this time for a fully discharged battery.
+  battery:
+    src: kenmore-ds5020-manual
+    loc: line 85
+    quote: '  is burning or smoking, such         • Use only with LB1024 battery'
+    v: LB1024
+    conf: high
+    note: Battery model specified by the guide. The order number is listed separately.
+consumables:
+- kind: filter
+  name: Exhaust Filter
+  part_number:
+    src: kenmore-ds5020-manual
+    loc: line 273
+    quote: ' Exhaust Filter          561134104      561134104'
+    v: '561134104'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-ds5020-manual
+    loc: line 274
+    quote: ' Foam Filter             561134102      561134102'
+    v: '561134102'
+    conf: high
+    note: US and Canadian columns list the same number.
+- kind: filter
+  name: Felt Filter
+  part_number:
+    src: kenmore-ds5020-manual
+    loc: line 275
+    quote: ' Felt Filter             561134103      561134103'
+    v: '561134103'
+    conf: high
+    note: US and Canadian columns list the same number.
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: kenmore-ds5020-manual
+    loc: line 276
+    quote: ' Brushroll                561134111      561134111'
+    v: '561134111'
+    conf: high
+    note: US and Canadian columns list the same number.
+- category: battery
+  name: Battery Pack
+  part_number:
+    src: kenmore-ds5020-manual
+    loc: line 281
+    quote: ' Battery Pack            561134109      561134109    1-877-531-7321 (US) /'
+    v: '561134109'
+    conf: high
+    note: US and Canadian columns list the same number.
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - Empty the dust cup after each use.
+  refs:
+  - src: kenmore-ds5020-manual
+    loc: line 623
+    quote: For the best performance, empty               receptacle. Shake the dust
+  - src: kenmore-ds5020-manual
+    loc: line 624
+    quote: the dust cup after every use                  cup to release any debris that
+inherit_from_family: false
+sources:
+- kenmore-ds5020-manual
+status: stub

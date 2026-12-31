@@ -1,0 +1,142 @@
+kind: model
+id: samsung-vr7md96514g
+brand: samsung
+family: samsung-jet-bot-combo
+name: Samsung Bespoke Jet Bot Combo VR7MD96514G
+model_number:
+  v: VR7MD96514G
+  src: samsung-uk-support-vr7md96514g
+  loc: p.1
+  quote: VR7MD96514G
+  conf: high
+  note: US listing VR7MD96514G/AA is the same machine with a regional suffix
+aliases:
+- v: VR7MD96514G/EU
+  src: samsung-uk-support-vr7md96514g
+  loc: p.1
+  quote: VR7MD96514G/EU
+  conf: high
+  note: UK/EU suffix printed on Samsung UK's own support page for this machine
+- v: VR7MD96514G/AA
+  src: samsung-us-pdp-vr7md96514g-aa
+  loc: p.1
+  quote: 'VR7MD96514G /  VR7MD96514G/AA'
+  conf: high
+  note: US regional suffix printed on Samsung's own US product page; same machine
+- v: VR7MD96****
+  src: samsung-vr9700d-manual
+  loc: p.7
+  quote: compliant to model VR7MD96****)
+  conf: high
+  note: series code printed in the manufacturer's EU English user manual; same machine as the former VR7MD96 known-number row
+- v: VR7MD96514
+  src: samsung-uk-support-vr7md96514g
+  loc: p.1
+  quote: VR7MD96514G
+  conf: high
+  note: stem of VR7MD96514G printed on Samsung UK's own support page; same cut-down as VS6700 from VS6700AL
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: samsung-us-pdp-vr7md96514g-aa
+  loc: p.1
+  quote: 'Jet Bot Combo Robot Vacuum & Mop in Satin Griege to browse reviews & explore the All-in-One Clean Station & Auto Steam features.","brand":{"@type":"Brand","name":"Samsung"},"sku":"VR7MD96514G/AA'
+  conf: high
+  note: JSON-LD Product description and sku on Samsung's own US product page
+subtype: robot_vacuum_mop
+region: UK
+variants: []
+specs:
+  weight_kg:
+    v: '4.8'
+    unit: kg
+    src: samsung-vr9700d-manual
+    loc: p.51
+    quote: 'Jet Bot Combo : 4.8 kg'
+    conf: high
+    note: body weight as printed; Clean Station is listed separately
+  dimensions:
+    v: 359 mm X 100 mm X 364 mm
+    src: samsung-vr9700d-manual
+    loc: p.51
+    quote: 'Jet Bot Combo : 359 mm X 100 mm X 364 mm'
+    conf: high
+  motor_power_w:
+    v: '70'
+    unit: W
+    src: samsung-vr9700d-manual
+    loc: p.51
+    quote: 'Jet Bot Combo : 70 W (Spot Cleaning)'
+    conf: high
+    note: spot-cleaning figure as printed
+  battery:
+    v: Lithium-ion 14.4 V / 63.36 Wh
+    src: samsung-vr9700d-manual
+    loc: p.51
+    quote: Lithium-ion 14.4 V / 63.36 Wh
+    conf: high
+  battery_wh:
+    v: '63.36'
+    unit: Wh
+    src: samsung-vr9700d-manual
+    loc: p.51
+    quote: Lithium-ion 14.4 V / 63.36 Wh
+    conf: high
+  mapping:
+    v: LiDar Location detection
+    src: samsung-vr9700d-manual
+    loc: p.51
+    quote: LiDar Location detection
+    conf: high
+  mopping:
+    v: Vacuum + Mop
+    src: samsung-vr9700d-manual
+    loc: p.26
+    quote: You can choose between the Vacuum + Mop, Vacuum, or Mop mode.
+    conf: high
+consumables:
+- kind: mop_pad
+  name: Mop
+  part_number:
+    v: VCA-RPW97
+    src: samsung-vr9700d-manual
+    loc: p.8
+    quote: the Mop’s model name (VCA-RPW97), then contact
+    conf: high
+- kind: bag
+  name: Dust Bag
+  part_number:
+    v: VCA-RDB95
+    src: samsung-vr9700d-manual
+    loc: p.8
+    quote: check the Dust Bag’s model name (VCA-RDB95),
+    conf: high
+parts: []
+issues:
+- symptom: Won't start
+  causes:
+  - cause: Battery discharged
+    fix: Place the robot on the Clean Station to charge.
+  refs:
+  - src: samsung-vr9700d-manual
+    loc: p.46
+    quote: Check if the Jet Bot Combo’s battery is discharged.
+- symptom: Poor pick-up / low suction
+  causes:
+  - cause: Full dustbin
+    fix: Empty the dustbin.
+  refs:
+  - src: samsung-vr9700d-manual
+    loc: p.46
+    quote: When there’s too much dust in the Dustbin, suction power may
+inherit_from_family: false
+accuracy: sourced
+sources:
+- samsung-vr9700d-manual
+- samsung-uk-support-vr7md96514g
+- samsung-us-pdp-vr7md96514g-aa
+- samsung-auto-vr7md96514g-aa
+- samsung-manualslib-vacuum-cleaner
+status: partial
+todo:
+- Marketing-name stubs bespoke-jet-bot-combo-* left as logged follow-ups (see reports/open-questions.md)

@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: ultenic-ac1-elite
+brand: ultenic
+name: Ultenic AC1 Elite
+model_number:
+  v: AC1 Elite
+  src: ultenic-ac1-elite-specs-20261223
+  loc: line 186
+  quote: In 2025, the Ultenic AC1 Elite stands out as one of the most versatile and efficient wet & dry vacuum cleaners on the market — ideal for anyone who wants fast, effortless vacuuming and mopping in one go.
+  conf: high
+  retrieved: '2026-12-23'
+  note: Model name as printed in a visible Ultenic blog paragraph.
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: wet & dry
+  src: ultenic-ac1-elite-specs-20261223
+  loc: line 186
+  quote: In 2025, the Ultenic AC1 Elite stands out as one of the most versatile and efficient wet & dry vacuum cleaners on the market — ideal for anyone who wants fast, effortless vacuuming and mopping in one go.
+  conf: high
+  retrieved: '2026-12-23'
+  note: The same paragraph names AC1 Elite and calls it a wet and dry vacuum.
+sources:
+- ultenic-official-store-titles
+- ultenic-manua-ls-vc
+- ultenic-ac1-elite-blog-20261223
+- ultenic-ac1-elite-specs-20261223
+- ultenic-ac1-elite-solution-20261230
+status: partial
+family: ultenic-ac1-elite-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_kg:
+    v: under 4.3
+    unit: kg
+    conf: high
+    note: Ultenic gives an upper bound for the AC1 Elite.
+    quote: The Ultenic AC1 Elite combines power, convenience, and intelligent technology in a surprisingly lightweight design. Weighing under 4.3 kg, it’s easy to maneuver, even during long cleaning sessions or in multi-level homes.
+    src: ultenic-ac1-elite-specs-20261223
+    loc: line 188
+  runtime_min:
+    v: up to 50
+    unit: min
+    conf: high
+    note: Ultenic states a maximum battery life. The article does not specify a cleaning mode.
+    quote: With up to 50 minutes of battery life, the AC1 Elite is ideal for large apartments and spacious homes. Its efficient motor maintains constant performance, even on challenging surfaces.
+    src: ultenic-ac1-elite-specs-20261223
+    loc: line 194
+  voice_notifications:
+    v: device status, active mode, or maintenance requirements
+    conf: high
+    quote: The AC1 Elite includes voice notifications that inform you of the device status, active mode, or maintenance requirements. This makes the user experience more intuitive and convenient.
+    src: ultenic-ac1-elite-specs-20261223
+    loc: line 198
+  pickup_materials:
+    v: liquids, dust, and solid debris
+    conf: high
+    quote: The AC1 Elite vacuums liquids, dust, and solid debris in a single pass. Its optimized flow system ensures uniform cleaning and significantly reduces the time you spend on household chores.
+    src: ultenic-ac1-elite-specs-20261223
+    loc: line 190
+  combined_cleaning:
+    v: vacuuming and mopping in one go
+    conf: high
+    quote: In 2025, the Ultenic AC1 Elite stands out as one of the most versatile and efficient wet & dry vacuum cleaners on the market — ideal for anyone who wants fast, effortless vacuuming and mopping in one go.
+    src: ultenic-ac1-elite-specs-20261223
+    loc: line 186
+consumables:
+- kind: floor_detergent
+  name: Floor cleaning solution
+  replacement_name:
+    v: Cleaning Solution for AC1/AC1 Elite/AC1 TriFlex Wet Dry Vacuum
+    conf: high
+    src: ultenic-ac1-elite-solution-20261230
+    loc: line 182
+    quote: The Cleaning Solution for AC1/AC1 Elite/AC1 TriFlex Wet Dry Vacuum

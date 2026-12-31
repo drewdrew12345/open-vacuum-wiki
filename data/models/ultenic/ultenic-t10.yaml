@@ -1,0 +1,125 @@
+kind: model
+tier: A
+id: ultenic-t10
+brand: ultenic
+family: ultenic-t10-family
+name: "Ultenic T10"
+model_number:
+  v: "T10"
+  src: ultenic-t10-manual-20261218
+  loc: "line 2319"
+  quote: "automaticamente l'aspirapolvere robot Ultenic T10. Collegare il cavo di alimentazione al"
+  conf: high
+  note: "Model code printed in the official user manual."
+type: robot
+type_basis:
+  v: "robot"
+  src: ultenic-t10-manual-20261218
+  loc: "line 2319"
+  quote: "automaticamente l'aspirapolvere robot Ultenic T10. Collegare il cavo di alimentazione al"
+  conf: high
+  note: "The official manual names this machine an aspirapolvere robot."
+sources:
+- ultenic-manua-ls-brand
+- ultenic-wayback-cdx-product-urls
+- ultenic-t10-manual-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Spare dust bag
+  standard_fit:
+    src: ultenic-t10-manual-20261218
+    loc: line 168
+    quote: '                                                                                                        2 x Spare Dust Bag       1 x Quick Start Guide                                                                                              1 x APP User Guide                     1 x User Manual'
+    v: Spare Dust Bag
+    conf: high
+- kind: mop_pad
+  name: Washable mop
+  standard_fit:
+    src: ultenic-t10-manual-20261218
+    loc: line 118
+    quote: '                                                                                                        1 x Spare Washable Mop   1 x Mop attachment                                                                                                 1 x Spare Side Brush              1 x Spare Hepa Filter'
+    v: Spare Washable Mop
+    conf: high
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: ultenic-t10-manual-20261218
+    loc: line 189
+    quote: '           LDS cover                                                    Charging contacts                                                                                       Pre-ﬁlter'
+    v: Pre-ﬁlter
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: ultenic-t10-manual-20261218
+    loc: line 191
+    quote: (with bumper sensor)                                                                                                                                                            Foam ﬁlter
+    v: Foam ﬁlter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: ultenic-t10-manual-20261218
+    loc: line 192
+    quote: '                                                                                                                                                                                HEPA ﬁlter'
+    v: HEPA ﬁlter
+    conf: high
+- kind: filter
+  name: Fan filter
+  standard_fit:
+    src: ultenic-t10-manual-20261218
+    loc: line 226
+    quote: '                                                                       Right wheel                                    Fan ﬁlter                                                     Dust bag'
+    v: Fan ﬁlter
+    conf: high
+specs:
+  weight_kg:
+    src: ultenic-t10-manual-20261218
+    loc: line 462
+    quote: '                               Product weight                       ≈3.6kg                                                                     · Check if the mopping attachment is correctly installed.'
+    v: '3.6'
+    conf: high
+    unit: kg
+    note: Approximate robot weight.
+  voltage_v:
+    src: ultenic-t10-manual-20261218
+    loc: line 465
+    quote: '   Robot                       Rated voltage                        14.4V'
+    v: '14.4'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: ultenic-t10-manual-20261218
+    loc: line 466
+    quote: '                               Rated power                          50W                                                                        · Make sure that the batteries in the remote have power.'
+    v: '50'
+    conf: high
+    unit: W
+    note: Rated robot power.
+  battery:
+    src: ultenic-t10-manual-20261218
+    loc: line 468
+    quote: '                               Battery capacity                     5200mAh'
+    v: '5200'
+    conf: high
+    unit: mAh
+maintenance:
+- task: Clean the primary filter
+  steps:
+  - Rinse the primary filter with water and let it dry.
+  refs:
+  - src: ultenic-t10-manual-20261218
+    loc: line 378
+    quote: '    Remove the primary ﬁlter and HEPA                  Remove the mop pad to wash and dry'
+  - src: ultenic-t10-manual-20261218
+    loc: line 379
+    quote: '    ﬁlter, wipe down the surface with a dry            in the sun.                                   Note:'
+  - src: ultenic-t10-manual-20261218
+    loc: line 380
+    quote: '    cloth or use the cleaning tool. Rinse the                                                     Do not clean the omnidirectional wheel with water.'
+  - src: ultenic-t10-manual-20261218
+    loc: line 381
+    quote: '    primary ﬁlter with water and let dry.'

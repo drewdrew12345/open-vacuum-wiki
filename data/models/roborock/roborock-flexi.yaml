@@ -1,0 +1,63 @@
+kind: model
+tier: A
+id: roborock-flexi
+brand: roborock
+name: Roborock Flexi
+model_number:
+  v: Flexi
+  src: roborock-live-flexi-20261211
+  loc: line 314
+  quote: With Roborock Flexi’s hot water self-cleaning feature, the roller is being scraped and washed in two directions with 140℉ hot water.
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+specs:
+  self_cleaning:
+    v: hot air self-drying
+    src: roborock-live-flexi-20261211
+    loc: line 316
+    quote: With Roborock Flexi’s hot air self-drying feature, complemented by the flow of 131℉ heated air, guaranteeing a hygiene and odor-free experience in 30 min.
+    conf: high
+    note: Roborock specifies a 30-minute drying cycle with 131°F air.
+listed_attributes:
+- label: Retail box Dimensions
+  value: 12.47*12.05*32.56 inches
+- label: Box Weight
+  value: 24.1 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-flexi
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Flexi
+maintenance:
+- task: Rinse the filter
+  steps:
+  - Rinse the filter under tap water at least once a month. Avoid touching the filter with your hands, brushes or sharp objects.
+  refs:
+  - src: roborock-flexi-manual-20261230
+    loc: line 98
+    quote: '  zu erfüllen, sollte zwischen diesem Gerät und                                                                      • Den Filter mindestens einmal pro Monat mit'
+  - src: roborock-flexi-manual-20261230
+    loc: line 100
+    quote: '                                                           Akku und Aufladung                                          Leitungswasser abspülen. Weitere Informationen'
+  - src: roborock-flexi-manual-20261230
+    loc: line 288
+    quote: '                                                                                                             • Den Filter nicht mit den Händen, mit Bürsten'
+  - src: roborock-flexi-manual-20261230
+    loc: line 289
+    quote: Sprachausgabe                                        Soll dieses Produkt für längere Zeit nicht                oder scharfen Gegenständen berühren, um eine
+  - src: roborock-flexi-manual-20261230
+    loc: line 290
+    quote: '                                                                                                               Beschädigung des Filters zu vermeiden.'
+sources:
+- roborock-flexi-manual-20261230
+- roborock-auto-flexi
+- roborock-auto-catalogue
+- roborock-live-flexi-20261211
+status: stub
+family: roborock-flexi-family
+inherit_from_family: false
+accuracy: sourced

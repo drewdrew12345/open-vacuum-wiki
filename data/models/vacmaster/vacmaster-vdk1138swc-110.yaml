@@ -1,0 +1,135 @@
+kind: model
+tier: A
+id: vacmaster-vdk1138swc-110
+brand: vacmaster
+name: Vacmaster WD M38 PCF | 110V M Class Dust Extractor
+model_number:
+  v: VDK1138SWC-110
+  src: vacmaster-vdk1138swc-110-oem-20261210
+  quote: Model No. VDK1138SWC-110.
+  conf: high
+  loc: line 174
+type: wet_dry
+subtype: portable
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p2
+- vacmaster-vdk1138swc-110-oem-20261210
+- vacmaster-vdk1138swc-110-guide-20261230-317
+status: stub
+family: vacmaster-vdk1138swc-110-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '38'
+    unit: L
+    src: vacmaster-vdk1138swc-110-oem-20261210
+    loc: lines 246 and 247, model line 235
+    quote: Tank Size 38L
+    conf: high
+  weight_kg:
+    v: '11.45'
+    unit: kg
+    src: vacmaster-vdk1138swc-110-oem-20261210
+    loc: lines 280 and 281, model line 235
+    quote: Weight 11.45kg
+    conf: high
+  voltage_v:
+    v: '110'
+    conf: high
+    src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 576
+    quote: Motor                                                                                    110V~ 50Hz
+    unit: V
+consumables:
+- kind: filter
+  name: Cartridge filter
+  part_number:
+    v: '951557'
+    conf: high
+    src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 418
+    quote: '     values ≥0.1 mg/                                                                No.: 951557'
+- kind: bag
+  name: Disposable bag
+  part_number:
+    v: '951558'
+    conf: high
+    src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 422
+    quote: '                                                                                    No.: 951558'
+- kind: bag
+  name: Dust bag
+  part_number:
+    v: '951559'
+    conf: high
+    src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 424
+    quote: '     Wood dusts &                                                                   No.: 951559'
+- kind: filter
+  name: Foam filter for liquids
+  standard_fit:
+    v: Foam Filter
+    conf: high
+    src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 244
+    quote: '     3 Wing Knob              14 Hose Storage Rack               25 Foam Filter'
+maintenance:
+- task: Handle the cartridge after hazardous dust
+  steps:
+  - Unplug the extractor before maintenance. After hazardous dust pickup, wear a P2 respirator when removing the cartridge. Vacmaster recommends sealing it in a bag for disposal under local rules.
+  refs:
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 474
+    quote: '       WARNING: REMOVE THE POWER CORD FROM THE POWER SUPPLY BEFORE'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 475
+    quote: '       CARRYING OUT ANY MAINTENANCE.'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 477
+    quote: '       WARNING: ALWAYS USE A P2-RESPIRATOR WHEN REMOVING THE CARTRIDGE'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 478
+    quote: '       FILTER AFTER VACUUMING HAZARDOUS DUSTS.'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 487
+    quote: IMPORTANT! After vacuuming hazardous dusts, it is recommended to dispose of the cartridge
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 488
+    quote: filter within a sealed bag and dispose of in accordance with legal regulations.
+- task: Set up for liquids
+  steps:
+  - Empty the tank and remove the dry cartridge. Cover the cage completely with the foam filter. Leave dust collection bags out for wet pickup.
+  refs:
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 453
+    quote: '     NOTE: Empty the container before wet vacuuming.'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 454
+    quote: '     1) To prepare your vacuum cleaner for wet vacuuming, release the retainer lock and remove the'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 455
+    quote: '        dry use cartridge filter.'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 456
+    quote: '     2) Carefully install the supplied foam filter over the internal filter cage ( ① ), making sure the whole'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 457
+    quote: '        cage is covered (Fig. 18).'
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 459
+    quote: '            WARNING: DO NOT USE DUST COLLECTION BAGS FOR WET VACUUMING.'
+- task: Clean the foam filter
+  steps:
+  - Wash the removed foam filter with mild soap and water. Rinse it in clean water and let it air-dry before refitting.
+  refs:
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 497
+    quote: 2. Cleaning Foam Filter
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 498
+    quote: Remove the foam filter and use a mild soap and water solution to wash and rinse with clean water
+  - src: vacmaster-vdk1138swc-110-guide-20261230-317
+    loc: line 499
+    quote: (Fig. 20). Allow filter to air dry before installing and using again.

@@ -1,0 +1,550 @@
+# Xiaomi family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: xiaomi
+note: 'Family checklist for Xiaomi / Mi floorcare (Xiaomi Inc.; MiJia ecosystem robots historically overlap Roborock). Coverage 1   (2026-11-05) used Manua.ls Xiaomi vacuum-cleaner
+  and robot-vacuum-cleaner manuals indexes plus the ManualsLib Xiaomi Vacuum Cleaner brand index (product names only). Coverage 2 (2026-11-06 EST; source retrievals 2026-11-07 UTC) adds Wayback Machine id_ copies
+  of www.mi.com Global/ES product pages (live www.mi.com and www.xiaomi.com robots.txt HTTP 403, not bypassed), a 2024 Global vacuum-cleaner product list snapshot, Home Assistant
+  Guide 2021/2023 enthusiast comparisons (names/headings only), Wikipedia recaptures (still no extra Xiaomi vacuum model numbers), Manua.ls recaptures (no new Xiaomi-branded
+  names beyond coverage 1; Roborock-branded index hits excluded), and a Vacuums R-Us brand=xiaomi API miss (empty / not_found). ManualsLib, manuals.plus, fccid.io, and www.fcc.gov
+  returned HTTP 403; CPSC RecallTitle search is robots-disallowed; Amazon 1S search HTML had parts-only titles; Wayback glob *vacuum*/*robot* CDX returned empty; Robot Vacuum
+  6 Pro / K10 had no OEM CDX this run. Roborock-, Dreame-, Jimmy-, Trouver-, and ROIDMI-branded machines belong on those brands. Accessories/filters, docks, and opaque SKU-only
+  ManualsLib pages stay unconfirmed or excluded. Every new row is a Tier C page: the model name as printed, a type only from the cited source wording (stick vs handheld from
+  wand/extension-rod/tubo wording; detachable-handheld sticks stay sticks), never a retailer or inherited spec. Existing wiki page xiaomi-robot-vacuum-s10 (B106GL) is covered
+  and not duplicated; OEM S10T is a separate product page and is now listed. Coverage 3 (2026-11-09): Wayback
+  id_ OEM product/specs pages for Dust Mite Vacuum Cleaner 2 Pro, Mijia Vacuum Cleaner 4 (F203, stick via Extension rod),
+  Truclean W10 Ultra Wet Dry Vacuum (OEM wet-dry wording; previously excluded as out of lane), and 2019 Global Mi Handheld
+  Vacuum Cleaner (stick via Extension Rod; not aliased to deferred 1C vs Mi 1C). Live www.mi.com / www.xiaomi.com robots
+  403; ManualsLib / manuals.plus / Wikipedia Special:Search / CPSC / iFixit / fcc.gov / device.report 403; Amazon 503;
+  new.mi.com / support.mi.com 599 disallow_all; python-miio vacuum.html 404; Vacuums R-Us empty. Robot Vacuum 6 Pro / K10
+  and Mijia Vacuum Cleaner 4 Pro / 4C / 4 Max had no OEM CDX/body this run.
+  Coverage 4 (2026-11-18 ET): Wayback id_ OEM Global product page for Mijia Vacuum Cleaner 4 Pro (stick via bendable
+  tube; F204 is only in page JSON inside a skipped script tag, not aliased). home.miot-spec.com (robots allow) xiaomi.vacuum
+  index adds Robot Vacuum 6 Pro plus CN-market 米家扫拖机器人 7 Max / 7C / 3 / 3C增强版 / M40 and 米家全能扫拖机器人 M30 S / M30 Pro;
+  English xiaomi.cleaner index adds Mijia Vacuum Cleaner 4 Max. Live www.mi.com / www.xiaomi.com / buy.mi.com robots or
+  HostBlocked 403 not bypassed; 6 Pro / K10 / 4C / 4 Max still had no OEM CDX; CN/GL IoT pairs of existing pages held
+  (not aliased). Discovery only; no specs taken. Coverage 5 (2026-11-21 ET): Wayback id_ OEM pages add Mijia Vacuum Cleaner 4 C (UK),
+  Mijia Wireless Wet Dry Vacuum 5 Pro (UK), Robot Vacuum-Mop 2i (India), 米家手持無線吸塵器 Lite plate SCWXCQ02ZHM (Taiwan specs;
+  distinct from SCWXCQ01RR), and 米家車用吸塵器 (Taiwan). Live www.mi.com robots 403. Global product-list HTML is client-rendered
+  with no product names. ManualsLib HTTP 403. fcc.gov robots 403. Amazon search and fccid.io Giteki hits did not add a new
+  marketing name. CN/GL pairs, K10, unsuffixed Dust Mite, H50 vs MI H50, ultra-light vs Light, and 1C combo stay held.
+  Tier C only; no specs taken.'
+sources:
+  xiaomi-manua-ls-robot-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/xiaomi
+  xiaomi-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/xiaomi
+  xiaomi-manualslib-vacuum-cleaner:
+    kind: manual_library
+    era: both
+    url: https://www.manualslib.com/brand/xiaomi/vacuum-cleaner.html
+  xiaomi-wayback-s10t-20220718:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220718155502id_/https://www.mi.com/global/product/xiaomi-robot-vacuum-s10t/
+  xiaomi-wayback-mop-2-lite-20220425:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220425045833id_/https://www.mi.com/global/product/mi-robot-vacuum-mop-2-lite/
+  xiaomi-wayback-mop-2-pro-20220317:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220317113353id_/https://www.mi.com/global/product/mi-robot-vacuum-mop-2-pro/
+  xiaomi-wayback-mop-2c-20220317:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220317120227id_/https://www.mi.com/global/product/xiaomi-robot-vacuum-mop-2c/
+  xiaomi-wayback-p30-20250917:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20250917114316id_/https://www.mi.com/global/product/xiaomi-vacuum-cleaner-p30/
+  xiaomi-wayback-h50-20260605:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20260605230526id_/https://www.mi.com/global/product/xiaomi-robot-vacuum-h50/
+  xiaomi-wayback-h50-pro-20260617:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20260617225328id_/https://www.mi.com/global/product/xiaomi-robot-vacuum-h50-pro/
+  xiaomi-wayback-6-max-20260629:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20260629181942id_/https://www.mi.com/global/product/xiaomi-robot-vacuum-6-max/
+  xiaomi-wayback-handheld-1c-es-20210415:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20210415084658id_/https://www.mi.com/es/mi-handheld-vacuum-cleaner-1c/
+  xiaomi-wayback-s60-20261006:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20261006184846id_/https://www.mi.com/global/product/xiaomi-robot-vacuum-s60/
+  xiaomi-wayback-s60-plus-20261009:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20261009154115id_/https://www.mi.com/global/product/xiaomi-robot-vacuum-s60-plus/
+  xiaomi-wayback-global-product-list-vacuum-20240508:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/web/20240508225923id_/https://www.mi.com/global/product-list/vacuum-cleaner/
+  xiaomi-ha-guide-2023:
+    kind: review_site
+    era: historic
+    url: https://home-assistant-guide.com/guide/the-many-xiaomi-robot-vacuums-compared/
+  xiaomi-ha-guide-2021:
+    kind: review_site
+    era: historic
+    url: https://home-assistant-guide.com/guide/the-many-xiaomi-robot-vacuums-compared-2021/
+  xiaomi-wp-list-of-xiaomi-products-20261107:
+    kind: encyclopedia
+    era: both
+    url: https://en.wikipedia.org/wiki/List_of_Xiaomi_products
+  xiaomi-wp-smart-home-20261107:
+    kind: encyclopedia
+    era: both
+    url: https://en.wikipedia.org/wiki/Xiaomi_Smart_Home
+  xiaomi-manua-ls-robot-vacuum-cleaners-20261107:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/robot-vacuum-cleaners/xiaomi
+  xiaomi-manua-ls-vacuum-cleaners-20261107:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/xiaomi
+  xiaomi-vacuumsrus-api-20261107:
+    kind: retailer_listing
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=xiaomi&per_page=100&page=1
+  xiaomi-wayback-dust-mite-2-pro-20261023:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20261023083016id_/https://www.mi.com/global/product/xiaomi-dust-mite-vacuum-cleaner-2-pro/
+  xiaomi-wayback-mijia-vacuum-cleaner-4-specs-20260913:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20260913093934id_/https://www.mi.com/global/product/mijia-vacuum-cleaner-4/specs/
+  xiaomi-wayback-w10ultra-20221115:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20221115020042id_/https://www.mi.com/global/product/xiaomi-truclean-w10ultra-wet-dry-vacuum/
+  xiaomi-wayback-handheld-global-20190729:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20190729215532id_/https://www.mi.com/global/mi-handheld-vacuum-cleaner/
+  xiaomi-wayback-handheld-global-specs-20210331:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20210331150631id_/https://www.mi.com/global/mi-handheld-vacuum-cleaner/specs/
+  xiaomi-wayback-mijia-vacuum-cleaner-4-pro-20260808:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20260808105745id_/https://www.mi.com/global/product/mijia-vacuum-cleaner-4-pro/
+  xiaomi-miot-spec-s-xiaomi-vacuum-20261118:
+    kind: review_site
+    era: both
+    url: https://home.miot-spec.com/s/xiaomi.vacuum
+  xiaomi-miot-spec-en-xiaomi-cleaner-20261118:
+    kind: review_site
+    era: both
+    url: https://home.miot-spec.com/en/s/xiaomi.cleaner
+  xiaomi-wayback-mijia-vacuum-cleaner-4c-20261031:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20261031074758id_/https://www.mi.com/uk/product/mijia-vacuum-cleaner-4c/
+  xiaomi-wayback-mijia-wet-dry-5-pro-20261009:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20261009024950id_/https://www.mi.com/uk/product/mijia-wireless-wet-dry-vacuum-5-pro/
+  xiaomi-wayback-robot-vacuum-mop-2i-20230415:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20230415124655id_/https://www.mi.com/in/product/xiaomi-robot-vacuum-mop-2i/
+  xiaomi-wayback-mijia-handheld-lite-specs-20200105:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20200105161418id_/https://www.mi.com/tw/mi-handheld-vacuum-cleaner-lite/specs/
+  xiaomi-wayback-mijia-car-vacuum-20261107:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20261107132318id_/https://www.mi.com/tw/product/mijia-car-vacuum-cleaner/
+families:
+- family: Xiaomi / Mi robot vacuums (S / E / X / T / 5 / 6 lines)
+  models:
+  - model: Mi Robot Vacuum
+    name: Xiaomi Mi Robot Vacuum
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum S10+
+    name: Xiaomi Robot Vacuum S10+
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum S10T
+    name: Xiaomi Robot Vacuum S10T
+    src:
+    - xiaomi-wayback-s10t-20220718
+    - xiaomi-ha-guide-2023
+    - xiaomi-wayback-global-product-list-vacuum-20240508
+  - model: Robot Vacuum S12
+    name: Xiaomi Robot Vacuum S12
+    src: xiaomi-manua-ls-robot-vacuum-cleaners
+  - model: Robot Vacuum S20
+    name: Xiaomi Robot Vacuum S20
+    src: xiaomi-manua-ls-robot-vacuum-cleaners
+  - model: Robot Vacuum S20+
+    name: Xiaomi Robot Vacuum S20+
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum S40
+    name: Xiaomi Robot Vacuum S40
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manua-ls-vacuum-cleaners
+  - model: Robot Vacuum S40C
+    name: Xiaomi Robot Vacuum S40C
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: S40 Pro
+    name: Xiaomi S40 Pro
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum S60
+    name: Xiaomi Robot Vacuum S60
+    src: xiaomi-wayback-s60-20261006
+  - model: Robot Vacuum S60+
+    name: Xiaomi Robot Vacuum S60+
+    src: xiaomi-wayback-s60-plus-20261009
+  - model: Robot Vacuum E5
+    name: Xiaomi Robot Vacuum E5
+    src: xiaomi-manua-ls-robot-vacuum-cleaners
+  - model: Robot Vacuum E10
+    name: Xiaomi Robot Vacuum E10
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum E10C
+    name: Xiaomi Robot Vacuum E10C
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum E12
+    name: Xiaomi Robot Vacuum E12
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum T12
+    name: Xiaomi Robot Vacuum T12
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum X10
+    name: Xiaomi Robot Vacuum X10
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Robot Vacuum X10+
+    name: Xiaomi Mi Robot Vacuum X10+
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum X20
+    name: Xiaomi Robot Vacuum X20
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum X20+
+    name: Xiaomi Robot Vacuum X20+
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum X20 Pro
+    name: Xiaomi Robot Vacuum X20 Pro
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum X20 Max
+    name: Xiaomi Robot Vacuum X20 Max
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum 5
+    name: Xiaomi Robot Vacuum 5
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum 5 Pro
+    name: Xiaomi Robot Vacuum 5 Pro
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum 6
+    name: Xiaomi Robot Vacuum 6
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum 6 Max
+    name: Xiaomi Robot Vacuum 6 Max
+    src: xiaomi-wayback-6-max-20260629
+  - model: Robot Vacuum 6 Pro
+    name: Xiaomi Robot Vacuum 6 Pro
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  - model: Robot Vacuum H40
+    name: Xiaomi Robot Vacuum H40
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum H50 Pro
+    name: Xiaomi Robot Vacuum H50 Pro
+    src: xiaomi-wayback-h50-pro-20260617
+  - model: Mi 1C
+    name: Xiaomi Mi 1C
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Robot STYTJ02YM
+    name: Xiaomi Mi Robot STYTJ02YM
+    src: xiaomi-manualslib-vacuum-cleaner
+  unconfirmed:
+  - Robot Vacuum X20 (C101) (ManualsLib; C101 SKU of Robot Vacuum X20 already listed)
+  - Robot Vacuum S10 / B106GL (already on wiki as xiaomi-robot-vacuum-s10; OEM S10T is a separate product page, now listed)
+  - 'Bare ManualsLib SKU product pages without a marketing name: B101GL, B101US, B102GL, B105, B108GL, B112, B206, B207, B207-LX, B402HW, BHR7969EU, BHR8828EU, C101, C102,
+    C108, C108GL-LW, C108GL-TB, C203, C203-DS, C203-LX, C305HW, CDZC108, D102GL, D106, D109GL, D205, D206, D206-MN, E101, E204, E303HW and region-suffixed duplicates'
+  - 'Short ManualsLib tokens that likely alias named robots already listed: MI S10, mi S20+, mi S40, MI X10, mi X10+, Mi X20 Max, MI X20 Pro, mi X20+, E5, S10, S12, S20, S40,
+    X10+, X20+'
+  - Mop 2 Pro / Pro 2 / W2 (ManualsLib short names; OEM Mi Robot Vacuum-Mop 2 Pro now listed separately from 2 Pro+; Pro 2 / W2 unresolved)
+  - Robot Vacuum K10 (still no OEM CDX / product-page body; not on the miot-spec xiaomi.vacuum index this run)
+  - 'CN/GL IoT pairs of already-listed Global names (miot-spec; not aliased, not added): 米家扫拖机器人 6 / 6 Pro / 6 Max / 5 / 5 Pro / H40 vs existing Robot Vacuum 6 / 6 Pro / 6 Max / 5 / 5 Pro / H40; 米家扫拖机器人 5C (ov42cn) vs H50 Pro (ov42gl); 米家扫拖机器人 4 (ov81cn) vs S40 (ov81gl); 米家扫拖机器人 M40 S (ov31cn) vs Robot Vacuum 5 (ov31gl); 米家免洗扫拖机器人 2 (c101) vs X20; 米家全能扫拖机器人 2 (c102cn) vs X20+ (c102gl); 米家全能扫拖机器人 M30 (d102ev) vs X20 Pro (d102gl)'
+  - 'Robot Vacuum H50 (Wayback OEM Global product page proves marketed Xiaomi Robot Vacuum H50 robot identity/type; distinctness from existing wiki page xiaomi-mi-h50 / MI H50, type unknown, is unproven. Not a confirmed missing or unique canonical; not aliased.)'
+- family: Mi Robot Vacuum-Mop family
+  models:
+  - model: Mi Robot Vacuum-Mop
+    name: Xiaomi Mi Robot Vacuum-Mop
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Robot Vacuum-Mop P
+    name: Xiaomi Mi Robot Vacuum-Mop P
+    src:
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Robot Vacuum-Mop Essential
+    name: Xiaomi Mi Robot Vacuum-Mop Essential
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Robot Vacuum-Mop 2
+    name: Xiaomi Mi Robot Vacuum-Mop 2
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manua-ls-robot-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Robot Vacuum-Mop 2 Lite
+    name: Xiaomi Mi Robot Vacuum-Mop 2 Lite
+    src:
+    - xiaomi-wayback-mop-2-lite-20220425
+    - xiaomi-wayback-global-product-list-vacuum-20240508
+  - model: Mi Robot Vacuum-Mop 2 Pro
+    name: Xiaomi Mi Robot Vacuum-Mop 2 Pro
+    src:
+    - xiaomi-wayback-mop-2-pro-20220317
+    - xiaomi-wayback-global-product-list-vacuum-20240508
+  - model: Mi Robot Vacuum-Mop 2 Pro+
+    name: Xiaomi Mi Robot Vacuum-Mop 2 Pro+
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Robot Vacuum-Mop 2 Ultra
+    name: Xiaomi Mi Robot Vacuum-Mop 2 Ultra
+    src: xiaomi-manua-ls-robot-vacuum-cleaners
+  - model: Robot Vacuum-Mop 2S
+    name: Xiaomi Robot Vacuum-Mop 2S
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Robot Vacuum-Mop 2C
+    name: Xiaomi Robot Vacuum-Mop 2C
+    src: xiaomi-wayback-mop-2c-20220317
+  - model: Robot Vacuum-Mop 2i
+    name: Xiaomi Robot Vacuum-Mop 2i
+    src: xiaomi-wayback-robot-vacuum-mop-2i-20230415
+  - model: STYTJ01ZHM
+    name: Xiaomi STYTJ01ZHM
+    src: xiaomi-manualslib-vacuum-cleaner
+  unconfirmed:
+  - Mi Robot Vacuum Mop (ManualsLib spacing variant of Mi Robot Vacuum-Mop; slug would collide)
+  - Mi Robot Vacuum-Mop 2 Ultra Auto-empty Station (ManualsLib / 2024 Global list; may be dock/kit rather than a distinct robot)
+  - Mi Robot Vacuum-Mop Cleaner (ManualsLib title wording; may duplicate Mi Robot Vacuum-Mop)
+  - 'Mijia 1C / Mi Robot Vacuum Mop (HA 2021: internationally sold as Mi Robot Vacuum-Mop, already listed)'
+  - Mijia G1 / Mi Robot Vacuum G1 / Mi Vacuum Robot Mop Essential (HA 2021 alternative names of Mi Robot Vacuum-Mop Essential; no independent OEM product page this run)
+  - 'Mijia All-round Sweeping Robot (HA 2023: Chinese name of Robot Vacuum X10+, already listed)'
+  - 'Mijia Dust Collection Robot (HA 2023: Chinese name of Mi Robot Vacuum-Mop 2 Ultra, already listed)'
+  - Robot Vacuum-Mop 2i Essential (comparison footnote on the 2i OEM page only; not a separate product page; not added)
+  - '米家掃拖機器人 1C / mi-robot-vacuum-mop-combo-1c (Taiwan specs; likely the existing Vacuum-Mop / Mi 1C; not added)'
+- family: Mi / Xiaomi stick and cordless vacuum cleaners (G / Light / mini)
+  models:
+  - model: Mi Vacuum Cleaner G9
+    name: Xiaomi Mi Vacuum Cleaner G9
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Vacuum Cleaner G9 Plus
+    name: Xiaomi Mi Vacuum Cleaner G9 Plus
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Vacuum Cleaner G10
+    name: Xiaomi Mi Vacuum Cleaner G10
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: G10 Plus
+    name: Xiaomi G10 Plus
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Vacuum Cleaner G11
+    name: Xiaomi Vacuum Cleaner G11
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: G20
+    name: Xiaomi G20
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Vacuum Cleaner G20 Lite
+    name: Xiaomi Vacuum Cleaner G20 Lite
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: G20 Max
+    name: Xiaomi G20 Max
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: G30 Max
+    name: Xiaomi G30 Max
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Vacuum Cleaner P30
+    name: Xiaomi Vacuum Cleaner P30
+    src: xiaomi-wayback-p30-20250917
+  - model: Mijia Vacuum Cleaner 4
+    name: Xiaomi Mijia Vacuum Cleaner 4
+    src: xiaomi-wayback-mijia-vacuum-cleaner-4-specs-20260913
+  - model: Mijia Vacuum Cleaner 4 Pro
+    name: Xiaomi Mijia Vacuum Cleaner 4 Pro
+    src: xiaomi-wayback-mijia-vacuum-cleaner-4-pro-20260808
+  - model: Mijia Vacuum Cleaner 4 Max
+    name: Xiaomi Mijia Vacuum Cleaner 4 Max
+    src: xiaomi-miot-spec-en-xiaomi-cleaner-20261118
+  - model: Mijia Vacuum Cleaner 4 C
+    name: Xiaomi Mijia Vacuum Cleaner 4 C
+    src: xiaomi-wayback-mijia-vacuum-cleaner-4c-20261031
+  - model: SCWXCQ02ZHM
+    name: Xiaomi 米家手持無線吸塵器 Lite
+    src: xiaomi-wayback-mijia-handheld-lite-specs-20200105
+  - model: Mijia Car Vacuum Cleaner
+    name: Xiaomi Mijia Car Vacuum Cleaner
+    src: xiaomi-wayback-mijia-car-vacuum-20261107
+  - model: Mi Handheld Vacuum Cleaner
+    name: Xiaomi Mi Handheld Vacuum Cleaner
+    src:
+    - xiaomi-wayback-handheld-global-20190729
+    - xiaomi-wayback-handheld-global-specs-20210331
+  - model: Mi Vacuum Cleaner Light
+    name: Xiaomi Mi Vacuum Cleaner Light
+    src: xiaomi-manua-ls-vacuum-cleaners
+  - model: Vacuum Cleaner Light
+    name: Xiaomi Vacuum Cleaner Light
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Vacuum Cleaner mini
+    name: Xiaomi Mi Vacuum Cleaner mini
+    src:
+    - xiaomi-manua-ls-vacuum-cleaners
+    - xiaomi-manualslib-vacuum-cleaner
+  - model: MI H50
+    name: Xiaomi MI H50
+    src: xiaomi-manualslib-vacuum-cleaner
+  unconfirmed:
+  - Vacuum Cleaner G20 (D205) (ManualsLib; D205 SKU of Xiaomi G20 already listed)
+  - G9 / mi G9 Plus / mi G10 / mi G10 Plus / mi G11 / mi G20 Max / MI Vacuum Cleaner G20 Lite (ManualsLib short/duplicate title forms of named G-series models)
+  - SSXCQ01XY (ManualsLib; featured next to Mi Vacuum Cleaner mini)
+  - MJWXCQ05XYHW (ManualsLib; featured next to G11)
+  - 'Mi Handheld Vacuum Cleaner 1C (Wayback OEM ES product page proves marketed Mi Handheld Vacuum Cleaner 1C identity and stick/tube type; distinctness from existing wiki page xiaomi-mi-1c / Mi 1C, type unknown, is unproven. Not a confirmed missing or unique canonical; not aliased. 2019 Global Mi Handheld Vacuum Cleaner without the 1C suffix is now listed separately.)'
+  - '米家无线吸尘器 4 Max (xiaomi.cleaner.4max) vs listed Mijia Vacuum Cleaner 4 Max (xiaomi.cleaner.g40m 海外款); CN/GL pair, not aliased. HK OEM page 2026-11-18 prints 米家無線吸塵器 4 Max on the same slug as the listed global 4 Max; still not a second page.'
+  - '米家无线吸尘器 4 Pro (xiaomi.cleaner.4pro) vs listed OEM Mijia Vacuum Cleaner 4 Pro; CN name of the same line, not aliased'
+  - 米家无线吸尘器3 基站版 (xiaomi.cleaner.wx3; dock-edition wording may be a kit; no OEM body; not added)
+  - '米家无线洗地机5 Max / 4 Max (xiaomi.mop.wx5m / wx4m; miot-spec listing only, no OEM body; not added)'
+  - 'Xiaomi 超輕量無線吸塵器 (Taiwan snapshots name only; distinctness vs Vacuum Cleaner Light and Mi Vacuum Cleaner Light unproven; not added)'
+  - '米家無線吸塵器 mini (comparison line on the car-vacuum page vs listed Mi Vacuum Cleaner mini; distinctness unproven; not added)'
+- family: Dust-mite handhelds, Truclean wet/dry, MiJia historic
+  models:
+  - model: MiJia Robot Vacuum Cleaner
+    name: Xiaomi MiJia Robot Vacuum Cleaner
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Mijia 1S
+    name: Xiaomi Mijia 1S Robot Vacuum Cleaner
+    src: xiaomi-ha-guide-2021
+  - model: Mijia 1T
+    name: Xiaomi Mijia 1T
+    src: xiaomi-ha-guide-2021
+  - model: MiJia SDJQR01RR
+    name: Xiaomi MiJia SDJQR01RR
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Mi Dust Mite Vacuum Cleaner
+    name: Xiaomi Mi Dust Mite Vacuum Cleaner
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Dust Mite Vacuum Cleaner Pro
+    name: Xiaomi Dust Mite Vacuum Cleaner Pro
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Dust Mite Vacuum Cleaner 2 Pro
+    name: Xiaomi Dust Mite Vacuum Cleaner 2 Pro
+    src: xiaomi-wayback-dust-mite-2-pro-20261023
+  - model: Truclean W20
+    name: Xiaomi Truclean W20
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Truclean W20 Wet Dry
+    name: Xiaomi Truclean W20 Wet Dry
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Truclean W10 Pro
+    name: Xiaomi Truclean W10 Pro
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Truclean W30 Pro
+    name: Xiaomi Truclean W30 Pro
+    src: xiaomi-manualslib-vacuum-cleaner
+  - model: Truclean W10 Ultra
+    name: Xiaomi Truclean W10 Ultra
+    src: xiaomi-wayback-w10ultra-20221115
+  - model: Mijia Wireless Wet Dry Vacuum 5 Pro
+    name: Xiaomi Mijia Wireless Wet Dry Vacuum 5 Pro
+    src: xiaomi-wayback-mijia-wet-dry-5-pro-20261009
+  unconfirmed:
+  - Numeric / opaque ManualsLib product ids 136589, 41722, A232-050200U-EU2, JCZ2201, JZ2202, JZ2302, MJCMY02*, MJSCXCQ*, MJST*, MJSTL, MJWXCQ03DY, OV*, PV32GL, RLE12SA, RLS5D,
+    S270RR, V2209/V2210, XMSTJQR2S, YM-W2-*
+  - Giteki / TELEC PV11GL / PV21GL / PV32GL (SKU-only regulatory codes this run; not promoted as marketing names)
+  - 'Xiaomi Dust Mite Vacuum Cleaner (Wayback OEM Global product page 20241015 proves that marketing name; distinctness from existing wiki page xiaomi-mi-dust-mite-vacuum-cleaner / Mi Dust Mite Vacuum Cleaner is unproven. Not a confirmed missing or unique canonical; not aliased.)'
+- family: Mijia China-market robots (miot-spec discovery)
+  models:
+  - model: 米家扫拖机器人 7 Max
+    name: Xiaomi 米家扫拖机器人 7 Max
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  - model: 米家扫拖机器人 7C
+    name: Xiaomi 米家扫拖机器人 7C
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  - model: xiaomi.vacuum.c104
+    name: Xiaomi 米家扫拖机器人3
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  - model: 米家扫拖机器人3C 增强版
+    name: Xiaomi 米家扫拖机器人3C 增强版
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  - model: 米家扫拖机器人 M40
+    name: Xiaomi 米家扫拖机器人 M40
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  - model: 米家全能扫拖机器人 M30 S
+    name: Xiaomi 米家全能扫拖机器人 M30 S
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  - model: 米家全能扫拖机器人M30 Pro
+    name: Xiaomi 米家全能扫拖机器人M30 Pro
+    src: xiaomi-miot-spec-s-xiaomi-vacuum-20261118
+  unconfirmed:
+  - 米家扫拖机器人 5 (pv31cn) vs existing Robot Vacuum 5 (ov31gl); same marketing number, different IoT ids; distinctness unresolved, not aliased
+excluded:
+- Roborock-branded manuals that appear under Manua.ls / ManualsLib Xiaomi indexes (Roborock S5 / S5 Max / S6 MaxV / S6 Pure / S7 / S7+ / S7 MaxV / E2 / E3 / E5 / Xiaowa E2/E3
+  / bare 'roborock') — belong on Roborock pages
+- Dreame-branded manuals under ManualsLib Xiaomi index (Dreame Bot L10 Pro / Z10 PRO, Dreame V9 / V10 / V11) — belong on Dreame pages
+- Jimmy-branded manuals under ManualsLib Xiaomi index (Jimmy H8 / JV53 Lite / JV71 / JV83 / JV85 / PW11 Pro Max) — separate Jimmy brand
+- Trouver-branded manuals under ManualsLib Xiaomi index (Trouver E20 Pro / TROUVER J20) — Dreame sub-brand
+- 'Accessories / filters / pads: Xiaomi Mi Vacuum Cleaner Light Filter (Manua.ls), Robot Vacuum E5 Mop Pad (ManualsLib)'
+- 'Non-vacuum ManualsLib hits under the Vacuum Cleaner brand index: Mi Box mini, Mi phone'
+- www.mi.com / www.xiaomi.com live product catalog (robots.txt HTTP 403 this run, not bypassed; Wayback id_ product pages used instead)
+- ManualsLib live brand index, manuals.plus, fccid.io, www.fcc.gov (HTTP 403 this run, not bypassed)
+- CPSC RecallTitle=Xiaomi search (robots Disallow)
+- Vacuums and More (no Xiaomi brand index)
+- Amazon.com Xiaomi 1S search HTML (parts-only titles, not used as whole-machine evidence)
+covered:
+  Robot Vacuum S10 / B106GL: xiaomi-robot-vacuum-s10 (existing Tier A/B page; S10T is a separate OEM product, now listed)

@@ -1,0 +1,94 @@
+kind: model
+tier: A
+id: milwaukee-m18-fpovcl
+brand: milwaukee
+family: milwaukee-m18-fpovcl-family
+name: Milwaukee M18 FPOVCL
+model_number:
+  v: M18 FPOVCL
+  src: milwaukee-m18-fpovcl-manual-20261222
+  loc: line 7
+  quote: M18 FPOVCL
+  conf: high
+type: wet_dry
+type_basis:
+  v: WET/DRY
+  src: milwaukee-m18-fpovcl-manual-20261222
+  loc: lines 7 and 8
+  quote: M18 FPOVCL
+  conf: high
+  note: model line and wet/dry form line in the operator's manual
+region: AU
+variants: []
+specs:
+  voltage_v:
+    v: '18'
+    unit: V
+    src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 162
+    quote: Volts................................................................................................................................................ 18V DC
+    conf: high
+    note: DC rating in the Australian manual.
+  battery:
+    v: M18™
+    src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 163
+    quote: Battery Type ..................................................................................................................................... M18™
+    conf: high
+  airflow_cfm:
+    v: '50'
+    unit: CFM
+    src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 165
+    quote: Air Flow.......................................................................................................................1,416 l/min (50 CFM)
+    conf: high
+  tank_capacity_gal:
+    v: '2.5'
+    unit: gal
+    src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 169
+    quote: Capacity............................................................................................................................... 9.5 L (2.5 Gal.)
+    conf: high
+    note: Milwaukee also gives the capacity as 9.5 L.
+consumables:
+- kind: filter
+  name: Wet pickup foam filter
+  replacement_name:
+    src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 250
+    quote: '   battery compartment.                                 the foam filter.'
+    v: foam filter
+    conf: high
+    note: Recommended for wet pickup.
+- kind: bag
+  name: Fleece dust bag for fine dust
+  replacement_name:
+    src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 314
+    quote: fleece dust bag to collect fine dust particles.             tools.
+    v: fleece dust bag
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the filter
+  steps:
+  - Tap dust out of the filter or rinse it with water. After rinsing, leave it to dry for 24 hours before use.
+  refs:
+  - src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 316
+    quote: bag inlet into the dust bag holder.                                          Cleaning the Filter
+  - src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 317
+    quote: '                                                             To clean the filter, tap clean, or rinse in water.'
+  - src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 318
+    quote: '                                                             NOTE: If cleaning with water, let filter dry 24 hours'
+  - src: milwaukee-m18-fpovcl-manual-20261222
+    loc: line 319
+    quote: '                                                             before using with vacuum. Replace filter if'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- milwaukee-m18-fpovcl-manual-20261222
+status: stub

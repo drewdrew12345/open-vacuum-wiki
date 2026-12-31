@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: dreame-govac-400
+brand: dreame
+family: dreame-govac-400
+name: Dreame GoVac 400
+model_number:
+  v: GoVac 400
+  src: dreame-us-govac-400-20261121
+  loc: line 662
+  quote: '13,000Pa Vormax Suction: Discover the deep and powerful cleaning of GoVac 400, featuring a remarkable 13,000Pa suction power that quickly adapts to both hard floors and carpets, easily dealing with stubborn messes and reaching into hidden corners.'
+  conf: high
+  note: body line on this model's US product page
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-us-govac-400-20261121
+  loc: page title
+  quote: Dreame GoVac 400 Robot Vacuum and Mop | Dreame US
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: 13,000
+    src: dreame-us-govac-400-20261121
+    loc: line 662
+    quote: '13,000Pa Vormax Suction: Discover the deep and powerful cleaning of GoVac 400, featuring a remarkable 13,000Pa suction power that quickly adapts to both hard floors and carpets, easily dealing with stubborn messes and reaching into hidden corners.'
+    conf: high
+    unit: Pa
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-us-govac-400-20261121
+- dreame-auto-catalogue
+status: stub
+consumables:
+- kind: bag
+  name: 3.2L dust bag
+  part_number:
+    v: '20010100000840'
+    src: dreame-gap-products-json
+    loc: store record 8884713455821, fit list
+    quote: '20010100000840'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: Dreame 3.2L Dust Bag (X/L/Aqua/Matrix Series)
+    src: dreame-gap-products-json
+    loc: store record 8884713455821, fit list
+    quote: Dreame 3.2L Dust Bag (X/L/Aqua/Matrix Series)
+    conf: high
+    note: The fit list in the product description names this model.
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001065'
+    src: dreame-gap-products-json
+    loc: store record 8884699758797, fit list
+    quote: '20010100001065'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    src: dreame-gap-products-json
+    loc: store record 8884699758797, fit list
+    quote: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    conf: high
+    note: The fit list in the product description names this model.
+- kind: mop_pad
+  name: Regular mop pads
+  part_number:
+    v: '20010100000872'
+    src: dreame-gap-products-json
+    loc: store record 8884706246861, fit list
+    quote: '20010100000872'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: Dreame Regular Mop Pads
+    src: dreame-gap-products-json
+    loc: store record 8884706246861, fit list
+    quote: Dreame Regular Mop Pads
+    conf: high
+    note: The fit list in the product description names this model.
+parts:
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Dreame TriCut Brush'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: '20010100000717'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE'

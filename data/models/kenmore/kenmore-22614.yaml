@@ -1,0 +1,46 @@
+kind: model
+tier: A
+id: kenmore-22614
+brand: kenmore
+name: Kenmore 22614
+model_number:
+  v: '22614'
+  conf: high
+  note: The Canadian product page gives 22614. The US page displays 20-22614 for the same product.
+  quote: '22614'
+  src: kenmore-22614-ca-20261224
+  loc: line 73
+type: canister
+type_basis:
+  v: Canister Vacuum
+  conf: high
+  quote: 'Model # 20-22614'
+  src: kenmore-22614-us-20261224
+  loc: lines 12 and 15
+sources:
+- kenmore-wb-kcom-canister-2018
+- kenmore-manua-ls-vc
+- kenmore-22614-us-20261224
+- kenmore-22614-ca-20261224
+status: stub
+family: kenmore-22614-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '24'
+    unit: ft
+    src: kenmore-22614-ca-20261224
+    loc: lines 127 and 128, model line 73
+    quote: Cord length 24ft
+    conf: high
+consumables:
+- kind: filter
+  name: Filter (Canada)
+  part_number:
+    v: '53296'
+    conf: high
+    src: kenmore-22614-ca-20261224
+    loc: line 161
+    quote: '53296'
+    note: Kenmore Canada labels this Filter item number on line 160.

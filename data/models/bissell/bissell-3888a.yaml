@@ -1,0 +1,84 @@
+kind: model
+tier: A
+id: bissell-3888a
+brand: bissell
+name: BISSELL Crosswave Turbo Hard Floor And Area Rug Wet Dry Vac 3888A
+model_number:
+  v: 3888A
+  src: bissell-wayback-3888a-20261121
+  quote: 3888A
+  conf: high
+  loc: line 26
+type: wet_clean
+subtype: wet_dry_hard_floor
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-3888a-20261121
+- bissell-guide-76-3ce3337f90-20261230
+status: stub
+family: bissell-3888a-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wayback-3888a-20261121
+    loc: lines 45 and 46, model line 57
+    quote: Power Cord Length 25'
+    conf: high
+  clean_tank_capacity:
+    v: '828'
+    unit: ml
+    src: bissell-wayback-3888a-20261121
+    loc: lines 69 and 70, model line 57
+    quote: Clean Tank Capacity 828 ml
+    conf: high
+  weight_lb:
+    v: '11'
+    unit: lb
+    src: bissell-wayback-3888a-20261121
+    loc: lines 76 and 77, model line 57
+    quote: Weight 11 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 306
+    quote: performance. Replace the filter every 3 months.
+    v: filter
+    conf: high
+  interval:
+    src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 306
+    quote: performance. Replace the filter every 3 months.
+    v: 3 months
+    conf: high
+maintenance:
+- task: Clean the filter after use
+  steps:
+  - Wash the filter and screen after each use with warm water and mild detergent. Dry all parts before reassembly. Replace the filter every three months.
+  refs:
+  - src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 305
+    quote: 'Important: The filter must be cleaned and dried after every use to maximize suction and'
+  - src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 306
+    quote: performance. Replace the filter every 3 months.
+  - src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 311
+    quote: ' 1. Remove and empty the dirty                 2. Hold the top of the tank                   3. Wash filter and screen'
+  - src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 312
+    quote: ' water tank following steps 1-3                near the sides of the filter and              with warm water and mild'
+  - src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 313
+    quote: ' on page 6.                                    pull up to remove.                            detergent.'
+  - src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 325
+    quote: ' 7. Wipe out the brush roll                    8. Leave all parts out to dry'
+  - src: bissell-guide-76-3ce3337f90-20261230
+    loc: line 326
+    quote: ' chamber.                                      before reassembling.'

@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: dreame-air
+brand: dreame
+name: Dreame Air
+model_number:
+  v: Air
+  src: dreame-live-air-20261211
+  loc: line 722
+  quote: Dreame Air's 3-layer filtration system is precisely engineered to fit within its ultra-slim structure—capturing fine dust and releasing cleaner air back into your home.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: dreame-live-air-20261211
+  loc: page title
+  quote: Dreame Air Cordless Stick Vacuum | Dreame US
+  conf: high
+specs:
+  filtration:
+    v: 3-layer filtration system
+    src: dreame-live-air-20261211
+    loc: line 722
+    quote: Dreame Air's 3-layer filtration system is precisely engineered to fit within its ultra-slim structure—capturing fine dust and releasing cleaner air back into your home.
+    conf: high
+  power_configuration:
+    v: Cordless
+    src: dreame-live-air-20261211
+    loc: line 745
+    quote: Product Name Dreame Air Cordless Stick Vacuum
+    conf: high
+listed_attributes:
+- label: Product Name
+  value: Dreame Air Cordless Stick Vacuum
+- label: Rated Power
+  value: 320W
+- label: Suction Power
+  value: 80AW
+- label: Main Unit Dimensions (W × L × D)
+  value: 48 × 48 × 1,005.6mm / 1.89 × 1.89 × 39.59in
+- label: Overall Dimensions (with charging base)
+  value: 288.8 × 257.9 × 1,217mm / 11.37 × 10.15 × 47.91in
+- label: Dust Cup Capacity
+  value: 0.16L
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/air-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Air
+sources:
+- dreame-auto-air
+- dreame-live-air-20261211
+status: stub
+family: dreame-air-family
+inherit_from_family: false
+accuracy: sourced

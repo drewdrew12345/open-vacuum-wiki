@@ -1,0 +1,74 @@
+kind: model
+id: eureka-new400
+brand: eureka
+family: eureka-new400-series
+name: Eureka NEW400 Wet-Dry, Wet Dry Vacuum Cleaner Cordless
+model_number:
+  v: NEW400
+  src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+  loc: line 682
+  quote: Model                                 NEW400
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '22.2'
+    unit: V
+    src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 683
+    quote: Rated Voltage                         22.2V
+    conf: high
+  motor_power_w:
+    v: '190'
+    unit: W
+    src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 684
+    quote: Rated Power                           190W
+    conf: high
+  battery:
+    v: 2500mAh
+    src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 685
+    quote: Battery Capacity                      2500mAh
+    conf: high
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '12175000093549'
+    src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 572
+    quote: '                       Filter                     12175000093549'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roll
+  part_number:
+    v: '12175000089483'
+    src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 566
+    quote: '                       Brushroll                  12175000089483'
+    conf: high
+issues: []
+maintenance:
+- task: Rinse and dry the filter
+  steps:
+  - Open the holder and take out the filter. Rinse with clean water and let it dry for 24 hours before putting it back on the float.
+  refs:
+  - src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 372
+    quote: 5. Open the filter holder, and remove the filter；
+  - src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 374
+    quote: 6. Rinse the filter with clean water and allow to dry         5.                           6.
+  - src: eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+    loc: line 376
+    quote: for 24 hours and then reinstall on the float.                                  Cartridge
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-p4-16175000a36903-v21fc5bfcx6na-new400
+status: stub

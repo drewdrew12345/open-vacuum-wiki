@@ -1,0 +1,51 @@
+kind: model
+tier: A
+id: bissell-1984
+brand: bissell
+name: BISSELL Airram Cordless Vacuum 1984
+model_number:
+  v: '1984'
+  conf: high
+  quote: Model No. 1984
+  src: bissell-wb-1984-20241010085447
+  loc: line 17
+type: stick
+sources:
+- bissell-part-1615975-20261231
+- bissell-auto-sitemap
+- bissell-wb-1984-20241010085447
+status: stub
+family: bissell-1984-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: bissell-wb-1984-20241010085447
+    loc: lines 57 and 58, model line 42
+    quote: Dirty Tank Capacity 0.6 Liters
+    conf: high
+  weight_lb:
+    v: '7.75'
+    unit: lb
+    src: bissell-wb-1984-20241010085447
+    loc: lines 60 and 61, model line 42
+    quote: Weight 7.75 lbs
+    conf: high
+  runtime_min:
+    v: '40'
+    unit: min
+    src: bissell-wb-1984-20241010085447
+    loc: lines 52 and 53, model line 42
+    quote: Run Time Up to 40 Minutes
+    conf: high
+consumables:
+- kind: filter
+  name: AirRam gray filter
+  part_number:
+    v: '1615975'
+    src: bissell-part-1615975-20261231
+    loc: line 17, part data series 1984
+    quote: Model No. 1615975
+    conf: high

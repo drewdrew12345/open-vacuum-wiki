@@ -1,0 +1,91 @@
+kind: model
+tier: A
+id: uwant-d800
+brand: uwant
+name: UWANT D800
+model_number:
+  v: D800
+  conf: high
+  quote: Muddy paw prints and spilled pet bowls leave sticky messes that a dry mop can’t handle. The D800 wet-dry vacuum handles hard floors in one pass.
+  src: uwant-d800-hard-floors-20261224
+  loc: line 193
+type: wet_clean
+type_basis:
+  v: wet-dry vacuum
+  conf: high
+  quote: Muddy paw prints and spilled pet bowls leave sticky messes that a dry mop can’t handle. The D800 wet-dry vacuum handles hard floors in one pass.
+  src: uwant-d800-hard-floors-20261224
+  loc: line 193
+sources:
+- uwant-d800-hard-floors-20261224
+- uwant-d800-corner-cleaning-20261224
+- uwant-store-replacements-20261230
+- uwant-d800-solution-20261230
+status: partial
+family: uwant-d800-family
+inherit_from_family: false
+accuracy: sourced
+subtype: wet_dry_hard_floor
+specs:
+  suction_pa:
+    v: 25,000
+    unit: Pa
+    conf: high
+    quote: Paired with 25,000Pa of suction and 32N of downward pressure, the D800 pulls up pet hair, crumbs, dirt, and everything else your floors collect throughout the day — on hardwood, tile, and low-pile carpets alike.
+    src: uwant-d800-corner-cleaning-20261224
+    loc: line 164
+    note: UWANT does not specify the suction test conditions.
+  downward_force_n:
+    v: 32
+    unit: N
+    conf: high
+    quote: Paired with 25,000Pa of suction and 32N of downward pressure, the D800 pulls up pet hair, crumbs, dirt, and everything else your floors collect throughout the day — on hardwood, tile, and low-pile carpets alike.
+    src: uwant-d800-corner-cleaning-20261224
+    loc: line 164
+    note: UWANT calls this downward pressure and gives the value in newtons, a unit of force.
+  self_cleaning:
+    v: true
+    conf: high
+    quote: The D800 completely eliminates that problem with its RGB 4D Self-Cleaning Island.
+    src: uwant-d800-corner-cleaning-20261224
+    loc: line 169
+    note: The self-cleaning cycle takes place on the dock.
+  roller_spray_holes:
+    v: 32
+    conf: high
+    quote: The D800 uses 32-microhole precision spray for even, controlled water coverage across the roller. Combined with Smart Water Adjustment — three customizable levels — you get the right amount of water for every surface.
+    src: uwant-d800-corner-cleaning-20261224
+    loc: line 182
+  water_adjustment_levels:
+    v: 3
+    conf: high
+    quote: The D800 uses 32-microhole precision spray for even, controlled water coverage across the roller. Combined with Smart Water Adjustment — three customizable levels — you get the right amount of water for every surface.
+    src: uwant-d800-corner-cleaning-20261224
+    loc: line 182
+  runtime_min:
+    v: up to 50
+    unit: min
+    conf: high
+    quote: The D800 delivers up to 50 minutes of runtime on a single charge — enough to clean a 3,200 sq ft home without stopping.
+    src: uwant-d800-corner-cleaning-20261224
+    loc: line 188
+    note: UWANT gives this maximum for a single charge without specifying the cleaning mode.
+consumables:
+- kind: filter
+  name: Filter and roller set
+  replacement_name:
+    v: UWANT Roller Brush and Filter Replacement for D100/D600/D800
+    conf: high
+    src: uwant-store-replacements-20261230
+    loc: store record 8422610600091
+    quote: UWANT Roller Brush and Filter Replacement for D100/D600/D800
+    note: Sold together with the brush roller.
+- kind: floor_detergent
+  name: Deep cleaning solution
+  replacement_name:
+    v: Deep Cleaning Solution 500ml
+    conf: high
+    src: uwant-d800-solution-20261230
+    loc: line 172
+    quote: 'Package Content: Deep Cleaning Solution 500ml*1'
+    note: UWANT lists D800 on line 173.

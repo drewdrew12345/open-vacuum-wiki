@@ -1,0 +1,63 @@
+kind: model
+id: tineco-carpet-one
+brand: tineco
+family: tineco-carpet-one-series
+name: Tineco Carpet One
+model_number:
+  v: CARPET ONE
+  src: tineco-p4-cl2043-01-02-carpet-one
+  loc: line 1
+  quote: '    CARPET ONE'
+  conf: high
+type: carpet_cleaner
+subtype: upright_extractor
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Sponge Filter
+  standard_fit:
+    src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 435
+    quote: '                                       Sponge Filter'
+    v: Sponge Filter
+    conf: high
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 979
+    quote: '                            Mesh Filter'
+    v: Mesh Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the dirty tank and filters
+  steps:
+  - After each use, wash the sponge filter and rinse the mesh filter, tank, lid and float. Clean and dry the roller, cover and nozzle as well.
+  refs:
+  - src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 928
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, filters, brush roller, brush
+  - src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 929
+    quote: '       roller cover, 2 in 1 nozzle completely after each use.'
+  - src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 987
+    quote: • Pull up the tank lid and mesh filter to empty the DWT. Use the cleaning tool to remove remaining
+  - src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 988
+    quote: '  debris. Rinse the inside of the DWT & tank lid & floater & mesh filter and place back into the'
+  - src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 1000
+    quote: Remove the DWT, take the filter out and wash it                         Reinstall.
+  - src: tineco-p4-cl2043-01-02-carpet-one
+    loc: line 1001
+    quote: after each use.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2043-01-02-carpet-one
+status: stub

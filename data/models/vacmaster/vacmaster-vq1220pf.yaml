@@ -1,0 +1,87 @@
+kind: model
+tier: A
+id: vacmaster-vq1220pf
+brand: vacmaster
+name: Vacmaster VQ1220PF
+model_number:
+  v: VQ1220PF
+  src: vacmaster-vq1220pf-manual-20261211
+  quote: '     Model Number                                                                      VQ1220PF'
+  conf: high
+  loc: line 399
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vq1220pf-manual-20261211
+specs:
+  weight_kg:
+    v: '5.2'
+    unit: kg
+    src: vacmaster-vq1220pf-manual-20261211
+    loc: line 403
+    quote: '     Net Weight                                                                             5.2 kg'
+    conf: high
+  voltage_v:
+    v: 220-240
+    unit: V
+    src: vacmaster-vq1220pf-manual-20261211
+    loc: line 400
+    quote: '     Motor                                                                        220-240V~50Hz'
+    conf: high
+    note: "Motor supply."
+  motor_power_w:
+    v: '1250'
+    unit: W
+    src: vacmaster-vq1220pf-manual-20261211
+    loc: line 401
+    quote: '     Power Input                                                                           1250W'
+    conf: high
+    note: Labeled Power Input.
+  tank_capacity_gal:
+    v: '20'
+    unit: L
+    src: vacmaster-vq1220pf-manual-20261211
+    loc: line 402
+    quote: '     Tank Volume                                                                               20L'
+    conf: high
+status: stub
+family: vacmaster-vq1220pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Filter
+  standard_fit:
+    src: vacmaster-vq1220pf-manual-20261211
+    loc: line 177
+    quote: '     1   Carry Handle         9 Blowing Port               17 Foam Filter'
+    v: Foam Filter
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vq1220pf-manual-20261211
+    loc: line 178
+    quote: '     2   Power Head          10 Power Cord Storage Hooks   18 Cartridge Filter (pre-installed)'
+    v: Cartridge Filter
+    conf: high
+- kind: bag
+  name: Dust Bag
+  standard_fit:
+    src: vacmaster-vq1220pf-manual-20261211
+    loc: line 180
+    quote: '     4   Latch               12 Extension Wand (x3)        20 Dust Bag'
+    v: Dust Bag
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vq1220pf-manual-20261211
+    loc: line 332
+    quote: '     Remove the foam filter and use a mild soap and water solution to wash and rinse with clean water'
+  - src: vacmaster-vq1220pf-manual-20261211
+    loc: line 333
+    quote: '     (Fig. 10). Allow filter to air dry before installing and using again.'

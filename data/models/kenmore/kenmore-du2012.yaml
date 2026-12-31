@@ -1,0 +1,134 @@
+kind: model
+id: kenmore-du2012
+brand: kenmore
+family: kenmore-du-series
+name: Kenmore DU2012
+model_number:
+  v: DU2012
+  src: kenmore-du2012-manual
+  quote: 'Model/Modelo: DU2012'
+  conf: high
+  loc: line 10
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-web-allergenseal-bagless-upright-vacuum
+  loc: line 103 and title
+  quote: DU2012
+  conf: high
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: kenmore-web-allergenseal-bagless-upright-vacuum
+    loc: line 160, model line 119
+    quote: Cord Length (ft.)            30'
+    conf: high
+  weight_lb:
+    v: '14'
+    unit: lb
+    src: kenmore-web-allergenseal-bagless-upright-vacuum
+    loc: line 182, model line 119
+    quote: Item Weight (lbs.)            14
+    conf: high
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    v: '561055105'
+    src: kenmore-du2012-manual
+    loc: line 173
+    quote: Foam Filter                       561055105
+    conf: high
+- kind: filter
+  name: Felt Filter
+  part_number:
+    v: '561055106'
+    src: kenmore-du2012-manual
+    loc: line 174
+    quote: Felt Filter                       561055106
+    conf: high
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    v: '561055118'
+    src: kenmore-du2012-manual
+    loc: line 175
+    quote: HEPA Media Exhaust Filter         561055118
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    v: KC28SEDCZ000
+    src: kenmore-du2012-manual
+    loc: line 176
+    quote: Belt                            KC28SEDCZ000
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean and check the filters
+  steps:
+  - Wash the foam and felt filters every three months in cold water without soap. Squeeze by hand. Let them air-dry for 24 hours before refitting. Replace worn or broken filters, or filters that no longer restore suction after cleaning.
+  - Once a year, rinse the HEPA exhaust filter with cold water only. Air-dry for 24 hours before refitting. Replace it if damaged or if cleaning fails to restore suction.
+  - Do not put the foam or felt filters in the dishwasher.
+  refs:
+  - src: kenmore-du2012-manual
+    loc: line 702
+    quote: It is recommended to clean the foam and           3. Wash with cold water only, DO NOT
+  - src: kenmore-du2012-manual
+    loc: line 703
+    quote: felt filters with cold water every three             use detergent or soap. Squeeze by hand
+  - src: kenmore-du2012-manual
+    loc: line 704
+    quote: months.                                              and allow to air dry. Allow all filters to
+  - src: kenmore-du2012-manual
+    loc: line 705
+    quote: '                                                     dry 24 hours before putting back into'
+  - src: kenmore-du2012-manual
+    loc: line 706
+    quote: 'NOTE: When the cleaning of filters no                vacuum cleaner.'
+  - src: kenmore-du2012-manual
+    loc: line 707
+    quote: longer restores vacuum cleaner suction
+  - src: kenmore-du2012-manual
+    loc: line 708
+    quote: 'to full power, or the filters are worn or         NOTE: DO NOT operate without foam'
+  - src: kenmore-du2012-manual
+    loc: line 709
+    quote: broken, replace the filters. To purchase          and felt filters installed.
+  - src: kenmore-du2012-manual
+    loc: line 739
+    quote: It is recommended to clean the HEPA                3. Wash with cold water only, DO NOT
+  - src: kenmore-du2012-manual
+    loc: line 740
+    quote: media exhaust filter with cold water every            use detergent or soap. Allow to air dry.
+  - src: kenmore-du2012-manual
+    loc: line 741
+    quote: year.                                                 Allow parts to dry 24 hours before
+  - src: kenmore-du2012-manual
+    loc: line 742
+    quote: '                                                      putting back into vacuum cleaner.'
+  - src: kenmore-du2012-manual
+    loc: line 743
+    quote: 'NOTE: When the cleaning of the filter'
+  - src: kenmore-du2012-manual
+    loc: line 744
+    quote: 'no longer restores vacuum cleaner suction          NOTE: DO NOT operate without'
+  - src: kenmore-du2012-manual
+    loc: line 745
+    quote: to full power, or the filter is worn or broken,    exhaust filter installed.
+  - src: kenmore-du2012-manual
+    loc: line 746
+    quote: replace the exhaust filter. To purchase the
+  - src: kenmore-du2012-manual
+    loc: line 711
+    quote: '                                                  DO NOT wash in the dishwasher.'
+inherit_from_family: false
+sources:
+- kenmore-du2012-manual
+- kenmore-web-allergenseal-bagless-upright-vacuum
+status: stub
+todo: []

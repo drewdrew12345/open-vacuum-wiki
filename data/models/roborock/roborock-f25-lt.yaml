@@ -1,0 +1,159 @@
+kind: model
+tier: A
+id: roborock-f25-lt
+brand: roborock
+name: Roborock F25 LT
+model_number:
+  v: F25 LT
+  src: roborock-auto-catalogue
+  loc: store record 7637389672566
+  quote: Roborock F25 LT Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry
+  src: roborock-auto-catalogue
+  loc: store record 7637389672566
+  quote: Roborock F25 LT Wet and Dry Vacuum Cleaner
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  weight_lb:
+    v: '13.67'
+    src: roborock-auto-f25-lt
+    loc: line 386, heading line 383, store record 7637389672566
+    quote: 'Robot Weight: 13.67 lbs'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: lb
+  dimensions:
+    v: 10.31*9.53*43.31 inches
+    src: roborock-auto-f25-lt
+    loc: line 387, heading line 383, store record 7637389672566
+    quote: 'Robot Dimensions: 10.31*9.53*43.31 inches'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 4000mAh
+    src: roborock-auto-f25-lt
+    loc: line 388, heading line 383, store record 7637389672566
+    quote: 'Battery Type: 4000mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '21.6'
+    conf: high
+    src: roborock-f25-lt-guide-20261230-198
+    loc: line 356
+    quote: '                                                                             21.6 V   9.26 A'
+    unit: V
+  rated_current_a:
+    v: '9.26'
+    conf: high
+    src: roborock-f25-lt-guide-20261230-198
+    loc: line 356
+    quote: '                                                                             21.6 V   9.26 A'
+    unit: A
+listed_attributes:
+- label: Retail box Dimensions
+  value: 13.23*12.20*28.78 inches
+- label: Box Weight
+  value: 18.3 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-f25-and-f25lt-wet-and-dry-vacuum-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - F25 LT
+sources:
+- roborock-auto-f25-lt
+- roborock-auto-catalogue
+- roborock-f25-lt-guide-20261230-198
+status: partial
+family: roborock-f25-lt-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: roborock-f25-lt-guide-20261230-198
+    loc: line 334
+    quote: Filter              1 month            6-12 months          power it off.                                                   the roller cap to a new roller.
+  interval:
+    v: 6-12 months
+    conf: high
+    src: roborock-f25-lt-guide-20261230-198
+    loc: line 334
+    quote: Filter              1 month            6-12 months          power it off.                                                   the roller cap to a new roller.
+- kind: filter
+  name: Washable filter
+  part_number:
+    v: RR-LW2-F25-M02
+    src: roborock-auto-catalogue
+    loc: store record 7721468723318
+    quote: RR-LW2-F25-M02
+    conf: high
+  replacement_name:
+    v: Roborock Washable Filter Replacement for F25, F25LT, F25RT, F25ACE, F25ALT, F25 ACE Combo, F25 Combo
+    src: roborock-auto-catalogue
+    loc: store record 7721468723318
+    quote: Roborock Washable Filter Replacement for F25, F25LT, F25RT, F25ACE, F25ALT, F25 ACE Combo, F25 Combo
+    conf: high
+maintenance:
+- task: Service the dirty tank filter
+  steps:
+  - Clean the filter monthly. If heavily soiled, rinse it with cold water and shake out excess water. Let it dry for at least 24 hours before refitting it.
+  - Replace the filter every 6–12 months.
+  refs:
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 328
+    quote: '                    Maintenance Replacement'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 330
+    quote: '                    Frequency   Frequency                                                                              D2-4—When you need to replace the roller,'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 334
+    quote: Filter              1 month            6-12 months          power it off.                                                   the roller cap to a new roller.
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 294
+    quote: ' C8 Drying                                                                      Maintenance Replacement                         debris on the filter. If the filter is very'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 295
+    quote: '                                                            Part                                                                dirty, rinse it with cold water and'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 297
+    quote: '                                                                                                                                shake off the remaining water.'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 304
+    quote: '                                                            Notes:                                                     • Allow at least 24 hours for the filter to dry thoroughly'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 306
+    quote: '                                                            • The frequency of replacement may vary with the             before reinstalling it.'
+- task: Maintain the roller and clean water tank
+  steps:
+  - Clean the roller and the clean water tank every 2–4 weeks. Replace the roller every 6–12 months.
+  refs:
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 328
+    quote: '                    Maintenance Replacement'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 330
+    quote: '                    Frequency   Frequency                                                                              D2-4—When you need to replace the roller,'
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 332
+    quote: Roller              2-4 weeks          6-12 months
+  - src: roborock-f25-lt-guide-20261230-198
+    loc: line 302
+    quote: '                                                            Clean tank          2-4 weeks         N/A'

@@ -1,0 +1,55 @@
+kind: model
+tier: A
+id: roborock-qrevo-pro
+brand: roborock
+family: roborock-qrevo-pro
+name: Roborock Qrevo Pro Saugroboter mit Multifunktions-Dockingstation 2.0
+model_number:
+  v: 'Qrevo Pro'
+  src: roborock-de-qrevo-pro-pdp-20261211
+  loc: 'line 367'
+  quote: 'Dürfen wir vorstellen? Hier kommt der Roborock Qrevo Pro, der dir das ultimative Reinigungserlebnis bietet! Ein Saugroboter, die jede Kante erreicht, mühelos Hindernisse umfährt und deine Böden mit dynamischer erneuter Heißwasser-Wäsche und erneutem Wischen blitzblank sauber hält.'
+  conf: high
+type: robot
+region: DE
+inherit_from_family: false
+accuracy: sourced
+sources:
+- roborock-de-qrevo-pro-pdp-20261211
+- roborock-de-qrevo-pro
+- roborock-auto-catalogue
+status: stub
+consumables:
+- kind: filter
+  name: Washable filter
+  replacement_name:
+    v: Roborock Washable Filter*2 pcs for Roborock Qrevo S, Qrevo MaxV, Qrevo Pro, Qrevo Plus, Qrevo Curv Series, Qrevo Edge Series, QV Series and Qrevo S5V
+    src: roborock-auto-catalogue
+    loc: store record 7418140590198
+    quote: Roborock Washable Filter*2 pcs for Roborock Qrevo S, Qrevo MaxV, Qrevo Pro, Qrevo Plus, Qrevo Curv Series, Qrevo Edge Series, QV Series and Qrevo S5V
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  replacement_name:
+    v: Roborock Mop Cloth*4pcs for Qrevo S5V, Qrevo, Qrevo Pro, Qrevo S, Qrevo Master, Qrevo MaxV, Qrevo Plus, Qrevo Slim, Qrevo CurvX
+    src: roborock-auto-catalogue
+    loc: store record 6868946321526
+    quote: Roborock Mop Cloth*4pcs for Qrevo S5V, Qrevo, Qrevo Pro, Qrevo S, Qrevo Master, Qrevo MaxV, Qrevo Plus, Qrevo Slim, Qrevo CurvX
+    conf: high
+parts:
+- name: Side brushes
+  category: other
+  replacement_name:
+    v: Roborock Side Brushes Replacement (2 Pieces) for Q Series/S Series/Qrevo/Qrevo S/Qrevo Pro/Qrevo Master/Qrevo Plus /Qrevo Slim
+    src: roborock-gap-products-json
+    loc: store record 6849868464246
+    quote: Roborock Side Brushes Replacement (2 Pieces) for Q Series/S Series/Qrevo/Qrevo S/Qrevo Pro/Qrevo Master/Qrevo Plus /Qrevo Slim
+    conf: high
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    src: roborock-gap-products-json
+    loc: store record 6565164089462
+    quote: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    conf: high

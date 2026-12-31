@@ -1,0 +1,161 @@
+kind: model
+tier: A
+id: shark-iz682h
+brand: shark
+family: shark-iz682h-family
+name: Shark Vertex Pro IZ682H
+model_number:
+  v: IZ682H
+  src: shark-iz682h-us-support-20261229
+  loc: line 2
+  quote: This article contains the Owner's Guide for the IZ600 Series Shark® Vertex™ Pro Lightweight Cordless Stick Vacuum.
+    This supports the following product SKUs IZ600, IZ640H, IZ641H, IZ642H, IZ661HC, IZ662H, IZ662HC, IZ682H, IZ683H,
+    IZ631H and IZ690H.
+  conf: high
+type: stick
+type_basis:
+  v: Stick
+  src: shark-iz682h-us-support-20261229
+  loc: line 2
+  quote: This article contains the Owner's Guide for the IZ600 Series Shark® Vertex™ Pro Lightweight Cordless Stick Vacuum.
+    This supports the following product SKUs IZ600, IZ640H, IZ641H, IZ642H, IZ661HC, IZ662H, IZ662HC, IZ682H, IZ683H,
+    IZ631H and IZ690H.
+  conf: high
+  note: Shark names IZ682H in the stick guide introduction.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-part-xffkiz600-20261230
+- shark-part-xbatr725-20261230
+- shark-part-855ffj362h-20261230
+- shark-iz682h-us-support-20261229
+- shark-iz600-vertex-pro-guide-20261230
+status: stub
+specs:
+  power_configuration:
+    v: Cordless
+    src: shark-iz682h-us-support-20261229
+    loc: line 2
+    quote: This article contains the Owner's Guide for the IZ600 Series Shark® Vertex™ Pro Lightweight Cordless Stick Vacuum. This supports the following product SKUs IZ600, IZ640H, IZ641H, IZ642H, IZ661HC, IZ662H, IZ662HC, IZ682H, IZ683H, IZ631H and IZ690H.
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-Motor Foam and Felt Filter Kit
+  part_number:
+    v: XFFKIZ600
+    src: shark-part-xffkiz600-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XFFKIZ600'
+    conf: high
+- kind: filter
+  name: Post-motor HEPA filter
+  standard_fit:
+    v: Post-Motor HEPA Filter
+    conf: high
+    src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 294
+    quote: '                                                                                                                    Pre-Motor Foam and Felt Filter Kit                              Post-Motor HEPA Filter'
+parts:
+- name: Soft Roller
+  category: brush_roll
+  part_number:
+    v: 855FFJ362H
+    src: shark-part-855ffj362h-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 855FFJ362H'
+    conf: high
+- name: Lithium-Ion Battery
+  category: battery
+  part_number:
+    v: XBATR725
+    src: shark-part-xbatr725-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: XBATR725'
+    conf: high
+maintenance:
+- task: Clean the filters
+  steps:
+  - Turn off the vacuum and remove the battery.
+  - Clean the pre-motor filters at least monthly and the post-motor HEPA filter at least yearly. Rinse with water only, without soap.
+  - Air-dry the filters completely. Install all of them before using the vacuum again.
+  refs:
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 375
+    quote: '        WARNING: To reduce the risk of shock and unintended operation, turn off                                          A 8" Crevice Tool                                                      A                    B                     C'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 376
+    quote: '        power and remove the Lithium Ion Power Pack battery before servicing.'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 269
+    quote: '                                                                                                                    Clean the pre-motor filters at least once a month and post-motor HEPA filter at least once a year. Tap off loose'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 267
+    quote: '                                                   1                                                         2      To clean filters, rinse them with water only. Allow all filters to air-dry completely before reinstalling to'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 268
+    quote: '                                                                                                                    prevent liquid from being drawn into electric parts.'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 273
+    quote: '                                                                                                                     IMPORTANT: DO NOT use soap when cleaning the filters. Use water only. The vacuum will not have suction if the post-motor'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 274
+    quote: '                                                                                                                     HEPA filter is not installed. Ensure that all filters are installed before using.'
+- task: Rinse the dust cup
+  steps:
+  - Switch off the vacuum and take out the battery. Press the CleanTouch dust cup release near the nozzle, then tip and lift the cup free.
+  - Rinse the inside with water. Leave the cup on its side with the lid open and let it air-dry for at least 24 hours before refitting it.
+  refs:
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 375
+    quote: '        WARNING: To reduce the risk of shock and unintended operation, turn off                                          A 8" Crevice Tool                                                      A                    B                     C'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 376
+    quote: '        power and remove the Lithium Ion Power Pack battery before servicing.'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 299
+    quote: To remove the dust cup from the handheld vacuum,         To clean the interior of the dust cup, rinse it with
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 300
+    quote: press the CleanTouch™ Dust Cup Release button near       water. Place it on its side with the lid open to air-dry
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 301
+    quote: the handheld vacuum nozzle. Tilt the dust cup and lift   for at least 24 hours before reinstalling.
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 302
+    quote: off to remove.
+- task: Clean the soft roller
+  steps:
+  - Switch off the vacuum and remove the battery. Pull the tab to take out the soft roller.
+  - Tap out loose dirt. Wipe the roller and the teeth behind it with a dry towel.
+  - If needed, hand-wash the roller in water alone. Let it air-dry completely for at least 24 hours, then push it back until it clicks.
+  refs:
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 375
+    quote: '        WARNING: To reduce the risk of shock and unintended operation, turn off                                          A 8" Crevice Tool                                                      A                    B                     C'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 376
+    quote: '        power and remove the Lithium Ion Power Pack battery before servicing.'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 324
+    quote: '                                                1   To remove Soft Roller from nozzle, pull the Soft Roller out by'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 325
+    quote: '                                                    the tab.'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 326
+    quote: '                                                2   Tap loose debris off the Soft Roller. Use a dry towel to wipe'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 327
+    quote: '                                                    the Soft Roller clean and to remove any debris caught in the'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 328
+    quote: '                                                    teeth behind the Soft Roller.'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 329
+    quote: '                                                3   Hand wash the Soft Roller as needed. Use only water, and let'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 330
+    quote: '                                                    air-dry completely, which should take at least 24 hours.'
+  - src: shark-iz600-vertex-pro-guide-20261230
+    loc: line 331
+    quote: '                                                4   Reinsert Soft Roller until you feel it click into place.'

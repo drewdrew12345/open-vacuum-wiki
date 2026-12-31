@@ -1,0 +1,70 @@
+kind: model
+id: bissell-2252
+brand: bissell
+family: bissell-cleanview
+name: BISSELL PowerGroom Swivel Pet 2252
+model_number:
+  v: '2252'
+  src: bissell-2252-ug-20261212
+  loc: line 6
+  quote: '            2252 SERIES'
+  conf: high
+type: upright
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Carbon and foam pre-motor filter
+  standard_fit:
+    src: bissell-2252-manual
+    loc: line 361
+    quote: '                                                      Remove carbon and foam filter from lid.'
+    v: carbon and foam
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-2252-manual
+    loc: line 411
+    quote: ' six (6) Phillips-head screws to remove            Check belt for wear or cuts and replace'
+    v: belt
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean and refit the filter
+  steps:
+  - Wash by hand in warm water and rinse well. Air-dry fully and place the carbon layer above the foam when refitting.
+  refs:
+  - src: bissell-2252-manual
+    loc: line 361
+    quote: '                                                      Remove carbon and foam filter from lid.'
+  - src: bissell-2252-manual
+    loc: line 362
+    quote: '      Press the Tank Release Button and pull          Hand wash in warm water and rinse well;'
+  - src: bissell-2252-manual
+    loc: line 363
+    quote: '      out to remove Dirt Tank.                        mild detergent may be used if desired.'
+  - src: bissell-2252-manual
+    loc: line 374
+    quote: '     Allow filter to air dry completely before                                 firmly until you'
+  - src: bissell-2252-manual
+    loc: line 375
+    quote: '     placing back into the tank lid. The carbon                                hear “click”.'
+  - src: bissell-2252-manual
+    loc: line 376
+    quote: '     filter should be on top of the foam filter.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- bissell-2252-manual
+- bissell-2252-ug-20261212
+status: stub
+tier: A
+type_basis:
+  v: upright
+  src: bissell-2252-ug-20261212
+  loc: lines 6 and 19
+  quote: '            2252 SERIES'
+  conf: high

@@ -1,0 +1,117 @@
+kind: model
+tier: A
+id: bissell-3930
+brand: bissell
+name: BISSELL CrossWave OmniForce Edge Multi-Surface Hard Floor Cleaner 3930
+model_number:
+  v: '3930'
+  src: bissell-wb-us-guide-3933-20261106
+  loc: line 7
+  quote: 3930, 3933, 3934 SERIES
+  conf: medium
+  note: "Series code only. Models with a suffix may differ."
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: MULTI-SURFACE HARD FLOOR CLEANER
+  src: bissell-wb-us-guide-3933-20261106
+  loc: lines 7 and 5
+  quote: 3930, 3933, 3934 SERIES
+  conf: high
+sources:
+- bissell-wb-us-guide-3933-20261106
+status: stub
+family: bissell-3930-family
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    v: Filter
+    src: bissell-wb-us-guide-3933-20261106
+    loc: line 403
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+    conf: high
+  interval:
+    v: every 3 months
+    src: bissell-wb-us-guide-3933-20261106
+    loc: line 404
+    quote: Replace filter every 3 months.
+    conf: high
+maintenance:
+- task: Run the clean-out cycle after wet cleaning only
+  steps:
+  - Empty the dirty tank. Check that solution reaches the clean-out mark in the clean tank.
+  - Dock the cleaner and press the cycle button for the 40-second rinse.
+  refs:
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 375
+    quote: For use after wet cleaning only.
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 380
+    quote: ' 1. Empty dirty tank. Ensure         2. Place the machine on the        3. Push Clean-Out Cycle'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 381
+    quote: ' solution in clean water tank        3-in-1 Docking Station.            Button to start 40-second'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 382
+    quote: ' reaches the Clean-Out Cycle                                            cycle.'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 383
+    quote: ' line.'
+- task: Wash the filter after each use
+  steps:
+  - Rinse the dirty tank and lid. Lift out the filter and wash it and the screen with warm water and mild detergent.
+  - Dry the parts for 24 hours before refitting. Replace the filter every three months.
+  refs:
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 403
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 404
+    quote: Replace filter every 3 months.
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 409
+    quote: ' 1. Empty and rinse dirty tank      2. Wash filter and screen            3. Press button to release'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 410
+    quote: ' and tank lid (pg 8). Remove        with warm water and mild             brush roll window. Pull brush'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 411
+    quote: ' filter from top of tank by         detergent. Rinse bottom of           roll tab to remove.'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 419
+    quote: ' 4. Hand wash brush roll and        5. Remove machine from dock          6. Leave all parts out to'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 420
+    quote: ' window with water and mild         to wipe out tray. Do not rinse       dry for 24 hours before'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 421
+    quote: ' detergent.                         tray under faucet to avoid           reassembling.'
+- task: Clean the roll and window
+  steps:
+  - Release the window and lift the roll out by its tab. Hand wash both with mild detergent.
+  - Wipe the dock tray without running it under the faucet. Leave the parts out for 24 hours to dry.
+  - BISSELL recommends a new roll every three months.
+  refs:
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 395
+    quote: For best results, replace brush roll every 3 months.
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 409
+    quote: ' 1. Empty and rinse dirty tank      2. Wash filter and screen            3. Press button to release'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 410
+    quote: ' and tank lid (pg 8). Remove        with warm water and mild             brush roll window. Pull brush'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 411
+    quote: ' filter from top of tank by         detergent. Rinse bottom of           roll tab to remove.'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 419
+    quote: ' 4. Hand wash brush roll and        5. Remove machine from dock          6. Leave all parts out to'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 420
+    quote: ' window with water and mild         to wipe out tray. Do not rinse       dry for 24 hours before'
+  - src: bissell-wb-us-guide-3933-20261106
+    loc: line 421
+    quote: ' detergent.                         tray under faucet to avoid           reassembling.'

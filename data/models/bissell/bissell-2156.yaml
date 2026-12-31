@@ -1,0 +1,65 @@
+kind: model
+tier: A
+id: bissell-2156
+brand: bissell
+name: BISSELL Zing 2156
+model_number:
+  v: '2156'
+  src: bissell-us-guide-2156-20261211
+  loc: line 15
+  quote: '2156'
+  conf: high
+type: canister
+sources:
+- bissell-manua-ls-vc-p1
+- bissell-us-guide-2156-20261211
+status: stub
+type_basis:
+  v: canister vacuum
+  conf: high
+  quote: '2156'
+  src: bissell-us-guide-2156-20261211
+  loc: lines 15 and 28
+family: bissell-2156-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: bissell-us-guide-2156-20261211
+    loc: line 554
+    quote: '                                                 EN-Pre-Motor Filter (not shown)'
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-motor filter
+  standard_fit:
+    src: bissell-us-guide-2156-20261211
+    loc: line 592
+    quote: '                                             EN-Post-Motor Filter'
+    v: Post-Motor Filter
+    conf: high
+maintenance:
+- task: Rinse the filters
+  steps:
+  - Switch off the vacuum and unplug it. Remove and rinse the dirty pre-motor and post-motor filters. The diagrams on pages 13 and 14 show a 24-hour drying period. Refit only when dry.
+  refs:
+  - src: bissell-us-guide-2156-20261211
+    loc: line 695
+    quote: '                                                  EN - To reduce the risk of electric shock, turn power switch off and disconnect plug'
+  - src: bissell-us-guide-2156-20261211
+    loc: line 696
+    quote: '                                                  fromelectrical outlet before performing maintenance or troubleshooting checks. / ES -'
+  - src: bissell-us-guide-2156-20261211
+    loc: line 708
+    quote: '                    EN - Filters are dirty.                              EN - Remove and rinse pre-motor and post-motor filters. Allow enough time'
+  - src: bissell-us-guide-2156-20261211
+    loc: line 709
+    quote: '                    ES - Los filtros están sucios.                       for them to dry properly before reinserting.'
+  - src: bissell-us-guide-2156-20261211
+    loc: line 654
+    quote: '                               24'
+  - src: bissell-us-guide-2156-20261211
+    loc: line 681
+    quote: '                                                    24'

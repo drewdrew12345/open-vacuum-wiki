@@ -1,0 +1,20 @@
+# Manufacturer PDFs are cached locally for verification only. Never commit or rehost them.
+cache/
+site/out/
+__pycache__/
+cache/pdf/*.lock
+data/sources.yaml.lock
+data/sources/.lock
+reports/model-gaps.json
+reports/unlicensed-images.md
+reports/validation.json
+reports/spot-check.md
+reports/model-gaps.md
+
+# Picture and document files are not kept in this repository; data/assets-manifest.json records hashes and sizes.
+site/static/img/
+/img/
+/docs/
+*.pdf
+.wrangler/
+node_modules/

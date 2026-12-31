@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: eureka-br7
+brand: eureka
+family: eureka-br7-family
+name: Eureka BR7 Elite
+model_number:
+  v: BR7
+  src: eureka-uk-br7-pdp-20261211
+  loc: line 36
+  quote: Eureka BR7 Cordless Stick Vacuums,350W Power Motor for Multi-Surfaces Cleaning,Lightweight 1.5kg Vacuum Cleaner With Rechargeable Battery
+  conf: high
+type: stick
+type_basis:
+  v: Cordless Stick Vacuums
+  src: eureka-uk-br7-pdp-20261211
+  loc: line 36
+  quote: Eureka BR7 Cordless Stick Vacuums,350W Power Motor for Multi-Surfaces Cleaning,Lightweight 1.5kg Vacuum Cleaner With Rechargeable Battery
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-wayback-uk-br7-pdp-20230204-obs-20261106
+- eureka-uk-br7-pdp-20261211
+specs:
+  weight_kg:
+    v: '2.6'
+    unit: kg
+    src: eureka-wayback-uk-br7-pdp-20230204-obs-20261106
+    loc: lines 68 and 69, model line 66
+    quote: Product Weight 2.6kg
+    conf: high
+    note: "Eureka’s UK weights differ. The specifications give 2.6 kg, but the later product title says 1.5 kg."
+  motor_power_w:
+    v: '350'
+    unit: W
+    src: eureka-uk-br7-pdp-20261211
+    loc: line 56
+    quote: 'The Eureka BR7 is equipped with a 350W BLDC motor cordless vacuum cleaner, which can generate up to 19KPa of strong suction, effectively cleaning most types of mess'
+    conf: high
+  voltage_v:
+    v: "25.9"
+    unit: V
+    src: eureka-uk-br7-pdp-20261211
+    loc: line 76
+    quote: "25.9V"
+    conf: high
+  sound_dba:
+    v: "78"
+    unit: dBA
+    src: eureka-uk-br7-pdp-20261211
+    loc: line 44
+    quote: "350W BLDC motor, up to 19KPa of strong suction, effectively cleaning carpets and hard floors, noiselessly 78dBA"
+    conf: high
+  dust_cup_capacity:
+    v: '0.35'
+    unit: L
+    src: eureka-wayback-uk-br7-pdp-20230204-obs-20261106
+    loc: lines 79 and 80, model line 66
+    quote: Dust Cup Capacity 0.35L
+    conf: high
+status: stub

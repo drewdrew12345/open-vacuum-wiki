@@ -1,0 +1,114 @@
+kind: model
+tier: A
+id: hoover-ch53010
+brand: hoover
+name: Hoover Commercial Task Vac CH53010
+model_number:
+  v: CH53010
+  conf: high
+  src: hoover-ch53010-sheet-20261230
+  loc: line 1
+  quote: '    CH53010'
+type: upright
+sources:
+- hoover-auto-parts
+- hoover-ch53010-sheet-20261230
+status: stub
+accuracy: sourced
+specs:
+  weight_lb:
+    v: 15
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 13
+    quote: Maintainence Required Indicator Light                        PRODUCT WEIGHT          15.00 lbs.
+    unit: lb
+    note: "Vacuum only, excluding packaging."
+  voltage_v:
+    v: 120
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 14
+    quote: See when filter, bag or brushroll needs servicing            MOTOR                   12.0 Amps / 120 Volts
+    unit: V
+  motor_current_a:
+    v: 12
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 14
+    quote: See when filter, bag or brushroll needs servicing            MOTOR                   12.0 Amps / 120 Volts
+    unit: A
+  hose_length_ft:
+    v: 8
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 16
+    quote: Easy Change Brushroll and Belt System                        HOSE                    8’ Stretch
+    unit: ft
+  hose_type:
+    v: Stretch
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 16
+    quote: Easy Change Brushroll and Belt System                        HOSE                    8’ Stretch
+  brush_roll_design:
+    v: Dual Bristle Row with Ball Bearing
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 17
+    quote: 'Less time spent on maintenance                               BRUSH ROLL              Dual Bristle Row with Ball Bearing: Baseboard Cleaning Bristles'
+  cord_length_ft:
+    v: 35
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 21
+    quote: A long-term clean that saves time and money                  CORD LENGTH             35 ft 3-Wire, SJT; High Visibility
+    unit: ft
+  cord_design:
+    v: 3-Wire, SJT
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 21
+    quote: A long-term clean that saves time and money                  CORD LENGTH             35 ft 3-Wire, SJT; High Visibility
+  cleaning_width_in:
+    v: 14
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 30
+    quote: Cleaning Accessory Pack                                                              14 IN
+    unit: in
+    note: "Width of the cleaning path."
+  filtration:
+    v: HEPA
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 11
+    quote: Traps 99.97% of dirt, dust and pollens down to 0.3 microns   FILTRATION              HEPA
+consumables:
+- kind: filter
+  name: HEPA media filter
+  part_number:
+    v: '440013493'
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301651796119
+    quote: '440013493'
+    conf: high
+  replacement_name:
+    v: Exhaust Hepa Filter - Fits CH53010
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6301651796119
+    quote: Exhaust Hepa Filter - Fits CH53010
+    conf: high
+  standard_fit:
+    v: Filter made with HEPA Media
+    conf: high
+    src: hoover-ch53010-sheet-20261230
+    loc: line 10
+    quote: Filter made with HEPA Media                                  HOOVER® TASK VAC BAGLESS UPRIGHT VACUUM CLEANER
+type_basis:
+  v: UPRIGHT
+  conf: high
+  src: hoover-ch53010-sheet-20261230
+  loc: lines 1 and 4
+  quote: '    CH53010'
+family: hoover-ch53010-family

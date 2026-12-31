@@ -1,0 +1,123 @@
+kind: model
+tier: A
+id: karcher-1-098-323-0
+brand: karcher
+name: Kärcher WD 1s Classic *KAP 1.098-323.0
+model_number:
+  v: 1.098-323.0
+  src: karcher-pi-1098-3230-20261218
+  loc: line 51
+  quote: 1.098-323.0
+  conf: high
+  retrieved: '2026-12-18'
+type: wet_dry
+type_basis:
+  v: wet and dry
+  src: karcher-pi-1098-3230-20261218
+  loc: lines 51 and 41
+  quote: 1.098-323.0
+  conf: high
+  retrieved: '2026-12-18'
+  note: The feature list says this vacuum picks up wet and dry dirt.
+sources:
+- karcher-pi-1098-3230-20261218
+- karcher-pi-10983230-en-20261211
+status: partial
+family: karcher-1-098-323-0-family
+inherit_from_family: false
+accuracy: sourced
+region: INT
+specs:
+  motor_power_w:
+    v: 1300
+    unit: W
+    src: karcher-pi-1098-3230-20261218
+    loc: line 13
+    quote: 'Rated input power            W       1300                          Quantity of suction tubes: 2 Piece(s)'
+    conf: high
+    retrieved: '2026-12-18'
+    note: "Rated input power."
+  tank_capacity_gal:
+    v: 18
+    unit: l
+    src: karcher-pi-1098-3230-20261218
+    loc: line 20
+    quote: 'Container capacity           l       18                            Suction tubes nominal width: 35 mm'
+    conf: high
+    retrieved: '2026-12-18'
+  cord_length_ft:
+    v: 5
+    unit: m
+    src: karcher-pi-1098-3230-20261218
+    loc: line 22
+    quote: 'Power cable                  m       5                             Wet and dry floor nozzle: clips'
+    conf: high
+    retrieved: '2026-12-18'
+  voltage_v:
+    v: 220 - 240
+    unit: V
+    src: karcher-pi-1098-3230-20261218
+    loc: line 24
+    quote: Voltage                      V       220 – 240                     Crevice nozzle
+    conf: high
+    retrieved: '2026-12-18'
+    note: "Mains voltage."
+  sound_dba:
+    v: 76
+    unit: dB(A)
+    src: karcher-pi-1098-3230-20261218
+    loc: line 26
+    quote: 'Sound pressure level         dB(A)   76                            Foam filter: 1 Piece(s)'
+    conf: high
+    retrieved: '2026-12-18'
+    note: "Sound pressure level."
+  weight_kg:
+    v: 4.7
+    unit: kg
+    src: karcher-pi-1098-3230-20261218
+    loc: line 27
+    quote: 'Weight without accessories   kg      4.7                           Textile filter bag: 1 Piece(s)'
+    conf: high
+    retrieved: '2026-12-18'
+    note: "Without accessories."
+  dimensions:
+    v: 398.6 × 398.6 × 518.8
+    unit: mm
+    src: karcher-pi-1098-3230-20261218
+    loc: line 29
+    quote: Dimensions (L × W × H)       mm      398.6 × 398.6 × 518.8
+    conf: high
+    retrieved: '2026-12-18'
+consumables:
+- kind: bag
+  name: Paper filter bag
+  standard_fit:
+    src: karcher-pi-10983230-en-20261211
+    loc: line 25
+    quote: 'Frequency                    Hz      50 – 60                       Number of paper filter bags: 1 Piece(s)'
+    v: paper filter bags
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: karcher-pi-10983230-en-20261211
+    loc: line 26
+    quote: 'Sound pressure level         dB(A)   76                            Foam filter: 1 Piece(s)'
+    v: Foam filter
+    conf: high
+- kind: bag
+  name: Textile filter bag
+  standard_fit:
+    src: karcher-pi-10983230-en-20261211
+    loc: line 27
+    quote: 'Weight without accessories   kg      4.7                           Textile filter bag: 1 Piece(s)'
+    v: Textile filter bag
+    conf: high
+- kind: filter
+  name: KFI 1310 cartridge filter
+  part_number:
+    src: karcher-pi-10983230-en-20261211
+    loc: line 64
+    quote: 'Cartridge filter KFI 1310            1 2.863-327.0   Reliable quality for superior filter performance: the fleece cartridge filter for WD 1 / WD 1 Classic   '
+    v: 2.863-327.0
+    conf: high

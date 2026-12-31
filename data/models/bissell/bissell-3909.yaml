@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: bissell-3909
+brand: bissell
+name: BISSELL Little Green Pet Pro Portable Carpet Cleaner 3909
+model_number:
+  src: bissell-wb-us-guide-3908-20261106
+  loc: line 4
+  quote: MODELS 3908, 3909
+  v: '3909'
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wayback-3909-20260712
+  loc: line 25 and title
+  quote: '3909'
+  conf: high
+subtype: portable_spot
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-3909-20260712
+- bissell-wb-us-guide-3908-20261106
+status: stub
+family: bissell-3909-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '15'
+    unit: ft
+    src: bissell-wayback-3909-20260712
+    loc: lines 42 and 43, model line 52
+    quote: Power Cord Length 15'
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: bissell-wayback-3909-20260712
+    loc: lines 46 and 47, model line 52
+    quote: Hose Length 5'
+    conf: high
+  dirty_tank_capacity:
+    v: '48'
+    unit: oz
+    src: bissell-wayback-3909-20260712
+    loc: lines 60 and 61, model line 52
+    quote: Dirty Tank Capacity 48 oz
+    conf: high
+  clean_tank_capacity:
+    v: '64'
+    unit: oz
+    src: bissell-wayback-3909-20260712
+    loc: lines 62 and 63, model line 52
+    quote: Clean Tank Capacity 64 oz
+    conf: high
+  weight_lb:
+    v: '11'
+    unit: lb
+    src: bissell-wayback-3909-20260712
+    loc: lines 72 and 73, model line 52
+    quote: Weight 11 lbs
+    conf: high
+maintenance:
+- task: Empty the tank after use
+  steps:
+  - Empty the dirty water tank after cleaning. To remove a tool, press the button above the hose grip and pull straight out without twisting.
+  refs:
+  - src: bissell-wb-us-guide-3908-20261106
+    loc: line 264
+    quote: ' 1. Be sure to empty dirty water   2. To disconnect tools, push      3. Remove tool lens.'
+  - src: bissell-wb-us-guide-3908-20261106
+    loc: line 265
+    quote: ' tank after use (see above).       down on button above hose'
+  - src: bissell-wb-us-guide-3908-20261106
+    loc: line 266
+    quote: '                                   grip and pull straight off. (Do'
+  - src: bissell-wb-us-guide-3908-20261106
+    loc: line 267
+    quote: '                                   NOT twist tool to remove it.)'

@@ -1,0 +1,97 @@
+kind: model
+tier: A
+id: numatic-rsav130
+brand: numatic
+name: Numatic RSAV130
+model_number:
+  v: RSAV130
+  src: numatic-live-rsav130-20261211
+  loc: line 130
+  quote: Designed to clean aircraft and clean them well, the RSAV130 is built to last with tough construction and an exacting 400Hz standard of operation, suitable for most aircraft power supply systems.
+  conf: high
+type: backpack
+region: UK/EU
+specs:
+  weight_kg:
+    v: '7.38'
+    unit: kg
+    src: numatic-live-rsav130-20261211
+    loc: line 148
+    quote: 'Weight      7.38 kg'
+    conf: high
+  dimensions:
+    v: '250 mm x 360 mm x 440 mm'
+    src: numatic-live-rsav130-20261211
+    loc: line 151
+    quote: 'Dimensions      250 mm x 360 mm x 440 mm'
+    conf: high
+  bag_capacity:
+    v: '6'
+    unit: L
+    src: numatic-live-rsav130-20261211
+    loc: line 146
+    quote: 'Capacity      6 L'
+    conf: high
+  airflow_ls:
+    v: '42'
+    unit: l/s
+    src: numatic-auto-rsav130
+    loc: line 150, model line 128
+    quote: Airflow      42 l/s
+    conf: high
+  cord_length_ft:
+    v: '18.2'
+    unit: m
+    src: numatic-auto-rsav130
+    loc: line 147, model line 128
+    quote: Power Cord      18.2 m
+    conf: high
+listed_attributes:
+- label: Cleaning Range
+  value: 43.2 m
+- label: Power
+  value: 110V AC 400Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 960 W
+- label: Weight Without Accessories
+  value: 6.3 kg
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/rsav130/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - RSAV130
+sources:
+- numatic-auto-rsav130
+- numatic-live-rsav130-20261211
+status: stub
+family: numatic-rsav130-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1AH
+    quote: NVM-1AH HepaFlo Filter Bags
+    src: numatic-auto-rsav130
+    loc: accessory card 1198
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604011'
+    quote: '604011'
+    src: numatic-auto-rsav130
+    loc: accessory card 1198
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-1AH HepaFlo Filter Bags
+    quote: NVM-1AH HepaFlo Filter Bags
+    src: numatic-auto-rsav130
+    loc: accessory card 1198
+    conf: high
+    note: "Available accessory."

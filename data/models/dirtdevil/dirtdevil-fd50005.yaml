@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: dirtdevil-fd50005
+brand: dirtdevil
+name: Dirt Devil Quick & Light Carpet Washer FD50005
+model_number:
+  v: 'FD50005'
+  src: dirtdevil-live-fd50005-20261211
+  loc: line 84
+  quote: 'Model #:FD50005'
+  conf: high
+type: carpet_cleaner
+subtype: upright_extractor
+region: US
+specs:
+  weight_lb:
+    v: '11.75'
+    unit: lb
+    src: dirtdevil-auto-fd50005
+    loc: line 116, model line 95
+    quote: Cord Length 20 Ft   Weight 11.75 Lbs
+    conf: high
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: dirtdevil-auto-fd50005
+    loc: line 116, model line 95
+    quote: Cord Length 20 Ft   Weight 11.75 Lbs
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/quick-light-trade-carpet-washer
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FD50005
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-fd50005
+- dirtdevil-live-fd50005-20261211
+status: stub
+family: dirtdevil-fd50005-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Float cage seal
+  category: seal
+  part_number:
+    v: '1700760600'
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095974957222, fit list
+    quote: '1700760600'
+    conf: high
+  notes: 'Store title: Dw Float Cage Seal'

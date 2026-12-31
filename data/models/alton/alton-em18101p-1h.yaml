@@ -1,0 +1,115 @@
+kind: model
+tier: A
+id: alton-em18101p-1h
+brand: alton
+name: "Alton EM18101P-1H"
+model_number:
+  v: "EM18101P-1H"
+  src: alton-em18101p-1h-manual-20261213
+  loc: line 238
+  quote: " Model            EM18101P-1H"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "Model number as printed in the manufacturer's manual."
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: alton-em18101p-1h-manual-20261213
+  loc: lines 238 and 2
+  quote: " Model            EM18101P-1H"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "The manual cover names this machine a wet/dry vacuum."
+sources:
+- alton-em18101p-1h-manual-20261213
+status: stub
+family: alton-em18101p-1h-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 1
+    unit: gal
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 239
+    quote: " Tank Capacity 1 Gallon"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Tank capacity from the English specification row."
+  motor_current_a:
+    v: 5
+    unit: A
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 240
+    quote: " Power            120 V / 60 Hz / 5 A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Motor current from the English power row."
+  voltage_v:
+    v: 120
+    unit: V
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 240
+    quote: " Power            120 V / 60 Hz / 5 A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Supply voltage from the English power row."
+  hose_diameter:
+    v: "1-1/4"
+    unit: in
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 242
+    quote: " Hose             1-1/4 in. x 4 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose diameter from the English hose row."
+  hose_length_ft:
+    v: 4
+    unit: ft
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 242
+    quote: " Hose             1-1/4 in. x 4 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose length from the English hose row."
+  cord_length_ft:
+    v: 6
+    unit: ft
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 243
+    quote: " Power cord       SJTW18AWG / 6 ft. Length"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Power-cord length from the English power-cord row. The extension-cord gauge table is not this cord."
+consumables:
+- kind: filter
+  name: Foam filter
+  part_number:
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 77
+    quote: 10 Foam filter (20-1200A) - For wet pick up                  and/or serious injury.
+    v: 20-1200A
+    conf: high
+- kind: filter
+  name: Reusable dry filter with clamp ring
+  part_number:
+    src: alton-em18101p-1h-manual-20261213
+    loc: line 78
+    quote: '11 Reusable dry filter with clamp ring (20-1100)             WARNING: To reduce the risk of injury, read the'
+    v: 20-1100
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Wash with water and mild soap. Let the filter dry completely for about 24 hours before reinstalling it.
+  refs:
+  - src: alton-em18101p-1h-manual-20261213
+    loc: line 379
+    quote: ' vary with the rate of pickup.                                1. Wash foam filter with water and mild soap.'
+  - src: alton-em18101p-1h-manual-20261213
+    loc: line 380
+    quote: '                                                              2. Dry completely (approximately 24 hours) and'
+  - src: alton-em18101p-1h-manual-20261213
+    loc: line 381
+    quote: '                                                                 re-install.'

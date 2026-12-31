@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: eufy-robovac-g32-pro
+brand: eufy
+name: eufy RoboVac G32 Pro
+model_number:
+  v: T2259
+  src: eufy-robovac-g32-pro-manual-en
+  loc: line 7
+  quote: T2259 51005003386   V01
+  conf: high
+type: robot
+type_basis:
+  quote: T2259 51005003386   V01
+  src: eufy-robovac-g32-pro-manual-en
+  loc: lines 7 and 543
+  v: robot
+  conf: high
+sources:
+- eufy-robovac-g32-pro-manual-en
+specs:
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: eufy-robovac-g32-pro-manual-en
+    loc: line 972
+    quote: '                            Battery Voltage                       14.4 V'
+    conf: high
+  motor_power_w:
+    v: '40'
+    unit: W
+    src: eufy-robovac-g32-pro-manual-en
+    loc: line 973
+    quote: '                            Power Consumption                     40 W'
+    conf: high
+  battery:
+    v: '2600'
+    unit: mAh
+    src: eufy-robovac-g32-pro-manual-en
+    loc: line 976
+    quote: '                                                                  Li-ion 2600 mAh'
+    conf: high
+  bin_capacity:
+    v: '600'
+    unit: ml
+    src: eufy-robovac-g32-pro-manual-en
+    loc: line 977
+    quote: '                            Dust Collector Capacity               600ml'
+    conf: high
+  runtime_min:
+    v: '100'
+    unit: min
+    src: eufy-robovac-g32-pro-manual-en
+    loc: line 978
+    quote: '                            Cleaning Time                         Max. 100 mins'
+    conf: high
+status: stub
+family: eufy-robovac-g32-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust collector filter
+  standard_fit:
+    src: eufy-robovac-g32-pro-manual-en
+    loc: line 648
+    quote: '          Filter             Once every week                    After every 50 rounds of'
+    v: Filter
+    conf: high
+maintenance:
+- task: Clean the filter
+  steps:
+  - Clean the filter every week, increasing to twice a week in homes with pets. Replace it after 50 cleaning rounds. Clean the rolling brush weekly and replace it every six to twelve months.
+  refs:
+  - src: eufy-robovac-g32-pro-manual-en
+    loc: line 648
+    quote: '          Filter             Once every week                    After every 50 rounds of'
+  - src: eufy-robovac-g32-pro-manual-en
+    loc: line 649
+    quote: '                             (Twice a week if you have a pet) cleaning'
+  - src: eufy-robovac-g32-pro-manual-en
+    loc: line 652
+    quote: '          Rolling Brush      Once every week                    Every 6-12 months'

@@ -1,0 +1,77 @@
+kind: model
+tier: A
+id: armor-all-aa255w
+brand: armor-all
+name: Armor All AA255W
+model_number:
+  v: AA255W
+  src: armor-all-aa255w-manual-20261213
+  loc: line 15
+  quote: '                                         AA255W'
+  conf: high
+  retrieved: '2026-12-13'
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: armor-all-aa255w-manual-20261213
+  loc: lines 15 and 1
+  quote: '                                         AA255W'
+  conf: high
+  retrieved: '2026-12-13'
+specs:
+  tank_capacity_gal:
+    v: '2.5'
+    unit: gal
+    src: armor-all-aa255w-manual-20261213
+    loc: line 13
+    quote: '                                   2.5 Gal / 10 L'
+    conf: high
+    note: Nominal size on the manual cover.
+  filter_types:
+    v: foam sleeve filter
+    src: armor-all-aa255w-manual-20261213
+    loc: line 299
+    quote: 2. Remove reusable cloth filter, then carefully install the foam sleeve filter over the filter cage and place the
+    conf: high
+    note: The manual also identifies a reusable cloth filter.
+  blower:
+    v: blowing capabilities
+    src: armor-all-aa255w-manual-20261213
+    loc: line 325
+    quote: This Wet/Dry Vac has blowing capabilities only when the hose is inserted into the blowing port. To use the
+    conf: high
+    note: Connect the hose to the blowing port.
+sources:
+- armor-all-amazon-b00y5bx674-20261202
+- armor-all-aa255w-manual-20261213
+- armor-all-aa255w-parts-pf9-20261229
+status: stub
+family: armor-all-aa255w-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: V2CFF fine dust cartridge filter
+  part_number:
+    v: '551091108'
+    src: armor-all-aa255w-parts-pf9-20261229
+    loc: line 153
+    quote: Model# V2CFF / Part# 551091108
+    conf: high
+maintenance:
+- task: Wash the reusable cloth filter
+  steps:
+  - Away from living areas, tap or brush dirt off gently. Wash with mild soap and water, rinse with clean water and let the filter air-dry for 24 hours before refitting.
+  refs:
+  - src: armor-all-aa255w-manual-20261213
+    loc: line 386
+    quote: 2. Carefully remove the reusable cloth filter from the filter cage. (fig.4) Clean the filter by gently tapping or
+  - src: armor-all-aa255w-manual-20261213
+    loc: line 387
+    quote: '   brushing dirt off. Cleaning should not be done indoors in living areas.'
+  - src: armor-all-aa255w-manual-20261213
+    loc: line 388
+    quote: 3. Use a mild soap and water solution to wash reusable cloth filter and rinse with clean water. (fig.5)
+  - src: armor-all-aa255w-manual-20261213
+    loc: line 389
+    quote: 4. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

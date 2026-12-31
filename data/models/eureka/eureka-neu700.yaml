@@ -1,0 +1,74 @@
+kind: model
+tier: B
+id: eureka-neu700
+brand: eureka
+name: Eureka Innova Upright NEU700– Deep-Clean Upright Vacuum with Hair Eliminator Brush
+model_number:
+  v: NEU700
+  src: eureka-auto-neu700
+  loc: line 194
+  quote: NEU700
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: upright
+type_basis:
+  v: Upright
+  src: eureka-auto-neu700
+  loc: line 194 and title
+  quote: NEU700
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 12.5"x13"x44"
+    src: eureka-auto-neu700
+    loc: lines 197 and 198, model line 194
+    quote: Product Dimensions 12.5"x13"x44"
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '16.5'
+    unit: lb
+    src: eureka-auto-neu700
+    loc: lines 199 and 200, model line 194
+    quote: Product Weight 16.5 lbs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '2.3'
+    unit: L
+    src: eureka-auto-neu700
+    loc: lines 209 and 210, model line 194
+    quote: Dust Cup Capacity 2.3L
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Innova Upright
+- label: Color
+  value: Black
+- label: Packaging Dimensions
+  value: 2.4"x11.1"x34.6"
+- label: Packaging Weight
+  value: 22 lbs
+- label: Power (Voltage Amperage)
+  value: 12 Amps
+- label: Motor Wattage
+  value: 1440W
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/innova-upright
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEU700
+sources:
+- eureka-auto-catalogue
+- eureka-auto-neu700
+status: stub

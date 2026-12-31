@@ -1,0 +1,100 @@
+kind: model
+id: filterqueen-majestic
+brand: filterqueen
+family: filterqueen-majestic
+name: FilterQueen Majestic
+model_number:
+  v: Majestic
+  src: filterqueen-majestic-manual
+  loc: line 111
+  quote: Majestic® Parts
+  conf: high
+  note: The manual names the machine only as Majestic; no model number is printed in its text layer.
+type: canister
+type_basis:
+  v: Canister
+  src: filterqueen-majestic-manual
+  loc: line 69
+  quote: '      switch on the Majestic® Canister is turned off and ensure that the power switch on the Hose handle is also'
+  conf: high
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: BioCone filter cone
+  type_code: null
+  bag_type: null
+  part_number: null
+  replacement_name:
+    src: filterqueen-majestic-manual
+    loc: line 437
+    quote: '  • BioCone™ Filter – every month'
+    v: BioCone™ Filter
+    conf: high
+  interval:
+    src: filterqueen-majestic-manual
+    loc: line 437
+    quote: '  • BioCone™ Filter – every month'
+    v: every month
+    conf: high
+- kind: filter
+  name: Medipure cone
+  type_code: null
+  bag_type: null
+  part_number: null
+  replacement_name:
+    src: filterqueen-majestic-manual
+    loc: line 438
+    quote: '  • Medipure® – every 6 months'
+    v: Medipure®
+    conf: high
+  interval:
+    src: filterqueen-majestic-manual
+    loc: line 438
+    quote: '  • Medipure® – every 6 months'
+    v: every 6 months
+    conf: high
+- kind: filter
+  name: Flat disc filter
+  type_code: null
+  bag_type: null
+  part_number: null
+  replacement_name:
+    src: filterqueen-majestic-manual
+    loc: line 439
+    quote: '  • Flat Disc Filter – every 6 months'
+    v: Flat Disc Filter
+    conf: high
+  interval:
+    src: filterqueen-majestic-manual
+    loc: line 439
+    quote: '  • Flat Disc Filter – every 6 months'
+    v: every 6 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Replace the filter cones and disc
+  steps:
+  - Replace the BioCone monthly and the Medipure and flat disc filters every six months.
+  refs:
+  - src: filterqueen-majestic-manual
+    loc: line 436
+    quote: 'For best performance, replace Cones as recommended by manufacturer:'
+  - src: filterqueen-majestic-manual
+    loc: line 437
+    quote: '  • BioCone™ Filter – every month'
+  - src: filterqueen-majestic-manual
+    loc: line 438
+    quote: '  • Medipure® – every 6 months'
+  - src: filterqueen-majestic-manual
+    loc: line 439
+    quote: '  • Flat Disc Filter – every 6 months'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- filterqueen-majestic-manual
+- filterqueen-m360-manual
+status: stub
+todo: []

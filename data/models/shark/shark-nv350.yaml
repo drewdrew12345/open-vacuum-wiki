@@ -1,0 +1,119 @@
+kind: model
+tier: A
+id: shark-nv350
+brand: shark
+name: Shark Navigator Lift-Away Upright Vacuum NV350
+model_number:
+  v: NV350
+  src: shark-id-nv350-20261211
+  loc: line 46
+  quote: 'Model #: NV350'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: shark-id-nv350-20261211
+  loc: page title
+  quote: Shark Navigator® Lift-Away® Upright Vacuum (NV350) | Shark®
+  conf: high
+sources:
+- shark-wayback-shark-navigator-lift-away-20190720
+- shark-id-nv350-20261211
+- shark-nv350-series-guide
+status: stub
+family: shark-nv350-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-motor foam filter
+  standard_fit:
+    src: shark-nv350-series-guide
+    loc: line 271
+    quote: '                                                                                                    1 Pre-Motor Foam and            Rinse and air-dry every 3 months under normal use.'
+    v: Pre-Motor Foam
+    conf: high
+- kind: filter
+  name: Pre-motor felt filter
+  standard_fit:
+    src: shark-nv350-series-guide
+    loc: line 272
+    quote: '                                                                                                      Felt Filters'
+    v: Felt Filters
+    conf: high
+- kind: filter
+  name: Post-motor HEPA filter
+  standard_fit:
+    src: shark-nv350-series-guide
+    loc: line 273
+    quote: '                                                                                                    2 Post-Motor HEPA Filter        Clean once every year or as needed.'
+    v: Post-Motor HEPA Filter
+    conf: high
+maintenance:
+- task: Maintain the filters
+  steps:
+  - Rinse the pre-motor foam and felt filters every three months in normal use and let them air-dry. Clean the post-motor HEPA filter annually or as needed.
+  refs:
+  - src: shark-nv350-series-guide
+    loc: line 271
+    quote: '                                                                                                    1 Pre-Motor Foam and            Rinse and air-dry every 3 months under normal use.'
+  - src: shark-nv350-series-guide
+    loc: line 272
+    quote: '                                                                                                      Felt Filters'
+  - src: shark-nv350-series-guide
+    loc: line 273
+    quote: '                                                                                                    2 Post-Motor HEPA Filter        Clean once every year or as needed.'
+- task: Wash the pre-motor filters
+  steps:
+  - Lift off the dust cup and take both filters out of the top of the motor housing.
+  - Rinse them in lukewarm water until it runs clear and squeeze them out. Give them at least 24 hours to air-dry.
+  - Put the felt filter back first, then the foam one.
+  refs:
+  - src: shark-id-nv350-20261211
+    loc: line 250, answer to line 249
+    quote: Remove the dust cup and pull out the two filters out from the top of the motor housing.
+  - src: shark-id-nv350-20261211
+    loc: line 250, answer to line 249
+    quote: Rinse the filters thoroughly in lukewarm water until the water runs clear, squeeze out excess water and let air-dry for at least 24 hours before replacing.
+  - src: shark-id-nv350-20261211
+    loc: line 250, answer to line 249
+    quote: To replace, put the felt filter in first, then add the foam filter.
+- task: Wash the foam and felt post-motor filters yearly
+  steps:
+  - Shark sold some of these vacuums with foam and felt post-motor filters instead of a HEPA filter. Rinse those every 12 months and air-dry them for 24 hours.
+  - They sit behind the front cover, which comes off when you pull its tab up.
+  refs:
+  - src: shark-id-nv350-20261211
+    loc: line 230, answer to line 227
+    quote: 'Post-motor foam filter (retail version only): Under normal usage, rinse and air-dry (for 24 hours) every 12 months.'
+  - src: shark-id-nv350-20261211
+    loc: line 231, answer to line 227
+    quote: 'Post-motor felt filter (retail version only): Under normal usage rinse and air-dry (for 24 hours) every 12 months.'
+  - src: shark-id-nv350-20261211
+    loc: line 260, answer to line 258
+    quote: 'Foam or felt filter (retail versions only): Remove the filter cover from the front of the vacuum by pulling up on the tab and pulling the cover away from the unit.'
+- task: Empty the dust cup
+  steps:
+  - Empty the cup each time you vacuum, and whenever dirt reaches the max fill line.
+  refs:
+  - src: shark-id-nv350-20261211
+    loc: line 308, answer to line 307
+    quote: 'Dust cup: Empty when the dirt reaches the "max fill" line.'
+  - src: shark-id-nv350-20261211
+    loc: line 290, answer to line 288
+    quote: 'Note: The dust cup should be emptied each time you vacuum and periodically during cleaning, when the dust cup appears full.'
+specs:
+  weight_lb:
+    v: '12.5'
+    unit: lb
+    src: shark-wayback-shark-navigator-lift-away-20190720
+    loc: line 120, answer to line 119
+    quote: The full unit weighs only 12.5 lbs. The canister alone is 7.5 lbs.
+    conf: high
+    note: Full unit.
+  dimensions:
+    v: 45.2” high x 11.4” wide x 12.4” deep
+    src: shark-wayback-shark-navigator-lift-away-20190720
+    loc: line 129, answer to line 128
+    quote: 45.2” high x 11.4” wide x 12.4” deep
+    conf: high

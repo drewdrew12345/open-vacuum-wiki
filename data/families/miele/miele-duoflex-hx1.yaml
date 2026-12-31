@@ -1,0 +1,105 @@
+kind: family
+id: miele-duoflex-hx1
+brand: miele
+name: Duoflex HX1
+type: stick
+years: null
+summary: Miele Duoflex HX1 cordless sticks. Filter, battery, maintenance and troubleshooting come from Miele's operating instructions; per-model data from Miele US product data sheets.
+models:
+- miele-duoflex-hx1
+covered_model_numbers: []
+specs: {}
+consumables:
+- kind: filter
+  name: Fine dust filter (HX-FDF 20)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: HX-FDF 20
+    src: miele-oi-12471431
+    loc: p.22
+    quote: dust filter (HX-FDF 20) with a new one
+    conf: high
+  interval:
+    v: approx. 3 years
+    src: miele-oi-12471431
+    loc: p.22
+    quote: after approx. 3 years.
+    conf: high
+parts:
+- name: Replacement lithium-ion battery
+  category: battery
+  part_number:
+    v: HX-LA 20
+    src: miele-oi-12471431
+    loc: p.23
+    quote: 'battery (sales designation: HX-LA 20/'
+    conf: high
+  notes: sales designation in the manual
+attachments: []
+fit: null
+issues:
+- symptom: Left and middle battery lights flash rapidly when switching on
+  causes:
+  - cause: Temperature fault
+    fix: Wait about 30 minutes before switching back on.
+  refs:
+  - src: miele-oi-12471431
+    loc: p.24
+    quote: Temperature fault
+- symptom: LED on the handle flashing
+  causes:
+  - cause: Battery discharged
+    fix: Charge the battery.
+  - cause: Internal system fault
+    fix: Check the airways for blockages, clean the dust container, pre-filter and fine dust filter, wait about 30 minutes.
+  refs:
+  - src: miele-oi-12471431
+    loc: p.24
+    quote: “Battery is discharged” fault
+  - src: miele-oi-12471431
+    loc: p.24
+    quote: Internal system fault
+maintenance:
+- task: Run ComfortClean, then empty the dust container
+  interval: null
+  parts_needed: []
+  steps:
+  - Run the ComfortClean filter cleaning (twist the fine dust filter cap) before emptying the dust container, and whenever suction drops.
+  - Empty the dust container before the dust reaches the MAX mark.
+  refs:
+  - src: miele-oi-12471431
+    loc: p.20
+    quote: Always run the interim cleaning function
+  - src: miele-oi-12471431
+    loc: p.21
+    quote: Empty the dust container at the latest
+- task: Clean the fine dust filter and pre-filter
+  interval:
+    v: every 3 months
+    src: miele-oi-12471431
+    loc: p.21
+    quote: least once every 3 months outside the
+    conf: high
+    note: '''at least'' as printed'
+  parts_needed: []
+  steps:
+  - Knock the dust out of the fine dust filter over a trash can; do not wash it, do not brush it, no sharp objects.
+  - Clean the pre-filter dry (cloth or the supplied tool); do not wash it.
+  - Replace the fine dust filter (HX-FDF 20) after about 3 years.
+  refs:
+  - src: miele-oi-12471431
+    loc: p.21
+    quote: Do not clean the fine dust filter with
+  - src: miele-oi-12471431
+    loc: p.21
+    quote: Do not clean the pre-filter with water.
+  - src: miele-oi-12471431
+    loc: p.22
+    quote: dust filter (HX-FDF 20) with a new one
+sources:
+- miele-oi-12471431
+status: partial
+todo:
+- Manual linked from the mieleusa.com page of the Duoflex HX1 (12556610); its text names the series only as 'SQxxx' (back page).
+- The manual also names a second battery designation (HX-LA 21); only HX-LA 20 is recorded as a part number.

@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: dirtdevil-pd20100
+brand: dirtdevil
+name: Dirt Devil Versa Steam Mop + Handheld Steam Cleaner PD20100
+model_number:
+  v: 'PD20100'
+  src: dirtdevil-live-pd20100-20261211
+  loc: line 84
+  quote: 'Model #:PD20100'
+  conf: high
+type: steam_mop
+type_basis:
+  v: Steam Cleaner
+  src: dirtdevil-live-pd20100-20261211
+  loc: line 84 and title
+  quote: 'Model #:PD20100'
+  conf: high
+subtype: steam_mop
+region: US
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: dirtdevil-auto-pd20100
+    loc: line 118, model line 95
+    quote: Cord Length 20 Ft
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/versa-steam-mop-handheld-steam-cleaner
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - PD20100
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-pd20100
+- dirtdevil-live-pd20100-20261211
+status: stub
+family: dirtdevil-pd20100-family
+inherit_from_family: false
+accuracy: sourced

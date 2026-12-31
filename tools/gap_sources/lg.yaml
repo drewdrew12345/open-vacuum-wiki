@@ -1,0 +1,8 @@
+lg:
+  label: LG
+  brand_words:
+  - LG
+  needs: 'lg.com/us sitemap lists only the current US range (all already present); historic, regional and missing models come from Wayback CDX of lg.com/{us,uk,au,ca_en,in} plus coverage-2 regional CDX of lg.com/{uk,ie,it,sg,my,ph,tw,jp,za,nz} vacuum-cleaners URLs, Manua.ls + manuals.co.uk indexes and the AFP parts index, plus coverage-3 live OEM product pages from lg.com/{de,fr,es,mx,th} sitemaps (discovery checklist -> Tier C only). ManualsLib and Appliance Factory Parts returned HTTP 403 in coverage 2 (not bypassed). Coverage 3: Wayback */vacuum-cleaners/* CDX empty or HTTP 599/503 for several locales (not bypassed); kr/ie sitemaps HTTP 404. Coverage 4 (2026-11-13 ET): live OEM product pages from lg.com/{hk,nl,se,ar,cl,co} via tools/add_model.py (discovery checklist -> Tier C only). Promotion (2026-11-18 ET): 128 live www.lg.com C pages tried. 0 C→B (add_model.py b --promote extracted 0 generic/labelled HTML pairs). 5 stay C→A where one html_to_text body line names the model code and the form (A9K-CORE1G, VR1013RG, VR1027R, VR1028WD, VR1129RB). 23 returned to Tier C type unknown: 22 type lines were only in title or og:title (html_to_text skips head), and the A9K-PRO1B heading prints A9KPRO1B with no body line that also names A9K-PRO1B. Historic C without a live OEM page skipped for Tier B. Retailer/manual-library specs never used.'
+  checklist: tools/gap_checklists/lg.yaml
+  covered:
+    R975GM: lg-r975gm1 (older lg.com/us slug lg-r975gm-robot-vacuum; current page R975GM1)

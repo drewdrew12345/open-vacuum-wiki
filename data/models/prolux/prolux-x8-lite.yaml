@@ -1,0 +1,171 @@
+kind: model
+tier: A
+id: prolux-x8-lite
+brand: prolux
+name: "Prolux X8 Lite"
+model_number:
+  v: "X8 Lite"
+  src: prolux-x8-lite-pdp-20261213
+  loc: line 105
+  quote: "Lightweight, powerful, and easy to maneuver—tackle stairs and tight spaces effortlessly with the Prolux X8 Lite backpack vacuum."
+  conf: high
+  note: "One body line on the manufacturer's page names this model."
+type: backpack
+type_basis:
+  v: "backpack vacuum"
+  src: prolux-x8-lite-pdp-20261213
+  loc: line 105
+  quote: "Lightweight, powerful, and easy to maneuver—tackle stairs and tight spaces effortlessly with the Prolux X8 Lite backpack vacuum."
+  conf: high
+  note: "The same line names the model and the machine form."
+specs:
+  weight_lb:
+    v: '10'
+    src: prolux-x8-lite-pdp-20261213
+    loc: line 75
+    quote: 'LIGHTWEIGHT & POWERFUL: Weighing just 10 pounds, the Prolux X8 Lite combines mobility with powerful 120 CFM suction, making it perfect for quick, efficient cleaning in residential settings.'
+    conf: high
+    unit: lb
+    note: Weight printed for this model.
+  airflow_cfm:
+    v: '120'
+    src: prolux-x8-lite-pdp-20261213
+    loc: line 75
+    quote: 'LIGHTWEIGHT & POWERFUL: Weighing just 10 pounds, the Prolux X8 Lite combines mobility with powerful 120 CFM suction, making it perfect for quick, efficient cleaning in residential settings.'
+    conf: high
+    unit: CFM
+    note: Airflow printed for this model.
+  motor_current_a:
+    v: '10'
+    conf: high
+    src: prolux-x8-lite-guide-20261230-561
+    loc: line 83
+    quote: ● 10 Amp Motor - Powerful deep cleaning with 120 CFM of Airflow. (most vacuums have
+    unit: A
+  hose_length_ft:
+    v: '6'
+    conf: high
+    src: prolux-x8-lite-guide-20261230-561
+    loc: line 99
+    quote: ● Durable Hose - 6 Foot crush proof hose with heavy duty ends and suction relief valve.
+    unit: ft
+sources:
+- prolux-x8-lite-pdp-20261213
+- prolux-x8-lite-guide-20261230-561
+status: stub
+family: prolux-x8-lite-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA dust bag
+  standard_fit:
+    v: HEPA Dust bag
+    conf: high
+    src: prolux-x8-lite-guide-20261230-561
+    loc: line 441
+    quote: 'NOTE: Never overfill the HEPA Dust bag – replace when bag is full and clean the cloth'
+- kind: bag
+  name: Cloth dust bag
+  standard_fit:
+    v: Cloth Dust Bag
+    conf: high
+    src: prolux-x8-lite-guide-20261230-561
+    loc: line 454
+    quote: '    ● Cleaning the Cloth Dust Bag When Using HEPA Bags :'
+- kind: filter
+  name: HEPA pre-motor filter
+  standard_fit:
+    v: HEPA pre-motor filter
+    conf: high
+    src: prolux-x8-lite-guide-20261230-561
+    loc: line 481
+    quote: 3. You can wash the HEPA pre-motor filter by running it under the tap and allowing the
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    v: Exhaust Filter
+    conf: high
+    src: prolux-x8-lite-guide-20261230-561
+    loc: line 486
+    quote: '    ● Cleaning the Exhaust Filter'
+maintenance:
+- task: Change the HEPA bag and clean the cloth bag
+  steps:
+  - Replace a full HEPA bag and clean the cloth bag and filter at the same time. Shake out the cloth bag over an outdoor bin and replace it if torn.
+  - When using the cloth bag alone, hand wash it in lukewarm water and air dry for 24 hours. Never install it wet.
+  refs:
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 441
+    quote: 'NOTE: Never overfill the HEPA Dust bag – replace when bag is full and clean the cloth'
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 442
+    quote: dust bag and filter each time the HEPA dust bag is replaced.
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 454
+    quote: '    ● Cleaning the Cloth Dust Bag When Using HEPA Bags :'
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 455
+    quote: 1. Remove the cloth dust bag by grabbing the top lip of the bag and lifting upward and out of
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 456
+    quote: the vacuum. Shake out vigorously outdoors over a garbage receptacle until there is no more
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 458
+    quote: 2. Inspect the cloth dust bag regularly for tears or damage. Replace the cloth dust bags if
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 459
+    quote: damage or tears are present.
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 460
+    quote: '    ● Cleaning the Cloth Dust Bag when Used Alone (not suggested):'
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 463
+    quote: 2. The cloth dust bag is hand washable in lukewarm water.
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 464
+    quote: 3. Allow to air dry for 24 hours. The cloth dust bag should be replaced when needed.
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 465
+    quote: '   Never place the bag into the vacuum if still wet.'
+- task: Clean the motor and exhaust filters
+  steps:
+  - When dirty or suction drops, rinse the dirty side of the HEPA pre-motor filter under the tap. Dry fully before putting it back.
+  - Tap the exhaust filter over a bin, check for damage and refit the cover. Expect to replace filters every 3 to 12 months depending on use and conditions.
+  refs:
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 481
+    quote: 3. You can wash the HEPA pre-motor filter by running it under the tap and allowing the
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 482
+    quote: water to run on the dirty side when it appears dirty or suction is reduced. Blowing the filter
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 484
+    quote: Never use your vacuum with a wet filter in place. Let the filter dry completely before
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 485
+    quote: placing it back into the vacuum.
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 486
+    quote: '    ● Cleaning the Exhaust Filter'
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 487
+    quote: 1. Remove the exhaust filter cover to access the filter and pull the filter out
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 488
+    quote: 2. To clean the filter tap the filter over a dust bin or spray the filter with compressed air
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 489
+    quote: 3. Inspect the filter for any damage and reinstall the filter
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 490
+    quote: 4. Install the filter cover and lock it into place
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 522
+    quote: 5. How often should I replace the vacuum's filters?
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 523
+    quote: '       - 3-12 months depending on use and the state of your home. Most people will'
+  - src: prolux-x8-lite-guide-20261230-561
+    loc: line 524
+    quote: '           need replacement filters around 6 months but if you live in an exceptionally'

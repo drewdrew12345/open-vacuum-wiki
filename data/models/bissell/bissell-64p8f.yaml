@@ -1,0 +1,225 @@
+kind: model
+tier: A
+id: bissell-64p8f
+brand: bissell
+name: BISSELL Big Green | 64P8F
+model_number:
+  v: 64P8F
+  conf: high
+  quote: Model Number 64P8F
+  src: bissell-au-64p8f-20261211
+  loc: line 130
+type: carpet_cleaner
+sources:
+- bissell-au-products-p3
+- bissell-au-64p8f-20261211
+- bissell-48f3g-guide-20261230-90
+specs:
+  motor_power_w:
+    v: '1400'
+    unit: W
+    src: bissell-au-64p8f-20261211
+    loc: line 132
+    quote: 'Wattage 1400w'
+    conf: high
+  water_tank_capacity:
+    v: '8'
+    unit: L
+    src: bissell-au-64p8f-20261211
+    loc: line 131
+    quote: 'Water Tank Capacity 8L'
+    conf: high
+  clean_tank_capacity:
+    v: '8'
+    unit: L
+    src: bissell-au-64p8f-20261211
+    loc: lines 175 and 176, model line 130
+    quote: Water Tank Capacity 8L
+    conf: high
+  cord_length_ft:
+    v: '7.7'
+    unit: m
+    src: bissell-au-64p8f-20261211
+    loc: lines 171 and 172, model line 130
+    quote: Power Cord Length 7.7m
+    conf: high
+status: stub
+region: AU
+family: bissell-64p8f-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: belt
+  name: Brush belt
+  part_number:
+    v: '2037460'
+    src: bissell-au-64p8f-20261211
+    loc: line 514
+    quote: '2037460'
+    conf: high
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '2037458'
+    src: bissell-au-64p8f-20261211
+    loc: line 519
+    quote: '2037458'
+    conf: high
+- name: Clean tank assembly
+  category: solution_tank
+  part_number:
+    v: '2037454'
+    src: bissell-au-products-p3
+    loc: store record 4450747187252, fit list
+    quote: '2037454'
+    conf: high
+  notes: 'Store title: Clean Tank Assembly'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '2037443'
+    src: bissell-au-products-p3
+    loc: store record 4502250192948, fit list
+    quote: '2037443'
+    conf: high
+  notes: 'Store title: Hose Assembly for Big Green'
+- name: Clean tank cap assembly
+  category: other
+  part_number:
+    v: '2037455'
+    src: bissell-au-products-p3
+    loc: store record 4450746171444, fit list
+    quote: '2037455'
+    conf: high
+  notes: 'Store title: Clean Tank Cap Assembly for Big Green'
+maintenance:
+- task: Rinse tanks and hose after cleaning
+  steps:
+  - Switch off and unplug. Empty and rinse both tanks. Rinse the top of the dirty tank through the nozzle opening.
+  - Remove the attachments, rinse and let them dry. Detach the hose and run tap water through it from both ends.
+  refs:
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 411
+    quote: '    For best results, a few simple steps can assure your'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 412
+    quote: '    machine is well maintained after your cleaning is'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 413
+    quote: '    complete.'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 414
+    quote: '    1. Turn power OFF (0). Unplug the machine and wrap the'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 415
+    quote: '    Power Cable.'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 416
+    quote: '    2. After emptying the Clean and Dirty Water Tanks, rinse'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 417
+    quote: '    them out with running water.'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 418
+    quote: '    3. The top half of the Dirty Water Tank can also be rinsed'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 419
+    quote: '    clean through the nozzle area.'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 420
+    quote: '    4. To clean attachments, remove from hose and rinse'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 421
+    quote: '    in clean, running water and let dry. Clean the hose by'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 422
+    quote: '    removing it from the machine and let running tap water'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 423
+    quote: '    run through both ends.'
+- task: Change the brush belt
+  steps:
+  - Turn off and unplug. Remove both tanks and lay the machine on its side with the power cable facing up.
+  - Squeeze the red latch between the brush assembly and front wheels and pull the carriage out. Remove the three screws and cover.
+  - Turn the belt toward the large pulley as you lift it out. Fit the new belt to the small pulley first, then the large one.
+  - Make sure the roll turns freely. Replace the carriage and screws and push the carriage back until the latch locks.
+  refs:
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 432
+    quote: Belt Removal and Replacement
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 433
+    quote: 1. Turn OFF the machine and unplug it                            WARNING
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 434
+    quote: from the outlet.                                           To reduce the risk of electric shock, turn Power Switch
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 435
+    quote: 2. Remove the Dirty and Clean Water Tanks                  OFF and disconnect plug from electrical outlet before
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 436
+    quote: from the base of the machine.                              performing maintenance or troubleshooting checks.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 437
+    quote: 3. While standing behind the machine, lay the
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 438
+    quote: machine on its side (cable side up).                 3.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 439
+    quote: 4. Looking at the bottom of machine, find the
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 440
+    quote: back center of the brush carriage where the red
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 441
+    quote: carriage latch is located. It is between the brush
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 442
+    quote: assembly and the front wheels.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 443
+    quote: 5. Pinch the red carriage latch while pulling
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 444
+    quote: the carriage towards you. The carriage should        4.                                5.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 445
+    quote: swing out to access belt cover.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 446
+    quote: 6. Remove three screws from cover.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 447
+    quote: Lift and remove to access brush carriage.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 448
+    quote: 7. Turn the belt inward towards the large pulley
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 449
+    quote: while lifting out.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 450
+    quote: 8. Place new belt over small pulley first and
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 451
+    quote: then slip the belt over the large pulley.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 452
+    quote: 'NOTE: Test the Brush Roll to make sure it spins                                        6B.'
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 454
+    quote: freely before moving to the next step.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 455
+    quote: 9. Replace the brush carriage and screws.
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 456
+    quote: 10. Push brush carriage back into place
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 457
+    quote: making sure the carriage latch locks back
+  - src: bissell-48f3g-guide-20261230-90
+    loc: line 458
+    quote: into place.

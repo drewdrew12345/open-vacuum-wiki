@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: mova-x4-pro
+brand: mova
+name: MOVA X4 Pro
+model_number:
+  v: X4 Pro
+  src: mova-us-x4-pro-20261211
+  quote: Instantly heating water to 80°C*, X4 Pro ensures immediate hot water for effective floor mopping. A steady flow refreshes the brush continuously, boosting cleaning efficiency.
+  conf: high
+  loc: line 330
+type: wet_clean
+subtype: wet_dry_hard_floor
+specs:
+  battery:
+    v: "6 x 5000mAh"
+    src: "mova-us-x4-pro-20261211"
+    loc: "line 408"
+    quote: "X4 Pro boasts a powerful 6 x 5000mAh battery pack for impressive runtime, allowing you to maintain a reliable and consistent cleaning routine."
+    conf: "high"
+  self_cleaning:
+    v: automatically re-washes
+    src: mova-us-x4-pro-20261211
+    loc: line 346
+    quote: X4 Pro uses boiling water to dissolve grease and grime on the brush skillfully and automatically re-washes it if any dirt remains, keeping the brush and base interior spotless without the hassle of manual cleaning.
+    conf: high
+    note: The cleaner washes the brush again if dirt remains.
+  clean_tank_capacity:
+    v: '730'
+    unit: ml
+    src: mova-us-x4-pro-20261211
+    loc: lines 415 and 416, model line 306
+    quote: Clean Water Tank 730ml
+    conf: high
+maintenance:
+- task: Clean the dirty water tank
+  steps:
+  - Empty the dirty water and clear the solids basket. Rinse with clean water and brush the inner tank walls with the supplied brush.
+  - Refit the filter and lid, then click the tank back into the machine.
+  refs:
+  - src: mova-x4-pro-manual-20261230
+    loc: line 467
+    quote: '             akumulatora przekracza 20%. Jeśli poziom                                          3. Wylej brudną wodę i usuń zanieczyszczenia      4. Ponownie zamontuj filtr i pokrywę zbiornika'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 468
+    quote: '             naładowania akumulatora jest niższy, przed                                        stałe z kosza filtra odpadów litych. Opłucz       na brudną wodę. Następnie ponownie zamontuj'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 469
+    quote: '             rozpoczęciem samoczyszczenia naładuj go                                           czystą wodą. Do wyczyszczenia wewnętrznych        zbiornik na brudną wodę. Odgłos kliknięcia'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 471
+    quote: '                                                                                               ścianek zbiornika użyj wchodzącej w skład         informuje o prawidłowym założeniu zbiornika.'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 472
+    quote: '                                                                                               zestawu szczoteczki do czyszczenia.'
+- task: Clean the filter and change worn items
+  steps:
+  - Take out the filter and gently shake off loose dust. If dirty, rinse it with water and let it dry fully before use.
+  - Replace the filter and roller brush every 3 to 6 months.
+  refs:
+  - src: mova-x4-pro-manual-20261230
+    loc: line 494
+    quote: '          Czyszczenie filtra                                                                              Czyszczenie zespołu szczotek'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 495
+    quote: '          1. Wyjmij filtr i delikatnie strząśnij osiadły        2. W razie zabrudzenia filtra należy go   1. Naciśnij przyciski zwalniające pokrywę            2. Pociągnij za uchwyt szczotki i wyjmij'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 496
+    quote: '          na jego powierzchni pył.                              przepłukać wodą. Przed użyciem musi       szczotki wałkowej, co umożliwi zdjęcie               szczotkę.'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 497
+    quote: '                                                                całkowicie wyschnąć.                      szczotki wałkowej.'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 510
+    quote: '          Uwaga: Zaleca się wymianę filtra co 3 - 6 miesięcy.'
+  - src: mova-x4-pro-manual-20261230
+    loc: line 530
+    quote: '                                                                                                           • Czyścić należy zależnie od potrzeb. Zaleca się wymianę szczotki wałkwej co 3–6 miesięcy.'
+sources:
+- mova-x4-pro-manual-20261230
+- mova-gap-products-json
+- mova-us-x4-pro-20261211
+- mova-x4-pro-accessory-20261230
+status: stub
+family: mova-x4-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '20010100001460'
+    src: mova-gap-products-json
+    loc: store record 9019170488556
+    quote: '20010100001460'
+    conf: high
+  replacement_name:
+    v: MOVA Filter for X4 Pro/K30
+    src: mova-gap-products-json
+    loc: store record 9019170488556
+    quote: MOVA Filter for X4 Pro/K30
+    conf: high
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100001471'
+    src: mova-gap-products-json
+    loc: store record 8992972636396
+    quote: '20010100001471'
+    conf: high
+  notes: 'Store title: MOVA Brush Roller for M10 / X4 Pro'

@@ -1,0 +1,57 @@
+kind: model
+tier: A
+id: vacmaster-vbvcm1211
+brand: vacmaster
+name: Vacmaster 12-Gallon 6 Peak HP Wet/Dry Vac with Detachable Blower
+model_number:
+  v: VBVCM1211
+  src: vacmaster-vbvcm1211-oem-20261210
+  quote: '                                   VBVCM1211 1101'
+  conf: high
+  loc: line 16
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vbvcm1211-oem-20261210
+status: stub
+family: vacmaster-vbvcm1211-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  tank_capacity_gal:
+    v: '12'
+    unit: gal
+    conf: high
+    quote: '                            12 Gallon / 12 Galones / 45 L'
+    src: vacmaster-vbvcm1211-oem-20261210
+    loc: line 14
+    note: Total tank volume. Less space is available during use.
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vbvcm1211-oem-20261210
+    loc: line 711
+    quote: ' 6     551030114     Cartridge Filter                       1'
+    v: '551030114'
+    conf: high
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: vacmaster-vbvcm1211-oem-20261210
+    loc: line 726
+    quote: 21     551002118     Foam Filter                            1
+    v: '551002118'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vbvcm1211-oem-20261210
+    loc: line 634
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vbvcm1211-oem-20261210
+    loc: line 635
+    quote: 3. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

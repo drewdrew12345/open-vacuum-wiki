@@ -1,0 +1,50 @@
+kind: model
+tier: A
+id: roborock-h60
+brand: roborock
+name: Roborock H60
+model_number:
+  v: H60
+  src: roborock-live-h60-20261211
+  loc: line 327
+  quote: The Storage Wall Mount helps you keep your space organized by securely holding your Roborock H60 and its accessories. Designed for easy access, it ensures all your cleaning tools are always within reach while saving valuable floor space.
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: roborock-live-h60-20261211
+  loc: page title
+  quote: Roborock H60 Cordless Stick Vacuum Cleaner | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  battery:
+    v: 2500 mAh × 6
+    src: roborock-auto-h60
+    loc: line 368, model line 222
+    quote: 'Battery: 2500 mAh × 6'
+    conf: high
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 29.65 × 12.32 × 7.09 inches
+- label: Box Weight
+  value: 13.01 lbs
+- label: Wet Dry Vacuum Net Weight
+  value: 6.61 lbs
+- label: Product Size (vacuum cleaner with dock)
+  value: 11.54 × 9.84 × 45.75 inches
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-h60
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - H60
+sources:
+- roborock-auto-h60
+- roborock-auto-catalogue
+- roborock-live-h60-20261211
+status: stub
+family: roborock-h60-family
+inherit_from_family: false
+accuracy: sourced

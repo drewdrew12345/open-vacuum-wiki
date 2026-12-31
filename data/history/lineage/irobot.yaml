@@ -1,0 +1,51 @@
+kind: lineage_set
+id: lineage-irobot
+brand: irobot
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: irobot-roomba
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: irobot-j7combo-manual
+    loc: p.1
+    quote: Robot Vacuum & Mop Robot aspirateur et
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (irobot-j7combo-manual); type robot'
+- from: irobot-combo-i8
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: irobot-i8-combo-manual
+    loc: p.1
+    quote: using, and maintaining your robot
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (irobot-i8-combo-manual); type robot'
+- from: irobot-combo-j5
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: irobot-combo-j5-manual
+    loc: p.1
+    quote: Robot Vacuum & Mop Robot aspirateur et
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (irobot-combo-j5-manual); type robot'
+- from: irobot-combo-j7-plus
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: irobot-j7combo-manual
+    loc: p.2
+    quote: 'Robot: RCA-Y1'
+  conf: medium
+  basis: 'feature /\brobot/: keyword in a verified claim on this page; type robot'
+- from: irobot-i6
+  to: robot-vacuum
+  rel: design_lineage
+  evidence:
+  - src: irobot-i6-manual
+    loc: p.3
+    quote: using and maintaining your robot
+  conf: medium
+  basis: 'feature /\brobot/: keyword in the page''s own model-specific source (irobot-i6-manual); type robot'

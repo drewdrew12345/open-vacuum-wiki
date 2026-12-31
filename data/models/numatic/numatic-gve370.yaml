@@ -1,0 +1,84 @@
+kind: model
+tier: B
+id: numatic-gve370
+brand: numatic
+name: Numatic George GVE370
+model_number:
+  v: GVE370
+  src: numatic-auto-gve370
+  loc: JSON-LD
+  quote: 'title: George GVE370'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: carpet_cleaner
+subtype: box_extractor
+type_basis:
+  v: Carpet Cleaning
+  src: numatic-auto-gve370
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > HomeCare > Carpet Cleaning > George'
+  conf: high
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-gve370
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '11.2'
+    unit: kg
+    src: numatic-auto-gve370
+    loc: spec table
+    quote: 'Weight: 11.2 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 360 mm x 370 mm x 510 mm
+    src: numatic-auto-gve370
+    loc: spec table
+    quote: 'Dimensions: 360 mm x 370 mm x 510 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Tritex
+    src: numatic-auto-gve370
+    loc: spec table
+    quote: 'Filter Type: Tritex'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 49 l/s
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Wet
+  value: 9 L
+- label: Extraction Capacity
+  value: 6 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/george-gve370/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - GVE370
+sources:
+- numatic-auto-gve370
+status: partial

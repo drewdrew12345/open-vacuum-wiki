@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: shark-av2820s
+brand: shark
+name: Shark AV2820S
+model_number:
+  v: AV2820S
+  src: shark-us-av2820s-20261211
+  loc: line 283
+  quote: Item No. AV2820S
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-us-av2820s-20261211
+  loc: page title
+  quote: Shark PowerDetect™ Self-Emptying Robot Vacuum AV2820S | SharkNinja
+  conf: high
+sources:
+- shark-part-xprfrv2500-20261230
+- shark-part-58mmsb2pk-20261230
+- shark-part-278kku2800-20261230
+- shark-browser-support-robots-20261104
+- shark-us-av2820s-20261211
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: shark-av2820s-family
+specs:
+  cleaning_width_in:
+    v: '5.7'
+    unit: in
+    src: shark-us-av2820s-20261211
+    loc: line 346, model line 340
+    quote: 'Cleaning Path Width :   5.7 in'
+    conf: high
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: shark-us-av2820s-20261211
+    loc: line 352, model line 340
+    quote: 'Voltage :   14.4 volts'
+    conf: high
+  motor_power_w:
+    v: '35'
+    unit: W
+    src: shark-us-av2820s-20261211
+    loc: line 353, model line 340
+    quote: 'Wattage :   35 watts'
+    conf: high
+  motor_current_a:
+    v: '3'
+    unit: A
+    src: shark-us-av2820s-20261211
+    loc: line 354, model line 340
+    quote: 'Amperage :   3 amps'
+    conf: high
+consumables:
+- kind: filter
+  name: Robot Pre-Motor Filter
+  part_number:
+    v: XPRFRV2500
+    src: shark-part-xprfrv2500-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XPRFRV2500'
+    conf: high
+parts:
+- name: Robot Self-Cleaning Brushroll
+  category: brush_roll
+  part_number:
+    v: 278KKU2800
+    src: shark-part-278kku2800-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: 278KKU2800'
+    conf: high
+- name: Robot Triple Side Brushes (2)
+  category: other
+  part_number:
+    v: 58MMSB2PK
+    src: shark-part-58mmsb2pk-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 58MMSB2PK'
+    conf: high

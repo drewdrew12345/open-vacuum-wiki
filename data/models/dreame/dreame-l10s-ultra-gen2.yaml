@@ -1,0 +1,117 @@
+kind: model
+id: dreame-l10s-ultra-gen2
+brand: dreame
+family: dreame-l10s-ultra
+name: Dreame L10s Ultra Gen 2 (RLL32SE)
+model_number:
+  v: RLL32SE
+  src: dreame-l10s-ultra-manual
+  loc: line 583
+  quote: '           Model                  RLL32SE/RLL32SE-1      Model                                      RCLE0304/RCLE0304-3'
+  conf: high
+type: robot
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: Dock dust bag
+  standard_fit:
+    v: Dust Bag
+    src: dreame-l10s-ultra-manual
+    loc: line 150
+    quote: '                                 Mop Pad × 2          Mop Pad       Dust Bag × 2       Cleaning Tool      Cleaning Solution'
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    v: Mop Pad
+    src: dreame-l10s-ultra-manual
+    loc: line 150
+    quote: '                                 Mop Pad × 2          Mop Pad       Dust Bag × 2       Cleaning Tool      Cleaning Solution'
+    conf: high
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    v: Dust box's filter
+    src: dreame-l10s-ultra-manual
+    loc: line 357
+    quote: '                                                                                             the mop assembly and start vacuuming.                                              Dust box''s filter'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the dust box and filter
+  steps:
+  - Use clean water without detergent. Keep brushes, fingers and sharp objects off the filter. Reassemble only when the box and filter are completely dry.
+  refs:
+  - src: dreame-l10s-ultra-manual
+    loc: line 417
+    quote: '           Dust Box and Filter                                                                                                                                                Used Water Tank                                                               Main Brush'
+  - src: dreame-l10s-ultra-manual
+    loc: line 424
+    quote: '                                                                                          Note: Do not attempt to clean the filter with a brush, a finger or sharp objects'
+  - src: dreame-l10s-ultra-manual
+    loc: line 442
+    quote: '                                                                                          · Rinse the dust box and filter with clean water only. Do not use any detergent.   Note: The float ball in the used water tank is a movable part. Do not apply'
+  - src: dreame-l10s-ultra-manual
+    loc: line 443
+    quote: '                                                                                          · Use the dust box and filter only when they are completely dry.                   too much force when cleaning it to avoid damaging it.'
+- task: Check brush, bag and pad wear
+  steps:
+  - Plan to replace the main brush every six to twelve months, the bag every two to four months and the mop pad every one to three months.
+  - Pull up on the dust bag handle to seal it when removing it.
+  refs:
+  - src: dreame-l10s-ultra-manual
+    loc: line 354
+    quote: '                                                                                                                                                                                Main brush                                          Every 6 to 12 months'
+  - src: dreame-l10s-ultra-manual
+    loc: line 398
+    quote: '                                                                                                                                                                             Note: Pulling upwards on the handle will seal the bag to prevent the dust and'
+  - src: dreame-l10s-ultra-manual
+    loc: line 399
+    quote: '                                                                                                                                                                             debris from accidentally falling out.'
+  - src: dreame-l10s-ultra-manual
+    loc: line 1540
+    quote: '                                                                                         Bolsa de polvo                                        Cada 2 a 4 meses'
+  - src: dreame-l10s-ultra-manual
+    loc: line 1543
+    quote: '       Rejillas de ventilación de                                                        Almohadilla de trapeado                               Cada 1 a 3 meses'
+- task: Clean the washboard
+  steps:
+  - Take out the washboard and open its filter cover. Rinse with clean water and use the supplied tool. Close the cover and wipe dry with a soft cloth.
+  refs:
+  - src: dreame-l10s-ultra-manual
+    loc: line 401
+    quote: '          2. Take out the washboard and open the filter cover. Rinse the washboard with     4. Use the app or briefly press the   button on the robot to make it return to'
+  - src: dreame-l10s-ultra-manual
+    loc: line 402
+    quote: '          clean water and clean it with the provided cleaning tool. After cleaning, close   the base station.                                                                2. Remove the dust and debris from the filter with a dry cloth.                 4. Reinstall the dust tank cover.'
+  - src: dreame-l10s-ultra-manual
+    loc: line 403
+    quote: '          the cover and wipe the washboard with a soft and dry cloth.'
+- task: Clean the used water tank after each use
+  steps:
+  - Handle the float gently when cleaning the tank to avoid damage.
+  refs:
+  - src: dreame-l10s-ultra-manual
+    loc: line 350
+    quote: '                                                                                                                                                                                Used water tank        After each use'
+  - src: dreame-l10s-ultra-manual
+    loc: line 442
+    quote: '                                                                                          · Rinse the dust box and filter with clean water only. Do not use any detergent.   Note: The float ball in the used water tank is a movable part. Do not apply'
+  - src: dreame-l10s-ultra-manual
+    loc: line 443
+    quote: '                                                                                          · Use the dust box and filter only when they are completely dry.                   too much force when cleaning it to avoid damaging it.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-l10s-ultra-manual
+status: stub
+tier: A
+type_basis:
+  v: Robot Vacuum and Mop
+  src: dreame-l10s-ultra-manual
+  loc: lines 583 and 4
+  quote: '           Model                  RLL32SE/RLL32SE-1      Model                                      RCLE0304/RCLE0304-3'
+  conf: high

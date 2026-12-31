@@ -1,0 +1,199 @@
+kind: model
+tier: A
+id: eufy-robovac-x8-hybrid
+brand: eufy
+family: eufy-robovac-x8-hybrid
+name: eufy RoboVac X8 Hybrid
+model_number:
+  v: RoboVac X8 Hybrid
+  src: eufy-robovac-x8-hybrid-manual-us
+  loc: line 8
+  quote: '                                                                  RoboVac X8 Hybrid'
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: RoboVac
+  src: eufy-robovac-x8-hybrid-manual-us
+  loc: lines 8 and 692
+  quote: '                                                                  RoboVac X8 Hybrid'
+  conf: high
+aliases:
+- v: T2261
+  src: eufy-robovac-x8-hybrid-manual-us
+  loc: line 13
+  quote: '                                          51005002929 T2261 V01'
+  conf: high
+specs:
+  motor_power_w:
+    v: '60'
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 1171
+    quote: '                            Power Consumption                     60 W'
+    conf: high
+    unit: W
+  bin_capacity:
+    v: 400 mL
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 1175
+    quote: '                            Dust Collector Capacity               400 mL'
+    conf: high
+  runtime_min:
+    v: '150'
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 1177
+    quote: '                            Cleaning Time                         Max. 150 mins'
+    conf: high
+    unit: min
+sources:
+- eufy-robovac-x8-hybrid-manual-us
+status: partial
+consumables:
+- kind: filter
+  name: Dust collector filter
+  standard_fit:
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 825
+    quote: '                     due to repositioning failure or abnormal sensors.                                    Filter             Once every week                   Every 3 months'
+    v: Filter
+    conf: high
+  interval:
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 825
+    quote: '                     due to repositioning failure or abnormal sensors.                                    Filter             Once every week                   Every 3 months'
+    v: 3 months
+    conf: high
+- kind: filter
+  name: Water tank filter
+  standard_fit:
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 478
+    quote: '          Water tank filter'
+    v: Water tank filter
+    conf: high
+  interval:
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 845
+    quote: '                                                                                                          Water Tank         -                                 Every 6 months (or when they'
+    v: 6 months
+    conf: high
+    note: "Replace the water tank filters sooner if they turn yellow."
+- kind: mop_pad
+  name: Washable mopping cloth
+  standard_fit:
+    src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 469
+    quote: '                                                Washable cleaning cloth'
+    v: Washable cleaning cloth
+    conf: high
+maintenance:
+- task: Empty the bin and clean its filter
+  steps:
+  - Switch off and unplug the adapter. Release the dust collector and empty it after each use.
+  - Each week, remove the filter, brush the filter and bin clean and rinse both. Allow 24 hours for air drying. Refit the filter and bin only when completely dry. Change the filter every three months.
+  refs:
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 812
+    quote: '          Virtual Wall (Available on the App Only)                                                        Before cleaning and maintaining, turn off the device and unplug the adapter.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 823
+    quote: '                                                                                                          Dust Collector     After each use                    -'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 825
+    quote: '                     due to repositioning failure or abnormal sensors.                                    Filter             Once every week                   Every 3 months'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 863
+    quote: '          Clean the Dust Collector and Filter                                         6 Air-dry the dust collector and filter completely before next use. You may use'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 864
+    quote: '                                                                                          another filter if the original one is not dry.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 865
+    quote: '          1 Press the dust collector release button to pull the dust collector out.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 866
+    quote: '          2 Open and empty the dust collector.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 867
+    quote: '                                                                                                                   24h'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 872
+    quote: '                                                                                      7 Place the filter back into the dust collector.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 876
+    quote: '          3 Remove the filter.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 881
+    quote: '                                                                                      8 Push the dust collector back into the main unit.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 886
+    quote: '          4 Clean the dust collector and filter with the cleaning brush.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 897
+    quote: '          5 Rinse the dust collector and filter thoroughly with water.'
+- task: Clean the rolling brush
+  steps:
+  - Switch off and unplug the adapter. Each week, release the guard and lift out the brush. Clear debris with the cleaning tool. Fit the fixed end first, click the brush into place and fasten the guard. Replace the brush every 6 to 12 months.
+  refs:
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 812
+    quote: '          Virtual Wall (Available on the App Only)                                                        Before cleaning and maintaining, turn off the device and unplug the adapter.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 827
+    quote: '                                                                                                          Rolling Brush      Once every week                   Every 6-12 months'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 890
+    quote: '                                                                                      1   Pull on the release tabs to unlock the brush guard as shown.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 891
+    quote: '                                                                                      2   Lift the rolling brush to remove.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 892
+    quote: '                                                                                      3   Clean the rolling brush with the cleaning tool.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 893
+    quote: '                                                                                      4   Reinstall the rolling brush by inserting the fixed protruding end first and then'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 894
+    quote: '                                                                                          clicking into place.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 895
+    quote: '                                                                                      5 Press down to snap the brush guard into place.'
+- task: Clean the water tank and mop
+  steps:
+  - With the machine off and the adapter unplugged, remove the cloth after each use. Rinse the tank and washable cloth and let both air-dry completely. Discard single-use cloths.
+  - Replace the water tank filters every six months or when they turn yellow.
+  refs:
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 812
+    quote: '          Virtual Wall (Available on the App Only)                                                        Before cleaning and maintaining, turn off the device and unplug the adapter.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 845
+    quote: '                                                                                                          Water Tank         -                                 Every 6 months (or when they'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 846
+    quote: '                                                                                                          Filters                                              become yellow)'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 955
+    quote: '                                                                                                      It is recommended to clean the washable mopping cloth and water tank after each'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 956
+    quote: '                                                                                                      use.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 961
+    quote: '          Clean the Swivel Wheel                                                                      1 After each use, remove the mopping cloth from the water tank.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 962
+    quote: '                                                                                                      2 Rinse the mopping cloth and water tank thoroughly with water.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 965
+    quote: '                                                                                                      3 Air-dry the mopping cloth and water tank completely to prevent mildew or'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 966
+    quote: '                                                                                                          unpleasant smells.'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 967
+    quote: '                                                                                                      4 To discard your single-use mopping cloth, remove and drop it into a trash'
+  - src: eufy-robovac-x8-hybrid-manual-us
+    loc: line 968
+    quote: '                                                                                                          container.'

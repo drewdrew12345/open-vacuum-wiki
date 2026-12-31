@@ -1,0 +1,92 @@
+kind: model
+tier: A
+id: bosch-bbh85b1
+brand: bosch
+name: Bosch Serie 6 BBH85B1
+model_number:
+  v: BBH85B1
+  src: bosch-bbh85b1-spec-it-20261211
+  loc: line 4
+  quote: 'BBH85B1                                                                            • AllFloor HighPower: Un''unica e potente spazzola per tutti i tipi di'
+  conf: high
+type: stick
+type_basis:
+  v: scopa elettrica
+  src: bosch-bbh85b1-spec-it-20261211
+  loc: lines 4 and 1
+  quote: 'BBH85B1                                                                            • AllFloor HighPower: Un''unica e potente spazzola per tutti i tipi di'
+  conf: high
+specs:
+  battery:
+    v: Li-Ion
+    src: bosch-bbh85b1-spec-it-20261211
+    loc: line 16
+    quote: '                                                                                   Tipo di batteria: ......................................................................... Li-Ion'
+    conf: high
+    note: Battery chemistry in the technical data.
+  sound_dba:
+    v: '81'
+    src: bosch-bbh85b1-spec-it-20261211
+    loc: line 28
+    quote: '                                                                                   Rumorosità: .............................................................. 81 dB(A) re 1pW'
+    conf: high
+    unit: dB(A)
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '45'
+    src: bosch-bbh85b1-spec-it-20261211
+    loc: line 30
+    quote: '                                                                                   Tempo massimo di utilizzo: ...................................................... 45 min'
+    conf: high
+    unit: min
+    note: "Maximum run time."
+  dust_cup_capacity:
+    v: '0.9'
+    src: bosch-bbh85b1-spec-it-20261211
+    loc: line 82
+    quote: '- Capacità contenitore polvere: 0.9 l'
+    conf: high
+    unit: l
+  voltage_v:
+    src: bosch-bbh85b1-spec-it-20261211
+    loc: line 2
+    quote: 20Vmax, Nero                                                                         ottenere sempre una potenza elevata.
+    v: '20'
+    conf: high
+    unit: V
+    note: "Maximum voltage."
+  charge_time_h:
+    src: bosch-bbh85b1-spec-it-20261211
+    loc: line 81
+    quote: '- 6 ore (100% di carica della batteria)'
+    v: '6'
+    conf: high
+    unit: h
+    note: Full charge.
+sources:
+- bosch-manua-ls-vacuum-cleaners-p2
+- bosch-bbh85b1-spec-it-20261211
+status: stub
+family: bosch-bbh85b1-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Exhaust microfilter
+  standard_fit:
+    src: bosch-bbh85b1-spec-it-20261211
+    loc: line 68
+    quote: '- Microfiltro per l''aria in uscita'
+    v: Microfiltro
+    conf: high
+maintenance:
+- task: Check the filter indicator
+  steps:
+  - Clean the filter when the indicator light calls for it.
+  refs:
+  - src: bosch-bbh85b1-spec-it-20261211
+    loc: line 65
+    quote: '- Pulizia del filtro: l''indicatore LED segnala quando è necessario'
+  - src: bosch-bbh85b1-spec-it-20261211
+    loc: line 66
+    quote: '  pulire il filtro'

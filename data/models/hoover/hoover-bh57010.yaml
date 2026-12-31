@@ -1,0 +1,50 @@
+kind: model
+tier: B
+id: hoover-bh57010
+brand: hoover
+name: Hoover BH57010
+model_number:
+  v: BH57010
+  src: hoover-manuals-index-20261211
+  loc: line 323
+  quote: 'ONEPWR Dust Chaser Cordless Handheld Vacuum - Kit  BH57010'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+type: handheld
+type_basis:
+  v: 'Handheld Vacuum'
+  src: hoover-manuals-index-20261211
+  loc: line 323
+  quote: 'ONEPWR Dust Chaser Cordless Handheld Vacuum - Kit  BH57010'
+  conf: high
+  method: spec_table
+  retrieved: '2026-12-11'
+auto:
+  extractor: manuals-index/1
+  page_url: https://hoover.com/pages/product-manuals
+  retrieved: '2026-12-11'
+  confidence: high
+sources:
+- hoover-auto-parts
+- hoover-manuals-index-20261211
+status: stub
+consumables:
+- kind: filter
+  name: ONEPWR evolve hand vacuum filter assembly
+  part_number:
+    v: AH44100
+    src: hoover-auto-catalogue
+    loc: store record 6342248497303, fit list
+    quote: AH44100
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: ONEPWR Evolve Hand Vacuum Filter Assembly
+    src: hoover-auto-catalogue
+    loc: store record 6342248497303, fit list
+    quote: ONEPWR Evolve Hand Vacuum Filter Assembly
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'

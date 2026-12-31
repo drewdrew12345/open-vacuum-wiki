@@ -1,0 +1,59 @@
+kind: model
+tier: A
+id: oreck-u7070ecs
+brand: oreck
+name: Oreck U7070ECS Forever Series Gold
+model_number:
+  v: U7070ECS
+  src: oreck-product-user-guides-20261211
+  loc: line 62
+  quote: Forever Series Gold Upright U7070ECS
+  conf: high
+type: upright
+sources:
+- oreck-parts-diagrams-evacuumsandmore
+- oreck-product-user-guides-20261211
+- oreck-u7070ecs-guide-20261230-538
+status: stub
+type_basis:
+  v: Upright
+  src: oreck-product-user-guides-20261211
+  loc: line 62
+  quote: Forever Series Gold Upright U7070ECS
+  conf: high
+family: oreck-u7070ecs-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA odor-control inner bags, eight-pack
+  part_number:
+    v: CCPK8OH
+    conf: high
+    src: oreck-u7070ecs-guide-20261230-538
+    loc: line 562
+    quote: '                                               HEPA Filtration Odor Fighting Inner Bag, 8 Pack                                                CCPK8OH'
+maintenance:
+- task: Check the inner bag
+  steps:
+  - Check the inner bag at least monthly. Replace it when full and open the new bag before fitting it.
+  refs:
+  - src: oreck-u7070ecs-guide-20261230-538
+    loc: line 375
+    quote: '                                                  • When inserting a new disposable inner bag, first puff out and OPEN the bag.'
+  - src: oreck-u7070ecs-guide-20261230-538
+    loc: line 376
+    quote: '                                                  • When the disposable inner bag is full, replace it.'
+  - src: oreck-u7070ecs-guide-20261230-538
+    loc: line 377
+    quote: '                                                  • Check the disposable inner bag at least once a month.'
+- task: Clear the revolving brush
+  steps:
+  - At least monthly, check the roller for hair, string and lint and remove any buildup.
+  refs:
+  - src: oreck-u7070ecs-guide-20261230-538
+    loc: line 385
+    quote: '                                                  • At least once a month, check for and remove excessive lint, string or hair from revolving'
+  - src: oreck-u7070ecs-guide-20261230-538
+    loc: line 386
+    quote: '                                                    brushroll. Wipe the outside of the vacuum with a damp cloth. Also clean the connector'

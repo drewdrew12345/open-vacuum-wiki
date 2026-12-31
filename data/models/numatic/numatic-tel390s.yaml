@@ -1,0 +1,85 @@
+kind: model
+tier: B
+id: numatic-tel390s
+brand: numatic
+name: Numatic TradeLine TEL390S
+model_number:
+  v: TEL390S
+  src: numatic-auto-tel390s
+  loc: JSON-LD
+  quote: 'title: TradeLine TEL390S'
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: L + M Class Vacuums
+  src: numatic-auto-tel390s
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > ProCare > L + M Class Vacuums > TradeLine TEL390S'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: maker's category only; 'L + M Class Vacuums' does not name a machine type and no cached text for
+    this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged
+    in truth audit 17)
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '32.8'
+    unit: ft
+    src: numatic-auto-tel390s
+    loc: spec table
+    quote: 'Power Cord: 10 m'
+    conf: medium
+    method: spec_table
+    retrieved: '2026-11-02'
+    derived: converted from 10 m
+  weight_kg:
+    v: '10.8'
+    unit: kg
+    src: numatic-auto-tel390s
+    loc: spec table
+    quote: 'Weight: 10.8 kg'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 400 mm x 450 mm x 600 mm
+    src: numatic-auto-tel390s
+    loc: spec table
+    quote: 'Dimensions: 400 mm x 450 mm x 600 mm'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Type H13 (EN1822)
+    src: numatic-auto-tel390s
+    loc: spec table
+    quote: 'Filter Type: Type H13 (EN1822)'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 18 L
+- label: Cleaning Range
+  value: 28 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2500 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/tradeline-tel390s/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - TEL390S
+sources:
+- numatic-auto-tel390s
+status: partial

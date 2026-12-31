@@ -1,0 +1,122 @@
+kind: model
+tier: A
+id: dewalt-dxv09pa
+brand: dewalt
+name: "DeWALT DXV09PA"
+model_number:
+  v: "DXV09PA"
+  src: "dewalt-dxv09pa-manual-20261218"
+  loc: "line 200"
+  quote: "   Model           DXV09PA                                        with 4 self-tapping screws provided."
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "Model number as printed in the manufacturer's manual."
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: "dewalt-dxv09pa-manual-20261218"
+  loc: "lines 200 and 8"
+  quote: "   Model           DXV09PA                                        with 4 self-tapping screws provided."
+  conf: "high"
+  retrieved: "2026-12-18"
+  note: "The model line and the form line are in this manual."
+sources:
+- dewalt-dxv09pa-manual-20261218
+- dewalt-amazon-b088blnhdt-20261202
+status: stub
+family: dewalt-dxv09pa-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 9
+    unit: "gal"
+    src: "dewalt-dxv09pa-manual-20261218"
+    loc: "line 201"
+    quote: "  Tank Capacity    9 Gallon                                       (See Illustration F.1）"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Tank capacity printed in the specification row."
+  voltage_v:
+    v: 120
+    unit: "V"
+    src: "dewalt-dxv09pa-manual-20261218"
+    loc: "line 202"
+    quote: "  Power           120 V / 60 Hz / 10 A"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Supply voltage printed for this vacuum."
+  motor_current_a:
+    v: 10
+    unit: "A"
+    src: "dewalt-dxv09pa-manual-20261218"
+    loc: "line 202"
+    quote: "  Power           120 V / 60 Hz / 10 A"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Motor current printed on the same power row."
+  hose_diameter:
+    v: "1-7/8"
+    unit: "in"
+    src: "dewalt-dxv09pa-manual-20261218"
+    loc: "line 204"
+    quote: "   Hose            1-7/8 in. x 7 ft."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Hose diameter printed in the specification row."
+  hose_length_ft:
+    v: 7
+    unit: "ft"
+    src: "dewalt-dxv09pa-manual-20261218"
+    loc: "line 204"
+    quote: "   Hose            1-7/8 in. x 7 ft."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Hose length printed on that same row."
+  cord_length_ft:
+    v: 10
+    unit: "ft"
+    src: "dewalt-dxv09pa-manual-20261218"
+    loc: "line 205"
+    quote: "  Power cord       SJTW18AWG / 10 ft. Length"
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "Power-cord length printed for this vacuum."
+  blower:
+    v: true
+    src: "dewalt-dxv09pa-manual-20261218"
+    loc: "line 355"
+    quote: "The vac contains a blowing feature. It has the           the filter cage."
+    conf: "high"
+    retrieved: "2026-12-18"
+    note: "The manual says this vacuum has a blowing feature."
+consumables:
+- kind: filter
+  name: Clean connect™ filter
+  standard_fit:
+    src: dewalt-dxv09pa-manual-20261218
+    loc: line 69
+    quote: ' 4    Vacuum port            17 Clean connect™ filter                 WARNING: Read all safety warnings and all'
+    v: Clean connect™ filter
+    conf: high
+maintenance:
+- task: Wash the tank
+  steps:
+  - Empty the tank. Use warm water and mild soap to clean it, then wipe it dry.
+  refs:
+  - src: dewalt-dxv09pa-manual-20261218
+    loc: line 364
+    quote: '3. Turn vac “ON”.                                        To clean the tank:'
+  - src: dewalt-dxv09pa-manual-20261218
+    loc: line 365
+    quote: '                                                         1. Dump out debris.'
+  - src: dewalt-dxv09pa-manual-20261218
+    loc: line 366
+    quote: '                                                         2. Wash tank thoroughly with warm water and'
+  - src: dewalt-dxv09pa-manual-20261218
+    loc: line 367
+    quote: '                                                            mild soap.'
+  - src: dewalt-dxv09pa-manual-20261218
+    loc: line 368
+    quote: '                                                         3. Wipe out with dry cloth.'

@@ -1,0 +1,55 @@
+kind: model
+tier: B
+id: roborock-f25-gt-gen-2
+brand: roborock
+name: Roborock F25 GT Gen 2
+model_number:
+  v: F25 GT Gen 2
+  src: roborock-gap-roborock-f25-gt-gen-2
+  loc: og:title
+  quote: Rockrobo F25 GT Gen 2 Smart Wet & Dry Vacuum with Zero-Tangle Cleaning
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-18'
+  note: model name as printed in the title of the manufacturer's own page
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet & Dry
+  src: roborock-gap-roborock-f25-gt-gen-2
+  loc: og:title
+  quote: Rockrobo F25 GT Gen 2 Smart Wet & Dry Vacuum with Zero-Tangle Cleaning
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-18'
+  note: wiki type mapped from the manufacturer's own category or product name
+region: US
+specs:
+  battery:
+    v: 4000 mAh
+    src: roborock-gap-roborock-f25-gt-gen-2
+    loc: spec table
+    quote: 'Battery: </span>4000 mAh'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-18'
+listed_attributes:
+- label: Product Size (Wet & Dry Vacuum Cleaner)
+  value: 43.3 × 10.4 × 9.5 in
+- label: Product Size (Vacuum Cleaner with Dock)
+  value: 45.7 × 13.9 × 12.4 in
+- label: Package Size
+  value: 29.1 × 11.3 × 13.5 in
+- label: Gross Weight
+  value: 18.1 lb
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-f25-gt-gen-2
+  retrieved: '2026-11-18'
+  confidence: medium
+  skus:
+  - F25 GT Gen 2
+sources:
+- roborock-gap-roborock-f25-gt-gen-2
+- roborock-auto-parts
+status: stub

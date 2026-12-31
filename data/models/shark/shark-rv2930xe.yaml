@@ -1,0 +1,60 @@
+kind: model
+tier: A
+id: shark-rv2930xe
+brand: shark
+name: Shark PowerDetect ThermaCharged Robot Vacuum and Mop in White RV2930XE
+model_number:
+  v: RV2930XE
+  src: shark-rv2930xe-pdp-20261211
+  loc: line 316
+  quote: 'Model: RV2930XE'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-rv2930xe-pdp-20261211
+  loc: line 316 and title
+  quote: 'Model: RV2930XE'
+  conf: high
+sources:
+- shark-part-xpmfrv2300-20261230
+- shark-part-rvbat85014-20261230
+- shark-browser-page-rv2930xe-20261105
+- shark-rv2930xe-pdp-20261211
+status: stub
+family: shark-rv2930xe-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '12.4'
+    unit: in
+    src: shark-browser-page-rv2930xe-20261105
+    loc: line 373, model line 367
+    quote: 'Cleaning Path Width:  12.4 in'
+    conf: high
+  runtime_min:
+    v: '180'
+    unit: min
+    src: shark-browser-page-rv2930xe-20261105
+    loc: line 379, model line 367
+    quote: 'Battery Life (mins):  180'
+    conf: high
+consumables:
+- kind: filter
+  name: Robot Self-Empty Base Post-Motor Filter
+  part_number:
+    v: XPMFRV2300
+    src: shark-part-xpmfrv2300-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XPMFRV2300'
+    conf: high
+parts:
+- name: Robot Li-ion Battery (50E)
+  category: battery
+  part_number:
+    v: RVBAT85014
+    src: shark-part-rvbat85014-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: RVBAT85014'
+    conf: high

@@ -1,0 +1,142 @@
+kind: model
+tier: A
+id: dreame-l60-ultra
+brand: dreame
+name: Dreame L60 Ultra
+model_number:
+  v: L60 Ultra
+  src: dreame-live-l60-ultra-20261211
+  loc: line 671
+  quote: With 35,000Pa* Vormax suction, L60 Ultra lifts embedded dust and hair from hard floors and carpets, delivering a deeper clean in fewer passes.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-live-l60-ultra-20261211
+  loc: page title
+  quote: Dreame L60 Ultra Robot Vacuum | Dreame US
+  conf: high
+specs:
+  suction_pa:
+    v: '35,000'
+    unit: Pa
+    src: dreame-live-l60-ultra-20261211
+    loc: line 671
+    quote: 'With 35,000Pa* Vormax suction, L60 Ultra lifts embedded dust and hair from hard floors and carpets, delivering a deeper clean in fewer passes.'
+    conf: high
+    retrieved: '2026-12-11'
+    note: Suction as printed in the sentence that names this model.
+  dimensions:
+    v: 13.82 x 13.82 x 3.23in (351 x 351 x 82mm)
+    src: dreame-auto-l60-ultra
+    loc: lines 891 and 892, model line 890
+    quote: Robot Vacuum Dimensions 13.82 x 13.82 x 3.23in (351 x 351 x 82mm)
+    conf: high
+  weight_lb:
+    v: '9'
+    unit: lb
+    src: dreame-auto-l60-ultra
+    loc: lines 897 and 898, model line 890
+    quote: Robot Vacuum Weight 9 lbs (4.1kg)
+    conf: high
+listed_attributes:
+- label: Product Name
+  value: L60 Ultra
+- label: Base Station Dimensions
+  value: 13.39 x 17.95 x 23.23in (340 x 456 x 590mm)
+- label: Base Station Weight
+  value: 20.3 lbs (9.2kg)
+- label: Navigation
+  value: 3D ToF
+- label: Obstacle Avoidance
+  value: 3D ToF + AI Camera + LED
+- label: Main Brush Type
+  value: HyperStream Detangling DuoBrush
+- label: Mop Type
+  value: Dual Omni-Scrub Mops
+- label: Mop Material
+  value: Regular Mop Pad
+- label: Mop Lifting
+  value: 0.41in (10.5mm)
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Dust Box Capacity
+  value: 275ml
+- label: Voice Control
+  value: Direct & Third-Party
+- label: Clean/Used Water Tank Capacity
+  value: 4.5L/4.0L
+- label: Auto Mop Cleaning with Hot Water
+  value: √ (212°F/100°C)
+- label: AI Recognition & Object Type Count
+  value: √, 280+
+- label: Self-Cleaning Washboard
+  value: √ (AceClean DryBoard)
+- label: Auto Solution Adding
+  value: √ (Single-Tank Compartment)
+- label: Auto-Empty
+  value: √(100 Days)
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/l60-ultra-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - L60 Ultra
+sources:
+- dreame-auto-l60-ultra
+- dreame-live-l60-ultra-20261211
+status: stub
+todo:
+- 'Obstacle Crossing Height withdrawn 2026-11-13 (flagged re-audit 25): Dreame US product page recapture sha256 09deacf51943… still prints a listed row of 1.81 in beside 3 cm for one step (those two figures do not match) and a footnote that puts the single-step limit at 1.18 in, equal to 3 cm. No value stored. Existing dreame-auto-l60-ultra hash not rewritten.'
+family: dreame-l60-ultra-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100002709'
+    src: dreame-auto-catalogue
+    loc: store record 15033511641460
+    quote: '20010100002709'
+    conf: high
+  notes: 'Store title: Dreame L60 Ultra Accessory Cleaning Kit'
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001781'
+    src: dreame-auto-catalogue
+    loc: store record 14989158580596, fit list
+    quote: '20010100001781'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Dreame Robot Vacuum Side Brush for L40 Ultra Gen 2/D20 Pro Plus'
+- name: Hyperstream detangling duobrush 2.0
+  category: brush_roll
+  part_number:
+    v: '20010100002330'
+    src: dreame-auto-catalogue
+    loc: store record 14961486987636, fit list
+    quote: '20010100002330'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 2.0 (X60 Series)'
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001360'
+    src: dreame-gap-products-json
+    loc: store record 14694378668404, fit list
+    quote: '20010100001360'
+    conf: high
+    note: The fit list in the product description names this model.
+  replacement_name:
+    v: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    src: dreame-gap-products-json
+    loc: store record 14694378668404, fit list
+    quote: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    conf: high
+    note: The fit list in the product description names this model.

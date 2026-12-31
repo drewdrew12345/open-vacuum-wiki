@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: ecovacs-deebot-x5-pro-omni
+brand: ecovacs
+family: ecovacs-deebot-x5-pro-omni
+name: ECOVACS DEEBOT X5 PRO OMNI
+model_number:
+  v: DEEBOT X5 PRO OMNI
+  src: ecovacs-us-deebot-x5-pro-omni-20261121
+  loc: p.1
+  quote: DEEBOT X5 PRO OMNI Robot Vacuum & Mop with AI (Strong Suction, Carpet, Anti-Tangle)
+  conf: high
+  note: marketing name on a body line of the US shop page
+type: robot
+subtype: robot_vacuum_mop
+type_basis:
+  v: Robot Vacuum & Mop
+  src: ecovacs-us-deebot-x5-pro-omni-20261121
+  loc: page title
+  quote: DEEBOT X5 PRO OMNI Robot Vacuum & Mop with AI (Strong Suction, Carpet, Anti-Tangle)
+  conf: high
+  note: the page's own title names this robot and this form
+region: US
+aliases:
+- v: DDX39
+  src: ecovacs-manual-us-x5-pro-omni
+  loc: line 1029
+  quote: ' Model                       DDX39'
+  conf: high
+  note: regulatory model code on this line of the US instruction manual; the manual does not print the marketing name
+variants: []
+specs:
+  suction_pa:
+    v: '12800'
+    src: ecovacs-us-deebot-x5-pro-omni-20261121
+    loc: lines 222 and 223, heading line 221, page title
+    quote: vacuum level（MAX）（Pa） 12800
+    conf: high
+    note: from the parameter table on ECOVACS's page for this robot
+    unit: Pa
+  mopping:
+    v: 0.6in Auto-lift Mopping
+    src: ecovacs-us-deebot-x5-pro-omni-20261121
+    loc: line 112
+    quote: With 0.6in Auto-lift Mopping, DEEBOT X5 PRO OMNI intelligently adjusts when encountering carpets, automatically lifting the mopping pad to prevent wetting while increasing suction power to effectively vacuum hidden dust, ensuring thorough cleaning and preventing secondary contamination.
+    conf: high
+    note: opening span of the mop sentence that names this model; several runtime figures on the page are not stored
+consumables:
+- kind: bag
+  name: Dust bag
+  replacement_name:
+    v: Antibacterial* Dust Bags for X5 PRO OMNI/X2 OMNI/T30S/T30S PRO/T30S AI
+    src: ecovacs-deebot-t30s-product-20261218
+    loc: line 257, fits line 256
+    quote: Antibacterial* Dust Bags for X5 PRO OMNI/X2 OMNI/T30S/T30S PRO/T30S AI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- kind: filter
+  name: Filter
+  replacement_name:
+    v: Antibacterial Filter for X5 PRO OMNI
+    src: ecovacs-help-us-deebot-x5-pro-omni
+    loc: line 132, fits line 133
+    quote: Antibacterial Filter for X5 PRO OMNI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- kind: mop_pad
+  name: Mopping pad
+  replacement_name:
+    v: Washable Mopping Pad for X5 PRO OMNI
+    src: ecovacs-help-us-deebot-x5-pro-omni
+    loc: line 136, fits line 137
+    quote: Washable Mopping Pad for X5 PRO OMNI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+parts:
+- category: brush_roll
+  name: Main brush
+  replacement_name:
+    v: Anti-Tangle Main Brush for X5 PRO OMNI
+    src: ecovacs-help-us-deebot-x5-pro-omni
+    loc: line 128, fits line 129
+    quote: Anti-Tangle Main Brush for X5 PRO OMNI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+- category: other
+  name: Side brush
+  replacement_name:
+    v: Side Brush for X5 PRO OMNI
+    src: ecovacs-help-us-deebot-x5-pro-omni
+    loc: line 124, fits line 125
+    quote: Side Brush for X5 PRO OMNI
+    conf: high
+    note: ECOVACS's US store lists this robot under "Compatible with".
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- ecovacs-us-deebot-x5-pro-omni-20261121
+- ecovacs-manual-us-x5-pro-omni
+- ecovacs-help-us-deebot-x5-pro-omni
+- ecovacs-deebot-t30s-product-20261218
+status: partial
+todo: []

@@ -1,0 +1,47 @@
+kind: model
+tier: A
+id: eufy-robot-vacuum-omni-c30
+brand: eufy
+family: eufy-robot-vacuum-omni-c30
+name: eufy Robot Vacuum Omni C30
+model_number:
+  v: T210Q / T210S
+  src: eufy-omni-c30-manual-en
+  loc: p.21
+  quote: T210Q / T210S
+  conf: high
+  note: Spec-table Model Name is the pair. This manual never says which code is C30 and which is Omni C30 Edge.
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robot Vacuum
+  src: eufy-omni-c30-manual-en
+  loc: p.9
+  quote: Robot Vacuum-C Series > Omni C30 Edge / C30
+  conf: high
+  note: wiki type mapped from the manufacturer's own wording in this manual
+aliases:
+- v: C30
+  src: eufy-omni-c30-manual-en
+  loc: p.1
+  quote: Omni C30 Edge / C30
+  conf: medium
+  note: Right-hand name in the joint heading. "Omni C30" is not its own phrase; it only occurs as the start of "Omni C30 Edge".
+specs:
+  battery:
+    v: 5200 mAh
+    src: eufy-omni-c30-manual-en
+    loc: p.21
+    quote: Battery                            Li-ion 5200 mAh
+    conf: high
+    note: Shared robot block under Model Name T210Q / T210S. Not marked Edge-only (the water reservoir on this page is).
+  voltage_v:
+    v: 20V
+    src: eufy-omni-c30-manual-en
+    loc: p.21
+    quote: Input                              20V
+    conf: high
+    note: Robot input in that shared block. The station block on the same page is 100-240V and is not this value.
+sources:
+- eufy-omni-c30-manual-en
+status: partial

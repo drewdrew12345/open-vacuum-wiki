@@ -1,0 +1,245 @@
+kind: family
+id: miele-complete-c2
+brand: miele
+name: Complete C2 (SF*)
+type: canister
+years: null
+summary: Miele Complete C2 (SF*). Shared bag, filters, accessories, troubleshooting and maintenance come from the operating instructions; per-model data from Miele US product data sheets.
+models:
+- miele-complete-c2-hardfloor-powerline-sfae0
+covered_model_numbers: []
+specs: {}
+consumables:
+- kind: bag
+  name: Original Miele FilterBag
+  type_code:
+    v: GN
+    src: miele-c2-manual
+    loc: p.19
+    quote: Only use original Miele GN FilterBags
+    conf: high
+  bag_type: miele-gn
+  part_number: null
+  interval: null
+- kind: filter
+  name: Motor protection filter (supplied in every FilterBag pack)
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval:
+    v: with every new pack of FilterBags
+    src: miele-c2-manual
+    loc: p.22
+    quote: Replace this filter every time you start a
+    conf: high
+    derived: the manual ties this filter to each new FilterBag pack; wording ours
+- kind: filter
+  name: HEPA AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id001
+    v: SF-HA 50
+    src: miele-c2-manual
+    loc: p.29
+    quote: (SF-HA 50)
+    conf: medium
+    note: designation on its own line; name 'HEPA AirClean 50 exhaust filter' is on the adjacent line of the accessories list
+  interval:
+    v: every 50 hours of use
+    src: miele-c2-manual
+    loc: p.15
+    quote: 50 operating hours
+    conf: high
+    derived: manual figure of 50 hours of operation; wording ours
+- kind: filter
+  name: Active AirClean 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id002
+    v: SF-AA 50
+    src: miele-c2-manual
+    loc: p.29
+    quote: (SF-AA 50)
+    conf: medium
+    note: designation on its own line; name 'Active AirClean 50 exhaust filter' is on the adjacent line of the accessories list
+  interval:
+    v: every 50 hours of use
+    src: miele-c2-manual
+    loc: p.15
+    quote: 50 operating hours
+    conf: high
+    derived: manual figure of 50 hours of operation; wording ours
+- kind: filter
+  name: AirClean Plus 50 exhaust filter
+  type_code: null
+  bag_type: null
+  part_number: &id003
+    v: SF-AP 50
+    src: miele-c2-manual
+    loc: p.29
+    quote: (SF-AP 50)
+    conf: medium
+    note: designation on its own line; name 'AirClean Plus 50 exhaust filter' is on the adjacent line of the accessories list
+  interval:
+    v: every 50 hours of use
+    src: miele-c2-manual
+    loc: p.15
+    quote: 50 operating hours
+    conf: high
+    derived: manual figure of 50 hours of operation; wording ours
+parts:
+- name: TurboTeQ Turbobrush
+  category: floor_tool
+  part_number:
+    v: STB 305-3
+    src: miele-c2-manual
+    loc: p.28
+    quote: TurboTeQ Turbobrush (STB 305-3)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Parquet floor brush (natural bristle)
+  category: floor_tool
+  part_number:
+    v: SBB Parquet-3
+    src: miele-c2-manual
+    loc: p.28
+    quote: Floor brush Parquet (SBB Parquet-3)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Handheld Turbobrush Mini
+  category: attachment
+  part_number:
+    v: STB 101
+    src: miele-c2-manual
+    loc: p.28
+    quote: Turbobrush Turbo Mini (STB 101)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Universal brush
+  category: attachment
+  part_number:
+    v: SUB 20
+    src: miele-c2-manual
+    loc: p.28
+    quote: Universal brush (SUB 20)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Radiator brush
+  category: attachment
+  part_number:
+    v: SHB 30
+    src: miele-c2-manual
+    loc: p.28
+    quote: Radiator brush (SHB 30)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: Mattress tool
+  category: attachment
+  part_number:
+    v: SMD 10
+    src: miele-c2-manual
+    loc: p.28
+    quote: Mattress tool (SMD 10)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: XL upholstery nozzle
+  category: attachment
+  part_number:
+    v: SPD 20
+    src: miele-c2-manual
+    loc: p.28
+    quote: XL upholstery nozzle (SPD 20)
+    conf: high
+  notes: optional accessory listed in the manual (Miele sales designation)
+- name: HEPA AirClean 50 exhaust filter
+  category: filter
+  part_number: *id001
+- name: Active AirClean 50 exhaust filter
+  category: filter
+  part_number: *id002
+- name: AirClean Plus 50 exhaust filter
+  category: filter
+  part_number: *id003
+attachments: []
+fit:
+  hose_to_machine: null
+  hose_to_wand: null
+  wand_to_tool: null
+  power_nozzle_connection: null
+  notes: No OEM dimension for Miele hose/wand ends is published in these documents. Miele's tool fittings are widely reported as ~35 mm but that is unverified here - fit is 'unknown'
+    until measured.
+issues:
+- symptom: Vacuum switches itself off (overheating)
+  causes:
+  - cause: Blocked wand/hose or a large object in the airflow
+    fix: Turn off, unplug, clear the blockage.
+  - cause: Full FilterBag or bag pores clogged with fine dust
+    fix: Fit a new FilterBag.
+  - cause: Heavily soiled motor-protection or exhaust filter
+    fix: Replace the filter(s).
+  notes: Let it cool roughly 20-30 minutes before restarting.
+  refs:
+  - src: miele-c2-manual
+    loc: p.27
+    quote: A temperature limiter switches the vacuum cleaner
+- symptom: Bag indicator shows 'full' but the bag is nearly empty (or the reverse)
+  causes:
+  - cause: Fine dust (plaster, flour, drywall) blocks the bag pores
+    fix: Change the bag anyway - suction is genuinely reduced.
+  - cause: Lots of hair/lint keeps airflow high, so the indicator under-reads
+    fix: Change the bag by feel/sight when it is bulging.
+  refs:
+  - src: miele-c2-manual
+    loc: p.20
+    quote: been used to vacuum up fine dust, such
+maintenance:
+- task: Change the FilterBag
+  interval: null
+  parts_needed:
+  - GN FilterBag
+  steps:
+  - Press the release buttons on the hose connector and pull the hose out of the suction socket.
+  - Lift the dust-compartment lid release and open the lid; the bag's flap closes itself.
+  - Pull the bag out by the grip on its collar.
+  - Push a new bag, still folded, into the holder as far as it goes and close the lid until it clicks.
+  refs:
+  - src: miele-c2-manual
+    loc: p.3
+    quote: How to replace the FilterBag
+- task: Replace the motor protection filter
+  interval:
+    v: with every new pack of FilterBags
+    src: miele-c2-manual
+    loc: p.22
+    quote: Replace this filter every time you start a
+    conf: high
+    derived: the manual ties this filter to each new FilterBag pack; wording ours
+  parts_needed:
+  - motor protection filter (in each FilterBag pack)
+  steps:
+  - Open the lid and remove the FilterBag.
+  - Open the filter frame and lift out the old filter by a clean corner.
+  - Fit the new filter, close the frame, refit the bag.
+  refs:
+  - src: miele-c2-manual
+    loc: p.3
+    quote: How to change the motor protection
+- task: Replace the exhaust filter
+  interval: null
+  parts_needed:
+  - HEPA AirClean 50 exhaust filter
+  - Active AirClean 50 exhaust filter
+  - AirClean Plus 50 exhaust filter
+  steps:
+  - 'Open the lid. AirClean type: release the filter grille, lift out the old filter and fit the new one.'
+  - 'Active/HEPA (and similar) types: lift the cartridge out, press the new one down into place, then press the TimeStrip indicator to restart it.'
+  - Use only one exhaust filter at a time.
+  refs:
+  - src: miele-c2-manual
+    loc: p.3
+    quote: How to replace the AirClean exhaust
+sources:
+- miele-c2-manual
+status: partial
+todo:
+- Manual identified as C2 by Miele's PDF title 'SFxxx_US' (not in body text); confirm type list.

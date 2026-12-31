@@ -1,0 +1,130 @@
+kind: model
+tier: A
+id: ultenic-d6s
+brand: ultenic
+family: ultenic-d6s-family
+name: "Ultenic D6S"
+model_number:
+  v: "D6S"
+  src: ultenic-d6s-manual-20261218
+  loc: "line 2"
+  quote: "    Model: D6S"
+  conf: high
+  note: "Model code printed on the cover of the official user manual."
+type: robot
+type_basis:
+  v: robot
+  src: ultenic-d6s-manual-20261218
+  loc: lines 2 and 575
+  quote: '    Model: D6S'
+  conf: high
+  note: The user manual's maintenance instructions refer to this machine as a robot.
+sources:
+- ultenic-manua-ls-robot
+- ultenic-wayback-cdx-product-urls
+- ultenic-d6s-manual-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Dust box HEPA filter
+  standard_fit:
+    src: ultenic-d6s-manual-20261218
+    loc: line 511
+    quote: Dust Box and HEPA Filter                            5. Rinse the dust box and HEPA ﬁlter with water.
+    v: HEPA Filter
+    conf: high
+  interval:
+    src: ultenic-d6s-manual-20261218
+    loc: line 590
+    quote: '           HEPA ﬁlter                        Every week                      Every 3-6 months'
+    v: 3-6 months
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    src: ultenic-d6s-manual-20261218
+    loc: line 148
+    quote: '          Mop              Mop Pad          Side Brush'
+    v: Mop Pad
+    conf: high
+maintenance:
+- task: Clean the mop, brushes and dust box
+  steps:
+  - After each use, detach the mop cloth, rinse it and the tank, then dry both.
+  - Each week, clean the roller brush, dust box and HEPA filter. Rinse the box and filter with water and air-dry completely before use. Replace the filter every three to six months.
+  - Replace the roller brush every six to twelve months. Clean the side brush every two weeks and change it every three to six months.
+  refs:
+  - src: ultenic-d6s-manual-20261218
+    loc: line 497
+    quote: '                                                  1. Remove the mop cloth from the water tank'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 500
+    quote: '                                                     after each use.'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 502
+    quote: '                                                  2. Thoroughly rinse the mop cloth and water'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 503
+    quote: '                                                     tank with water.'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 505
+    quote: '                                                  3. Sun-dry or dry wipe the mop cloth and water'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 506
+    quote: '                                                     stains in the water tank to avoid mildew or'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 507
+    quote: '                                                     odor.'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 511
+    quote: Dust Box and HEPA Filter                            5. Rinse the dust box and HEPA ﬁlter with water.
+  - src: ultenic-d6s-manual-20261218
+    loc: line 513
+    quote: '                                                    6. Before the next use, please completely air dry'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 515
+    quote: '                                                       the dust box and HEPA ﬁlter. If the original'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 517
+    quote: '                                                       HEPA ﬁlter is not completely dry, replace it.'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 574
+    quote: Maintenance Frequency
+  - src: ultenic-d6s-manual-20261218
+    loc: line 575
+    quote: 'Maintain and replace parts at the following intervals to keep the robot running at optimal performance:'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 578
+    quote: '              Parts                   Maintenance Frequency              Replacement Frequency'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 581
+    quote: '              Mop                     Wash mop after each use                Every 3-5 Months'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 584
+    quote: '           Side Brush                       Every 2 weeks                    Every 3-6 months'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 587
+    quote: '          Roller Brush                       Every week                     Every 6-12 months'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 590
+    quote: '           HEPA ﬁlter                        Every week                      Every 3-6 months'
+  - src: ultenic-d6s-manual-20261218
+    loc: line 593
+    quote: '            Dust Box                         Every week                              /'
+specs:
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: ultenic-d6s-manual-20261218
+    loc: line 623
+    quote: ' Rated working voltage            14.4V'
+    conf: high
+  battery:
+    v: '2600'
+    unit: mAh
+    src: ultenic-d6s-manual-20261218
+    loc: line 626
+    quote: '    Battery capacity            2600mAh'
+    conf: high

@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: narwal-freo-z10-turbo
+brand: narwal
+name: Narwal Freo Z10 Turbo Robot Vacuum & Mop
+model_number:
+  v: Freo Z10 Turbo
+  src: narwal-freo-z10-turbo-oem-20261211
+  quote: Narwal Freo Z10 Turbo  Narwal Freo Z10 Turbo
+  conf: high
+  loc: line 185
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: narwal-freo-z10-turbo-oem-20261211
+  loc: line 185 and title
+  quote: Narwal Freo Z10 Turbo  Narwal Freo Z10 Turbo
+  conf: high
+subtype: robot_vacuum_mop
+sources:
+- narwal-auto-catalogue
+- narwal-freo-z10-turbo-oem-20261211
+- narwal-z10-turbo-bags-20261230
+- narwal-z10-turbo-detergent-20261230
+status: stub
+family: narwal-freo-z10-turbo-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  dimensions:
+    v: 13.98 in × 13.78 in × 4.24 in
+    src: narwal-freo-z10-turbo-oem-20261211
+    loc: lines 186 and 187, model line 185
+    quote: Robot Vacuum Dimensions  Robot Vacuum Dimensions 13.98 in × 13.78 in × 4.24 in  13.98 in × 13.78 in × 4.24 in
+    conf: high
+  weight_kg:
+    v: '4.5'
+    unit: kg
+    src: narwal-freo-z10-turbo-oem-20261211
+    loc: lines 192 and 193, model line 185
+    quote: Robot Vacuum Weight  Robot Vacuum Weight 4.5 Kg(9.92 lb)  4.5 Kg(9.92 lb)
+    conf: high
+  suction_pa:
+    v: '25000'
+    unit: Pa
+    src: narwal-freo-z10-turbo-oem-20261211
+    loc: lines 194 and 195, model line 185
+    quote: Maximum Suction  Maximum Suction 25,000Pa  25,000Pa
+    conf: high
+  battery:
+    v: 5,200mAh
+    src: narwal-freo-z10-turbo-oem-20261211
+    loc: lines 204 and 205, model line 185
+    quote: Battery Capacity  Battery Capacity 5,200mAh  5,200mAh
+    conf: high
+consumables:
+- kind: bag
+  name: Base station dust bags
+  replacement_name:
+    v: Dust Bag *2
+    conf: high
+    src: narwal-z10-turbo-bags-20261230
+    loc: line 109
+    quote: 'Contents : Dust Bag *2'
+    note: The product title on lines 105 and 114 names Freo Z10 Turbo.
+- kind: floor_detergent
+  name: Floor detergent
+  replacement_name:
+    v: Floor Detergent*1
+    conf: high
+    src: narwal-z10-turbo-detergent-20261230
+    loc: line 109
+    quote: 'Contents : Floor Detergent*1'
+    note: The product title on lines 105 and 114 names Freo Z10 Turbo.
+parts:
+- name: Anti-tangle side brush
+  category: other
+  replacement_name:
+    v: Anti-Tangle Side Brush for Flow 2/Freo 20/Freo 20 Edge/Freo Z10 Turbo
+    src: narwal-auto-catalogue
+    loc: store record 10583038591157
+    quote: Anti-Tangle Side Brush for Flow 2/Freo 20/Freo 20 Edge/Freo Z10 Turbo
+    conf: high

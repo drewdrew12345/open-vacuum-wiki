@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: karcher-1-667-311-0
+brand: karcher
+name: 'Kärcher NT 65/2 Ap Tc Agri 1.667-311.0'
+model_number:
+  v: 'NT 65/2 Ap Tc Agri'
+  src: karcher-pi-16673110-en-20261211
+  loc: 'line 2'
+  quote: 'The NT 65/2 Ap Tc Agri is a powerful, dual-motor wet and dry vacuum cleaner for professional use. Thanks to the cleaning of the'
+  conf: high
+aliases:
+- v: 1.667-311.0
+  src: karcher-pi-16673110-en-20261211
+  loc: line 17
+  quote: '                                                                                                                                       NT 65/2 Ap Tc Agri, 1.667-311.0, 2026-12-04'
+  conf: high
+type: wet_dry
+type_basis:
+  v: 'wet and dry'
+  src: karcher-pi-16673110-en-20261211
+  loc: 'line 2'
+  quote: 'The NT 65/2 Ap Tc Agri is a powerful, dual-motor wet and dry vacuum cleaner for professional use. Thanks to the cleaning of the'
+  conf: high
+family: karcher-1-667-311-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-16673110
+- karcher-pi-16673110-en-20261211
+status: stub
+consumables:
+- kind: filter
+  name: Dry flat pleated filter
+  part_number:
+    src: karcher-pi-16673110-en-20261211
+    loc: line 72
+    quote: Dry flat pleated filter, label, suitable for NT      1 6.904-283.0   Dry flat pleated filter made from cellulose fibre material with a label. Suitable for NT 65/2 Ap     
+    v: 6.904-283.0
+    conf: high
+- kind: filter
+  name: Wet and dry PES flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-16673110-en-20261211
+    loc: line 75
+    quote: Wet & Dry flat pleated filter, PES fibre             2 6.904-284.0   Wet & Dry flat pleated filter made from PES fibre material with PTFE coating with a blue label.      
+    v: 6.904-284.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags (5-pack, optional)
+  part_number:
+    src: karcher-pi-16673110-en-20261211
+    loc: line 158
+    quote: Fleece filter bags, 5 Piece(s), NT 65, NT 70, NT    22 2.885-753.0   Tear-resistant fleece filter bags of dust class M, suitable for Kärcher wet and dry vacuum cleaners.   
+    v: 2.885-753.0
+    conf: high
+- kind: filter
+  name: Membrane filter (optional)
+  part_number:
+    src: karcher-pi-16673110-en-20261211
+    loc: line 165
+    quote: Membrane filter, NT 65, NT 70, NT 72, NT 75,        24 6.904-282.0   Polyester needle fleece membrane/fabric filter – BIA-C -, washable up to 40°C, metal fibres for        
+    v: 6.904-282.0
+    conf: high
+maintenance:
+- task: Wash the membrane filter
+  steps:
+  - If using the optional membrane filter 6.904-282.0, keep the wash temperature at or below 40 °C.
+  refs:
+  - src: karcher-pi-16673110-en-20261211
+    loc: line 165
+    quote: Membrane filter, NT 65, NT 70, NT 72, NT 75,        24 6.904-282.0   Polyester needle fleece membrane/fabric filter – BIA-C -, washable up to 40°C, metal fibres for        
+specs:
+  tank_capacity_gal:
+    v: '65'
+    unit: L
+    src: karcher-int-16673110
+    loc: line 139, model line 120
+    quote: Container capacity (l)       65
+    conf: high
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: karcher-int-16673110
+    loc: line 143, model line 120
+    quote: Cable length (m)       10
+    conf: high
+  weight_kg:
+    v: '25'
+    unit: kg
+    src: karcher-int-16673110
+    loc: line 145, model line 120
+    quote: Weight without accessories (kg)       25
+    conf: high
+  dimensions:
+    v: 682 x 574 x 860
+    unit: mm
+    src: karcher-int-16673110
+    loc: line 147, model line 120
+    quote: Dimensions (L × W × H) (mm)       682 x 574 x 860
+    conf: high

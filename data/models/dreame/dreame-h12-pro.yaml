@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: dreame-h12-pro
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H12 Pro Wet and Dry Vacuum
+model_number:
+  v: H12 Pro
+  src: dreame-h12-pro-oem-20261210
+  quote: Product Name H12 Pro Wet and Dry Vacuum
+  conf: high
+  loc: line 732
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+inherit_from_family: false
+accuracy: sourced
+specs:
+  dirt_response:
+    v: Automatic suction adjustment
+    src: dreame-us-h12-pro-20261121
+    loc: line 724
+    quote: Automatic suction adjustment ensures virtually every mess is eliminated on the first pass. Equipped with an advanced sensor, H12 Pro adjusts suction according to the mess detected, optimizing power efficiency and cleaning power.
+    conf: high
+    note: A sensor adjusts suction to the detected mess.
+  motor_power_w:
+    v: '300'
+    unit: W
+    src: dreame-us-h12-pro-20261121
+    loc: line 777, model line 776
+    quote: Rated Power  300W
+    conf: high
+  weight_kg:
+    v: '4.9'
+    unit: kg
+    src: dreame-us-h12-pro-20261121
+    loc: line 778, model line 776
+    quote: Weight 4.9kg
+    conf: high
+  battery:
+    v: 6 x 4,000mAh
+    src: dreame-us-h12-pro-20261121
+    loc: line 779, model line 776
+    quote: Battery Capacity 6 x 4,000mAh
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: dreame-us-h12-pro-20261121
+    loc: line 780, model line 776
+    quote: Maximum Runtime 35min
+    conf: high
+  clean_tank_capacity:
+    v: '900'
+    unit: ml
+    src: dreame-us-h12-pro-20261121
+    loc: line 782, model line 776
+    quote: Clean Water Tank 900mL
+    conf: high
+  dirty_tank_capacity:
+    v: '700'
+    unit: ml
+    src: dreame-us-h12-pro-20261121
+    loc: line 783, model line 776
+    quote: Used Water Tank 700mL
+    conf: high
+sources:
+- dreame-us-h12-pro-20261121
+- dreame-auto-h12-pro
+- dreame-browser-h12-pro-wet-dry-vacuum-20261105
+- dreame-us-h12-pro-20261121-20261209
+- dreame-h12-pro-oem-20261210
+status: stub
+type_basis:
+  v: Wet and Dry
+  src: dreame-h12-pro-oem-20261210
+  loc: line 732
+  quote: Product Name H12 Pro Wet and Dry Vacuum
+  conf: high
+consumables:
+- kind: floor_detergent
+  name: Multi-surface cleaning solution
+  replacement_name:
+    v: Dreame Multi-Surface Cleaning Solution for H12 Series/G10 Series(2-Pack,500ml Each)
+    src: dreame-gap-products-json
+    loc: store record 14743919296884, fit list
+    quote: Dreame Multi-Surface Cleaning Solution for H12 Series/G10 Series(2-Pack,500ml Each)
+    conf: high

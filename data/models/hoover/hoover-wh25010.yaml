@@ -1,0 +1,32 @@
+kind: model
+tier: A
+id: hoover-wh25010
+brand: hoover
+name: Hoover Handheld Steamer WH25010
+model_number:
+  v: WH25010
+  conf: high
+  quote: WH25010
+  src: hoover-us-wh25010-20261210
+  loc: line 328
+type: steam_mop
+subtype: handheld_steamer
+sources:
+- hoover-auto-catalogue
+- hoover-us-wh25010-20261210
+- hoover-p4-wh25010-user-manual
+status: stub
+family: hoover-wh25010-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Empty after use
+  steps:
+  - Let the steamer cool down after cleaning. Empty any remaining water and store the steamer indoors.
+  refs:
+  - src: hoover-p4-wh25010-user-manual
+    loc: line 175
+    quote: '                                                    If, you are done cleaning then let it cool, empty'
+  - src: hoover-p4-wh25010-user-manual
+    loc: line 176
+    quote: '                                                    the remaining water and store indoors. If, you                                           Easily tackle wet messes with streak-free'

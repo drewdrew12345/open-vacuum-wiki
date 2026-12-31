@@ -1,0 +1,114 @@
+kind: model
+id: oreck-uk30100pc
+brand: oreck
+family: oreck-uk30100-series
+name: Oreck Elevate Control Vacuum UK30100PC
+model_number:
+  v: UK30100
+  src: oreck-product-user-guides-20261211
+  loc: line 51
+  quote: Elevate Control Upright UK30100
+  conf: high
+type: upright
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: • Do not pick up anything that is burning or smoking, such as cigarettes, matches, or                                       UK30100                   120V            4A               480W             30 ft               9 lbs
+    conf: high
+    note: "The UK30100, UK30100COM and UK30170 share the same voltage, current, power, cord length and weight."
+  motor_current_a:
+    v: '4'
+    unit: A
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: • Do not pick up anything that is burning or smoking, such as cigarettes, matches, or                                       UK30100                   120V            4A               480W             30 ft               9 lbs
+    conf: high
+  motor_power_w:
+    v: '480'
+    unit: W
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: • Do not pick up anything that is burning or smoking, such as cigarettes, matches, or                                       UK30100                   120V            4A               480W             30 ft               9 lbs
+    conf: high
+    note: "Input power at 120 V and 4 A."
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: • Do not pick up anything that is burning or smoking, such as cigarettes, matches, or                                       UK30100                   120V            4A               480W             30 ft               9 lbs
+    conf: high
+  weight_lb:
+    v: '9'
+    unit: lb
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: p.1
+    quote: • Do not pick up anything that is burning or smoking, such as cigarettes, matches, or                                       UK30100                   120V            4A               480W             30 ft               9 lbs
+    conf: high
+consumables:
+- kind: bag
+  name: Standard filtration bag
+  part_number:
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 164
+    quote: '                                             AK1CC6 - Standard, AK1CC6A -                                                      8                                           power head nozzle.'
+    v: AK1CC6
+    conf: high
+- kind: bag
+  name: Allergen filtration bag
+  part_number:
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 164
+    quote: '                                             AK1CC6 - Standard, AK1CC6A -                                                      8                                           power head nozzle.'
+    v: AK1CC6A
+    conf: high
+- kind: bag
+  name: HEPA filtration bag
+  part_number:
+    src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 165
+    quote: ELEVATE                                      Allergen, and AK1CC6H -HEPA
+    v: AK1CC6H
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Replace the filtration bag
+  steps:
+  - Unplug before service. Replace the bag when the contents reach the maximum fill line.
+  refs:
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 209
+    quote: '                                                                                                                                                                            PERSONAL INJURY, UNPLUG BEFORE'
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 210
+    quote: '                                                                                                                                                                            CLEANING OR SERVICING.'
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 211
+    quote: '                                       change the filtration bag when the                                                      Slide the service door down away from'
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 212
+    quote: '                                       contents reach the MAXIMUM FILL'
+  - src: oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+    loc: line 213
+    quote: '                                       LINE. Overloading may result in loss'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- oreck-p4-964a00253-r1-oreckelevatecontrol-mnl
+- oreck-product-user-guides-20261211
+status: stub
+todo:
+- The manual also covers UK30100COM, UK30170.
+tier: A
+type_basis:
+  v: Upright
+  src: oreck-product-user-guides-20261211
+  loc: line 51
+  quote: Elevate Control Upright UK30100
+  conf: high

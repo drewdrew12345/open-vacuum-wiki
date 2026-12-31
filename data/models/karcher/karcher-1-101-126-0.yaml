@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: karcher-1-101-126-0
+brand: karcher
+name: Kärcher Puzzi 30/4 1.101-126.0
+model_number:
+  v: '1.101-126.0'
+  src: karcher-live-1-101-126-0-20261211
+  loc: line 44
+  quote: 'Order number: 1.101-126.0'
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet extractor
+  src: karcher-live-1-101-126-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 1.101-126.0'
+  conf: high
+region: US
+specs:
+  airflow_cfm:
+    v: '157'
+    unit: CFM
+    src: karcher-auto-1-101-126-0
+    loc: line 49, model line 44
+    quote: Air flow (cfm)     157
+    conf: high
+  cord_length_ft:
+    v: '50'
+    unit: ft
+    src: karcher-auto-1-101-126-0
+    loc: line 55, model line 44
+    quote: Length of cord (ft)     50
+    conf: high
+  weight_lb:
+    v: '57.3'
+    unit: lb
+    src: karcher-auto-1-101-126-0
+    loc: line 57, model line 44
+    quote: Weight without accessories (lb)     57.3
+    conf: high
+  dimensions:
+    v: 23.2 x 18.5 x 30.8
+    unit: in
+    src: karcher-auto-1-101-126-0
+    loc: line 59, model line 44
+    quote: Dimensions (L x W x H) (in)     23.2 x 18.5 x 30.8
+    conf: high
+listed_attributes:
+- label: Area performance ( ft²/hr )
+  value: 646 - 807
+- label: Waterlift ( in )
+  value: '85'
+- label: Spray pressure/ram pressure ( bar )
+  value: '4'
+- label: Spray rate ( gal/min / l/s )
+  value: 0.78 / 3
+- label: Fresh / waste water tank ( gal )
+  value: 8 / 4
+- label: Color
+  value: anthracite
+- label: Weight (with accessories) ( lb )
+  value: '61.6'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/puzzi-30-4-p11011260
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.101-126.0
+  - Puzzi 30/4
+sources:
+- karcher-auto-1-101-126-0
+- karcher-live-1-101-126-0-20261211
+- karcher-accessory-50354880-us-20261230
+status: stub
+family: karcher-1-101-126-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Homebase adapter
+  category: attachment
+  part_number:
+    v: 5.035-488.0
+    src: karcher-accessory-50354880-us-20261230
+    loc: line 43, device list 1.101-126.0
+    quote: 'Order number: 5.035-488.0'
+    conf: high

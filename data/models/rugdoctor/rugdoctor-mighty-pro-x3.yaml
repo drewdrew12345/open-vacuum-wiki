@@ -1,0 +1,82 @@
+kind: model
+id: rugdoctor-mighty-pro-x3
+brand: rugdoctor
+family: rugdoctor-mighty-pro
+name: Rug Doctor Mighty Pro X3 carpet cleaner
+model_number:
+  v: Mighty Pro X3
+  src: rugdoctor-mighty-pro-x3-20261210
+  loc: line 42
+  quote: Mighty Pro X3 Carpet Cleaner Pet Pack
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: rugdoctor-mighty-pro-x3-20261210
+  loc: page title
+  quote: Mighty Pro X3 Carpet Cleaner Pet Pack | Rug Doctor by BISSELL
+  conf: high
+subtype: upright_extractor
+use_surface:
+- carpet
+- upholstery
+region: US
+variants: []
+specs:
+  clean_tank_capacity:
+    v: '3'
+    unit: gal
+    src: rugdoctor-x3-manual
+    loc: line 277
+    quote: '                       Mighty Pro X3™ is 3 gallons. Fill the lower     stop entering the dome. Switch the machine to'
+    conf: high
+    note: Lower solution tank.
+consumables: []
+parts: []
+issues: []
+maintenance:
+- task: Empty both tanks after use
+  steps:
+  - Empty the clean and dirty tanks immediately after every use.
+  refs:
+  - src: rugdoctor-x3-manual
+    loc: line 117
+    quote: • DO NOT leave water in clean or dirty water tank when not in use. Immediately empty clean and dirty water tank after each use.
+- task: Inspect the brush and filter screen
+  steps:
+  - After each use, unplug the machine and comb debris out of the vibrating brush.
+  - Check the cylindrical screen inside the clear dome. If dirty, push it to the right against the spring to release it. Flush from inside to outside and secure the black end back in the hole.
+  refs:
+  - src: rugdoctor-x3-manual
+    loc: line 392
+    quote: '      • Clean the vibrating brush by pulling down on the plastic brush body (Refer to Replacing A Brush Section). After each'
+  - src: rugdoctor-x3-manual
+    loc: line 393
+    quote: "    \t\t use, unplug the machine from power source and use your finger or an old comb to remove any debris from the \t\t"
+  - src: rugdoctor-x3-manual
+    loc: line 394
+    quote: "    \t\t vibrating brush. If you used any Rug Doctor attachments, also remove debris from the attachment vacuum slot."
+  - src: rugdoctor-x3-manual
+    loc: line 395
+    quote: '      • Clean the vacuum filter. After each use, inspect the cylindrical filter screen located inside of the clear plastic dome'
+  - src: rugdoctor-x3-manual
+    loc: line 396
+    quote: "    \t\t on the front of the machine. If debris is present, remove the filter screen by pushing it right and compressing the \t\t"
+  - src: rugdoctor-x3-manual
+    loc: line 397
+    quote: "    \t\t spring until the filter end is clear of the dome. Clean by running water through the screen from the inside to the \t\t"
+  - src: rugdoctor-x3-manual
+    loc: line 398
+    quote: "    \t\t outside. Replace by compressing the spring wire and inserting the black end securely into place in the hole"
+  - src: rugdoctor-x3-manual
+    loc: line 399
+    quote: "    \t\t inside the dome."
+cleaning_methods: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- rugdoctor-x3-manual
+- rugdoctor-mighty-pro-x3-20261210
+status: stub
+todo:
+- Identity is one product-page sentence. Manual specs are not on that sentence.

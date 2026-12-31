@@ -1,0 +1,286 @@
+kind: model
+tier: A
+id: lindhaus-activa-30-platinum
+brand: lindhaus
+name: Lindhaus Activa 30 platinum
+model_number:
+  v: Activa 30 platinum
+  src: lindhaus-gap-activa-platinum
+  loc: line 95
+  quote: Activa 30 platinum
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-03'
+type: upright
+type_basis:
+  v: upright
+  src: lindhaus-gap-activa-platinum
+  loc: lines 160 and 96
+  quote: Activa 30 platinum ×
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-03'
+  derived: The machine type on line 96 applies to the model on line 160 of this single-model document.
+specs:
+  airflow_cfm:
+    v: '103.8'
+    unit: CFM
+    src: lindhaus-gap-activa-platinum
+    loc: line 111, model line 95
+    quote: Air flow     103.8 CFM
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  motor_power_w:
+    v: '850'
+    unit: W
+    src: lindhaus-gap-activa-platinum
+    loc: line 119
+    quote: Input power     850 W
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  sound_dba:
+    v: '69'
+    unit: dB(A)
+    src: lindhaus-gap-activa-platinum
+    loc: line 123, model line 95
+    quote: Noise level     69 dB(A)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  cord_length_ft:
+    v: '41'
+    unit: ft
+    src: lindhaus-gap-activa-platinum
+    loc: line 124, model line 95
+    quote: Power cord length     41 ft
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  water_lift_in:
+    v: '79'
+    unit: in H2O
+    src: lindhaus-gap-activa-platinum
+    loc: line 128
+    quote: Water lift     79 inH2O
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+  cleaning_width_in:
+    v: '10.7'
+    unit: in
+    src: lindhaus-gap-activa-platinum
+    loc: line 131
+    quote: Working width - brush     10.7 in
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-03'
+    note: Brush working width. The vacuum width is 12 inches.
+listed_attributes:
+- label: 3M Filtrate exhaust microfilter
+  value: Standard
+- label: Base height
+  value: 4.33 in
+- label: Brush rotation speed
+  value: 5000 rpm
+- label: Complete set of accessories included
+  value: Standard
+- label: Dimensions WxLxH
+  value: 12.4x11.8x46.5 in
+- label: Electronic overload control
+  value: Standard
+- label: Filter bag capacity (2-layer paper bag)
+  value: 1.2 gal
+- label: Filtration level HEPA H13 filter at 0.3 μ
+  value: 99.97%
+- label: Insulation class
+  value: II
+- label: Motor protection filter
+  value: Standard
+- label: Motor thermal protection
+  value: Electronic
+- label: Rotafil high-efficiency suction motor
+  value: 850 W
+- label: Total weight
+  value: 14.8 lbs
+- label: Voltage/Frequency
+  value: 120/60 V/Hz
+- label: Weight on handle
+  value: 1.63 lbs
+- label: Working capacity
+  value: 5167 ft²/h
+- label: Working width - vacuum
+  value: 12 in
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/activa-platinum/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - Activa 30 platinum
+sources:
+- lindhaus-gap-activa-platinum
+- lindhaus-activa-30-platinum-guide-20261230-628
+status: partial
+consumables:
+- kind: bag
+  name: Paper filter bag
+  standard_fit:
+    v: 2-layer paper bag
+    conf: high
+    src: lindhaus-gap-activa-platinum
+    loc: line 117
+    quote: Filter bag capacity (2-layer paper bag)     1.2 gal
+    method: spec_table
+    retrieved: '2026-11-03'
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    v: Motor protection filter
+    conf: high
+    src: lindhaus-gap-activa-platinum
+    loc: line 121
+    quote: Motor protection filter     Standard
+    method: spec_table
+    retrieved: '2026-11-03'
+- kind: filter
+  name: Standard exhaust microfilter
+  standard_fit:
+    v: exhaust microfilter
+    conf: high
+    src: lindhaus-gap-activa-platinum
+    loc: line 110
+    quote: 3M Filtrate exhaust microfilter     Standard
+    method: spec_table
+    retrieved: '2026-11-03'
+    note: "Lindhaus uses both “Filtrate” and “Filtrete” for the 3M filter. The HEPA option is separate."
+maintenance:
+- task: Replace the bag and wash the inlet filter
+  steps:
+  - Change the bag if the red bag light comes on or pickup declines. Unplug the vacuum before servicing it.
+  - At every third bag change, lift the inlet filter out of its grille and wash it in warm water. Dry it completely and reinstall it before use.
+  refs:
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 494
+    quote: '      ALWAYS DISCONNECT THE                                                                                                        TOUJOURS DEBRANCHER LE'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 495
+    quote: '          POWER CORD BEFORE                     STACCARE SEMPRE LA                        DEN NETZKABEL IMMER AUS                    CABLE D’ALIMENTATION                     DESCONECTE SIEMPRE EL'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 496
+    quote: '            PERFORMING ANY                      SPINA DALLA PRESA DI                       DER STECKDOSE ZIEHEN,                    POUR REMISER L’APPAREIL                   CABLE ANTES DE LLEVAR A'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 497
+    quote: '       MACHINE MAINTENANCE.                                                                  WENN DIE MASCHINE                     OU PROCEDER, SUR CELUI-CI,                 CABO-CUALQUIER'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 529
+    quote: '     themselves). Replace the paper bag      sicurezza rosso.                             wenn die Leistung der Maschine'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 530
+    quote: '     when the red full bag light is on, or   Il sacco si sostituisce ogni qual volta si   nachlässt.'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 531
+    quote: '     if you notice the performance of        accende la spia rossa o se notate una'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 532
+    quote: '     the machine decline.                    riduzione delle prestazioni della Vs.                                                                                            Nunca use la máquina sin la bolsa'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 562
+    quote: '         VACUUM INLET FILTER                                                                                                       pas saturé de saleté; le nettoyer si'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 570
+    quote: '     stage of filtration. Clean the filter                                                                                         sortir le filtre avec son support; et'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 572
+    quote: '     every third time that the paper                                                                                               laver la partie de mousse synthétique'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 574
+    quote: '     bag is changed.'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 575
+    quote: '     Remove filter from grill and wash       con acqua tiepida.                           herausziehen, Schaumstoffeinsatz                                                    ponerlo de nuevo en la máquina.'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 577
+    quote: '     out in warm water.                       Lasciare asciugare completamente            mit lauwarmem Wasser                                                                Nunca use la máquina sin este'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 580
+    quote: '     Let the filter dry "completely"                                                                                               son logement au fond du boîtier.'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 581
+    quote: '     before putting back into the            nuovamente nella macchina.                   lassen und wiedereinsetzen. Die          Ne jamais utiliser la machine sans'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 582
+    quote: '     machine. Never operate the                                                           Maschine nie ohne Filter benutzen.       un original filtre Lindhaus soit en'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 583
+    quote: '     machine without the inlet filter.       Non utilizzare la macchina senza il                                                   place.'
+- task: Check which exhaust filter is fitted
+  steps:
+  - Check the filter in your vacuum. For the electrostatic exhaust filter, replace it every four bag changes. For the HEPA filter, replace it every eight bags.
+  - Shorten the interval in very dusty conditions. If a paper bag breaks, replace the HEPA filter immediately.
+  refs:
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 594
+    quote: The electrostatic exhaust filter is       prodotta dal motore.                         befindet sich direkt unter dem             plus souvent dans des conditions de        aspiradora en lugares muy
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 595
+    quote: located just below the inlet filter.      Il microfiltro è situato nella zona sotto    Schutzfilter des Motors und sollte nach    travail particulièrement                   polvorientos debe cambiarse más a
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 596
+    quote: 'Replace the filter every forth time       Il filtro protezione motore.                 jedem vierten Wechsel des                  poussiéreuses. Pour le changer:            menudo). Para sustituir el filtro'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 597
+    quote: 'you change the bag (more often in         Sostituire il microfiltro ogni 4a            Staubbeutels gereinigt werden, häufiger    1.    Appuyer sur le loquet de grille      electrostático:'
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 598
+    quote: very dusty environments). To              sostituzione del sacco di carta (più         bei sehr staubigen Reinigungs-                   et déposer le couvercle de la        1. empuje y extraiga la rejilla.
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 617
+    quote: The Hepa filter is standard on the
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 618
+    quote: Activa Platinum model, and                              FILTRO HEPA                                 HEPA FILTER                               HEPA FILTER                              FILTRO HEPA
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 619
+    quote: available as an option on the other            (di serie solo nel Mod. Platinum)        (Standard nur in der platinen Version)         (standard seul. Pour la version
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 620
+    quote: Activa models. This special filter        Il vostro battitappeto Lindhaus può          Ihr Lindhaus Sauger kann mit einem                          platine)                  Su Bateador puede estar equipado
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 624
+    quote: applications. Change the Hepa filter      99,97% a 0,3 micron.                         0,3 micron sicherstellt. Sollte der        filtrante à 0,3 micron.                    99,97% a 0,3 micrones.
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 625
+    quote: every 8 bags or more often if it is in    La durata massima del filtro Hepa è di       Papierfilterbeutel reißen, muß auch der    En cas de rupture du sac filtre,           En caso de rotura de la bolsa, el
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 626
+    quote: a very dusty environment. If the          8 sacchi filtro.                             Hepa-Filter gewechselt werden. Der         replacer aussi le filtre hepa. Durée       Filtro Hepa también necesita ser
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 627
+    quote: paper bag should break, the Hepa          In caso di rottura del sacco filtro, anche   Hepa-Filter muß immer nach 8 Papier-       maximum d’utilisation du filtre            sostituido. La duración máxima del
+  - src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 628
+    quote: 'filter must also be replaced.             il filtro hepa deve essere sostituito.       filterbeutel erneuert werden.              Hepa : 8 sacs filtre.                      Filtro Hepa es de 8 bolsas.'
+family: lindhaus-activa-30-platinum-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: brush_roll
+  name: Brush roller
+  replacement_name:
+    v: Brush roller A 30 - A 38
+    conf: high
+    src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 735
+    quote: A 30   Power adjusting knob             A 64   Brush roller A 30 - A 38                  A 99    Drive joint / clutch kit
+    note: The Activa guide lists two rollers at A 64. This is the regular brush.
+- category: brush_roll
+  name: DCS brush roller
+  replacement_name:
+    v: Brush roller DCS A 30 - A 38
+    conf: high
+    src: lindhaus-activa-30-platinum-guide-20261230-628
+    loc: line 736
+    quote: A 31   Terminal block 2-3 pos.          A 64   Brush roller DCS A 30 - A 38              A 100   Screw 3,9x25
+    note: The DCS roller also appears at A 64. Specify DCS when ordering.

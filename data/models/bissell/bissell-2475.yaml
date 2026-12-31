@@ -1,0 +1,111 @@
+kind: model
+tier: A
+id: bissell-2475
+brand: bissell
+name: BISSELL Pet Hair Eraser Turbo Vacuum Cleaner 2475
+model_number:
+  v: '2475'
+  src: bissell-us-guide-2475-20261211
+  loc: p.1
+  quote: 2475 Series
+  conf: high
+type: upright
+sources:
+- bissell-part-1616277-20261230
+- bissell-part-1608840-20261230
+- bissell-wayback-cdx-product-urls
+- bissell-us-guide-2475-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: 2475 Series
+  src: bissell-us-guide-2475-20261211
+  loc: lines 6 and 19
+family: bissell-2475-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Felt and foam pre-motor filters
+  standard_fit:
+    src: bissell-us-guide-2475-20261211
+    loc: line 412
+    quote: '                                                   Both pre-motor felt and foam filters are'
+    v: felt and foam
+    conf: high
+  interval:
+    src: bissell-us-guide-2475-20261211
+    loc: line 420
+    quote: '  NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for replacements.'
+    v: 3 to 6 months
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-2475-20261211
+    loc: line 427
+    quote: Maintaining the Post-Motor Filters
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-us-guide-2475-20261211
+    loc: line 461
+    quote: ' NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for filter replacements.'
+    v: 3 to 6 months
+    conf: high
+- kind: belt
+  name: Belt
+  part_number:
+    v: '1608840'
+    src: bissell-part-1608840-20261230
+    loc: line 24, part data series 2475
+    quote: Model No. 1608840
+    conf: high
+    note: "For the 2475 series. Check the full model code before ordering."
+maintenance:
+- task: Maintain the pre-motor and post-motor filters
+  steps:
+  - Wash the felt and foam with mild detergent, rinse and squeeze out the water. Dry fully before refitting.
+  - Tap dust off the pleated filter inside a bin. Do not wash it. Replace both filter stages every three to six months.
+  refs:
+  - src: bissell-us-guide-2475-20261211
+    loc: line 412
+    quote: '                                                   Both pre-motor felt and foam filters are'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 413
+    quote: '                                                   washable. Clean with mild detergent, rinse'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 414
+    quote: '                                                   and squeeze all excess water. Allow filters'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 415
+    quote: '                                                   to dry completely before reinserting. Return'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 420
+    quote: '  NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for replacements.'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 455
+    quote: '                                                   filter back into place. The pleated filter'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 456
+    quote: '                                                   may NOT be washed. If dust/debris'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 457
+    quote: ' Twist filter counter-clockwise to                 accumulates, gently tap the filter on the'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 458
+    quote: ' unlock and remove from vacuum.                    inside of a trash container.'
+  - src: bissell-us-guide-2475-20261211
+    loc: line 461
+    quote: ' NOTE: Replace filters every 3 to 6 months. Visit BISSELL.com for filter replacements.'
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '1616277'
+    src: bissell-part-1616277-20261230
+    loc: line 24, part data series 2475
+    quote: Model No. 1616277
+    conf: high
+    note: "For the 2475 series. Check the full model code before ordering."

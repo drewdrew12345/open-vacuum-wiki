@@ -1,0 +1,180 @@
+kind: model
+tier: A
+id: lindhaus-ls50-electric
+brand: lindhaus
+name: Lindhaus LS50 Electric
+model_number:
+  v: LS50 Electric
+  src: lindhaus-live-ls50-electric-20261211
+  loc: line 107
+  quote: LS50 Electric is the ideal solution for cleaning companies, hotels, and facilities working on extensive carpets or rugs.
+  conf: high
+type: upright
+type_basis:
+  v: Upright vacuum cleaner
+  src: lindhaus-live-ls50-electric-20261211
+  loc: line 107 and title
+  quote: LS50 Electric is the ideal solution for cleaning companies, hotels, and facilities working on extensive carpets or rugs.
+  conf: high
+subtype: commercial
+specs:
+  cord_length_ft:
+    v: '49.2'
+    unit: ft
+    src: lindhaus-gap-ls50-electric
+    loc: line 122, model line 95
+    quote: Power cord length     49.2 ft
+    conf: high
+  airflow_cfm:
+    v: '85'
+    unit: CFM
+    src: lindhaus-gap-ls50-electric
+    loc: line 124, model line 95
+    quote: Air flow     85 CFM
+    conf: high
+  sound_dba:
+    v: '69'
+    unit: dB(A)
+    src: lindhaus-gap-ls50-electric
+    loc: line 133, model line 95
+    quote: Noise level     69 dB(A)
+    conf: high
+  motor_power_w:
+    v: '900'
+    conf: high
+    src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 10
+    quote: '                   LS 50 Electric (20”)    Model: 192026            V.220 - 240 / 50 – 60 W. 900'
+    unit: W
+    note: "Input power for the entire machine."
+listed_attributes:
+- label: Working width - brush
+  value: 18 in
+- label: Working capacity
+  value: 14000 ft²/h
+- label: Brush rotation speed
+  value: 1200 rpm
+- label: Base height
+  value: 9 in
+- label: Weight on handle
+  value: 0 lbs
+- label: Complete set of accessories included
+  value: Standard
+- label: Voltage/Frequency
+  value: 120/60 V/Hz
+- label: Rotafil high-efficiency suction motor
+  value: 600 W
+- label: Rotafil top-performance brush motor
+  value: 300 W
+- label: Motor protection filter
+  value: Standard
+- label: Filtration level HEPA H13 filter at 0.3 μ
+  value: Optional
+- label: Battery charger
+  value: '- V/Hz'
+- label: Soft start and electronic overload control
+  value: Standard
+- label: Protection class
+  value: IPX 4
+- label: Total weight
+  value: 66 lbs
+- label: Dimensions WxLxH
+  value: 19.9x23.6x47.2 H in
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://lindhaus.com/us/product/ls50-electric/
+  retrieved: '2026-11-03'
+  confidence: medium
+  skus:
+  - LS50 Electric
+sources:
+- lindhaus-gap-ls50-electric
+- lindhaus-live-ls50-electric-20261211
+- lindhaus-ls50-electric-guide-20261230-646
+status: stub
+family: lindhaus-ls50-electric-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: 16 L micropore bags, pack of five
+  replacement_name:
+    v: Micropore bag 16lt (5pcs.)
+    conf: high
+    src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 542
+    quote: LH 18   Micropore bag 16lt (5pcs.)     LH 72    Wand alluminium                LH 128   Handle rear                     LH 183      Cord protection guide
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    v: Motor protection filter
+    conf: high
+    src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 553
+    quote: LH 30   Motor protection filter        LH 85    Guide spring                   LH 140   Conveyor vac motor              LH 202      Sound insulation
+maintenance:
+- task: Check the motor filter after use
+  steps:
+  - Unplug the machine and set the orange switch to 0. Check the motor filter after each use. Wash it if dirty and allow it to dry completely before putting it back.
+  refs:
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 423
+    quote: Always disconnect the plug and      Staccare sempre la spina dalla        den netzkabel immer aus der           d’alimentation pour remiser        llevar a cabo-cualquier
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 424
+    quote: make sure the main switch           presa di corrente e fare attenzione   steckdose ziehen, wenn die maschine   l’appareil ou proceder, sur celui- mantenimiento.
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 425
+    quote: orange is in “0” position before    che l’interruttore generale arancio   weggeräumt oder gewartet wird.        ci, a des travaux d’entretien.
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 426
+    quote: any maintenance.                    sia in posizione “0” prima di
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 464
+    quote: '     Check the motor protection filter      Controllare il filtro protezione       Nach dem Gebrauch den                    Vérifier le filtre protection         Comprobar el filtro protección motor'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 465
+    quote: '     after use.                             motore dopo l''uso.                     Motorschutzfilter kontrollieren. Falls   moteur après chaque utilisation.      una vez terminado el trabajo.'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 466
+    quote: '     If dirty, wash and let it dry, then    Se sporco, toglierlo, lavarlo, e       schmutzig, auswaschen, trocknen          S’il est sale, le laver et le faire   Si está sucio, extraerlo, limpiarlo'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 467
+    quote: '     remount it.                            quando asciutto, rimontarlo.           lassen und wieder aufmontieren.          sécher, ensuite le remettre en        bien y cuando esté seco, remontarlo.'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 479
+    quote: '     The motor protection filter is         Il filtro protezione motore è          Der Motorschutzfilter ist waschbar.      Le filtre protection moteur est       El filtro protección motor es lavable.'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 480
+    quote: '     washable. Make sure                    lavabile. assicurarsi                  Sich vergewissern, dass er ganz          lavable. S’assurer qu''il soit         Asegurarse de que esté seco antes de'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 481
+    quote: '     it''s completely dry before reinstall   che sia completamente asciutto         trocken ist bevor er wieder              complètement sec avant de le          remontarlo para usar la máquina.'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 482
+    quote: '     and use it.                            prima di                               aufmontiert wird und die Maschine        remettre en place pour'
+- task: Empty the optional reusable bag
+  steps:
+  - Only for the reusable bag, wear a mask over your nose and mouth. Take the bag to an outdoor bin, open the bottom, shake out the dirt and close it again. Wash it every third use.
+  refs:
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 454
+    quote: '     In case of Optional reusable bag,      In caso di sacco riutilizzabile        verwendbaren Beuteln (optional)          de sac réutilisable, protéger         (opcional)'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 455
+    quote: '     use a mask to cover mouth and          (Optional) usare una mascherina        eine Maske benützen um Mund und          bouche et nez avec un masque et       usar una máscara para cubrirse nariz'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 456
+    quote: '     nose, go to a garbage bin              per coprire naso e bocca, andare       Nase zu schützen. Draußen in einem       le vider dans une poubelle à          y boca, ir fuera, abrir la bolsa por'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 457
+    quote: '     outdoor, open the bag from the         all''esterno, aprire il sacco sotto     Abfalleimer den Beutel öffnen            l’extérieur. Ouvrir le sac par le     debajo (velcro) y vaciar el contenido'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 458
+    quote: '     bottom (velcro), schake it out and     (velcro) e suotare il contenuto sul    (Klettband), von unten                   fond (velcro), le secouer et le       en los deshechos no reciclables.'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 459
+    quote: '     re-close.                              secco non riciclabile. Scuotere        herausschütteln und wieder               refermer. Le laver toutes les trois   Sacudir la bolsa y cerrarla de nuevo.'
+  - src: lindhaus-ls50-electric-guide-20261230-646
+    loc: line 460
+    quote: '     Every 3 use, wash the bag.             bene e poi richiuderlo. Ogni 3         schließen. Alle 3 Leerungen den          utilisations.                         Limpiarla cada 3 vaciados.'

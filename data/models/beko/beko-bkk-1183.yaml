@@ -1,0 +1,151 @@
+kind: model
+tier: A
+id: beko-bkk-1183
+brand: beko
+name: Beko BKK 1183
+model_number:
+  v: BKK 1183
+  src: beko-oem-bkk-1183
+  loc: line 2
+  quote: '                      BKK 1183'
+  conf: medium
+type: handheld
+type_basis:
+  v: El Süpürgesi
+  src: beko-oem-bkk-1183
+  loc: lines 2 and 1
+  quote: '                      BKK 1183'
+  conf: medium
+sources:
+- beko-oem-bkk-1183
+status: stub
+family: beko-bkk-1183-family
+inherit_from_family: false
+specs:
+  voltage_v:
+    v: '9.6'
+    unit: V
+    src: beko-oem-bkk-1183
+    loc: line 181
+    quote: "2. Turbo fırça çıkarma düğmesi                             Batarya Voltajı\t\t\t            : 9.6 V"
+    conf: high
+    note: Battery voltage.
+  motor_power_w:
+    v: '80'
+    unit: W
+    src: beko-oem-bkk-1183
+    loc: line 182
+    quote: "3. Toz haznesi                                             Güç\t\t\t\t\t\t\t\t : 80 W"
+    conf: high
+  brush_motor_w:
+    v: '5'
+    unit: W
+    src: beko-oem-bkk-1183
+    loc: line 183
+    quote: "4. Toz haznesi çıkarma düğmesi                             Fırça Gücü\t\t\t\t                :5W"
+    conf: high
+  sound_dba:
+    v: '75'
+    unit: dBA
+    src: beko-oem-bkk-1183
+    loc: line 188
+    quote: "8. Gövde                                                   Ses seviyesi\t\t\t\t              : 75 dBA"
+    conf: high
+  runtime_min:
+    v: '12'
+    unit: min
+    src: beko-oem-bkk-1183
+    loc: line 192
+    quote: "12. Toz fırçası                                            Kullanım süresi\t\t\t            : 12 dakika"
+    conf: high
+consumables:
+- kind: filter
+  name: Microfilter
+  standard_fit:
+    v: Mikro filtre
+    src: beko-oem-bkk-1183
+    loc: line 352
+    quote: ve filtrelerin                     7. Mikro filtre ve sünger filtreyi
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    v: sünger filtreyi
+    src: beko-oem-bkk-1183
+    loc: line 352
+    quote: ve filtrelerin                     7. Mikro filtre ve sünger filtreyi
+    conf: high
+maintenance:
+- task: Empty the bin and clean the filters
+  steps:
+  - Remove the dust bin, pull out the filter and empty the bin.
+  - Rinse the microfilter and foam filter under running water and let them dry.
+  refs:
+  - src: beko-oem-bkk-1183
+    loc: line 351
+    quote: 4.2 Toz haznesi
+  - src: beko-oem-bkk-1183
+    loc: line 352
+    quote: ve filtrelerin                     7. Mikro filtre ve sünger filtreyi
+  - src: beko-oem-bkk-1183
+    loc: line 353
+    quote: temizlenmesi                          akan suyun altında yıkayın ve
+  - src: beko-oem-bkk-1183
+    loc: line 354
+    quote: 1. Toz haznesini (3) çıkarın (bkz.    kurumaya bırakın.
+  - src: beko-oem-bkk-1183
+    loc: line 356
+    quote: 2. Filtreyi tutma yerlerinden
+  - src: beko-oem-bkk-1183
+    loc: line 357
+    quote: '   tutarak çekin.'
+  - src: beko-oem-bkk-1183
+    loc: line 362
+    quote: 3. Toz haznesini (3) boşaltın.
+- task: Charge the battery for the first three uses
+  steps:
+  - For the first three uses, charge for 12 hours each time and let the battery discharge between charges.
+  - After those three cycles, allow 4½ to 6 hours for a normal charge. Unplug the charger when the light changes from red to blue.
+  refs:
+  - src: beko-oem-bkk-1183
+    loc: line 271
+    quote: 4,5-6 saat boyunca şarj etikten                       çalışmaz.
+  - src: beko-oem-bkk-1183
+    loc: line 272
+    quote: sonra, güç göstergesi (6)
+  - src: beko-oem-bkk-1183
+    loc: line 273
+    quote: kırmızıdan maviye döndüğünde,
+  - src: beko-oem-bkk-1183
+    loc: line 274
+    quote: cihaz bataryası tamamen şarj
+  - src: beko-oem-bkk-1183
+    loc: line 276
+    quote: olmuş demektir. Şarj aletinin fişini kullanımı
+  - src: beko-oem-bkk-1183
+    loc: line 277
+    quote: prizden çıkarın.                      Elektrikli bir fırça kısa tüylü halıları,
+  - src: beko-oem-bkk-1183
+    loc: line 278
+    quote: '             UYARI: Cihazı ilk üç sert zeminleri, fayansları, koltukları'
+  - src: beko-oem-bkk-1183
+    loc: line 279
+    quote: '             kullanımda, 12 saat ve araba paspaslarını temizlemek'
+  - src: beko-oem-bkk-1183
+    loc: line 280
+    quote: '             şarj edin. Cihazı 3 defa için kullanılabilir.'
+  - src: beko-oem-bkk-1183
+    loc: line 282
+    quote: ' A           tamamen şarj edip'
+  - src: beko-oem-bkk-1183
+    loc: line 283
+    quote: '             şarjını boşalttıktan 3.6.1 Turbo fırça'
+  - src: beko-oem-bkk-1183
+    loc: line 284
+    quote: '             sonra,            cihazı durdurma koruması'
+  - src: beko-oem-bkk-1183
+    loc: line 285
+    quote: '             standart şekilde şarj'
+  - src: beko-oem-bkk-1183
+    loc: line 286
+    quote: '             edebilirsiniz.           Fırçaya büyük, yabancı bir cisim'

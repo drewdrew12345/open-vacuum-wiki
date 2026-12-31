@@ -1,0 +1,71 @@
+kind: model
+id: kenmore-ds4090
+brand: kenmore
+family: kenmore-ds-series
+name: Kenmore Elite DS4090
+model_number:
+  v: DS4090
+  src: kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum
+  quote: 'DS4090'
+  conf: high
+  loc: line 103
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum
+  loc: line 103 and title
+  quote: DS4090
+  conf: high
+region: US/CA
+variants: []
+specs:
+  charge_time_h:
+    src: kenmore-ds4090-manual
+    loc: line 306
+    quote: '                                                The battery requires approximately 4 hours'
+    v: '4'
+    conf: high
+    unit: h
+    note: Approximate full recharge.
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '561051107'
+    src: kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum
+    loc: line 201
+    quote: To order a replacement part, call 1-844-202-9924. The filter part number is 561051107.
+    conf: high
+parts:
+- category: brush_roll
+  name: Brush roll
+  part_number:
+    src: kenmore-ds4090-manual
+    loc: line 182
+    quote: ' Brush Roll                          571018102 571018102'
+    v: '571018102'
+    conf: high
+issues: []
+maintenance:
+- task: Wash the filter and basket
+  steps:
+  - Brush off loose dust, rinse the HEPA media filter and pre-filter basket in warm water and let them air-dry for 24 hours.
+  refs:
+  - src: kenmore-ds4090-manual
+    loc: line 495
+    quote: 3. Brush loose debris from HEPA media
+  - src: kenmore-ds4090-manual
+    loc: line 496
+    quote: '   filter and pre-filter basket and then rinse'
+  - src: kenmore-ds4090-manual
+    loc: line 497
+    quote: '   with warm water. Set both filters aside'
+  - src: kenmore-ds4090-manual
+    loc: line 498
+    quote: '   and allow to air dry for 24 hours.'
+inherit_from_family: false
+sources:
+- kenmore-ds4090-manual
+- kenmore-web-kenmore-elite-csv-max-21-6v-cordless-stick-vacuum
+status: stub
+todo: []

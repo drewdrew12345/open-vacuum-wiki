@@ -1,0 +1,465 @@
+kind: lineage_set
+id: lineage-dyson
+brand: dyson
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: dyson-ball
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-up30-manual
+    loc: p.1
+    quote: Dyson ball
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-ball
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-up30-manual
+    loc: p.10
+    quote: the top of the cyclone can be found Wash your filter
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-up30-manual); type upright'
+- from: dyson-ball
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-up30-manual
+    loc: p.5
+    quote: recommend vacuuming without the motorized floor tool and consulting with your
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-up30-manual); type upright'
+- from: dyson-dc39
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-dc39-manual
+    loc: p.2
+    quote: This Dyson appliance is not intended for use
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-dc39
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-dc39-manual
+    loc: p.7
+    quote: Remove cyclone and clear bin (instructions above)
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-dc39-manual); type canister'
+- from: dyson-early-dc
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: touch section of Your Dyson. If you have a Your Dyson
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-early-dc
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: bar control and lifetime HEPA filtration to capture fine dust. 2000
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-early-dc
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: it has Dyson Dual Cyclone™ technology, so it doesn’t lose suction
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-early-dc
+  to: multi-cyclone
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: DC08 was the first multi-cyclone cylinder cleaner that saw a big
+  conf: medium
+  basis: 'feature /multi[- ]?cyclon|\bcyclones\b/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-early-dc
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: work properly. The Dyson digital motor drives air through two narrow
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-v11
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-v11-manual
+    loc: p.1
+    quote: Dyson V11 logo
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-v11
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: dyson-v11-manual
+    loc: p.2
+    quote: The Dyson cordless vacuum drops
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (dyson-v11-manual); type stick'
+- from: dyson-v11
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-v11-manual
+    loc: p.6
+    quote: recommend vacuuming without the motorised floor tool and consulting with your
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-v11-manual); type stick'
+- from: dyson-v12-detect-slim
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-v12-detect-slim-manual
+    loc: p.1
+    quote: Dyson V12 detect slim
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-v12-detect-slim
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-v12-detect-slim-manual
+    loc: p.6
+    quote: recommend vacuuming without the motorised floor tool and consulting with your
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-v12-detect-slim-manual); type stick'
+- from: dyson-v15-detect
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-v15-detect-manual
+    loc: p.1
+    quote: Dyson V15 detect
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-v15-detect
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: dyson-v15-detect-manual
+    loc: p.1
+    quote: Digital Motorbar™ cleaner head
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (dyson-v15-detect-manual); type stick'
+- from: dyson-v15-detect
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: dyson-v15-detect-manual
+    loc: p.2
+    quote: The Dyson cordless vacuum drops
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (dyson-v15-detect-manual); type stick'
+- from: dyson-v15-detect
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-v15-detect-manual
+    loc: p.6
+    quote: recommend vacuuming without the motorized floor tool and consulting with your
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-v15-detect-manual); type stick'
+- from: dyson-v7
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.1
+    quote: The Dyson machine
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-v7
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.6
+    quote: catch upwards. of the cyclone where it The cyclone will slide
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-v7-manual); type stick'
+- from: dyson-v7
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.2
+    quote: The Dyson cordless
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (dyson-v7-manual); type stick'
+- from: dyson-v7
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.2
+    quote: Motorized brush
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-v7-manual); type stick'
+- from: dyson-v8-cyclone
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-sv55-manual
+    loc: p.1
+    quote: Dyson V8 Cyclone logo
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-v8-cyclone
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-sv55-manual
+    loc: p.1
+    quote: Dyson V8 Cyclone logo
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-sv55-manual); type stick'
+- from: dyson-v8-cyclone
+  to: multi-cyclone
+  rel: design_lineage
+  evidence:
+  - src: dyson-sv55-manual
+    loc: p.5
+    quote: is next to the cyclones on the top of your vacuum
+  conf: medium
+  basis: 'feature /multi[- ]?cyclon|\bcyclones\b/: keyword in the page''s own model-specific source (dyson-sv55-manual); type stick'
+- from: dyson-v8-cyclone
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: dyson-sv55-manual
+    loc: p.1
+    quote: cordless vacuum cleaner with
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (dyson-sv55-manual); type stick'
+- from: dyson-v8-cyclone
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-sv55-manual
+    loc: p.2
+    quote: recommend vacuuming without the motorized floor tool and consulting with your
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-sv55-manual); type stick'
+- from: dyson-v8
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-v8-manual
+    loc: p.1
+    quote: Dyson V8 logo
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-v8
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-v8-manual
+    loc: p.6
+    quote: catch upwards. of the cyclone where it The cyclone will slide
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-v8-manual); type stick'
+- from: dyson-v8
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: dyson-v8-manual
+    loc: p.2
+    quote: The Dyson cordless
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (dyson-v8-manual); type stick'
+- from: dyson-v8
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-v8-manual
+    loc: p.2
+    quote: Motorized brush bar
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-v8-manual); type stick'
+- from: dyson-ball-animal-up30
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-up30-manual
+    loc: p.1
+    quote: Dyson ball
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-ball-animal-up30
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-up30-manual
+    loc: p.10
+    quote: the top of the cyclone can be found Wash your filter
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-up30-manual); type upright'
+- from: dyson-ball-animal-up30
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-up30-manual
+    loc: p.5
+    quote: recommend vacuuming without the motorized floor tool and consulting with your
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-up30-manual); type upright'
+- from: dyson-dc01
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: touch section of Your Dyson. If you have a Your Dyson
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-dc01
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: bar control and lifetime HEPA filtration to capture fine dust. 2000
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-dc01
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: it has Dyson Dual Cyclone™ technology, so it doesn’t lose suction
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-dc01
+  to: multi-cyclone
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: DC08 was the first multi-cyclone cylinder cleaner that saw a big
+  conf: medium
+  basis: 'feature /multi[- ]?cyclon|\bcyclones\b/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-dc01
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: work properly. The Dyson digital motor drives air through two narrow
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (dyson-core-tech); type upright'
+- from: dyson-dc02
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: touch section of Your Dyson. If you have a Your Dyson
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-dc02
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: bar control and lifetime HEPA filtration to capture fine dust. 2000
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (dyson-core-tech); type canister'
+- from: dyson-dc02
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: it has Dyson Dual Cyclone™ technology, so it doesn’t lose suction
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-core-tech); type canister'
+- from: dyson-dc02
+  to: multi-cyclone
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: DC08 was the first multi-cyclone cylinder cleaner that saw a big
+  conf: medium
+  basis: 'feature /multi[- ]?cyclon|\bcyclones\b/: keyword in the page''s own model-specific source (dyson-core-tech); type canister'
+- from: dyson-dc02
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: work properly. The Dyson digital motor drives air through two narrow
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (dyson-core-tech); type canister'
+- from: dyson-dc02
+  to: canister-cylinder
+  rel: design_lineage
+  evidence:
+  - src: dyson-core-tech
+    loc: p.1
+    quote: 1995 – DC02 cylinder vacuum
+  conf: medium
+  basis: 'feature /\bcanister\b|\bcylinder\b/: keyword in a verified claim on this page; type canister'
+- from: dyson-v7-advanced
+  to: dyson
+  rel: brand_of
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.1
+    quote: The Dyson machine
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: dyson-v7-advanced
+  to: cyclonic-separation
+  rel: design_lineage
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.6
+    quote: catch upwards. of the cyclone where it The cyclone will slide
+  conf: medium
+  basis: 'feature /cyclon/: keyword in the page''s own model-specific source (dyson-v7-manual); type stick'
+- from: dyson-v7-advanced
+  to: cordless-stick
+  rel: design_lineage
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.2
+    quote: The Dyson cordless
+  conf: medium
+  basis: 'feature /\bcordless\b|lithium[- ]ion|\bli-ion\b/: keyword in the page''s own model-specific source (dyson-v7-manual); type stick'
+- from: dyson-v7-advanced
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: dyson-v7-manual
+    loc: p.2
+    quote: Motorized brush
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (dyson-v7-manual); type stick'

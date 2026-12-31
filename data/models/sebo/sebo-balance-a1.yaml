@@ -1,0 +1,99 @@
+kind: model
+id: sebo-balance-a1
+brand: sebo
+family: sebo-balance-a1
+name: SEBO Balance A1
+model_number:
+  v: 95010AM
+  src: sebo-balance-manual
+  quote: '     #95010AM BALANCE A1 GRAY                                           BALANCE A1'
+  conf: high
+  loc: line 873
+type: stick
+region: US/CA
+variants:
+- label: Gray
+  number:
+    v: 95010AM
+    src: sebo-balance-parts
+    quote: '     #95010AM BALANCE A1 GRAY                                           BALANCE A1'
+    conf: high
+    loc: line 2
+  color: null
+  ean: null
+- label: Blue
+  number:
+    v: 95011AM
+    src: sebo-balance-parts
+    quote: '     #95011AM BALANCE A1 BLUE                                           #95010AM SEBO BALANCE A1 GRAY Machine'
+    conf: high
+    loc: line 3
+  color: null
+  ean: null
+inherit_from_family: true
+sources:
+- sebo-balance-manual
+- sebo-balance-parts
+status: partial
+consumables:
+- kind: filter
+  name: Motor protection and micro hygiene filter set
+  part_number:
+    src: sebo-balance-parts
+    loc: line 6
+    quote: '                                              2                             2 8851AM    Filter set: 1 motor protection filter,'
+    v: 8851AM
+    conf: high
+- kind: filter
+  name: Motor protection filter set, two filters
+  part_number:
+    src: sebo-balance-parts
+    loc: line 8
+    quote: '                                                                            3 8850AM    Filter set: 2 Motor protection filters'
+    v: 8850AM
+    conf: high
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    src: sebo-balance-parts
+    loc: line 12
+    quote: '                  5                                                         7 95020SE   Battery'
+    v: 95020SE
+    conf: high
+- category: brush_roll
+  name: MicroCare brush roller
+  part_number:
+    src: sebo-balance-parts
+    loc: line 22
+    quote: '                                                                          16 8816AM     Brush roller MicroCare'
+    v: 8816AM
+    conf: high
+- category: brush_roll
+  name: MultiCare brush roller
+  part_number:
+    src: sebo-balance-parts
+    loc: line 23
+    quote: '                                                                          17 8815AM     Brush roller MultiCare'
+    v: 8815AM
+    conf: high
+maintenance:
+- task: Empty the dust container
+  steps:
+  - Empty the container at the MAX line. Disconnect the battery and remove the accessories and adapter first.
+  refs:
+  - src: sebo-balance-manual
+    loc: line 568
+    quote: '        38                     2                  Emptying the Dust Container - Figures 12-16 - The dust'
+  - src: sebo-balance-manual
+    loc: line 570
+    quote: '                                                  container (4) must be emptied when the “MAX” level (38) is'
+  - src: sebo-balance-manual
+    loc: line 572
+    quote: '                           X                      reached (figure 12).'
+  - src: sebo-balance-manual
+    loc: line 573
+    quote: '                                                  Disconnect the battery and remove all accessories and the'
+  - src: sebo-balance-manual
+    loc: line 574
+    quote: '                                                  adapter (4) by pressing the adapter release button (#3 figure 13).'

@@ -1,0 +1,110 @@
+kind: model
+tier: A
+id: narwal-freo-x-plus
+brand: narwal
+name: Narwal Freo X Plus Robot Vacuum and Mop
+model_number:
+  v: Freo X Plus
+  src: narwal-live-freo-x-plus-20261211
+  loc: line 202
+  quote: LiDAR 360° scanning vision allows Freo X Plus to calculate and execute an optimized cleaning path as it traverses your home.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: narwal-live-freo-x-plus-20261211
+  loc: page title
+  quote: Narwal Freo X Plus Robot Vacuum and Mop – Narwal Robotics
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+specs:
+  dimensions:
+    v: 350*355*107 mm
+    conf: high
+    src: narwal-freo-x-plus-guide-20261230-211
+    loc: line 452
+    quote: '   Dimensions: 350*355*107 mm                  Dimensions: 275*118*137 mm'
+  weight_kg:
+    v: '4.25'
+    conf: high
+    src: narwal-freo-x-plus-guide-20261230-211
+    loc: line 458
+    quote: '   Weight: ~4.25kg                             Weight: ~0.86kg'
+    unit: kg
+    note: Approximate robot weight, excluding the base station.
+  battery:
+    v: 5000mAh
+    conf: high
+    src: narwal-freo-x-plus-guide-20261230-211
+    loc: line 490
+    quote: ' Rated Capacity, Rated Energy   5000mAh, 72Wh'
+  threshold_crossing_mm:
+    v: '20'
+    conf: high
+    src: narwal-freo-x-plus-guide-20261230-211
+    loc: line 374
+    quote: install the fence to prevent the          height is 20mm and the robot
+    unit: mm
+listed_attributes:
+- label: Weight
+  value: 4250±100g
+- label: Color
+  value: White
+- label: Weight
+  value: 860g±100g
+- label: Rated Output Power
+  value: 20V-1.8A
+- label: Rated Input Power
+  value: 100-240V
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.narwal.com/products/freo-x-plus-robot-vacuum-and-mop
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Freo X Plus
+sources:
+- narwal-auto-catalogue
+- narwal-auto-freo-x-plus
+- narwal-live-freo-x-plus-20261211
+- narwal-freo-x-plus-guide-20261230-211
+status: stub
+family: narwal-freo-x-plus-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Disposable dust bags (3-pack)
+  replacement_name:
+    v: Disposable Dust Bag
+    src: narwal-live-freo-x-plus-20261211
+    loc: line 144
+    quote: Disposable Dust Bag for Freo X Ultra/Freo X Plus/Freo Pro (3pcs )
+    conf: high
+    note: The replacement listing explicitly includes Freo X Plus.
+- kind: mop_pad
+  name: Disposable mop pad
+  replacement_name:
+    v: Disposable Mop Pad for Freo X Plus
+    src: narwal-auto-catalogue
+    loc: store record 7813209653429
+    quote: Disposable Mop Pad for Freo X Plus
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  replacement_name:
+    v: Mop Pad for Freo X Plus
+    src: narwal-auto-catalogue
+    loc: store record 7812992041141
+    quote: Mop Pad for Freo X Plus
+    conf: high
+- kind: filter
+  name: Dust bin filter
+  replacement_name:
+    v: Dust Bin Filter for Flow/Freo Z Ultra/Freo X Ultra/ Freo X Plus/Freo Pro/Freo Z10/Freo Z10 Ultra/Freo X10 Pro (2 pcs)
+    src: narwal-auto-catalogue
+    loc: store record 7680524222645
+    quote: Dust Bin Filter for Flow/Freo Z Ultra/Freo X Ultra/ Freo X Plus/Freo Pro/Freo Z10/Freo Z10 Ultra/Freo X10 Pro (2 pcs)
+    conf: high

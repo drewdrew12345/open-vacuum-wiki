@@ -1,0 +1,76 @@
+kind: model
+tier: A
+id: bosch-bch3p255
+brand: bosch
+name: Bosch Flexxo BCH3P255
+model_number:
+  v: BCH3P255
+  src: bosch-bch3p255-spec-fr-20261211
+  loc: line 35
+  quote: BCH3P255
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bch3p255-spec-fr-20261211
+  loc: lines 35 and 11
+  quote: BCH3P255
+  conf: high
+sources:
+- bosch-manua-ls-vacuum-cleaners-p7
+- bosch-bch3p255-spec-fr-20261211
+status: stub
+family: bosch-bch3p255-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  sound_dba:
+    v: '81'
+    unit: dB
+    conf: high
+    quote: '                                    Niveau sonore: ..........................................................81 dB(A) re 1pW'
+    src: bosch-bch3p255-spec-fr-20261211
+    loc: line 26
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '55'
+    unit: min
+    conf: high
+    quote: '- Grande autonomie : jusqu''à 55 min'
+    src: bosch-bch3p255-spec-fr-20261211
+    loc: line 45
+  weight_kg:
+    v: '3.2'
+    unit: kg
+    conf: high
+    note: Net weight.
+    quote: '                                    Poids net: .................................................................................. 3.2 kg'
+    src: bosch-bch3p255-spec-fr-20261211
+    loc: line 21
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bch3p255-spec-fr-20261211
+    loc: line 58
+  battery:
+    src: bosch-bch3p255-spec-fr-20261211
+    loc: line 44
+    quote: '- Batteries Lithium-ion longue durée'
+    v: Lithium-ion
+    conf: high
+  charge_time_h:
+    src: bosch-bch3p255-spec-fr-20261211
+    loc: line 59
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h
+  voltage_v:
+    src: bosch-bch3p255-spec-fr-20261211
+    loc: line 34
+    quote: Flexxo 25.2V, Bleu
+    v: '25.2'
+    conf: high
+    unit: V

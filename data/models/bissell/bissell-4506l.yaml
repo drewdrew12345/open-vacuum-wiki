@@ -1,0 +1,120 @@
+kind: model
+tier: A
+id: bissell-4506l
+brand: bissell
+name: BISSELL Crosswave Reach All In One Multi Surface Cleaner 4506L
+model_number:
+  v: 4506L
+  conf: high
+  quote: 4506L
+  src: bissell-wb-4506l-20261201123358
+  loc: line 25
+type: wet_clean
+subtype: wet_dry_hard_floor
+attachments:
+- name: Storage Tray
+  standard: true
+  part_number:
+    v: '1663230'
+    src: bissell-wb-4506l-20261201123358
+    loc: line 85, box line 84, model line 25
+    quote: Storage Tray 1663230
+    conf: high
+  ref:
+    src: bissell-wb-4506l-20261201123358
+    loc: line 85, box line 84, model line 25
+    quote: Storage Tray 1663230
+- name: Dosing Cup
+  standard: true
+  part_number:
+    v: '1691271'
+    src: bissell-wb-4506l-20261201123358
+    loc: line 86, box line 84, model line 25
+    quote: Dosing Cup 1691271
+    conf: high
+  ref:
+    src: bissell-wb-4506l-20261201123358
+    loc: line 86, box line 84, model line 25
+    quote: Dosing Cup 1691271
+sources:
+- bissell-auto-sitemap
+- bissell-wb-4506l-20261201123358
+- bissell-4506l-guide-20261229-4
+status: stub
+family: bissell-4506l-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '40'
+    unit: min
+    src: bissell-wb-4506l-20261201123358
+    loc: lines 50 and 51, model line 56
+    quote: Run Time 40 Min
+    conf: high
+  cleaning_width_in:
+    v: '10.6'
+    unit: in
+    src: bissell-wb-4506l-20261201123358
+    loc: lines 64 and 65, model line 56
+    quote: Cleaning Path Width 10.6"
+    conf: high
+  dirty_tank_capacity:
+    v: '450'
+    unit: ml
+    src: bissell-wb-4506l-20261201123358
+    loc: lines 68 and 69, model line 56
+    quote: Dirty Tank Capacity 450 mL
+    conf: high
+  clean_tank_capacity:
+    v: '600'
+    unit: ml
+    src: bissell-wb-4506l-20261201123358
+    loc: lines 72 and 73, model line 56
+    quote: Clean Tank Capacity 600mL
+    conf: high
+  weight_lb:
+    v: '8.8'
+    unit: lb
+    src: bissell-wb-4506l-20261201123358
+    loc: lines 77 and 78, model line 56
+    quote: Weight 8.8 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty water tank filter
+  standard_fit:
+    src: bissell-4506l-guide-20261229-4
+    loc: line 32
+    quote: E. Dirty Water Tank with Filter
+    v: Filter
+    conf: high
+  interval:
+    src: bissell-4506l-guide-20261229-4
+    loc: line 360
+    quote: Replace filter and brushroll as needed or every 3 months.
+    v: 3 months
+    conf: high
+maintenance:
+- task: Check the dirty water tank filter
+  steps:
+  - Clear debris from the filter and let it air-dry completely before reinstalling it. Replace the filter and brush roll as needed or every three months.
+  refs:
+  - src: bissell-4506l-guide-20261229-4
+    loc: line 360
+    quote: Replace filter and brushroll as needed or every 3 months.
+  - src: bissell-4506l-guide-20261229-4
+    loc: line 389
+    quote: '                                                                Remove filter and clean debris from'
+  - src: bissell-4506l-guide-20261229-4
+    loc: line 390
+    quote: '                             Filter is clogged by debris / or'
+  - src: bissell-4506l-guide-20261229-4
+    loc: line 391
+    quote: '                                                                filter. Let air dry completely before'
+  - src: bissell-4506l-guide-20261229-4
+    loc: line 392
+    quote: '                             is wet'
+  - src: bissell-4506l-guide-20261229-4
+    loc: line 393
+    quote: '                                                                installing.'

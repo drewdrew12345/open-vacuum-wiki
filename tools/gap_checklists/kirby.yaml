@@ -1,0 +1,275 @@
+brand: kirby
+note: 'Family checklist for Kirby (brand id kirby). Built 2026-11-05 from Kirby''s own kirby.com pages (Owner Manuals index with launch years,
+  Earlier Kirby Models, Signature Series vacuums; robots.txt allows crawling of public pages), the 2015 kirby.com ''Our Models'' history page
+  (Wayback), Wikipedia''s Kirby Company article, and the thorium.rocks and collectingdust.com enthusiast model-history tables (discovery only).
+  Every new row is Tier C (name/number only; a type only where the quote names it: Signature Series upright/canister headings on kirby.com, ''hand
+  vacuum'' / ''handheld vacuum'' for the Utility Model H and Vacuette Handvac). R-series retail twins (R, 1R-4R; identical to the C models apart
+  from a handle switch) are grouped under their C rows; the enthusiast split of Heritage II vs Heritage II Legend is grouped under Kirby''s own
+  ''Heritage II / Legend'' row. Pre-1934 Scott & Fetzer Vacuette and Keystone/Standard Vacuum rebrands are not Kirby-branded and are left out.
+  Kirby is not on Manua.ls (brand pages redirect to the home page) and ManualsLib returned HTTP 403 (skipped, not bypassed). Coverage 2 (2026-11-10):
+  one historic official Legend stub from the 2013 kirby.com Our Models Legend child page (Wayback id_). Live owner-manuals / earlier-models / Signature Series /
+  products.json, Wikipedia, thorium.rocks, collectingdust year pages, Vacuums R-Us Kirby API, Internet Archive title search, Manua.ls, and a kirby.com
+  CDX were read. Suffix/body-code, colour, regional (Canadian 615/662), and spelling variants of existing keys stay unconfirmed (distinctness unresolved,
+  not an alias). Accessories (Rug Renovator, Split Second) and non-floor-care IA titles (scuba/oxygen, Nintendo) held. ManualsLib HTTP 403, evacuumsandmore
+  kirby.html 404, later web.archive.org HTTP 403 after the Legend capture — skipped, not bypassed. Retailer specs never treated as validated.'
+sources:
+  kirby-owner-manuals:
+    kind: maker_document
+    era: both
+    url: https://kirby.com/pages/owner-manuals
+  kirby-signature-series-vacuums:
+    kind: maker_document
+    era: current
+    url: https://kirby.com/pages/signature-series-vacuums
+  kirby-earlier-kirby-models:
+    kind: maker_document
+    era: historic
+    url: https://kirby.com/pages/earlier-kirby-models
+  wb-kirby-our-models:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20150928110556id_/http://www.kirby.com/about-kirby/our-history/our-models/
+  wp-kirby:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Kirby_Company
+  thorium-kirby-history:
+    kind: review_site
+    era: historic
+    url: https://thorium.rocks/kirby_history/
+  collectingdust-kirby-c-r-series:
+    kind: review_site
+    era: historic
+    url: https://collectingdust.com/kirby-model-years-1934-1945/
+  kirby-wb-legend-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130625032631id_/http://www.kirby.com/about-kirby/our-history/our-models/kirby-legend/
+  vru-kirby-20261110:
+    kind: retailer_listing
+    era: historic
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=kirby&per_page=100
+  smith-kirby-wayback-20261110:
+    kind: encyclopedia
+    era: historic
+    url: https://web.archive.org/web/20210928112323id_/http://smithcollection.altervista.org/kirby.html
+  collectingdust-kirby-1981-1991:
+    kind: review_site
+    era: historic
+    url: https://collectingdust.com/kirby-model-years-1981-1991/
+families:
+- family: Signature Series
+  models:
+  - model: V530
+    name: Kirby V530 Upright Vacuum
+    src: kirby-signature-series-vacuums
+  - model: C550
+    name: Kirby C550 Canister Vacuum
+    src: kirby-signature-series-vacuums
+  - model: C530
+    name: Kirby C530 Canister Vacuum
+    src: kirby-signature-series-vacuums
+- family: Avalir
+  models:
+  - model: Avalir 2
+    name: Kirby Avalir 2 (G10D) (existing page kirby-avalir2)
+    src: kirby-owner-manuals
+  - model: Avalir Platinum
+    name: Kirby Avalir Platinum
+    src: kirby-owner-manuals
+  - model: Avalir
+    name: Kirby Avalir
+    src: kirby-owner-manuals
+- family: Sentria
+  models:
+  - model: Sentria II
+    name: Kirby Sentria II (G10D) (existing page kirby-sentria-ii)
+    src: kirby-owner-manuals
+  - model: Sentria
+    name: Kirby Sentria (G10D) (existing page kirby-sentria)
+    src: kirby-owner-manuals
+  unconfirmed:
+  - Sentria (G10) (Vacuums R-Us; G10 vs existing G10D; distinctness unresolved, not an alias)
+- family: G series
+  models:
+  - model: Ultimate G
+    name: Kirby Ultimate G (G7D) (existing page kirby-ultimate-g)
+    src: kirby-owner-manuals
+  - model: Gsix
+    name: Kirby Gsix (existing page kirby-gsix)
+    src: kirby-owner-manuals
+  - model: G5
+    name: Kirby G5 (existing page kirby-g5)
+    src: kirby-owner-manuals
+  - model: G4
+    name: Kirby G4 (existing page kirby-g4)
+    src: kirby-owner-manuals
+  - model: G3
+    name: Kirby G3 (existing page kirby-g3)
+    src: kirby-owner-manuals
+  - model: Ultimate G Diamond Edition
+    name: Kirby Ultimate G Diamond Edition
+    src:
+    - wb-kirby-our-models
+    - kirby-earlier-kirby-models
+  unconfirmed:
+  - G6 (kirby.com Earlier Kirby Models h3 'Kirby G6'; historic Gsix Our Models title 'Kirby G6 Vacuum'; notation of existing Gsix; distinctness unresolved, not an alias)
+  - G7 (Vacuums R-Us; thorium.rocks describes Ultimate G as G7; distinctness unresolved, not an alias)
+  - Diamond (Vacuums R-Us shortening of Ultimate G Diamond Edition; distinctness unresolved, not an alias)
+  - G3C (Smith Generation 3 body code of G3; distinctness unresolved, not an alias)
+  - G4D (Smith Generation 4 body code of G4; distinctness unresolved, not an alias)
+  - G5D (Smith Generation 5 body code of G5; distinctness unresolved, not an alias)
+  - Generation 3 (Wikipedia / Smith name of G3; distinctness unresolved, not an alias)
+- family: Heritage / Legend
+  models:
+  - model: Legend II
+    name: Kirby Legend II (existing page kirby-legend-ii)
+    src: kirby-owner-manuals
+  - model: Legend
+    name: Kirby Legend
+    src: kirby-wb-legend-20261110
+  - model: Heritage II / Legend
+    name: Kirby Heritage II / Legend (existing page kirby-heritage-ii)
+    src: kirby-owner-manuals
+  - model: Heritage
+    name: Kirby Heritage (existing page kirby-heritage)
+    src: kirby-owner-manuals
+  unconfirmed:
+  - Heritage 84 (collectingdust / Smith Heritage 84 Model 1HC; year/body-code variant of Heritage; distinctness unresolved, not an alias)
+  - Heritage I (Vacuums R-Us; notation of Heritage; distinctness unresolved, not an alias)
+  - Heritage 2 (Vacuums R-Us / CDX slug kirby-models-heritage-2; notation of Heritage II; distinctness unresolved, not an alias)
+  - Legend I (thorium.rocks AKA of Heritage II Legend; distinctness unresolved, not an alias)
+  - 1HD (Vacuums R-Us / collectingdust Heritage body code; distinctness unresolved, not an alias)
+  - 1HC (Smith Heritage 84 body code; distinctness unresolved, not an alias)
+  - 2HD (Vacuums R-Us / collectingdust Heritage II body code; distinctness unresolved, not an alias)
+  - 2HC (Smith Heritage II Legend / Legend II body code; distinctness unresolved, not an alias)
+- family: Classic era (1965-1981)
+  models:
+  - model: Tradition
+    name: Kirby Tradition (existing page kirby-tradition)
+    src: kirby-owner-manuals
+  - model: Classic III
+    name: Kirby Classic III (existing page kirby-classic-iii)
+    src: kirby-owner-manuals
+  - model: Classic Omega
+    name: Kirby Classic Omega (existing page kirby-classic-omega)
+    src: kirby-owner-manuals
+  - model: Classic
+    name: Kirby Classic (existing page kirby-classic)
+    src: kirby-owner-manuals
+  - model: Dual Sanitronic 80
+    name: Kirby Dual Sanitronic 80 (existing page kirby-dual-sanitronic-80)
+    src: kirby-owner-manuals
+  - model: Dual Sanitronic 50
+    name: Kirby Dual Sanitronic 50 (existing page kirby-dual-sanitronic-50)
+    src: kirby-owner-manuals
+  unconfirmed:
+  - Classic (1CR) (Vacuums R-Us / collectingdust Classic CR; body-code suffix of Classic; distinctness unresolved, not an alias)
+  - 1CR (same as Classic (1CR); distinctness unresolved, not an alias)
+  - 1CB (Smith / Vacuums R-Us Classic Omega body code; distinctness unresolved, not an alias)
+  - 2CB (Smith Classic 3 / Vacuums R-Us; body code of Classic III; distinctness unresolved, not an alias)
+  - 3CB (Vacuums R-Us Tradition body code; distinctness unresolved, not an alias)
+  - Classic 3 (Smith notation of Classic III; distinctness unresolved, not an alias)
+  - D50 (Vacuums R-Us abbreviation of Dual Sanitronic 50; distinctness unresolved, not an alias)
+  - D80 (Vacuums R-Us abbreviation of Dual Sanitronic 80; distinctness unresolved, not an alias)
+- family: 500 series (1945-1963)
+  models:
+  - model: Model 505
+    name: Kirby Model 505
+    src:
+    - kirby-owner-manuals
+    - kirby-earlier-kirby-models
+  - model: Model 508
+    name: Kirby Model 508
+    src: kirby-owner-manuals
+  - model: Model 509
+    name: Kirby Model 509
+    src: kirby-owner-manuals
+  - model: Model 510
+    name: Kirby Model 510
+    src:
+    - kirby-owner-manuals
+    - kirby-earlier-kirby-models
+  - model: Model 513
+    name: Kirby Model 513
+    src: kirby-owner-manuals
+  - model: Model 514
+    name: Kirby Model 514
+    src: kirby-owner-manuals
+  - model: Model 515
+    name: Kirby Model 515
+    src: kirby-owner-manuals
+  - model: Model 516
+    name: Kirby Model 516
+    src:
+    - kirby-owner-manuals
+    - kirby-earlier-kirby-models
+  - model: Model 517
+    name: Kirby Model 517
+    src: kirby-owner-manuals
+  - model: Model 518
+    name: Kirby Model 518
+    src: kirby-owner-manuals
+  - model: Model 519
+    name: Kirby Model 519
+    src: kirby-owner-manuals
+  - model: Model 511
+    name: Kirby Model 511
+    src: thorium-kirby-history
+  - model: Model 512
+    name: Kirby Model 512
+    src: thorium-kirby-history
+  - model: Model 560
+    name: Kirby Model 560
+    src: thorium-kirby-history
+  - model: Model 561
+    name: Kirby Model 561
+    src: kirby-owner-manuals
+  - model: Model 562 Sanitronic
+    name: Kirby Model 562 Sanitronic
+    src: thorium-kirby-history
+  - model: Sanitronic VII
+    name: Kirby Sanitronic VII
+    src: thorium-kirby-history
+  unconfirmed:
+  - '615 (Smith Canadian Kirby Model 615, 1955, Switson; regional of existing 515; distinctness unresolved, not an alias)'
+  - '662 (Smith Kirby Sanitronic Model 662, 1962, Switson; regional of existing 562 Sanitronic; distinctness unresolved, not an alias)'
+  - VII (Vacuums R-Us abbreviation of Sanitronic VII; distinctness unresolved, not an alias)
+- family: C / R series era (1934-1941)
+  models:
+  - model: Utility Model H
+    name: Kirby Utility Model H
+    src: collectingdust-kirby-c-r-series
+  - model: Model C
+    name: Kirby Model C
+    src: wp-kirby
+    note: retail twin Model R (handle switch) grouped under this row
+  - model: Model 1C
+    name: Kirby Model 1C
+    src: thorium-kirby-history
+    note: retail twin 1R (handle switch) grouped under this row
+  - model: Model 2C
+    name: Kirby Model 2C
+    src:
+    - kirby-owner-manuals
+    - kirby-earlier-kirby-models
+    note: retail twin 2R (handle switch) grouped under this row
+  - model: Model 3C
+    name: Kirby Model 3C
+    src: thorium-kirby-history
+    note: retail twin 3R (handle switch) grouped under this row
+  - model: Model 4C
+    name: Kirby Model 4C
+    src: kirby-owner-manuals
+    note: retail twin 4R (handle switch) grouped under this row
+- family: Other
+  models:
+  - model: Vacuette Handvac
+    name: Kirby Vacuette Handvac
+    src: wp-kirby
+  unconfirmed:
+  - Rug Renovator (Vacuums R-Us; Kirby shampoo-system accessory, not a floor-care vacuum model)
+  - Split Second (collectingdust 1985 Split Second and Split Second 2; accessory, not a floor-care vacuum model)
+  - Split Second 2 (same as Split Second; accessory)
+  - Vacuette Electric (pre-1934 Scott & Fetzer; not Kirby-branded per checklist)
+  - ultimateg (Vacuums R-Us exact-key duplicate of Ultimate G; dropped)

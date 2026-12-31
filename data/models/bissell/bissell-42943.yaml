@@ -1,0 +1,144 @@
+kind: model
+tier: A
+id: bissell-42943
+brand: bissell
+name: BISSELL Pet Hair Eraser Dualbrush Upright Vacuum 42943
+model_number:
+  v: '42943'
+  conf: high
+  quote: '42943'
+  src: bissell-wb-42943-20260512203835
+  loc: line 24
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: bissell-wb-42943-20260512203835
+  loc: page title
+  quote: Pet Hair Eraser® DualBrush 42943 | BISSELL® Upright Vacuum
+  conf: high
+attachments:
+- name: LED TurboBrush® Tool
+  standard: true
+  part_number:
+    v: '1651425'
+    src: bissell-wb-42943-20260512203835
+    loc: line 100, box line 99, model line 24
+    quote: LED TurboBrush® Tool 1651425
+    conf: high
+  ref:
+    src: bissell-wb-42943-20260512203835
+    loc: line 100, box line 99, model line 24
+    quote: LED TurboBrush® Tool 1651425
+- name: LED 2-in-1 Dusting Brush/Crevice Tool
+  standard: true
+  part_number:
+    v: '1635893'
+    src: bissell-wb-42943-20260512203835
+    loc: line 101, box line 99, model line 24
+    quote: LED 2-in-1 Dusting Brush/Crevice Tool 1635893
+    conf: high
+  ref:
+    src: bissell-wb-42943-20260512203835
+    loc: line 101, box line 99, model line 24
+    quote: LED 2-in-1 Dusting Brush/Crevice Tool 1635893
+sources:
+- bissell-auto-sitemap
+- bissell-wb-42943-20260512203835
+- bissell-4294-guide
+status: stub
+family: bissell-42943-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '30'
+    unit: ft
+    src: bissell-wb-42943-20260512203835
+    loc: lines 44 and 45, model line 58
+    quote: Power Cord Length 30'
+    conf: high
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: bissell-wb-42943-20260512203835
+    loc: lines 52 and 53, model line 58
+    quote: Hose Length 7'
+    conf: high
+  cleaning_width_in:
+    v: '9.8'
+    unit: in
+    src: bissell-wb-42943-20260512203835
+    loc: lines 74 and 75, model line 58
+    quote: Cleaning Path Width 9.8"
+    conf: high
+  dust_cup_capacity:
+    v: '1.25'
+    unit: L
+    src: bissell-wb-42943-20260512203835
+    loc: lines 78 and 79, model line 58
+    quote: Dirty Tank Capacity 1.25L
+    conf: high
+  weight_lb:
+    v: '17'
+    unit: lb
+    src: bissell-wb-42943-20260512203835
+    loc: lines 94 and 95, model line 58
+    quote: Weight 17 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    src: bissell-4294-guide
+    loc: line 243
+    quote: Pre-Motor Filter
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-motor filter
+  standard_fit:
+    src: bissell-4294-guide
+    loc: line 269
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-4294-guide
+    loc: line 270
+    quote: For optimal performance, clean your post-motor filter every month. Replace filter every 6 months.
+    v: 6 months
+    conf: high
+- kind: belt
+  name: Main brush drive belt
+  standard_fit:
+    src: bissell-4294-guide
+    loc: line 326
+    quote: ' 1. To remove the tangle-free       2. Rotate the metal cord           3. Remove the belt from the'
+    v: belt
+    conf: high
+maintenance:
+- task: Clean the post-motor filter
+  steps:
+  - Once a month, tap the pleated post-motor filter against a trash bin to dislodge dirt. Do not wash it. Replace it every six months.
+  refs:
+  - src: bissell-4294-guide
+    loc: line 269
+    quote: Post-Motor Filter
+  - src: bissell-4294-guide
+    loc: line 270
+    quote: For optimal performance, clean your post-motor filter every month. Replace filter every 6 months.
+  - src: bissell-4294-guide
+    loc: line 276
+    quote: ' post-motor filter cover.                    and pull out to remove from                  by aligning top of the filter'
+  - src: bissell-4294-guide
+    loc: line 277
+    quote: '                                             vacuum. Remove debris from                   first, then press the bottom'
+  - src: bissell-4294-guide
+    loc: line 278
+    quote: '                                             filter by tapping on the side of             of the filter until it clicks into'
+  - src: bissell-4294-guide
+    loc: line 279
+    quote: '                                             a trash bin. This pleated filter             place. Install filter door until it'
+  - src: bissell-4294-guide
+    loc: line 280
+    quote: '                                             should NOT be washed.                        clicks into place.'

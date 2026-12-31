@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: karcher-1-783-470-0
+brand: karcher
+name: Kärcher BR 35/12 C Bp 1.783-470.0
+model_number:
+  v: '1.783-470.0'
+  src: karcher-live-1-783-470-0-20261211
+  loc: line 44
+  quote: 'Order number: 1.783-470.0'
+  conf: high
+type: floor_scrubber
+type_basis:
+  v: Floor scrubber
+  src: karcher-live-1-783-470-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 1.783-470.0'
+  conf: high
+subtype: compact
+region: US
+specs:
+  charge_time_h:
+    v: '2.7'
+    unit: h
+    src: karcher-auto-1-783-470-0
+    loc: line 55, model line 44
+    quote: Battery charging time (h)     2.7
+    conf: high
+  dimensions:
+    v: 36.6 x 16.5 x 43.3
+    unit: in
+    src: karcher-auto-1-783-470-0
+    loc: line 63, model line 44
+    quote: Dimensions (L x W x H) (in)     36.6 x 16.5 x 43.3
+    conf: high
+  battery:
+    v: Li-ion
+    src: karcher-live-1-783-470-0-20261211
+    loc: line 54, model line 44
+    quote: Battery type      Li-ion
+    conf: high
+listed_attributes:
+- label: Drive type
+  value: Battery
+- label: Vacuum working width ( in )
+  value: '18'
+- label: Fresh / waste water tank ( gal )
+  value: 3.2 / 3.2
+- label: Theoretical working capacity ( ft²/hr )
+  value: '15069'
+- label: Practical working capacity ( ft²/hr )
+  value: '10500'
+- label: Battery ( V / Ah )
+  value: 25.2 / 21
+- label: Battery runtime ( h )
+  value: '1.5'
+- label: Voltage (power supply for battery charger) ( V )
+  value: '120'
+- label: Frequency (power supply for battery charger) ( Hz )
+  value: '60'
+- label: Brush speed ( rpm )
+  value: 700 - 1050
+- label: Brush contact pressure ( lb )
+  value: '29'
+- label: Color
+  value: anthracite
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/br-35-12-c-bp-p17834700
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.783-470.0
+  - BR 35/12 C Bp
+sources:
+- karcher-auto-1-783-470-0
+- karcher-live-1-783-470-0-20261211
+- karcher-accessory-47620090-us-20261230
+- karcher-accessory-63690470-us-20261230
+status: stub
+family: karcher-1-783-470-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Roller pad shaft
+  category: pad_driver
+  part_number:
+    v: 4.762-009.0
+    src: karcher-accessory-47620090-us-20261230
+    loc: line 43, device list 1.783-470.0
+    quote: 'Order number: 4.762-009.0'
+    conf: high
+consumables:
+- kind: scrub_pad
+  name: Red roller pad on sleeve
+  part_number:
+    v: 6.369-047.0
+    src: karcher-accessory-63690470-us-20261230
+    loc: line 43, device list 1.783-470.0
+    quote: 'Order number: 6.369-047.0'
+    conf: high

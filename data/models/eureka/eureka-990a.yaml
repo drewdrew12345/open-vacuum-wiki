@@ -1,0 +1,27 @@
+kind: model
+tier: A
+id: eureka-990a
+brand: eureka
+name: Eureka Air Excel 990A
+model_number:
+  v: 990A
+  src: eureka-oem-990a-20261211
+  quote: 'Model Number: 990A'
+  conf: high
+  loc: line 53
+type: canister
+maintenance:
+- task: Replace the filter
+  steps:
+  - Fit a new filter every 6 to 12 months to keep the vacuum at full performance.
+  refs:
+  - src: eureka-oem-990a-20261211
+    loc: line 78
+    quote: ^Remember to replace the filter every 6 to 12 months to maintain full performance.
+sources:
+- eureka-wayback-cdx-eureka-com
+- eureka-oem-990a-20261211
+status: stub
+family: eureka-990a-family
+inherit_from_family: false
+accuracy: sourced

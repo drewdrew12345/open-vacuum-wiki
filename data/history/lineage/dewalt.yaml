@@ -1,0 +1,15 @@
+kind: lineage_set
+id: lineage-dewalt
+brand: dewalt
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: dewalt-dcv581h
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: dewalt-dcv581h-manual
+    loc: p.10
+    quote: The HEPA wet/dry filter 5 included with this
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (dewalt-dcv581h-manual); type wet_dry'

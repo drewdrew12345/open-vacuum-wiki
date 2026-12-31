@@ -1,0 +1,87 @@
+kind: model
+tier: C
+id: miele-dynamic-u1-salsa
+brand: miele
+name: Miele Dynamic U1 Salsa - SHCE0
+model_number:
+  v: Dynamic U1 Salsa
+  src: miele-fs-10015360-20261118
+  loc: p.1
+  quote: Dynamic U1 Salsa - SHCE0
+  conf: high
+  note: 'Shared Product type SHCE0 is a body code, not a unique model number. Exact sheet line: "Product type                                            SHCE0".'
+type: unknown
+region: US
+variants:
+- label: Mango red
+  number:
+    v: '10015360'
+    src: miele-fs-10015360-20261118
+    loc: line 9
+    quote: '                                         Manufacturer material number                            10015360'
+    conf: high
+  color:
+    v: Mango red
+    src: miele-fs-10015360-20261118
+    loc: line 16
+    quote: '                                         Color                                                   Mango red'
+    conf: high
+  ean:
+    v: '4002515536650'
+    src: miele-fs-10015360-20261118
+    loc: line 10
+    quote: '                                         EAN number                                              4002515536650'
+    conf: high
+consumables:
+- kind: bag
+  name: U
+  type_code:
+    v: U
+    src: miele-fs-10015360-20261118
+    loc: line 32
+    quote: '  ComfortTwister                         FilterBag type                                          U'
+    conf: high
+  bag_type: miele-u
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: HEPA AirClean filter
+    src: miele-fs-10015360-20261118
+    loc: line 35
+    quote: • 4 ft greater operating radius thanks   Exhaust filter                                          HEPA AirClean filter
+    conf: high
+parts:
+- name: Extra-long crevice nozzle
+  category: attachment
+  part_number:
+    v: SFD 10
+    src: miele-fs-10015360-20261118
+    loc: line 51
+    quote: '                                         Extra-long crevice nozzle SFD 10                        •'
+    conf: high
+  notes: standard accessory (data sheet)
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015360-20261118
+    loc: line 50
+    quote: '                                         Upholstery nozzle                                       •'
+- name: Dusting brush with natural bristles
+  standard: true
+  ref:
+    src: miele-fs-10015360-20261118
+    loc: line 52
+    quote: '                                         Dusting brush with natural bristles                     •'
+inherit_from_family: false
+sources:
+- miele-fs-10015360
+- miele-fs-10015360-20261118
+- miele-dynamic-u1-manual
+status: partial

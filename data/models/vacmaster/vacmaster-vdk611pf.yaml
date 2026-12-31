@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: vacmaster-vdk611pf
+brand: vacmaster
+name: Vacmaster Professional 6-Gallon 4.5 Peak HP Wet/Dry Vacuum with Self-Cleaning Filter System
+model_number:
+  v: VDK611PF
+  src: vacmaster-vdk611pf-oem-20261210
+  quote: '                VDK611PF 0201'
+  conf: high
+  loc: line 13
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '6'
+    src: vacmaster-vdk611pf-oem-20261210
+    loc: line 11
+    quote: '                   6 Gallon'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vdk611pf-oem-20261210
+    loc: line 508
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature follow the instructions
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vdk611pf-oem-20261210
+status: stub
+family: vacmaster-vdk611pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vdk611pf-oem-20261210
+    loc: line 704
+    quote: ' 4       551254103                 Cartridge Filter      1'
+    v: '551254103'
+    conf: high
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: vacmaster-vdk611pf-oem-20261210
+    loc: line 718
+    quote: 18       551002118                  Foam Filter          1
+    v: '551002118'
+    conf: high
+- kind: bag
+  name: Dust Bag
+  part_number:
+    src: vacmaster-vdk611pf-oem-20261210
+    loc: line 719
+    quote: 19       551075110                    Dust Bag            1
+    v: '551075110'
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry for 24 hours before refitting it.
+  refs:
+  - src: vacmaster-vdk611pf-oem-20261210
+    loc: line 636
+    quote: 2. Use a mild soap and water solution to wash the foam wet filter and rinse with clean water (Fig. 5).
+  - src: vacmaster-vdk611pf-oem-20261210
+    loc: line 637
+    quote: 3. Allow the wet filter to air dry for 24 hours before installing onto the filter cage.

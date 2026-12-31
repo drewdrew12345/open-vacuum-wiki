@@ -1,0 +1,162 @@
+kind: model
+tier: A
+id: soniclean-whisperjet-c2
+brand: soniclean
+name: Soniclean WhisperJet C2
+model_number:
+  v: "WhisperJet C2"
+  src: soniclean-whisperjet-c2-pdp-20261218
+  loc: line 117
+  quote: "WhisperJet C2 canister vacuum cleaners include a high-performance Technik straight suction floor/carpet nozzle, dusting tool, mini-crevice tool, and upholstery tool."
+  conf: high
+  retrieved: '2026-12-18'
+  note: "Model name as printed on the official product page."
+type: canister
+type_basis:
+  v: "canister"
+  src: soniclean-whisperjet-c2-pdp-20261218
+  loc: line 117
+  quote: "WhisperJet C2 canister vacuum cleaners include a high-performance Technik straight suction floor/carpet nozzle, dusting tool, mini-crevice tool, and upholstery tool."
+  conf: high
+  retrieved: '2026-12-18'
+  note: "The product page names this machine a canister vacuum cleaner."
+specs:
+  filtration:
+    v: U15 ULPA filtration
+    src: soniclean-whisperjet-c2-pdp-20261218
+    loc: line 56
+    quote: The best filtration of any residential vacuum cleaner. Laboratory-grade U15 ULPA filtration; captures particles 3X smaller than HEPA filters.
+    conf: high
+  operating_radius_ft:
+    v: '37'
+    unit: ft
+    src: soniclean-whisperjet-c2-pdp-20261218
+    loc: line 57
+    quote: 'Large Cleaning Radius: 37 Feet - extra-long power cord with automatic rewind.'
+    conf: high
+    note: Soniclean calls this the cleaning radius.
+sources:
+- soniclean-whisperjet-c2-pdp-20261218
+- soniclean-whisperjet-c2-bags-20261230
+- soniclean-whisperjet-c2-ulpa-20261230
+- soniclean-whisperjet-c2-nylon-brush-20261230
+- soniclean-whisperjet-c2-turbo-carpet-20261230
+- soniclean-whisperjet-c2-technik-20261230
+- soniclean-whisperjet-c2-xxl-crevice-20261230
+- soniclean-whisperjet-c2-mini-turbo-20261230
+- soniclean-whisperjet-c2-natural-brush-20261230
+- soniclean-whisperjet-c2-premium-kit-20261230
+- soniclean-whisperjet-c2-bag-collar-20261230
+status: stub
+family: soniclean-whisperjet-c2-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Filter bags with motor protection filter
+  replacement_name:
+    v: WhisperJet C2 Canister Filter Bags
+    conf: high
+    src: soniclean-whisperjet-c2-bags-20261230
+    loc: line 34
+    quote: WhisperJet C2 Canister Filter Bags
+- kind: filter
+  name: ULPA exhaust filter
+  replacement_name:
+    v: WhisperJet C2 ULPA Exhaust Filter
+    conf: high
+    src: soniclean-whisperjet-c2-ulpa-20261230
+    loc: line 32
+    quote: WhisperJet C2 ULPA Exhaust Filter
+  interval:
+    v: 6 months
+    conf: high
+    src: soniclean-whisperjet-c2-ulpa-20261230
+    loc: line 43
+    quote: '*Soniclean recommends replacing this filter every 6 months for optimal suction performance.'
+maintenance:
+- task: Replace the exhaust filter
+  steps:
+  - Fit a new ULPA exhaust filter every six months.
+  refs:
+  - src: soniclean-whisperjet-c2-ulpa-20261230
+    loc: line 39
+    quote: Fits Soniclean WhisperJet C2 Canister Vacuum Cleaners.
+  - src: soniclean-whisperjet-c2-ulpa-20261230
+    loc: line 40
+    quote: Includes (1) ULPA Exhaust Filter
+  - src: soniclean-whisperjet-c2-ulpa-20261230
+    loc: line 43
+    quote: '*Soniclean recommends replacing this filter every 6 months for optimal suction performance.'
+parts:
+- name: Nylon bristle dusting brush
+  category: attachment
+  replacement_name:
+    v: C1/C2 Canister Nylon Bristle Dusting Brush
+    conf: high
+    src: soniclean-whisperjet-c2-nylon-brush-20261230
+    loc: line 34
+    quote: C1/C2 Canister Nylon Bristle Dusting Brush
+    note: The compatibility list names the WhisperJet C2 at line 41. Soniclean lists this as the standard brush.
+- category: floor_tool
+  name: Turbo carpet brush
+  part_number:
+    v: WJC2-TK286
+    conf: high
+    src: soniclean-whisperjet-c2-turbo-carpet-20261230
+    loc: line 42
+    quote: 'Part #: WJC2-TK286'
+    note: The fit statement at line 40 names the WhisperJet C2. Line 39 specifies low-pile rugs and carpets.
+- category: floor_tool
+  name: Technik straight-suction floor tool
+  part_number:
+    v: WJC2-FL-NOZ
+    conf: high
+    src: soniclean-whisperjet-c2-technik-20261230
+    loc: line 41
+    quote: 'Part #: WJC2-FL-NOZ'
+    note: The product name at line 34 specifies the WhisperJet C2.
+- category: attachment
+  name: XXL crevice tool
+  part_number:
+    v: WJC2-FD300
+    conf: high
+    src: soniclean-whisperjet-c2-xxl-crevice-20261230
+    loc: line 42
+    quote: 'Part #: WJC2-FD300'
+    note: The fit statement at line 40 lists both the WhisperJet C2 and C1.
+- category: attachment
+  name: Mini turbo tool
+  part_number:
+    v: WJC2-PT160
+    conf: high
+    src: soniclean-whisperjet-c2-mini-turbo-20261230
+    loc: line 43
+    quote: 'Part #: WJC2-PT160'
+    note: Line 41 specifies the WhisperJet C2.
+- name: Natural bristle dusting brush (version 1)
+  category: attachment
+  replacement_name:
+    v: C1/C2 Canister Natural Bristle Dusting Brush (Version 1)
+    conf: high
+    src: soniclean-whisperjet-c2-natural-brush-20261230
+    loc: line 34
+    quote: C1/C2 Canister Natural Bristle Dusting Brush (Version 1)
+    note: The compatibility list names the WhisperJet C2 at line 42. This brush comes with the premium accessory kit.
+- name: Premium accessory kit
+  category: attachment
+  replacement_name:
+    v: WhisperJet C2 Premium Accessory Kit
+    conf: high
+    src: soniclean-whisperjet-c2-premium-kit-20261230
+    loc: line 40
+    quote: WhisperJet C2 Premium Accessory Kit
+    note: Sold as a kit. The contents are listed at line 45.
+- name: Bag collar mount sub-assembly
+  category: other
+  replacement_name:
+    v: WhisperJet C2 Bag Collar Mount Sub-Assembly
+    conf: high
+    src: soniclean-whisperjet-c2-bag-collar-20261230
+    loc: line 35
+    quote: WhisperJet C2 Bag Collar Mount Sub-Assembly

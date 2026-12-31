@@ -1,0 +1,66 @@
+kind: model
+tier: A
+id: hoover-bh50030
+brand: hoover
+family: hoover-bh50030-family
+name: Hoover BH50030
+model_number:
+  v: BH50030
+  src: hoover-wb-bh50030-manual-20150717
+  loc: line 214
+  quote: '*Available on BH50030 Hand Vac with Pet Tools.'
+  conf: high
+type: handheld
+type_basis:
+  v: Hand Vac
+  src: hoover-wb-bh50030-manual-20150717
+  loc: line 214
+  quote: '*Available on BH50030 Hand Vac with Pet Tools.'
+  conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- hoover-auto-parts
+- hoover-wb-bh50030-manual-20150717
+status: stub
+consumables:
+- kind: filter
+  name: Replacement filter
+  part_number:
+    src: hoover-wb-bh50030-manual-20150717
+    loc: line 201
+    quote: '  you. Filter Service Part #001331007.'
+    v: '001331007'
+    conf: high
+parts:
+- category: battery
+  name: Battery
+  part_number:
+    src: hoover-wb-bh50030-manual-20150717
+    loc: line 68
+    quote: • Use only battery (Hoover® Part# BH50000) supplied by manufacturer to operate this product.
+    v: BH50000
+    conf: high
+maintenance:
+- task: Care for the dirt cup and filter
+  steps:
+  - Clean after each use. Brush the filter or rinse it with cold water, then dry for 24 hours before refitting.
+  refs:
+  - src: hoover-wb-bh50030-manual-20150717
+    loc: line 177
+    quote: Dirt Cup & Filter Removal & Replacement
+  - src: hoover-wb-bh50030-manual-20150717
+    loc: line 178
+    quote: 'IMPORTANT: For best results, clean after each use.'
+  - src: hoover-wb-bh50030-manual-20150717
+    loc: line 191
+    quote: '                                      Pull out filter and brush or'
+  - src: hoover-wb-bh50030-manual-20150717
+    loc: line 192
+    quote: 3.4                                   wash clean with cold water.        3.5
+  - src: hoover-wb-bh50030-manual-20150717
+    loc: line 193
+    quote: '                                      WARNING: Always dry for'
+  - src: hoover-wb-bh50030-manual-20150717
+    loc: line 194
+    quote: '                                      24 hours before replacing.'

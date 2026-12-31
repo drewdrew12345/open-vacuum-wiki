@@ -1,0 +1,111 @@
+kind: model
+tier: A
+id: bissell-3948
+brand: bissell
+name: BISSELL Turboclean Pet Upright Carpet Cleaner 3948
+model_number:
+  v: '3948'
+  src: bissell-wayback-3948-20260104
+  quote: Model No. 3948
+  conf: high
+  loc: line 23
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wayback-3948-20260104
+  loc: line 23 and title
+  quote: Model No. 3948
+  conf: high
+subtype: upright_extractor
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-3948-20260104
+- bissell-wb-us-guide-3942-20261106
+status: stub
+family: bissell-3948-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '20'
+    unit: ft
+    src: bissell-wayback-3948-20260104
+    loc: lines 42 and 43, model line 56
+    quote: Power Cord Length 20'
+    conf: high
+  motor_current_a:
+    v: '5.2'
+    unit: A
+    src: bissell-wayback-3948-20260104
+    loc: lines 44 and 45, model line 56
+    quote: Power Rating 5.2 Amps
+    conf: high
+  hose_length_ft:
+    v: '7'
+    unit: ft
+    src: bissell-wayback-3948-20260104
+    loc: lines 50 and 51, model line 56
+    quote: Hose Length 7'
+    conf: high
+  cleaning_width_in:
+    v: '7.5'
+    unit: in
+    src: bissell-wayback-3948-20260104
+    loc: lines 64 and 65, model line 56
+    quote: Cleaning Path Width 7.5"
+    conf: high
+  dirty_tank_capacity:
+    v: '1.3'
+    unit: L
+    src: bissell-wayback-3948-20260104
+    loc: lines 66 and 67, model line 56
+    quote: Dirty Tank Capacity 1.3 L
+    conf: high
+  clean_tank_capacity:
+    v: '2.36'
+    unit: L
+    src: bissell-wayback-3948-20260104
+    loc: lines 70 and 71, model line 56
+    quote: Clean Tank Capacity 2.36 L
+    conf: high
+  weight_lb:
+    v: '14'
+    unit: lb
+    src: bissell-wayback-3948-20260104
+    loc: lines 77 and 78, model line 56
+    quote: Weight 14 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Red filter below the dirty tank
+  standard_fit:
+    src: bissell-wb-us-guide-3942-20261106
+    loc: line 355
+    quote: machine. Follow steps 2-3 on                  from the red filter located                   and pull it up and away from
+    v: red filter
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-wb-us-guide-3942-20261106
+    loc: line 391
+    quote: ' machine. Use a Phillips-head                                                                remove belt from track.'
+    v: belt
+    conf: high
+maintenance:
+- task: Clean under the dirty water tank
+  steps:
+  - Switch off and unplug the cleaner. Remove the dirty tank and wipe debris off the red filter beneath it with a cloth.
+  refs:
+  - src: bissell-wb-us-guide-3942-20261106
+    loc: line 354
+    quote: 1. Turn OFF and unplug your                   2. Use a cloth to wipe debris                 3. Grab the top of the nozzle
+  - src: bissell-wb-us-guide-3942-20261106
+    loc: line 355
+    quote: machine. Follow steps 2-3 on                  from the red filter located                   and pull it up and away from
+  - src: bissell-wb-us-guide-3942-20261106
+    loc: line 356
+    quote: page 8 to remove the dirty                    beneath where the dirty water                 the machine. Use cloth to wipe
+  - src: bissell-wb-us-guide-3942-20261106
+    loc: line 357
+    quote: water tank.                                   tank attaches.                                clean.

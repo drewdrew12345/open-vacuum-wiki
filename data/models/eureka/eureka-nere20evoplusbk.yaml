@@ -1,0 +1,55 @@
+kind: model
+tier: B
+id: eureka-nere20evoplusbk
+brand: eureka
+name: Eureka E20 Evo Plus Robot Vacuum with Bagless Self Emptying Station NERE20EVOPLUSBK
+model_number:
+  v: NERE20EVOPLUSBK
+  src: eureka-auto-catalogue
+  loc: product Eureka E20 Evo Plus Robot Vacuum with Bagless Self Emptying Station
+  quote: 'sku: NERE20EVOPLUSBK'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: eureka-auto-catalogue
+  loc: product Eureka E20 Evo Plus Robot Vacuum with Bagless Self Emptying Station
+  quote: 'title: Eureka E20 Evo Plus Robot Vacuum with Bagless Self Emptying Station'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs:
+  bin_capacity:
+    v: '2'
+    unit: L
+    src: eureka-auto-nere20evoplusbk
+    loc: spec table
+    quote: 'Dust Cup Capacity: 2 Liters'
+    conf: low
+    note: 'Doubtful: 2 L is too large for a bin inside a robot. The figure may describe the self-emptying station.'
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Robot Vacuum with Bagless Self Emptying Station
+- label: Colour
+  value: Black
+- label: Power Source
+  value: Battery Powered
+- label: Batteries are Included
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/e20-evo
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NERE20EVOPLUSBK
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nere20evoplusbk
+status: stub

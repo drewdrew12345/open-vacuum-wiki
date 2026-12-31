@@ -1,0 +1,111 @@
+kind: model
+id: dreame-d10-plus
+brand: dreame
+family: dreame-d10-plus
+name: Dreame D10 Plus robot (RLS3D) with auto-empty base
+model_number:
+  v: RLS3D
+  src: dreame-d10-plus-manual
+  loc: line 19
+  quote: '                                                                                                                                                     RLS3D-NA-A01             Read this manual carefully before use and keep it for future reference.'
+  conf: high
+type: robot
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs:
+  battery:
+    v: '5200'
+    unit: mAh
+    src: dreame-d10-plus-manual
+    loc: line 501
+    quote: '                                                                                                                                                                    Battery                 5200 mAh (Nominal Capacity)         Rated Input              120 V ~ 50-60 Hz 4 A'
+    conf: high
+    note: Nominal capacity of the robot battery.
+  motor_power_w:
+    v: '46'
+    unit: W
+    src: dreame-d10-plus-manual
+    loc: line 516
+    quote: '                                                                                                                                                                    Rated Power             46 W'
+    conf: high
+    note: Rated power of the robot.
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: dreame-d10-plus-manual
+    loc: line 513
+    quote: '                                                                                                                                                                    Rated Voltage           14.4 V'
+    conf: high
+  charge_time_h:
+    v: '6'
+    unit: h
+    src: dreame-d10-plus-manual
+    loc: line 504
+    quote: '                                                                                                                                                                    Charging Time           Approx. 6 hours'
+    conf: high
+    note: Approximately six hours.
+  wifi_band:
+    v: '2.4'
+    unit: GHz
+    src: dreame-d10-plus-manual
+    loc: line 296
+    quote: '      • Only 2.4GHz Wi-Fi is supported.'
+    conf: high
+consumables:
+- kind: filter
+  name: Dustbin filter
+  standard_fit:
+    src: dreame-d10-plus-manual
+    loc: line 328
+    quote: '                                                                                                                                                                            Clean the Filter'
+    v: Filter
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  standard_fit:
+    src: dreame-d10-plus-manual
+    loc: line 360
+    quote: '                                                                                      • For optimal performance, it is recommended to replace the mop pad every 3-6'
+    v: mop pad
+    conf: high
+- kind: bag
+  name: Dust Collection Bag
+  standard_fit:
+    src: dreame-d10-plus-manual
+    loc: line 378
+    quote: '      Note: Wet cloths can damage sensitive elements within the robot and base. Please use dry rags for cleaning.                             Replace the Dust Collection Bag'
+    v: Dust Collection Bag
+    conf: high
+  interval:
+    src: dreame-d10-plus-manual
+    loc: line 380
+    quote: '                                                                                                                                              the bag every 4-6 weeks.'
+    v: 4-6 weeks
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the dustbin filter and renew the mop pad
+  steps:
+  - Rinse the bin using clean water without detergent. Keep brushes and fingers off the filter.
+  - Replace the mop pad every three to six months.
+  refs:
+  - src: dreame-d10-plus-manual
+    loc: line 338
+    quote: '                                                                                                                                                                            · Do not attempt to clean the filter with brushes or fingers.'
+  - src: dreame-d10-plus-manual
+    loc: line 339
+    quote: '                                                                                                                                                                            · Rinse the dust bin with clean water only. Do not use any detergent.'
+  - src: dreame-d10-plus-manual
+    loc: line 360
+    quote: '                                                                                      • For optimal performance, it is recommended to replace the mop pad every 3-6'
+  - src: dreame-d10-plus-manual
+    loc: line 361
+    quote: '                                                                                        months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-d10-plus-manual
+status: stub
+todo: []

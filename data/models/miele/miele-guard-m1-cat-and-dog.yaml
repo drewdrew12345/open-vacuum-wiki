@@ -1,0 +1,165 @@
+kind: model
+id: miele-guard-m1-cat-and-dog
+brand: miele
+family: miele-guard-m1
+name: Miele Guard M1 Cat & Dog
+model_number:
+  v: SVZE0
+  src: miele-fs-12704670
+  loc: line 14
+  quote: '                                                               Product type                                      SVZE0'
+  conf: high
+aliases:
+- v: Guard M1 Cat & Dog
+  src: miele-fs-12704670
+  loc: line 7
+  quote: '                                                               Model number                                      Guard M1 Cat & Dog'
+  conf: high
+  note: Miele’s model name for this product type and material number.
+type: canister
+type_basis:
+  v: 'canister vacuum cleaner'
+  src: miele-fs-12704670
+  loc: lines 14 and 11
+  quote: '                                                               Product type                                      SVZE0'
+  conf: high
+region: US/CA
+variants:
+- label: Obsidian Black
+  number:
+    v: '12704670'
+    src: miele-fs-12704670
+    loc: line 8
+    quote: '                                                               Manufacturer material number                      12704670'
+    conf: high
+  color:
+    v: Obsidian Black
+    src: miele-fs-12704670
+    loc: line 16
+    quote: '                                                               Color                                             Obsidian Black'
+    conf: high
+  ean:
+    v: '4002516855996'
+    src: miele-fs-12704670
+    loc: line 9
+    quote: '                                                               EAN number                                        4002516855996'
+    conf: high
+specs:
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: miele-fs-12704670
+    loc: line 47
+    quote: '                                                              Power                                              1200'
+    conf: high
+  sound_dba:
+    v: '73.0'
+    unit: dB
+    src: miele-fs-12704670
+    loc: line 48
+    quote: 'mieleusa.com/20years                                          Volume in dB                                       73.0'
+    conf: high
+  weight_lb:
+    v: '15'
+    unit: lb
+    src: miele-fs-12704670
+    loc: line 52
+    quote: '                                                              Weight in lbs (kg)                                 15 (6.7)'
+    conf: high
+  cord_length_ft:
+    v: '24'
+    unit: ft
+    src: miele-fs-12704670
+    loc: line 31
+    quote: '• Practical compartment with three-                           Cord length in ft (m)                              24 (7.5)'
+    conf: high
+  operating_radius_ft:
+    v: '36'
+    unit: ft
+    src: miele-fs-12704670
+    loc: line 30
+    quote: '  suction power to suit your needs                            Operating radius in ft (m)                         36 (11)'
+    conf: high
+  bag_capacity:
+    v: '4.8'
+    unit: qt
+    src: miele-fs-12704670
+    loc: line 34
+    quote: '• Stylish design concept and                                  FilterBag™ volume in qt (US) (l)                   4.8 (4.5) qt (US) (l)'
+    conf: high
+  width_in:
+    v: 19 1/2
+    unit: in
+    src: miele-fs-12704670
+    loc: line 49
+    quote: '                                                              Width in inches (mm)                               19 1/2 (496)'
+    conf: high
+    note: "Machine width."
+  height_in:
+    v: 8 7/8
+    unit: in
+    src: miele-fs-12704670
+    loc: line 50
+    quote: '                                                              Height in inches (mm)                              8 7/8 (227)'
+    conf: high
+  depth_in:
+    v: 11 1/8
+    unit: in
+    src: miele-fs-12704670
+    loc: line 51
+    quote: '                                                              Depth in inches (mm)                               11 1/8 (284)'
+    conf: high
+  suction_control:
+    v: MODE button
+    src: miele-fs-12704670
+    loc: line 18
+    quote: '                                                               Electronic suction power setting                  MODE button'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean Pure CO
+  type_code:
+    v: CO
+    src: miele-fs-12704670
+    loc: line 33
+    quote: '  convenience                                                 FilterBag type                                     HyClean Pure CO'
+    conf: high
+  bag_type: miele-co
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: Active AirClean filter
+    src: miele-fs-12704670
+    loc: line 36
+    quote: '• Extra range, fewer socket                                   Exhaust filter                                     Active AirClean filter'
+    conf: high
+parts:
+- name: Floorhead
+  category: floor_tool
+  part_number:
+    v: SBD 365-3
+    src: miele-fs-12704670
+    loc: line 57
+    quote: '                                                              Floorhead SBD 365-3                                •'
+    conf: high
+  notes: "Supplied as standard."
+- name: Turbobrush
+  category: floor_tool
+  part_number:
+    v: STB 305-3
+    src: miele-fs-12704670
+    loc: line 69
+    quote: '                                    Turbobrush STB 305-3                              •'
+    conf: high
+  notes: "Supplied as standard."
+inherit_from_family: true
+sources:
+- miele-fs-12704670
+- miele-guard-m1-manual
+status: full

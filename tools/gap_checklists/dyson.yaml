@@ -1,0 +1,784 @@
+# Dyson family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: dyson
+note: Third-party family checklist for Dyson vacuums (live www.dyson.com is crawler-blocked; Wayback id_ copies of Dyson's own
+  product pages are cited as oem_web). Built 2026-11-04 from the Wikipedia 'List of Dyson products' article (current and discontinued
+  DC-series, Ball, Big Ball, V-series and robot rows, with the regional SV/UP/CY codes it prints), the Manua.ls Dyson manuals index
+  (3 pages; product names only), Best Buy search listings and Amazon.com search listings. Coverage 2026-11-10 (ET; store folder
+  dyson-coverage-2026-11-10/ is a UTC stamp) adds 16 Tier C stubs from Wayback id_ OEM product pages plus one Vacuums R-Us schematic
+  landing. Independent review of PR 224 held 9 Extra/Pro/colourway names (distinctness unresolved, not an alias). Every remaining new row is a Tier C page (model name, a type only where the source's own words name it, aliases only from Wikipedia
+  lines naming the model; never a spec). Cylinder maps to canister. Handhelds are exclusively handheld (no wand); a stick with a
+  detachable handheld stays a stick. DC-series trims (Animal, Allergy, Motorhead, dB, Complete, ...) are folded into the DC number;
+  V-series trims (Absolute, Animal, Torque Drive, Origin, Extra, Total Clean, ...) are separate models. Suffix, dash, colour and
+  regional variants of existing keys, and product names that map to an existing model number, stay unconfirmed (distinctness
+  unresolved, not an alias). Air purifiers, fans, heaters, hair care, lighting, hand dryers, accessories and bundles are excluded.
+  The existing dyson-v7-advanced page has no third-party row yet. Retailer specs never treated as validated. ManualsLib/fccid.io
+  HTTP 403, Amazon V8 slim HTTP 503 — not bypassed.
+sources:
+  dyson-amazon-search-dyson-canister-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+canister+vacuum
+  dyson-amazon-search-dyson-cordless-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+cordless+vacuum
+  dyson-amazon-search-dyson-handheld-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+handheld+vacuum
+  dyson-amazon-search-dyson-micro-15kg:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+micro+1.5kg
+  dyson-amazon-search-dyson-omni-glide:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+omni-glide
+  dyson-amazon-search-dyson-robot-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+robot+vacuum
+  dyson-amazon-search-dyson-v8-slim:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+v8+slim
+  dyson-amazon-search-dyson-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+vacuum
+  dyson-amazon-search-dyson-washg1:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=dyson+washg1
+  dyson-bestbuy-search-dyson-ball:
+    kind: retailer_listing
+    era: current
+    url: https://www.bestbuy.com/site/searchpage.jsp?st=dyson+ball
+  dyson-bestbuy-search-dyson-robot:
+    kind: retailer_listing
+    era: current
+    url: https://www.bestbuy.com/site/searchpage.jsp?st=dyson+robot
+  dyson-bestbuy-search-dyson-vacuum:
+    kind: retailer_listing
+    era: current
+    url: https://www.bestbuy.com/site/searchpage.jsp?st=dyson+vacuum
+  dyson-bestbuy-search-dyson-wash:
+    kind: retailer_listing
+    era: current
+    url: https://www.bestbuy.com/site/searchpage.jsp?st=dyson+wash
+  dyson-manua-ls-brand-p1:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/dyson
+  dyson-manua-ls-brand-p2:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/dyson?p=2
+  dyson-manua-ls-brand-p3:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/dyson?p=3
+  dyson-wp-list-of-dyson-products:
+    kind: encyclopedia
+    era: both
+    url: https://en.wikipedia.org/wiki/List_of_Dyson_products
+  dyson-wb-big-ball-animal-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20160418041247id_/https://www.dyson.co.uk/vacuum-cleaners/cylinder/dyson-big-ball/dyson-big-ball-animal.aspx
+  dyson-wb-big-ball-animal-2-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250114135645id_/https://www.dyson.co.uk/vacuum-cleaners/cylinders/big-ball-cylinder-2/animal-2
+  dyson-wb-big-ball-multi-floor-2-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241103231911id_/https://www.dyson.co.uk/vacuum-cleaners/cylinders/big-ball-cylinder-2/multi-floor-2
+  dyson-wb-big-ball-total-clean-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20160418030257id_/https://www.dyson.co.uk/vacuum-cleaners/cylinder/dyson-big-ball/dyson-big-ball-total-clean.aspx
+  dyson-wb-big-ball-total-clean-2-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20200930153000id_/https://www.dyson.co.uk/vacuum-cleaners/cylinders/dyson-big-ball-cylinder-2/dyson-big-ball-total-clean-2
+  dyson-wb-cinetic-big-ball-musclehead-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20160417153846id_/https://www.dyson.co.uk/vacuum-cleaners/cylinder/dyson-cinetic-big-ball/dyson-cinetic-big-ball-musclehead.aspx
+  dyson-wb-micro-20261110:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20220819105308id_/https://www.dyson.co.uk/vacuum-cleaners/cordless/micro
+  dyson-wb-v10-submarine-20261110:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20251104232714id_/https://www.dyson.co.uk/vacuum-cleaners/cordless/v10/submarine
+  dyson-wb-v10-total-clean-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220819114902id_/https://www.dyson.co.uk/vacuum-cleaners/cordless/v10/total-clean
+  dyson-wb-v12s-submarine-20261110:
+    kind: archive_snapshot
+    era: current
+    url: https://web.archive.org/web/20251117080137id_/https://www.dyson.co.uk/vacuum-cleaners/cordless/v12s-detect-slim-submarine
+  dyson-wb-v6-car-boat-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20160606145512id_/http://www.dyson.co.uk/vacuum-cleaners/handheld/v6-handheld/v6-car-and-boat.aspx
+  dyson-wb-v6-flexi-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20160114071156id_/https://www.dyson.co.uk/vacuum-cleaners/cordless/dyson-v6/dyson-v6-flexi.aspx
+  dyson-wb-v6-motorhead-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20150414093047id_/http://www.dyson.com/vacuum-cleaners/cordless/dyson-v6/dyson-v6-motorhead.aspx
+  dyson-wb-v6-total-clean-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20161218055518id_/https://www.dyson.com/vacuum-cleaners/cordless/dyson-v6/dyson-v6-total-clean.aspx
+  dyson-wb-v7-total-clean-20261110:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20170414113807id_/https://www.dyson.co.uk/vacuum-cleaners/cordless/dyson-v7/dyson-v7-total-clean.aspx
+  dyson-vru-v7-mattress-20261110:
+    kind: retailer_listing
+    era: historic
+    url: https://www.vacuumsrus.com/models/dyson-v7-mattress/
+families:
+- family: 'Corded uprights: DC series (1993-2015)'
+  models:
+  - model: DC01
+    name: Dyson DC01
+    src: dyson-wp-list-of-dyson-products
+  - model: DC03
+    name: Dyson DC03
+    src: dyson-wp-list-of-dyson-products
+  - model: DC04
+    name: Dyson DC04
+    src: dyson-wp-list-of-dyson-products
+  - model: DC07
+    name: Dyson DC07
+    src: dyson-wp-list-of-dyson-products
+  - model: DC14
+    name: Dyson DC14
+    src: dyson-manua-ls-brand-p1
+  - model: DC15
+    name: Dyson DC15
+    src: dyson-wp-list-of-dyson-products
+  - model: DC17
+    name: Dyson DC17
+    src: dyson-wp-list-of-dyson-products
+  - model: DC18
+    name: Dyson DC18 Slim
+    src: dyson-wp-list-of-dyson-products
+  - model: DC24
+    name: Dyson DC24
+    src: dyson-wp-list-of-dyson-products
+  - model: DC25
+    name: Dyson DC25
+    src: dyson-manua-ls-brand-p1
+  - model: DC27
+    name: Dyson DC27
+    src: dyson-wp-list-of-dyson-products
+  - model: DC28
+    name: Dyson DC28
+    src: dyson-wp-list-of-dyson-products
+  - model: DC33
+    name: Dyson DC33
+    src: dyson-wp-list-of-dyson-products
+  - model: DC40
+    name: Dyson DC40
+    src: dyson-manua-ls-brand-p1
+  - model: DC41
+    name: Dyson DC41
+    src: dyson-manua-ls-brand-p1
+  - model: DC50
+    name: Dyson DC50
+    src: dyson-manua-ls-brand-p1
+  - model: DC55
+    name: Dyson DC55
+    src: dyson-wp-list-of-dyson-products
+  - model: DC65
+    name: Dyson DC65
+    src: dyson-manua-ls-brand-p1
+  - model: DC75
+    name: Dyson DC75 Cinetic Big Ball upright
+    src: dyson-wp-list-of-dyson-products
+  unconfirmed:
+  - G-Force (1983; licensed to Apex Inc. in Japan, not sold under the Dyson name; not added)
+  - DA001 (first 1993 name of the DC01, per Wikipedia; covered by the existing dyson-dc01 page, not a separate page)
+  - DC42 (Canadian version of the DC40, per Wikipedia; existing dyson-dc40 page, not added as a separate page)
+  - DC43 (Canadian version of the DC41, per Wikipedia; existing dyson-dc41 page, not added)
+  - DC51 (Canadian name of the DC50, per Wikipedia; existing dyson-dc50 page, not added)
+  - DC66 (Canadian name of the DC65, per Wikipedia; existing dyson-dc65 page, not added)
+  - DC43H (manua.ls title only; relation to DC43 unclear; not added)
+  - DC28c (Wayback OEM cylinder page of existing DC28; suffix form; distinctness unresolved, not an alias)
+  - DC18 Slim (other name for DC18 seen only in a discovery source (dyson-manua-ls-brand-p1); discovery sources may not carry aliases, so noted here and folded into DC18)
+  - DC24 Ball (other name for DC24 seen only in a discovery source (dyson-manua-ls-brand-p1); discovery sources may not carry aliases, so noted here and folded into DC24)
+- family: 'Corded uprights: Ball range (2014 on)'
+  models:
+  - model: Ball Animal
+    name: Dyson Ball Animal
+    src: dyson-manua-ls-brand-p1
+  - model: Ball Animal 2
+    name: Dyson Ball Animal 2
+    src: dyson-manua-ls-brand-p1
+  - model: Ball Animal 2 Plus
+    name: Dyson Ball Animal 2 Plus
+    src: dyson-bestbuy-search-dyson-ball
+  - model: Ball Animal 3 Extra
+    name: Dyson Ball Animal 3 Extra
+    src: dyson-bestbuy-search-dyson-ball
+  - model: Ball Animal Origin
+    name: Dyson Ball Animal Origin
+    src: dyson-amazon-search-dyson-vacuum
+  - model: Ball Allergy
+    name: Dyson Ball Allergy
+    src: dyson-manua-ls-brand-p1
+  - model: Ball Allergy Plus
+    name: Dyson Ball Allergy Plus
+    src: dyson-bestbuy-search-dyson-ball
+  - model: Ball Multi Floor
+    name: Dyson Ball Multi Floor
+    src: dyson-manua-ls-brand-p1
+  - model: Ball Multi Floor 2
+    name: Dyson Ball Multi Floor 2
+    src: dyson-manua-ls-brand-p1
+  - model: DC41 MK2
+    name: Dyson Ball (DC41 MK2)
+    src: dyson-wp-list-of-dyson-products
+  - model: Small Ball
+    name: Dyson Small Ball
+    src: dyson-wp-list-of-dyson-products
+  - model: Slim Ball
+    name: Dyson Slim Ball
+    src: dyson-manua-ls-brand-p1
+  - model: Light Ball
+    name: Dyson Light Ball
+    src: dyson-wp-list-of-dyson-products
+  - model: UP20
+    name: Dyson Ball 2 (UP20)
+    src: dyson-wp-list-of-dyson-products
+  unconfirmed:
+  - Ball Compact / Ball Compact Animal (Wayback OEM canister pages print Formerly DC47 Animal; product name of existing DC47; distinctness unresolved, not an alias)
+  - UP16 / UP19 (Vacuums R-Us schematic codes; regional of existing Ball/UP pages; distinctness unresolved, not an alias)
+  - Ball Animal 3 (probably the existing dyson-ball-animal-up30 page, whose manual dyson.com files under UP30; not added to avoid a duplicate)
+  - Ball (generic name; Wikipedia says the DC41 MK2 was renamed 'Dyson Ball'; covered by the DC41 MK2 row)
+  - UP24 (UK Ball 2; Wikipedia says EU models differ in design from the US UP20; not added)
+- family: 'Canister / cylinder: DC series'
+  models:
+  - model: DC02
+    name: Dyson DC02
+    src: dyson-wp-list-of-dyson-products
+  - model: DC05
+    name: Dyson DC05
+    src: dyson-wp-list-of-dyson-products
+  - model: DC08
+    name: Dyson DC08
+    src: dyson-wp-list-of-dyson-products
+  - model: DC08T
+    name: Dyson DC08T
+    src: dyson-wp-list-of-dyson-products
+  - model: DC11
+    name: Dyson DC11
+    src: dyson-wp-list-of-dyson-products
+  - model: DC12
+    name: Dyson DC12
+    src: dyson-wp-list-of-dyson-products
+  - model: DC12plus
+    name: Dyson DC12plus
+    src: dyson-wp-list-of-dyson-products
+  - model: DC19
+    name: Dyson DC19
+    src: dyson-wp-list-of-dyson-products
+  - model: DC19T2
+    name: Dyson DC19T2
+    src: dyson-wp-list-of-dyson-products
+  - model: DC20
+    name: Dyson DC20
+    src: dyson-wp-list-of-dyson-products
+  - model: DC21
+    name: Dyson DC21
+    src: dyson-wp-list-of-dyson-products
+  - model: DC22
+    name: Dyson DC22
+    src: dyson-wp-list-of-dyson-products
+  - model: DC23
+    name: Dyson DC23
+    src: dyson-wp-list-of-dyson-products
+  - model: DC23 T2
+    name: Dyson DC23 T2
+    src: dyson-wp-list-of-dyson-products
+  - model: DC26
+    name: Dyson DC26
+    src: dyson-wp-list-of-dyson-products
+  - model: DC29
+    name: Dyson DC29
+    src: dyson-wp-list-of-dyson-products
+  - model: DC32
+    name: Dyson DC32
+    src: dyson-wp-list-of-dyson-products
+  - model: DC33c
+    name: Dyson DC33c
+    src: dyson-wp-list-of-dyson-products
+  - model: DC38
+    name: Dyson DC38
+    src: dyson-wp-list-of-dyson-products
+  - model: DC39
+    name: Dyson DC39
+    src: dyson-wp-list-of-dyson-products
+  - model: DC47
+    name: Dyson DC47
+    src: dyson-wp-list-of-dyson-products
+  - model: DC49
+    name: Dyson DC49
+    src: dyson-wp-list-of-dyson-products
+  - model: DC53
+    name: Dyson DC53
+    src: dyson-wp-list-of-dyson-products
+  - model: DC54
+    name: Dyson DC54
+    src: dyson-wp-list-of-dyson-products
+  - model: DC63
+    name: Dyson DC63
+    src: dyson-wp-list-of-dyson-products
+  - model: DC78
+    name: Dyson DC78
+    src: dyson-wp-list-of-dyson-products
+  unconfirmed:
+  - DC37 (DC39 version for Continental Europe and Canada, per Wikipedia; existing dyson-dc39 page, not added)
+  - DC37c, DC37 Ball Allergy (manua.ls titles; DC37 variants, not added)
+  - DC06 (2000 robot prototype, 'never sold' per Wikipedia; not added)
+  - DC21 Motorhead (other name for DC21 seen only in a discovery source (dyson-manua-ls-brand-p3); discovery sources may not carry aliases, so noted here and folded into DC21)
+  - CY18 (Vacuums R-Us schematic; grouped with existing DC52/DC54/DC78 Cinetic canisters; regional; distinctness unresolved, not an alias)
+  - DC54 Cinetic (other name for DC54 seen only in a discovery source (dyson-manua-ls-brand-p3); discovery sources may not carry aliases, so noted here and folded into DC54)
+- family: 'Canister: Big Ball / Cinetic Big Ball'
+  models:
+  - model: Cinetic Big Ball
+    name: Dyson Cinetic Big Ball (CY22) canister
+    src: dyson-wp-list-of-dyson-products
+  - model: Big Ball
+    name: Dyson Big Ball (CY23)
+    src: dyson-wp-list-of-dyson-products
+  - model: Cinetic Big Ball 2
+    name: Dyson Cinetic Big Ball 2
+    src: dyson-wp-list-of-dyson-products
+  - model: Big Ball 2
+    name: Dyson Big Ball 2
+    src: dyson-wp-list-of-dyson-products
+  - model: Big Ball Allergy 2
+    name: Dyson Big Ball Allergy 2
+    src: dyson-manua-ls-brand-p3
+  - model: Big Ball Multi Floor
+    name: Dyson Big Ball Multi Floor
+    src: dyson-amazon-search-dyson-canister-vacuum
+  - model: Big Ball Animal
+    name: Dyson Big Ball Animal
+    src: dyson-wb-big-ball-animal-20261110
+  - model: Big Ball Total Clean
+    name: Dyson Big Ball Total Clean
+    src: dyson-wb-big-ball-total-clean-20261110
+  - model: Big Ball Animal 2
+    name: Dyson Big Ball Animal 2
+    src: dyson-wb-big-ball-animal-2-20261110
+  - model: Big Ball Multi Floor 2
+    name: Dyson Big Ball Multi Floor 2
+    src: dyson-wb-big-ball-multi-floor-2-20261110
+  - model: Big Ball Total Clean 2
+    name: Dyson Big Ball Total Clean 2
+    src: dyson-wb-big-ball-total-clean-2-20261110
+  - model: Cinetic Big Ball Absolute 2
+    name: Dyson Cinetic Big Ball Absolute 2
+    src: dyson-manua-ls-brand-p1
+  - model: Cinetic Big Ball Animal Pro 2
+    name: Dyson Cinetic Big Ball Animal Pro 2
+    src: dyson-manua-ls-brand-p3
+  - model: Cinetic Big Ball Animal+
+    name: Dyson Cinetic Big Ball Animal+
+    src: dyson-manua-ls-brand-p2
+  - model: Cinetic Big Ball Musclehead
+    name: Dyson Cinetic Big Ball Musclehead
+    src: dyson-wb-cinetic-big-ball-musclehead-20261110
+  - model: Cinetic Big Ball Multi Floor 2
+    name: Dyson Cinetic Big Ball Multi Floor 2
+    src: dyson-manua-ls-brand-p3
+  - model: Cinetic Big Ball Parquet 2
+    name: Dyson Cinetic Big Ball Parquet 2
+    src: dyson-manua-ls-brand-p2
+  unconfirmed:
+  - Cinetic Big Ball Animal (vs existing Cinetic Big Ball Animal+ and Cinetic Big Ball / CY22; distinctness unresolved, not an alias)
+  - CY24 / CY25 (Vacuums R-Us schematic codes; likely regional of existing Big Ball 2 / Cinetic Big Ball 2; distinctness unresolved, not an alias)
+  - Big Ball Musclehead (CDX slug of existing Big Ball / Cinetic Big Ball Musclehead; not a separate capture)
+- family: Cordless DC series handhelds and handsticks (2006-2015)
+  models:
+  - model: DC16
+    name: Dyson DC16
+    src: dyson-wp-list-of-dyson-products
+  - model: DC30
+    name: Dyson DC30
+    src: dyson-wp-list-of-dyson-products
+  - model: DC31
+    name: Dyson DC31
+    src: dyson-wp-list-of-dyson-products
+  - model: DC34
+    name: Dyson DC34
+    src: dyson-wp-list-of-dyson-products
+  - model: DC35
+    name: Dyson DC35
+    src: dyson-wp-list-of-dyson-products
+  - model: DC44
+    name: Dyson DC44
+    src: dyson-wp-list-of-dyson-products
+  - model: DC56
+    name: Dyson DC56
+    src: dyson-wp-list-of-dyson-products
+  - model: DC57
+    name: Dyson DC57
+    src: dyson-wp-list-of-dyson-products
+  - model: DC58
+    name: Dyson DC58
+    src: dyson-wp-list-of-dyson-products
+  - model: DC59
+    name: Dyson DC59
+    src: dyson-wp-list-of-dyson-products
+  - model: DC61
+    name: Dyson DC61
+    src: dyson-wp-list-of-dyson-products
+  - model: DC62
+    name: Dyson DC62
+    src: dyson-wp-list-of-dyson-products
+  - model: DC72
+    name: Dyson DC72
+    src: dyson-wp-list-of-dyson-products
+- family: Cordless V6 range
+  models:
+  - model: V6
+    name: Dyson V6
+    src: dyson-wp-list-of-dyson-products
+  - model: V6 Absolute
+    name: Dyson V6 Absolute
+    src: dyson-manua-ls-brand-p1
+  - model: V6 Animal
+    name: Dyson V6 Animal
+    src: dyson-manua-ls-brand-p1
+  - model: V6 Cord-Free Extra
+    name: Dyson V6 Cord-Free Extra
+    src: dyson-manua-ls-brand-p3
+  - model: V6 Fluffy
+    name: Dyson V6 Fluffy
+    src: dyson-manua-ls-brand-p1
+  - model: V6 Mattress
+    name: Dyson V6 Mattress
+    src: dyson-manua-ls-brand-p3
+  - model: V6 Slim
+    name: Dyson V6 Slim
+    src: dyson-manua-ls-brand-p1
+  - model: V6 Trigger
+    name: Dyson V6 Trigger
+    src: dyson-manua-ls-brand-p1
+  - model: V6 Car+Boat
+    name: Dyson V6 Car+Boat
+    src: dyson-wb-v6-car-boat-20261110
+  - model: V6 Flexi
+    name: Dyson V6 Flexi
+    src: dyson-wb-v6-flexi-20261110
+  - model: V6 Motorhead
+    name: Dyson V6 Motorhead
+    src: dyson-wb-v6-motorhead-20261110
+  - model: V6 Total Clean
+    name: Dyson V6 Total Clean
+    src: dyson-wb-v6-total-clean-20261110
+  unconfirmed:
+  - V6 Absolute Extra (vs existing V6 Absolute; distinctness unresolved, not an alias)
+  - V6 Animal Extra (vs existing V6 Animal; distinctness unresolved, not an alias)
+  - V6 Trigger Pro (vs existing V6 Trigger; distinctness unresolved, not an alias)
+  - HH08 (Wikipedia image filename Dyson V6 Trigger HH08MH maps to existing V6 Trigger; product name of an existing model number; distinctness unresolved, not an alias)
+  - V6 Exclusive / Fluffy Exclusive / Slim Exclusive / Absolute Exclusive (colour or retailer exclusives of existing V6 trims; distinctness unresolved, not an alias)
+- family: Cordless V7 range
+  models:
+  - model: V7
+    name: Dyson V7
+    src: dyson-wp-list-of-dyson-products
+  - model: V7 Absolute
+    name: Dyson V7 Absolute
+    src: dyson-manua-ls-brand-p2
+  - model: V7 Animal
+    name: Dyson V7 Animal
+    src: dyson-manua-ls-brand-p1
+  - model: V7 Animal Extra
+    name: Dyson V7 Animal Extra
+    src: dyson-manua-ls-brand-p1
+  - model: V7 Fluffy
+    name: Dyson V7 Fluffy
+    src: dyson-manua-ls-brand-p2
+  - model: V7 Motorhead
+    name: Dyson V7 Motorhead
+    src: dyson-manua-ls-brand-p1
+  - model: V7 Motorhead+
+    name: Dyson V7 Motorhead+
+    src: dyson-manua-ls-brand-p2
+  - model: V7 Trigger
+    name: Dyson V7 Trigger
+    src: dyson-manua-ls-brand-p1
+  - model: V7 Mattress
+    name: Dyson V7 Mattress
+    src: dyson-vru-v7-mattress-20261110
+  - model: V7 Total Clean
+    name: Dyson V7 Total Clean
+    src: dyson-wb-v7-total-clean-20261110
+  unconfirmed:
+  - HH11 (Vacuums R-Us related-models on the V7 Mattress schematic landing lists HH11 with v7, v6 trigger, v8 and v6 Mattress; the schematic heading groups HH11 with V7 Mattress; distinctness unresolved, not an alias)
+- family: Cordless V8 range
+  models:
+  - model: V8
+    name: Dyson V8
+    src: dyson-manua-ls-brand-p1
+  - model: V8 Cyclone
+    name: Dyson V8 Cyclone
+    src: dyson-bestbuy-search-dyson-vacuum
+  - model: V8 Carbon Fiber
+    name: Dyson V8 Carbon Fiber
+    src: dyson-wp-list-of-dyson-products
+  - model: V8 Plus
+    name: Dyson V8 Plus
+    src: dyson-amazon-search-dyson-cordless-vacuum
+  - model: V8 Car+Boat
+    name: Dyson V8 Car+Boat
+    src: dyson-amazon-search-dyson-handheld-vacuum
+  - model: V8 Absolute
+    name: Dyson V8 Absolute
+    src: dyson-manua-ls-brand-p1
+  - model: V8 Animal
+    name: Dyson V8 Animal
+    src: dyson-manua-ls-brand-p1
+  - model: V8 Motorhead
+    name: Dyson V8 Motorhead
+    src: dyson-manua-ls-brand-p1
+  - model: V8 Advanced
+    name: Dyson V8 Advanced
+    src: dyson-manua-ls-brand-p2
+  - model: V8 Extra
+    name: Dyson V8 Extra
+    src: dyson-manua-ls-brand-p3
+  - model: V8 Total Clean
+    name: Dyson V8 Total Clean
+    src: dyson-manua-ls-brand-p2
+  unconfirmed:
+  - V8 Absolute Extra (vs existing V8 Absolute and V8 Extra; distinctness unresolved, not an alias)
+  - V8 Animal Extra (vs existing V8 Animal and V8 Extra; distinctness unresolved, not an alias)
+  - V8 Absolute + (manua.ls title; unclear whether distinct from V8 Absolute; not added)
+  - Car+Boat (Amazon title without a generation; may be the V8 Car+Boat; not added)
+  - V8 SV10 / SV25 (Wikipedia codes for the existing dyson-v8 page; not added as aliases to a Tier A page)
+  - HH15 (other name for V8 Car+Boat seen only in a discovery source (dyson-amazon-search-dyson-handheld-vacuum); discovery sources may not carry aliases, so noted here and
+    folded into V8 Car+Boat)
+- family: Cordless V9 / V10 range
+  models:
+  - model: V9 Motorbar
+    name: Dyson V9 Motorbar
+    src: dyson-bestbuy-search-dyson-vacuum
+  - model: V9 Submarine
+    name: Dyson V9 Submarine
+    src: dyson-manua-ls-brand-p1
+  - model: V10
+    name: Dyson V10
+    src: dyson-wp-list-of-dyson-products
+  - model: V10 Animal
+    name: Dyson V10 Animal
+    src: dyson-manua-ls-brand-p1
+  - model: Cyclone V10 Absolute
+    name: Dyson Cyclone V10 Absolute
+    src: dyson-manua-ls-brand-p1
+  - model: Cyclone V10 Origin
+    name: Dyson Cyclone V10 Origin
+    src: dyson-amazon-search-dyson-vacuum
+  - model: V10 Extra
+    name: Dyson V10 Extra
+    src: dyson-manua-ls-brand-p1
+  - model: V10 Konical
+    name: Dyson V10 Konical
+    src: dyson-bestbuy-search-dyson-vacuum
+  - model: V10 Motorhead
+    name: Dyson V10 Motorhead
+    src: dyson-manua-ls-brand-p3
+  - model: V10 Submarine
+    name: Dyson V10 Submarine
+    src: dyson-wb-v10-submarine-20261110
+  - model: Cyclone V10 Total Clean
+    name: Dyson Cyclone V10 Total Clean
+    src: dyson-wb-v10-total-clean-20261110
+  unconfirmed:
+  - Cyclone V10 Absolute Extra (vs existing Cyclone V10 Absolute and V10 Extra; OEM h1 reads Cyclone V10 Extra; distinctness unresolved, not an alias)
+  - Cyclone V10 (other name for V10 seen only in a discovery source (dyson-manua-ls-brand-p1); discovery sources may not carry aliases, so noted here and folded into V10)
+  - Cyclone V10 Animal (other name for V10 Animal seen only in a discovery source (dyson-manua-ls-brand-p2); discovery sources may not carry aliases, so noted here and folded
+    into V10 Animal)
+- family: Cordless V11 range
+  models:
+  - model: V11
+    name: Dyson V11
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Absolute
+    name: Dyson V11 Absolute
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Absolute Extra
+    name: Dyson V11 Absolute Extra
+    src: dyson-manua-ls-brand-p3
+  - model: V11 Absolute Extra Pro
+    name: Dyson V11 Absolute Extra Pro
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Advanced
+    name: Dyson V11 Advanced
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Animal
+    name: Dyson V11 Animal
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Animal Extra
+    name: Dyson V11 Animal Extra
+    src: dyson-manua-ls-brand-p3
+  - model: V11 Extra
+    name: Dyson V11 Extra
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Fluffy
+    name: Dyson V11 Fluffy
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Motorhead
+    name: Dyson V11 Motorhead
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Parquet Extra
+    name: Dyson V11 Parquet Extra
+    src: dyson-manua-ls-brand-p3
+  - model: V11 Torque Drive
+    name: Dyson V11 Torque Drive
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Torque Drive Extra
+    name: Dyson V11 Torque Drive Extra
+    src: dyson-manua-ls-brand-p1
+  - model: V11 Origin
+    name: Dyson V11 Origin
+    src: dyson-amazon-search-dyson-vacuum
+  - model: V11 Plus
+    name: Dyson V11 Plus
+    src: dyson-amazon-search-dyson-micro-15kg
+  - model: V11 Outsize
+    name: Dyson V11 Outsize
+    src: dyson-wp-list-of-dyson-products
+  unconfirmed:
+  - V11 Total Clean (its cited OEM page is the Iron/Black colourway already held; distinctness unresolved, not an alias)
+  - V11 Total Clean Iron/Black (colourway on the OEM V11 Total Clean page; colour variant; distinctness unresolved, not an alias)
+  - V11 Outsize Origin+ (refurbished Amazon listing only; not added)
+  - V11 SV14 / SV15 / SV17 / SV28 (Wikipedia codes for the existing dyson-v11 page; not added as aliases to a Tier A page)
+- family: Cordless V12 / V15 / V16 / Gen5 range
+  models:
+  - model: V12 Slim
+    name: Dyson V12 Slim
+    src: dyson-wp-list-of-dyson-products
+  - model: V12 Origin
+    name: Dyson V12 Origin
+    src: dyson-manua-ls-brand-p3
+  - model: V12 Detect Slim
+    name: Dyson V12 Detect Slim
+    src: dyson-manua-ls-brand-p1
+  - model: V12 Detect Slim Absolute
+    name: Dyson V12 Detect Slim Absolute
+    src: dyson-amazon-search-dyson-v8-slim
+  - model: V12 Detect Slim Origin
+    name: Dyson V12 Detect Slim Origin
+    src: dyson-amazon-search-dyson-v8-slim
+  - model: V12s Detect Slim Submarine
+    name: Dyson V12s Detect Slim Submarine
+    src: dyson-wb-v12s-submarine-20261110
+  - model: V15 Detect
+    name: Dyson V15 Detect
+    src: dyson-manua-ls-brand-p1
+  - model: V15 Detect Absolute
+    name: Dyson V15 Detect Absolute
+    src: dyson-manua-ls-brand-p1
+  - model: V15 Detect Pro
+    name: Dyson V15 Detect Pro
+    src: dyson-manua-ls-brand-p2
+  - model: V15 Detect Origin
+    name: Dyson V15 Detect Origin
+    src: dyson-amazon-search-dyson-cordless-vacuum
+  - model: V15 Detect Plus
+    name: Dyson V15 Detect Plus
+    src: dyson-amazon-search-dyson-micro-15kg
+  - model: V15 Detect Extra
+    name: Dyson V15 Detect Extra
+    src: dyson-amazon-search-dyson-micro-15kg
+  - model: V15 Detect Total Clean Extra
+    name: Dyson V15 Detect Total Clean Extra
+    src: dyson-amazon-search-dyson-cordless-vacuum
+  - model: V15s Detect
+    name: Dyson V15s Detect
+    src: dyson-manua-ls-brand-p1
+  - model: V15s Detect Submarine
+    name: Dyson V15s Detect Submarine
+    src: dyson-manua-ls-brand-p1
+  - model: V16 Piston Animal
+    name: Dyson V16 Piston Animal
+    src: dyson-wp-list-of-dyson-products
+  - model: V16 Piston Animal Submarine
+    name: Dyson V16 Piston Animal Submarine
+    src: dyson-amazon-search-dyson-washg1
+  - model: Gen5Detect
+    name: Dyson Gen5detect
+    src: dyson-wp-list-of-dyson-products
+  - model: Gen5Outsize
+    name: Dyson Gen5outsize
+    src: dyson-wp-list-of-dyson-products
+  unconfirmed:
+  - V15 Detect Total Clean (vs existing V15 Detect Total Clean Extra; distinctness unresolved, not an alias)
+  - V15 Detect + Dok (Best Buy bundle with a dock; not a separate machine)
+  - V15 Detect SV22 (Wikipedia code for the existing dyson-v15-detect page; not added as an alias to a Tier A page)
+  - Digital Slim (Wikipedia uses it for the DC35, DC44 and the Asian V12 Slim; ambiguous; not added)
+- family: Cordless slim and hard-floor sticks (Omni-glide, PencilVac)
+  models:
+  - model: Omni-Glide
+    name: Dyson Omni-Glide
+    src: dyson-amazon-search-dyson-omni-glide
+  - model: Micro 1.5kg
+    name: Dyson Micro 1.5kg
+    src: dyson-wb-micro-20261110
+  - model: PencilVac
+    name: Dyson PencilVac
+    src: dyson-manua-ls-brand-p3
+  unconfirmed:
+  - PencilVac Fluffycones (Amazon title; the PencilVac with its Fluffycones head, folded into PencilVac)
+- family: Wet floor cleaners
+  models:
+  - model: WashG1
+    name: Dyson WashG1
+    src: dyson-amazon-search-dyson-micro-15kg
+  - model: PencilWash
+    name: Dyson PencilWash
+    src: dyson-manua-ls-brand-p1
+  - model: Clean+Wash Hygiene
+    name: Dyson Clean+Wash Hygiene
+    src: dyson-bestbuy-search-dyson-wash
+  unconfirmed:
+  - W1 (other name for PencilWash seen only in a discovery source (dyson-amazon-search-dyson-washg1); discovery sources may not carry aliases, so noted here and folded into
+    PencilWash)
+- family: Robot vacuums
+  models:
+  - model: 360 Eye
+    name: Dyson 360 Eye
+    src: dyson-wp-list-of-dyson-products
+  - model: 360 Heurist
+    name: Dyson 360 Heurist
+    src: dyson-wp-list-of-dyson-products
+  - model: 360 Vis Nav
+    name: Dyson 360 Vis Nav
+    src: dyson-wp-list-of-dyson-products
+  - model: Spot+Scrub Ai
+    name: Dyson Spot+Scrub Ai
+    src: dyson-bestbuy-search-dyson-robot
+  - model: R1 Nurovi
+    name: Dyson R1 Nurovi
+    src: dyson-amazon-search-dyson-robot-vacuum
+  - model: R2 Nurovi Wash+Dry
+    name: Dyson R2 Nurovi Wash+Dry
+    src: dyson-manua-ls-brand-p2
+  - model: R3 Nurovi Spot+Scrub UV
+    name: Dyson R3 Nurovi Spot+Scrub UV
+    src: dyson-bestbuy-search-dyson-robot

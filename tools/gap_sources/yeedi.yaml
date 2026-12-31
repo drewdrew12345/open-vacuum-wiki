@@ -1,0 +1,12 @@
+yeedi:
+  label: yeedi
+  type_map:
+  - re: robot vacuum (?:&|and) mop
+    type: robot
+    subtype: robot_vacuum_mop
+  sources:
+  - kind: shopify
+    base: https://www.yeedi.com
+    types: robot vacuum
+    exclude: refurb|bundle|kit|filter|brush|pad|bag
+    stop: Black|White

@@ -1,0 +1,84 @@
+kind: model
+id: kenmore-bu4019
+brand: kenmore
+family: kenmore-bu-series
+name: Kenmore BU4019
+model_number:
+  v: BU4019
+  src: kenmore-bu4019-manual
+  quote: 'Model/Modelo: BU4019'
+  conf: high
+  loc: line 9
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: kenmore-bu4019-manual
+  loc: lines 9 and 7
+  quote: 'Model/Modelo: BU4019'
+  conf: high
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Foam Filter
+  part_number:
+    src: kenmore-bu4019-manual
+    loc: line 172
+    quote: ' Foam Filter                      561060125'
+    v: '561060125'
+    conf: high
+- kind: filter
+  name: HEPA Media Exhaust Filter
+  part_number:
+    src: kenmore-bu4019-manual
+    loc: line 173
+    quote: ' HEPA Media Exhaust Filter        561055118'
+    v: '561055118'
+    conf: high
+- kind: bag
+  name: Dust Bag (6-pack)
+  part_number:
+    src: kenmore-bu4019-manual
+    loc: line 175
+    quote: ' Dust Bag (6-pack)                  IB600'
+    v: IB600
+    conf: high
+- kind: filter
+  name: HEPA exhaust and foam filter kit
+  part_number:
+    src: kenmore-bu4019-manual
+    loc: line 178
+    quote: ' Filter Kit (HEPA Exhaust +      561060184'
+    v: '561060184'
+    conf: high
+    note: "Complete filter kit."
+parts: []
+issues: []
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use cold water on the foam filter. Rinse, squeeze out the excess water and air-dry for 24 hours.
+  refs:
+  - src: kenmore-bu4019-manual
+    loc: line 855
+    quote: '                     FOAM FILTER CLEANING'
+  - src: kenmore-bu4019-manual
+    loc: line 856
+    quote: 3. Wash the filter in cold water,
+  - src: kenmore-bu4019-manual
+    loc: line 857
+    quote: '   rinse and dry thoroughly by'
+  - src: kenmore-bu4019-manual
+    loc: line 858
+    quote: '   squeezing the excess water'
+  - src: kenmore-bu4019-manual
+    loc: line 859
+    quote: '   out of the filter and allowing to'
+  - src: kenmore-bu4019-manual
+    loc: line 860
+    quote: '   air dry for 24 hours.'
+inherit_from_family: false
+sources:
+- kenmore-bu4019-manual
+status: stub

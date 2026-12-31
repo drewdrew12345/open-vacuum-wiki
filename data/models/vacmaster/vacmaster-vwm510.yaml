@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: vacmaster-vwm510
+brand: vacmaster
+name: Vacmaster 5-Gallon* 5 Peak HP† Remote Control Wall Mount Wet/Dry Vacuum
+model_number:
+  v: VWM510
+  src: vacmaster-vwm510-oem-20261210
+  quote: '                 VWM510'
+  conf: high
+  loc: line 12
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '5'
+    src: vacmaster-vwm510-oem-20261210
+    loc: line 10
+    quote: '                 5 Gallon'
+    conf: high
+    unit: gal
+  blower:
+    src: vacmaster-vwm510-oem-20261210
+    loc: line 440
+    quote: This Wet/Dry Vac has blowing capabilities. To use the blower feature follow the instructions listed.
+    v: blowing capabilities
+    conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vwm510-oem-20261210
+status: stub
+family: vacmaster-vwm510-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vwm510-oem-20261210
+    loc: line 642
+    quote: ' 17    551001124     Foam Wet Filter                     1'
+    v: '551001124'
+    conf: high
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vwm510-oem-20261210
+    loc: line 648
+    quote: ' 23    551001106     Cartridge Filter                    1'
+    v: '551001106'
+    conf: high
+- kind: bag
+  name: Dust filter bags 3-pack
+  part_number:
+    v: VDBP
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371628990743, fit list
+    quote: VDBP
+    conf: high
+  replacement_name:
+    v: Vacmaster Dust Filter Bags 3-pack for 4-5 Gallon Wet/Dry Vacuum, VDBP
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371628990743, fit list
+    quote: Vacmaster Dust Filter Bags 3-pack for 4-5 Gallon Wet/Dry Vacuum, VDBP
+    conf: high
+- kind: filter
+  name: Foam wet filter
+  part_number:
+    v: VWFF1
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629941015, fit list
+    quote: VWFF1
+    conf: high
+  replacement_name:
+    v: Vacmaster Foam Wet Filter for VWM510 Wet/Dry Vacuum, VWFF1
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371629941015, fit list
+    quote: Vacmaster Foam Wet Filter for VWM510 Wet/Dry Vacuum, VWFF1
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vwm510-oem-20261210
+    loc: line 543
+    quote: 2. Use a mild soap and water solution to wash foam wet filter and rinse with clean water. (fig. 5)
+  - src: vacmaster-vwm510-oem-20261210
+    loc: line 544
+    quote: 3. Allow filter to air dry before installing and using again.
+parts:
+- name: Wheel kit
+  category: other
+  part_number:
+    v: VWMD
+    src: vacmaster-cleva-us-vacmaster-collection
+    loc: store record 10371630006551, fit list
+    quote: VWMD
+    conf: high
+  notes: 'Store title: Vacmaster Wheel Kit for VWM510 Wet/Dry Vacuum, VWMD'

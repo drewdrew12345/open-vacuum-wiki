@@ -1,0 +1,110 @@
+kind: model
+tier: A
+id: dirtdevil-sd66000
+brand: dirtdevil
+name: Dirt Devil 6 Gallon Wet/Dry Vacuum SD66000
+model_number:
+  v: SD66000
+  conf: high
+  quote: 'Model #:SD66000'
+  src: dirtdevil-us-sd66000-20261210
+  loc: line 86
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vacuum
+  src: dirtdevil-us-sd66000-20261210
+  loc: line 86 and title
+  quote: 'Model #:SD66000'
+  conf: high
+subtype: portable
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-us-sd66000-20261210
+- dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+status: stub
+family: dirtdevil-sd66000-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Standard cartridge filter
+  part_number:
+    v: AD41000
+    conf: high
+    src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 393
+    quote: ' Standard Cartridge Filter                           AD41000'
+- kind: filter
+  name: Wet foam filter
+  part_number:
+    v: AD43000
+    conf: high
+    src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 394
+    quote: ' Wet Foam Filter                                     AD43000'
+- kind: bag
+  name: Dust collection bags, two-pack
+  part_number:
+    v: AD11000
+    conf: high
+    src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 395
+    quote: ' Dust Collection Bags (2PK)                          AD11000'
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Unplug the vacuum. Away from living areas, tap or brush dirt from the cartridge. Replace any filter with holes or tears immediately.
+  refs:
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 336
+    quote: '                                                     Verify that the power cord is disconnected from    it for cleaning and replacing it. Check the filters'
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 337
+    quote: '                                                     the outlet.                                        for tears or small holes. A small hole can let dust'
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 338
+    quote: '                                                                                                        pass through and out of the filter. Do not use a'
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 339
+    quote: '                                                                                                        filter with holes or tears; replace it immediately.'
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 377
+    quote: Clean the cartridge filter by gently tapping or      filter cage making sure the cage is completely      installing onto the filter cage.
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 378
+    quote: brushing dirt off. Cleaning should not be done       covered.
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 379
+    quote: indoors in living areas. For optimal performance a
+- task: Wash the wet foam filter
+  steps:
+  - Use mild soap and water, then rinse the foam in clean water. Allow 24 hours for air-drying before reinstalling it.
+  refs:
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 369
+    quote: the retainer handle counterclockwise, carefully      REMOVING & CLEANING CARTRIDGE FILTER.               Use a mild soap and water solution to wash the
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 370
+    quote: remove the cartridge filter from the filter cage.                                                        foam wet filter and rinse with clean water.
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 376
+    quote: '                                                     Carefully slide the foam wet filter down over the   Allow the wet filter to air dry for 24 hours before'
+  - src: dirtdevil-p4-961152312-r0-dd6-0gwet-dryvac-mnl-1
+    loc: line 377
+    quote: Clean the cartridge filter by gently tapping or      filter cage making sure the cage is completely      installing onto the filter cage.
+specs:
+  tank_capacity_gal:
+    v: '6'
+    unit: gal
+    src: dirtdevil-us-sd66000-20261210
+    loc: line 97
+    quote: 'DURABLE, HEAVY-DUTY CLEANING: The 3 Peak Hp and 6-gallon is ideal for messes and projects in the garage, workshop or vehicle'
+    conf: high
+  peak_hp:
+    v: '3'
+    unit: HP
+    src: dirtdevil-us-sd66000-20261210
+    loc: line 97
+    quote: 'DURABLE, HEAVY-DUTY CLEANING: The 3 Peak Hp and 6-gallon is ideal for messes and projects in the garage, workshop or vehicle'
+    conf: high
+    note: Peak rating.

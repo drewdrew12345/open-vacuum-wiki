@@ -1,0 +1,45 @@
+kind: model
+tier: A
+id: dreame-govac-300
+brand: dreame
+name: Dreame GoVac 300
+model_number:
+  v: GoVac 300
+  src: dreame-govac-300-oem-20261210
+  loc: line 634
+  quote: '13,000Pa Suction and DuoBrush System: Say Bye to Tangled Hair. GoVac 300 comes with 13,000Pa Vormax suction (yeah, that’s super strong), and its anti-tangle DuoBrush grabs long hair and pet fur like a pro—no more messy rollers to clean.'
+  conf: high
+  note: Line on the manufacturer page that names this model.
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: dreame-govac-300-oem-20261210
+  loc: page title
+  quote: Dreame GoVac 300 Robot Vacuum and Mop | Dreame US
+  conf: high
+sources:
+- dreame-auto-catalogue
+- dreame-govac-300-oem-20261210
+specs:
+  suction_pa:
+    v: '13000'
+    unit: Pa
+    src: dreame-govac-300-oem-20261210
+    loc: line 634
+    quote: '13,000Pa Suction and DuoBrush System: Say Bye to Tangled Hair. GoVac 300 comes with 13,000Pa Vormax suction (yeah, that’s super strong), and its anti-tangle DuoBrush grabs long hair and pet fur like a pro—no more messy rollers to clean.'
+    conf: high
+status: stub
+accuracy: sourced
+inherit_from_family: false
+family: dreame-govac-300-family
+parts:
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100000717'
+    src: dreame-gap-products-json
+    loc: store record 7277770670285, fit list
+    quote: '20010100000717'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Dreame Robot Vacuum Side Brush for L40s Ultra AE/L40s Ultra CE/D30Ultra/D30 Ultra CE'

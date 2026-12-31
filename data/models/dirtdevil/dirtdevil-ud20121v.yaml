@@ -1,0 +1,85 @@
+kind: model
+id: dirtdevil-ud20121v
+brand: dirtdevil
+family: dirtdevil-ud20120-series
+name: Dirt Devil Endura Lite Upright Vacuum UD20121V
+model_number:
+  v: UD20121
+  src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+  loc: line 6
+  quote: 'Model # UD20120 / UD20121'
+  conf: high
+type: upright
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Filter
+  type_code:
+    v: F112
+    src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 22
+    quote: '                  • FILTER TYPE F112'
+    conf: high
+  interval:
+    v: every 6 months
+    src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 335
+    quote: '            NOTE: For best performance, replace filter every 6 months.'
+    conf: high
+- kind: belt
+  name: Style 15 belt
+  type_code:
+    v: '15'
+    src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 21
+    quote: '                  • BELT STYLE 15'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the filter at every emptying
+  steps:
+  - Tap the filter inside a waste bin until dust stops coming off. Replace it every six months for best performance.
+  refs:
+  - src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 335
+    quote: '            NOTE: For best performance, replace filter every 6 months.'
+  - src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 361
+    quote: '       REGULAR MAINTENANCE: Each time the dirt cup is emptied, the filter should be cleaned. Tap the filter firmly'
+  - src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 362
+    quote: '       against the inside of a trash can until the dirt stops falling from the filter. (Filter will be discolored after'
+- task: Rinse the pleated filter
+  steps:
+  - Rinse under running water. Dry for at least 24 hours before returning it to the cup.
+  refs:
+  - src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 353
+    quote: "5. \a\aREMOVE FOAM FILTER: Twist                              6. \a\aCLEAN PLEATED FILTER: Rinse"
+  - src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 354
+    quote: '   separator counter clockwise to                              filter under under running water.'
+  - src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 355
+    quote: '   access filter.                                              Allow to dry at last 24 hours'
+  - src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+    loc: line 356
+    quote: '                                                               before replacing in dirt cup.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+- dirtdevil-auto-ud20121v
+status: stub
+todo:
+- The manual also covers UD20120.
+tier: A
+type_basis:
+  v: Compact Upright
+  src: dirtdevil-p4-ud20120powerexpressmanual-lowres-r4
+  loc: lines 6 and 5
+  quote: 'Model # UD20120 / UD20121'
+  conf: high

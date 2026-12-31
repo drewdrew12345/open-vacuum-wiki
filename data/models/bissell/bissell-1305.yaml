@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: bissell-1305
+brand: bissell
+name: BISSELL Powerglide Pet Vacuum With Suctionchannel Technology 1305
+model_number:
+  v: '1305'
+  conf: high
+  quote: Model No. 1305
+  src: bissell-wb-1305-20250320010810
+  loc: line 18
+type: upright
+sources:
+- bissell-part-12141-20261231
+- bissell-auto-sitemap
+- bissell-wb-1305-20250320010810
+status: stub
+family: bissell-1305-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '27'
+    unit: ft
+    src: bissell-wb-1305-20250320010810
+    loc: lines 22 and 23, model line 44
+    quote: Power Cord Length 27'
+    conf: high
+  motor_current_a:
+    v: '8'
+    unit: A
+    src: bissell-wb-1305-20250320010810
+    loc: lines 24 and 25, model line 44
+    quote: Power Rating 8 Amps
+    conf: high
+  hose_length_ft:
+    v: '10'
+    unit: ft
+    src: bissell-wb-1305-20250320010810
+    loc: lines 38 and 39, model line 44
+    quote: Hose Length 10'
+    conf: high
+  cleaning_width_in:
+    v: '12.5'
+    unit: in
+    src: bissell-wb-1305-20250320010810
+    loc: lines 62 and 63, model line 44
+    quote: Cleaning Path Width 12.5"
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-wb-1305-20250320010810
+    loc: lines 70 and 71, model line 44
+    quote: Dirty Tank Capacity 1.0L
+    conf: high
+  weight_lb:
+    v: '16.3'
+    unit: lb
+    src: bissell-wb-1305-20250320010810
+    loc: lines 85 and 86, model line 44
+    quote: Weight 16.3 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Febreze pre-motor filter
+  part_number:
+    v: '12141'
+    src: bissell-part-12141-20261231
+    loc: line 24, part data series 1305
+    quote: Model No. 12141
+    conf: high

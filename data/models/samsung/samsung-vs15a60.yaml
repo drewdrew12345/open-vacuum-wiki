@@ -1,0 +1,56 @@
+kind: model
+tier: C
+id: samsung-vs15a60
+brand: samsung
+name: Samsung Jet 60 (VS15A60 series)
+model_number:
+  v: VS15A60****
+  src: samsung-vs6700al-manual
+  loc: p.2
+  quote: VS15A60**** Series
+  conf: high
+  note: series code printed in the manufacturer's UK English user manual; no cached line names this catalog model and the form factor together, so this stays a known-number row
+aliases:
+- v: VS15A6031R4
+  src: samsung-uk-support-vs15a6031r4
+  loc: p.1
+  quote: VS15A6031R4
+  conf: high
+  note: UK catalog code printed on Samsung UK's own support page for this series
+- v: VS15A6032R7
+  src: samsung-us-pdp-vs70h25wft-aa
+  loc: p.1
+  quote: 'productTitle":"Jet Stick 60 Pet 40 min run time 5-Layer Filtration | Lightweight Design","modelName":"VS15A6032R7"'
+  conf: high
+  note: colour/region SKU of this VS15A60 series, printed on Samsung's own US stick catalogue
+- v: VS15A6032R7/AA
+  src: samsung-us-pdp-vs70h25wft-aa
+  loc: p.1
+  quote: 'modelCode":"VS15A6032R7/AA"'
+  conf: high
+  note: US regional suffix of VS15A6032R7
+- v: VS6700AL
+  src: samsung-uk-support-vs15a6031r4
+  loc: p.1
+  quote: ModelName=VS15A6031R4&CttFileID=8353005&CDCttType=UM&VPath=UM%2F202111%2F20211102102749237%2FO_VS6700AL_DJ68-00861C-00_EN_UK_210203b.pdf
+  conf: high
+  note: Samsung UK support for VS15A6031R4 hosts the VS6700AL user manual
+- v: VS6700
+  src: samsung-uk-support-vs15a6031r4
+  loc: p.1
+  quote: O_VS6700AL_DJ68-00861C-00_EN_UK_210203b.pdf
+  conf: high
+  note: VS6700 stem of the VS6700AL manual filename on the same UK support page
+type: unknown
+region: UK
+sources:
+- samsung-vs6700al-manual
+- samsung-uk-support-vs15a6031r4
+- samsung-us-pdp-vs70h25wft-aa
+- samsung-manualslib-vacuum-cleaner
+- samsung-manua-ls-vacuum-cleaners
+- samsung-auto-vs15a6032r7-aa
+status: stub
+todo:
+- OEM VS6700AL / VS15A60 series manual is registered as samsung-vs6700al-manual; promote only when a single cached line names this catalog model and the form factor
+- VS15A6031N5, VS15A6031R1, VS15A6032R5, VS15A6032R7/AC not printed in registered OEM cache; left as their own known-number rows (see reports/open-questions.md)

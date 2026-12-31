@@ -1,0 +1,153 @@
+kind: model
+id: bissell-39883
+brand: bissell
+family: bissell-pet-hair-eraser
+name: BISSELL Pet Hair Eraser Allergen Lift-Off Vacuum 39883
+model_number:
+  v: '39883'
+  src: bissell-39883-guide
+  quote: MODEL 39883
+  conf: high
+  loc: line 6
+type: upright
+type_basis:
+  v: UPRIGHT VACUUM
+  src: bissell-39883-guide
+  loc: lines 6 and 3
+  quote: MODEL 39883
+  conf: high
+region: US
+variants: []
+specs:
+  filtration:
+    v: HEPA Sealed Allergen System
+    src: bissell-pp-39883
+    loc: line 38
+    quote: The HEPA Sealed Allergen System on this vacuum keeps small particles – including dust, pollen, and pet dander – from being released back into your home’s air².
+    conf: high
+  brush_roll_design:
+    v: Tangle-Free Brush Roll
+    src: bissell-pp-39883
+    loc: line 41
+    quote: Clean without interruption with a Tangle-Free Brush Roll. The Pet Hair Eraser® Allergen Lift-Off® vacuum’s specially designed brush roll reduces hair wrap so you can focus on cleaning your floors, not your machine.
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-pp-39883
+    loc: lines 45 and 46, model line 61
+    quote: Power Cord Length 25'
+    conf: high
+  hose_length_ft:
+    v: '7.2'
+    unit: ft
+    src: bissell-pp-39883
+    loc: lines 55 and 56, model line 61
+    quote: Hose Length 7.2'
+    conf: high
+  cleaning_width_in:
+    v: '11.75'
+    unit: in
+    src: bissell-pp-39883
+    loc: lines 75 and 76, model line 61
+    quote: Cleaning Path Width 11.75"
+    conf: high
+  dust_cup_capacity:
+    v: '1'
+    unit: L
+    src: bissell-pp-39883
+    loc: lines 81 and 82, model line 61
+    quote: Dirty Tank Capacity 1.0 L
+    conf: high
+  weight_lb:
+    v: '15.7'
+    unit: lb
+    src: bissell-pp-39883
+    loc: lines 99 and 100, model line 61
+    quote: Weight 15.7 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor foam filter
+  standard_fit:
+    src: bissell-39883-guide
+    loc: line 218
+    quote: 1. Press the dirt tank release              2. Lift release latch to access             3. Remove foam filter from lid.
+    v: foam filter
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-39883-guide
+    loc: line 245
+    quote: Post-Motor Filter
+    v: Post-Motor Filter
+    conf: high
+  interval:
+    src: bissell-39883-guide
+    loc: line 246
+    quote: For optimal performance, replace the filter every 6 months.
+    v: 6 months
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-39883-guide
+    loc: line 269
+    quote: ' straight out and clean debris.    replace it. Check belt for wear    place. Return bottom cover'
+    v: belt
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Service the two filters
+  steps:
+  - Wash the foam filter by hand in warm water. Rinse and leave it to dry for 24 hours before refitting.
+  - Keep the pleated filter dry and replace it every six months.
+  refs:
+  - src: bissell-39883-guide
+    loc: line 230
+    quote: 4. Hand wash in warm water                  5. Reinstall foam filter and                 6. Place dirt tank back on
+  - src: bissell-39883-guide
+    loc: line 231
+    quote: and rinse well; mild detergent              close lid.                                   vacuum and press firmly until
+  - src: bissell-39883-guide
+    loc: line 232
+    quote: may be used if desired. Let dry                                                          it clicks into place.
+  - src: bissell-39883-guide
+    loc: line 233
+    quote: for 24 hours before reinstalling.
+  - src: bissell-39883-guide
+    loc: line 77
+    quote: '                         Do not wash the pleated filter. Replace with a new pleated filter every 6 months.'
+inherit_from_family: false
+accuracy: sourced
+attachments:
+- name: TURBOERASER® Pet Tool
+  standard: true
+  part_number:
+    v: '1604116'
+    src: bissell-pp-39883
+    loc: line 105, box line 104, model line 26
+    quote: TURBOERASER® Pet Tool 1604116
+    conf: high
+  ref:
+    src: bissell-pp-39883
+    loc: line 105, box line 104, model line 26
+    quote: TURBOERASER® Pet Tool 1604116
+- name: Dusting/Brush Crevice Combo Tool
+  standard: true
+  part_number:
+    v: '1624532'
+    src: bissell-pp-39883
+    loc: line 106, box line 104, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+    conf: high
+  ref:
+    src: bissell-pp-39883
+    loc: line 106, box line 104, model line 26
+    quote: Dusting/Brush Crevice Combo Tool 1624532
+sources:
+- bissell-pp-39883
+- bissell-39883-guide
+status: stub

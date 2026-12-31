@@ -1,0 +1,43 @@
+kind: model
+tier: A
+id: shopvac-blb600c
+brand: shopvac
+family: shopvac-blb600c-family
+name: Shop-Vac BLB600C
+model_number:
+  v: BLB600C
+  src: shopvac-blb600c-parts-20261211
+  loc: line 54
+  quote: 'Model Number: BLB600C'
+  conf: high
+type: wet_dry
+type_basis:
+  v: Wet/Dry Blower Utility Vacuum
+  src: shopvac-blb600c-parts-20261211
+  loc: lines 54 and 55
+  quote: 'Model Number: BLB600C'
+  conf: high
+region: US
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shopvac-parts-list-json-p2
+- shopvac-blb600c-parts-20261211
+status: stub
+specs:
+  tank_capacity_gal:
+    src: shopvac-blb600c-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 12 Gallon* 6.0 Peak HP** Wet/Dry Blower Utility Vacuum'
+    v: '12'
+    conf: high
+    unit: gal
+    note: "Nominal tank size."
+  peak_hp:
+    src: shopvac-blb600c-parts-20261211
+    loc: line 55
+    quote: 'Product: Shop-Vac 12 Gallon* 6.0 Peak HP** Wet/Dry Blower Utility Vacuum'
+    v: '6.0'
+    conf: high
+    unit: HP
+    note: Peak horsepower as advertised, not continuous output.

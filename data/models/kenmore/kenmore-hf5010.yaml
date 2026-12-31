@@ -1,0 +1,73 @@
+kind: model
+id: kenmore-hf5010
+brand: kenmore
+family: kenmore-hf-series
+name: Kenmore HF5010
+model_number:
+  v: HF5010
+  src: kenmore-hf5010-manual
+  quote: 'Model/Modelo/Modèle: HF5010'
+  conf: high
+  loc: line 14
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US/CA
+variants: []
+specs:
+  filter_types:
+    v: HEPA Filter
+    src: kenmore-hf5010-manual
+    loc: line 283
+    quote: HEPA Filter            741001102    741001102
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    v: '741001102'
+    src: kenmore-hf5010-manual
+    loc: line 283
+    quote: HEPA Filter            741001102    741001102
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Wash the brush roller
+  steps:
+  - Lift the roller out by its tab. Use the cleaning tool to clear hair and debris. Wash the roller with clean water and let it dry fully in the accessory holder before reinstalling.
+  refs:
+  - src: kenmore-hf5010-manual
+    loc: line 854
+    quote: 2. Remove the brush roller by
+  - src: kenmore-hf5010-manual
+    loc: line 855
+    quote: '   grabbing the brush roller tab'
+  - src: kenmore-hf5010-manual
+    loc: line 856
+    quote: '   and pulling upward.'
+  - src: kenmore-hf5010-manual
+    loc: line 858
+    quote: '                                          4.Wash the brush roller with'
+  - src: kenmore-hf5010-manual
+    loc: line 859
+    quote: '                                            clean water.'
+  - src: kenmore-hf5010-manual
+    loc: line 867
+    quote: '   the brush roller cleaning tool,'
+  - src: kenmore-hf5010-manual
+    loc: line 868
+    quote: '   remove the hair and debris             5. Put the brush roller into the'
+  - src: kenmore-hf5010-manual
+    loc: line 869
+    quote: '   wrapped around the roller.                accessory holder, and allow'
+  - src: kenmore-hf5010-manual
+    loc: line 870
+    quote: '   After use, put the brush roller           it to dry completely before'
+  - src: kenmore-hf5010-manual
+    loc: line 871
+    quote: '   cleaning tool back to the                 reinstalling.'
+inherit_from_family: false
+sources:
+- kenmore-hf5010-manual
+status: stub
+cleaning_methods: []

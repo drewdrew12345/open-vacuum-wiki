@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: karcher-1-055-711-0
+brand: karcher
+name: Kärcher FC 8 Smart Signature Line 1.055-711.0
+model_number:
+  v: 1.055-711.0
+  src: karcher-de-10557110-20261211
+  quote: 'Bestellnummer: 1.055-711.0'
+  conf: medium
+  loc: line 61
+type: wet_clean
+sources:
+- karcher-accessory-20550210-de-20261230
+- karcher-int-10557110
+- karcher-de-10557110-20261211
+status: stub
+family: karcher-1-055-711-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  sound_dba:
+    v: '59'
+    unit: dB(A)
+    src: karcher-de-10557110-20261211
+    loc: line 75, model line 61
+    quote: Schalldruckpegel (dB(A))     59
+    conf: high
+  weight_kg:
+    v: '4.3'
+    unit: kg
+    src: karcher-de-10557110-20261211
+    loc: line 82, model line 61
+    quote: Gewicht ohne Zubehör (kg)     4.3
+    conf: high
+  voltage_v:
+    v: '25'
+    unit: V
+    src: karcher-int-10557110
+    loc: line 162, model line 118
+    quote: Battery voltage (V)       25
+    conf: high
+  battery:
+    v: Lithium-ion battery
+    src: karcher-int-10557110
+    loc: line 166, model line 118
+    quote: Battery type       Lithium-ion battery
+    conf: high
+  dimensions:
+    v: 310 x 230 x 1210
+    unit: mm
+    src: karcher-int-10557110
+    loc: line 170, model line 118
+    quote: Dimensions (L × W × H) (mm)       310 x 230 x 1210
+    conf: high
+parts:
+- name: Roller for stone floors
+  category: brush_roll
+  part_number:
+    v: 2.055-021.0
+    src: karcher-accessory-20550210-de-20261230
+    loc: line 59, device list 1.055-711.0
+    quote: 'Bestellnummer: 2.055-021.0'
+    conf: high

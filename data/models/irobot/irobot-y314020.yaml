@@ -1,0 +1,90 @@
+kind: model
+tier: A
+id: irobot-y314020
+brand: irobot
+family: irobot-y314020
+name: iRobot Roomba 105 Combo Robot Y314020
+model_number:
+  v: Y314020
+  src: irobot-us-y314020-20261120-20261209
+  quote: 'Item # Y314020 y314020'
+  conf: high
+  loc: line 98
+type: robot
+type_basis:
+  v: Robot
+  src: irobot-us-y314020-20261120
+  loc: line 101 and title
+  quote: 'Item # Y314020 y314020'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '6.27'
+    unit: lb
+    src: irobot-us-y314020-20261120
+    loc: line 206, model line 101
+    quote: 'Robot Weight (lb): 6.27'
+    conf: high
+  dimensions:
+    v: 13.23 (L) x 13.19 (W) x 4.09 (H)
+    unit: in
+    src: irobot-us-y314020-20261120
+    loc: line 207, model line 101
+    quote: 'Robot Dimensions (in): 13.23 (L) x 13.19 (W) x 4.09 (H)'
+    conf: high
+  battery:
+    v: 3000 mAh LFP
+    src: irobot-us-y314020-20261120
+    loc: line 208, model line 101
+    quote: 'Battery Type: 3000 mAh LFP'
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin when it needs it. Clear the brushes now and then and wipe the charging contacts.
+  refs:
+  - &id001
+    src: irobot-us-y314020-20261120-20261209
+    loc: line 225, answer to line 224
+    quote: To keep your robot operating smoothly, you'll perform basic care and maintenance including wiping out the bin as needed, wiping down charging contacts, occasional brush-cleaning and changing the filter every 3-6 months.
+- task: Replace the filter
+  steps:
+  - Fit a new filter every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4850896-20261230
+- irobot-part-4849966-20261230
+- irobot-part-4849960-20261230
+- irobot-us-y314020-20261120
+- irobot-auto-y314020
+- irobot-us-y314020-20261120-20261209
+status: stub
+parts:
+- name: Multi-surface bristle brush
+  category: brush_roll
+  part_number:
+    v: '4849960'
+    src: irobot-part-4849960-20261230
+    loc: line 78, fit name line 106
+    quote: 'Item # 4849960 4849960'
+    conf: high
+- name: Replenishment kit
+  category: other
+  part_number:
+    v: '4849966'
+    src: irobot-part-4849966-20261230
+    loc: line 78, fit name line 111
+    quote: 'Item # 4849966 4849966'
+    conf: high
+- name: Battery
+  category: battery
+  part_number:
+    v: '4850896'
+    src: irobot-part-4850896-20261230
+    loc: line 94, fit name line 132
+    quote: 'Item # 4850896 4850896'
+    conf: high

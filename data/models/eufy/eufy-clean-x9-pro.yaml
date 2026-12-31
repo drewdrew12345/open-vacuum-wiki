@@ -1,0 +1,94 @@
+kind: model
+id: eufy-clean-x9-pro
+brand: eufy
+family: eufy-clean-x9-pro
+name: eufy Clean X9 Pro
+model_number:
+  v: X9 Pro
+  src: eufy-clean-x9-pro-manual-en
+  loc: line 1
+  quote: '                        X9 Pro'
+  conf: high
+type: robot
+subtype: robot_vacuum
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: eufy-clean-x9-pro-eu-doc-en
+  loc: line 16
+  quote: Name of the Product                 Robot Vacuum Cleaner (X9 Pro)
+  conf: high
+aliases:
+- v: T2320
+  src: eufy-clean-x9-pro-manual-en
+  loc: line 9
+  quote: T2320 51005003731 V02
+  conf: high
+specs:
+  motor_power_w:
+    v: '60'
+    src: eufy-clean-x9-pro-manual-en
+    loc: line 365
+    quote: '                       Rated Power               60W'
+    conf: high
+    unit: W
+  battery:
+    v: 5200
+    unit: mAh
+    src: eufy-clean-x9-pro-manual-en
+    loc: line 359
+    quote: '                       Battery Type              14.4V / 5200mAh                                                                                            Utilisation du système de lavage de sol                                         34 Service clientèle'
+    conf: high
+  bin_capacity:
+    v: 410
+    unit: ml
+    src: eufy-clean-x9-pro-manual-en
+    loc: line 362
+    quote: '                       Dust Box Capacity         410ml                                                                                                      Google'
+    conf: high
+sources:
+- eufy-clean-x9-pro-manual-en
+- eufy-clean-x9-pro-eu-doc-en
+status: stub
+tier: A
+consumables:
+- kind: filter
+  name: High-performance filter
+  standard_fit:
+    src: eufy-clean-x9-pro-manual-en
+    loc: line 98
+    quote: '                                                                   High-performance filter                                             Station                        entangle RoboVac.'
+    v: High-performance filter
+    conf: high
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: eufy-clean-x9-pro-manual-en
+    loc: line 108
+    quote: '                                                                   Pre-filter                                                                                         the device.'
+    v: Pre-filter
+    conf: high
+- kind: mop_pad
+  name: Mopping Pads
+  standard_fit:
+    src: eufy-clean-x9-pro-manual-en
+    loc: line 237
+    quote: '    Open the eufy Clean app and find “Smart Integrations” in the top left.     Mopping Pads          -                      Every 3-6 months'
+    v: Mopping Pads
+    conf: high
+  interval:
+    src: eufy-clean-x9-pro-manual-en
+    loc: line 237
+    quote: '    Open the eufy Clean app and find “Smart Integrations” in the top left.     Mopping Pads          -                      Every 3-6 months'
+    v: 3-6 months
+    conf: high
+maintenance:
+- task: Clean the filter and rolling brush
+  steps:
+  - Clean the filter weekly and the rolling brush monthly. Replace the filter after three to six months and the rolling brush after six months.
+  refs:
+  - src: eufy-clean-x9-pro-manual-en
+    loc: line 239
+    quote: '                                                                               Filter                Once a week            Every 3-6 months'
+  - src: eufy-clean-x9-pro-manual-en
+    loc: line 248
+    quote: • To disable the child safety lock, press and hold the     button for 5        Rolling Brush         Once a month           Every 6 months

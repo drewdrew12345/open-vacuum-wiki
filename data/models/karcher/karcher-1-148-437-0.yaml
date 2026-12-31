@@ -1,0 +1,120 @@
+kind: model
+tier: A
+id: karcher-1-148-437-0
+brand: karcher
+name: Kärcher NT 50/1 Tact Te H ACD 1.148-437.0
+model_number:
+  v: 1.148-437.0
+  src: karcher-pi-11484370-20261211
+  loc: line 8
+  quote: Order no.                                         1.148-437.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-11484370-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                         1.148-437.0
+  conf: high
+family: karcher-1-148-437-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-11484370
+- karcher-pi-11484370-20261211
+- karcher-accessory-28893120-de-20261230
+- karcher-accessory-54070050-de-20261230
+status: stub
+consumables:
+- kind: filter
+  name: Safety/HEPA flat pleated filter
+  part_number:
+    src: karcher-pi-11484370-20261211
+    loc: line 86
+    quote: Safety/HEPA flat pleated filter                      1 6.907-671.0   Safety/HEPA flat pleated filter made from PES/PTFE fibre material with a red label. Certified for   
+    v: 6.907-671.0
+    conf: high
+- kind: filter
+  name: HEPA-14 flat pleated filter (optional)
+  part_number:
+    src: karcher-pi-11484370-20261211
+    loc: line 88
+    quote: HEPA-14 (H14) flat pleated filter made from          2 6.904-242.0   HEPA-14 (H14) flat pleated filter for Kärcher wet and dry vacuum cleaners. Suitable for vacuuming 
+    v: 6.904-242.0
+    conf: high
+- kind: bag
+  name: PU disposal bags (10-pack) (optional)
+  part_number:
+    src: karcher-pi-11484370-20261211
+    loc: line 91
+    quote: Plastic bag for dust-free disposal, 10 Piece(s),     3 2.889-231.0   PU plastic bag for dust-free disposal. Pack of 10.                                                  
+    v: 2.889-231.0
+    conf: high
+- kind: bag
+  name: Safety filter bag set (5-piece) (optional)
+  part_number:
+    src: karcher-pi-11484370-20261211
+    loc: line 94
+    quote: Safety filter bag, 5 Piece(s), NT 40/1, NT 50/1      4 2.889-184.0   Safety filter set with dust disposal bag, for dust class H safety vacuum cleaners. Guarantees the   
+    v: 2.889-184.0
+    conf: high
+specs:
+  airflow_ls:
+    v: '74'
+    unit: l/s
+    src: karcher-int-11484370
+    loc: line 162, model line 119
+    quote: Air flow (l/s)       74
+    conf: high
+  tank_capacity_gal:
+    v: '50'
+    unit: L
+    src: karcher-int-11484370
+    loc: line 164, model line 119
+    quote: Container capacity (l)       50
+    conf: high
+  cord_length_ft:
+    v: 7.5
+    unit: m
+    src: karcher-int-11484370
+    loc: line 167, model line 119
+    quote: Cable length (m)       7,5
+    conf: high
+  sound_dba:
+    v: '69'
+    unit: dB(A)
+    src: karcher-int-11484370
+    loc: line 169, model line 119
+    quote: Sound pressure level (dB(A))       69
+    conf: high
+  weight_kg:
+    v: 19.6
+    unit: kg
+    src: karcher-int-11484370
+    loc: line 171, model line 119
+    quote: Weight without accessories (kg)       19,6
+    conf: high
+  dimensions:
+    v: 640 x 370 x 1045
+    unit: mm
+    src: karcher-int-11484370
+    loc: line 173, model line 119
+    quote: Dimensions (L × W × H) (mm)       640 x 370 x 1045
+    conf: high
+parts:
+- name: New to old clip adapter, DN 35
+  category: attachment
+  part_number:
+    v: 2.889-312.0
+    src: karcher-accessory-28893120-de-20261230
+    loc: line 48, device list 1.148-437.0
+    quote: 'Bestellnummer: 2.889-312.0'
+    conf: high
+- name: Clip to cone adapter, DN 35
+  category: attachment
+  part_number:
+    v: 5.407-005.0
+    src: karcher-accessory-54070050-de-20261230
+    loc: line 48, device list 1.148-437.0
+    quote: 'Bestellnummer: 5.407-005.0'
+    conf: high

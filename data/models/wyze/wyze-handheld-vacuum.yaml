@@ -1,0 +1,102 @@
+kind: model
+id: wyze-handheld-vacuum
+brand: wyze
+family: wyze-handheld-vacuums
+name: Wyze Handheld Vacuum
+model_number:
+  v: Handheld Vacuum
+  src: wyze-handheld-vacuum-page
+  loc: p.1
+  quote: 'Wyze Handheld Vacuum | Portable Vacuum Cleaner for Home/Car'
+  conf: high
+type: handheld
+type_basis:
+  v: Handheld Vacuum
+  src: wyze-handheld-vacuum-page
+  loc: p.1
+  quote: 'Wyze Handheld Vacuum | Portable Vacuum Cleaner for Home/Car'
+  conf: high
+  note: storefront title names a handheld; the box list has tools and a hose, not a floor wand
+region: US
+aliases:
+- v: WYZEHHV
+  src: wyze-catalog-products-json-p2
+  loc: p.1
+  quote: '"sku":"WYZEHHV"'
+  conf: medium
+  note: store variant SKU in wyze.com products.json
+specs:
+  weight_lb:
+    v: '1.23'
+    unit: lb
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: 1.23lbs
+    conf: high
+    note: marketing line as printed; Device Details list 'Weight 19.8 oz' (1.2375 lb)
+  dust_cup_capacity:
+    v: 0.2 L
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: 0.2 L
+    conf: high
+  sound_dba:
+    v: '73.8'
+    unit: dBA
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: 73.8 dB(A)
+    conf: high
+  runtime_min:
+    v: '30'
+    unit: min
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: 30 mins in default mode
+    conf: high
+    note: default mode, as printed
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: About 3 hours to 100%
+    conf: high
+  voltage_v:
+    v: '10.8'
+    unit: V
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: 10.8 V
+    conf: high
+  motor_power_w:
+    v: '120'
+    unit: W
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: 120 W
+    conf: high
+  battery:
+    v: 6,000 mAh
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: 6,000 mAh
+    conf: high
+cleaning_methods:
+- method: dry_vacuum
+  via: native
+  basis: oem_term
+  oem_term: vacuum
+  claim:
+    v: vacuum
+    src: wyze-handheld-vacuum-page
+    loc: p.1
+    quote: Wyze Handheld Vacuum
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- wyze-handheld-vacuum-page
+- wyze-catalog-products-json-p2
+- wyze-support-use-handheld
+status: partial

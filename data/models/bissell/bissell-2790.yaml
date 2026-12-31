@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: bissell-2790
+brand: bissell
+name: BISSELL Pet Hair Eraser Turbo Rewind Vacuum Cleaner 2790
+model_number:
+  v: '2790'
+  conf: high
+  quote: Model No. 2790
+  src: bissell-wb-2790-20241006072603
+  loc: line 16
+type: handheld
+sources:
+- bissell-part-1616277-20261230
+- bissell-part-1608840-20261230
+- bissell-auto-sitemap
+- bissell-wb-2790-20241006072603
+status: stub
+family: bissell-2790-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_current_a:
+    v: '7'
+    unit: A
+    src: bissell-wb-2790-20241006072603
+    loc: lines 46 and 47, model line 40
+    quote: Power Rating 7 Amps
+    conf: high
+  cord_length_ft:
+    v: '27'
+    unit: ft
+    src: bissell-wb-2790-20241006072603
+    loc: lines 56 and 57, model line 40
+    quote: Power Cord Length 27'
+    conf: high
+  hose_length_ft:
+    v: '7.5'
+    unit: ft
+    src: bissell-wb-2790-20241006072603
+    loc: lines 60 and 61, model line 40
+    quote: Hose Length 7.5'
+    conf: high
+  dust_cup_capacity:
+    v: '0.75'
+    unit: L
+    src: bissell-wb-2790-20241006072603
+    loc: lines 75 and 76, model line 40
+    quote: Dirty Tank Capacity 0.75 L
+    conf: high
+consumables:
+- kind: belt
+  name: Belt
+  part_number:
+    v: '1608840'
+    src: bissell-part-1608840-20261230
+    loc: line 24, part data series 2790
+    quote: Model No. 1608840
+    conf: high
+    note: "For the 2790 series. Check the full model code before ordering."
+parts:
+- name: Brush roll
+  category: brush_roll
+  part_number:
+    v: '1616277'
+    src: bissell-part-1616277-20261230
+    loc: line 24, part data series 2790
+    quote: Model No. 1616277
+    conf: high
+    note: "For the 2790 series. Check the full model code before ordering."

@@ -1,0 +1,378 @@
+kind: model
+id: shark-rv3000wd
+brand: shark
+family: shark-powerdetect-robot
+name: Shark PowerDetect UV Reveal robot (RV3000WD series)
+model_number:
+  v: RV3000WD
+  src: shark-rv3000-guide
+  loc: line 2
+  quote: RV3000WD Series
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-rv3000-guide
+  loc: lines 2 and 1
+  quote: RV3000WD Series
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+variants: []
+specs:
+  runtime_min:
+    v: '120'
+    unit: min
+    src: shark-rv3000-guide
+    loc: line 1241
+    quote: 'Expected runtime: 120 minutes'
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: shark-rv3000-guide
+    loc: line 1242
+    quote: 'Expected charging time: 4 hours'
+    conf: high
+  mapping:
+    v: LiDAR
+    src: shark-rv3000-guide
+    loc: line 250
+    quote: '                                                            LiDAR Module'
+    conf: high
+    note: the guide describes a LiDAR navigation module
+consumables:
+- kind: filter
+  name: Base pre-motor filters
+  type_code: null
+  bag_type: null
+  part_number:
+    v: XMFRV2500S
+    src: shark-rv3000-guide
+    loc: line 584
+    quote: '   Base Pre-Motor Filters                                                                XMFRV2500S                                                                 Clean every 30 days,'
+    conf: high
+  interval: null
+- name: Base post-motor HEPA filter
+  kind: filter
+  part_number:
+    v: XPSFRV2500
+    conf: high
+    src: shark-rv3000-guide
+    loc: line 588
+    quote: '                                                                                         XPSFRV2500                                                                 Clean every 30 days,              XDC2900WDB'
+- name: Robot filter
+  kind: filter
+  part_number:
+    v: XPRFRV2500
+    conf: high
+    src: shark-rv3000-guide
+    loc: line 585
+    quote: '                                                 or as needed.                                                          Filter                                                                        XPRFRV2500'
+- name: Robot mop pad
+  kind: mop_pad
+  part_number:
+    v: PADRV29WDA
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 596
+    quote: '   Base Wash Tray                                                                               N/A                                                                Replace every 2 years,             PADRV29WDA'
+- name: Robot mop pad
+  kind: mop_pad
+  part_number:
+    v: PADRV290WDA
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 598
+    quote: '                                                                                                                                                                       or as needed.                  PADRV290WDA'
+parts:
+- name: Clean water tank
+  category: other
+  part_number:
+    v: XDRV29XLCW
+    src: shark-rv3000-guide
+    loc: line 614
+    quote: '   Clean Water Tank                                                                      XDRV29XLCW'
+    conf: high
+- name: Greywater tank
+  category: other
+  part_number:
+    v: XDRV29XLDW
+    src: shark-rv3000-guide
+    loc: line 618
+    quote: '   Greywater Tank                                                                        XDRV29XLDW'
+    conf: high
+- name: Replacement battery (40P)
+  category: battery
+  part_number:
+    v: RVBAT85013
+    src: shark-rv3000-guide
+    loc: line 80
+    quote: '                                                                                                                                                             replacement batteries, use RVBAT85013'
+    conf: high
+- name: Robot brushroll
+  category: brush_roll
+  part_number:
+    v: 278KKU2800
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 580
+    quote: '   Base Dust Bin                                                                                                                                                    Clean every 30 days,              278KKU2800'
+- name: Side brush
+  category: other
+  part_number:
+    v: 820KKU2800WD
+    conf: high
+    src: shark-rv3000-guide
+    loc: line 612
+    quote: '                                                                                                                        Side Brush                                   Replace as needed.               820KKU2800WD'
+- name: Robot brushroll
+  category: brush_roll
+  part_number:
+    v: 278KKU2801
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 582
+    quote: '                                                                                                                                                                       or as needed.                  278KKU2801'
+- name: Base dust bin
+  category: other
+  part_number:
+    v: XDRV29XLDOB
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 579
+    quote: '                                             Empty every 60 days,                        XDRV29XLDOB'
+- name: Base dust bin
+  category: other
+  part_number:
+    v: XDRV29XLDOW
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 581
+    quote: '                                                or as needed.                            XDRV29XLDOW                    Brushroll'
+- name: Robot dust cup
+  category: other
+  part_number:
+    v: XDC2900WDB
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 588
+    quote: '                                                                                         XPSFRV2500                                                                 Clean every 30 days,              XDC2900WDB'
+- name: Robot dust cup
+  category: other
+  part_number:
+    v: XDC2900WDW
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 590
+    quote: '                                                                                                                                                                       or as needed.                  XDC2900WDW'
+- name: Base ramp
+  category: other
+  part_number:
+    v: XDRV2900RPB
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 591
+    quote: '                                             Clean every 3 months,                       XDRV2900RPB'
+- name: Base ramp
+  category: other
+  part_number:
+    v: XDRV2900RPG2
+    conf: high
+    note: "Check which of the two numbers matches the original part."
+    src: shark-rv3000-guide
+    loc: line 593
+    quote: '                                                 or as needed.                           XDRV2900RPG2'
+- name: Greywater grate
+  category: other
+  part_number:
+    v: XMFRV2900WD
+    conf: high
+    src: shark-rv3000-guide
+    loc: line 603
+    quote: '                                                                                       XMFRV2900WD                      needed occasionally.'
+issues:
+- symptom: Side brush stops / side-brush error
+  causes:
+  - cause: Side brush jammed by debris
+    fix: Switch off, clear hair and debris from around the side brush so it turns freely.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 954
+    quote: '                                                      remove the screw(s) securing the battery door on                2         Side brush is stuck.       Remove any debris from around the side brush so it moves freely.'
+- symptom: Cliff-sensor error
+  causes:
+  - cause: Dirty cliff sensors
+    fix: Move the robot to a new spot and clean the cliff sensors.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 975
+    quote: '                                                      INSTALLING THE ROBOT BATTERY                                    7         Cliff sensor error.        Move your robot to a new location and clean its cliff sensors.'
+  - src: shark-rv3000-guide
+    loc: line 938
+    quote: ' when they are dirty. For best results, clean sensors once every 30 days or as needed.'
+- symptom: Dust-bin error
+  causes:
+  - cause: Robot dust bin not seated
+    fix: Reinsert the dust bin until it clicks.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 978
+    quote: '                                                                                                                                Robot dust bin needs'
+  - src: shark-rv3000-guide
+    loc: line 979
+    quote: '                                                      the connector into the port until it clicks securely            9         to be reinstalled.'
+  - src: shark-rv3000-guide
+    loc: line 980
+    quote: '                                                                                                                                                           Insert the dust bin until it clicks in place.'
+- symptom: Robot will not power on
+  causes:
+  - cause: Low battery
+    fix: Place the robot on the base to charge and power on.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 419
+    quote: To power on the robot, place it on the base to                When the cleaning mission is complete, or if the
+  - src: shark-rv3000-guide
+    loc: line 420
+    quote: charge. Align the robot with the Shark logo upside            battery is running low, the robot will search for
+  - src: shark-rv3000-guide
+    loc: line 421
+    quote: down, then slide it up the ramp onto the base. To             the base and automatically dock itself. If the robot
+- symptom: Robot does not return to the base
+  causes:
+  - cause: The robot may have encountered trouble on the way back
+    fix: Slide the robot back onto its base to charge.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 421
+    quote: down, then slide it up the ramp onto the base. To             the base and automatically dock itself. If the robot
+  - src: shark-rv3000-guide
+    loc: line 422
+    quote: power off the robot, remove it from the base and              doesn't return to the base, it may have encountered
+  - src: shark-rv3000-guide
+    loc: line 423
+    quote: hold the Power/Dock      button for 3 seconds.                trouble along the way. Manually slide the robot
+  - src: shark-rv3000-guide
+    loc: line 424
+    quote: '                                                              back onto the base to charge and get ready for'
+  - src: shark-rv3000-guide
+    loc: line 425
+    quote: '                                                              the next mission.'
+maintenance:
+- task: Clean the base pre-motor filters
+  interval: null
+  parts_needed:
+  - XMFRV2500S
+  steps:
+  - Unplug the base. Open the lid and lift out the foam filter, then the felt filter.
+  - Tap off the dust and rinse both filters with cold water only. Do not use soap.
+  - Let both filters air-dry completely for at least 48 hours. Refit the felt filter first, then the foam filter.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 698
+    quote: CLEAN PRE-MOTOR FILTERS ONCE A MONTH                      CLEAN POST-MOTOR FILTER EVERY SIX MONTHS
+  - src: shark-rv3000-guide
+    loc: line 704
+    quote: over the trash, then rinse with cold water ONLY,          water or soap to clean this filter, as this will cause
+  - src: shark-rv3000-guide
+    loc: line 705
+    quote: as soap may damage them. Allow filters to air-dry         damage. More frequent cleaning may be required
+  - src: shark-rv3000-guide
+    loc: line 706
+    quote: 'completely for at least 48 hours before reinstalling                                                                  NOTE: Odor Neutralizer Technology is not included in all models.'
+  - src: shark-rv3000-guide
+    loc: line 710
+    quote: base to work properly. Reinsert the felt filter first,    then push in until the filter clicks into place. With the
+  - src: shark-rv3000-guide
+    loc: line 711
+    quote: then the foam filter.                                     filter installed, reinsert the filter door into the base.
+- task: Clean the base post-motor filter
+  interval: null
+  parts_needed:
+  - XPSFRV2500
+  steps:
+  - Unplug the base. Remove the filter door and pull the tab down to take out the post-motor filter.
+  - Tap the filter clean over a trash can. Water or soap will damage this filter.
+  - Insert the bottom first, press until the filter clicks into place and replace the door.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 574
+    quote: 'CAUTION: Before performing any maintenance, unplug the base from the electrical outlet.                               CAUTION: Before performing any maintenance, power off your robot by holding the Power/Dock     button'
+  - src: shark-rv3000-guide
+    loc: line 698
+    quote: CLEAN PRE-MOTOR FILTERS ONCE A MONTH                      CLEAN POST-MOTOR FILTER EVERY SIX MONTHS
+  - src: shark-rv3000-guide
+    loc: line 703
+    quote: out the felt filter underneath. Tap the filters clean     Tap the filter clean over the trash. DO NOT use
+  - src: shark-rv3000-guide
+    loc: line 704
+    quote: over the trash, then rinse with cold water ONLY,          water or soap to clean this filter, as this will cause
+  - src: shark-rv3000-guide
+    loc: line 705
+    quote: as soap may damage them. Allow filters to air-dry         damage. More frequent cleaning may be required
+- task: Clean the side brush
+  interval: null
+  parts_needed:
+  - 820KKU2800WD
+  steps:
+  - Hold the Power/Dock button for 3 seconds to turn off the robot, then remove the water tank.
+  - Remove the side brush. Unwind any hair or string and wipe the brush with a dry cloth.
+  - Snap the brush back onto its peg and turn it by hand to check the fit.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 839
+    quote: '                                                                                                                                                                                     CLEAN SIDE BRUSH AS NEEDED.'
+  - src: shark-rv3000-guide
+    loc: line 842
+    quote: "                                                                                                                                                                                     2. \aCarefully unwind and remove any string or hair"
+  - src: shark-rv3000-guide
+    loc: line 844
+    quote: "                                                                                                                                                                                     3. \aGently wipe the brush with a dry cloth. To reinstall,"
+  - src: shark-rv3000-guide
+    loc: line 845
+    quote: '                                                                                                                                                                                         snap the brush over the peg. Spin the brush'
+- task: Clean sensors and charging contacts
+  interval: null
+  parts_needed: []
+  steps:
+  - Unplug the base. Hold the Power/Dock button for 3 seconds to turn off the robot, then remove the water tank.
+  - Use a dry cloth to dust the sensors on the bottom and sides of the robot and the charging contacts on the base.
+  refs:
+  - src: shark-rv3000-guide
+    loc: line 574
+    quote: 'CAUTION: Before performing any maintenance, unplug the base from the electrical outlet.                               CAUTION: Before performing any maintenance, power off your robot by holding the Power/Dock     button'
+  - src: shark-rv3000-guide
+    loc: line 575
+    quote: '                                                                                                                      on the robot for 3 seconds, then remove the water tank.'
+  - src: shark-rv3000-guide
+    loc: line 927
+    quote: '                                                               CLEAN SENSORS AND CHARGING CONTACTS'
+  - src: shark-rv3000-guide
+    loc: line 933
+    quote: "                                                               2. \aWith a dry cloth or cotton swab, gently dust off                                                            NOTE: Brush not included."
+  - src: shark-rv3000-guide
+    loc: line 934
+    quote: '                     Cliff Sensors                                 the sensors located on the bottom and sides of'
+  - src: shark-rv3000-guide
+    loc: line 739
+    quote: "    and no more than 12 oz. of Shark Multi-Surface                   pour out the dirty water.                                 2. \aWith a dry cloth, gently dust off both charging"
+  - src: shark-rv3000-guide
+    loc: line 740
+    quote: '    Cleaner to the  fill line.                                                                                                     contacts on the base. Remove any dust or debris'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-rv3000-guide
+status: partial
+todo:
+- "The guide gives no battery capacity, bin volume or suction rating."

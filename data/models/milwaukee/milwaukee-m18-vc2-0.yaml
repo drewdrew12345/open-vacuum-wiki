@@ -1,0 +1,105 @@
+kind: model
+tier: A
+id: milwaukee-m18-vc2-0
+brand: milwaukee
+family: milwaukee-m18-vc2-0-family
+name: Milwaukee M18 VC2-0
+model_number:
+  v: M18 VC2-0
+  src: milwaukee-m18-vc2-0-sheet-20261224
+  loc: line 6
+  quote: M18 VC2-0 | M18™ wet/dry vacuum
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: milwaukee-m18-vc2-0-sheet-20261224
+  loc: line 6
+  quote: M18 VC2-0 | M18™ wet/dry vacuum
+  conf: high
+specs:
+  voltage_v:
+    v: 18
+    unit: V
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 44
+    quote: '                      Voltage (V)                     18'
+    conf: high
+  battery:
+    v: Li-ion
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 36
+    quote: '                      Battery type                    Li-ion'
+    conf: high
+  runtime_min:
+    v: 30
+    unit: min
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 17
+    quote: '                      Up to 30 minutes run time with M18™ 9.0 Ah battery pack.'
+    conf: high
+    note: Up to 30 minutes with an M18 9.0 Ah pack.
+  weight_kg:
+    v: 5.3
+    unit: kg
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 45
+    quote: '                      Weight with battery pack (kg)   5.3'
+    conf: high
+    note: With a battery pack installed.
+  airflow_ls:
+    v: 21.67
+    unit: L/s
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 33
+    quote: '                      Air volume (l/min)              1300'
+    conf: high
+    derived: 1,300 L/min divided by 60 and rounded to two decimal places.
+  hose_diameter:
+    v: 41
+    unit: mm
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 39
+    quote: '                      Hose diameter (mm)              41'
+    conf: high
+  hose_length_ft:
+    v: 1.54
+    unit: ft
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 40
+    quote: '                      Hose length (m)                 0.47'
+    conf: high
+    derived: 0.47 m divided by 0.3048 m per foot, rounded to two decimal places.
+  filter_types:
+    v: HEPA
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 14
+    quote: '                      HEPA filter will collect 99.97% of airborne particles down to 0.03 microns'
+    conf: high
+  blower:
+    v: On board blower
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 27
+    quote: '                      On board blower for moving debris away from the work area.'
+    conf: high
+  accessory_storage:
+    v: Internal accessory and hose storage
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 19
+    quote: '                      Internal accessory and hose storage allows all attachments to be carried'
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    v: HEPA filter
+    src: milwaukee-m18-vc2-0-sheet-20261224
+    loc: line 14
+    quote: '                      HEPA filter will collect 99.97% of airborne particles down to 0.03 microns'
+    conf: high
+    note: Milwaukee describes the filter on the machine without giving an order number.
+sources:
+- milwaukee-m18-vc2-0-sheet-20261224
+status: stub
+inherit_from_family: false
+accuracy: sourced

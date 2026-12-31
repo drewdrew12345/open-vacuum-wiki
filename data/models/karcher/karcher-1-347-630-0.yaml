@@ -1,0 +1,97 @@
+kind: model
+tier: A
+id: karcher-1-347-630-0
+brand: karcher
+name: Kärcher WD 7.700 P 1.347-630.0
+model_number:
+  v: 1.347-630.0
+  src: karcher-pi-13476300-20261211
+  loc: line 41
+  quote: Order no.                                           1.347-630.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry
+  src: karcher-pi-13476300-20261211
+  loc: lines 41 and 3
+  quote: Order no.                                           1.347-630.0
+  conf: high
+family: karcher-1-347-630-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-de-13476300
+- karcher-pi-13476300-20261211
+- karcher-accessory-28632210-de-20261230
+- karcher-accessory-28633040-de-20261230
+specs:
+  voltage_v:
+    v: 220 – 240
+    unit: V
+    src: karcher-pi-13476300-20261211
+    loc: line 43
+    quote: Supply voltage                       V / Hz         220 – 240 / 50 – 60
+    conf: high
+  weight_kg:
+    v: '9.71'
+    unit: kg
+    src: karcher-pi-13476300-20261211
+    loc: line 50
+    quote: Weight                               kg             9.71
+    conf: high
+  dimensions:
+    v: 504 × 337 × 547
+    unit: mm
+    src: karcher-pi-13476300-20261211
+    loc: line 51
+    quote: Dimensions (L x W x H)               mm             504 × 337 × 547
+    conf: high
+status: stub
+consumables:
+- kind: bag
+  name: Fleece filter bag
+  standard_fit:
+    src: karcher-pi-13476300-20261211
+    loc: line 68
+    quote: Fleece filter bag                    piece(s)       1                                          Practical hose and accessory storage   
+    v: Fleece filter bag
+    conf: high
+- kind: filter
+  name: Flat pleated filter
+  standard_fit:
+    src: karcher-pi-13476300-20261211
+    loc: line 69
+    quote: Flat pleated filter                                 Nano-coated                                Kärcher ExPress filter cleaning        
+    v: Flat pleated filter
+    conf: high
+maintenance:
+- task: Clear the filter
+  steps:
+  - Use the ExPress filter cleaning button to dislodge dirt with bursts of air and restore suction.
+  refs:
+  - src: karcher-pi-13476300-20261211
+    loc: line 23
+    quote: 2   Convenient Kärcher ExPress filter cleaning system
+  - src: karcher-pi-13476300-20261211
+    loc: line 25
+    quote:    Powerful blasts of air clean the filter in seconds at the push of a but-
+  - src: karcher-pi-13476300-20261211
+    loc: line 26
+    quote: '    ton. That’s all it takes to restore full suction power.'
+parts:
+- name: Dusting brush set
+  category: attachment
+  part_number:
+    v: 2.863-221.0
+    src: karcher-accessory-28632210-de-20261230
+    loc: line 59, device list 1.347-630.0
+    quote: 'Bestellnummer: 2.863-221.0'
+    conf: high
+- name: Car interior cleaning kit
+  category: attachment
+  part_number:
+    v: 2.863-304.0
+    src: karcher-accessory-28633040-de-20261230
+    loc: line 59, device list 1.347-630.0
+    quote: 'Bestellnummer: 2.863-304.0'
+    conf: high

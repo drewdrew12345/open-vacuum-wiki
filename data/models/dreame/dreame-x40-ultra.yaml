@@ -1,0 +1,93 @@
+kind: model
+tier: A
+id: dreame-x40-ultra
+brand: dreame
+family: dreame-x40-ultra
+name: Dreame X40 Ultra Robot Vacuum
+model_number:
+  v: X40 Ultra
+  src: dreame-us-x40-ultra-20261121
+  loc: line 772
+  quote: X40 Ultra boasts a formidable 6,400mAh battery for extended, efficient cleaning performance. And it automatically recharges at the dock and resumes cleaning.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: dreame-us-x40-ultra-20261121
+  loc: page title
+  quote: Dreame X40 Ultra Robot Vacuum Cleaner and Mop | Dreame US
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: 12,000
+    src: dreame-us-x40-ultra-20261121
+    loc: line 713
+    quote: Explore ultimate3 12,000Pa4 suction power, swiftly lifting debris like pet hair and dirt with fewer passes on hard floors and carpets.  Applicable with an anti-tangle TriCut brush5, X40 Ultra prevents clogs, making your cleaning routine more efficient.
+    conf: high
+    unit: Pa
+    note: "Dreame lab measurement. Results in daily use can differ."
+  battery:
+    v: 6,400mAh
+    src: dreame-us-x40-ultra-20261121
+    loc: line 772
+    quote: X40 Ultra boasts a formidable 6,400mAh battery for extended, efficient cleaning performance. And it automatically recharges at the dock and resumes cleaning.
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+sources:
+- dreame-us-x40-ultra-20261121
+- dreame-auto-catalogue
+status: stub
+parts:
+- name: Accessory cleaning kit
+  category: other
+  part_number:
+    v: '20010100001067'
+    src: dreame-auto-catalogue
+    loc: store record 8837431328973
+    quote: '20010100001067'
+    conf: high
+  notes: 'Store title: Dreame X40 Ultra/L40 Ultra Robot Vacuum Accessory Cleaning Kit'
+- name: Auto-lifting side brush 1.0
+  category: other
+  part_number:
+    v: '20010100001070'
+    src: dreame-gap-products-json
+    loc: store record 14694376505716, fit list
+    quote: '20010100001070'
+    conf: high
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 1.0'
+- name: Tricut brush
+  category: brush_roll
+  part_number:
+    v: '20010100001027'
+    src: dreame-gap-products-json
+    loc: store record 8837431296205, fit list
+    quote: '20010100001027'
+    conf: high
+  notes: 'Store title: Dreame TriCut Brush'
+- name: Rubber brush
+  category: brush_roll
+  part_number:
+    v: '20010100000878'
+    src: dreame-gap-products-json
+    loc: store record 7277770408141, fit list
+    quote: '20010100000878'
+    conf: high
+  notes: 'Store title: Dreame Rubber Brush'
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001065'
+    src: dreame-gap-products-json
+    loc: store record 8884699758797, fit list
+    quote: '20010100001065'
+    conf: high
+  replacement_name:
+    v: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    src: dreame-gap-products-json
+    loc: store record 8884699758797, fit list
+    quote: Dreame Dust Box Filter (X40 Series/L40 Ultra/X30 Ultra/L10s Pro Ultra/L10s Ultra Gen2)
+    conf: high

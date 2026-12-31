@@ -1,0 +1,70 @@
+kind: model
+tier: A
+id: bissell-1793
+brand: bissell
+name: BISSELL Powerlifter Pet 1793
+model_number:
+  v: '1793'
+  src: bissell-us-guide-1793-20261211
+  loc: p.1
+  quote: '            1793 SERIES'
+  conf: high
+type: upright
+sources:
+- bissell-vacuumsrus-api-p3
+- bissell-us-guide-1793-20261211
+status: stub
+type_basis:
+  v: upright vacuum
+  conf: high
+  quote: '            1793 SERIES'
+  src: bissell-us-guide-1793-20261211
+  loc: lines 5 and 18
+family: bissell-1793-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-1793-20261211
+    loc: line 346
+    quote: 'Maintenance: Pre-Motor Filter'
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Febreze post-motor replacement filter
+  part_number:
+    src: bissell-us-guide-1793-20261211
+    loc: line 120
+    quote: (Febreze Post-Motor Replacement Model 1526)
+    v: '1526'
+    conf: high
+- kind: belt
+  name: Brush roll belt
+  standard_fit:
+    src: bissell-us-guide-1793-20261211
+    loc: line 409
+    quote: '    turn vacuum over bottom side         lift straight out of the        pulley, drive belt and air'
+    v: belt
+    conf: high
+maintenance:
+- task: Clean the pleated filter
+  steps:
+  - Keep water and detergent away from the pleated post-motor filter.
+  refs:
+  - src: bissell-us-guide-1793-20261211
+    loc: line 371
+    quote: '     Maintenance: Post-Motor Filter'
+  - src: bissell-us-guide-1793-20261211
+    loc: line 385
+    quote: '     3                                                              NOTE: The pleated post-'
+  - src: bissell-us-guide-1793-20261211
+    loc: line 386
+    quote: '           Replace filter in unit with                              motor filter may NOT be'
+  - src: bissell-us-guide-1793-20261211
+    loc: line 387
+    quote: '           handle facing you. Replace                               washed with water or'
+  - src: bissell-us-guide-1793-20261211
+    loc: line 388
+    quote: '           the door by hooking the                                  detergent. If dust and/or'

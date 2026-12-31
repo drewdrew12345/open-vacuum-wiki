@@ -1,0 +1,69 @@
+kind: model
+id: tineco-icarpet-spot
+brand: tineco
+family: tineco-icarpet-spot-series
+name: Tineco iCARPET Spot series
+model_number:
+  v: iCARPET SPOT
+  src: tineco-p4-cl2415-icarpet-spot
+  loc: p.1
+  quote: iCARPET SPOT SERIES
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: 'Spot Cleaner'
+  src: tineco-p4-cl2415-icarpet-spot
+  loc: p.1
+  quote: 'Spot Cleaner'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: portable_spot
+region: US
+variants: []
+specs:
+  motor_current_a:
+    v: '2.8'
+    unit: A
+    src: tineco-p4-cl2415-icarpet-spot
+    loc: p.9
+    quote: Current 2.8A
+    conf: high
+  clean_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-cl2415-icarpet-spot
+    loc: p.9
+    quote: CWT Capacity 0.8L
+    conf: high
+  dirty_tank_capacity:
+    v: '0.6'
+    unit: L
+    src: tineco-p4-cl2415-icarpet-spot
+    loc: p.9
+    quote: DWT Capacity 0.6L
+    conf: high
+consumables: []
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2415-icarpet-spot
+status: stub
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.
+- 'Heater: the manual does not say whether the unit heats water - heated left unknown.'
+cleaning_methods:
+- method: water_rinse_extraction
+  via: native
+  basis: editorial
+  oem_term: Spot Cleaner
+  heated: null
+  claim:
+    v: Press the water spray trigger to spray water.
+    src: tineco-p4-cl2415-icarpet-spot
+    loc: p.14
+    quote: Press the water spray trigger to spray water.
+    conf: medium
+    note: 'editorial classification, not an OEM method name (cover prints Spot Cleaner). Same-manual water + recovery/suction: this p.14 spray line; p.15 Pull up the tank lid to empty the DWT.; p.5 Always clean the Dirty Water Tank after each use to avoid potential blockage, which may lead to low suction power (single-column safety). CWT 0.8L / DWT 0.6L on p.9. heated left unknown.'

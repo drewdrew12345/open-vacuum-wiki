@@ -1,0 +1,89 @@
+kind: model
+tier: B
+id: roborock-qv-35s
+brand: roborock
+name: Roborock QV 35S
+model_number:
+  v: QV 35S
+  src: roborock-auto-parts
+  loc: store record 7710382588022
+  quote: Roborock QV 35S Robot Vacuum with Multifunctional Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-auto-parts
+  loc: store record 7710382588022
+  quote: Roborock QV 35S Robot Vacuum with Multifunctional Dock
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 13.78*13.9*3.80 inches
+    src: roborock-auto-qv-35s
+    loc: line 432, model line 374
+    quote: 'Robot Dimensions: 13.78*13.9*3.80 inches'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 5200mAh Lithium lon
+    src: roborock-auto-qv-35s
+    loc: line 433, model line 374
+    quote: 'Battery Type: 5200mAh Lithium lon'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Retail box Dimensions
+  value: 22.09×15.32×17.05 inches
+- label: Box Weight
+  value: 36.16±0.66 lbs
+- label: Robot Weight
+  value: 25.57 ± 0.66 lbs
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-qv-35s
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - QV 35S
+sources:
+- roborock-auto-parts
+- roborock-auto-qv-35s
+- roborock-auto-catalogue
+status: stub
+consumables:
+- kind: mop_pad
+  name: Mop cloth
+  part_number:
+    v: RR-KJXZTBH-QV35A-M04
+    src: roborock-auto-catalogue
+    loc: store record 7783153664118
+    quote: RR-KJXZTBH-QV35A-M04
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Roborock Mop Cloth*4pcs for QV 35A, QV 35S, QR 598, QR 5T7, QR 798, QR5980, QR7980, QR7985 MX, Qrevo L
+    src: roborock-auto-catalogue
+    loc: store record 7783153664118
+    quote: Roborock Mop Cloth*4pcs for QV 35A, QV 35S, QR 598, QR 5T7, QR 798, QR5980, QR7980, QR7985 MX, Qrevo L
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    src: roborock-gap-products-json
+    loc: store record 6565164089462
+    quote: Roborock Main Brush for Qrevo, Qrevo MaxV, Qrevo S, Qrevo Pro, Qrevo Plus, QV 35A, QV 35S, Q7 Max, S7 MaxV, S7 Pro Ultra, S7 Max Ultra
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'

@@ -1,0 +1,109 @@
+kind: model
+id: shark-iz380
+brand: shark
+family: shark-powerpro-cordless-iz370
+name: Shark Cordless PowerPro IZ380 series (with MultiFLEX)
+model_number:
+  v: IZ380
+  src: shark-lowes-84980721
+  loc: p.1
+  quote: IZ380 Series
+  conf: high
+type: stick
+type_basis:
+  v: Cordless PowerPro™ Vacuum
+  src: shark-lowes-84980721
+  loc: p.1
+  quote: Cordless PowerPro™ Vacuum
+  conf: medium
+  note: cover names Cordless PowerPro Vacuum (wand + handheld, wiki type stick); never says stick
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '21.6'
+    unit: V
+    src: shark-lowes-84980721
+    loc: p.10
+    quote: 'Voltage: 21.6V'
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: shark-lowes-84980721
+    loc: p.3
+    quote: A full charge takes approximately 3 hours.
+    conf: high
+consumables: []
+parts: []
+issues:
+- symptom: Not picking up debris / weak suction
+  causes:
+  - cause: Dust cup full, filters dirty or a clog
+    fix: Empty the cup, rinse the filters and check the wand and nozzle for blockages.
+  refs:
+  - src: shark-lowes-84980721
+    loc: p.8
+    quote: Vacuum is not picking up debris.
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.8).
+  refs:
+  - src: shark-lowes-84980721
+    loc: p.8
+    quote: issues, and overheating. If vacuum turns off on its own,
+- symptom: Brushroll doesn't turn
+  causes:
+  - cause: Brushroll jammed, stopped or not engaged
+    fix: Clear hair and debris from the brushroll.
+  refs:
+  - src: shark-lowes-84980721
+    loc: p.8
+    quote: Brushroll does not spin.
+maintenance:
+- task: Charge the battery
+  interval: null
+  parts_needed: []
+  steps:
+  - Charge fully before first use.
+  - A full charge takes about 3 hours.
+  refs:
+  - src: shark-lowes-84980721
+    loc: p.3
+    quote: A full charge takes approximately 3 hours.
+- task: MultiFLEX wand
+  interval: null
+  parts_needed: []
+  steps:
+  - The folding MultiFLEX wand is on IZ380-series units only.
+  refs:
+  - src: shark-lowes-84980721
+    loc: p.5
+    quote: MULTIFLEX REACH (IZ380 SERIES ONLY)
+- task: Empty the dust cup
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Emptying the Dust Cup” section (p.8) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-lowes-84980721
+    loc: p.8
+    quote: Emptying the Dust Cup
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Cleaning the filters” section (p.7) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: shark-lowes-84980721
+    loc: p.7
+    quote: CLEANING THE FILTERS
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-lowes-84980721
+status: partial
+todo:
+- Source is Shark's own owner's guide as hosted by a retailer (pdf.lowes.com); SharkNinja's sites are not crawled.
+- One guide covers both series; facts here apply to the whole guide. Battery pack number sits across columns in the text, so it is not listed.

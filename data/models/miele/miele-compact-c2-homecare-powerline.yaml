@@ -1,0 +1,92 @@
+kind: model
+tier: C
+id: miele-compact-c2-homecare-powerline
+brand: miele
+name: Miele Compact C2 HomeCare PowerLine - SDCE0
+model_number:
+  v: Compact C2 HomeCare PowerLine
+  src: miele-fs-10015320-20261118
+  loc: p.1
+  quote: Compact C2 HomeCare PowerLine - SDCE0
+  conf: high
+  note: 'Shared Product type SDCE0 is a body code, not a unique model number. Exact sheet line: "Product type                                       SDCE0".'
+type: unknown
+region: US
+variants:
+- label: Mango red
+  number:
+    v: '10015320'
+    src: miele-fs-10015320-20261118
+    loc: line 9
+    quote: '                            Manufacturer material number                       10015320'
+    conf: high
+  color:
+    v: Mango red
+    src: miele-fs-10015320-20261118
+    loc: line 16
+    quote: '                            Color                                              Mango red'
+    conf: high
+  ean:
+    v: '4002515536612'
+    src: miele-fs-10015320-20261118
+    loc: line 10
+    quote: '                            EAN number                                         4002515536612'
+    conf: high
+consumables:
+- kind: bag
+  name: HyClean FJM
+  type_code:
+    v: FJM
+    src: miele-fs-10015320-20261118
+    loc: line 32
+    quote: '                            FilterBag type                                     HyClean FJM'
+    conf: high
+  bag_type: null
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: HEPA AirClean filter
+    src: miele-fs-10015320-20261118
+    loc: line 35
+    quote: '                            Exhaust filter                                     HEPA AirClean filter'
+    conf: high
+parts:
+- name: Floorhead
+  category: floor_tool
+  part_number:
+    v: SBD 365-3
+    src: miele-fs-10015320-20261118
+    loc: line 50
+    quote: '                            Floorhead SBD 365-3                                •'
+    conf: high
+  notes: standard accessory (data sheet)
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015320-20261118
+    loc: line 47
+    quote: '                            Upholstery nozzle                                  •'
+- name: Crevice nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015320-20261118
+    loc: line 48
+    quote: '                            Crevice nozzle                                     •'
+- name: Dust brush
+  standard: true
+  ref:
+    src: miele-fs-10015320-20261118
+    loc: line 49
+    quote: '                            Dust brush                                         •'
+inherit_from_family: false
+sources:
+- miele-fs-10015320
+- miele-fs-10015320-20261118
+status: partial

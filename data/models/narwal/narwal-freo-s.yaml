@@ -1,0 +1,82 @@
+kind: model
+tier: A
+id: narwal-freo-s
+brand: narwal
+name: Narwal Freo S Robot Vacuum & Mop
+model_number:
+  v: Freo S
+  src: narwal-live-freo-s-20261211
+  loc: line 139
+  quote: Combining a cotton-polyester composite for balanced water release and 8N* downward pressure, Freo S simulates manual mopping, effortlessly removing even the toughest stains.
+  conf: high
+  note: Model number as printed on the maker's product page.
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: narwal-live-freo-s-20261211
+  loc: page title
+  quote: Narwal Freo S Robot Vacuum with 180-Day Dust Collection – Narwal Robotics
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+specs: {}
+listed_attributes:
+- label: Weight
+  value: 3200±100g
+- label: Color
+  value: White
+- label: Weight
+  value: 2200g±100g
+- label: Rated Output Power
+  value: 20V-0.6A
+- label: Rated Input Power
+  value: 220-240V
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.narwal.com/products/freo-s-robot-vacuum-and-mop
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Freo S
+sources:
+- narwal-auto-catalogue
+- narwal-auto-freo-s
+- narwal-live-freo-s-20261211
+status: stub
+family: narwal-freo-s-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Disposable dust bag
+  replacement_name:
+    v: Disposable Dust Bag for Freo S (5pcs)
+    src: narwal-auto-catalogue
+    loc: store record 10208640893109
+    quote: Disposable Dust Bag for Freo S (5pcs)
+    conf: high
+- kind: filter
+  name: Dust bin filter
+  replacement_name:
+    v: Dust Bin Filter for Freo S (2 pcs)
+    src: narwal-auto-catalogue
+    loc: store record 10208640041141
+    quote: Dust Bin Filter for Freo S (2 pcs)
+    conf: high
+- kind: mop_pad
+  name: Mop pad
+  replacement_name:
+    v: Mop Pad for Freo S (5 pcs)
+    src: narwal-auto-catalogue
+    loc: store record 10208630735029
+    quote: Mop Pad for Freo S (5 pcs)
+    conf: high
+parts:
+- name: Side brush
+  category: other
+  replacement_name:
+    v: Side Brush for Freo S (2 pcs)
+    src: narwal-auto-catalogue
+    loc: store record 10208629031093
+    quote: Side Brush for Freo S (2 pcs)
+    conf: high

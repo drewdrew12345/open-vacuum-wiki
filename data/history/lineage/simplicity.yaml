@@ -1,0 +1,53 @@
+kind: lineage_set
+id: lineage-simplicity
+brand: simplicity
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: simplicity-allergy
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: simplicity-s20ezm-manual
+    loc: p.6
+    quote: Genuine HEPA Media Bags
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (simplicity-s20ezm-manual); type upright'
+- from: simplicity-allergy
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: simplicity-s20ezm-manual
+    loc: p.3
+    quote: 3 Parts Identification 4 Replacement Bags, Belts and Filters 4 How
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (simplicity-s20ezm-manual); type upright'
+- from: simplicity-s20ezm
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: simplicity-s20ezm-page
+    loc: p.1
+    quote: HEPA Media Filter Set for S20EZM Allergy Upright
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in a verified claim on this page; type upright'
+- from: simplicity-s20ezm
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: simplicity-s20ezm-manual
+    loc: p.10
+    quote: 2. Lift out the brushroll and remove the belt (Fig. 2)
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (simplicity-s20ezm-manual); type upright'
+- from: simplicity-s20ezm
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: simplicity-s20ezm-manual
+    loc: p.3
+    quote: 3 Parts Identification 4 Replacement Bags, Belts and Filters 4 How
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (simplicity-s20ezm-manual); type upright'

@@ -1,0 +1,175 @@
+kind: model
+id: kenmore-31510
+brand: kenmore
+family: kenmore-robots
+name: Kenmore 31510
+model_number:
+  v: '31510'
+  src: kenmore-v13-manual
+  loc: line 9
+  quote: 'Model/Modelo: 31510'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: kenmore-v13-manual
+  loc: lines 9 and 7
+  quote: 'Model/Modelo: 31510'
+  conf: high
+subtype: robot_vacuum
+region: US/CA
+variants: []
+specs:
+  voltage_v:
+    v: '14.4'
+    src: kenmore-v13-manual
+    loc: line 198
+    quote: 'Rated Voltage: 14.4V DC'
+    conf: high
+    unit: V
+  motor_power_w:
+    v: '28'
+    src: kenmore-v13-manual
+    loc: line 199
+    quote: 'Rated Power: 28W'
+    conf: high
+    unit: W
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    v: '611006101'
+    src: kenmore-v13-manual
+    loc: line 219
+    quote: ' Filter                   611006101        Front Swivel Wheel       611006117'
+    conf: high
+- kind: filter
+  name: Filter Basket
+  part_number:
+    v: '611006113'
+    src: kenmore-v13-manual
+    loc: line 220
+    quote: ' Filter Basket            611006113        Charging Dock            611006110'
+    conf: high
+parts:
+- name: Side brushes (left and right)
+  category: brush_roll
+  part_number:
+    v: '611006120'
+    src: kenmore-v13-manual
+    loc: line 221
+    quote: ' Side Brushes (L&R)       611006120        Charging Adapter         611006118'
+    conf: high
+- name: Brushroll
+  category: brush_roll
+  part_number:
+    v: '611006107'
+    src: kenmore-v13-manual
+    loc: line 223
+    quote: ' Brushroll                611006107        Dust Bin                 611006112'
+    conf: high
+- name: Brushroll cover
+  category: housing
+  part_number:
+    v: '611006104'
+    src: kenmore-v13-manual
+    loc: line 224
+    quote: ' Brushroll Cover          611006104        Boundary Strip           611006123'
+    conf: high
+- name: Battery
+  category: battery
+  part_number:
+    v: '611006111'
+    src: kenmore-v13-manual
+    loc: line 222
+    quote: ' Cleaning Tool            611006102        Battery                  611006111'
+    conf: high
+- name: Front swivel wheel
+  category: wheel
+  part_number:
+    v: '611006117'
+    src: kenmore-v13-manual
+    loc: line 219
+    quote: ' Filter                   611006101        Front Swivel Wheel       611006117'
+    conf: high
+issues: []
+maintenance:
+- task: Clean the filter and basket
+  steps:
+  - Check the filter and basket weekly for cleaning and plan to replace them every two months, adjusting for use.
+  - Use the cleaning tool to remove debris from the filter. Never wash the filter. Use only water on the basket and let it air-dry fully. Dry the bin completely before reassembly.
+  refs:
+  - src: kenmore-v13-manual
+    loc: line 687
+    quote: the robot. Reference the table below as a
+  - src: kenmore-v13-manual
+    loc: line 688
+    quote: guide for how often you should be cleaning
+  - src: kenmore-v13-manual
+    loc: line 689
+    quote: and replacing parts of your robot.
+  - src: kenmore-v13-manual
+    loc: line 691
+    quote: 'NOTE: The cleaning and/or'
+  - src: kenmore-v13-manual
+    loc: line 692
+    quote: replacement frequency will depend on
+  - src: kenmore-v13-manual
+    loc: line 693
+    quote: your usage of the robot.
+  - src: kenmore-v13-manual
+    loc: line 695
+    quote: '               Cleaning      Replacement               back panel open and empty contents'
+  - src: kenmore-v13-manual
+    loc: line 696
+    quote: Robot Part                                             into receptacle. To re-install, snap panel
+  - src: kenmore-v13-manual
+    loc: line 697
+    quote: '              Frequency       Frequency'
+  - src: kenmore-v13-manual
+    loc: line 698
+    quote: '                                                       back into dust bin.'
+  - src: kenmore-v13-manual
+    loc: line 699
+    quote: '             Once every'
+  - src: kenmore-v13-manual
+    loc: line 700
+    quote: Filter                    Every 2 months
+  - src: kenmore-v13-manual
+    loc: line 701
+    quote: '             week'
+  - src: kenmore-v13-manual
+    loc: line 702
+    quote: Filter       Once every
+  - src: kenmore-v13-manual
+    loc: line 703
+    quote: '                          Every 2 months'
+  - src: kenmore-v13-manual
+    loc: line 704
+    quote: Basket       week
+  - src: kenmore-v13-manual
+    loc: line 726
+    quote: '             Once every                             NOTE: Do not wash the filter. Use the'
+  - src: kenmore-v13-manual
+    loc: line 727
+    quote: Swivel                    N/A                       included cleaning tool to remove debris
+  - src: kenmore-v13-manual
+    loc: line 729
+    quote: Wheel                                               from filter.
+  - src: kenmore-v13-manual
+    loc: line 742
+    quote: 5. Your filter basket is washable. Clean         7. Dry the dust bin and filter basket
+  - src: kenmore-v13-manual
+    loc: line 743
+    quote: '   with water only and leave to air dry             completely before replacing into dust'
+  - src: kenmore-v13-manual
+    loc: line 744
+    quote: '   before re-installing in robot.                   bin. Keep the inside of the robot dry to'
+  - src: kenmore-v13-manual
+    loc: line 745
+    quote: '                                                    ensure the life of the vacuum.'
+inherit_from_family: false
+sources:
+- kenmore-v13-manual
+status: stub
+cleaning_methods: []

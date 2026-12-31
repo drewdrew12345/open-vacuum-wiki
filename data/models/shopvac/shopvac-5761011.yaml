@@ -1,0 +1,172 @@
+kind: model
+tier: A
+id: shopvac-5761011
+brand: shopvac
+name: The Shop-Vac 10-Gallon* 4.5 Peak HP** Wet/Dry Vacuum
+model_number:
+  v: '5761011'
+  src: shopvac-5761011-oem-20261210
+  quote: 'Item: #5761011'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-5761011-oem-20261210
+  loc: line 46, title and line 61
+  quote: 'Item: #5761011'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5761011-oem-20261210
+- shopvac-5761011-manual-20261230
+status: stub
+family: shopvac-5761011-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '12'
+    unit: ft
+    src: shopvac-5761011-oem-20261210
+    loc: line 56, model line 46
+    quote: 'Cord Length: 12 Feet'
+    conf: high
+  motor_current_a:
+    v: '9.9'
+    unit: A
+    src: shopvac-5761011-oem-20261210
+    loc: line 73, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 9.9 Amps'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shopvac-5761011-oem-20261210
+    loc: line 73, model line 46
+    quote: 'Electrical Ratings: 120V 60Hz 9.9 Amps'
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge filter
+  standard_fit:
+    src: shopvac-5761011-oem-20261210
+    loc: line 67
+    quote: Cartridge Filter
+    v: Cartridge Filter
+    conf: high
+- kind: filter
+  name: Foam sleeve
+  standard_fit:
+    src: shopvac-5761011-oem-20261210
+    loc: line 68
+    quote: Foam Sleeve
+    v: Foam Sleeve
+    conf: high
+- kind: bag
+  name: Dry collection bag
+  standard_fit:
+    src: shopvac-5761011-oem-20261210
+    loc: line 69
+    quote: Dry Collection Filter Bag
+    v: Dry Collection Filter Bag
+    conf: high
+maintenance:
+- task: Clean the cartridge filter
+  steps:
+  - Unplug the vacuum before taking off the tank cover. Shake or brush dirt off the cartridge, or rinse it from the inside with water.
+  - Let the cartridge dry completely, about 24 hours. Check for holes or tears before refitting it. Do not use a damaged filter.
+  refs:
+  - src: shopvac-5761011-manual-20261230
+    loc: line 297
+    quote: cleaning operation.                                                               ALWAYS DISCONNECT THE
+  - src: shopvac-5761011-manual-20261230
+    loc: line 298
+    quote: '                                                                                  PLUG FROM THE WALL OUTLET'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 299
+    quote: 15. Replace tank cover, and apply pressure with thumb                             BEFORE REMOVING THE TANK
+  - src: shopvac-5761011-manual-20261230
+    loc: line 300
+    quote: to each latch until it snaps tightly into place. Make                             COVER.
+  - src: shopvac-5761011-manual-20261230
+    loc: line 357
+    quote: '                          26. To clean cartridge filter                           the deflector guide. NOTE: Hose must'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 358
+    quote: '                          shake or brush off excess dirt.                         be removed before the inlet deflector'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 363
+    quote: '                          27. Or rinse (from the inside of                         the opening facing the left or the'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 364
+    quote: '                          the filter) with water.                                  right side of the filter bag. Slide the'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 365
+    quote: '                          FIGURE 20. Dry completely                                filter bag collar over the inlet deflec-'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 366
+    quote: '                          (approximately 24 hours).                                tor, matching the notches of the bag'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 371
+    quote: 28. Check the filter for tears or small holes. If none are                         34. Slide the inlet deflector with the
+  - src: shopvac-5761011-manual-20261230
+    loc: line 372
+    quote: found, reinstall the filter. To prevent damage to your                             filter bag attached into the deflector
+  - src: shopvac-5761011-manual-20261230
+    loc: line 373
+    quote: vacuum, do not use a filter with a hole or a tear.                                 guide. FIGURE 24
+- task: Clean the foam sleeve
+  steps:
+  - Unplug the vacuum and lift off the tank cover. Turn the cover upside down and slide the foam sleeve off the cage.
+  - Shake out loose dirt. If needed, rinse the sleeve from the inside under running water for one to two minutes. Replace it if torn.
+  - Before dry pickup or storage, clean and dry the inside of the tank and the underside of the cover. Clean the filters and let them dry completely.
+  refs:
+  - src: shopvac-5761011-manual-20261230
+    loc: line 404
+    quote: '           WET PICK UP                                          44. To clean the foam sleeve, disconnect the plug from'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 407
+    quote: '                                                                the wall outlet. Remove the tank cover and place the'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 408
+    quote: '                                                                cover in an upside-down position. Remove foam sleeve'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 409
+    quote: '                                                                by sliding it up and off the lid cage.'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 410
+    quote: 37. Your vacuum can be used for wet pick up. Remove             45. Shake excess debris off of the foam sleeve with a
+  - src: shopvac-5761011-manual-20261230
+    loc: line 411
+    quote: ALL dirt and debris found in the tank. Remove all               rapid up and down movement.
+  - src: shopvac-5761011-manual-20261230
+    loc: line 413
+    quote: vacuum.                                                         46. Hold foam sleeve under running water for a minute
+  - src: shopvac-5761011-manual-20261230
+    loc: line 414
+    quote: '                                                                or two, rinsing from the inside of the filer. A water wash'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 415
+    quote: 38. A clean cartridge filter may be used to pick up small       is not always required, depending on the condition of
+  - src: shopvac-5761011-manual-20261230
+    loc: line 416
+    quote: quantities of liquid. To use the cartridge filter; follow the   the foam sleeve.
+  - src: shopvac-5761011-manual-20261230
+    loc: line 418
+    quote: '                                                                47. Check the filter for tears. If any are found, replace'
+  - src: shopvac-5761011-manual-20261230
+    loc: line 419
+    quote: 39. For vacuuming large quantities of liquid use a foam         with a new filter.
+  - src: shopvac-5761011-manual-20261230
+    loc: line 441
+    quote: 42. Before storing the vacuum cleaner or using for dry          blower port cover.
+  - src: shopvac-5761011-manual-20261230
+    loc: line 442
+    quote: pick up, clean and dry the interior of the tank and the
+  - src: shopvac-5761011-manual-20261230
+    loc: line 443
+    quote: underside of the tank cover. Clean and allow the filters
+  - src: shopvac-5761011-manual-20261230
+    loc: line 444
+    quote: to dry completely.

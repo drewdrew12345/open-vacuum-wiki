@@ -1,0 +1,325 @@
+kind: model
+id: shark-nv360
+brand: shark
+family: shark-nv360-series
+name: Shark Navigator Deluxe Upright Vacuum NV360
+model_number:
+  v: NV360
+  src: shark-p4-nv360-deluxe-lowes
+  loc: line 5
+  quote: NV360 Series
+  conf: high
+type: upright
+type_basis:
+  v: UPRIGHT
+  src: shark-p4-nv360-deluxe-lowes
+  loc: lines 5 and 120
+  quote: NV360 Series
+  conf: medium
+  note: The NV360 also works with the pod detached.
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: shark-p4-nv360-deluxe-lowes
+    loc: line 438
+    quote: 'Watts:                        1200W                                                                                                                                  6.    Products purchased, used, or operated outside North America.'
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: shark-p4-nv360-deluxe-lowes
+    loc: line 437
+    quote: 'Voltage:                      120V~ 60Hz                                                                                                                                  when the repair is performed by a repair person not authorized by SharkNinja.'
+    conf: high
+  weight_lb:
+    v: '14.42'
+    unit: lb
+    src: shark-auto-nv360
+    loc: line 361, model line 359
+    quote: 'Weight:  14.42 lbs'
+    conf: high
+  cleaning_width_in:
+    v: '9.5'
+    unit: in
+    src: shark-auto-nv360
+    loc: line 363, model line 359
+    quote: 'Cleaning Path Width:  9.5 in'
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: shark-auto-nv360
+    loc: line 365, model line 359
+    quote: 'Cord Length:  25 ft'
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: shark-auto-nv360
+    loc: line 369, model line 359
+    quote: 'Hose Length:  5 ft'
+    conf: high
+  motor_current_a:
+    v: '10'
+    unit: A
+    src: shark-auto-nv360
+    loc: line 373, model line 359
+    quote: 'Amperage:  10 amps'
+    conf: high
+consumables:
+- kind: filter
+  name: Pre-motor filter kit (foam and felt)
+  part_number:
+    v: XFF350
+    src: shark-p4-nv360-deluxe-lowes
+    loc: line 278
+    quote: XFF350 (Foam & Felt)                                                                           receptacle and press the bottom-           air-dry for at least 24 hours before
+    conf: high
+    note: Clean the foam and felt filters every three months.
+- kind: filter
+  name: Post-motor HEPA filter
+  part_number:
+    v: XHF350
+    src: shark-p4-nv360-deluxe-lowes
+    loc: line 282
+    quote: XHF350 (HEPA)                                                                                                                             foam filter.
+    conf: high
+    note: Clean the HEPA filter every two years.
+parts: []
+issues:
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Switch off and unplug the vacuum. Empty the dust cup, clean the filters and check for blockages. Let the vacuum cool for at least 60 minutes before restarting.
+  refs:
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 384
+    quote: '                                                                                       • If your vacuum overheats, the thermostat will automatically turn off the motor. Follow these'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 386
+    quote: '                             CHECKING FOR BLOCKAGES                                         1. Turn off the vacuum and unplug it.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 387
+    quote: '                                                                                            2. Empty the dust cup and clean the filters. See Emptying the Dust Cup and Cleaning and'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 388
+    quote: '                             Blockages may cause your vacuum to overheat and                Replacing the Filters sections.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 389
+    quote: '                             shut down. To prevent this from happening, check               3. Check for blockages in the (hose, wand, accessories, nozzle, and inlet openings.)'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 390
+    quote: '                             potential blockage areas after heavy use, or if you            4. Allow the unit to cool for a minimum of 60 minutes.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 391
+    quote: '                             detect a loss of suction or poor cleaning performance.         5. Plug in the vacuum and turn it on.'
+- symptom: Brushroll doesn't turn
+  causes:
+  - cause: Brushroll jammed, stopped or not engaged
+    fix: If the brushroll light turns red, switch off and unplug immediately. Remove the pod, clear blockages and reconnect the nozzle before restarting. For the brushroll to turn, select II and recline the handle.
+  refs:
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 377
+    quote: '                                                                                       Brushroll does not spin.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 378
+    quote: "                                                                                       • \aIf the brushroll indicator light turns red, immediately turn off the vacuum and unplug it."
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 379
+    quote: '                                                                                          Remove the pod from the floor nozzle and clear any blockages. Reconnect the nozzle, plug'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 380
+    quote: '                                                                                          in the vacuum, and turn on the power.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 381
+    quote: '                                                                                       • With the power on, recline the handle, which will automatically turn on the brushroll.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 382
+    quote: "                                                                                       • \aMake sure the On/Off switch is set to position II, Brushroll ON."
+maintenance:
+- task: Empty the dust cup after each use
+  steps:
+  - Switch off and unplug the vacuum. Empty the cup after each use and whenever it fills up.
+  - Lift the side latches and hold the cup over a bin. Press the bottom release, tap out the dust and click the door shut.
+  refs:
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 28
+    quote: "   a motorized nozzle, wand, hose, and/             cleaner by the cord or use the cord         furniture or a wall, or lay it flat on   • \aUnplug from electrical outlet"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 29
+    quote: '   or vacuum pod. This device contains              as a handle.                                the floor. Using the vacuum for an          when not in use and before'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 30
+    quote: '   electrical connections, electrical                                                           application where the unit lacks            any maintenance or cleaning.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 269
+    quote: '                                                                                            The dust cup needs to be emptied           1    Remove the dust cup.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 270
+    quote: RECOMMENDED                                                                                 each time you vacuum and periodically
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 272
+    quote: '                                                                                            during cleaning, when the dust cup            the pod.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 273
+    quote: Dust Cup                                                                                    appears full.
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 275
+    quote: "Empty after each time                                                                       1\t\aTo remove the dust cup, lift the           lukewarm water until the water runs"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 276
+    quote: you vacuum.                                                                                    latches on the side.                       clear.
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 277
+    quote: "Pre-Motor Filter Kit                                                                        2\t\aHold the dust cup over a trash          4\t\aSqueeze out excess water and let"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 278
+    quote: XFF350 (Foam & Felt)                                                                           receptacle and press the bottom-           air-dry for at least 24 hours before
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 279
+    quote: Clean every 3 months.                                                                          door release button. Tap gently to         replacing.
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 280
+    quote: Post-Motor Filter                                                                              empty contents. Press the door shut
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 281
+    quote: "                                                                                               again until it clicks.                  5\t\aPlace the felt filter in first, then the"
+- task: Wash the foam and felt filters every three months
+  steps:
+  - Unplug the vacuum and remove the dust cup. Pull out both filters and rinse in lukewarm water without soap until the water runs clear.
+  - Squeeze out the excess water. Air-dry for at least 24 hours. When fully dry, fit the felt filter first, then the foam filter. Refit the cup.
+  refs:
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 28
+    quote: "   a motorized nozzle, wand, hose, and/             cleaner by the cord or use the cord         furniture or a wall, or lay it flat on   • \aUnplug from electrical outlet"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 29
+    quote: '   or vacuum pod. This device contains              as a handle.                                the floor. Using the vacuum for an          when not in use and before'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 30
+    quote: '   electrical connections, electrical                                                           application where the unit lacks            any maintenance or cleaning.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 269
+    quote: '                                                                                            The dust cup needs to be emptied           1    Remove the dust cup.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 271
+    quote: "CLEANING SCHEDULE:                                                                                                                     2\t\aPull the 2 filters out from the top of"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 272
+    quote: '                                                                                            during cleaning, when the dust cup            the pod.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 274
+    quote: "                                                                                                                                       3\t\aRinse the filters thoroughly in"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 275
+    quote: "Empty after each time                                                                       1\t\aTo remove the dust cup, lift the           lukewarm water until the water runs"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 276
+    quote: you vacuum.                                                                                    latches on the side.                       clear.
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 277
+    quote: "Pre-Motor Filter Kit                                                                        2\t\aHold the dust cup over a trash          4\t\aSqueeze out excess water and let"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 278
+    quote: XFF350 (Foam & Felt)                                                                           receptacle and press the bottom-           air-dry for at least 24 hours before
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 279
+    quote: Clean every 3 months.                                                                          door release button. Tap gently to         replacing.
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 281
+    quote: "                                                                                               again until it clicks.                  5\t\aPlace the felt filter in first, then the"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 282
+    quote: XHF350 (HEPA)                                                                                                                             foam filter.
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 284
+    quote: '                                                                                               down over the trash receptacle and      6 Replace the dust cup.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 311
+    quote: '     NOTE: DO NOT'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 312
+    quote: '     use soap when'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 313
+    quote: '     cleaning the filters.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 318
+    quote: '     Allow ALL filters to'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 319
+    quote: '     air-dry completely'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 320
+    quote: '     before replacing'
+- task: Clean the HEPA filter every two years
+  steps:
+  - Unplug the vacuum. Tap the filter over a bin with the dirty side down. Rinse it in the same position with lukewarm water only, until the water runs clear.
+  - Air-dry for 24 hours and wait until completely dry before refitting the filter and closing the cover.
+  refs:
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 28
+    quote: "   a motorized nozzle, wand, hose, and/             cleaner by the cord or use the cord         furniture or a wall, or lay it flat on   • \aUnplug from electrical outlet"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 29
+    quote: '   or vacuum pod. This device contains              as a handle.                                the floor. Using the vacuum for an          when not in use and before'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 30
+    quote: '   electrical connections, electrical                                                           application where the unit lacks            any maintenance or cleaning.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 280
+    quote: Post-Motor Filter                                                                              empty contents. Press the door shut
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 282
+    quote: XHF350 (HEPA)                                                                                                                             foam filter.
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 283
+    quote: "Clean every 2 years.                                                                        3\t\aIf needed, turn the dust cup upside"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 314
+    quote: '     Hand wash filters'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 315
+    quote: '     only with water to'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 330
+    quote: '                              CLEANING THE POST-MOTOR HEPA FILTER                             remove.                                      pod from the floor nozzle and remove'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 338
+    quote: "                              2\t\aTurn the filter over so that the dirty side is on"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 339
+    quote: '                                 the bottom and vigorously tap it clean against a             front edge of the bottom cover into'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 340
+    quote: '                                 garbage can to remove any dust.                              the matching holes in the top half'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 342
+    quote: "                              3\t\aHold the filter under the tap with the dirty side            place."
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 343
+    quote: '                                 facing down. Rinse with lukewarm water until the'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 344
+    quote: '                                 water runs clear. Allow filter to air-dry for 24 hours.'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 345
+    quote: "                              4\t\aOnce the HEPA filter is dry, reinstall it."
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 346
+    quote: "                              5\t\aReplace the cover by inserting the two tabs into the"
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 347
+    quote: '                                 holes at the top and then swinging the cover down'
+  - src: shark-p4-nv360-deluxe-lowes
+    loc: line 348
+    quote: '                                 until it clicks into place.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-auto-nv360
+- shark-p4-nv360-deluxe-lowes
+status: partial

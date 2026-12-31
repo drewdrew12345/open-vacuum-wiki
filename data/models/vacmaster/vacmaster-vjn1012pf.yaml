@@ -1,0 +1,59 @@
+kind: model
+tier: A
+id: vacmaster-vjn1012pf
+brand: vacmaster
+name: Vacmaster Professional Beast Series™ FLT+™ 10-Gallon* 6.5 Peak HP† Wet/Dry Vacuum
+model_number:
+  v: VJN1012PF
+  src: vacmaster-vjn1012pf-oem-20261210
+  quote: '                                   VJN1012PF 0201'
+  conf: high
+  loc: line 15
+type: wet_dry
+subtype: portable
+specs:
+  tank_capacity_gal:
+    v: '10'
+    unit: gal
+    src: vacmaster-vjn1012pf-oem-20261210
+    loc: line 13
+    quote: '                       10 Gallon / 10 Galones / 10 Gal (37.9 L)'
+    conf: high
+    note: "Nominal tank capacity, also given as 37.9 L."
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-vjn1012pf-oem-20261210
+status: stub
+family: vacmaster-vjn1012pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Flat filter
+  part_number:
+    v: '551914103'
+    src: vacmaster-vjn1012pf-oem-20261210
+    loc: line 919
+    quote: 2.1    551914103     Flat Filter                              1
+    conf: high
+    note: "For the VJN1012PF 0201 version."
+- kind: bag
+  name: Dust collection bag
+  part_number:
+    v: '551767105'
+    src: vacmaster-vjn1012pf-oem-20261210
+    loc: line 935
+    quote: 17     551767105     Dust Collection Bag                      1
+    conf: high
+    note: "For the VJN1012PF 0201 version."
+maintenance:
+- task: Empty the tank before storage
+  steps:
+  - Unplug the vacuum. Empty the collection tank and clean it inside and out. Dry both surfaces before storage.
+  refs:
+  - src: vacmaster-vjn1012pf-oem-20261210
+    loc: line 546
+    quote: • After wet vacuuming, turn the machine off and remove plug from power supply. Empty the
+  - src: vacmaster-vjn1012pf-oem-20261210
+    loc: line 547
+    quote: '  collection tank, clean and dry the inside and outside before storage.'

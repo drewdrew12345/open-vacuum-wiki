@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: vacmaster-dhvb1401
+brand: vacmaster
+name: Vacmaster 14.8V Cordless Handheld Vacuum with Motorized Nozzle
+model_number:
+  v: DHVB1401
+  src: vacmaster-dhvb1401-oem-20261210
+  quote: 'Model Number: DHVB1401'
+  conf: high
+  loc: line 187
+type: handheld
+type_basis:
+  v: Hand Vac
+  src: vacmaster-dhvb1401-oem-20261210
+  loc: lines 13 and 8
+  quote: '                           DHVB1401'
+  conf: high
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-dhvb1401-oem-20261210
+specs:
+  voltage_v:
+    v: '14.8'
+    unit: V
+    src: vacmaster-dhvb1401-oem-20261210
+    loc: line 188
+    quote: 'Voltage: 14.8V 2.0Ah 29.6Wh'
+    conf: high
+  battery:
+    v: 2.0Ah
+    unit: Ah
+    src: vacmaster-dhvb1401-oem-20261210
+    loc: line 188
+    quote: 'Voltage: 14.8V 2.0Ah 29.6Wh'
+    conf: high
+  charge_time_h:
+    src: vacmaster-dhvb1401-oem-20261210
+    loc: line 314
+    quote: The charging time is approx. 4-4.5 hours.
+    v: 4-4.5
+    conf: high
+    unit: h
+    note: Approximate charging time.
+status: stub
+family: vacmaster-dhvb1401-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter
+  part_number:
+    src: vacmaster-dhvb1401-oem-20261210
+    loc: line 243
+    quote: '       Filter           561127101'
+    v: '561127101'
+    conf: high
+parts:
+- category: brush_roll
+  name: Brushroll
+  part_number:
+    src: vacmaster-dhvb1401-oem-20261210
+    loc: line 245
+    quote: '     Brushroll          561127103'
+    v: '561127103'
+    conf: high
+maintenance:
+- task: Clean the reusable filter
+  steps:
+  - Clean the filter after each use. Wash the filter and holder in mild soapy water, then rinse with clean water.
+  - Let the filter air-dry for 24 hours before putting it back in the holder.
+  refs:
+  - src: vacmaster-dhvb1401-oem-20261210
+    loc: line 453
+    quote: 3. The filter is re-usable and should be cleaned regularly. For best performance,
+  - src: vacmaster-dhvb1401-oem-20261210
+    loc: line 454
+    quote: '   it is suggested to clean the filter after every use.'
+  - src: vacmaster-dhvb1401-oem-20261210
+    loc: line 492
+    quote: 6. Use a mild soap and water solution to wash the filter and filter holder and rinse
+  - src: vacmaster-dhvb1401-oem-20261210
+    loc: line 493
+    quote: '   with clean water. Allow the filter to air dry for 24 hours before fitting into the'
+  - src: vacmaster-dhvb1401-oem-20261210
+    loc: line 494
+    quote: '   filter holder. For optimal performance, a new filter is recommended after 6-8'

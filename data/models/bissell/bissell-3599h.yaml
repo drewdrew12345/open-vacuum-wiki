@@ -1,0 +1,118 @@
+kind: model
+tier: A
+id: bissell-3599h
+brand: bissell
+name: BISSELL SpotClean MAX Professional
+model_number:
+  v: 3599H
+  conf: high
+  quote: Model Number 3599H
+  src: bissell-au-3599h-20261211
+  loc: line 99
+type: carpet_cleaner
+sources:
+- bissell-au-products-p2
+- bissell-au-3599h-20261211
+- bissell-3599h-guide-20261230-58
+- bissell-au-products-p1
+specs:
+  water_tank_capacity:
+    v: '2.4'
+    unit: L
+    src: bissell-au-3599h-20261211
+    loc: line 100
+    quote: 'Water Tank Capacity 2.4L'
+    conf: high
+  motor_power_w:
+    v: '360'
+    unit: W
+    src: bissell-au-3599h-20261211
+    loc: lines 322 and 323, model line 319
+    quote: Wattage 360w
+    conf: high
+  clean_tank_capacity:
+    v: '2.4'
+    unit: L
+    src: bissell-au-3599h-20261211
+    loc: lines 328 and 329, model line 319
+    quote: Water Tank Capacity 2.4L
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-3599h-20261211
+    loc: lines 324 and 325, model line 319
+    quote: Power Cord Length 4.5m
+    conf: high
+  weight_kg:
+    v: '5.7'
+    unit: kg
+    src: bissell-au-3599h-20261211
+    loc: lines 326 and 327, model line 319
+    quote: Weight 5.7kg
+    conf: high
+status: stub
+region: AU
+family: bissell-3599h-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Wash the dirty tank
+  steps:
+  - Remove the tank, turn the cap and lift out the separator. Empty and rinse, then hand wash with mild dish soap.
+  - Let the tank dry for 24 hours. Fit the separator and tighten the cap before reinstalling.
+  refs:
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 241
+    quote: ' 1. Remove the dirty water     2. Twist cap and remove         3. Empty and rinse tank.'
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 242
+    quote: ' tank.                         separator stack.'
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 247
+    quote: ' 4. Handwash tank with mild    5. Place separator stack and    6. Reinstall tank.'
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 248
+    quote: ' dish soap. Dry for 24 hours   cap onto dirty water tank and'
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 249
+    quote: ' before reassembling.          firmly tighten.'
+- task: Flush with HydroRinse
+  steps:
+  - In Rinse mode, hold the hose and tool upright. With the machine running, squeeze the trigger for 30 seconds.
+  - Let go and run for another 30 seconds to clear the hose. Empty the dirty tank.
+  refs:
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 222
+    quote: HydroRinse™ Self-Cleaning Hose Tool
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 227
+    quote: ' 4. Switch machine to Rinse    5. Hold the hose and tool in    6. Release trigger and let'
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 228
+    quote: ' mode and turn ON.             an upright position with the    machine run for 30 seconds to'
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 229
+    quote: '                               machine ON. Hold down the       clear water in hose. Empty the'
+  - src: bissell-3599h-guide-20261230-58
+    loc: line 230
+    quote: '                               trigger for 30 seconds.         dirty water tank after use.'
+parts:
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    v: '1622257'
+    src: bissell-au-products-p1
+    loc: store record 8336285139188, fit list
+    quote: '1622257'
+    conf: high
+  notes: 'Store title: Clean Water Tank for SpotClean Max'
+- name: Dirty water tank
+  category: recovery_tank
+  part_number:
+    v: '1622253'
+    src: bissell-au-products-p1
+    loc: store record 8336286482676, fit list
+    quote: '1622253'
+    conf: high
+  notes: 'Store title: Dirty Water Tank for SpotClean Max'

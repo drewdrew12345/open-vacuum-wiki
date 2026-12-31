@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: ego-wdv0900
+brand: ego
+name: EGO WDV0900
+model_number:
+  v: "WDV0900"
+  src: ego-wdv0900-manual-20261223
+  loc: line 10
+  quote: "                                     MODEL NUMBER WDV0900/WDV0900-FC"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "Model number as printed on the operator's manual cover."
+type: wet_dry
+subtype: cordless_tool
+type_basis:
+  v: "wet/dry"
+  src: ego-wdv0900-manual-20261223
+  loc: line 45
+  quote: "2            56V LITHIUM-ION WET/DRY VACUUM CLEANER — WDV0900/WDV0900-FC"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "The manual running header names this machine a wet/dry vacuum cleaner."
+sources:
+- ego-wdv0900-manual-20261223
+status: stub
+family: ego-wdv0900-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  voltage_v:
+    v: 56
+    unit: V
+    src: ego-wdv0900-manual-20261223
+    loc: line 45
+    quote: "2            56V LITHIUM-ION WET/DRY VACUUM CLEANER — WDV0900/WDV0900-FC"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Voltage printed on the manual running header for this model."
+consumables:
+- kind: bag
+  name: Dust bags, five-pack
+  part_number:
+    v: AVG0905
+    src: ego-wdv0900-manual-20261223
+    loc: line 334
+    quote: ' Dust Bags (5 pcs)                                                   AVG0905'
+    conf: high
+- kind: filter
+  name: Standard filter
+  part_number:
+    v: AVF0900
+    src: ego-wdv0900-manual-20261223
+    loc: line 335
+    quote: ' Standard Filter                                                     AVF0900'
+    conf: high
+maintenance:
+- task: Rinse a dirty filter
+  steps:
+  - Remove the battery. If the self-cleaning system left dirt on the filter, take it out and rinse it with cold water. Let it dry completely before reinstalling.
+  refs:
+  - src: ego-wdv0900-manual-20261223
+    loc: line 1150
+    quote: Remove the battery pack and examine the filter by lifting the power head assembly.
+  - src: ego-wdv0900-manual-20261223
+    loc: line 1151
+    quote: If the filter is still dirty after following the steps in the section “Filter Self-cleaning
+  - src: ego-wdv0900-manual-20261223
+    loc: line 1152
+    quote: System”, remove the filter and rinse it in cold water. Allow the filter to dry completely
+  - src: ego-wdv0900-manual-20261223
+    loc: line 1153
+    quote: and reinstall it.

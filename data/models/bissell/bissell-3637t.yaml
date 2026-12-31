@@ -1,0 +1,137 @@
+kind: model
+tier: A
+id: bissell-3637t
+brand: bissell
+name: BISSELL ProHeat 2X Revolution Deluxe
+model_number:
+  v: 3637T
+  conf: high
+  quote: Model Number 3637T
+  src: bissell-au-3637t-20261211
+  loc: line 128
+type: carpet_cleaner
+sources:
+- bissell-au-products-p3
+- bissell-au-3637t-20261211
+- bissell-3637t-guide-20261230-62
+- bissell-au-products-p1
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-3637t-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-3637t-20261211
+    loc: line 129, model line 128
+    quote: Water Tank Capacity 3.7L
+    conf: high
+consumables:
+- kind: belt
+  name: Pump belt
+  part_number:
+    v: '1611129'
+    src: bissell-au-products-p3
+    loc: store record 1707840569396, fit list
+    quote: '1611129'
+    conf: high
+  replacement_name:
+    v: Pump Belt, COG, for ProHeat 2X Revolution Pet
+    src: bissell-au-products-p3
+    loc: store record 1707840569396, fit list
+    quote: Pump Belt, COG, for ProHeat 2X Revolution Pet
+    conf: high
+- kind: belt
+  name: Flat pump belt
+  part_number:
+    v: '1606428'
+    src: bissell-au-products-p3
+    loc: store record 1707837128756, fit list
+    quote: '1606428'
+    conf: high
+  replacement_name:
+    v: Flat Pump Belt for Carpet Washers
+    src: bissell-au-products-p3
+    loc: store record 1707837128756, fit list
+    quote: Flat Pump Belt for Carpet Washers
+    conf: high
+maintenance:
+- task: Clean the red filter
+  steps:
+  - Wipe away debris from the red filter under the dirty water tank.
+  refs:
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 522
+    quote: '                     to pour.                            Clean the red filter'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 523
+    quote: '                                                         below the Dirty'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 524
+    quote: '                     When closing the                    Water Tank by wiping'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 525
+    quote: '                     rubber tab, make                    off any remaining dirt'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 526
+    quote: '                     sure all edges are                  or debris.'
+- task: Flush before storage
+  steps:
+  - Rinse and refill the clean tank with warm tap water. Secure the cap. Spray for 15 seconds while moving back and forth on carpet.
+  - Release the trigger and extract the rinse water. Empty both tanks and let them dry before storing.
+  refs:
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 563
+    quote: '     Rinse the Clean Water Tank           To flush and rinse machine turn it ON and press the Spray'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 564
+    quote: '     with warm tap water. Fill the        Trigger for 15 seconds while making forward and backward'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 565
+    quote: '     tank with warm tap water,            passes on carpet. Release the trigger and suck up water.'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 566
+    quote: '     twist the cap on and return          Empty both tanks and let dry before storing. Wipe the'
+  - src: bissell-3637t-guide-20261230-62
+    loc: line 567
+    quote: '     the tank to the machine.             machine’s exterior with a soft cloth.'
+parts:
+- name: Spraying crevice tool
+  category: attachment
+  part_number:
+    v: '2036655'
+    src: bissell-au-products-p1
+    loc: store record 1707843420212, fit list
+    quote: '2036655'
+    conf: high
+  notes: 'Store title: Spraying Crevice Tool (2036655)'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1606420'
+    src: bissell-au-products-p1
+    loc: store record 3807530876980, fit list
+    quote: '1606420'
+    conf: high
+  notes: 'Store title: Hose Assembly for ProHeat 2X Revolution, 8ft'
+- name: Dirt tank cap
+  category: other
+  part_number:
+    v: '1606413'
+    src: bissell-au-products-p2
+    loc: store record 8159965675764, fit list
+    quote: '1606413'
+    conf: high
+  notes: 'Store title: Dirt Tank Cap for ProHeat 2x Revolution'
+- name: Hose assembly, 10 ft
+  category: hose
+  part_number:
+    v: '1612906'
+    src: bissell-au-products-p3
+    loc: store record 4497432248372, fit list
+    quote: '1612906'
+    conf: high
+  notes: 'Store title: Revolution Hose Assembly, 10ft'

@@ -1,0 +1,109 @@
+kind: model
+id: tineco-pure-one-a90s
+brand: tineco
+family: tineco-pure-one-a90s-series
+name: Tineco Pure One A90S series
+model_number:
+  v: PURE ONE A90S
+  src: tineco-p4-zb2481-pure-one-a90s
+  quote: '     Tineco PURE ONE A90S'
+  conf: high
+  loc: line 185
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: tineco-p4-zb2481-pure-one-a90s
+  loc: lines 1 and 2
+  quote: '    PURE ONE A90S SERIES'
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '650'
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 217
+    quote: '   Rated Power                                 650W'
+    conf: high
+    unit: W
+  voltage_v:
+    v: '25.2'
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 215
+    quote: '   Voltage                                     25.2V'
+    conf: high
+    unit: V
+  dust_cup_capacity:
+    v: '0.8'
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 219
+    quote: '   Dustbin Capacity                            0.8L'
+    conf: high
+    unit: L
+consumables:
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 547
+    quote: '     Dustbin and Mesh Filter'
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Filter sponge
+  standard_fit:
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 561
+    quote: '     The mesh filter and sponge can be washed under        After cleaning, install the clean filter back into'
+    v: sponge
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  standard_fit:
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 570
+    quote: HEPA Filter
+    v: HEPA Filter
+    conf: high
+  interval:
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 544
+    quote: '     • Remove, wash, and dry the filter and HEPA every 12 months, and replace it every 24 months.'
+    v: 24 months
+    conf: high
+parts:
+- name: Power supply
+  category: electrical
+  replacement_name:
+    v: YLS06512A-T300200
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 143
+    quote: 28. Use supply unit <YLS06512A-T300200> to charge Tineco battery ZB2481-7S1P-01B
+    conf: high
+  notes: Match the model on the original unit before ordering.
+- name: Battery pack
+  category: battery
+  replacement_name:
+    v: ZB2481-7S1P-01B
+    src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 143
+    quote: 28. Use supply unit <YLS06512A-T300200> to charge Tineco battery ZB2481-7S1P-01B
+    conf: high
+  notes: This model code identifies the complete pack. Tineco says the individual cells cannot be replaced.
+issues: []
+maintenance:
+- task: Care for the filters
+  steps:
+  - Clean the bin and both filters after vacuuming. Once a year, take out the filters, including the HEPA filter, wash them and let them dry. Fit replacements every two years.
+  refs:
+  - src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 543
+    quote: EN   • Clean the dustbin and filters after each use.
+  - src: tineco-p4-zb2481-pure-one-a90s
+    loc: line 544
+    quote: '     • Remove, wash, and dry the filter and HEPA every 12 months, and replace it every 24 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2481-pure-one-a90s
+status: stub

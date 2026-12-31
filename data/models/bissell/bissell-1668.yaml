@@ -1,0 +1,56 @@
+kind: model
+tier: A
+id: bissell-1668
+brand: bissell
+name: BISSELL Zing Bagged Canister Vacuum 1668
+model_number:
+  v: '1668'
+  src: bissell-us-guide-1668-20261211
+  loc: p.1
+  quote: '            1668 SERIES'
+  conf: high
+type: canister
+sources:
+- bissell-wayback-cdx-product-urls
+- bissell-us-guide-1668-20261211
+status: stub
+type_basis:
+  v: canister vacuum
+  conf: high
+  quote: '            1668 SERIES'
+  src: bissell-us-guide-1668-20261211
+  loc: lines 5 and 2
+family: bissell-1668-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Pre-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-1668-20261211
+    loc: line 347
+    quote: '    Pre-Motor Filter Cleaning Instructions'
+    v: Pre-Motor Filter
+    conf: high
+- kind: filter
+  name: Post-Motor Filter
+  standard_fit:
+    src: bissell-us-guide-1668-20261211
+    loc: line 392
+    quote: Post-Motor Filter Cleaning Instructions
+    v: Post-Motor Filter
+    conf: high
+maintenance:
+- task: Wash the filters
+  steps:
+  - Use mild detergent and rinse the filters. Squeeze out excess water and let them dry for 24 hours before putting them back.
+  refs:
+  - src: bissell-us-guide-1668-20261211
+    loc: line 379
+    quote: '    Clean all filters with mild detergent, rinse and squeeze out all'
+  - src: bissell-us-guide-1668-20261211
+    loc: line 380
+    quote: '    excess water.'
+  - src: bissell-us-guide-1668-20261211
+    loc: line 381
+    quote: '    Allow filters to dry for 24 hrs before reassembling.'

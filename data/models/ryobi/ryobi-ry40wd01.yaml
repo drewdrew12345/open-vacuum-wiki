@@ -1,0 +1,67 @@
+kind: model
+tier: A
+id: ryobi-ry40wd01
+brand: ryobi
+name: Ryobi RY40WD01
+model_number:
+  v: RY40WD01
+  src: ryobi-ry40wd01-manual-20261213
+  loc: line 7
+  quote: RY40WD01
+  conf: high
+  retrieved: '2026-12-13'
+  note: Model number as printed in the manufacturer's manual.
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: ryobi-ry40wd01-manual-20261213
+  loc: lines 7 and 4
+  quote: RY40WD01
+  conf: high
+  retrieved: '2026-12-13'
+  note: The manual cover names this machine a wet/dry vacuum.
+sources:
+- ryobi-ry40wd01-manual-20261213
+status: stub
+family: ryobi-ry40wd01-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  voltage_v:
+    v: 40
+    unit: V
+    src: ryobi-ry40wd01-manual-20261213
+    loc: line 4
+    quote: 40 VOLT WET/DRY VAC
+    conf: high
+    retrieved: '2026-12-13'
+    note: Voltage printed for this vacuum on the manual cover or the motor row.
+consumables:
+- kind: filter
+  name: Dry use filter
+  part_number:
+    src: ryobi-ry40wd01-manual-20261213
+    loc: line 398
+    quote:  Dry Use Filter................................................................................................................................................019166001025
+    v: 019166001025
+    conf: high
+- kind: filter
+  name: Wet use filter
+  part_number:
+    src: ryobi-ry40wd01-manual-20261213
+    loc: line 399
+    quote: '  Wet Use Filter...............................................................................................................................................019166001055'
+    v: 019166001055
+    conf: high
+maintenance:
+- task: Clean the dry filter
+  steps:
+  - Gently shake dust and loose dirt off the dry filter.
+  refs:
+  - src: ryobi-ry40wd01-manual-20261213
+    loc: line 348
+    quote: '                                                                 n Remove the filter cover and dry use filter.'
+  - src: ryobi-ry40wd01-manual-20261213
+    loc: line 350
+    quote: clean cloths to remove dirt, dust, oil, grease, etc.             n Inspect filter, lightly shake any dust or dirt from the filter,

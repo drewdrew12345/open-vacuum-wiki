@@ -1,0 +1,120 @@
+kind: model
+tier: A
+id: stanley-sl18910p-3
+brand: stanley
+name: "Stanley SL18910P-3"
+model_number:
+  v: "SL18910P-3"
+  src: stanley-sl18910p-3-manual-20261213
+  loc: line 33
+  quote: "   Model                                                                                                                  SL18910P-3"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "Model number as printed in the manufacturer's manual."
+type: wet_dry
+type_basis:
+  v: "wet/dry"
+  src: stanley-sl18910p-3-manual-20261213
+  loc: lines 33 and 1
+  quote: "   Model                                                                                                                  SL18910P-3"
+  conf: high
+  retrieved: '2026-12-13'
+  note: "The manual cover names this machine a wet/dry vacuum."
+sources:
+- stanley-sl18910p-3-manual-20261213
+status: stub
+family: stanley-sl18910p-3-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  tank_capacity_gal:
+    v: 3
+    unit: gal
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 36
+    quote: "   Tank Capacity                                                                                                               3 Gallon"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Tank capacity from the English specification row."
+  motor_current_a:
+    v: 8
+    unit: A
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 34
+    quote: "   Power                                                                                                             120 V / 60 Hz / 8A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Motor current from the English power row."
+  voltage_v:
+    v: 120
+    unit: V
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 34
+    quote: "   Power                                                                                                             120 V / 60 Hz / 8A"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Supply voltage from the English power row."
+  hose_diameter:
+    v: "1-1/4"
+    unit: in
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 37
+    quote: "   Hose                                                                                                                  1-1/4 in. x 4 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose diameter from the English hose row."
+  hose_length_ft:
+    v: 4
+    unit: ft
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 37
+    quote: "   Hose                                                                                                                  1-1/4 in. x 4 ft."
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Hose length from the English hose row."
+  cord_length_ft:
+    v: 6
+    unit: ft
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 38
+    quote: "   Power cord                                                                                                  SJTW18AWG / 6 ft. Length"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "Power-cord length from the English power-cord row. The extension-cord gauge table is not this cord."
+  blower:
+    v: true
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 303
+    quote: "Your vac contains a blowing feature. It has the capability to blow sawdust and other debris. It can be"
+    conf: high
+    retrieved: '2026-12-13'
+    note: "The manual states this vacuum has a blowing feature."
+consumables:
+- kind: filter
+  name: Reusable cloth dry filter
+  part_number:
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 98
+    quote: '                     F      Reusable cloth dry filter 25-1201             1'
+    v: 25-1201
+    conf: high
+- kind: filter
+  name: Foam filter
+  part_number:
+    src: stanley-sl18910p-3-manual-20261213
+    loc: line 102
+    quote: '                        I   Foam filter             25-1202               1'
+    v: 25-1202
+    conf: high
+maintenance:
+- task: Inspect the filter
+  steps:
+  - Check the cleaned filter for tears and holes. Replace it immediately if damaged.
+  refs:
+  - src: stanley-sl18910p-3-manual-20261213
+    loc: line 323
+    quote: 'IMPORTANT: After cleaning, check the filter for tears or small holes. Do not use a filter with holes or'
+  - src: stanley-sl18910p-3-manual-20261213
+    loc: line 324
+    quote: tears in it. Even a small hole can cause a lot of dust to come out of your vac. Replace it immediately.

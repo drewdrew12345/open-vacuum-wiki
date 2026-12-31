@@ -1,0 +1,53 @@
+kind: model
+tier: A
+id: roborock-e4
+brand: roborock
+name: Roborock E4
+model_number:
+  v: E4
+  src: roborock-e4-manual-20261218
+  loc: line 1
+  quote: Roborock E4 Robot Vacuum Cleaner User Manual
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: roborock-e4-manual-20261218
+  loc: line 1
+  quote: Roborock E4 Robot Vacuum Cleaner User Manual
+  conf: high
+sources:
+- roborock-manua-ls-e4
+- roborock-e4-manual-20261218
+status: stub
+family: roborock-e4-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: roborock-e4-manual-20261218
+    loc: line 1549
+    quote: Nettoyez le filtre lavable                                                           3. Si nécessaire, rincez le filtre à plusieurs reprises et
+    v: filtre lavable
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  standard_fit:
+    src: roborock-e4-manual-20261218
+    loc: line 1621
+    quote: 1. Retirez la serpillière de son module.
+    v: serpillière
+    conf: high
+maintenance:
+- task: Dry the filter before refitting
+  steps:
+  - Let the washed filter dry before putting it back.
+  refs:
+  - src: roborock-e4-manual-20261218
+    loc: line 1549
+    quote: Nettoyez le filtre lavable                                                           3. Si nécessaire, rincez le filtre à plusieurs reprises et
+  - src: roborock-e4-manual-20261218
+    loc: line 1557
+    quote: '                                                                                     4. Laissez sécher le filtre avant de le réinstaller.'

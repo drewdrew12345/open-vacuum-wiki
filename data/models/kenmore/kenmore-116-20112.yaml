@@ -1,0 +1,49 @@
+kind: model
+id: kenmore-116-20112
+brand: kenmore
+family: kenmore-116-canisters
+name: Kenmore 116.20112 canister vacuum
+model_number:
+  v: '116.20112'
+  src: kenmore-l0806013-manual
+  quote: Model      116.20112
+  conf: high
+  loc: line 7
+type: canister
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: Power nozzle belt (US)
+  part_number:
+    src: kenmore-l0806013-manual
+    loc: line 158
+    quote: '  Belt        20-5285 40110                                                                                         Cord and'
+    v: 20-5285
+    conf: high
+- kind: bag
+  name: Dust bag (US)
+  part_number:
+    src: kenmore-l0806013-manual
+    loc: line 284
+    quote: '                                                                            In U.S. #20-50558               ]'
+    v: 20-50558
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Change the dust bag
+  steps:
+  - Discard the old bag and use a fresh one each time you change it.
+  refs:
+  - src: kenmore-l0806013-manual
+    loc: line 670
+    quote: the red bag mount.                                              NEVER REUSE A DUST BAG.Very
+inherit_from_family: false
+accuracy: sourced
+sources:
+- kenmore-l0806013-manual
+status: stub
+todo:
+- The manual covers 116.20112 and 116.21212.

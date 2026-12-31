@@ -1,0 +1,40 @@
+kind: model
+tier: A
+id: shopvac-5430029
+brand: shopvac
+name: Shop-Vac Cordless 1 Gallon Wet/Dry Vac
+model_number:
+  v: '5430029'
+  src: shopvac-5430029-oem-20261210
+  quote: 'Item: #5430029'
+  conf: high
+  loc: line 46
+type: wet_dry
+type_basis:
+  v: Wet/Dry Vac
+  src: shopvac-5430029-oem-20261210
+  loc: line 46 and title
+  quote: 'Item: #5430029'
+  conf: high
+sources:
+- shopvac-products-json
+- shopvac-5430029-oem-20261210
+status: stub
+family: shopvac-5430029-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_cfm:
+    v: '37.4'
+    unit: CFM
+    src: shopvac-5430029-oem-20261210
+    loc: line 71, model line 46
+    quote: 'Airflow: 37.4 CFM'
+    conf: high
+  voltage_v:
+    v: '16'
+    unit: V
+    src: shopvac-5430029-oem-20261210
+    loc: line 70, model line 46
+    quote: 'Electrical Rating: 16 Volts'
+    conf: high

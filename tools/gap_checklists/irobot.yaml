@@ -1,0 +1,1209 @@
+# iRobot family checklist (tools/gap_report.py `checklist:`). Hand-maintainable; every model row cites a source registered in data/sources.yaml.
+brand: irobot
+note: 'Third-party family checklist for iRobot (the live US site lists current machines only). Built 2026-11-04 from Wayback Machine copies of irobot.com / store.irobot.com
+  product pages (Item # SKU) and store/category pages (2007-2026), the Wikipedia Roomba article (pointer only) and a Best Buy search listing. Every row is a Tier
+  C page (model number/name and, where worded, machine type only; never a spec). Lists only models found missing on 2026-11-04; older present pages are not repeated.
+  Bundles (e.g. Roomba + Scooba packs), accessories, pool (Mirra/Verro) and Create robots are excluded.
+  Coverage 3 (2026-11-09): live homesupport 163/843/26549 recapture SIDs (original 2026-11-06 hashes immutable), Wayback id_ H121020 handheld page, Manua.ls robot-vacuum index recapture. ManualsLib HTTP 403, fcc.gov robots 403, Amazon search 503, irobot.com.au robots 403, support.irobot.com and www.irobot.jp robots 599 disallow_all, CPSC search Disallow, Vacuums R-Us API empty, evacuumsandmore irobot/roomba/braava 404 — skipped, not bypassed.
+  Coverage IA 4105 (2026-11-13 ET; store folder irobot-coverage-2026-11-13/ is a UTC stamp): Internet Archive
+  item+OCR adds Roomba Model 4105 (type unknown because the Roomba-line sentence isn''t a per-model
+  type quote). Distinct from existing
+  irobot-roomba-410. Roomba 110 / 119 / 1110 Combo user-guide OCR returned HTTP 404 (held; item title
+  not used as identity). Verro / pool robots remain out of scope.
+  Coverage 5 (2026-11-18 ET; store folder irobot-coverage-5-2026-11-18/ is a UTC stamp): live irobot.de / irobot.fr
+  Artikelnr. adds Y414040 115 Combo (Y414240 Weiß aliased onto the same page), Y454040 115 Combo+AutoEmpty (Y454240
+  Weiß aliased), V184040 Plus 615 Combo + Wash Only Dock, I455840 i4+. IA OCR adds 775.04, 785 (type robot from the
+  same OCR line), 786p. Amazon search adds Max 715X (type unknown; listing prints 715X, not Max 715 Vac). Model 4100
+  (item title 4110), 4210/4230, and 110-119 & 1110 Combo range heading held. F155440/640 vs named Mini, C715640 vs
+  Combo j7, X188040 vs named Max 706, L121040/240 vs L124020 held. manuals.plus/fccid.io HTTP 403,
+  fcc.gov/support.irobot.com/www.irobot.jp/irobot.com.au robots 403 or disallow_all — not bypassed.'
+sources:
+  irobot-bestbuy-search-irobot-roomba:
+    kind: retailer_listing
+    era: current
+    url: https://www.bestbuy.com/site/searchpage.jsp?st=irobot+roomba
+  irobot-wayback-b380020-20220526:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220526084015/https://www.irobot.com/en_US/braava-floor-mopping/irobot-braava-floor-mopping/B380020.html
+  irobot-wayback-c955020-20250612:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250612091914/https://www.irobot.com/en_US/roomba-combo-j9plus-robot-plus-autoempty-dock/C955020.html
+  irobot-wayback-c975020-20241217:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241217205104/https://www.irobot.com/en_US/roomba-combo-j9plus-auto-fill-robot-vacuum-and-mop/C975020.html
+  irobot-wayback-g181020-20251016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20251016223338/https://www.irobot.com/en_US/roomba-plus-405-%28g181%29-combo-robot-plus-autowash-dock/G181020.html
+  irobot-wayback-g181220-20260731:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260731011104/https://www.irobot.com/en_US/irobot-roomba-plus-4020-combo-robot-plus-autowash-dock/G181220.html
+  irobot-wayback-g185020-20250319:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250319142436/https://www.irobot.com/en_US/roomba-plus-405-combo-robot-plus-autowash-dock/G185020.html
+  irobot-wayback-g185220-20250811:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250811053806/https://www.irobot.com/en_US/roomba-plus-405-combo-robot-plus-autowash-dock/G185220.html
+  irobot-wayback-g284020-20260623:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260623125523/https://www.irobot.com/en_US/irobot-roomba-plus-415x-combo-robot-plus-autowash-dock/G284020.html
+  irobot-wayback-h115220-20260912:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260912055911/https://www.irobot.com/en_US/roomba-electro-plus/H115220.html
+  irobot-wayback-i115820-20260714:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260714225413/https://www.irobot.com/en_US/roomba-i1-evo-robot-vacuum/I115820.html
+  irobot-wayback-i315020-20241230:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241230200723/https://www.irobot.com/en_US/roomba-i3-evo-robot-vacuum/I315020.html
+  irobot-wayback-i355020-20241108:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241108121513/https://www.irobot.com/en_US/roomba-i3plus-evo-self-emptying-robot-vacuum/I355020.html
+  irobot-wayback-i355420-20250827:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250827221018/https://www.irobot.com/en_US/roomba-i3plus-evo-self-emptying-robot-vacuum/I355420.html
+  irobot-wayback-i357420-20240916:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20240916103300/https://www.irobot.com/en_US/roomba-combo-i3-vacuum-mop/I357420.html
+  irobot-wayback-i415020-20241209:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241209030225/https://www.irobot.com/en_US/roomba_i4/I415020.html
+  irobot-wayback-i517020-20250123:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250123135917/https://www.irobot.com/en_US/roomba-combo-i5-robot-vacuum-and-mop/I517020.html
+  irobot-wayback-i555020-20250109:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250109032739/https://www.irobot.com/en_US/roomba-i5plus-self-emptying-robot-vacuum/I555020.html
+  irobot-wayback-i555620-20250121:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250121173253/https://www.irobot.com/en_US/roomba-i5plus-self-emptying-robot-vacuum/I555620.html
+  irobot-wayback-i557020-20241209:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241209234920/https://www.irobot.com/en_US/roomba-combo-i5plus-self-emptying-robot-vacuum-and-mop/I557020.html
+  irobot-wayback-i715020-20220625:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220625024422/https://www.irobot.com/en_US/roomba-vacuuming-robot-vacuum-irobot-roomba-i7-7150/I715020.html
+  irobot-wayback-i755020-20220628:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220628162810/https://www.irobot.com/en_US/roomba-vacuuming/robot-vacuum-irobot-roomba-i7-plus/I755020.html
+  irobot-wayback-i855020-20250123:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250123140458/https://www.irobot.com/en_US/roomba_i8_plus/I855020.html
+  irobot-wayback-j557020-20241119:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241119084032/https://www.irobot.com/en_US/roomba-combo-j5plus-self-emptying-robot-vacuum-and-mop/J557020.html
+  irobot-wayback-j655020-20250512:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250512091044/https://www.irobot.com/en_US/roomba-j6plus-self-emptying-robot-vacuum/J655020.html
+  irobot-wayback-j655820-20250614:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250614080558/https://www.irobot.com/en_US/roomba-j6plus-vac-robot-plus-autoempty-dock/J655820.html
+  irobot-wayback-j715020-20241227:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241227110505/https://www.irobot.com/en_US/roomba-j7-robot-vacuum/J715020.html
+  irobot-wayback-j755020-20241217:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241217044925/https://www.irobot.com/en_US/roomba-j7plus-self-emptying-robot-vacuum/J755020.html
+  irobot-wayback-j755030-20250607:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250607110453/https://www.irobot.com/en_US/roomba-j7plus-self-emptying-robot-vacuum/J755030.html
+  irobot-wayback-j957820-20250614:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250614071509/https://www.irobot.com/en_US/roomba-combo-j8-enhanced-plus-autoempty-dock/J957820.html
+  irobot-wayback-k151020-20251016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20251016120340/https://www.irobot.com/en_US/roomba-plus-504-vac-robot-plus-autoempty-dock/K151020.html
+  irobot-wayback-l111020-20260830:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260830060144/https://www.irobot.com/en_US/irobot-roomba-2020-dustcompactor-combo-robot-vacuum-and-mop%E2%80%8B/L111020.html
+  irobot-wayback-l124020-20250328:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250328194620/https://www.irobot.com/en_US/roomba-205-dustcompactor-combo-robot/L124020.html
+  irobot-wayback-list-e-series-20191207:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20191207070108/https://www.irobot.com/roomba/e-series
+  irobot-wayback-list-roomba-20171231:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20171231195751/http://www.irobot.com/For-the-Home/Vacuuming/Roomba.aspx
+  irobot-wayback-list-store-cat-2174932-20100726:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20100726064106/http://store.irobot.com/family/index.jsp?categoryId=2174932&s=A-UnitRank-IRBT
+  irobot-wayback-list-store-cat-2174932-20130122:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130122075451/http://store.irobot.com/family/index.jsp?categoryId=2174932&s=A-ProductAge
+  irobot-wayback-list-store-cat-2501652-20071231:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20071231234157/http://store.irobot.com/family/index.jsp?categoryId=2501652
+  irobot-wayback-list-store-cat-2501652-20100305:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20100305024638/http://store.irobot.com/family/index.jsp?categoryId=2501652
+  irobot-wayback-list-store-cat-2501652-20111229:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20111229222928/http://store.irobot.com/family/index.jsp?categoryId=2501652&s=A-ProductAge
+  irobot-wayback-list-store-cat-2501652-20130106:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20130106064756/http://store.irobot.com/family/index.jsp?categoryId=2501652&s=A-ProductAge
+  irobot-wayback-list-store-cat-2501652-20150103:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20150103123329/http://store.irobot.com/family/index.jsp?categoryId=2501652
+  irobot-wayback-list-store-cat-2501652-20151230:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20151230124525/http://store.irobot.com/vacuum-cleaning/roomba-robots/family.jsp?categoryId=2501652
+  irobot-wayback-list-store-cat-2878870-20110901:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20110901140708/http://store.irobot.com/family/index.jsp?categoryId=2878870&s=A-ProductAge
+  irobot-wayback-list-store-cat-2878870-20131123:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20131123003927/http://store.irobot.com/family/index.jsp?categoryId=2878870&s=A-ProductAge
+  irobot-wayback-m611020-20241225:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241225153208/https://www.irobot.com/en_US/irobot-braava-jet-m6-robot-mop/M611020.html
+  irobot-wayback-m611220-20250123:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250123131938/https://www.irobot.com/en_US/irobot-braava-jet-m6-robot-mop/M611220.html
+  irobot-wayback-m611320-20250123:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250123140722/https://www.irobot.com/en_US/irobot-braava-jet-m6-robot-mop/M611320.html
+  irobot-wayback-n184020-20260731:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260731031225/https://www.irobot.com/en_US/roomba-plus-505x-combo-robot-plus-autowash-dock/N184020.html
+  irobot-wayback-n185020-20250429:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250429175333/https://www.irobot.com/en_US/roomba-plus-505-combo-robot-plus-autowash-dock/N185020.html
+  irobot-wayback-n185220-20251016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20251016160804/https://www.irobot.com/en_US/roomba-plus-505-combo-robot-plus-autowash-dock/N185220.html
+  irobot-wayback-n285020-20260707:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260707155255/https://www.irobot.com/en_US/roomba-plus-515-combo-robot-plus-autowash-dock/N285020.html
+  irobot-wayback-q011020-20241219:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241219164711/https://www.irobot.com/en_US/roomba-vac-essential-robot/Q011020.html
+  irobot-wayback-q311020-20251016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20251016124341/https://www.irobot.com/en_US/roomba-104-vac-robot-%28charge-only-version%29/Q311020.html
+  irobot-wayback-r614020-20220526:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220526075851/https://www.irobot.com/en_US/roomba-vacuuming/robot-vacuum-irobot-roomba-614/R614020.html
+  irobot-wayback-r671020-20241211:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241211200218/https://www.irobot.com/en_US/roomba-vacuuming/robot-vacuum-irobot-roomba-671/R671020.html
+  irobot-wayback-r675020-20241009:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241009200604/https://www.irobot.com/en_US/roomba-vacuuming/robot-vacuum-irobot-roomba-675/R675020.html
+  irobot-wayback-r692020-20250302:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250302210119/https://www.irobot.com/en_US/roomba-vacuuming-robot-vacuum-irobot-roomba-69-2020/R692020.html
+  irobot-wayback-r694020-20250123:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250123002057/https://www.irobot.com/en_US/roomba-vacuuming-robot-vacuum-irobot-roomba-69-4020/R694020.html
+  irobot-wayback-s450020-20170108:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20170108194216/http://store.irobot.com/default/scooba-floor-scrubbing/irobot-scooba-450/S450020.html
+  irobot-wayback-s915020-20220526:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220526075045/https://www.irobot.com/en_US/roomba-vacuuming-robot-vacuum-irobot-roomba-s9-9150/S915020.html
+  irobot-wayback-s955020-20241207:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241207180146/https://www.irobot.com/en_US/roomba-vacuuming/robot-vacuum-irobot-roomba-s9-plus/S955020.html
+  irobot-wayback-v185020-20260903:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260903003742/https://www.irobot.com/en_US/roomba-plus-678-combo-robot-plus-autowash-dock/V185020.html
+  irobot-wayback-w155020-20250423:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250423202907/https://www.irobot.com/en_US/roomba-max-705-vac-robot-plus-autoempty-dock/W155020.html
+  irobot-wayback-w155220-20250614:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250614074516/https://www.irobot.com/en_US/roomba-max-705-vac-robot-plus-autoempty-dock/W155220.html
+  irobot-wayback-w255220-20261013:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20261013180203/https://www.irobot.com/en_US/roomba-max-715-vac-robot-plus-autoempty-dock/W255220.html
+  irobot-wayback-x085020-20250103:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250103064940/https://www.irobot.com/en_US/roomba-combo-10-max-robot-with-autowash-dock/X085020.html
+  irobot-wayback-x184020-20260731:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260731031300/https://www.irobot.com/en_US/roomba-max-705x-combo-robot-vacuum-and-mop-with-autowash-dock/X184020.html
+  irobot-wayback-x185020-20250826:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250826173136/https://www.irobot.com/en_US/roomba-max-705-combo-robot-plus-autowash-dock/X185020.html
+  irobot-wayback-x185220-20251007:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20251007235617/https://www.irobot.com/en_US/roomba-max-705-combo-robot-plus-autowash-dock/X185220.html
+  irobot-wayback-x186020-20260413:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260413074255/https://www.irobot.com/en_US/roomba-max-707-combo-robot-plus-autowash-dock/X186020.html
+  irobot-wayback-y011020-20240717:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20240717154645/https://www.irobot.com/en_US/roomba-combo-essential-robot/Y011020.html
+  irobot-wayback-y013420-20250224:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250224120339/https://www.irobot.com/en_US/roomba-combo-essential-robot/Y013420.html
+  irobot-wayback-y014020-20241227:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20241227124846/https://www.irobot.com/en_US/roomba-combo-essential-robot/Y014020.html
+  irobot-wayback-y054020-20250123:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20250123140055/https://www.irobot.com/en_US/roomba-combo-2-essential-robot-plus-autoempty-dock/Y054020.html
+  irobot-wayback-y351020-20251016:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20251016130406/https://www.irobot.com/en_US/roomba-104-combo-robot-plus-autoempty-dock/Y351020.html
+  irobot-wayback-y351420-20260413:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260413075209/https://www.irobot.com/en_US/roomba-105-combo-robot-plus-autoempty-dock/Y351420.html
+  irobot-wayback-y352020-20260413:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260413074157/https://www.irobot.com/en_US/irobot-roomba-105x-combo-robot-vacuum-and-mop-plus-autoempty-dock/Y352020.html
+  irobot-wayback-y416020-20260928:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260928200007/https://www.irobot.com/en_US/roomba-115x-combo-robot/Y416020.html
+  irobot-wayback-z185020-20260903:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20260903003728/https://www.irobot.com/en_US/roomba-max-875-combo-robot-plus-autowash-dock/Z185020.html
+  wp-roomba:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Roomba
+  botbay-irobot-compatibility-20261106:
+    kind: review_site
+    era: historic
+    url: https://botbay.ca/irobot
+  irobot-homesupport-braava-features-26549:
+    kind: maker_document
+    era: historic
+    url: https://homesupport.irobot.com/articles/en_US/Knowledge/26549
+  irobot-homesupport-owners-guides-843:
+    kind: maker_document
+    era: historic
+    url: https://homesupport.irobot.com/articles/en_US/Knowledge/843
+  irobot-homesupport-owners-guides-844:
+    kind: maker_document
+    era: historic
+    url: https://homesupport.irobot.com/articles/en_US/Knowledge/844
+  irobot-homesupport-roomba-features-163:
+    kind: maker_document
+    era: historic
+    url: https://homesupport.irobot.com/articles/en_US/Knowledge/163
+  irobot-manua-ls-robot-vacuum-cleaners:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/robot-vacuum-cleaners/irobot
+  irobot-homesupport-braava-features-26549-20261109:
+    kind: maker_document
+    era: historic
+    url: https://homesupport.irobot.com/articles/en_US/Knowledge/26549
+  irobot-homesupport-owners-guides-843-20261109:
+    kind: maker_document
+    era: historic
+    url: https://homesupport.irobot.com/articles/en_US/Knowledge/843
+  irobot-homesupport-roomba-features-163-20261109:
+    kind: maker_document
+    era: historic
+    url: https://homesupport.irobot.com/articles/en_US/Knowledge/163
+  irobot-wayback-h121020-20220526:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20220526090401id_/https://www.irobot.com/en_US/irobot-h1-handheld-vacuum/H121020.html
+  irobot-manua-ls-vacuum-cleaners:
+    kind: manual_library
+    era: historic
+    url: https://www.manua.ls/vacuum-cleaners/irobot
+  irobot-roomba-intelligent-floorvac-press-20261106:
+    kind: maker_document
+    era: historic
+    url: https://media.irobot.com/2002-09-18-iRobot-Introduces-Roomba-Intelligent-FloorVac-The-First-Automatic-Floor-Cleaner-In-The-U-S
+  irobot-wayback-r680020-20180730:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20180730051647/http://store.irobot.com/default/irobot-site-catalog-na/irobot-roomba-680/R680020.html
+  irobot-wayback-r981020-20210104:
+    kind: archive_snapshot
+    era: historic
+    url: https://web.archive.org/web/20210104225809/https://store.irobot.com/default/irobot-site-catalog-na/irobot-roomba-981/R981020.html
+  wp-pt-roomba-20261106:
+    kind: encyclopedia
+    era: historic
+    url: https://pt.wikipedia.org/wiki/Roomba
+  wp-roomba-20261106:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Roomba
+  wp-scooba-20261106:
+    kind: encyclopedia
+    era: historic
+    url: https://en.wikipedia.org/wiki/Scooba_(brand)
+  irobot-ia-4105-20261113:
+    kind: archive_snapshot
+    era: historic
+    url: https://archive.org/details/manualsbase-id-462960
+  irobot-ia-4105-ocr-20261113:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualsbase-id-462960/462960_djvu.txt
+  irobot-de-y414040-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.irobot.de/de_DE/roomba-115-combo/Y414040.html
+  irobot-de-y414240-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.irobot.de/de_DE/roomba-115-combo/Y414240.html
+  irobot-de-y454040-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.irobot.de/de_DE/roomba-115-combo-autoempty/Y454040.html
+  irobot-de-y454240-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.irobot.de/de_DE/roomba-115-combo-autoempty/Y454240.html
+  irobot-de-v184040-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.irobot.de/de_DE/roomba-plus-615-combo/V184040.html
+  irobot-fr-i455840-20261118:
+    kind: maker_document
+    era: current
+    url: https://www.irobot.fr/fr_FR/irobot-roomba-i4/I455840.html
+  irobot-amazon-roomba-20261118:
+    kind: retailer_listing
+    era: current
+    url: https://www.amazon.com/s?k=irobot+roomba
+  irobot-ia-775-04-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-7116475/7116475_djvu.txt
+  irobot-ia-785-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-6375533/6375533_djvu.txt
+  irobot-ia-786p-ocr-20261118:
+    kind: manual_library
+    era: historic
+    url: https://archive.org/download/manualzilla-id-6377259/6377259_djvu.txt
+families:
+- family: Original Roomba, Pro / Pro Elite, Discovery, 400 series, Dirt Dog
+  status: historic
+  models:
+  - model: Roomba 416
+    name: iRobot Roomba 416
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Roomba 400
+    name: iRobot Roomba 400
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Roomba 435
+    name: iRobot Roomba 435
+    src: irobot-wayback-list-store-cat-2501652-20100305
+  - model: Roomba Pro
+    name: iRobot Roomba Pro
+    src: wp-roomba
+  - model: Roomba Pro Elite
+    name: iRobot Roomba Pro Elite
+    src: wp-roomba
+  - model: Roomba Discovery
+    name: iRobot Roomba Discovery
+    src: wp-roomba
+  - model: Dirt Dog
+    name: iRobot Roomba Dirt Dog
+    src: wp-roomba
+  - model: Model 401
+    name: iRobot Roomba Model 401
+    src: wp-roomba
+  - model: '4105'
+    name: iRobot Roomba 4105
+    src: irobot-ia-4105-ocr-20261113
+- family: 500 series
+  status: historic
+  models:
+  - model: Roomba 580
+    name: iRobot Roomba 580
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Roomba 570
+    name: iRobot Roomba 570
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Roomba 560
+    name: iRobot Roomba 560
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Roomba 530
+    name: iRobot Roomba 530
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Roomba 510
+    name: iRobot Roomba 510
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Roomba 562
+    name: iRobot Roomba 562 Pet Series
+    src: irobot-wayback-list-store-cat-2501652-20100305
+  - model: Roomba 532
+    name: iRobot Roomba 532 Pet Series
+    src: irobot-wayback-list-store-cat-2501652-20100305
+- family: 600 series
+  status: historic
+  models:
+  - model: R614020
+    name: iRobot Roomba 614 Robot Vacuum R614020
+    src: irobot-wayback-r614020-20220526
+  - model: R671020
+    name: iRobot Roomba 671 R671020
+    src: irobot-wayback-r671020-20241211
+  - model: R675020
+    name: iRobot Roomba 675 Robot Vacuum R675020
+    src: irobot-wayback-r675020-20241009
+  - model: R692020
+    name: iRobot Roomba 692 Robot Vacuum R692020
+    src: irobot-wayback-r692020-20250302
+  - model: R694020
+    name: iRobot Roomba 694 Robot Vacuum R694020
+    src: irobot-wayback-r694020-20250123
+  - model: Roomba 610
+    name: iRobot Roomba 610 Professional Series
+    src: irobot-wayback-list-store-cat-2501652-20100305
+  - model: Roomba 650
+    name: iRobot Roomba 650
+    src: irobot-wayback-list-store-cat-2501652-20130106
+  - model: Roomba 630
+    name: iRobot Roomba 630
+    src: irobot-wayback-list-store-cat-2501652-20130106
+  - model: Roomba 690
+    name: iRobot Roomba 690
+    src: irobot-wayback-list-roomba-20171231
+- family: 700 series
+  status: historic
+  models:
+  - model: Roomba 780
+    name: iRobot Roomba 780
+    src: irobot-wayback-list-store-cat-2501652-20111229
+  - model: Roomba 770
+    name: iRobot Roomba 770
+    src: irobot-wayback-list-store-cat-2501652-20111229
+  - model: Roomba 760
+    name: iRobot Roomba 760
+    src: irobot-wayback-list-store-cat-2501652-20111229
+  - model: Roomba 790
+    name: iRobot Roomba 790
+    src: irobot-wayback-list-store-cat-2501652-20130106
+  - model: 775.04
+    name: iRobot Roomba 775.04
+    src: irobot-ia-775-04-ocr-20261118
+  - model: '785'
+    name: iRobot Roomba 785
+    src: irobot-ia-785-ocr-20261118
+  - model: 786p
+    name: iRobot Roomba 786p
+    src: irobot-ia-786p-ocr-20261118
+- family: 800 series
+  status: historic
+  models:
+  - model: Roomba 880
+    name: iRobot Roomba 880
+    src: irobot-wayback-list-store-cat-2501652-20150103
+  - model: Roomba 870
+    name: iRobot Roomba 870
+    src: irobot-wayback-list-store-cat-2501652-20150103
+  - model: Roomba 890
+    name: iRobot Roomba 890
+    src: irobot-wayback-list-roomba-20171231
+  - model: '805'
+    name: iRobot Roomba 805
+    src: wp-roomba
+- family: 900 series
+  status: historic
+  models:
+  - model: Roomba 980
+    name: iRobot Roomba 980
+    src: irobot-wayback-list-store-cat-2501652-20151230
+  - model: Roomba 960
+    name: iRobot Roomba 960
+    src: irobot-wayback-list-roomba-20171231
+- family: e series
+  status: historic
+  models:
+  - model: Roomba e5
+    name: iRobot Roomba e5
+    src: irobot-wayback-list-e-series-20191207
+  - model: e6
+    name: iRobot Roomba e6
+    src: wp-roomba
+- family: i series and Combo i
+  status: historic
+  models:
+  - model: I115820
+    name: iRobot Roomba i1 EVO Robot Vacuum I115820
+    src: irobot-wayback-i115820-20260714
+  - model: I315020
+    name: iRobot Roomba i3 EVO Robot Vacuum I315020
+    src: irobot-wayback-i315020-20241230
+  - model: I355020
+    name: iRobot Roomba i3+ EVO Self-Emptying Robot Vacuum I355020
+    src: irobot-wayback-i355020-20241108
+  - model: I355420
+    name: iRobot Roomba i3+ Self-Emptying Robot Vacuum I355420
+    src: irobot-wayback-i355420-20250827
+  - model: I357420
+    name: iRobot Roomba Combo i3+ (3574) Self-Emptying Robot Vacuum & Mop I357420
+    src: irobot-wayback-i357420-20240916
+  - model: I415020
+    name: iRobot Roomba i4 Robot Vacuum I415020
+    src: irobot-wayback-i415020-20241209
+  - model: I455840
+    name: iRobot Roomba i4+ I455840
+    src: irobot-fr-i455840-20261118
+  - model: I517020
+    name: iRobot Roomba Combo i5 Robot Vacuum and Mop I517020
+    src: irobot-wayback-i517020-20250123
+  - model: I555020
+    name: iRobot Roomba i5+ Self-Emptying Robot Vacuum I555020
+    src: irobot-wayback-i555020-20250109
+  - model: I555620
+    name: iRobot Roomba i5+ Self-Emptying Robot Vacuum I555620
+    src: irobot-wayback-i555620-20250121
+  - model: I557020
+    name: iRobot Roomba Combo i5+ Self-Emptying Robot Vacuum and Mop I557020
+    src: irobot-wayback-i557020-20241209
+  - model: I715020
+    name: iRobot Roomba i7 Robot Vacuum I715020
+    src: irobot-wayback-i715020-20220625
+  - model: I755020
+    name: iRobot Roomba i7+ Self-Emptying Robot Vacuum I755020
+    src: irobot-wayback-i755020-20220628
+  - model: I855020
+    name: iRobot Roomba i8+ Self-Emptying Robot Vacuum I855020
+    src: irobot-wayback-i855020-20250123
+  - model: i1
+    name: iRobot Roomba i1
+    src: wp-roomba
+  - model: i5
+    name: iRobot Roomba i5
+    src: wp-roomba
+- family: s series
+  status: historic
+  models:
+  - model: S915020
+    name: iRobot Roomba s9 Robot Vacuum S915020
+    src: irobot-wayback-s915020-20220526
+  - model: S955020
+    name: iRobot Roomba s9+ Self-Emptying Robot Vacuum S955020
+    src: irobot-wayback-s955020-20241207
+- family: j series and Combo j
+  status: historic
+  models:
+  - model: C955020
+    name: iRobot Roomba Combo j9+ Robot + AutoEmpty Dock C955020
+    src: irobot-wayback-c955020-20250612
+  - model: C975020
+    name: iRobot Roomba Combo j9+ Auto-Fill Robot Vacuum and Mop C975020
+    src: irobot-wayback-c975020-20241217
+  - model: J557020
+    name: iRobot Roomba Combo j5+ Self-Emptying Robot Vacuum and Mop J557020
+    src: irobot-wayback-j557020-20241119
+  - model: J655020
+    name: iRobot Roomba j6+ Self-Emptying Robot Vacuum J655020
+    src: irobot-wayback-j655020-20250512
+  - model: J655820
+    name: iRobot Roomba j6+ Vac Robot + AutoEmpty Dock J655820
+    src: irobot-wayback-j655820-20250614
+  - model: J715020
+    name: iRobot Roomba j7 Robot Vacuum J715020
+    src: irobot-wayback-j715020-20241227
+  - model: J755020
+    name: iRobot Roomba j7+ Self-Emptying Robot Vacuum J755020
+    src: irobot-wayback-j755020-20241217
+  - model: J755030
+    name: iRobot Roomba j7+ Self-Emptying Robot Vacuum J755030
+    src: irobot-wayback-j755030-20250607
+  - model: J957820
+    name: iRobot Roomba Combo j8 Enhanced + AutoEmpty dock J957820
+    src: irobot-wayback-j957820-20250614
+  - model: j8+
+    name: iRobot Roomba j8+
+    src: wp-roomba
+- family: Combo r1 / Essential / Combo 10 Max
+  status: historic
+  models:
+  - model: Q011020
+    name: iRobot Roomba Vac Essential Robot Q011020
+    src: irobot-wayback-q011020-20241219
+  - model: X085020
+    name: iRobot Roomba Combo 10 Max robot + AutoWash dock X085020
+    src: irobot-wayback-x085020-20250103
+  - model: Y011020
+    name: iRobot Roomba Combo Essential Robot Y011020
+    src: irobot-wayback-y011020-20240717
+  - model: Y013420
+    name: iRobot Roomba Combo Essential Robot Y013420
+    src: irobot-wayback-y013420-20250224
+  - model: Y014020
+    name: iRobot Roomba Combo Essential Robot Y014020
+    src: irobot-wayback-y014020-20241227
+  - model: Y054020
+    name: iRobot Roomba Combo 2 Essential robot + AutoEmpty dock Y054020
+    src: irobot-wayback-y054020-20250123
+  - model: r1
+    name: iRobot Roomba Combo r1
+    src: wp-roomba
+- family: 2025+ numbered line (Roomba 104/105/115/205/1020/2020, Plus 4xx/5xx/6xx, Max 7xx/8xx)
+  status: both
+  models:
+  - model: G181020
+    name: iRobot Roomba Plus 405 (G181) Combo robot + AutoWash dock G181020
+    src: irobot-wayback-g181020-20251016
+  - model: G181220
+    name: iRobot Roomba Plus 4020 Combo robot + AutoWash dock G181220
+    src: irobot-wayback-g181220-20260731
+  - model: G185020
+    name: iRobot Roomba Plus 405 Combo robot + AutoWash dock G185020
+    src: irobot-wayback-g185020-20250319
+  - model: G185220
+    name: iRobot Roomba Plus 405 Combo robot + AutoWash dock G185220
+    src: irobot-wayback-g185220-20250811
+  - model: G284020
+    name: iRobot Roomba Plus 415X Combo robot + AutoWash dock G284020
+    src: irobot-wayback-g284020-20260623
+  - model: K151020
+    name: iRobot Roomba Plus 504 Vac Robot + AutoEmpty dock K151020
+    src: irobot-wayback-k151020-20251016
+  - model: L111020
+    name: iRobot Roomba 2020 DustCompactor Combo Robot Vacuum & Mop L111020
+    src: irobot-wayback-l111020-20260830
+  - model: L124020
+    name: iRobot Roomba 205 DustCompactor Combo Robot L124020
+    src: irobot-wayback-l124020-20250328
+  - model: N184020
+    name: iRobot Roomba Plus 505X Combo robot + AutoWash dock N184020
+    src: irobot-wayback-n184020-20260731
+  - model: N185020
+    name: iRobot Roomba Plus 505 Combo robot + AutoWash dock N185020
+    src: irobot-wayback-n185020-20250429
+  - model: N185220
+    name: iRobot Roomba Plus 505 Combo robot + AutoWash dock N185220
+    src: irobot-wayback-n185220-20251016
+  - model: N285020
+    name: iRobot Roomba Plus 515 Combo robot + AutoWash dock N285020
+    src: irobot-wayback-n285020-20260707
+  - model: Q311020
+    name: iRobot Roomba 104 Vac Robot (Charge-only version) Q311020
+    src: irobot-wayback-q311020-20251016
+  - model: V185020
+    name: iRobot Roomba Plus 678 Combo robot + AutoWash dock V185020
+    src: irobot-wayback-v185020-20260903
+  - model: W155020
+    name: iRobot Roomba Max 705 Vac robot + AutoEmpty dock W155020
+    src: irobot-wayback-w155020-20250423
+  - model: W155220
+    name: iRobot Roomba Max 705 Vac robot + AutoEmpty dock W155220
+    src: irobot-wayback-w155220-20250614
+  - model: W255220
+    name: iRobot Roomba Max 715 Vac Robot + AutoEmpty Dock W255220
+    src: irobot-wayback-w255220-20261013
+  - model: X184020
+    name: iRobot Roomba Max 705X Combo Robot Vacuum & Mop with AutoWash Dock X184020
+    src: irobot-wayback-x184020-20260731
+  - model: X185020
+    name: iRobot Roomba Max 705 Combo robot + AutoWash dock X185020
+    src: irobot-wayback-x185020-20250826
+  - model: X185220
+    name: iRobot Roomba Max 705 Combo robot + AutoWash dock X185220
+    src: irobot-wayback-x185220-20251007
+  - model: X186020
+    name: iRobot Roomba Max 707 Combo robot + AutoWash dock X186020
+    src: irobot-wayback-x186020-20260413
+  - model: Y351020
+    name: iRobot Roomba 104 Combo robot + AutoEmpty dock Y351020
+    src: irobot-wayback-y351020-20251016
+  - model: Y351420
+    name: iRobot Roomba 105 Combo Robot + AutoEmpty dock Y351420
+    src: irobot-wayback-y351420-20260413
+  - model: Y352020
+    name: iRobot Roomba 105X Combo Robot Vacuum & Mop + AutoEmpty Dock Y352020
+    src: irobot-wayback-y352020-20260413
+  - model: Y416020
+    name: iRobot Roomba 115X Combo Robot Y416020
+    src: irobot-wayback-y416020-20260928
+  - model: Z185020
+    name: iRobot Roomba Max 875 Combo robot + AutoWash dock Z185020
+    src: irobot-wayback-z185020-20260903
+  - model: Y311420
+    name: iRobot Roomba 1020 Combo Robot Vacuum & Mop Y311420
+    src: irobot-bestbuy-search-irobot-roomba
+  - model: Y414040
+    name: iRobot Roomba 115 Combo Robot Y414040
+    src: irobot-de-y414040-20261118
+  - model: Y414240
+    name: iRobot Roomba 115 Combo Robot Y414240
+    src: irobot-de-y414240-20261118
+  - model: Y454040
+    name: iRobot Roomba 115 Combo Robot + AutoEmpty Dock Y454040
+    src: irobot-de-y454040-20261118
+  - model: Y454240
+    name: iRobot Roomba 115 Combo Robot + AutoEmpty Dock Y454240
+    src: irobot-de-y454240-20261118
+  - model: V184040
+    name: iRobot Roomba Plus 615 Combo Robot + Wash Only Dock V184040
+    src: irobot-de-v184040-20261118
+  - model: 715X
+    name: iRobot Roomba Max 715X
+    src: irobot-amazon-roomba-20261118
+- family: Braava / Braava jet (robot mops)
+  status: historic
+  models:
+  - model: B380020
+    name: iRobot Braava 380t Robot Mop B380020
+    src: irobot-wayback-b380020-20220526
+  - model: M611020
+    name: iRobot Braava jet m6 Robot Mop M611020
+    src: irobot-wayback-m611020-20241225
+  - model: M611220
+    name: iRobot Braava jet m6 Robot Mop M611220
+    src: irobot-wayback-m611220-20250123
+  - model: M611320
+    name: iRobot Braava jet m6 Robot Mop M611320
+    src: irobot-wayback-m611320-20250123
+  - model: Braava jet 240
+    name: iRobot Braava jet 240
+    src: irobot-wayback-list-e-series-20191207
+- family: Scooba (floor-washing robots)
+  status: historic
+  models:
+  - model: S450020
+    name: iRobot Scooba 450 S450020
+    src: irobot-wayback-s450020-20170108
+  - model: Scooba 380
+    name: iRobot Scooba 380
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Scooba 350
+    name: iRobot Scooba 350
+    src: irobot-wayback-list-store-cat-2501652-20071231
+  - model: Scooba 330
+    name: iRobot Scooba 330
+    src: irobot-wayback-list-store-cat-2174932-20100726
+  - model: Scooba 390
+    name: iRobot Scooba 390
+    src: irobot-wayback-list-store-cat-2174932-20130122
+  - model: Scooba 230
+    name: iRobot Scooba 230
+    src: irobot-wayback-list-store-cat-2174932-20130122
+- family: Looj (gutter-cleaning robots)
+  status: historic
+  models:
+  - model: Looj 155
+    name: iRobot Looj 155
+    src: irobot-wayback-list-store-cat-2878870-20110901
+  - model: Looj 135
+    name: iRobot Looj 135
+    src: irobot-wayback-list-store-cat-2878870-20110901
+  - model: Looj 125
+    name: iRobot Looj 125
+    src: irobot-wayback-list-store-cat-2878870-20110901
+  - model: Looj 330
+    name: iRobot Looj 330
+    src: irobot-wayback-list-store-cat-2878870-20131123
+- family: Other
+  status: historic
+  models:
+  - model: H115220
+    name: iRobot Roomba Electro Plus H115220
+    src: irobot-wayback-h115220-20260912
+
+- family: Coverage 2 discovery (OEM support, Wayback, Manua.ls, Wikipedia, enthusiast)
+  status: historic
+  models:
+  - model: Braava 320
+    name: iRobot Braava 320
+    src: irobot-homesupport-braava-features-26549
+  - model: Braava 380
+    name: iRobot Braava 380
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Braava 390T
+    name: iRobot Braava 390T
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Braava jet 250
+    name: iRobot Braava jet 250
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Braava M6138
+    name: iRobot Braava M6138
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba Combo i8+
+    name: iRobot Roomba Combo i8+
+    src: irobot-homesupport-owners-guides-843
+  - model: R680020
+    name: iRobot Roomba 680 Robot Vacuum R680020
+    src: irobot-wayback-r680020-20180730
+  - model: R981020
+    name: iRobot Roomba 981 Robot Vacuum R981020
+    src: irobot-wayback-r981020-20210104
+  - model: Roomba 2.1
+    name: iRobot Roomba 2.1
+    src: wp-pt-roomba-20261106
+  - model: Roomba 410
+    name: iRobot Roomba 410
+    src: botbay-irobot-compatibility-20261106
+  - model: Roomba 415
+    name: iRobot Roomba 415
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 420
+    name: iRobot Roomba 420
+    src: botbay-irobot-compatibility-20261106
+  - model: Roomba 425
+    name: iRobot Roomba 425
+    src: botbay-irobot-compatibility-20261106
+  - model: Roomba 440
+    name: iRobot Roomba 440
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 511
+    name: iRobot Roomba 511
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 520
+    name: iRobot Roomba 520
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 521
+    name: iRobot Roomba 521
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 525
+    name: iRobot Roomba 525
+    src: botbay-irobot-compatibility-20261106
+  - model: Roomba 531
+    name: iRobot Roomba 531
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 533
+    name: iRobot Roomba 533
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 534
+    name: iRobot Roomba 534
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 535
+    name: iRobot Roomba 535
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 536
+    name: iRobot Roomba 536
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 540
+    name: iRobot Roomba 540
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 541
+    name: iRobot Roomba 541
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 550
+    name: iRobot Roomba 550
+    src: irobot-homesupport-roomba-features-163
+  - model: Roomba 551
+    name: iRobot Roomba 551
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 555
+    name: iRobot Roomba 555
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 561
+    name: iRobot Roomba 561
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 563
+    name: iRobot Roomba 563
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 564
+    name: iRobot Roomba 564
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 565
+    name: iRobot Roomba 565
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 571
+    name: iRobot Roomba 571
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 572
+    name: iRobot Roomba 572
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 581
+    name: iRobot Roomba 581
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 604
+    name: iRobot Roomba 604
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 605
+    name: iRobot Roomba 605
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba 606
+    name: iRobot Roomba 606
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 611
+    name: iRobot Roomba 611
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 612
+    name: iRobot Roomba 612
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 615
+    name: iRobot Roomba 615
+    src: irobot-homesupport-roomba-features-163
+  - model: Roomba 616
+    name: iRobot Roomba 616
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 618
+    name: iRobot Roomba 618
+    src: irobot-homesupport-roomba-features-163
+  - model: Roomba 620
+    name: iRobot Roomba 620
+    src: irobot-homesupport-owners-guides-844
+  - model: Roomba 621
+    name: iRobot Roomba 621
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 637
+    name: iRobot Roomba 637
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba 651
+    name: iRobot Roomba 651
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 660
+    name: iRobot Roomba 660
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba 670
+    name: iRobot Roomba 670
+    src: irobot-homesupport-roomba-features-163
+  - model: Roomba 676
+    name: iRobot Roomba 676
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 695
+    name: iRobot Roomba 695
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 698
+    name: iRobot Roomba 698
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba 774
+    name: iRobot Roomba 774
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 776
+    name: iRobot Roomba 776
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 860
+    name: iRobot Roomba 860
+    src: irobot-homesupport-owners-guides-844
+  - model: Roomba 866
+    name: iRobot Roomba 866
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 886
+    name: iRobot Roomba 886
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 895
+    name: iRobot Roomba 895
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba 896
+    name: iRobot Roomba 896
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 965
+    name: iRobot Roomba 965
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba 966
+    name: iRobot Roomba 966
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba 976
+    name: iRobot Roomba 976
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Roomba Combo 675
+    name: iRobot Roomba Combo 675
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba Discovery SE
+    name: iRobot Roomba Discovery SE
+    src: wp-pt-roomba-20261106
+  - model: Roomba i2
+    name: iRobot Roomba i2
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba i8
+    name: iRobot Roomba i8
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Intelligent FloorVac
+    name: iRobot Roomba Intelligent FloorVac (original)
+    src: irobot-roomba-intelligent-floorvac-press-20261106
+  - model: Roomba j5
+    name: iRobot Roomba j5
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba j6
+    name: iRobot Roomba j6
+    src: irobot-homesupport-owners-guides-843
+  - model: Roomba j9
+    name: iRobot Roomba j9
+    src: irobot-homesupport-owners-guides-843
+  - model: Roomba Max 706
+    name: iRobot Roomba Max 706
+    src: irobot-manua-ls-robot-vacuum-cleaners
+  - model: Roomba Mini
+    name: iRobot Roomba Mini
+    src: irobot-homesupport-roomba-features-163
+  - model: Roomba Pink Ribbon Edition
+    name: iRobot Roomba Pink Ribbon Edition
+    src: wp-pt-roomba-20261106
+  - model: Roomba Red
+    name: iRobot Roomba Red
+    src: wp-pt-roomba-20261106
+  - model: Roomba Sage
+    name: iRobot Roomba Sage
+    src: wp-pt-roomba-20261106
+  - model: Roomba Scheduler
+    name: iRobot Roomba Scheduler
+    src: wp-pt-roomba-20261106
+  - model: Roomba Vac 2 Essential
+    name: iRobot Roomba Vac 2 Essential
+    src: irobot-homesupport-owners-guides-843
+  - model: Scooba 385
+    name: iRobot Scooba 385
+    src: irobot-manua-ls-vacuum-cleaners
+  - model: Scooba 5800
+    name: iRobot Scooba 5800
+    src: wp-scooba-20261106
+  - model: Scooba 5900
+    name: iRobot Scooba 5900
+    src: wp-scooba-20261106
+
+- family: Coverage 3 discovery (OEM support recapture, Wayback H1, Manua.ls)
+  status: historic
+  models:
+  - model: H121020
+    name: iRobot H1 Handheld Vacuum H121020
+    src: irobot-wayback-h121020-20220526
+  - model: Roomba Combo j7
+    name: iRobot Roomba Combo j7
+    src: irobot-homesupport-owners-guides-843-20261109
+  - model: Mint 5200
+    name: iRobot Mint 5200
+    src: irobot-homesupport-braava-features-26549-20261109
+  - model: '585'
+    name: iRobot Roomba 585
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '595'
+    name: iRobot Roomba 595
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '635'
+    name: iRobot Roomba 635
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '640'
+    name: iRobot Roomba 640
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '645'
+    name: iRobot Roomba 645
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '652'
+    name: iRobot Roomba 652
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '655'
+    name: iRobot Roomba 655
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '665'
+    name: iRobot Roomba 665
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '677'
+    name: iRobot Roomba 677
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '685'
+    name: iRobot Roomba 685
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '801'
+    name: iRobot Roomba 801
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '850'
+    name: iRobot Roomba 850
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '877'
+    name: iRobot Roomba 877
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '891'
+    name: iRobot Roomba 891
+    src: irobot-homesupport-roomba-features-163-20261109
+  - model: '985'
+    name: iRobot Roomba 985
+    src: irobot-homesupport-roomba-features-163-20261109
+  unconfirmed:
+  - 'B240020 (Wayback Item # on the Braava jet 240 product page; not filed as a second machine vs existing irobot-braava-jet-240)'
+  - C755020 (Wayback SKU vs existing Combo j7+ RCA-Y1; unresolved, not aliased)
+  - J517020 (Wayback SKU vs existing Combo j5 RVE-Y1; unresolved, not aliased)
+  - e613420 / e619820 / e6198 vs existing Roomba e6 (unresolved recode/colour, not aliased)
+  - R870020 vs existing Roomba 870 (SKU vs named page; unresolved, not aliased)
+  - named i3 / i4 / i7 / s9 / j7 vs existing SKU pages I315020 / I415020 / I715020 / S915020 / J715020 (unresolved, not aliased)
+  - series owner's guides Roomba 500 / 600 / 700 / 800 / 900 and Scooba 300 / 400 (family manuals, not distinct SKUs)
+  - series owner's guides Braava 300 (family manuals, not distinct SKUs)
+  - Discovery 4210 / 4220 / 5210 / 5105 vs Discovery / 400-series pages (unresolved, not aliased)
+  - Roomba 2 vs existing Roomba 2.1 (unresolved, not aliased)
+  - Roomba 106 in a 105/104/106 Combo slash family (not a proven distinct machine)
+  - Roomba 405 / 505 historic 400/500-series names vs 2025 Plus/Max 405/505 line (name collision held)
+  - A201520 / P101520 Aeris air purifiers (out of scope)
+  - L274122 warranty SKU (not a whole machine)
+  - Mirra 530 pool robot (out of scope)
+  - Looj gutter robots (out of scope unless a vacuum)
+  - Create / Terra mower / Scooba Virtual Wall accessory (out of scope)
+  - IA manualsbase-id-461011 item title prints 4110; OCR prints Model 4100 (unresolved vs Roomba 410 / 4105 / Red, not filed)
+  - IA Model 4230 vs Scheduler / 400-series pages (unresolved, not aliased)
+  - Roomba 110 / 119 / 1110 Combo (IA OCR range heading, not one appliance; no per-model pages to attach the guide to)
+  - F155440 / F155640 vs existing named Roomba Mini (SKU vs named page; unresolved, not aliased)
+  - C715640 vs existing Combo j7 (SKU vs named page; unresolved, not aliased)
+  - X188040 vs existing named Roomba Max 706 (SKU vs named page; unresolved, not aliased)
+  - L121040 / L121240 vs existing L124020 205 DustCompactor Combo (regional/colour recode; unresolved, not aliased)
+  - Verro swimming-pool robots (IA titles; out of scope)

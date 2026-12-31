@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: karcher-1-394-101-0
+brand: karcher
+name: Kärcher BV 111 1.394-101.0
+model_number:
+  v: 1.394-101.0
+  src: karcher-pi-13941010-20261211
+  loc: line 24
+  quote: Order no.                                          1.394-101.0
+  conf: high
+type: backpack
+type_basis:
+  v: backpack
+  src: karcher-pi-13941010-20261211
+  loc: lines 24 and 2
+  quote: Order no.                                          1.394-101.0
+  conf: high
+family: karcher-1-394-101-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-no-13941010
+- karcher-pi-13941010-20261211
+specs:
+  motor_power_w:
+    v: '1100'
+    unit: W
+    src: karcher-pi-13941010-20261211
+    loc: line 29
+    quote: Max. rated input power                W            max. 1100
+    conf: high
+    note: "Maximum."
+  sound_dba:
+    v: '66'
+    unit: dBA
+    src: karcher-pi-13941010-20261211
+    loc: line 32
+    quote: Sound pressure level                  dB(A)        66
+    conf: high
+  weight_kg:
+    v: '6.8'
+    unit: kg
+    src: karcher-pi-13941010-20261211
+    loc: line 33
+    quote: Weight                                kg           6.8
+    conf: high
+  dimensions:
+    v: 230 × 480 × 390
+    unit: mm
+    src: karcher-pi-13941010-20261211
+    loc: line 34
+    quote: Dimensions (L × W × H)                mm           230 × 480 × 390
+    conf: high
+status: stub
+consumables:
+- kind: filter
+  name: Washable permanent main filter basket
+  part_number:
+    src: karcher-pi-13941010-20261211
+    loc: line 75
+    quote: Permanent main filter basket          1 6.974-003.0       1 piece(s)                                       Nylon, washable.                                              
+    v: 6.974-003.0
+    conf: high

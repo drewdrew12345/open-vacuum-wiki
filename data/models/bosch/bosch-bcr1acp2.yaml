@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: bosch-bcr1acp2
+brand: bosch
+name: Bosch Roxxter BCR1ACP2
+model_number:
+  v: BCR1ACP2
+  src: bosch-bcr1acp2-spec-fr-20261211
+  loc: line 2
+  quote: BCR1ACP2                               génération pour une performance
+  conf: high
+type: robot
+type_basis:
+  v: Aspirateur robot
+  src: bosch-bcr1acp2-spec-fr-20261211
+  loc: lines 2 and 1
+  quote: BCR1ACP2                               génération pour une performance
+  conf: high
+specs:
+  battery:
+    v: Lithium-ion
+    src: bosch-bcr1acp2-spec-fr-20261211
+    loc: line 55
+    quote: '- Batteries Lithium-ion Bosch puissantes et longue durée'
+    conf: high
+  voltage_v:
+    v: 14,4
+    src: bosch-bcr1acp2-spec-fr-20261211
+    loc: line 56
+    quote: '- Voltage : 14,4 V'
+    conf: high
+    unit: V
+  runtime_min:
+    v: '90'
+    src: bosch-bcr1acp2-spec-fr-20261211
+    loc: line 58
+    quote: '- Jusqu''à 90 min d''autonomie'
+    conf: high
+    unit: min
+  bin_capacity:
+    v: 0,8
+    src: bosch-bcr1acp2-spec-fr-20261211
+    loc: line 80
+    quote: '- Capacité du bac : 0,8 l'
+    conf: high
+    unit: l
+sources:
+- bosch-manua-ls-robot-vacuum-cleaners
+- bosch-bcr1acp2-spec-fr-20261211
+status: stub
+family: bosch-bcr1acp2-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: PureAir hygiene filter
+  standard_fit:
+    src: bosch-bcr1acp2-spec-fr-20261211
+    loc: line 75
+    quote: '- Filtre hygiénique PureAir'
+    v: PureAir
+    conf: high

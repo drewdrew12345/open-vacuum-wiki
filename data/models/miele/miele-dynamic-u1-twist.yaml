@@ -1,0 +1,138 @@
+kind: model
+tier: A
+id: miele-dynamic-u1-twist
+brand: miele
+name: Miele Dynamic U1 Twist - SHAE0
+model_number:
+  v: Dynamic U1 Twist
+  src: miele-fs-10015330-20261211
+  loc: p.1
+  quote: Dynamic U1 Twist - SHAE0
+  conf: high
+  note: "US name for the SHAE0 model."
+type: upright
+region: US
+variants:
+- label: Sprint blue
+  number:
+    v: '10015330'
+    src: miele-fs-10015330-20261211
+    loc: line 9
+    quote: '                                         Manufacturer material number                            10015330'
+    conf: high
+  color:
+    v: Sprint blue
+    src: miele-fs-10015330-20261211
+    loc: line 16
+    quote: '                                         Color                                                   Sprint blue'
+    conf: high
+  ean:
+    v: '4002515536629'
+    src: miele-fs-10015330-20261211
+    loc: line 10
+    quote: '                                         EAN number                                              4002515536629'
+    conf: high
+consumables:
+- kind: bag
+  name: U
+  type_code:
+    v: U
+    src: miele-fs-10015330-20261211
+    loc: line 32
+    quote: '  ComfortTwister                         FilterBag type                                          U'
+    conf: high
+  bag_type: miele-u
+  part_number: null
+  interval: null
+- kind: filter
+  name: Exhaust filter fitted as standard
+  type_code: null
+  bag_type: null
+  part_number: null
+  interval: null
+  standard_fit:
+    v: AirClean filter
+    src: miele-fs-10015330-20261211
+    loc: line 35
+    quote: • -                                      Exhaust filter                                          AirClean filter
+    conf: high
+parts:
+- name: Extra-long crevice nozzle
+  category: attachment
+  part_number:
+    v: SFD 10
+    src: miele-fs-10015330-20261211
+    loc: line 49
+    quote: '                                         Extra-long crevice nozzle SFD 10                        •'
+    conf: high
+  notes: "Supplied as standard."
+attachments:
+- name: Upholstery nozzle
+  standard: true
+  ref:
+    src: miele-fs-10015330-20261211
+    loc: line 48
+    quote: '                                         Upholstery nozzle                                       •'
+- name: Dusting brush with natural bristles
+  standard: true
+  ref:
+    src: miele-fs-10015330-20261211
+    loc: line 50
+    quote: '                                         Dusting brush with natural bristles                     •'
+inherit_from_family: false
+sources:
+- miele-fs-10015330
+- miele-fs-10015330-20261118
+- miele-dynamic-u1-manual
+- miele-fs-10015330-20261211
+specs:
+  weight_lb:
+    v: '22'
+    unit: lb
+    src: miele-fs-10015330-20261211
+    loc: line 46
+    quote: '                                         Weight in lbs (kg)                                      22 (9.7)'
+    conf: high
+  weight_kg:
+    v: '9.7'
+    unit: kg
+    src: miele-fs-10015330-20261211
+    loc: line 46
+    quote: '                                         Weight in lbs (kg)                                      22 (9.7)'
+    conf: high
+  cord_length_ft:
+    v: '34'
+    unit: ft
+    src: miele-fs-10015330-20261211
+    loc: line 28
+    quote: '                                         Cord length in ft (m)                                   34 (10.5)'
+    conf: high
+  operating_radius_ft:
+    v: '45'
+    unit: ft
+    src: miele-fs-10015330-20261211
+    loc: line 27
+    quote: '                                         Operating radius in ft (m)                              45 (14)'
+    conf: high
+  filtration:
+    v: 'AirClean filter'
+    src: miele-fs-10015330-20261211
+    loc: line 51
+    quote: '                                         Filter                                                  AirClean filter'
+    conf: high
+status: partial
+type_basis:
+  v: Upright vacuum cleaners
+  conf: high
+  quote: Dynamic U1 Twist - SHAE0
+  src: miele-fs-10015330-20261211
+  loc: lines 1 and 2
+family: miele-dynamic-u1-twist-family
+accuracy: sourced
+aliases:
+- v: SHAE0
+  src: miele-fs-10015330-20261211
+  loc: line 1
+  quote: Dynamic U1 Twist - SHAE0
+  conf: high
+  note: "Product type code for the Dynamic U1 Twist."

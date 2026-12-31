@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: bosch-bbh3k2800
+brand: bosch
+name: Bosch BBH3K2800 Serie 4 Akku-Staubsauger Flexxo Gen2 28Vmax Blau
+model_number:
+  v: BBH3K2800
+  src: bosch-bbh3k2800-spec-fr-20261211
+  loc: line 59
+  quote: BBH3K2800
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbh3k2800-spec-fr-20261211
+  loc: lines 59 and 12
+  quote: BBH3K2800
+  conf: high
+sources:
+- bosch-de-bbh3k2800
+- bosch-bbh3k2800-spec-fr-20261211
+status: stub
+family: bosch-bbh3k2800-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  sound_dba:
+    v: '82'
+    unit: dB
+    conf: high
+    quote: '                                                                                 Niveau sonore: .........................................................82 dB(A) re 1 pW'
+    src: bosch-bbh3k2800-spec-fr-20261211
+    loc: line 34
+    note: "A-weighted sound power level, relative to 1 pW."
+  runtime_min:
+    v: '55'
+    unit: min
+    conf: high
+    quote: '                                                                                 Autonomie maximale2: ..............................................................55 min'
+    src: bosch-bbh3k2800-spec-fr-20261211
+    loc: line 36
+    note: Maximum run time applies only without a powered accessory attached.
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bbh3k2800-spec-fr-20261211
+    loc: line 82
+  voltage_v:
+    src: bosch-bbh3k2800-spec-fr-20261211
+    loc: line 2
+    quote: Flexxo Gen2 28Vmax, Bleu                                                         rechargeable. Super pratique grâce à son
+    v: '28'
+    conf: high
+    unit: V
+    note: Maximum voltage.
+  battery:
+    src: bosch-bbh3k2800-spec-fr-20261211
+    loc: line 21
+    quote: '                                                                                 Type de batterie: ........................................................................ Li-Ion'
+    v: Li-Ion
+    conf: high
+  charge_time_h:
+    src: bosch-bbh3k2800-spec-fr-20261211
+    loc: line 83
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h
+  weight_kg:
+    v: '3'
+    unit: kg
+    src: bosch-de-bbh3k2800
+    loc: lines 22 and 23, model line 18
+    quote: Gew. betriebsbereit gemessen 3.0 kg
+    conf: high
+  dimensions:
+    v: 1150x265x180 mm
+    src: bosch-de-bbh3k2800
+    loc: lines 48 and 49, model line 18
+    quote: Abmessungen des Gerätes (H x B x T) 1150x265x180 mm
+    conf: high

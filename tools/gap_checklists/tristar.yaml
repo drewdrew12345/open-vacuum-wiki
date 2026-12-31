@@ -1,0 +1,143 @@
+brand: tristar
+note: >-
+  Family checklist for US/Canada dealer Compact/TriStar canisters (brand id tristar; Interstate Engineering
+  heritage, Interstar Distributing dealer site tristarvacuumscausa.com, Tristar Vacuums Canada). Coverage 1 (2026-11-07) plus recapture 2026-11-09 EST:
+  (2026-11-07): live www.tristarvacuumscausa.com robots.txt HTTP 599 (SSL hostname mismatch) treated as
+  disallow-all — skipped, not bypassed; current/historic names from Wayback id_ copies of the dealer Order
+  Parts, User Manuals, canister-parts, Patriot Hybrid, MiniStar/Mini-Turbo, and Mg2 owner-manual PDF, plus
+  a live tristarvacuumscanada.com EXL/A101 parts-manual PDF. Vacuums and More parts-diagram index prints
+  Tristar EXL only. Vacuums R-Us brand=tristar models API returned 0 items (brand slug present). Smith
+  Vacuum Cleaner Collection Compact page via Wayback prints Tri Star CXL (live smithcollection robots.txt
+  HTTP 599; skipped). Manua.ls TriStar vacuum index is European TriStar Europe B.V. SZ/PD/KR names — not
+  collapsed into this US dealer brand. ManualsLib HTTP 403 (HostBlocked; not bypassed). Amazon search
+  titles used for discovery quotes only (parts/hose/bag-fitment). 2026-11-09 Amazon recapture HTTP 503
+  (Wayback 20261107 id_ 404; CDX empty) so that listing is MISSING; old amazon SID kept as the 2026-11-07
+  observation only. EXL, MG2, and CXL are filed as separate
+  stubs; distinctness is unproven and they are not aliased. Every new row is Tier C: model designation as
+  printed; a type only where the cited wording names canister on that same machine; never a retailer or
+  index spec; no electrical/family inheritance.
+sources:
+  tristar-wayback-order-parts-20261109:
+    kind: maker_document
+    era: both
+    url: https://web.archive.org/web/20210505223440id_/https://www.tristarvacuumscausa.com/order-tristar-vacuum-parts/
+  tristar-wayback-user-manuals-20261109:
+    kind: maker_document
+    era: both
+    url: https://web.archive.org/web/20210505224727id_/https://www.tristarvacuumscausa.com/user-manuals/
+  tristar-wayback-exl-mg-canister-20261109:
+    kind: maker_document
+    era: both
+    url: https://web.archive.org/web/20211201220953id_/https://www.tristarvacuumscausa.com/product-category/parts/exl-mg1-mg2-cs/exl-mg1-mg2-cs-canister-and-parts/
+  tristar-wayback-ex20-cxl-dxl-canister-20261109:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20211201211529id_/https://www.tristarvacuumscausa.com/product-category/parts/compact-tristar-ex20/ex20-canister-and-parts/
+  tristar-wayback-patriot-hybrid-20261109:
+    kind: maker_document
+    era: current
+    url: https://web.archive.org/web/20230926201203id_/https://www.tristarvacuumscausa.com/patriot-hybrid-clean-air-system-vacuum/
+  tristar-wayback-mg2-manual-20261109:
+    kind: maker_document
+    era: historic
+    url: https://web.archive.org/web/20111005154609id_/http://tristarvacuumscausa.com/pdf/TriStarMg2.pdf
+  tristar-canada-exl-a101-schematics-20261109:
+    kind: maker_document
+    era: historic
+    url: https://tristarvacuumscanada.com/wp-content/uploads/2018/04/EXL-A101-Schematics.pdf
+  tristar-evacuumsandmore-exl-20261109:
+    kind: parts_diagram
+    era: historic
+    url: https://evacuumsandmore.com/pages/schematics/tristar-exl-parts-diagram
+  tristar-evacuumsandmore-index-20261109:
+    kind: parts_diagram
+    era: both
+    url: https://evacuumsandmore.com/pages/parts-diagrams
+  tristar-vacuumsrus-repair-20261109:
+    kind: parts_diagram
+    era: both
+    url: https://www.vacuumsrus.com/tristar-vacuum-cleaner-repair-services/
+  tristar-vacuumsrus-api-20261109:
+    kind: parts_diagram
+    era: both
+    url: https://www.vacuumsrus.com/wp-json/vru-bm/v1/models?brand=tristar&per_page=100&page=1
+  tristar-smith-compact-wayback-20261109:
+    kind: encyclopedia
+    era: historic
+    url: https://web.archive.org/web/20210928112323id_/http://smithcollection.altervista.org/compact.html
+  tristar-manua-ls-vacuum-cleaners-20261109:
+    kind: manual_library
+    era: both
+    url: https://www.manua.ls/vacuum-cleaners/tristar
+  tristar-wayback-cdx-usa-20261109:
+    kind: archive_snapshot
+    era: both
+    url: https://web.archive.org/cdx/search/cdx?url=tristarvacuumscausa.com/*&output=txt&fl=timestamp,original,statuscode&collapse=urlkey&filter=statuscode:200&limit=2000
+  tristar-amazon-search-mg2-20261107:
+    kind: retailer_listing
+    era: both
+    url: https://www.amazon.com/s?k=tristar+vacuum+mg2
+  tristar-wayback-ministar-mini-turbo-20261109:
+    kind: maker_document
+    era: both
+    url: https://web.archive.org/web/20210802141942id_/https://www.tristarvacuumscausa.com/product-category/ministar-mini-turbo/
+families:
+- family: Current / 2003-on MG, CS, A101, Patriot
+  models:
+  - model: MG1
+    name: Tristar MG1
+    src: tristar-wayback-order-parts-20261109
+  - model: MG2
+    name: Tristar MG2
+    src: tristar-wayback-order-parts-20261109
+  - model: CS
+    name: Tristar CS
+    src: tristar-wayback-order-parts-20261109
+  - model: A101
+    name: Tristar A101
+    src: tristar-wayback-order-parts-20261109
+  - model: Patriot Hybrid
+    name: Tristar Patriot Hybrid
+    src: tristar-wayback-patriot-hybrid-20261109
+  unconfirmed:
+  - 'A101 a-z (range notation on the dealer Order Parts page; not a distinct machine from A101)'
+  - 'A101G / A101N (letter suffixes on Vacuums R-Us / Amazon parts titles; distinctness vs A101 unproven; not aliased)'
+  - 'MG-1 / MG-2 hyphenation (same key as MG1 / MG2; not filed twice)'
+  - 'MG3 (Amazon / Vacuums R-Us hose titles only; not on the dealer vacuum-cleaner-models list)'
+- family: EXL era (1999-2003)
+  models:
+  - model: EXL
+    name: Tristar EXL
+    src: tristar-canada-exl-a101-schematics-20261109
+  unconfirmed:
+  - 'EXL vs MG2 vs A101 identity (dealer groups EXL/A101 and MG1/MG2/CS/A101a-z separately; enthusiast sources sometimes treat them as the same body; not collapsed)'
+- family: Compact-era EX20 / CXL / DXL (1946-1998)
+  models:
+  - model: EX20
+    name: Tristar EX20
+    src: tristar-wayback-order-parts-20261109
+  - model: CXL
+    name: Tristar CXL
+    src: tristar-wayback-order-parts-20261109
+  - model: DXL
+    name: Tristar DXL
+    src: tristar-wayback-order-parts-20261109
+  unconfirmed:
+  - 'CXL vs EXL (mapping candidates; collector Tri Star CXL vs dealer EXL; not collapsed)'
+  - 'Compact C4 / C5 / C6 / C7 / C80-2 (Smith Compact page prints Compact Model, not TriStar; predecessor brand, not filed under tristar)'
+- family: ProStar
+  models:
+  - model: ProStar
+    name: Tristar ProStar
+    src: tristar-wayback-order-parts-20261109
+  unconfirmed:
+  - 'ProStar machine type (tank/hood parts pages and a user-manual link; no same-page canister/upright/wet-dry wording)'
+- family: Not filed (accessory / other company / air)
+  models: []
+  unconfirmed:
+  - 'MiniStar / Mini-Turbo / M101 Motorized Attachment (dealer accessory, not a whole-machine canister)'
+  - 'PureStar / Purestar 1000 / XJ 3000 (filter / HEPA cartridge pages; not a vacuum)'
+  - 'European TriStar Europe B.V. SZ-4116 / SZ-1920 / SZ-1917 / SZ-2100 / PD-8702 / KR-3140 and other Manua.ls vacuum-cleaner index names (different company; not collapsed into US dealer Compact/TriStar)'
+  - 'Tristar Products Inc. Steam Buggy Deluxe (CPSC 02529 / 04539; different company; steam, not this dealer brand)'
+  - 'Miracle Mate / Airstorm (Amazon bag-fitment titles only)'
+  - 'Patriot Hybrid type (OEM page names Clean Air System Vacuum; no canister/upright wording; filed type unknown)'

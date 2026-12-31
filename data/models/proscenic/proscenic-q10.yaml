@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: proscenic-q10
+brand: proscenic
+name: Proscenic Q10
+model_number:
+  v: Q10
+  src: proscenic-q10-pdp-20261211
+  quote: Upgraded from 6000 Pa, the Proscenic Q10 delivers deeper cleaning on carpets and hard floors, capturing debris and pet hair in fewer passes.
+  conf: medium
+  loc: line 133
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: proscenic-q10-pdp-20261211
+  loc: page title
+  quote: Proscenic Q10 Robot Vacuum and Mop | 8000Pa Suction & dToF Navigation
+  conf: high
+sources:
+- proscenic-gap-products-json
+- proscenic-q10-pdp-20261211
+status: stub
+family: proscenic-q10-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: 2-in-1 dustbin and water tank
+  category: other
+  part_number:
+    v: '8747070801'
+    src: proscenic-gap-products-json
+    loc: store record 8453335777465
+    quote: '8747070801'
+    conf: high
+  notes: 'Store title: Proscenic Q10 - 2-in-1 Dustbin and Water Tank'
+- name: Roller brush
+  category: brush_roll
+  part_number:
+    v: '8747080601'
+    src: proscenic-gap-products-json
+    loc: store record 8453335613625
+    quote: '8747080601'
+    conf: high
+  notes: 'Store title: Proscenic Q10 - Roller Brush'
+- name: Accessory kit
+  category: other
+  part_number:
+    v: '8747082001'
+    src: proscenic-gap-products-json
+    loc: store record 8453335548089
+    quote: '8747082001'
+    conf: high
+  notes: 'Store title: Proscenic Q10 - Accessory Kit'
+- name: Side brush
+  category: other
+  part_number:
+    v: '8747040801'
+    src: proscenic-gap-products-json
+    loc: store record 8453335351481
+    quote: '8747040801'
+    conf: high
+  notes: 'Store title: Proscenic Q10 - Side Brush *2'
+specs:
+  suction_pa:
+    v: '8000'
+    unit: Pa
+    src: proscenic-q10-pdp-20261211
+    loc: line 67
+    quote: Proscenic Q10 Robot Vacuum | 8000Pa Suction & LiDAR Navigation
+    conf: high
+  mapping:
+    v: up to 5 maps
+    src: proscenic-q10-pdp-20261211
+    loc: line 143
+    quote: Stores up to 5 maps for multiple floors so you can move the robot easily between levels. The Q10 recognizes the environment and starts cleaning right away.
+    conf: high
+  carpet_detection:
+    v: automatically increases suction on carpets
+    src: proscenic-q10-pdp-20261211
+    loc: line 139
+    quote: The Q10 automatically increases suction on carpets for deeper dirt removal, giving you a spotless finish without manual adjustments.
+    conf: high
+  cleaning_modes:
+    v: vacuuming, mopping, or both at once
+    src: proscenic-q10-pdp-20261211
+    loc: line 149
+    quote: Choose vacuuming, mopping, or both at once. The Q10 adapts to daily maintenance or deep cleaning—whatever your floor needs.
+    conf: high

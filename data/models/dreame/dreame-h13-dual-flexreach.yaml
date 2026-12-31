@@ -1,0 +1,98 @@
+kind: model
+tier: A
+id: dreame-h13-dual-flexreach
+brand: dreame
+family: dreame-h13-dual-flexreach-family
+name: "Dreame H13 Dual FlexReach"
+model_number:
+  v: "H13 Dual FlexReach"
+  src: dreame-manual-h13-dual-flexreach-20261218
+  loc: "line 1"
+  quote: "                                                              H13 Dual Flexreach"
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Wet and Dry Vacuum"
+  src: dreame-manual-h13-dual-flexreach-20261218
+  loc: "lines 1 and 2"
+  quote: "                                                              H13 Dual Flexreach"
+  conf: high
+sources:
+- dreame-manual-h13-dual-flexreach-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 391
+    quote: '                               1                              2                             3     • Replacing the filter every 3 to 6 months is recommended.'
+    v: filter
+    conf: high
+  interval:
+    src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 391
+    quote: '                               1                              2                             3     • Replacing the filter every 3 to 6 months is recommended.'
+    v: 3 to 6 months
+    conf: high
+- kind: filter
+  name: Dust cup pre-filter
+  standard_fit:
+    src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 409
+    quote: '                                                                                                   8. Press the dust cup        9. Rinse the pre-filter,      10. Press the motor'
+    v: pre-filter
+    conf: high
+maintenance:
+- task: Maintain the tank filter and roller
+  steps:
+  - Gently tap loose dust off the filter. Rinse the filter and the tank and lid with clean water, then dry them fully. Replace the tank filter and brush roller every three to six months.
+  refs:
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 391
+    quote: '                               1                              2                             3     • Replacing the filter every 3 to 6 months is recommended.'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 392
+    quote: '                                                                                                  • Clean as needed. Replacing the brush roller every 3 to 6 months is recommended.'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 393
+    quote: '       1. Pour out the dirty water.   2. Gently wipe the tube       3. After removing the clean'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 394
+    quote: '       Remove the filter and          and the dirt sensor with      water tank, use a coin to     • Do not rinse the tube or the dirt sensor.'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 395
+    quote: '       gently tap it to shake off     a wet cloth before use.       turn the locking knobs on'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 396
+    quote: '       any loose dust. Rinse the      Insert the used water         the roller brush cover and'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 397
+    quote: '       filter, tank cover and tank    tank into the bottom of       detach the cover. Pull up'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 398
+    quote: '       with clean water. Allow                                      the roller brush handle to'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 399
+    quote: '       them to fully dry before       the main body and tilt it     remove the roller brush.'
+  - src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 401
+    quote: '       reinstalling.                  towards the main body.'
+specs:
+  voltage_v:
+    src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 549
+    quote: '                                enabled if the battery level is      the appliance is being              Rated Voltage         21.6 V              Rated Power             400 W'
+    v: '21.6'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: dreame-manual-h13-dual-flexreach-20261218
+    loc: line 549
+    quote: '                                enabled if the battery level is      the appliance is being              Rated Voltage         21.6 V              Rated Power             400 W'
+    v: '400'
+    conf: high
+    unit: W

@@ -1,0 +1,123 @@
+kind: model
+tier: A
+id: bissell-3681f
+brand: bissell
+name: BISSELL SpotClean™ Cordless
+model_number:
+  v: 3681F
+  conf: high
+  quote: Model Number 3681F
+  src: bissell-au-3681f-20261211
+  loc: line 104
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-3681f-20261211
+- bissell-3681f-guide-20261230-64
+status: stub
+region: AU
+family: bissell-3681f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '1'
+    unit: L
+    src: bissell-au-3681f-20261211
+    loc: lines 375 and 376, model line 366
+    quote: Clean Tank Capacity 1L
+    conf: high
+  dirty_tank_capacity:
+    v: '800'
+    unit: ml
+    src: bissell-au-3681f-20261211
+    loc: lines 377 and 378, model line 366
+    quote: Dirty Water Tank Capacity 800ml
+    conf: high
+  runtime_min:
+    v: '30'
+    unit: min
+    src: bissell-au-3681f-20261211
+    loc: line 105, model line 104
+    quote: Run Time 30 mins
+    conf: high
+maintenance:
+- task: Rinse the dirty tank
+  steps:
+  - Pour away the dirty water, rinse the tank and replace the lid. Seat the tank at an angle until it clicks.
+  refs:
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 281
+    quote: ' 4. Pour out dirty water and       5. Reinstall the tank lid.       6. Reinstall tank at an angle'
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 282
+    quote: ' rinse tank.                                                        until it clicks into place.'
+- task: Drain the hose and tools
+  steps:
+  - Switch off and rinse the detached tools under running water. Release and rinse the hose.
+  - Raise the hose end and extend it to drain. Wait until completely dry before clicking it back into place.
+  refs:
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 294
+    quote: ' 1. Power OFF. Remove and                   2. Press the release lever                  3. Rinse hose with clean water.'
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 295
+    quote: ' rinse the tools under clean,               on the hose to remove from                  Lift end of hose and stretch'
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 296
+    quote: ' running water. Allow tools                 machine.                                    out to ensure all water is'
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 297
+    quote: ' to dry.                                                                                removed. Let dry completely'
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 298
+    quote: '                                                                                        before reattaching. It will click'
+  - src: bissell-3681f-guide-20261230-64
+    loc: line 299
+    quote: '                                                                                        into place.'
+parts:
+- name: Dirt tank
+  category: recovery_tank
+  part_number:
+    v: '1638663'
+    src: bissell-au-products-p1
+    loc: store record 8924129558772, fit list
+    quote: '1638663'
+    conf: high
+  notes: 'Store title: Dirt Tank for Select SpotClean Models'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1638662'
+    src: bissell-au-products-p1
+    loc: store record 8924107571444, fit list
+    quote: '1638662'
+    conf: high
+  notes: 'Store title: Hose Assembly for SpotClean Cordless'
+- name: Clean tank assembly
+  category: solution_tank
+  part_number:
+    v: '1638660'
+    src: bissell-au-products-p1
+    loc: store record 8924094628084, fit list
+    quote: '1638660'
+    conf: high
+  notes: 'Store title: Clean Tank Assembly for SpotClean Cordless'
+- name: Clean tank cap
+  category: other
+  part_number:
+    v: '1638661'
+    src: bissell-au-products-p1
+    loc: store record 8924122087668, fit list
+    quote: '1638661'
+    conf: high
+  notes: 'Store title: Clean Tank Cap for Select SpotClean Models'
+- name: Dirt tank assembly
+  category: recovery_tank
+  part_number:
+    v: '1638664'
+    src: bissell-au-products-p1
+    loc: store record 8924090728692, fit list
+    quote: '1638664'
+    conf: high
+  notes: 'Store title: Dirt Tank Assembly for SpotClean Cordless'

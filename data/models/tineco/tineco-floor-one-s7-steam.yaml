@@ -1,0 +1,122 @@
+kind: model
+id: tineco-floor-one-s7-steam
+brand: tineco
+family: tineco-floor-one-s7-steam-series
+name: Tineco Floor One S7 Steam series
+model_number:
+  v: FLOOR ONE S7 STEAM
+  src: tineco-p4-cl2203floorones7steam
+  loc: line 1
+  quote: '    FLOOR ONE S7 STEAM SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: Smart Cordless Steam Floor Washer
+  src: tineco-p4-cl2203floorones7steam
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE S7 STEAM SERIES'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 3900mAh
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 260
+    quote: '        Voltage                             25.2V     3900mAh Lion'
+    conf: high
+  motor_power_w:
+    v: '240'
+    unit: W
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 262
+    quote: '        Rated Power                         240W'
+    conf: high
+  clean_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 272
+    quote: '        CWT Capacity                        ~0.8L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.72'
+    unit: L
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 274
+    quote: '        DWT Capacity                        ~0.72L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 260
+    quote: '        Voltage                             25.2V     3900mAh Lion'
+    v: '25.2'
+    conf: high
+    unit: V
+  charge_time_h:
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 268
+    quote: '        Charging Time                       4~5 hrs'
+    v: 4~5
+    conf: high
+    unit: h
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 383
+    quote: '                                  Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2203floorones7steam
+    loc: line 384
+    quote: '                                  Dry filter and filter net can block large particles and debris, ensure'
+    v: filter net
+    conf: high
+parts:
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    v: 9FWWC060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 10383413641378, fit list
+    quote: 9FWWC060000
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: Tineco Clean Water Tank for FLOOR ONE S7 Series, Stretch S6 & SWITCH S6/S7 STRETCH. Tineco Canada describes it as a 1 L tank; the one supplied with this machine holds about 0.8 L.'
+issues: []
+maintenance:
+- task: Care for the dry filter and roller
+  steps:
+  - After each use, clean and dry the dirty water tank, filters, brush roller and cover.
+  - Lift the dry filter out by the recesses at its sides. Rinse under running water and let it dry completely before fitting it to the tank lid.
+  - Replace the brush roller every eight months.
+  refs:
+  - src: tineco-p4-cl2203floorones7steam
+    loc: line 664
+    quote: EN   • For optimal performance and odor avoidance, always clean and dry DWT, filters, brush roller, brush
+  - src: tineco-p4-cl2203floorones7steam
+    loc: line 665
+    quote: '       roller cover completely after each use.'
+  - src: tineco-p4-cl2203floorones7steam
+    loc: line 725
+    quote: Grasp recessed area on each side of the dry filter and pull upward. Rinse the filter under running water
+  - src: tineco-p4-cl2203floorones7steam
+    loc: line 726
+    quote: and it must be completely dry before recombining with the DWT lid.
+  - src: tineco-p4-cl2203floorones7steam
+    loc: line 809
+    quote: • To maintain optimal performance, replace the brush roller every 8 months.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2203floorones7steam
+status: partial
+todo:
+- Built from Tineco's own owner's manual (linked from its product page); only facts printed in the manual are listed.

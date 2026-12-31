@@ -1,0 +1,118 @@
+kind: model
+id: tineco-ifloor-5
+brand: tineco
+family: tineco-ifloor-5-series
+name: Tineco iFLOOR 5 series
+model_number:
+  v: iFLOOR 5
+  src: tineco-p4-cl2347-01-ifloor-5
+  loc: line 1
+  quote: '    iFLOOR 5 SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: 'Cordless Floor Washer'
+  src: tineco-p4-cl2347-01-ifloor-5
+  loc: lines 1 and 3
+  quote: '    iFLOOR 5 SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 21.6V 4000mAh
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 248
+    quote: '        Voltage                                     21.6V     4000mAh Li-Ion'
+    conf: high
+  motor_power_w:
+    v: '190'
+    unit: W
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 250
+    quote: '        Rated Power                                 190W'
+    conf: high
+  runtime_min:
+    v: '35'
+    unit: min
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 252
+    quote: '        Running Time                                ECO: ~35 mins MAX: ~23 mins'
+    conf: high
+    note: About 35 minutes in Eco mode or 23 minutes in Max mode.
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 254
+    quote: '        Charging Time                               4-5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '0.8'
+    unit: L
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 258
+    quote: '        CWT Capacity                                ~0.8L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.7'
+    unit: L
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 260
+    quote: '        DWT Capacity                                ~0.7L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 248
+    quote: '        Voltage                                     21.6V     4000mAh Li-Ion'
+    v: '21.6'
+    conf: high
+    unit: V
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 381
+    quote: '                                  Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 382
+    quote: '                                  Dry filter and filter net can block large particles and debris,'
+    v: filter net
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: TINECO charger YLJX2I-T260100
+    src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 264
+    quote: '     • For use only with TINECO charger YLJX2I-T260100.'
+    conf: high
+  notes: Match the model on the original unit before ordering.
+issues: []
+maintenance:
+- task: Rinse the dry filter and maintain the roller
+  steps:
+  - Lift the dry filter by its side recesses and rinse under running water. Let the filter dry completely before refitting it to the dirty tank lid. Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 656
+    quote: '     Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and'
+  - src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 657
+    quote: '     must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2347-01-ifloor-5
+    loc: line 733
+    quote: '     • To maintain optimal performance, replace the brush roller every 6 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2347-01-ifloor-5
+status: partial

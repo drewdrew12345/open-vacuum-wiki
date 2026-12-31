@@ -1,0 +1,64 @@
+kind: model
+tier: A
+id: dirtdevil-ud70250b
+brand: dirtdevil
+name: Dirt Devil Dash Cyclonic Upright Vacuum UD70250B
+model_number:
+  v: 'UD70250B'
+  src: dirtdevil-live-ud70250b-20261211
+  loc: line 80
+  quote: 'Model #:UD70250B'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: dirtdevil-live-ud70250b-20261211
+  loc: line 80 and title
+  quote: 'Model #:UD70250B'
+  conf: high
+region: US
+specs:
+  weight_lb:
+    v: '15.2'
+    unit: lb
+    src: dirtdevil-auto-ud70250b
+    loc: line 114, model line 91
+    quote: Cord Length 25 Ft   Weight 15.2 Lbs
+    conf: high
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: dirtdevil-auto-ud70250b
+    loc: line 114, model line 91
+    quote: Cord Length 25 Ft   Weight 15.2 Lbs
+    conf: high
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/dash-cyclonic-upright-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - UD70250B
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-ud70250b
+- dirtdevil-live-ud70250b-20261211
+status: stub
+family: dirtdevil-ud70250b-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: F78 pre-motor filter
+  part_number:
+    v: '440004273'
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095962964134, fit list
+    quote: '440004273'
+    conf: high
+  replacement_name:
+    v: F78 Pre-Motor Filter
+    src: dirtdevil-auto-catalogue
+    loc: store record 6095962964134, fit list
+    quote: F78 Pre-Motor Filter
+    conf: high

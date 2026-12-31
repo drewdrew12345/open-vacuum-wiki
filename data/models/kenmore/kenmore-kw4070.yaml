@@ -1,0 +1,54 @@
+kind: model
+id: kenmore-kw4070
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW4070
+model_number:
+  v: KW4070
+  src: kenmore-kw4070-manual
+  quote: 'Model/Modelo/Modèle: KW4070'
+  conf: high
+  loc: line 11
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: kenmore-kw4070-manual
+  loc: lines 11 and 8
+  quote: 'Model/Modelo/Modèle: KW4070'
+  conf: high
+subtype: upright_extractor
+region: US/CA
+variants: []
+specs: {}
+consumables:
+- kind: belt
+  name: Brushroll drive belt
+  standard_fit:
+    src: kenmore-kw4070-manual
+    loc: line 921
+    quote: '                      The belt is worn or broken.          page 21-22. To purchase parts, call 1-877-'
+    v: belt
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the tools
+  steps:
+  - Clean the tools with water after each use.
+  refs:
+  - src: kenmore-kw4070-manual
+    loc: line 689
+    quote: '                                  CLEANING TOOLS'
+  - src: kenmore-kw4070-manual
+    loc: line 690
+    quote: It is recommended to clean tools with
+  - src: kenmore-kw4070-manual
+    loc: line 691
+    quote: water after each use.                                  Cover
+inherit_from_family: false
+sources:
+- kenmore-kw4070-manual
+status: stub
+todo:
+- 'Heater: the manual does not say whether the unit heats water - ''heated'' left unknown.'
+cleaning_methods: []

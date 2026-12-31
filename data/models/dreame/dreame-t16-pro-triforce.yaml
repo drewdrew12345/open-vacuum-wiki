@@ -1,0 +1,128 @@
+kind: model
+tier: A
+id: dreame-t16-pro-triforce
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame T16 Pro Triforce Wet and Dry Vacuum
+model_number:
+  v: T16 Pro Triforce
+  src: dreame-nz-t16-pro-triforce-20261109-20261209
+  quote: T16 Pro TriForce Wet and Dry Vacuum
+  conf: high
+  loc: line 440
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry Vacuum
+  src: dreame-nz-t16-pro-triforce-20261109-20261209
+  quote: T16 Pro TriForce Wet and Dry Vacuum
+  conf: high
+  loc: line 440
+region: NZ
+specs:
+  battery:
+    v: 6*5,000mAh
+    src: dreame-nz-t16-pro-triforce-20261109-20261209
+    loc: line 542, model line 448
+    quote: Battery Capacity   6*5,000mAh
+    conf: high
+  clean_tank_capacity:
+    v: '830'
+    unit: ml
+    src: dreame-nz-t16-pro-triforce-20261109-20261209
+    loc: line 546, model line 448
+    quote: Clean Water Tank   830ml
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-nz-t16-pro-triforce-20261109-20261209
+    loc: line 543, model line 448
+    quote: Charging Time   approx. 4 Hours
+    conf: high
+  voltage_v:
+    v: '21.6'
+    conf: high
+    src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 524
+    quote: '                                                                                                        Rated Voltage              21.6 V                 Rated Power                400 W'
+    unit: V
+sources:
+- dreame-nz-t16-pro-triforce-20261109
+- dreame-nz-t16-pro-triforce-20261109-20261209
+- dreame-t16-pro-triforce-guide-20261230-217
+status: stub
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    v: filter
+    conf: high
+    src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 473
+    quote: '     • Replacing the filter every 3 to 6 months is recommended.                                     water.                  The filter is not completely dry      Dry the filter completely before'
+  interval:
+    v: 3 to 6 months
+    conf: high
+    src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 473
+    quote: '     • Replacing the filter every 3 to 6 months is recommended.                                     water.                  The filter is not completely dry      Dry the filter completely before'
+maintenance:
+- task: Clean the tank and filter
+  steps:
+  - Empty the used water, then rinse the tank and lid. Tap dust off the filter and rinse it if dirty.
+  - Let the filter dry completely before reinstalling it. Change it every 3–6 months.
+  refs:
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 369
+    quote: '                                                                                                1. Pour dirty water out,       2. Gently knock off the       3. After fully drying the'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 371
+    quote: '                                                                                                remove the filter, and rinse   floating dust on the filter   filter, reinstall it into the'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 372
+    quote: '                                                                                                tank and tank cover with       surface. When the filter is   used water tank cover.'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 373
+    quote: '                     Press and hold for 3 seconds to enter independent drying mode.             clean water.                   dirty and needs washing,      Insert used water tank'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 374
+    quote: '                                                                                                                               rinse it with water.          cover into the tank.'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 473
+    quote: '     • Replacing the filter every 3 to 6 months is recommended.                                     water.                  The filter is not completely dry      Dry the filter completely before'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 474
+    quote: '     • Clean as needed. Replacing the roller brush every 3 to 6 months is recommended.                                      after being cleaned.                  use.'
+- task: Clean and replace the roller
+  steps:
+  - Remove the roller as needed, clear tangled hair and rinse the roller with clean water. Wipe the inlet without rinsing the assembly.
+  - Let the roller dry completely before reinstalling it. Replace it every 3–6 months.
+  refs:
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 428
+    quote: '     7. Pull out the brush handle 8. Remove hair or debris           9. Wipe the suction inlet'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 429
+    quote: '     and remove the brush.        tangled on the roller brush        with a dry cloth or wet                                The Used Water Tank is full.          Empty the Used Water Tank.'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 430
+    quote: '                                  with the provided cleaning         tissue. Do not rinse the'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 431
+    quote: '                                  brush. Rinse the roller brush      brush assembly with water.                             The handle, roller brush, or          Ensure the handle, roller'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 432
+    quote: '                                  with clean water.                                                                         Used Water Tank is not properly       brush, or Used Water Tank are'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 450
+    quote: '     10. After fully drying the     11. Reinstall the clean water * Remove the roller brush                                 The suction inlet is blocked.'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 452
+    quote: '     roller brush, hold the roller tank until you hear a click. handle to replace it with a'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 453
+    quote: '     brush handle and reinstall it.                               new roller brush, and press                               The charging base cable is'
+  - src: dreame-t16-pro-triforce-guide-20261230-217
+    loc: line 474
+    quote: '     • Clean as needed. Replacing the roller brush every 3 to 6 months is recommended.                                      after being cleaned.                  use.'

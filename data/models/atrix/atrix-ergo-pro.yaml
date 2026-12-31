@@ -1,0 +1,113 @@
+kind: model
+tier: A
+id: atrix-ergo-pro
+brand: atrix
+name: Atrix Ergo Pro
+model_number:
+  v: "Ergo Pro"
+  src: atrix-ergo-pro-manual-20261218
+  loc: line 1
+  quote: "ERGO PRO BACKPACK VACUUM"
+  conf: high
+  retrieved: '2026-12-18'
+  note: "Model name as printed on the owner's-manual cover."
+type: backpack
+type_basis:
+  v: "Backpack"
+  src: atrix-ergo-pro-manual-20261218
+  loc: line 1
+  quote: "ERGO PRO BACKPACK VACUUM"
+  conf: high
+  retrieved: '2026-12-18'
+  note: "The manual cover names this machine a backpack vacuum."
+sources:
+- atrix-ergo-pro-manual-20261218
+status: stub
+family: atrix-ergo-pro-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HEPA bag
+  part_number:
+    v: VACBP6-10P
+    src: atrix-ergo-pro-manual-20261218
+    loc: line 88
+    quote: ' 9. HEPA Bag (VACBP6-10P)'
+    conf: high
+- kind: bag
+  name: Reusable cloth shake-out bag
+  part_number:
+    v: VACBP8
+    src: atrix-ergo-pro-manual-20261218
+    loc: line 89
+    quote: 10. Reusable Cloth Shake-Out Bag (VACBP8)
+    conf: high
+- kind: filter
+  name: Pre-motor HEPA and exhaust filter pack
+  part_number:
+    v: BPFILPACK
+    src: atrix-ergo-pro-manual-20261218
+    loc: line 90
+    quote: 11 and 12. HEPA Pre-Motor Filter and Exhaust Filter (BPFILPACK)
+    conf: high
+maintenance:
+- task: Wash the reusable cloth bag
+  steps:
+  - Remove the cloth bag and wash it by hand or machine when needed. Let it air-dry before refitting it on the canister rim.
+  refs:
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 116
+    quote: Cleaning the Cloth Shake-out Bag
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 117
+    quote: 1. Remove the Shake-out bag from the canister. (Fig. 4)
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 118
+    quote: 2. As necessary, hand or machine wash the cloth shake-out bag and let it air dry before reinserting it onto
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 119
+    quote: '   canister lip.'
+- task: Replace the HEPA bag
+  steps:
+  - Unplug the vacuum. Lift the lid tabs and remove the lid. Flip the bag holder up, slide the used bag out and discard it.
+  - Slide the new bag in with its cardboard face seated in the guides.
+  refs:
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 95
+    quote: ' Warning: To reduce the risk of electric shock, the power cord must be disconnected'
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 96
+    quote: '           from the wall outlet before removing and replacing filters or performing'
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 97
+    quote: '           maintenance.'
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 102
+    quote: 1. To open the canister lid, pull up the canister lid tabs on each side of the unit and remove canister lid.
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 104
+    quote: 2. Pull the tab on the HEPA bag holder out slightly and flip upwards.(Fig. 2)
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 105
+    quote: 3. Holding the HEPA bag in your hand, slide/pull it out of the bag holder and dispose. (Fig. 2)
+  - src: atrix-ergo-pro-manual-20261218
+    loc: line 106
+    quote: 4. Insert/slide new bag. Cardboard face should rest securely in the bag cover guides.(Fig. 3)
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: atrix-ergo-pro-manual-20261218
+    loc: line 7
+    quote: '    120V 12A, 1400W ETL US Canada'
+    conf: high
+    note: US and Canadian model VACBPAI.
+  rated_current_a:
+    v: '12'
+    unit: A
+    src: atrix-ergo-pro-manual-20261218
+    loc: line 7
+    quote: '    120V 12A, 1400W ETL US Canada'
+    conf: high
+    note: US and Canadian model VACBPAI.

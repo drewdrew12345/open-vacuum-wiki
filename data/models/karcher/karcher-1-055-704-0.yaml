@@ -1,0 +1,133 @@
+kind: model
+tier: A
+id: karcher-1-055-704-0
+brand: karcher
+name: Kärcher FC 7 Cordless 1.055-704.0
+model_number:
+  v: '1.055-704.0'
+  src: karcher-live-1-055-704-0-20261211
+  loc: line 45
+  quote: 'Order number: 1.055-704.0'
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+specs:
+  clean_tank_capacity:
+    v: '13.53'
+    unit: oz
+    src: karcher-auto-1-055-704-0
+    loc: line 51, model line 46
+    quote: Clean water tank capacity (oz)     13.53
+    conf: high
+  dirty_tank_capacity:
+    v: '6.76'
+    unit: oz
+    src: karcher-auto-1-055-704-0
+    loc: line 52, model line 46
+    quote: Dirty water tank capacity (oz)     6.76
+    conf: high
+  sound_dba:
+    v: '59'
+    unit: dB(A)
+    src: karcher-auto-1-055-704-0
+    loc: line 58, model line 46
+    quote: Sound pressure level (dB(A))     59
+    conf: high
+  voltage_v:
+    v: '25'
+    unit: V
+    src: karcher-auto-1-055-704-0
+    loc: line 59, model line 46
+    quote: Battery voltage (V)     25
+    conf: high
+  runtime_min:
+    v: '45'
+    unit: min
+    src: karcher-auto-1-055-704-0
+    loc: line 61, model line 46
+    quote: Battery run time (min)     45
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: karcher-auto-1-055-704-0
+    loc: line 62, model line 46
+    quote: Battery charging time (h)     4
+    conf: high
+  battery:
+    v: Lithium ion battery
+    src: karcher-auto-1-055-704-0
+    loc: line 63, model line 46
+    quote: Battery type      Lithium ion battery
+    conf: high
+  weight_lb:
+    v: '9.5'
+    unit: lb
+    src: karcher-auto-1-055-704-0
+    loc: line 65, model line 46
+    quote: Weight without accessories (lb)     9.5
+    conf: high
+  dimensions:
+    v: 12.2 x 9.1 x 47.6
+    unit: in
+    src: karcher-auto-1-055-704-0
+    loc: line 67, model line 46
+    quote: Dimensions (L x W x H) (in)     12.2 x 9.1 x 47.6
+    conf: high
+listed_attributes:
+- label: Phase ( Ph )
+  value: '1'
+- label: Frequency ( Hz )
+  value: 50 - 60
+- label: Floor drying time ( min )
+  value: '2'
+- label: Battery capacity ( Ah )
+  value: '2.85'
+- label: Color
+  value: white
+- label: Weight incl. packaging ( lb )
+  value: '19.4'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/home-and-garden/products/fc-7-cordless-p10557040
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.055-704.0
+  - FC 7 Cordless
+sources:
+- karcher-accessory-20550070-us-20261230
+- karcher-accessory-20550060-us-20261230
+- karcher-auto-1-055-704-0
+- karcher-live-1-055-704-0-20261211
+- karcher-accessory-61950963-us-20261230
+status: stub
+family: karcher-1-055-704-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Yellow multi-surface rollers
+  category: brush_roll
+  part_number:
+    v: 2.055-006.0
+    src: karcher-accessory-20550060-us-20261230
+    loc: line 43, device list 1.055-704.0
+    quote: 'Order number: 2.055-006.0'
+    conf: high
+- name: Gray multi-surface rollers
+  category: brush_roll
+  part_number:
+    v: 2.055-007.0
+    src: karcher-accessory-20550070-us-20261230
+    loc: line 43, device list 1.055-704.0
+    quote: 'Order number: 2.055-007.0'
+    conf: high
+- name: Replacement wall charger
+  category: electrical
+  part_number:
+    v: 6.195-096.3
+    src: karcher-accessory-61950963-us-20261230
+    loc: line 43, device list 1.055-704.0
+    quote: 'Order number: 6.195-096.3'
+    conf: high

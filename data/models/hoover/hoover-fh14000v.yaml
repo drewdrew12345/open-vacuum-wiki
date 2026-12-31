@@ -1,0 +1,54 @@
+kind: model
+tier: A
+id: hoover-fh14000v
+brand: hoover
+name: Hoover CleanSlate Pet Spot Cleaner FH14000V
+model_number:
+  v: FH14000V
+  conf: high
+  quote: FH14000V
+  src: hoover-us-fh14000v-20261211
+  loc: line 337
+type: carpet_cleaner
+subtype: portable_spot
+region: US
+listed_attributes:
+- label: Direct Path Technology
+  value: 'Yes'
+- label: Accessories Included
+  value: 2-in-1 Antimicrobial Bristle Brush and Rubber Nub Tool,Cleaning Solution,Measuring Cup
+- label: Removable Solution Tank
+  value: 'Yes'
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Ready to Use Hose
+  value: 'Yes'
+- label: Hose Length
+  value: 4.5 Ft
+- label: Width
+  value: 11.9in
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/cleanslate-pet
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH14000V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh14000v
+- hoover-us-fh14000v-20261211
+status: stub
+family: hoover-fh14000v-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Hose assembly with cover
+  category: hose
+  part_number:
+    v: '440015573'
+    src: hoover-auto-catalogue
+    loc: store record 8154249330839, fit list
+    quote: '440015573'
+    conf: high
+  notes: 'Store title: Hose Assembly with Cover for CleanSlate'

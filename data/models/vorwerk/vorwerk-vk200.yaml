@@ -1,0 +1,74 @@
+kind: model
+id: vorwerk-vk200
+brand: vorwerk
+family: vorwerk-kobold-vk200
+name: Vorwerk Kobold VK200
+model_number:
+  v: VK200
+  src: vorwerk-vk200-manual
+  loc: line 2
+  quote: '     Kobold VK200'
+  conf: high
+type: upright
+type_basis:
+  v: Upright Vacuum Cleaner
+  src: vorwerk-vk200-manual
+  loc: line 9
+  quote: Kobold VK200 Upright Vacuum Cleaner.
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: EU
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: FP200 3in1 premium filter bag
+  standard_fit:
+    src: vorwerk-vk200-manual
+    loc: line 1171
+    quote: The FP200 3in1 Premium Filter Bag and the motor
+    v: FP200 3in1 Premium Filter Bag
+    conf: high
+  type_code:
+    v: FP200
+    conf: high
+    src: vorwerk-vk200-manual
+    loc: line 1171
+    quote: The FP200 3in1 Premium Filter Bag and the motor
+- kind: filter
+  name: Motor protection filter
+  standard_fit:
+    src: vorwerk-vk200-manual
+    loc: line 1178
+    quote: motor protection filter (chapter “4.2.2 Cleaning and/
+    v: motor protection filter
+    conf: high
+  replacement_name:
+    v: Kobold VK200 motor protection filter
+    conf: high
+    src: vorwerk-vk200-manual
+    loc: line 3496
+    quote: '    the Kobold VK200 motor protection filter.'
+    note: The manual describes replacement and ordering on page 89.
+parts: []
+issues: []
+maintenance:
+- task: Check the filter bag display
+  steps:
+  - Replace the filter bag when all rows light up yellow.
+  refs:
+  - src: vorwerk-vk200-manual
+    loc: line 1210
+    quote: All rows lit up yellow.                         Filter bag must be replaced (see chapter
+  - src: vorwerk-vk200-manual
+    loc: line 1211
+    quote: '                                                “4.2.1 Changing the Kobold FP200 3in1'
+  - src: vorwerk-vk200-manual
+    loc: line 1212
+    quote: '                                                Premium Filter Bag” on page 87).'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- vorwerk-vk200-manual
+status: stub
+todo: []

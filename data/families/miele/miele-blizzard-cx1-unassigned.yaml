@@ -1,0 +1,121 @@
+kind: family
+id: miele-blizzard-cx1-unassigned
+brand: miele
+name: Blizzard CX1 (SKCE0/SKRE0)
+type: canister
+years: null
+summary: Miele Blizzard CX1 bagless canisters. Maintenance and troubleshooting come from Miele's US operating instructions for SKCE0/SKRE0; per-model data from Miele US product data
+  sheets.
+models:
+- miele-blizzard-cx1-lightning-powerline
+- miele-blizzard-cx1-cat-and-dog-powerline
+- miele-blizzard-cx1-puresuction-powerline
+covered_model_numbers:
+- v: SKCE0
+  src: miele-oi-10609775
+  loc: p.1
+  quote: SKCE0
+  conf: high
+- v: SKRE0
+  src: miele-oi-10609775
+  loc: p.1
+  quote: SKRE0
+  conf: high
+specs: {}
+consumables: []
+parts: []
+attachments: []
+fit: null
+issues:
+- symptom: Vacuum switches itself off (overheating)
+  causes:
+  - cause: Airways blocked by bulky objects
+    fix: Switch off, unplug, clear the blockage, then let it cool about 20-30 minutes before restarting.
+  refs:
+  - src: miele-oi-10609775
+    loc: p.18
+    quote: A temperature limiter switches the vacuum cleaner off
+  - src: miele-oi-10609775
+    loc: p.18
+    quote: mately 20–30 minutes to allow the vacuum cleaner to
+- symptom: ComfortClean button lights red
+  causes:
+  - cause: The dust container is full
+    fix: Empty the dust container.
+  refs:
+  - src: miele-oi-10609775
+    loc: p.18
+    quote: The dust container is full.
+- symptom: Drops to the lowest power setting or cleans less well
+  causes:
+  - cause: The pre-filter is dirty
+    fix: Clean the pre-filter (manual FAQ section).
+  - cause: The fine dust filter or fine dust container is dirty or full
+    fix: Clean the fine dust filter / empty the fine dust container (manual FAQ section).
+  refs:
+  - src: miele-oi-10609775
+    loc: p.18
+    quote: The pre-filter is dirty.
+  - src: miele-oi-10609775
+    loc: p.18
+    quote: The fine dust filter is dirty.
+maintenance:
+- task: Empty the dust container
+  interval: null
+  parts_needed: []
+  steps:
+  - Empty the dust container before the dust reaches the max mark.
+  - Over a trash can, press the yellow release button on the bottom; the flap opens and the dust falls out. Close the flap until it clicks.
+  refs:
+  - src: miele-oi-10609775
+    loc: p.15
+    quote: Empty the dust container before the
+  - src: miele-oi-10609775
+    loc: p.15
+    quote: Press the yellow release button on
+- task: Rinse the filter frame
+  interval: null
+  parts_needed: []
+  steps:
+  - 'Clean the removable filter frame in the dust container when it is visibly dirty: rinse under cold running water, no detergent, no sharp objects, dry carefully.'
+  refs:
+  - src: miele-oi-10609775
+    loc: p.15
+    quote: Empty the filter frame and rinse it un-
+  - src: miele-oi-10609775
+    loc: p.15
+    quote: Do not use detergent!
+- task: Empty and clean the fine dust container
+  interval:
+    v: once or twice a year
+    src: miele-oi-10609775
+    loc: p.16
+    quote: cleaning the fine dust container once or
+    conf: high
+    derived: 'manual: ''emptying and cleaning the fine dust container once or twice a year'' (split over two lines)'
+  parts_needed: []
+  steps:
+  - The fine dust filter cleans itself (ComfortClean, about 20 seconds, button lights yellow); press the ComfortClean button for 2 seconds after picking up a lot of dust.
+  - Empty and clean the fine dust container once or twice a year as the manual's FAQ section describes.
+  refs:
+  - src: miele-oi-10609775
+    loc: p.16
+    quote: The fine dust filter is equipped with a
+  - src: miele-oi-10609775
+    loc: p.16
+    quote: We also recommend emptying and
+- task: Replace the thread lifters on the floorhead
+  interval: null
+  parts_needed: []
+  steps:
+  - 'Replace the thread lifters when the pile has worn down: lift them out with a flat-head screwdriver and fit new ones.'
+  refs:
+  - src: miele-oi-10609775
+    loc: p.2
+    quote: Replacing the thread lifters
+sources:
+- miele-oi-10609775
+status: partial
+todo:
+- Family id keeps its old 'unassigned' slug so existing links do not break.
+- The SKCE0 Electro edition (miele-oi-10835011, linked from the Cat & Dog page) is archived but not quoted here.

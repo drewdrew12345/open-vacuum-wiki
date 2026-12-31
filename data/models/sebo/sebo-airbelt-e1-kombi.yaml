@@ -1,0 +1,287 @@
+kind: model
+id: sebo-airbelt-e1-kombi
+brand: sebo
+family: sebo-airbelt-e
+name: SEBO AIRBELT E1 Kombi
+model_number:
+  v: 91602AM
+  src: sebo-e-manual
+  loc: line 908
+  quote: ' #91602AM    AIRBELT E1 Kombi - Arctic White (USA)                                      Canister with Handle/Hose'
+  conf: high
+  note: Parts here are for the Arctic White US model. Canadian codes and other finishes can differ.
+type: canister
+region: US/CA
+variants:
+- label: Arctic White (USA)
+- label: Arctic White (Canada)
+- label: Pastel Pink (Canada)
+  number:
+    v: 91606FC
+    src: sebo-e-parts
+    loc: line 63
+    quote: '                                                                                        #91606FC E1 Kombi'
+    conf: high
+- label: Black (Canada)
+  number:
+    v: 91604FC
+    src: sebo-e-parts
+    loc: line 72
+    quote: '                                                                                        #91604FC E1 Kombi - Black Machine Exceptions'
+    conf: high
+inherit_from_family: true
+sources:
+- sebo-e-manual
+- sebo-e-parts
+status: partial
+tier: A
+type_basis:
+  v: Canister Vacuum
+  src: sebo-e-manual
+  loc: lines 908 and 163
+  quote: ' #91602AM    AIRBELT E1 Kombi - Arctic White (USA)                                      Canister with Handle/Hose'
+  conf: high
+consumables:
+- kind: bag
+  name: AeraPure E filter bags
+  part_number:
+    v: 8300AM
+    src: sebo-e-manual
+    loc: line 941
+    quote: ' 34                                                                                     21 8300AM          AeraPure™ filter bags E'
+    conf: high
+- kind: filter
+  name: Pre-motor and exhaust filter set
+  part_number:
+    v: 8322AM
+    src: sebo-e-manual
+    loc: line 938
+    quote: '        37                                                                              20 8322AM          Microfilter box E - pre-motor'
+    conf: high
+    note: Order number for the box containing both filters.
+parts:
+- name: Crevice nozzle
+  category: attachment
+  part_number:
+    v: 8066GS
+    src: sebo-e-manual
+    loc: line 952
+    quote: '                                                                                   29   28 8066GS          Crevice nozzle'
+    conf: high
+- name: Upholstery nozzle
+  category: attachment
+  part_number:
+    v: 8210GS
+    src: sebo-e-manual
+    loc: line 953
+    quote: 50                                                                                      29 8210GS          Upholstery nozzle
+    conf: high
+- name: Hose with handle
+  category: hose
+  part_number:
+    v: '8310'
+    src: sebo-e-manual
+    loc: line 954
+    quote: '                                    17 18                                               30 8310            Hose cpl. incl. handle'
+    conf: high
+- name: Hose without handle
+  category: hose
+  part_number:
+    v: '8314'
+    src: sebo-e-manual
+    loc: line 955
+    quote: '                                        8                                               31 8314            Hose E1 and E2, without handle'
+    conf: high
+- name: Telescopic tube
+  category: wand
+  part_number:
+    v: 6237ER
+    src: sebo-e-manual
+    loc: line 959
+    quote: '                                     5      6                                           34 6237ER          Telescopic tube'
+    conf: high
+- name: Kombi nozzle
+  category: floor_tool
+  part_number:
+    v: 8351AM
+    src: sebo-e-manual
+    loc: line 964
+    quote: '                                                                                        50 8351AM          Kombi Nozzle, gray black'
+    conf: high
+- name: Dusting brush
+  category: attachment
+  part_number:
+    v: 1387GS
+    src: sebo-e-manual
+    loc: line 966
+    quote: '                                                                                   1    54 1387GS          Dusting brush'
+    conf: high
+- name: Bumper
+  category: other
+  part_number:
+    v: 8237ER
+    src: sebo-e-manual
+    loc: line 945
+    quote: '                                                                                        25 8237ER          Bumper'
+    conf: high
+- name: "Solid gray-black AIRBELT textile (Arctic White, US)"
+  category: other
+  part_number:
+    v: 8221AM01
+    src: sebo-e-manual
+    loc: line 946
+    quote: '                  19                  15    18      10       11                    12   26 8221AM01        AIRBELT Textile, gray black, solid,'
+    conf: high
+    note: For the Arctic White US listing.
+- name: Dusting brush clip
+  category: other
+  part_number:
+    v: 6694GS
+    src: sebo-e-manual
+    loc: line 965
+    quote: '                                                                                        53 6694GS          Dusting brush clip, gray black'
+    conf: high
+- name: Dusting brush clip adapter
+  category: other
+  part_number:
+    v: 6668GS
+    src: sebo-e-manual
+    loc: line 967
+    quote: ' 52                    20                                                               55 6668GS          Dusting brush clip adapter'
+    conf: high
+- name: Handle grip without hose
+  category: other
+  part_number:
+    v: 6300GS
+    src: sebo-e-manual
+    loc: line 957
+    quote: '                                            7                                           32 6300GS          Handle grip, cpl., without hose'
+    conf: high
+maintenance:
+- task: Check the bag at full power
+  steps:
+  - Check the bag regularly at full suction. A warning can also mean a blockage or dirty filter. Fine dust can clog a bag before it fills.
+  - Cap the used bag and lift it out by the collar. Slide the fresh collar into the holder and align the metal spring with the slot.
+  - Tilt the bag into place and check that the lid snaps shut. Never reuse the bag.
+  refs:
+  - src: sebo-e-manual
+    loc: line 573
+    quote: When the “BAG FULL OR CLOG” indicator, located on top of the canister (15), illuminates, airflow is
+  - src: sebo-e-manual
+    loc: line 574
+    quote: reduced due to a full bag, a clog in the airflow pathway, or an excessively dirty filter. Turn the power off,         15
+  - src: sebo-e-manual
+    loc: line 665
+    quote: To change the filter bag (40), lift the filter bag release catch (17, figure 20) then lift open
+  - src: sebo-e-manual
+    loc: line 666
+    quote: the filter bag cover (12). Seal the used filter bag with the sealing cap (41). Tilt the green
+  - src: sebo-e-manual
+    loc: line 667
+    quote: sealing plate collar up (42, figure 21) and lift the bag out. Slide the front of the sealing plate    12 17
+  - src: sebo-e-manual
+    loc: line 668
+    quote: (42) of a new bag vertically into the bag holder (43, figure 22). Line up the sealing plate so                       Figure 20
+  - src: sebo-e-manual
+    loc: line 669
+    quote: that the U-shaped metal spring (44) is positioned in the slot (44) of the collar and tilt it back
+  - src: sebo-e-manual
+    loc: line 670
+    quote: into place. Close the cover, making sure it snaps shut completely. The cover will not close                                        41
+  - src: sebo-e-manual
+    loc: line 671
+    quote: 'if the bag is inserted improperly. Do not re-use the filter bags. Note: The nature of the con-'
+  - src: sebo-e-manual
+    loc: line 672
+    quote: tents of the filter bag will affect the point at which it needs changing. Fine dust may require
+  - src: sebo-e-manual
+    loc: line 673
+    quote: an earlier change even though the bag is not full. Fluff or hair allows air to pass through                                        42
+  - src: sebo-e-manual
+    loc: line 674
+    quote: easily, so the filter bag may overfill before the “bag full” indicator turns orange.
+  - src: sebo-e-manual
+    loc: line 675
+    quote: The “bag full or clog” indicator works correctly only at full power. At lower power levels,
+  - src: sebo-e-manual
+    loc: line 676
+    quote: the “bag full or clog” indicator may read incorrectly. Check the status of the filter bag reg-
+  - src: sebo-e-manual
+    loc: line 677
+    quote: ularly at full power.                                                                                                Figure 21
+- task: Replace both filters after 10 to 20 bags
+  steps:
+  - Change the pre-motor filter sooner if heavily soiled or clogged. Do not wash and reuse the filters.
+  - Release the exhaust cover, pull out the fabric and pinch the red latches to free the filter. Seat the replacement with the red tab down and press until it clicks.
+  refs:
+  - src: sebo-e-manual
+    loc: line 698
+    quote: The pre-motor filter (46) needs to be changed when it becomes extremely dirty or
+  - src: sebo-e-manual
+    loc: line 699
+    quote: clogged with dust, or after approximately 10 to 20 filter bags have been used. To change                                          48
+  - src: sebo-e-manual
+    loc: line 714
+    quote: After 10 to 20 bags have been used, change the exhaust microfilter (49). To remove the                                                  48
+  - src: sebo-e-manual
+    loc: line 715
+    quote: exhaust microfilter, press the filter cover release buttons together (20, figure 24) and pull
+  - src: sebo-e-manual
+    loc: line 716
+    quote: the filter cover (19) off. Pull the material part of the filter out of the machine (49, figure
+  - src: sebo-e-manual
+    loc: line 717
+    quote: 25). Press the red latches (50, figure 26) located on either side of the filter inward and                 20
+  - src: sebo-e-manual
+    loc: line 718
+    quote: pull the filter out. Insert the opening of the new filter over the exhaust opening with the               Figure 24               Figure 25
+  - src: sebo-e-manual
+    loc: line 719
+    quote: red alignment tab at the bottom. When it is aligned, push down until the red latches (50)
+  - src: sebo-e-manual
+    loc: line 720
+    quote: click shut to hold the filter in place. Tuck the material part of the filter inside the open-
+  - src: sebo-e-manual
+    loc: line 731
+    quote: 'Note: Never operate the vacuum with incorrectly attached filters or without filters, bag, AIRBELT textile or filter bag hous-'
+  - src: sebo-e-manual
+    loc: line 732
+    quote: ing cover (26). Do not re-use filter bags. Do not wash and re-use filters.
+- task: Replace a damaged AIRBELT cover
+  steps:
+  - Replace torn fabric on the foam bumper. When fitting the new cover, match the marked upper rail to the groove marked TOP.
+  - Work along the bumper from one end. Seat the bumper at the front, then press it into place along both sides toward the back.
+  refs:
+  - src: sebo-e-manual
+    loc: line 737
+    quote: Your E-Series vacuum cleaner is fitted with the patented AIRBELT shock absorber sys-
+  - src: sebo-e-manual
+    loc: line 738
+    quote: tem, which protects your walls and furniture and filters exhaust air. The AIRBELT shock                                24
+  - src: sebo-e-manual
+    loc: line 739
+    quote: absorber system consists of the foam bumper (52) and the AIRBELT textile cover (25). If
+  - src: sebo-e-manual
+    loc: line 740
+    quote: damage occurs to the AIRBELT textile, it will need to be replaced.
+  - src: sebo-e-manual
+    loc: line 745
+    quote: machine (figure 30). Remove the damaged textile (25) from the foam bumper (52).
+  - src: sebo-e-manual
+    loc: line 746
+    quote: Fit the new AIRBELT textile (25) over the foam bumper (52) by inserting the side rails (53,
+  - src: sebo-e-manual
+    loc: line 747
+    quote: figure 31) of the textile (25) into the grooves (54) of the foam bumper. The upper side rail                     22
+  - src: sebo-e-manual
+    loc: line 748
+    quote: of the textile has a mark (55, figure 31). Insert the upper side rail with the mark into the
+  - src: sebo-e-manual
+    loc: line 749
+    quote: groove which is marked “TOP” (56, figure 31) Start from one end and continue fitting the
+  - src: sebo-e-manual
+    loc: line 750
+    quote: textile into the grooves around the bumper (figure 32). Fit the bumper assembly to the
+  - src: sebo-e-manual
+    loc: line 751
+    quote: front of the machine, then press in around the sides toward the rear (figure 33).

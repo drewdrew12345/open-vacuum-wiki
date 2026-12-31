@@ -1,0 +1,147 @@
+kind: model
+tier: A
+id: bissell-3636f
+brand: bissell
+name: BISSELL ProHeat 2X Revolution Pet Professional
+model_number:
+  v: 3636F
+  conf: high
+  quote: Model Number 3636F
+  src: bissell-au-3636f-20261211
+  loc: line 103
+type: carpet_cleaner
+sources:
+- bissell-au-products-p3
+- bissell-au-3636f-20261211
+- bissell-3636f-guide-20261230-60
+- bissell-au-products-p1
+- bissell-au-products-p2
+status: stub
+region: AU
+family: bissell-3636f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  clean_tank_capacity:
+    v: '3.7'
+    unit: L
+    src: bissell-au-3636f-20261211
+    loc: line 104, model line 103
+    quote: Water Tank Capacity 3.7L
+    conf: high
+consumables:
+- kind: belt
+  name: Brush belt
+  part_number:
+    v: '1611130'
+    src: bissell-au-3636f-20261211
+    loc: line 562
+    quote: '1611130'
+    conf: high
+- kind: belt
+  name: Cogged pump belt
+  part_number:
+    v: '1611129'
+    src: bissell-au-3636f-20261211
+    loc: line 570
+    quote: '1611129'
+    conf: high
+- kind: belt
+  name: Flat pump belt
+  part_number:
+    v: '1606428'
+    src: bissell-au-3636f-20261211
+    loc: line 578
+    quote: '1606428'
+    conf: high
+parts:
+- name: Brush roll assembly
+  category: brush_roll
+  part_number:
+    v: '1613166'
+    src: bissell-au-3636f-20261211
+    loc: line 594
+    quote: '1613166'
+    conf: high
+- name: Spraying crevice tool
+  category: attachment
+  part_number:
+    v: '2036655'
+    src: bissell-au-products-p1
+    loc: store record 1707843420212, fit list
+    quote: '2036655'
+    conf: high
+  notes: 'Store title: Spraying Crevice Tool (2036655)'
+- name: Dirt tank cap
+  category: other
+  part_number:
+    v: '1606413'
+    src: bissell-au-products-p2
+    loc: store record 8159965675764, fit list
+    quote: '1606413'
+    conf: high
+  notes: 'Store title: Dirt Tank Cap for ProHeat 2x Revolution'
+maintenance:
+- task: Rinse after cleaning
+  steps:
+  - Rinse and refill the clean tank with warm tap water. Tighten the cap. Hold the trigger for 15 seconds while moving over carpet.
+  - Release the trigger and recover the rinse water. Empty the clean tank and let it dry before storage.
+  refs:
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 682
+    quote: '      Cleaning Machine After Use'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 683
+    quote: '      1         First, fill the Clean'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 684
+    quote: '                Water Tank with'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 685
+    quote: '                                          2                      To flush and rinse machine:'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 686
+    quote: '                                                                 Turn the machine ON and'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 687
+    quote: '                warm tap water                                   press the Spray Trigger for 15'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 688
+    quote: '                and then empty it                                seconds while making back'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 689
+    quote: '                all to rinse. Then fill                          and forth passes on a section'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 690
+    quote: '                again with warm                                  of carpet. Release the trigger'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 691
+    quote: '                tap water and                                    and suck up the water.'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 692
+    quote: '                return the tank to'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 693
+    quote: '                the machine. Twist                               Empty the Clean Water Tank'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 694
+    quote: '                cap back on tightly.                             and let dry before storing.'
+- task: Clean the red filter
+  steps:
+  - Wipe dirt off the red filter beneath the dirty water tank when emptying it.
+  refs:
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 651
+    quote: 4                                                       5                       Clean the red filter
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 652
+    quote: '                     For quick empty:                                           below the Dirty Water'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 653
+    quote: '                     Pull the Rubber Tab and                                    Tank by wiping off'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 654
+    quote: '                     tilt to pour. When closing                                 any remaining dirt or'
+  - src: bissell-3636f-guide-20261230-60
+    loc: line 655
+    quote: '                     the tab, make sure all                                     debris.'

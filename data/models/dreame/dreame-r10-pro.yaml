@@ -1,0 +1,135 @@
+kind: model
+tier: B
+id: dreame-r10-pro
+brand: dreame
+name: Dreame R10 Pro Cordless Stick Vacuum
+model_number:
+  v: R10 Pro
+  src: dreame-auto-r10-pro
+  loc: page title
+  quote: Dreame R10 Pro Cordless Stick Vacuum | 150AW Suction, 65-Min Runtime | Dreame US
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Cordless
+  src: dreame-auto-r10-pro
+  loc: page title
+  quote: Dreame R10 Pro Cordless Stick Vacuum | 150AW Suction, 65-Min Runtime | Dreame US
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  motor_power_w:
+    v: '425'
+    src: dreame-auto-r10-pro
+    loc: line 757, heading line 756, page title
+    quote: Rated Power 425 W
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: W
+    note: "Rated power."
+  battery:
+    v: 7 × 3,000mAh
+    src: dreame-auto-r10-pro
+    loc: line 760, heading line 756, page title
+    quote: Battery Capacity 7 × 3,000mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  charge_time_h:
+    v: '3.5'
+    src: dreame-auto-r10-pro
+    loc: line 763, heading line 756, page title
+    quote: Charging Time Approx. 3.5 hours
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    unit: h
+    note: "Approximate charging time."
+listed_attributes:
+- label: Suction Power
+  value: 150AW
+- label: Suction Pressure
+  value: 20kPa
+- label: Maximum Runtime*
+  value: 65min
+- label: Machine Weight
+  value: 1.65kg
+- label: Dust Cup Capacity
+  value: 0.6L
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.dreametech.com/products/r10-pro-cordless-stick-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - R10 Pro
+sources:
+- dreame-auto-catalogue
+- dreame-auto-r10-pro
+- dreame-gap-products-json
+status: partial
+consumables:
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: '20010100000642'
+    src: dreame-gap-products-json
+    loc: store record 14757048582516
+    quote: '20010100000642'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame R20/R20 Pure/R10 Pure/R10/R10 Pro Filter Kit
+    src: dreame-gap-products-json
+    loc: store record 14757048582516
+    quote: Dreame R20/R20 Pure/R10 Pure/R10/R10 Pro Filter Kit
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: filter
+  name: Filter kit
+  part_number:
+    v: '20010100000639'
+    src: dreame-gap-products-json
+    loc: store record 8903471235277
+    quote: '20010100000639'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Filter Kit for R20/R10/R10 Pro
+    src: dreame-gap-products-json
+    loc: store record 8903471235277
+    quote: Dreame Filter Kit for R20/R10/R10 Pro
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Soft brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100000682'
+    src: dreame-gap-products-json
+    loc: store record 14726656852340
+    quote: '20010100000682'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame R20/R10 Pro Soft Brush Roller'
+- name: Multi-surface brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100000664'
+    src: dreame-gap-products-json
+    loc: store record 14726646268276
+    quote: '20010100000664'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: R10 Pro/R20/Z20/Z30/R20 Pure Multi-Surface Brush Roller x 1'

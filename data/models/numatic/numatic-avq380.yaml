@@ -1,0 +1,106 @@
+kind: model
+tier: A
+id: numatic-avq380
+brand: numatic
+name: Numatic AVQ380
+model_number:
+  v: AVQ380
+  src: numatic-live-avq380-20261211
+  loc: line 130
+  quote: Designed to clean aircrafts and clean them well with 4-wheel mobility and stability, the AVQ380 is built to last with tough construction and an exacting 400Hz standard of operation, suitable for most aircraft power supply systems.
+  conf: high
+type: canister
+region: UK/EU
+specs:
+  weight_kg:
+    v: '11.82'
+    unit: kg
+    src: numatic-auto-avq380
+    loc: line 148, model line 128
+    quote: Weight      11.82 kg
+    conf: high
+  airflow_ls:
+    v: '47'
+    unit: l/s
+    src: numatic-auto-avq380
+    loc: line 150, model line 128
+    quote: Airflow      47 l/s
+    conf: high
+  cord_length_ft:
+    v: '18.2'
+    unit: m
+    src: numatic-auto-avq380
+    loc: line 147, model line 128
+    quote: Power Cord      18.2 m
+    conf: high
+  dimensions:
+    v: 355 mm x 355 mm x 485 mm
+    src: numatic-auto-avq380
+    loc: line 151, model line 128
+    quote: Dimensions      355 mm x 355 mm x 485 mm
+    conf: high
+listed_attributes:
+- label: Capacity
+  value: 15 L
+- label: Cleaning Range
+  value: 43.2 m
+- label: Power
+  value: 110V AC 400Hz
+- label: Suction
+  value: 2500 mm
+- label: Vacuum Motor
+  value: 1 x 960 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/avq380/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - AVQ380
+sources:
+- numatic-auto-avq380
+- numatic-live-avq380-20261211
+status: stub
+family: numatic-avq380-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-2BH
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-avq380
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604016'
+    quote: '604016'
+    src: numatic-auto-avq380
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-2BH HepaFlo Filter Bags
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-avq380
+    loc: accessory card 255
+    conf: high
+    note: "Available accessory."
+- kind: filter
+  name: 12" MicroFresh Filter
+  part_number:
+    v: '909561'
+    quote: '909561'
+    src: numatic-auto-avq380
+    loc: accessory card 6851
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: 12″ MicroFresh Filter
+    quote: 12″ MicroFresh Filter
+    src: numatic-auto-avq380
+    loc: accessory card 6851
+    conf: high
+    note: "Available accessory."

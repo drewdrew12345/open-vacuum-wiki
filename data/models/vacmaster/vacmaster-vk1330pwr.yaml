@@ -1,0 +1,95 @@
+kind: model
+tier: A
+id: vacmaster-vk1330pwr
+brand: vacmaster
+name: Vacmaster VK1330PWR
+model_number:
+  v: VK1330PWR
+  src: vacmaster-vk1330pwr-manual-20261211
+  quote: '     Model Number                                                                   VK1330PWR'
+  conf: high
+  loc: line 616
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-manualslib-vacuum-cleaner
+- vacmaster-vk1330pwr-manual-20261211
+status: stub
+family: vacmaster-vk1330pwr-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '1300'
+    unit: W
+    conf: high
+    quote: '     Power Input                                                                           1300W'
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 618
+  weight_kg:
+    v: '10.8'
+    unit: kg
+    conf: high
+    note: "Net weight."
+    quote: '     Net Weight                                                                            10.8kg'
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 620
+  voltage_v:
+    v: 220-240
+    unit: V
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 617
+    quote: '     Motor                                                                       220-240V~50Hz'
+    conf: high
+    note: "Motor supply."
+  tank_capacity_gal:
+    v: '30'
+    unit: L
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 619
+    quote: '     Tank Volume                                                                              30L'
+    conf: high
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  standard_fit:
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 246
+    quote: '                                       Cartridge Filter'
+    v: Cartridge Filter
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  standard_fit:
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 250
+    quote: '     8    Front Caster            21   Foam Wet Filter        34'
+    v: Foam Wet Filter
+    conf: high
+- kind: bag
+  name: Dust Bag
+  standard_fit:
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 252
+    quote: '     9    Rear Wheel              22   Dust Bag               35   Wheel Axle'
+    v: Dust Bag
+    conf: high
+- kind: filter
+  name: Exhaust Filter
+  standard_fit:
+    src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 253
+    quote: '                                       Exhaust Filter'
+    v: Exhaust Filter
+    conf: high
+maintenance:
+- task: Wash the foam filter
+  steps:
+  - Use mild soap and water on the foam filter, then rinse with clean water. Let it air-dry completely before refitting it.
+  refs:
+  - src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 524
+    quote: '     Remove the foam filter and use a mild soap and water solution to wash and rinse with clean water'
+  - src: vacmaster-vk1330pwr-manual-20261211
+    loc: line 525
+    quote: '     (Fig. 34). Allow the filter to air dry before installing and using again.'

@@ -1,0 +1,97 @@
+kind: model
+tier: A
+id: bissell-1543
+brand: bissell
+name: BISSELL Symphony 1543
+model_number:
+  v: '1543'
+  src: bissell-us-guide-1543e-20261211
+  loc: p.1
+  quote: 1543 SERIES
+  conf: high
+type: steam_mop
+sources:
+- bissell-part-1606886-20261231
+- bissell-manua-ls-vc-p1
+- bissell-us-guide-1543e-20261211
+status: stub
+type_basis:
+  v: steam mop
+  conf: high
+  quote: 1543 SERIES
+  src: bissell-us-guide-1543e-20261211
+  loc: lines 3 and 169
+family: bissell-1543-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Soft Mop Pad
+  standard_fit:
+    src: bissell-us-guide-1543e-20261211
+    loc: line 118
+    quote: '          Handle                            Body                          Mop Foot                   Soft Mop Pad                Scrubby Mop Pad'
+    v: Soft Mop Pad
+    conf: high
+- kind: mop_pad
+  name: Scrubby Mop Pad
+  standard_fit:
+    src: bissell-us-guide-1543e-20261211
+    loc: line 118
+    quote: '          Handle                            Body                          Mop Foot                   Soft Mop Pad                Scrubby Mop Pad'
+    v: Scrubby Mop Pad
+    conf: high
+- kind: filter
+  name: Black foam filter
+  standard_fit:
+    src: bissell-us-guide-1543e-20261211
+    loc: line 269
+    quote: '                                     Remove black foam filter from'
+    v: black foam filter
+    conf: high
+- kind: filter
+  name: White pleated filter
+  standard_fit:
+    src: bissell-us-guide-1543e-20261211
+    loc: line 271
+    quote: '                                     under white pleated filter.'
+    v: white pleated filter
+    conf: high
+- kind: filter
+  name: Symphony Pet purple inner pleated filter
+  part_number:
+    v: '1606886'
+    src: bissell-part-1606886-20261231
+    loc: line 17, part data series 1543
+    quote: Model No. 1606886
+    conf: high
+maintenance:
+- task: Service the foam and pleated filters
+  steps:
+  - Clean the filters after use. Hand-wash the foam filter in warm water with mild detergent, rinse well and air-dry.
+  - Do not wash the pleated filter. Replace it every six months.
+  refs:
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 257
+    quote: Clean filters after each use to ensure optimal vacuum operation. Replace the pleated filter every 6
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 258
+    quote: months.
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 263
+    quote: ' 1. Remove dirt tank from            2. To separate foam and           3. Hand wash the foam filter'
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 264
+    quote: ' machine. Pull out filter            pleated filters, hold bottom of   gently in warm water and mild'
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 265
+    quote: ' assembly. Tap filter assembly       filter assembly with one hand     detergent. Rinse thoroughly'
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 266
+    quote: ' to remove visible dirt.             and use other hand to pull        and air dry.'
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 268
+    quote: '                                                                       The pleated filter is not'
+  - src: bissell-us-guide-1543e-20261211
+    loc: line 270
+    quote: '                                                                       washable.'

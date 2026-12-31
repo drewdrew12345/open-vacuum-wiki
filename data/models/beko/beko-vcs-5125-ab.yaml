@@ -1,0 +1,108 @@
+kind: model
+tier: A
+id: beko-vcs-5125-ab
+brand: beko
+name: Beko VCS 5125 AB
+model_number:
+  v: VCS 5125 AB
+  src: beko-oem-vcs-5125-ab
+  loc: line 9
+  quote: VCS 5125 AB
+  conf: medium
+type: upright
+type_basis:
+  v: Upright
+  src: beko-oem-vcs-5125-ab
+  loc: lines 9 and 1
+  quote: VCS 5125 AB
+  conf: medium
+sources:
+- beko-oem-vcs-5125-ab
+status: stub
+family: beko-vcs-5125-ab-family
+inherit_from_family: false
+consumables:
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    v: pre-motor filter
+    src: beko-oem-vcs-5125-ab
+    loc: line 405
+    quote: 4. Wash the pre-motor filter with warm water until
+    conf: high
+- kind: filter
+  name: Post-motor filter
+  standard_fit:
+    v: post motor filter
+    src: beko-oem-vcs-5125-ab
+    loc: line 388
+    quote: 2. Remove the seperator.                                   2. Remove the post motor filter by lifting it.
+    conf: high
+maintenance:
+- task: Empty the dust container
+  steps:
+  - Switch off and unplug, press the release and lift the container away by its handle. Open it over a bin, empty it and gently close the lid.
+  refs:
+  - src: beko-oem-vcs-5125-ab
+    loc: line 350
+    quote: For replacement filters please visit                  3. Press the dust container (6) release button (3)
+  - src: beko-oem-vcs-5125-ab
+    loc: line 351
+    quote: www.beko.co.uk/appliances/small appliances               and empty it.
+  - src: beko-oem-vcs-5125-ab
+    loc: line 352
+    quote: Switch off and unplug the appliance before
+  - src: beko-oem-vcs-5125-ab
+    loc: line 353
+    quote: cleaning it.
+  - src: beko-oem-vcs-5125-ab
+    loc: line 366
+    quote: 1. Press the dust container release button (3)
+  - src: beko-oem-vcs-5125-ab
+    loc: line 367
+    quote: '   and pull the handle of the dust container (6) to'
+  - src: beko-oem-vcs-5125-ab
+    loc: line 370
+    quote: '                                                      4. After the dust container (6) is empty close the'
+  - src: beko-oem-vcs-5125-ab
+    loc: line 371
+    quote: '                                                         opened lid gently.'
+  - src: beko-oem-vcs-5125-ab
+    loc: line 379
+    quote: 2. Hold the dust container (6) over a dust bin.
+- task: Wash the pre-motor and post-motor filters
+  steps:
+  - Wash each filter with warm water. Allow 24 hours for drying and put the filters back only when completely dry.
+  refs:
+  - src: beko-oem-vcs-5125-ab
+    loc: line 388
+    quote: 2. Remove the seperator.                                   2. Remove the post motor filter by lifting it.
+  - src: beko-oem-vcs-5125-ab
+    loc: line 393
+    quote: 3. Remove the motor and sponge filter from the 3. Wash the post motor filter with warm water
+  - src: beko-oem-vcs-5125-ab
+    loc: line 394
+    quote: '   separator.                                     until it gets clean (let the clean filter to dry 24'
+  - src: beko-oem-vcs-5125-ab
+    loc: line 395
+    quote: '                                                  hours).'
+  - src: beko-oem-vcs-5125-ab
+    loc: line 396
+    quote: '                                               4. After the filters are completely dry, put them'
+  - src: beko-oem-vcs-5125-ab
+    loc: line 397
+    quote: '                                                  back into the main body.'
+  - src: beko-oem-vcs-5125-ab
+    loc: line 405
+    quote: 4. Wash the pre-motor filter with warm water until
+  - src: beko-oem-vcs-5125-ab
+    loc: line 406
+    quote: '   it gets clean (let the clean filter to dry 24 hours).'
+specs:
+  motor_power_w:
+    v: '750'
+    unit: W
+    src: beko-oem-vcs-5125-ab
+    loc: line 251
+    quote: 'Power                     : 750 W'
+    conf: high

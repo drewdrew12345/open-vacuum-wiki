@@ -1,0 +1,90 @@
+kind: model
+tier: A
+id: dirtdevil-wd20000
+brand: dirtdevil
+name: Dirt Devil Steam Mop WD20000
+model_number:
+  v: 'WD20000'
+  src: dirtdevil-live-wd20000-20261211
+  loc: line 86
+  quote: 'Model #:WD20000'
+  conf: high
+type: steam_mop
+type_basis:
+  v: Steam Mop
+  src: dirtdevil-live-wd20000-20261211
+  loc: line 86 and title
+  quote: 'Model #:WD20000'
+  conf: high
+subtype: steam_mop
+region: US
+specs: {}
+listed_attributes:
+- label: Accessories Included
+  value: Funnel,Micro Fiber Cloth Pad
+- label: Assembled Unit Height
+  value: 43.5 In
+- label: Assembled Unit Width
+  value: 12 In
+- label: Color
+  value: Black
+- label: Continuous Steam Time (High Setting)
+  value: 14 Minutes
+- label: Continuous Steam Time (Low Setting)
+  value: 17 Minutes
+- label: Heating Time
+  value: <30 Seconds
+- label: Lightweight
+  value: 'Yes'
+- label: Removable Solution Tank
+  value: 'Yes'
+- label: Size of Solution
+  value: 8 Ounces
+- label: Steam Floor Setting
+  value: 'Yes'
+- label: Steam Intensity Adjustment
+  value: 'Yes'
+- label: Storage
+  value: Self-Standing
+- label: Surface Type
+  value: Sealed Hard Floor
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/steam-mop
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - WD20000
+sources:
+- dirtdevil-auto-catalogue
+- dirtdevil-auto-wd20000
+- dirtdevil-live-wd20000-20261211
+status: stub
+family: dirtdevil-wd20000-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Hard water filter
+  part_number:
+    v: '440015676'
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748514807974, fit list
+    quote: '440015676'
+    conf: high
+  replacement_name:
+    v: HARD WATER FILTER
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748514807974, fit list
+    quote: HARD WATER FILTER
+    conf: high
+parts:
+- name: Steam mop clean water tank assembly
+  category: solution_tank
+  part_number:
+    v: '440016054'
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748505305254, fit list
+    quote: '440016054'
+    conf: high
+  notes: 'Store title: STEAM MOP CLEAN WATER TANK ASSEMBLY'

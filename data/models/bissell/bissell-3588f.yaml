@@ -1,0 +1,167 @@
+kind: model
+tier: A
+id: bissell-3588f
+brand: bissell
+name: BISSELL Proheat 2X Revolution Pet Pro Plus Carpet Cleaner 3588F
+model_number:
+  src: bissell-3588f-guide-20261229-2
+  loc: line 4
+  quote: MODELS 3588, 3588F, 3589 | 3587 SERIES                                                                                           2
+  v: 3588F
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: Carpet Cleaner
+  src: bissell-wayback-3588f-20261021
+  loc: line 26 and title
+  quote: 3588F
+  conf: high
+subtype: upright_extractor
+attachments:
+- name: 3" Tough Stain Brush
+  standard: true
+  part_number:
+    v: '2036651'
+    src: bissell-wayback-3588f-20261021
+    loc: line 93, box line 92, model line 26
+    quote: 3" Tough Stain Brush 2036651
+    conf: high
+  ref:
+    src: bissell-wayback-3588f-20261021
+    loc: line 93, box line 92, model line 26
+    quote: 3" Tough Stain Brush 2036651
+- name: 2-in-1 Pet Upholstery Tool
+  standard: true
+  part_number:
+    v: '1610149'
+    src: bissell-wayback-3588f-20261021
+    loc: line 94, box line 92, model line 26
+    quote: 2-in-1 Pet Upholstery Tool 1610149
+    conf: high
+  ref:
+    src: bissell-wayback-3588f-20261021
+    loc: line 94, box line 92, model line 26
+    quote: 2-in-1 Pet Upholstery Tool 1610149
+- name: Accessory Bag
+  standard: true
+  part_number:
+    v: '1606421'
+    src: bissell-wayback-3588f-20261021
+    loc: line 95, box line 92, model line 26
+    quote: Accessory Bag 1606421
+    conf: high
+  ref:
+    src: bissell-wayback-3588f-20261021
+    loc: line 95, box line 92, model line 26
+    quote: Accessory Bag 1606421
+- name: Nozzle Clean Out Tool
+  standard: true
+  part_number:
+    v: '1606433'
+    src: bissell-wayback-3588f-20261021
+    loc: line 96, box line 92, model line 26
+    quote: Nozzle Clean Out Tool 1606433
+    conf: high
+  ref:
+    src: bissell-wayback-3588f-20261021
+    loc: line 96, box line 92, model line 26
+    quote: Nozzle Clean Out Tool 1606433
+sources:
+- bissell-auto-sitemap
+- bissell-wayback-3588f-20261021
+- bissell-3588f-guide-20261229-2
+status: stub
+family: bissell-3588f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '25'
+    unit: ft
+    src: bissell-wayback-3588f-20261021
+    loc: lines 47 and 48, model line 63
+    quote: Power Cord Length 25'
+    conf: high
+  motor_current_a:
+    v: '6.8'
+    unit: A
+    src: bissell-wayback-3588f-20261021
+    loc: lines 49 and 50, model line 63
+    quote: Power Rating 6.8 Amps
+    conf: high
+  hose_length_ft:
+    v: '8'
+    unit: ft
+    src: bissell-wayback-3588f-20261021
+    loc: lines 57 and 58, model line 63
+    quote: Hose Length 8'
+    conf: high
+  cleaning_width_in:
+    v: '11'
+    unit: in
+    src: bissell-wayback-3588f-20261021
+    loc: lines 71 and 72, model line 63
+    quote: Cleaning Path Width 11"
+    conf: high
+  clean_tank_capacity:
+    v: '1'
+    unit: gal
+    src: bissell-wayback-3588f-20261021
+    loc: lines 75 and 76, model line 63
+    quote: Clean Tank Capacity 1 Gallon
+    conf: high
+  weight_lb:
+    v: '17.5'
+    unit: lb
+    src: bissell-wayback-3588f-20261021
+    loc: lines 87 and 88, model line 63
+    quote: Weight 17.5 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Red filter below the dirty tank
+  standard_fit:
+    src: bissell-3588f-guide-20261229-2
+    loc: line 322
+    quote: ' and tilt tank toward            tilt to pour. When closing, ensure tab is sealed tight.                            red filter'
+    v: red filter
+    conf: high
+- kind: belt
+  name: Flat belt
+  standard_fit:
+    src: bissell-3588f-guide-20261229-2
+    loc: line 361
+    quote: ' 1. Unplug machine and remove       3. Lay machine on its back.                         6. If the flat belt is broken,'
+    v: flat belt
+    conf: high
+- kind: belt
+  name: Gear belt
+  standard_fit:
+    src: bissell-3588f-guide-20261229-2
+    loc: line 366
+    quote: '                                    4. If the gear belt is broken'
+    v: gear belt
+    conf: high
+maintenance:
+- task: Clean the filter beneath the dirty tank
+  steps:
+  - Lift the tank away and wipe dirt from the red filter underneath it.
+  refs:
+  - src: bissell-3588f-guide-20261229-2
+    loc: line 321
+    quote: ' 1. Press tank handle            2. Empty the tank. Quick empty: Pull the rubber tab and                            3. Clean the'
+  - src: bissell-3588f-guide-20261229-2
+    loc: line 322
+    quote: ' and tilt tank toward            tilt to pour. When closing, ensure tab is sealed tight.                            red filter'
+  - src: bissell-3588f-guide-20261229-2
+    loc: line 323
+    quote: ' you. Grab handle                Final clean and rinse: Unscrew ring at bottom of tank.                             below the tank'
+  - src: bissell-3588f-guide-20261229-2
+    loc: line 324
+    quote: ' and tank with both              Remove and rinse float stack. Reinstall float stack by                             by wiping off'
+  - src: bissell-3588f-guide-20261229-2
+    loc: line 325
+    quote: ' hands and pull up               aligning arrows and lock into place. Twist and lock ring to                        any remaining'
+  - src: bissell-3588f-guide-20261229-2
+    loc: line 326
+    quote: ' and away to remove.             keep water from leaking.                                                           dirt or debris.'

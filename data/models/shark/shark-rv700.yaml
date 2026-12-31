@@ -1,0 +1,150 @@
+kind: model
+id: shark-rv700
+brand: shark
+family: shark-rv700-series
+name: Shark RV700
+model_number:
+  v: RV700
+  src: shark-p4-ion-robot
+  loc: line 4
+  quote: RV700 SERIES 3 OWNER'S GUIDE
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-p4-ion-robot
+  loc: lines 4 and 2
+  quote: RV700 SERIES 3 OWNER'S GUIDE
+  conf: high
+subtype: robot_vacuum
+region: US
+variants: []
+specs:
+  runtime_min:
+    v: '60'
+    unit: min
+    src: shark-p4-ion-robot
+    loc: line 554
+    quote: "3. \t\aDamage caused by misuse (e.g., vacuuming up water or other liquids), abuse, negligent handling, failure      Expected runtime: 60 minutes"
+    conf: high
+consumables:
+- kind: filter
+  name: Robot filter
+  part_number:
+    src: shark-p4-ion-robot
+    loc: line 428
+    quote: 1172FK870                                       1184FK750                                    RVBAT850                                                           stuck or wrapped around the wheels.
+    v: 1172FK870
+    conf: high
+parts:
+- category: battery
+  name: Robot battery
+  part_number:
+    src: shark-p4-ion-robot
+    loc: line 428
+    quote: 1172FK870                                       1184FK750                                    RVBAT850                                                           stuck or wrapped around the wheels.
+    v: RVBAT850
+    conf: high
+- category: brush_roll
+  name: Multi-surface brushroll kit
+  part_number:
+    src: shark-p4-ion-robot
+    loc: line 439
+    quote: 1180FK750                                       1185FK765                                    XDOCKRV750
+    v: 1180FK750
+    conf: high
+issues:
+- symptom: Robot stuck or won't dock
+  causes:
+  - cause: Robot trapped on an obstacle
+    fix: Move it, clear cords/low furniture, restart.
+  refs:
+  - src: shark-p4-ion-robot
+    loc: line 391
+    quote: '                                                                                                                                                                Robot may be stuck on an obstacle. Move robot to a new location on a'
+maintenance:
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - Turn the robot off before maintenance. Empty the dust bin after every use. Once a week, remove and empty the bin, clear the comb on the back and pull out the filter by its tabs.
+  - Tap the filter lightly to dislodge dust. Refit it and slide the bin back into the robot. Replace the filter regularly or as needed.
+  refs:
+  - src: shark-p4-ion-robot
+    loc: line 265
+    quote: 'The SharkClean app will guide you through easy setup of your robot.                                                              CAUTION: Turn off power before performing any maintenance.'
+  - src: shark-p4-ion-robot
+    loc: line 271
+    quote: '                                                                                                                 EMPTY DUST BIN AFTER EACH USE.'
+  - src: shark-p4-ion-robot
+    loc: line 312
+    quote: CLEAN FILTER EVERY WEEK.                                                                                          THE BRUSHROLL NEEDS OCCASIONAL MAINTENANCE.
+  - src: shark-p4-ion-robot
+    loc: line 313
+    quote: REPLACE FILTERS REGULARLY OR AS NEEDED. See sharkaccessories.com for replacement filters.                         REPLACE BRUSHROLL EVERY 6 to 12 MONTHS, OR WHEN VISIBLY WORN. See sharkaccessories.com for
+  - src: shark-p4-ion-robot
+    loc: line 319
+    quote: Remove and empty the dust bin. Clean any hair or          Pull filter out of the dust bin by the tabs.            Push up on the tabs on the brushroll access door,                  Lift out the brushroll.
+  - src: shark-p4-ion-robot
+    loc: line 320
+    quote: debris off the Anti-Tangle Comb on the back of                                                                    then lift off the door.
+  - src: shark-p4-ion-robot
+    loc: line 321
+    quote: the dust bin.
+  - src: shark-p4-ion-robot
+    loc: line 326
+    quote: Lightly tap the filter to remove dust and debris.         Reinsert the filter into the dust bin. Slide the dust   Clean off any hair or debris wrapped around the body               Reinstall the brushroll, inserting the flat end first.
+  - src: shark-p4-ion-robot
+    loc: line 327
+    quote: '                                                          bin back into the robot.                                of the brushroll and the end cap. Clean the brushroll              Close the brushroll access door and press down'
+- task: Clean the side brush
+  interval: null
+  parts_needed: []
+  steps:
+  - Check the side brushes weekly. Turn the robot off and lift each brush off its peg as needed. Unwind hair or string, wipe with a damp cloth and air-dry completely before refitting.
+  - Snap the brushes onto the matching colored pegs under the robot. Remove bent or damaged brushes and replace visibly worn ones.
+  refs:
+  - src: shark-p4-ion-robot
+    loc: line 154
+    quote: '                                      INSTALLING THE SIDE BRUSHES                                                                                                              CHARGING'
+  - src: shark-p4-ion-robot
+    loc: line 156
+    quote: '                                                                  Snap the 2 color-coded side brushes onto the              IMPORTANT: The Shark ION Robot has a pre-installed rechargeable battery. Battery must be fully charged'
+  - src: shark-p4-ion-robot
+    loc: line 157
+    quote: '                                                                  matching colored pegs on the bottom of the robot.         before using.'
+  - src: shark-p4-ion-robot
+    loc: line 265
+    quote: 'The SharkClean app will guide you through easy setup of your robot.                                                              CAUTION: Turn off power before performing any maintenance.'
+  - src: shark-p4-ion-robot
+    loc: line 352
+    quote: '                                           CLEANING SIDE BRUSHES'
+  - src: shark-p4-ion-robot
+    loc: line 353
+    quote: CLEAN SIDE BRUSHES AS NEEDED. CHECK WEEKLY.
+  - src: shark-p4-ion-robot
+    loc: line 354
+    quote: 'RECOMMENDED REPLACEMENT SCHEDULE: Replace when visibly worn. See sharkaccessories.com for replacement parts.'
+  - src: shark-p4-ion-robot
+    loc: line 356
+    quote: '                                                                 Carefully unwind and remove any string or hair'
+  - src: shark-p4-ion-robot
+    loc: line 357
+    quote: '                                                                 wrapped around brushes.'
+  - src: shark-p4-ion-robot
+    loc: line 358
+    quote: '                                                                 Gently wipe brushes with a damp cloth. Be sure to'
+  - src: shark-p4-ion-robot
+    loc: line 359
+    quote: '                                                                 let them air-dry completely before reinstalling them.'
+  - src: shark-p4-ion-robot
+    loc: line 366
+    quote: '  NOTE: Remove any side brushes that are bent or damaged. To remove a brush, lift it off its peg. See Installing the Side'
+  - src: shark-p4-ion-robot
+    loc: line 367
+    quote: '  Brushes for instructions on how to attach and remove the brushes.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- shark-p4-ion-robot
+status: partial

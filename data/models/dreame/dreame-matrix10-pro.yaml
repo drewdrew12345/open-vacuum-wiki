@@ -1,0 +1,188 @@
+kind: model
+tier: B
+id: dreame-matrix10-pro
+brand: dreame
+name: Dreame Matrix10 Pro
+model_number:
+  v: Matrix10 Pro
+  src: dreame-auto-matrix10-pro
+  loc: line 1073
+  quote: Product Name Dreame Matrix10 Pro
+  conf: medium
+  method: spec_table
+  retrieved: '2026-11-02'
+type: robot
+type_basis:
+  v: Robot
+  src: dreame-auto-matrix10-pro
+  loc: line 707
+  quote: 'Choice: Dreame Matrix10 Pro Robot Vacuum'
+  conf: medium
+  method: spec_table
+  retrieved: '2026-11-02'
+specs:
+  dimensions:
+    v: 13.78in × 13.78in × 4.09in (350 x 350 x 104mm)
+    src: dreame-auto-matrix10-pro
+    loc: line 1074, model line 1073
+    quote: Robot Vacuum Dimensions 13.78in × 13.78in × 4.09in (350 x 350 x 104mm)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '4.1'
+    unit: kg
+    src: dreame-auto-matrix10-pro
+    loc: line 1077, model line 1073
+    quote: Robot Vacuum Weight 4.1kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  suction_pa:
+    v: '30000'
+    unit: Pa
+    src: dreame-auto-matrix10-pro
+    loc: line 1083, model line 1073
+    quote: Maximum Suction 30,000Pa
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  battery:
+    v: 6,400mAh
+    src: dreame-auto-matrix10-pro
+    loc: line 1094, model line 1073
+    quote: Battery Capacity 6,400mAh
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Name
+  value: Dreame Matrix10 Pro
+- label: Base Station Dimensions
+  value: 16.4in × 18.0in × 23.2in (416 x 457 x 590mm)
+- label: Base Station Weight
+  value: 16.1kg
+- label: Obstacle Crossing Height
+  value: 1.58in/40mm (Double-layer step) 0.87in/22mm (Single-layer step)
+- label: Navigation
+  value: LDS
+- label: Main Brush Type
+  value: HyperStream Detangling DuoBrush
+- label: Obstacle Avoidance
+  value: AI RGB + Single-Laser 3D Structured Light + LED
+- label: Brush Lifting
+  value: x
+- label: Liftable Side Brush
+  value: x
+- label: Mop Type
+  value: Dual Omni-Scrub Mops
+- label: Mop Material
+  value: Thermal Mop Pad Sponge Mop Pad Nylon Bristled Scrubbing Mop Pad
+- label: Mop Lifting
+  value: 0.41in (10.5mm)
+- label: Dust Box Capacity
+  value: 250ml
+- label: Dust Bag Capacity
+  value: 3.2L
+- label: Clean/Used Water Tank Capacity
+  value: 5.5L/4L
+- label: Voice Control
+  value: Direct, Third-Party
+- label: Auto Mop Cleaning with Hot Water
+  value: ✓ (ThermoHub 212°F/100°C Mop Self-Cleaning)
+- label: Self-Cleaning Washboard
+  value: ✓ (AceClean DryBoard)
+- label: Auto Solution Adding
+  value: ✓ (Three Compartments)
+- label: Auto Emptying
+  value: ✓ (100 Days)
+- label: Bacteria Removal Technology
+  value: x
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://www.dreametech.com/products/matrix10-pro-robot-vacuum
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Matrix10 Pro
+sources:
+- dreame-auto-matrix10-pro
+status: partial
+consumables:
+- kind: mop_pad
+  name: Water-absorbing sponge mop pad
+  part_number:
+    v: '20010100002010'
+    src: dreame-auto-catalogue
+    loc: store record 14891559387508, fit list
+    quote: '20010100002010'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Water-Absorbing Sponge Mop Pad (Matrix Series)
+    src: dreame-auto-catalogue
+    loc: store record 14891559387508, fit list
+    quote: Dreame Water-Absorbing Sponge Mop Pad (Matrix Series)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: mop_pad
+  name: Nylon bristled scrubbing mop pad
+  part_number:
+    v: '20010100002009'
+    src: dreame-auto-catalogue
+    loc: store record 14891540775284, fit list
+    quote: '20010100002009'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Nylon Bristled Scrubbing Mop Pad (Matrix Series)
+    src: dreame-auto-catalogue
+    loc: store record 14891540775284, fit list
+    quote: Dreame Nylon Bristled Scrubbing Mop Pad (Matrix Series)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001360'
+    src: dreame-gap-products-json
+    loc: store record 14694378668404, fit list
+    quote: '20010100001360'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    src: dreame-gap-products-json
+    loc: store record 14694378668404, fit list
+    quote: Dreame Dust Box Filter (Matrix10 Ultra/L40s Ultra/X50 Ultra/L50 Ultra)
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+parts:
+- name: Auto-lifting side brush 1.0
+  category: other
+  part_number:
+    v: '20010100001070'
+    src: dreame-gap-products-json
+    loc: store record 14694376505716, fit list
+    quote: '20010100001070'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame Auto-Lifting Side Brush 1.0'
+- name: Hyperstream detangling duobrush 1.0
+  category: brush_roll
+  part_number:
+    v: '20010100001362'
+    src: dreame-gap-products-json
+    loc: store record 14664281129332, fit list
+    quote: '20010100001362'
+    conf: high
+    method: shopify_json
+    retrieved: '2026-11-02'
+  notes: 'Store title: Dreame HyperStream Detangling DuoBrush 1.0'

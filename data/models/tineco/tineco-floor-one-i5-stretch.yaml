@@ -1,0 +1,121 @@
+kind: model
+id: tineco-floor-one-i5-stretch
+brand: tineco
+family: tineco-floor-one-i5-stretch-series
+name: Tineco Floor One i5 Stretch series
+model_number:
+  v: FLOOR ONE i5 STRETCH
+  src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+  loc: line 1
+  quote: '    FLOOR ONE i5 STRETCH SERIES'
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '25.2'
+    conf: high
+    unit: V
+    quote: '        Voltage                        25.2V     2500mAh Li-Ion'
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 258
+  battery:
+    v: 2500mAh
+    conf: high
+    quote: '        Voltage                        25.2V     2500mAh Li-Ion'
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 258
+  motor_power_w:
+    v: '210'
+    conf: high
+    unit: W
+    quote: '        Rated Power                    210W'
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 260
+  charge_time_h:
+    v: 4-5
+    conf: high
+    unit: h
+    note: Stated charge-time range.
+    quote: '        Charging Time                  4-5 hrs'
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 264
+  clean_tank_capacity:
+    v: '0.8'
+    conf: high
+    unit: L
+    note: OEM prints an approximate figure.
+    quote: '        CWT Capacity                   ≈0.8L'
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 268
+  dirty_tank_capacity:
+    v: '0.72'
+    conf: high
+    unit: L
+    note: OEM prints an approximate figure.
+    quote: '        DWT Capacity                   ≈0.72L'
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 270
+consumables:
+- kind: filter
+  name: Dry filter
+  standard_fit:
+    v: Dry Filter
+    conf: high
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 364
+    quote: '                                     Dry Filter'
+- kind: floor_detergent
+  name: Floor cleaning solution
+  standard_fit:
+    v: Deodorizing & Cleaning Solution
+    conf: high
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 347
+    quote: '                                     Deodorizing & Cleaning Solution'
+    note: Named in the appliance guide. No order number is given.
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: charger YLJX2I-T260100
+    src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 212
+    quote: 9. Use only with charger YLJX2I-T260100. This appliance contains batteries that are non-
+    conf: high
+  notes: This is the model specified in the manual. Check the label on your existing charger before ordering.
+issues: []
+maintenance:
+- task: Clean the dirty tank filter
+  steps:
+  - After use, lift the dry filter by the recesses on both sides and rinse it under running water. Let it dry completely before attaching it to the dirty water tank lid.
+  refs:
+  - src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 529
+    quote: • For optimal performance and to prevent odors, always clean and dry DWT, CWT, filters, brush       EN
+  - src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 530
+    quote: '  roller completely after each use.'
+  - src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 572
+    quote: '     Dry Filter & DWT Lid'
+  - src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 577
+    quote: '     • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and'
+  - src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+    loc: line 578
+    quote: '       must be completely dry before recombining with the lid of the DWT.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2376f-01-floor-one-i5-stretch
+status: stub
+tier: A
+type_basis:
+  v: Cordless Floor Washer
+  src: tineco-p4-cl2376f-01-floor-one-i5-stretch
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE i5 STRETCH SERIES'
+  conf: high

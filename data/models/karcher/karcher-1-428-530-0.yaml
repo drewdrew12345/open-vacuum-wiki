@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: karcher-1-428-530-0
+brand: karcher
+name: Kärcher NT 38/1 Me Classic 1.428-530.0
+model_number:
+  v: 1.428-530.0
+  src: karcher-pi-14285300-20261211
+  loc: line 8
+  quote: Order no.                                        1.428-530.0
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet and dry vacuum cleaner
+  src: karcher-pi-14285300-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                        1.428-530.0
+  conf: high
+family: karcher-1-428-530-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-14285300
+- karcher-pi-14285300-20261211
+status: stub
+consumables:
+- kind: filter
+  name: Permanent main filter basket
+  part_number:
+    src: karcher-pi-14285300-20261211
+    loc: line 68
+    quote: Permanent main filter basket, NT 20/1 Me            1 9.770-994.0   The permanent main filter basket made of non-woven material can be washed by hand at 30 °C            
+    v: 9.770-994.0
+    conf: high
+- kind: bag
+  name: Fleece filter bags (10-pack) (optional)
+  part_number:
+    src: karcher-pi-14285300-20261211
+    loc: line 100
+    quote: Fleece filter bags, 10 Piece(s), NT 38/1            8 9.755-289.0   Tear-resistant, 3-layer fleece filter bags, suitable for Kärcher wet and dry vacuum cleaners.         
+    v: 9.755-289.0
+    conf: high
+- kind: filter
+  name: PES cartridge filter (optional)
+  part_number:
+    src: karcher-pi-14285300-20261211
+    loc: line 107
+    quote: Cartridge filter PES, suitable for NT Me Classic   10 2.885-891.0   Moisture-resistant PES cartridge filter for wet and dry vacuum cleaning.                              
+    v: 2.885-891.0
+    conf: high
+maintenance:
+- task: Wash the permanent filter basket
+  steps:
+  - Hand-wash the permanent main filter basket at 30 °C for reuse.
+  refs:
+  - src: karcher-pi-14285300-20261211
+    loc: line 68
+    quote: Permanent main filter basket, NT 20/1 Me            1 9.770-994.0   The permanent main filter basket made of non-woven material can be washed by hand at 30 °C            
+  - src: karcher-pi-14285300-20261211
+    loc: line 69
+    quote: 'Classic, NT 30/1 Me Classic, NT 38/1 Me                             and reused. Contents: 1 piece.'
+specs:
+  airflow_ls:
+    v: '59'
+    unit: l/s
+    src: karcher-int-14285300
+    loc: line 138, model line 119
+    quote: Air flow (l/s)       59
+    conf: high
+  tank_capacity_gal:
+    v: '38'
+    unit: L
+    src: karcher-int-14285300
+    loc: line 140, model line 119
+    quote: Container capacity (l)       38
+    conf: high
+  cord_length_ft:
+    v: '6.5'
+    unit: m
+    src: karcher-int-14285300
+    loc: line 144, model line 119
+    quote: Cable length (m)       6,5
+    conf: high
+  sound_dba:
+    v: '78'
+    unit: dB(A)
+    src: karcher-int-14285300
+    loc: line 145, model line 119
+    quote: Sound pressure level (dB(A))       78
+    conf: high
+  weight_kg:
+    v: '8.6'
+    unit: kg
+    src: karcher-int-14285300
+    loc: line 147, model line 119
+    quote: Weight without accessories (kg)       8,6
+    conf: high
+  dimensions:
+    v: 375 x 360 x 735
+    unit: mm
+    src: karcher-int-14285300
+    loc: line 148, model line 119
+    quote: Dimensions (L × W × H) (mm)       375 x 360 x 735
+    conf: high

@@ -1,0 +1,35 @@
+kind: model
+tier: A
+id: gtech-spot-cleaner-white-sc03
+brand: gtech
+name: Gtech Spot Cleaner (White) SC03
+model_number:
+  v: SC03
+  conf: high
+  quote: SC03 Spot Cleaner Product Manual
+  src: gtech-web-white-spot-sc03-20261211
+  loc: line 268
+type: carpet_cleaner
+sources:
+- gtech-web-white-spot-cleaner
+- gtech-web-white-spot-sc03-20261211
+status: stub
+family: gtech-spot-cleaner-white-sc03-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_kg:
+    v: '2.7'
+    unit: kg
+    src: gtech-web-white-spot-cleaner
+    loc: line 262, model line 259
+    quote: Weight     2.7kg
+    conf: high
+maintenance:
+- task: Rinse the brush head
+  steps:
+  - Use the self-cleaning cover on the brush head to run clean water through the bristles.
+  refs:
+  - src: gtech-web-white-spot-sc03-20261211
+    loc: line 214
+    quote: The Spot Cleaners brush head includes a Self-Cleaning Cover which directs clean water through the brush-head, rinsing the bristles clean.

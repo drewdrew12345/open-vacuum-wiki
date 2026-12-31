@@ -1,0 +1,50 @@
+kind: model
+tier: A
+id: lg-vr1028wd
+brand: lg
+family: lg-hombot-vr10
+name: LG Hom-Bot VR1028WD
+model_number:
+  v: VR1028WD
+  src: lg-fr-vr1028wd-20261118-20261209
+  quote: LG VR1028WD
+  conf: high
+  note: model number as printed on LG's own product page
+  loc: line 380
+type: robot
+region: FR
+inherit_from_family: false
+accuracy: sourced
+sources:
+- lg-fr-vr1028wd-20261118
+- lg-gap-vr1028wd
+- lg-fr-vr1028wd-20261118-20261209
+specs:
+  voltage_v:
+    v: '14.8'
+    unit: V
+    src: lg-fr-vr1028wd-20261118-20261209
+    loc: line 452
+    quote: 14.8V / 1900 mAh
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: lg-fr-vr1028wd-20261118-20261209
+    loc: line 454
+    quote: 3 heures
+    conf: high
+  sound_dba:
+    v: '60'
+    unit: dB(A)
+    src: lg-fr-vr1028wd-20261118-20261209
+    loc: line 392
+    quote: Niveau sonore 60 dB(A)
+    conf: high
+  filtration:
+    v: Hepa 10
+    src: lg-fr-vr1028wd-20261118-20261209
+    loc: line 434
+    quote: Hepa 10
+    conf: high
+status: partial

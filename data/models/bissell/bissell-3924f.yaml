@@ -1,0 +1,118 @@
+kind: model
+tier: A
+id: bissell-3924f
+brand: bissell
+name: BISSELL SpotClean™ ProHeat SmartMix
+model_number:
+  v: 3924F
+  conf: high
+  quote: Model Number 3924F
+  src: bissell-au-3924f-20261211
+  loc: line 132
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-3924f-20261211
+- bissell-3924f-guide-20261230-78
+status: stub
+region: AU
+family: bissell-3924f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '1220'
+    unit: W
+    src: bissell-au-3924f-20261211
+    loc: lines 172 and 173, model line 171
+    quote: Wattage 1220w
+    conf: high
+  clean_tank_capacity:
+    v: '1'
+    unit: L
+    src: bissell-au-3924f-20261211
+    loc: lines 180 and 181, model line 171
+    quote: Clean Tank Capacity 1L
+    conf: high
+  dirty_tank_capacity:
+    v: '850'
+    unit: ml
+    src: bissell-au-3924f-20261211
+    loc: lines 182 and 183, model line 171
+    quote: Dirty Water Tank Capacity 850ml
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-3924f-20261211
+    loc: lines 178 and 179, model line 171
+    quote: Power Cord Length 4.5m
+    conf: high
+parts:
+- name: Clean tank assembly
+  category: solution_tank
+  part_number:
+    v: '1648943'
+    src: bissell-au-products-p1
+    loc: store record 8998107611380
+    quote: '1648943'
+    conf: high
+  notes: 'Store title: Clean Tank Assembly for SpotClean ProHeat SmartMix 3924F'
+- name: Dirt tank
+  category: recovery_tank
+  part_number:
+    v: '1638663'
+    src: bissell-au-products-p1
+    loc: store record 8924129558772, fit list
+    quote: '1638663'
+    conf: high
+  notes: 'Store title: Dirt Tank for Select SpotClean Models'
+- name: Clean tank cap
+  category: other
+  part_number:
+    v: '1638661'
+    src: bissell-au-products-p1
+    loc: store record 8924122087668, fit list
+    quote: '1638661'
+    conf: high
+  notes: 'Store title: Clean Tank Cap for Select SpotClean Models'
+maintenance:
+- task: Empty and rinse the dirty tank
+  steps:
+  - At MAX, tilt the dirty tank out and lift off its lid. Empty the tank and rinse it.
+  - Replace the lid. Tilt the tank into position and press near the top until it clicks.
+  refs:
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 312
+    quote: ' 1. Empty dirty water tank         2. Tilt and pull away dirty   3. Pull up on dirty tank lid to'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 313
+    quote: ' when “MAX” full line is           water tank to remove from     remove.'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 314
+    quote: ' reached. Do not allow water       machine.'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 315
+    quote: ' level to exceed MAX full line.'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 329
+    quote: ' 4. Pour out dirty water and       5. Reinstall tank lid.        6. To reinstall tank, tilt and'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 330
+    quote: ' rinse tank.                                                     push firmly near top of tank'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 331
+    quote: '                                                                 until it clicks into place'
+- task: Clean tools before storage
+  steps:
+  - Remove the tools and rinse them under running water. Let them dry and store the cleaner indoors.
+  refs:
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 354
+    quote: ' 1. Remove and rinse tools                   2. Wrap hose for storage.'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 355
+    quote: ' under clean, running water.                 Store indoors in a secure,'
+  - src: bissell-3924f-guide-20261230-78
+    loc: line 356
+    quote: ' Allow tools to dry.                         dry location.'

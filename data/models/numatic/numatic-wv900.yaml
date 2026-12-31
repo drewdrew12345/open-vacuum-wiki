@@ -1,0 +1,107 @@
+kind: model
+tier: B
+id: numatic-wv900
+brand: numatic
+name: Numatic WV900 / WVD900
+model_number:
+  v: WV900
+  src: numatic-auto-wv900
+  loc: line 136
+  quote: Simplex One-Motored Model – WV900
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: wet_dry
+subtype: portable
+type_basis:
+  v: Wet or Dry
+  src: numatic-auto-wv900
+  loc: lines 136 and 142
+  quote: Simplex One-Motored Model – WV900
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+  note: "Use the dry filter for dry pickup and the safety float valve for wet pickup."
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '10'
+    unit: m
+    src: numatic-auto-wv900
+    loc: line 150, heading line 149, page title
+    quote: Power Cord      10 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '25.2'
+    unit: kg
+    src: numatic-auto-wv900
+    loc: line 151, heading line 149, page title
+    quote: Weight      25.2 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+    note: "Single-motor version."
+  dimensions:
+    v: 490 mm x 800 mm x 880 mm
+    src: numatic-auto-wv900
+    loc: line 154, heading line 149, page title
+    quote: Dimensions      490 mm x 800 mm x 880 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Permatex
+    src: numatic-auto-wv900
+    loc: line 155, heading line 149, page title
+    quote: Filter Type      Permatex
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Cleaning Range
+  value: 26.8 m
+- label: Airflow
+  value: 49 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2400 mm
+- label: Vacuum Motor
+  value: 1 x 1000 W
+- label: Capacity Dry
+  value: 40 L
+- label: Capacity Wet
+  value: 32 L
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/wv900/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - WV900
+sources:
+- numatic-auto-wv900
+status: partial
+consumables:
+- kind: filter
+  name: Primary PermaTex Filter
+  part_number:
+    conf: high
+    loc: accessory card 252
+    method: data_layer
+    note: "Available accessory."
+    quote: '604116'
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv900
+    v: '604116'
+  replacement_name:
+    conf: high
+    loc: accessory card 252
+    method: data_layer
+    note: "Available accessory."
+    quote: Primary PermaTex Filter
+    retrieved: '2026-11-02'
+    src: numatic-auto-wv900
+    v: Primary PermaTex Filter

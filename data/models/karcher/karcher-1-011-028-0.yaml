@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: karcher-1-011-028-0
+brand: karcher
+name: Kärcher CV 60/2 RS Bp 1.011-028.0
+model_number:
+  v: 1.011-028.0
+  src: karcher-pi-10110280-20261211
+  loc: line 8
+  quote: Order no.                                       1.011-028.0
+  conf: high
+type: upright
+type_basis:
+  v: upright
+  src: karcher-pi-10110280-20261211
+  loc: lines 8 and 2
+  quote: Order no.                                       1.011-028.0
+  conf: high
+family: karcher-1-011-028-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-it-10110280
+- karcher-pi-10110280-20261211
+specs:
+  voltage_v:
+    v: '36'
+    unit: V
+    src: karcher-pi-10110280-20261211
+    loc: line 14
+    quote: Voltage                              V          36                  Upholstery nozzle
+    conf: high
+  sound_dba:
+    v: '68'
+    unit: dBA
+    src: karcher-pi-10110280-20261211
+    loc: line 26
+    quote: Sound pressure level                 dB(A)      68
+    conf: high
+  dimensions:
+    v: 1120 × 640 × 1290
+    unit: mm
+    src: karcher-pi-10110280-20261211
+    loc: line 33
+    quote: Dimensions (L × W × H)               mm         1120 × 640 × 1290
+    conf: high
+  brush_motor_w:
+    v: '373'
+    conf: high
+    unit: W
+    quote: Motor rating of brush motor          W          373
+    src: karcher-pi-10110280-20261211
+    loc: line 28
+status: stub
+parts:
+- category: other
+  name: Side brush
+  part_number:
+    src: karcher-pi-10110280-20261211
+    loc: line 78
+    quote: Side brush CV 60/2 RS                                4 8.634-216.0   Side brush, black.                                                                                  
+    v: 8.634-216.0
+    conf: high
+- category: brush_roll
+  name: Black standard roller brush
+  part_number:
+    src: karcher-pi-10110280-20261211
+    loc: line 79
+    quote: Roller brush, standard bristles, black               5 8.634-050.0   Soft roller brush with a length of 508 mm and standard black polyamide bristles for all common      
+    v: 8.634-050.0
+    conf: high
+consumables:
+- kind: bag
+  name: Paper filter bags, 10 per pack
+  part_number:
+    src: karcher-pi-10110280-20261211
+    loc: line 83
+    quote: 'Paper filter bags, 10 Piece(s), CV 60/2              6 8.634-104.0   Premium paper filter bags, suitable for Kärcher dry vacuum cleaners. Contents: 10-pack.             '
+    v: 8.634-104.0
+    conf: high
+- kind: filter
+  name: HEPA filter cartridge
+  part_number:
+    src: karcher-pi-10110280-20261211
+    loc: line 86
+    quote: HEPA filter cartridge                                7 8.634-529.0   HEPA filter cartridge with carbon content for dust-free and odour-reduced exhaust air recirculation. 
+    v: 8.634-529.0
+    conf: high

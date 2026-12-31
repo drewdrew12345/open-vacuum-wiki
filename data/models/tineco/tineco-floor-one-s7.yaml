@@ -1,0 +1,134 @@
+kind: model
+id: tineco-floor-one-s7
+brand: tineco
+family: tineco-floor-one-s7-series
+name: Tineco Floor One S7 series
+model_number:
+  v: FLOOR ONE S7
+  src: tineco-p4-cl2335d-floor-one-s7
+  loc: line 1
+  quote: '    FLOOR ONE S7 SERIES'
+  conf: high
+type: wet_clean
+type_basis:
+  v: 'Smart Cordless Floor Washer'
+  src: tineco-p4-cl2335d-floor-one-s7
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE S7 SERIES'
+  conf: high
+subtype: wet_dry_hard_floor
+region: US
+variants: []
+specs:
+  battery:
+    v: 25.2V 3900mAh
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 270
+    quote: '        Voltage                            25.2V     3900mAh Li-Ion'
+    conf: high
+  motor_power_w:
+    v: '230'
+    unit: W
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 272
+    quote: '        Rated Power                        230W'
+    conf: high
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 276
+    quote: '        Charging Time                      4-5 hrs'
+    conf: high
+  clean_tank_capacity:
+    v: '0.85'
+    unit: L
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 280
+    quote: '        CWT Capacity                       ~0.85L'
+    conf: high
+  dirty_tank_capacity:
+    v: '0.72'
+    unit: L
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 282
+    quote: '        DWT Capacity                       ~0.72L'
+    conf: high
+  voltage_v:
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 270
+    quote: '        Voltage                            25.2V     3900mAh Li-Ion'
+    v: '25.2'
+    conf: high
+    unit: V
+  runtime_min:
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 274
+    quote: '        Running Time                       28-40 mins'
+    v: 28-40
+    conf: high
+    unit: min
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 398
+    quote: '                                Dry Filter'
+    v: Dry Filter
+    conf: high
+- kind: filter
+  name: Filter net
+  standard_fit:
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 399
+    quote: '                                Dry filter and filter net can block large particles and debris, ensure'
+    v: filter net
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: YLJX2I-T300100
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 286
+    quote: '     * For use only with TINECO charger YLJX2I-T300100/AA2338A.'
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+- name: Charger
+  category: electrical
+  replacement_name:
+    v: AA2338A
+    src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 286
+    quote: '     * For use only with TINECO charger YLJX2I-T300100/AA2338A.'
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+issues: []
+maintenance:
+- task: Care for the dry filter and roller
+  steps:
+  - After each use, clean and dry the dirty water tank, filters, brush roller and cover.
+  - Lift the dry filter out by the recesses at its sides. Rinse under running water and let it dry completely before fitting it to the tank lid.
+  - Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 796
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, filters, brush roller,
+  - src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 797
+    quote: '       brush roller cover completely after each use.'
+  - src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 846
+    quote: • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and
+  - src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 847
+    quote: '  must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2335d-floor-one-s7
+    loc: line 939
+    quote: • To maintain optimal performance, replace the brush roller every 6 months.
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-cl2335d-floor-one-s7
+status: partial

@@ -1,0 +1,83 @@
+kind: model
+tier: A
+id: kenmore-ds2010
+brand: kenmore
+name: Kenmore DS2010
+model_number:
+  v: DS2010
+  src: kenmore-ds2010-oem-20261210
+  loc: line 132
+  quote: DS2010
+  conf: high
+type: stick
+type_basis:
+  v: Stick Vacuum
+  src: kenmore-ds2010-oem-20261210
+  loc: line 114 and title
+  quote: DS2010
+  conf: high
+sources:
+- kenmore-floorcare-ds2010
+- kenmore-ds2010-oem-20261210
+- kenmore-ds2010-guide-20261230-361
+status: stub
+family: kenmore-ds2010-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA media filter
+  part_number:
+    v: '561125102'
+    conf: high
+    src: kenmore-ds2010-guide-20261230-361
+    loc: line 233
+    quote: ' HEPA Media Filter          561125102             561125102'
+parts:
+- name: Motorized nozzle
+  category: power_head
+  part_number:
+    v: '561125108'
+    conf: high
+    src: kenmore-ds2010-guide-20261230-361
+    loc: line 239
+    quote: ' Motorized Nozzle           561125108             561125108'
+maintenance:
+- task: Empty the cup after every use
+  steps:
+  - Turn off the vacuum. Press both cup releases together and empty the cup.
+  - Lift the HEPA filter by its handle. Gently brush the filter and basket, wash both with water and air dry completely for 24 hours.
+  refs:
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 510
+    quote: For best performance, empty the          3. Carefully remove the HEPA
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 511
+    quote: dust cup after every use. Never             filter from the filter basket
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 512
+    quote: operate the vacuum cleaner                  using the handle. Gently brush
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 513
+    quote: without dust cup and filter in              away loose debris from both.
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 514
+    quote: place.                                      Wash the basket and filter with
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 515
+    quote: Before emptying the dust cup,               water, and allow them to air
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 516
+    quote: ensure the vacuum is turned off.            dry thoroughly for 24 hours.
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 517
+    quote: 1. Press the left & right release
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 518
+    quote: '   buttons of the dust cup at the'
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 519
+    quote: '   same time to separate the dust'
+  - src: kenmore-ds2010-guide-20261230-361
+    loc: line 520
+    quote: '   cup from the vacuum cleaner.'

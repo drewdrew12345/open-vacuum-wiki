@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: karcher-1-100-113-0
+brand: karcher
+name: Kärcher Puzzi 100 Super 1.100-113.0
+model_number:
+  v: 1.100-113.0
+  src: karcher-de-11001130-20261211
+  quote: 'Bestellnummer: 1.100-113.0'
+  conf: medium
+  loc: line 51
+type: carpet_cleaner
+sources:
+- karcher-cz-11001130
+- karcher-de-11001130-20261211
+- karcher-accessory-41301160-de-20261230
+- karcher-accessory-47622190-de-20261230
+- karcher-accessory-47622200-de-20261230
+- karcher-accessory-63943750-de-20261230
+status: stub
+family: karcher-1-100-113-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Hand nozzle for upholstery
+  category: upholstery_tool
+  part_number:
+    v: 4.130-116.0
+    src: karcher-accessory-41301160-de-20261230
+    loc: line 48, device list 1.100-113.0
+    quote: 'Bestellnummer: 4.130-116.0'
+    conf: high
+- name: Hard-surface adapter for hand nozzle
+  category: attachment
+  part_number:
+    v: 4.762-219.0
+    src: karcher-accessory-47622190-de-20261230
+    loc: line 48, device list 1.100-113.0
+    quote: 'Bestellnummer: 4.762-219.0'
+    conf: high
+  notes: For hand nozzle 4.130-116.0. Check the nozzle before ordering.
+- name: Hard-floor attachment, DN 38
+  category: attachment
+  part_number:
+    v: 4.762-220.0
+    src: karcher-accessory-47622200-de-20261230
+    loc: line 48, device list 1.100-113.0
+    quote: 'Bestellnummer: 4.762-220.0'
+    conf: high
+  notes: For floor nozzles 4.130-127.0 and 4.130-394.0. Check the nozzle before ordering.
+- name: Puzzi spray and suction hose, 4 m
+  category: hose
+  part_number:
+    v: 6.394-375.0
+    src: karcher-accessory-63943750-de-20261230
+    loc: line 48, device list 1.100-113.0
+    quote: 'Bestellnummer: 6.394-375.0'
+    conf: high

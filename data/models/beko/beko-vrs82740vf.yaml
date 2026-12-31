@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: beko-vrs82740vf
+brand: beko
+name: Beko VRS82740VF
+model_number:
+  v: VRS 82740 VF
+  src: beko-vrs82740vf-manual-20261218
+  loc: line 8
+  quote: VRS 82740 VF
+  conf: high
+type: stick
+type_basis:
+  v: Cordless Stick
+  src: beko-vrs82740vf-manual-20261218
+  loc: lines 8 and 1
+  quote: VRS 82740 VF
+  conf: high
+sources:
+- beko-manua-ls-brooms
+- beko-vrs82740vf-manual-20261218
+status: stub
+family: beko-vrs82740vf-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 36
+    src: beko-vrs82740vf-manual-20261218
+    loc: line 263
+    quote: Rated voltage                :36 V
+    conf: high
+    unit: V
+    note: Rated voltage. The 40 V row is labeled maximum voltage and is not stored.
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: beko-vrs82740vf-manual-20261218
+    loc: line 467
+    quote: 5. Remove the foam filter under the HEPA filter.
+    v: HEPA filter
+    conf: high
+- kind: filter
+  name: Foam filter
+  standard_fit:
+    src: beko-vrs82740vf-manual-20261218
+    loc: line 467
+    quote: 5. Remove the foam filter under the HEPA filter.
+    v: foam filter
+    conf: high
+maintenance:
+- task: Wash and dry the HEPA filter
+  steps:
+  - Shake off loose debris before rinsing under running water. Dry at room temperature for at least 24 hours.
+  refs:
+  - src: beko-vrs82740vf-manual-20261218
+    loc: line 442
+    quote: '                                                  4. Remove the HEPA filter on the cyclone.'
+  - src: beko-vrs82740vf-manual-20261218
+    loc: line 443
+    quote: '                                                  5. You can wash the filter under running water'
+  - src: beko-vrs82740vf-manual-20261218
+    loc: line 444
+    quote: '                                                     after shaking it off.'
+  - src: beko-vrs82740vf-manual-20261218
+    loc: line 445
+    quote: '                                                  6. If you wash the HEPA filter, dry it at room'
+  - src: beko-vrs82740vf-manual-20261218
+    loc: line 446
+    quote: '                                                     temperature (for 24 hours minimum). Do'

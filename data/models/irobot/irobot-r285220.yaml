@@ -1,0 +1,128 @@
+kind: model
+tier: A
+id: irobot-r285220
+brand: irobot
+name: iRobot Roomba Plus 575 Combo Robot + AutoWash dock R285220
+model_number:
+  v: 'R285220'
+  src: irobot-live-r285220-20261211
+  loc: line 98
+  quote: 'Item # R285220 r285220'
+  conf: high
+type: robot
+type_basis:
+  v: Robot
+  src: irobot-live-r285220-20261211
+  loc: line 98 and title
+  quote: 'Item # R285220 r285220'
+  conf: high
+subtype: robot_vacuum_mop
+region: US
+specs:
+  weight_lb:
+    v: '9.44'
+    unit: lb
+    src: irobot-auto-r285220
+    loc: line 198, model line 96
+    quote: 'Robot Weight (lb): 9.44'
+    conf: high
+  dimensions:
+    v: 14.1 x 13.8 x 4.2
+    unit: in
+    src: irobot-auto-r285220
+    loc: line 199, model line 96
+    quote: 'Robot Dimensions (in): 14.1 x 13.8 x 4.2'
+    conf: high
+  battery:
+    v: Lithium-ion
+    src: irobot-auto-r285220
+    loc: line 200, model line 96
+    quote: 'Battery Type: Lithium-ion'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions (in)
+  value: 18.1 x 15.0 x 19.8
+auto:
+  extractor: extract_b/1:irobot_sfcc
+  page_url: https://www.irobot.com/en_US/roomba-plus-575-combo/R285220.html
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - R285220
+maintenance:
+- task: Clean the bin, brushes and contacts
+  steps:
+  - Wipe out the robot's bin. Rinse the dock's water tanks. Clean the brushes and the charging contacts.
+  refs:
+  - &id001
+    src: irobot-live-r285220-20261211
+    loc: line 225, answer to line 224
+    quote: 'A: Perform basic care to keep your robot and dock running smoothly: wipe the robot bin, rinse dock water tanks, clean charging contacts & brushes, and change the filter, brushes, and mop pads every 3-6 months.'
+- task: Replace the filter, brushes and mop pads
+  steps:
+  - Fit a new filter, brushes and mop pads every three to six months.
+  refs:
+  - *id001
+sources:
+- irobot-part-4862687-20261230
+- irobot-part-4861286-20261230
+- irobot-part-4860682-20261230
+- irobot-part-4860487-20261230
+- irobot-part-4860486-20261230
+- irobot-part-4860283-20261230
+- irobot-auto-r285220
+- irobot-live-r285220-20261211
+status: stub
+family: irobot-r285220-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: Mop pads, 6 per pack
+  part_number:
+    v: '4860486'
+    src: irobot-part-4860486-20261230
+    loc: line 115, fit name line 144
+    quote: 'Item # 4860486 4860486'
+    conf: high
+- kind: filter
+  name: Filter, 3 per pack
+  part_number:
+    v: '4860487'
+    src: irobot-part-4860487-20261230
+    loc: line 115, fit name line 146
+    quote: 'Item # 4860487 4860487'
+    conf: high
+- kind: bag
+  name: "Dirt disposal bags, three-pack"
+  part_number:
+    v: '4861286'
+    src: irobot-part-4861286-20261230
+    loc: line 115, fit name line 164
+    quote: 'Item # 4861286 4861286'
+    conf: high
+parts:
+- name: Edge-sweeping side brush, 3 per pack
+  category: other
+  part_number:
+    v: '4860283'
+    src: irobot-part-4860283-20261230
+    loc: line 93, fit name line 125
+    quote: 'Item # 4860283 4860283'
+    conf: high
+- name: Replenishment kit
+  category: other
+  part_number:
+    v: '4860682'
+    src: irobot-part-4860682-20261230
+    loc: line 111, fit name line 148
+    quote: 'Item # 4860682 4860682'
+    conf: high
+- name: Multi-surface bristle brush
+  category: brush_roll
+  part_number:
+    v: '4862687'
+    src: irobot-part-4862687-20261230
+    loc: line 111, fit name line 143
+    quote: 'Item # 4862687 4862687'
+    conf: high

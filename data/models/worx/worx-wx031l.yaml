@@ -1,0 +1,104 @@
+kind: model
+tier: A
+id: worx-wx031l
+brand: worx
+name: Worx WX031L
+model_number:
+  v: "WX031L"
+  src: worx-wx031l-manual-20261223
+  loc: line 8
+  quote: "                                                 WX031L WX031L.X"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "Model number as printed on the manual cover."
+type: wet_dry
+subtype: cordless_tool
+type_basis:
+  v: "wet/dry"
+  src: worx-wx031l-manual-20261223
+  loc: lines 8 and 1
+  quote: "                                                 WX031L WX031L.X"
+  conf: high
+  retrieved: '2026-12-23'
+  note: "The manual cover names this machine a wet/dry vacuum."
+sources:
+- worx-wx031l-manual-20261223
+- worx-wx031l-parts-fcworx-20261229
+status: stub
+family: worx-wx031l-family
+inherit_from_family: false
+accuracy: sourced
+region: US
+specs:
+  voltage_v:
+    v: 20
+    unit: V
+    src: worx-wx031l-manual-20261223
+    loc: line 335
+    quote: "Rated Voltage                           20V"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Rated voltage printed in the technical data."
+  airflow_cfm:
+    v: 38
+    unit: CFM
+    src: worx-wx031l-manual-20261223
+    loc: line 339
+    quote: "Air Flow                       38 CFM (1.1 m3/min)"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Air flow printed in the technical data."
+  tank_capacity_gal:
+    v: 2.1
+    unit: gal
+    src: worx-wx031l-manual-20261223
+    loc: line 341
+    quote: "Dustbin Capacity                    2.1 Gal (8 L)"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Dustbin capacity printed in the technical data."
+  weight_lb:
+    v: 6.62
+    unit: lb
+    src: worx-wx031l-manual-20261223
+    loc: line 347
+    quote: "Machine Weight                        6.62 lbs"
+    conf: high
+    retrieved: '2026-12-23'
+    note: "Machine weight printed in the technical data."
+consumables:
+- kind: filter
+  name: HEPA filter
+  part_number:
+    v: WA6078
+    src: worx-wx031l-parts-fcworx-20261229
+    loc: line 25
+    quote: WA6078
+    conf: high
+    note: Worx names WX031L in the compatibility statement on line 38.
+maintenance:
+- task: Clean the filter
+  steps:
+  - Loosen the screws on the tank lid to remove the filter. Shake loose dirt off gently. Seat it correctly on the lid and tighten the screws. Never machine-wash the filter.
+  refs:
+  - src: worx-wx031l-manual-20261223
+    loc: line 460
+    quote: 'To Clean/Replace: Remove the filter by loosening the'
+  - src: worx-wx031l-manual-20261223
+    loc: line 461
+    quote: screws on top of the tank lid. Lightly shake any dust or dirt                                                        13
+  - src: worx-wx031l-manual-20261223
+    loc: line 462
+    quote: off the filter or replace it if needed. Reinstall the filter by
+  - src: worx-wx031l-manual-20261223
+    loc: line 463
+    quote: aligning it back on the lid and tightening the screws.
+  - src: worx-wx031l-manual-20261223
+    loc: line 464
+    quote: 'NOTE: Make sure the filter is seated properly.'
+  - src: worx-wx031l-manual-20261223
+    loc: line 465
+    quote: '       WARNING: Never wash the filter in a washing'
+  - src: worx-wx031l-manual-20261223
+    loc: line 466
+    quote: '       machine.'

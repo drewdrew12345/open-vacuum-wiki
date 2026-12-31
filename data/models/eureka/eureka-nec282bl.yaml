@@ -1,0 +1,68 @@
+kind: model
+tier: B
+id: eureka-nec282bl
+brand: eureka
+name: Eureka RapidClean Pro Bagless Cordless Stick Vacuum Cleaner for Hard Floor & Carpet with LED Headlights, 40Min Runtime, in Blue NEC282BL
+model_number:
+  v: NEC282BL
+  src: eureka-auto-nec282bl
+  loc: line 180
+  quote: NEC282BL
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: stick
+type_basis:
+  v: Stick
+  src: eureka-auto-nec282bl
+  loc: line 180 and title
+  quote: NEC282BL
+  conf: medium
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  dimensions:
+    v: 9.8"L x 6.3"W x 43.3"H
+    src: eureka-auto-nec282bl
+    loc: lines 181 and 182, model line 180
+    quote: Product Dimensions 9.8"L x 6.3"W x 43.3"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '5.1'
+    unit: lb
+    src: eureka-auto-nec282bl
+    loc: lines 183 and 184, model line 180
+    quote: Product Weight 5.1 lb
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  sound_dba:
+    v: '65'
+    unit: dB
+    src: eureka-auto-nec282bl
+    loc: lines 191 and 192, model line 180
+    quote: Noise Level 65dB
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Product Number
+  value: RapidClean Pro
+- label: Runtime Unit
+  value: 40 minutes
+- label: Surface Recommendation
+  value: Hard Floor
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/rapidclean-pro-bagless-cordless-stick-vacuum-cleaner-for-hard-floor-carpet-with-led-headlights-40min-runtime-in-blue
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEC282BL
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nec282bl
+status: partial

@@ -1,0 +1,80 @@
+kind: model
+tier: A
+id: eureka-nes100
+brand: eureka
+family: eureka-nes100-family
+name: Eureka NES100
+model_number:
+  v: NES100
+  conf: high
+  src: eureka-auto-nes100
+  loc: page title
+  quote: Eureka NES100 – Compact 3-in-1 Corded Vacuum for Quick Pickups - Eureka US
+type: stick
+type_basis:
+  v: Corded stick vacuum cleaner
+  conf: high
+  src: eureka-nes100-guide-20261230
+  loc: lines 1 and 2
+  quote: '                                                             NES100 Series'
+  note: "The guide covers the NES100 series. The specifications are for the NES100."
+region: US
+specs:
+  motor_power_w:
+    v: '240'
+    unit: W
+    src: eureka-auto-nes100
+    loc: lines 207 and 208, model line 149
+    quote: Wattage 240 watts
+    conf: high
+  dimensions:
+    v: 44"L x 13.78"W x 13.28"H
+    src: eureka-auto-nes100
+    loc: lines 211 and 212, model line 149
+    quote: Product Dimensions 44"L x 13.78"W x 13.28"H
+    conf: high
+  weight_lb:
+    v: '2.8'
+    unit: lb
+    src: eureka-auto-nes100
+    loc: lines 213 and 214, model line 149
+    quote: Item Weight 2.8 pounds
+    conf: high
+listed_attributes:
+- label: Included Components
+  value: Crevice Tool
+- label: Is Cordless?
+  value: 'No'
+- label: Capacity
+  value: 0.7 Liters
+- label: Recommended Uses For Product
+  value: Bare Floor, Hardwoord, Tile Floor, Carpet
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-corded-stick-vacuum-cleaner-3-in-1-handheld-vac-nes100
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NES100
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nes100
+- eureka-nes100-guide-20261230
+- eureka-auto-parts
+status: partial
+consumables:
+- kind: filter
+  name: Inlet filter kit
+  part_number:
+    v: ST0107
+    src: eureka-auto-parts
+    loc: store record 9704993718562
+    quote: ST0107
+    conf: high
+    note: The number is for the kit with one filter and two sponges.
+  replacement_name:
+    v: NES100 Inlet Filter Kit – 1 Filter, 2 Sponges
+    src: eureka-auto-parts
+    loc: store record 9704993718562
+    quote: NES100 Inlet Filter Kit – 1 Filter, 2 Sponges
+    conf: high

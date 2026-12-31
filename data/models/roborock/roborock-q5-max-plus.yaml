@@ -1,0 +1,73 @@
+kind: model
+tier: A
+id: roborock-q5-max-plus
+brand: roborock
+name: Roborock Q5 Max+
+model_number:
+  v: Q5 Max+
+  src: roborock-live-q5-max-plus-20261211
+  loc: line 352
+  quote: The Q5 Max+ cleans hardwood floors by moving in the direction of the seams and getting between the cracks for better cleaning efficiency, leaving dirt nowhere to hide.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum Cleaner
+  src: roborock-live-q5-max-plus-20261211
+  loc: page title
+  quote: Roborock Q5 Max+ Robot Vacuum Cleaner with Auto-Empty Dock | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: '5500'
+    unit: Pa
+    src: roborock-live-q5-max-plus-20261211
+    loc: line 327
+    quote: 'Meet the Q5 Max+, your dirt and dust conqueror. With DuoRoller™ Brush and 5500 Pa suction power, it effortlessly tackles cleaning challenges. Thanks to PreciSense® LiDAR navigation, routes are optimized, while auto-emptying handles manual tasks.'
+    conf: high
+  bin_capacity:
+    v: '770'
+    unit: ml
+    src: roborock-live-q5-max-plus-20261211
+    loc: line 342
+    quote: 'Enjoy uninterrupted cleaning with the mighty 5200mAh battery and a spacious 770ml onboard dustbin. Q5 Max+ is prepared for cleaning marathons that last up to 4 hours.'
+    conf: high
+  battery:
+    v: '5200'
+    unit: mAh
+    src: roborock-live-q5-max-plus-20261211
+    loc: line 342
+    quote: 'Enjoy uninterrupted cleaning with the mighty 5200mAh battery and a spacious 770ml onboard dustbin. Q5 Max+ is prepared for cleaning marathons that last up to 4 hours.'
+    conf: high
+listed_attributes:
+- label: Retail box Dimensions
+  value: 19.2*15*14.5 inches
+- label: Box Weight
+  value: 25 lbs.
+- label: Robot Dimensions
+  value: Robot:13.9*13.8*3.8 inches Dock:12*17.3*16.7 inches
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-q5-max-plus
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Q5 Max+
+sources:
+- roborock-auto-q5-max-plus
+- roborock-auto-catalogue
+- roborock-live-q5-max-plus-20261211
+status: stub
+family: roborock-q5-max-plus-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: Dust bags (6-pack)
+  replacement_name:
+    v: Roborock Dust Bag*6 pcs
+    src: roborock-live-q5-max-plus-20261211
+    loc: line 262
+    quote: Roborock Dust Bag*6 pcs for S8 Pro Ultra, S8+, Q8 Max+, Q5 Pro+, Q5 Max+, Q55 DuoRoller+, Q5+, Q10 X5+, Q10 S5+, Q7 L5+, Q7 M5+, Q7 Series, S7 MaxV Ultra, S7 Max Ultra, S7 Pro Ultra
+    conf: high
+    note: The replacement listing explicitly includes Q5 Max+.

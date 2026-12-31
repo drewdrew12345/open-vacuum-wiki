@@ -1,0 +1,92 @@
+kind: model
+id: tineco-pure-one-station-furfree
+brand: tineco
+family: tineco-pure-one-station-furfree-series
+name: Tineco Pure One Station Furfree series
+model_number:
+  v: PURE ONE STATION FURFREE
+  src: tineco-blog-pure-one-station-furfree-pet-hair-20261209
+  quote: Tineco Pure One Station FurFree cordless stick vacuum includes an extension hose, a mini power brush, a 2-in-1 crevice dusting brush, a FurFree Kit brush, and the ZeroTangle brush.
+  conf: high
+  loc: line 125
+type: stick
+type_basis:
+  v: cordless stick vacuum
+  src: tineco-blog-pure-one-station-furfree-pet-hair-20261209
+  quote: Tineco Pure One Station FurFree cordless stick vacuum includes an extension hose, a mini power brush, a 2-in-1 crevice dusting brush, a FurFree Kit brush, and the ZeroTangle brush.
+  conf: medium
+  note: "This identification is specific to the cordless PURE ONE STATION FURFREE."
+  loc: line 125
+region: US
+variants: []
+specs:
+  filtration:
+    v: 4-stage Filtration System
+    src: tineco-blog-pure-one-station-furfree-pet-hair
+    loc: line 116
+    quote: Tineco Pure One Station FurFree 4-stage Filtration System
+    conf: high
+  power_configuration:
+    v: cordless
+    src: tineco-blog-pure-one-station-furfree-pet-hair
+    loc: line 123
+    quote: Tineco Pure One Station FurFree cordless stick vacuum includes an extension hose, a mini power brush, a 2-in-1 crevice dusting brush, a FurFree Kit brush, and the ZeroTangle brush.
+    conf: high
+consumables:
+- kind: filter
+  name: Vacuum mesh filter
+  standard_fit:
+    src: tineco-p4-zb2225c-01-pure-one-station-furfree
+    loc: line 691
+    quote: Dustbin and Mesh Filter (Appliance)
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  standard_fit:
+    src: tineco-p4-zb2225c-01-pure-one-station-furfree
+    loc: line 722
+    quote: '     HEPA Filter'
+    v: HEPA Filter
+    conf: high
+  interval:
+    src: tineco-p4-zb2225c-01-pure-one-station-furfree
+    loc: line 688
+    quote: • Wash and dry the HEPA filter every 6 months, replacing it every 24 months.                              EN
+    v: 24 months
+    conf: high
+parts:
+- name: Power supply
+  category: electrical
+  replacement_name:
+    v: AA2237
+    src: tineco-p4-zb2225c-01-pure-one-station-furfree
+    loc: line 143
+    quote: 28. Use only with <AA2237/AA2311> supply unit. This appliance contains batteries that
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+- name: Power supply
+  category: electrical
+  replacement_name:
+    v: AA2311
+    src: tineco-p4-zb2225c-01-pure-one-station-furfree
+    loc: line 143
+    quote: 28. Use only with <AA2237/AA2311> supply unit. This appliance contains batteries that
+    conf: high
+  notes: Match the model on the original unit. The guide lists two designations.
+issues: []
+maintenance:
+- task: Care for the HEPA filter
+  steps:
+  - Wash and dry the HEPA filter twice a year. Replace it every two years.
+  refs:
+  - src: tineco-p4-zb2225c-01-pure-one-station-furfree
+    loc: line 688
+    quote: • Wash and dry the HEPA filter every 6 months, replacing it every 24 months.                              EN
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2225c-01-pure-one-station-furfree
+- tineco-blog-pure-one-station-furfree-pet-hair
+- tineco-blog-pure-one-station-furfree-pet-hair-20261209
+status: stub

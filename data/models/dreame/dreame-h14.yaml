@@ -1,0 +1,172 @@
+kind: model
+tier: A
+id: dreame-h14
+brand: dreame
+family: dreame-wet-dry-vacuums
+name: Dreame H14 Wet and Dry Vacuum
+model_number:
+  v: H14
+  src: dreame-us-h14-20261121-20261209
+  quote: Product Name Dreame H14 Wet and Dry Vacuum
+  conf: high
+  loc: line 728
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Wet and Dry Vacuum
+  src: dreame-us-h14-20261121-20261209
+  quote: Product Name Dreame H14 Wet and Dry Vacuum
+  conf: high
+  loc: line 728
+region: US
+specs:
+  runtime_min:
+    v: '35'
+    src: dreame-us-h14-20261121-20261209
+    quote: H14 gives you 35 minutes of runtime in floor cleaning mode. Conquering homes up to
+    conf: high
+    unit: min
+    loc: line 697
+    note: Dreame measured this floor-cleaning time in Auto mode.
+  dirty_tank_capacity:
+    v: '650'
+    src: dreame-us-h14-20261121-20261209
+    quote: '¹¹650mL: When lying flat, H14''s maximum used water tank level is 450ml.'
+    conf: high
+    unit: ml
+    note: The used water tank holds 650 ml upright. Limit it to 450 ml when the vacuum lies flat.
+    loc: line 752
+  dirt_response:
+    v: automatically adapts power to messes
+    src: dreame-us-h14-20261121-20261209
+    loc: line 704
+    quote: H14 automatically adapts power to messes via its savvy sensor, delivering satisfactory performance without manual, back-breaking scrubbing when tackling stubborn stains.
+    conf: high
+  motor_power_w:
+    v: '400'
+    unit: W
+    src: dreame-us-h14-20261121
+    loc: line 759, model line 740
+    quote: Rated Power 400W
+    conf: high
+  weight_kg:
+    v: '5.1'
+    unit: kg
+    src: dreame-us-h14-20261121
+    loc: line 760, model line 740
+    quote: Weight 5.1kg
+    conf: high
+  battery:
+    v: 6 x 4,000mAh
+    src: dreame-us-h14-20261121
+    loc: line 761, model line 740
+    quote: Battery Capacity 6 x 4,000mAh
+    conf: high
+  charge_time_h:
+    v: '4'
+    unit: h
+    src: dreame-us-h14-20261121
+    loc: line 763, model line 740
+    quote: Charging Time 4hrs
+    conf: high
+  clean_tank_capacity:
+    v: '880'
+    unit: ml
+    src: dreame-us-h14-20261121
+    loc: line 766, model line 757
+    quote: Clean Water Tank 880mL
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clean the used water tank
+  steps:
+  - Clean the tank after each use and before and after the self-cleaning cycle. Do not rinse the tube or dirt sensor.
+  refs:
+  - src: dreame-h14-manual-20261230
+    loc: line 484
+    quote: '      Note: It is recommended to clean the Used Water Tank in time after each use, as well as before and after the self-'
+  - src: dreame-h14-manual-20261230
+    loc: line 485
+    quote: '      cleaning.                                                                                                             Note: Do not rinse the tube or the dirt sensor.'
+- task: Clean and replace the filter
+  steps:
+  - Tap the filter gently to remove surface dust. If it needs washing, rinse it with water and let it dry completely before use.
+  - Replace it every 3 to 6 months.
+  refs:
+  - src: dreame-h14-manual-20261230
+    loc: line 429
+    quote: '                                                                                                                            1. Remove the filter and gently knock off                     2. When the filter is dirty and needs'
+  - src: dreame-h14-manual-20261230
+    loc: line 432
+    quote: '                                                                                                                            the floating dust on the surface.                             washing, rinse it with water. It must be'
+  - src: dreame-h14-manual-20261230
+    loc: line 433
+    quote: '        battery, charge the appliance at least once every 3 months.                                                                                                                       completely dry before use.'
+  - src: dreame-h14-manual-20261230
+    loc: line 443
+    quote: '                                                                                                           Tank Cover       Note: Replacing the filter every 3 to 6 months is recommended.'
+- task: Clean the roller and inlet
+  steps:
+  - Use the cleaning brush to clear trapped hair. Rinse the roller and its cover with clean water and let them dry fully.
+  - Wipe the inlet with a dry cloth or damp tissue. Do not rinse the brush assembly.
+  - Replace the roller every 3 to 6 months.
+  refs:
+  - src: dreame-h14-manual-20261230
+    loc: line 515
+    quote: '      3. Clear any hair and debris caught                           4. Wipe the suction inlet with a dry cloth                                      The parts are not installed in place.'
+  - src: dreame-h14-manual-20261230
+    loc: line 517
+    quote: '      on the brush roller with the provided                         or wet tissue.'
+  - src: dreame-h14-manual-20261230
+    loc: line 518
+    quote: '      cleaning brush. Rinse the brush roller'
+  - src: dreame-h14-manual-20261230
+    loc: line 520
+    quote: '      and the cover with clean water and dry it'
+  - src: dreame-h14-manual-20261230
+    loc: line 522
+    quote: '      completely.'
+  - src: dreame-h14-manual-20261230
+    loc: line 557
+    quote: '      • Do not rinse the brush assembly with water.'
+  - src: dreame-h14-manual-20261230
+    loc: line 558
+    quote: '      • Clean as needed. Replacing the brush roller every 3 to 6 months is recommended.'
+sources:
+- dreame-h14-manual-20261230
+- dreame-us-h14-20261121
+- dreame-auto-catalogue
+- dreame-auto-h14
+- dreame-browser-h14-wet-and-dry-vacuum-20261105
+- dreame-us-h14-20261121-20261209
+- amazon-replacement-dreame-h14-kit-20261229
+status: stub
+consumables:
+- kind: filter
+  name: Filter in the H14 kit
+  replacement_name:
+    v: Accessory Cleaning Kit
+    src: amazon-replacement-dreame-h14-kit-20261229
+    loc: line 629
+    quote: This Accessory Cleaning Kit (brush roller *1+ filter*1) is perfectly compatible with Dreame H14 Pro & H14 Wet Dry Vacuum—keep your device clean and efficient!
+    conf: high
+    note: Dreame lists one filter in this kit for H14 and H14 Pro.
+- kind: floor_detergent
+  name: Multi-surface cleaning solution
+  replacement_name:
+    v: Dreame Multi-Surface Cleaning Solution for H14 Series(2-Pack,500ml Each)
+    src: dreame-gap-products-json
+    loc: store record 14743940170100, fit list
+    quote: Dreame Multi-Surface Cleaning Solution for H14 Series(2-Pack,500ml Each)
+    conf: high
+parts:
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: '20010100000981'
+    src: dreame-gap-products-json
+    loc: store record 14611223085428
+    quote: '20010100000981'
+    conf: high
+  notes: 'Store title: Dreame Brush Roller for H14/H14 Pro'

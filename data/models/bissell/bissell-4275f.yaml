@@ -1,0 +1,176 @@
+kind: model
+tier: A
+id: bissell-4275f
+brand: bissell
+name: BISSELL Crosswave Hydroscrub All In One Multi Surface Cleaner 4275F
+model_number:
+  v: 4275F
+  conf: high
+  quote: Model No. 4275F
+  src: bissell-wb-4275f-20260302180113
+  loc: line 23
+type: wet_clean
+subtype: wet_dry_hard_floor
+sources:
+- bissell-auto-sitemap
+- bissell-wb-4275f-20260302180113
+- bissell-wb-us-guide-4275-20261109
+status: stub
+family: bissell-4275f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '25'
+    unit: V
+    src: bissell-wb-4275f-20260302180113
+    loc: lines 47 and 48, model line 63
+    quote: Power Rating 25V
+    conf: high
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: bissell-wb-4275f-20260302180113
+    loc: lines 55 and 56, model line 63
+    quote: Charge Time 5 hours
+    conf: high
+  runtime_min:
+    v: '45'
+    unit: min
+    src: bissell-wb-4275f-20260302180113
+    loc: lines 57 and 58, model line 63
+    quote: Run Time 45 minutes
+    note: Up to 45 minutes with a fully charged battery at the standard test stroke speed. Actual runtime varies by mode and use.
+    conf: high
+  cleaning_width_in:
+    v: '10.5'
+    unit: in
+    src: bissell-wb-4275f-20260302180113
+    loc: lines 72 and 73, model line 63
+    quote: Cleaning Path Width 10.5"
+    conf: high
+  dirty_tank_capacity:
+    v: '450'
+    unit: ml
+    src: bissell-wb-4275f-20260302180113
+    loc: lines 76 and 77, model line 63
+    quote: Dirty Tank Capacity 450mL
+    conf: high
+  clean_tank_capacity:
+    v: '620'
+    unit: ml
+    src: bissell-wb-4275f-20260302180113
+    loc: lines 80 and 81, model line 63
+    quote: Clean Tank Capacity 620mL
+    conf: high
+  weight_lb:
+    v: '10.6'
+    unit: lb
+    src: bissell-wb-4275f-20260302180113
+    loc: lines 87 and 88, model line 63
+    quote: Weight 10.6 lbs
+    conf: high
+consumables:
+- kind: filter
+  name: Dirty tank filter
+  standard_fit:
+    src: bissell-wb-us-guide-4275-20261109
+    loc: line 422
+    quote: Replace filter every 3 months.
+    v: filter
+    conf: high
+  interval:
+    src: bissell-wb-us-guide-4275-20261109
+    loc: line 422
+    quote: Replace filter every 3 months.
+    v: 3 months
+    conf: high
+maintenance:
+- task: Clean the filter after use
+  steps:
+  - After each use, switch off all controls and unplug the charger from the wall. Press the button on top of the dirty tank and pull the tank out. Lift the lid at the recesses beside the filter.
+  - Lift the filter by its tabs, open the screen and tap debris into the trash. Remove the foam and clear debris from the foam and mesh. Remove and empty the strainer. Empty and rinse the tank.
+  - Wash the filter, foam and tank lid with warm water and mild detergent. Let the parts dry completely. Replace the filter every three months.
+  - Fit the dry foam and filter into the lid. Put the strainer back into the tank and refit the lid. Insert the bottom of the tank first and tilt it toward the cleaner until it clicks.
+  refs:
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 92
+    quote: • Turn OFF all controls, including the power switch and disconnect             away from children.
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 93
+    quote: '  charger from electrical outlet before making any adjustments,              • Liquid must not be directed towards equipment containing'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 94
+    quote: '  performing maintenance, troubleshooting, changing accessories,               electrical components.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 421
+    quote: 'Important: Filter must be cleaned and dried after every use to maximize suction and performance.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 422
+    quote: Replace filter every 3 months.
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 276
+    quote: 1. Press button on top of dirty   2. Remove dirty tank lid by            3. Remove the foam layer from
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 277
+    quote: tank and pull out.                grabbing lid in recessed area          the tank lid. Wipe any debris
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 278
+    quote: '                                  on either side of the filter.          from the foam piece and mesh'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 279
+    quote: '                                  Remove filter from lid by              screen, ensuring debris is'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 280
+    quote: '                                  grasping filter tabs, open the         removed.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 281
+    quote: '                                  screen and tap in trash.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 286
+    quote: 4. Remove strainer and            5. Install the foam and filter         6. Install bottom of tank first.
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 287
+    quote: remove debris. Empty tank into    into the lid. Place the strainer       Tilt tank towards machine until
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 288
+    quote: trash can.                        in the dirty tank, then remove         it clicks into place.
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 427
+    quote: ' 1. Empty and rinse dirty tank           2. Open and then wash the            3. To remove brush roll'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 428
+    quote: ' (pg 8). Remove filter from top          filter, foam layer, and dirty tank   window, press button on'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 429
+    quote: ' of tank by grabbing tabs on             lid with warm water and mild         window and rotate window'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 430
+    quote: ' filter and lifting up. Remove           detergent. Remove debris from        outward and away from'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 431
+    quote: ' any debris from under filter.           dirty tank cover.                    machine.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 390
+    quote: ' 4. Empty dirty water and rinse     5. Install strainer and dirty tank   6. Install bottom of tank first.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 391
+    quote: ' tank and tank lid.                 lid.                                 Tilt tank towards machine until'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 444
+    quote: ' 7. Once parts are completely            8. Install right side of brush       9. Install window by alining'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 445
+    quote: ' dry, install strainer, lid and filter   roll first and press downward        tabs on bottom edges of foot'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 446
+    quote: ' into the dirty tank. Install the        until tab on left side of brush is   and rotating towards machine.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 447
+    quote: ' bottom of tank into machine             locked in place.                     Press down until window clicks'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 448
+    quote: ' first. Tilt tank towards machine                                             into place.'
+  - src: bissell-wb-us-guide-4275-20261109
+    loc: line 449
+    quote: ' until it clicks into place.'

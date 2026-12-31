@@ -1,0 +1,90 @@
+kind: model
+id: miele-triflex-hx1-facelift
+brand: miele
+family: miele-triflex-hx1
+name: Miele Triflex HX1 Facelift cordless stick (SMUL1, 11842180)
+model_number:
+  v: Triflex HX1 Facelift
+  src: miele-triflex-hx1-spec
+  loc: line 7
+  quote: '                                                                 Model identifier                                      Triflex HX1 Facelift'
+  conf: high
+type: stick
+type_basis:
+  v: Cordless stick vacuum cleaners
+  src: miele-triflex-hx1-spec
+  loc: lines 7 and 2
+  quote: '                                                                 Model identifier                                      Triflex HX1 Facelift'
+  conf: high
+region: EU/UK
+variants: []
+specs:
+  battery:
+    v: '2500'
+    unit: mAh
+    src: miele-triflex-hx1-spec
+    loc: line 31
+    quote: '      Cleaning performance compared with a Miele Complete        Nominal battery capacity in mAh                       2500'
+    conf: high
+  voltage_v:
+    v: 25,2
+    unit: V
+    src: miele-triflex-hx1-spec
+    loc: line 41
+    quote: '                                                                 Volt                                                  25,2'
+    conf: high
+  runtime_min:
+    v: '60'
+    unit: min
+    src: miele-triflex-hx1-spec
+    loc: line 42
+    quote: '                                                                 LOW level running time PowerUnit solo                 60'
+    conf: high
+    note: "Low power with the hand unit alone. With powered accessories, Miele gives 30 minutes on low or 17 minutes on high."
+  charge_time_h:
+    v: '240'
+    unit: min
+    src: miele-triflex-hx1-spec
+    loc: line 46
+    quote: '                                                                 Recharging time in min.                               240'
+    conf: high
+  weight_kg:
+    v: 3,6
+    unit: kg
+    src: miele-triflex-hx1-spec
+    loc: line 40
+    quote: '                                                                 Weight in kg                                          3,6'
+    conf: high
+  sound_dba:
+    v: 80,0
+    unit: dB
+    src: miele-triflex-hx1-spec
+    loc: line 32
+    quote: '     C3 cylinder vacuum cleaner (SGEF3) with STB 305-3           Volume in dB                                          80,0'
+    conf: high
+  filtration:
+    v: Hygiene lifetime filter
+    src: miele-triflex-hx1-spec
+    loc: line 24
+    quote: '  capacity                                                       Exhaust filter                                        Hygiene lifetime filter'
+    conf: high
+consumables:
+- kind: filter
+  name: Exhaust filter
+  standard_fit:
+    src: miele-triflex-hx1-spec
+    loc: line 24
+    quote: '  capacity                                                       Exhaust filter                                        Hygiene lifetime filter'
+    v: Hygiene lifetime filter
+    conf: high
+parts: []
+issues: []
+maintenance: []
+inherit_from_family: false
+accuracy: sourced
+sources:
+- miele-triflex-hx1-spec
+status: partial
+todo:
+- "Miele gives a 0.5 L capacity under dustbag volume."
+- "The quick-start guide uses illustrations. Detailed care instructions are still missing here."

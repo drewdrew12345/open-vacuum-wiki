@@ -1,0 +1,117 @@
+kind: model
+tier: A
+id: roborock-saros-10r
+brand: roborock
+name: Roborock Saros 10R
+model_number:
+  v: Saros 10R
+  src: roborock-saros-10r-manual-20261218
+  loc: line 1
+  quote: Roborock Saros 10R
+  conf: high
+type: robot
+type_basis:
+  v: Robotic
+  src: roborock-saros-10r-manual-20261218
+  loc: lines 1 and 2
+  quote: Roborock Saros 10R
+  conf: high
+sources:
+- roborock-gap-roborock-saros-10r
+- roborock-saros-10r-manual-20261218
+status: stub
+family: roborock-saros-10r-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  battery:
+    v: 14.4 V/6400 mAh (TYP) lithium-ion battery
+    src: roborock-saros-10r-manual-20261218
+    loc: line 35
+    quote: • The docking station can only be used to charge the robotic vacuum cleaner equipped with a 14.4 V/6400 mAh (TYP) lithium-ion battery.
+    conf: high
+    note: "Robot battery."
+  charge_time_h:
+    v: 3
+    src: roborock-saros-10r-manual-20261218
+    loc: line 449
+    quote: '                                                       Charging Time            Approx. 3 hours'
+    conf: high
+    unit: h
+    note: "Approximate charge time."
+consumables:
+- kind: filter
+  name: Washable filter
+  part_number:
+    v: RR-LW2-Saros10R-M02
+    src: roborock-auto-catalogue
+    loc: store record 7745609597046
+    quote: RR-LW2-Saros10R-M02
+    conf: high
+  replacement_name:
+    v: Roborock Washable Filter*2 pcs for Roborock Saros 10 R and Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Saros 20 Sonic, S10 MaxV Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7745609597046
+    quote: Roborock Washable Filter*2 pcs for Roborock Saros 10 R and Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Saros 20 Sonic, S10 MaxV Ultra
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  part_number:
+    v: RR-KJTB4-Saros10R-M04
+    src: roborock-auto-catalogue
+    loc: store record 7736896684150
+    quote: RR-KJTB4-Saros10R-M04
+    conf: high
+  replacement_name:
+    v: Roborock Mop Cloth*4pcs for Saros 10R and Saros Z70
+    src: roborock-auto-catalogue
+    loc: store record 7736896684150
+    quote: Roborock Mop Cloth*4pcs for Saros 10R and Saros Z70
+    conf: high
+maintenance:
+- task: Wash the bin filter
+  steps:
+  - Every two weeks, remove the washable filter, rinse repeatedly and tap loose dirt out. Keep hands, brushes and hard objects off its surface. Let the bin and filter dry completely for at least 24 hours before refitting. Replace the filter every six to twelve months.
+  refs:
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 410
+    quote: D5-4— Allow at least 24 hours for the dustbin              D8-4—Rear Navigation Sensor
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 412
+    quote: '      and washable filter to dry thoroughly                D8-5—Cliff sensors'
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 414
+    quote: '      before reinstalling them.                            D8-6—Carpet sensor                                  hands, one on each side.'
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 416
+    quote: D6 Washable Filter                                         D9 Moving the Dock
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 418
+    quote: '* Clean every 2 weeks and replace every 6-12 months.'
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 421
+    quote: D6-1— Open the filter cover and remove
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 423
+    quote: '      the filter.                                                                                                prevent leakage.'
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 425
+    quote: D6-2— Rinse the filter repeatedly and tap it               hand. Do not lift the dock base, water tank           container cover to avoid auto-emptying without the
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 426
+    quote: '      to remove as much dirt as possible.                  handles, or dust container cover directly to          bag. You can also disable auto-emptying in the app.'
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 428
+    quote: 'Note: Do not touch the surface of the filter with hands,   prevent the dock from falling off.                  D12-3— Clean the filter with a dry cloth,'
+  - src: roborock-saros-10r-manual-20261218
+    loc: line 429
+    quote: brushes, or hard objects to avoid potential damage.                                                                   insert a new disposable dust bag
+parts:
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7634916999286
+    quote: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    conf: high

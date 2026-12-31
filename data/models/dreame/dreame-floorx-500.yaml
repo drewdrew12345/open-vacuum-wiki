@@ -1,0 +1,69 @@
+kind: model
+tier: A
+id: dreame-floorx-500
+brand: dreame
+family: dreame-floorx-500-family
+name: "Dreame FloorX 500"
+model_number:
+  v: "FloorX 500"
+  src: dreame-manual-floorx-500-20261218
+  loc: "line 1"
+  quote: "                                                                               FloorX 500"
+  conf: high
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: "Floor Washer"
+  src: dreame-manual-floorx-500-20261218
+  loc: "lines 1 and 2"
+  quote: "                                                                               FloorX 500"
+  conf: high
+sources:
+- dreame-manual-floorx-500-20261218
+status: stub
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Used water tank filter
+  standard_fit:
+    src: dreame-manual-floorx-500-20261218
+    loc: line 390
+    quote: '      • Replacing the filter every 3 to 6 months is recommended.                                               Note: Do not rinse the tube or the dirt sensor with water.'
+    v: filter
+    conf: high
+  interval:
+    src: dreame-manual-floorx-500-20261218
+    loc: line 390
+    quote: '      • Replacing the filter every 3 to 6 months is recommended.                                               Note: Do not rinse the tube or the dirt sensor with water.'
+    v: 3 to 6 months
+    conf: high
+maintenance:
+- task: Maintain the filter and roller
+  steps:
+  - If the filter gets dirty, rinse it in clean water and dry it fully before use. Replace both the filter and roller brush every three to six months.
+  refs:
+  - src: dreame-manual-floorx-500-20261218
+    loc: line 389
+    quote: '      • If the filter is dirty, rinse it with clean water and dry it completely before use.'
+  - src: dreame-manual-floorx-500-20261218
+    loc: line 390
+    quote: '      • Replacing the filter every 3 to 6 months is recommended.                                               Note: Do not rinse the tube or the dirt sensor with water.'
+  - src: dreame-manual-floorx-500-20261218
+    loc: line 463
+    quote: '      • Replacing the roller brush every 3 to 6 months is recommended.'
+specs:
+  voltage_v:
+    src: dreame-manual-floorx-500-20261218
+    loc: line 537
+    quote: '           Rated Voltage                21.6 V                  Charging Voltage                 27 V              Lors de l''utilisation d''un appareil électrique, des précautions de base doivent toujours'
+    v: '21.6'
+    conf: high
+    unit: V
+  motor_power_w:
+    src: dreame-manual-floorx-500-20261218
+    loc: line 536
+    quote: '               Model                     HHR44A                    Rated Power                    400 W            IMPORTANTES'
+    v: '400'
+    conf: high
+    unit: W

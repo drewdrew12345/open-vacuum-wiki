@@ -1,0 +1,109 @@
+kind: model
+tier: A
+id: dirtdevil-bd40200v
+brand: dirtdevil
+name: Dirt Devil Whole Home 12V Cordless Hand Vacuum BD40200V
+model_number:
+  v: 'BD40200V'
+  src: dirtdevil-live-bd40200v-20261211
+  loc: line 87
+  quote: 'Model #:BD40200V'
+  conf: high
+type: handheld
+type_basis:
+  v: Hand Vacuum
+  src: dirtdevil-live-bd40200v-20261211
+  loc: line 87 and title
+  quote: 'Model #:BD40200V'
+  conf: high
+region: US
+specs:
+  dust_cup_capacity:
+    v: '0.6'
+    unit: L
+    src: dirtdevil-live-bd40200v-20261211
+    loc: line 152, attribute row, model line 87, store record 7734546170022
+    quote: Dirt Cup Capacity 0.6 Liters
+    conf: high
+  weight_lb:
+    v: '2.2'
+    unit: lb
+    src: dirtdevil-live-bd40200v-20261211
+    loc: line 152, attribute row, model line 87, store record 7734546170022
+    quote: Product Weight 2.2 Lbs
+    conf: high
+  runtime_min:
+    v: '11'
+    unit: min
+    src: dirtdevil-live-bd40200v-20261211
+    loc: line 152, attribute row, model line 87, store record 7734546170022
+    quote: Battery Run Time 11 Minutes
+    conf: high
+    note: Dirt Devil does not specify a cleaning mode.
+  charge_time_h:
+    v: '4.5'
+    unit: h
+    src: dirtdevil-live-bd40200v-20261211
+    loc: line 152, attribute row, model line 87, store record 7734546170022
+    quote: Charge Time 4.5 hours
+    conf: high
+  voltage_v:
+    v: '12'
+    unit: V
+    src: dirtdevil-live-bd40200v-20261211
+    loc: line 152, attribute row, model line 87, store record 7734546170022
+    quote: Battery Volts 12 Volts
+    conf: high
+listed_attributes:
+- label: Bagless
+  value: 'Yes'
+- label: Cordless
+  value: 'Yes'
+- label: Handle
+  value: Fixed
+- label: Safety Rated
+  value: UL
+- label: Sealed Allergen System
+  value: Standard
+- label: Tools Included
+  value: Dusting Brush
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/whole-home-hand-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BD40200V
+sources:
+- dirtdevil-auto-bd40200v
+- dirtdevil-auto-catalogue
+- dirtdevil-live-bd40200v-20261211
+status: stub
+family: dirtdevil-bd40200v-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter assembly
+  part_number:
+    v: AD40200
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748011163814, fit list
+    quote: AD40200
+    conf: high
+  replacement_name:
+    v: Filter Assembly for Whole Home Hand Vac
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748011163814, fit list
+    quote: Filter Assembly for Whole Home Hand Vac
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  part_number:
+    v: BD00100
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748011360422, fit list
+    quote: BD00100
+    conf: high
+  notes: 'Store title: Hand Vac Charger'

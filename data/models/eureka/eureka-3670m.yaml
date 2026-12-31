@@ -1,0 +1,72 @@
+kind: model
+tier: B
+id: eureka-3670m
+brand: eureka
+name: Eureka Canister 3670M
+model_number:
+  v: 3670M
+  src: eureka-auto-3670m
+  loc: line 93
+  quote: Canister Cleaner 3670M
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Canister
+  src: eureka-auto-3670m
+  loc: line 93
+  quote: Canister Cleaner 3670M
+  conf: medium
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  motor_power_w:
+    v: '1200'
+    unit: W
+    src: eureka-auto-3670m
+    loc: lines 210 and 211, model line 149
+    quote: Wattage 1200 watts
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 11.8"L x 10.6"W x 20.6"H
+    src: eureka-auto-3670m
+    loc: lines 216 and 217, model line 149
+    quote: Product Dimensions 11.8"L x 10.6"W x 20.6"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.6'
+    unit: lb
+    src: eureka-auto-3670m
+    loc: lines 218 and 219, model line 149
+    quote: Item Weight 8.6 pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Included Components
+  value: Dusting Brush, Vacuum Bag, Nozzle, Crevice Tool
+- label: Is Cordless?
+  value: 'No'
+- label: Capacity
+  value: 2.5 Liters
+- label: Hose Length
+  value: 1.7 Feet
+- label: Recommended Uses For Product
+  value: Carpet, Hard Floor
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-3670m-canister-cleaner
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - 3670M
+sources:
+- eureka-auto-3670m
+- eureka-auto-catalogue
+status: partial

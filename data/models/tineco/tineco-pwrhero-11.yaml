@@ -1,0 +1,117 @@
+kind: model
+id: tineco-pwrhero-11
+brand: tineco
+family: tineco-pwrherotm-11-series
+name: Tineco PWRHERO 11 series
+model_number:
+  v: PWRHERO 11
+  src: tineco-p4-zb2016-01-pwrhero-11
+  loc: line 1
+  quote: '    PWRHEROTM 11 SERIES'
+  conf: high
+  derived: '''TM'' in the extracted text is the trademark sign printed after PWRHERO; dropped'
+type: stick
+type_basis:
+  v: Stick Vacuum Cleaner
+  src: tineco-p4-zb2016-01-pwrhero-11
+  loc: lines 333 and 2
+  quote: ' Product               PWRHERO 11 Series                  Fig.A'
+  conf: high
+region: US
+variants: []
+specs:
+  motor_power_w:
+    v: '450'
+    unit: W
+    src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 336
+    quote: ' Rated Power           450W                                         ACCESSORIES'
+    conf: high
+  battery:
+    v: 21.6V
+    src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 334
+    quote: ' Voltage               21.6V'
+    conf: high
+consumables:
+- kind: filter
+  name: Mesh filter
+  standard_fit:
+    src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 488
+    quote: '     Charging Time                                             Dustbin and Mesh Filter'
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Pre-filter
+  standard_fit:
+    src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 503
+    quote: '                      Blinking red light: out of power,        5.After cleaning, insert the clean pre-filter into'
+    v: pre-filter
+    conf: high
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 533
+    quote: '               MAINTENANCE                                     HEPA Filter'
+    v: HEPA Filter
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - Clean the dustbin and filters after each use. Rinse the dustbin and mesh filter with cold running water, then let them air-dry fully.
+  - Wash and dry the pre-filter monthly and replace it every six months. Wash and dry the HEPA filter every three months and replace it yearly.
+  refs:
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 488
+    quote: '     Charging Time                                             Dustbin and Mesh Filter'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 499
+    quote: '                                                               4.Clean the dustbin and mesh filter under cold,'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 500
+    quote: '                      Solid blue light.                          running water. Air dry completely before'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 501
+    quote: '                                                                 reinstalling.'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 533
+    quote: '               MAINTENANCE                                     HEPA Filter'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 534
+    quote: '                                                               1.Press the HEPA release button and gently'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 535
+    quote: '     Note:                                                       remove for cleaning. Do not use the appliance'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 536
+    quote: '     • Clean the dustbin and filters after each use.             without first installing the HEPA filter.'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 537
+    quote: '     • Use the cleaning tool to thoroughly clean the             Fig.E-10'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 538
+    quote: '       pre-filter when red light blinking. To maintain         2.Do not place the appliance in the direction as'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 539
+    quote: '       high performance, wash and dry the pre-filter             above when removing or installing the HEPA'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 540
+    quote: '       monthly, replacing it every 6 months. Wash and            filter, to prevent dust from entering the motor.'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 541
+    quote: '       dry the HEPA filter every 3 months, replacing it          Fig.E-11'
+  - src: tineco-p4-zb2016-01-pwrhero-11
+    loc: line 542
+    quote: '       every 12 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-zb2016-01-pwrhero-11
+status: stub

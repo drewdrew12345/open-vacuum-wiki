@@ -1,0 +1,39 @@
+kind: model
+tier: B
+id: hoover-ch93600
+brand: hoover
+name: Hoover Commercial 40V Brushless Backpack Kit CH93600
+model_number:
+  v: CH93600
+  src: hoover-auto-catalogue
+  loc: product Commercial 40V Brushless Backpack Kit
+  quote: 'sku: CH93600'
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: backpack
+type_basis:
+  v: Commercial Vacuum
+  src: hoover-auto-catalogue
+  loc: product Commercial 40V Brushless Backpack Kit
+  quote: 'product_type: Commercial Vacuum'
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+  note: wiki type mapped from the manufacturer's own category and the product name
+region: US
+specs: {}
+listed_attributes:
+- label: Motor Warranty
+  value: 2 Year(s)
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/commercial-40v-brushless-backpack-kit
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - CH93600
+sources:
+- hoover-auto-catalogue
+- hoover-auto-ch93600
+status: stub

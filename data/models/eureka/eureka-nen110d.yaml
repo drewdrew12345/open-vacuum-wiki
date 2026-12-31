@@ -1,0 +1,119 @@
+kind: model
+tier: A
+id: eureka-nen110d
+brand: eureka
+name: Eureka Whirlwind NEN110D
+model_number:
+  v: NEN110D
+  src: eureka-auto-catalogue
+  loc: store record 9612548079906
+  quote: NEN110D
+  conf: high
+  method: shopify_json
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Canister
+  src: eureka-auto-catalogue
+  loc: store record 9612548079906
+  quote: Whirlwind NEN110D – Bagless Canister with High Efficiency Suction
+  conf: medium
+  method: shopify_json
+  retrieved: '2026-11-02'
+region: US
+specs:
+  motor_power_w:
+    v: '960'
+    unit: W
+    src: eureka-auto-nen110d
+    loc: lines 214 and 215, model line 149
+    quote: Wattage 960 watts
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 14.17"L x 12.2"W x 9.65"H
+    src: eureka-auto-nen110d
+    loc: lines 218 and 219, model line 149
+    quote: Product Dimensions 14.17"L x 12.2"W x 9.65"H
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '8.15'
+    unit: lb
+    src: eureka-auto-nen110d
+    loc: lines 220 and 221, model line 149
+    quote: Item Weight 8.15 pounds
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Included Components
+  value: Dusting Brush
+- label: Is Cordless?
+  value: 'No'
+- label: Capacity
+  value: 2.5 Liters
+- label: Hose Length
+  value: 1.3 Feet
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://us.eureka.com/products/eureka-bagless-canister-vacuum-cleaner-whirlwind-nen110d
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - NEN110D
+sources:
+- eureka-auto-catalogue
+- eureka-auto-nen110d
+- eureka-p4-nen110series
+status: partial
+inherit_from_family: false
+family: eureka-nen110-series
+consumables:
+- kind: filter
+  name: Filter frame with inlet filter
+  part_number:
+    src: eureka-p4-nen110series
+    loc: line 328
+    quote: '                                                     1       NEN0101      Filter frame and inlet filter'
+    v: NEN0101
+    conf: high
+- kind: filter
+  name: Outlet sponge filter
+  part_number:
+    src: eureka-p4-nen110series
+    loc: line 334
+    quote: '                                                     6       NEN0106      Outlet Sponge filter'
+    v: NEN0106
+    conf: high
+maintenance:
+- task: Clean the sponge filter
+  steps:
+  - Switch off and unplug the vacuum. Clean the sponge filter monthly or more often with frequent use. Remove it from its housing and wash with water alone. Leave it out for 24 hours and refit only when fully dry.
+  refs:
+  - src: eureka-p4-nen110series
+    loc: line 72
+    quote: '  plugged in. Turn off the switch and unplug'
+  - src: eureka-p4-nen110series
+    loc: line 73
+    quote: '  the electrical cord when not in use and before            • This vacuum cleaner creates suction. Keep'
+  - src: eureka-p4-nen110series
+    loc: line 74
+    quote: '  servicing.'
+  - src: eureka-p4-nen110series
+    loc: line 244
+    quote: Sponge filters require cleaning on a monthly basis (or more depending on use frequency).
+  - src: eureka-p4-nen110series
+    loc: line 263
+    quote: 4. Take the sponge filter out of the filter housing.
+  - src: eureka-p4-nen110series
+    loc: line 269
+    quote: 5. Wash the filter under water (max. 40 degree).
+  - src: eureka-p4-nen110series
+    loc: line 274
+    quote: DO NOT USE DETERGENTS to clean any part.
+  - src: eureka-p4-nen110series
+    loc: line 275
+    quote: Leave it out to dry for 24 hours or until fully dry before placing it back in the vacuum cleaner.

@@ -1,0 +1,58 @@
+kind: model
+tier: A
+id: karcher-1-100-241-0
+brand: karcher
+name: Kärcher Puzzi 8/1 Adv 1.100-241.0
+model_number:
+  v: 1.100-241.0
+  src: karcher-nl-11002410-20261211
+  quote: 'Bestelnummer: 1.100-241.0'
+  conf: medium
+  loc: line 50
+type: carpet_cleaner
+sources:
+- karcher-int-11002410
+- karcher-nl-11002410-20261211
+- karcher-accessory-41300090-nl-20261230
+status: stub
+family: karcher-1-100-241-0-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  airflow_ls:
+    v: '71'
+    unit: l/s
+    src: karcher-int-11002410
+    loc: line 159, model line 119
+    quote: Air flow (l/s)       71
+    conf: high
+  cord_length_ft:
+    v: 7.5
+    unit: m
+    src: karcher-int-11002410
+    loc: line 169, model line 119
+    quote: Cable length (m)       7,5
+    conf: high
+  weight_kg:
+    v: 8.6
+    unit: kg
+    src: karcher-int-11002410
+    loc: line 171, model line 119
+    quote: Weight without accessories (kg)       8,6
+    conf: high
+  dimensions:
+    v: 524 x 332 x 442
+    unit: mm
+    src: karcher-int-11002410
+    loc: line 173, model line 119
+    quote: Dimensions (L × W × H) (mm)       524 x 332 x 442
+    conf: high
+parts:
+- name: Flexible Puzzi floor nozzle, 350 mm
+  category: floor_tool
+  part_number:
+    v: 4.130-009.0
+    src: karcher-accessory-41300090-nl-20261230
+    loc: line 49, device list 1.100-241.0
+    quote: 'Bestelnummer: 4.130-009.0'
+    conf: high

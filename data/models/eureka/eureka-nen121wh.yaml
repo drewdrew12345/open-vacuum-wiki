@@ -1,0 +1,53 @@
+kind: model
+id: eureka-nen121wh
+brand: eureka
+family: eureka-nen121wh-series
+name: EUREKA Bagless Canister NEN121WH
+model_number:
+  v: NEN121WH
+  src: eureka-web-nen121wh-20261209
+  quote: Bagless Canister NEN121WH
+  conf: high
+  loc: line 97
+type: canister
+type_basis:
+  v: Canister
+  src: eureka-web-nen121wh-20261209
+  quote: Bagless Canister NEN121WH
+  conf: high
+  loc: line 97
+region: US
+variants: []
+specs:
+  voltage_v:
+    v: '120'
+    unit: V
+    src: eureka-p4-16175000a42176-eureka-nen121wh-user-menual202506
+    quote: Product Model      NEN121WH   Rating Voltage           120V~
+    conf: high
+    loc: line 98
+consumables: []
+parts: []
+issues: []
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clear the brush roll
+  steps:
+  - From time to time, pull string, hair and carpet fibres off the roll and its ends.
+  refs:
+  - src: eureka-web-nen121wh
+    loc: line 232, answer to line 231
+    quote: To ensure proper maintenance and effective cleaning performance, periodically clean the brushroll and brushroll ends by removing any remaining string, hair, carpet fibers, and other debris.
+- task: Keep the dust cup out of the dishwasher
+  steps:
+  - Eureka advises against washing the dust cup in a dishwasher.
+  refs:
+  - src: eureka-web-nen121wh
+    loc: line 228, answer to line 227
+    quote: No, it is not advised to clean the dust cup in the dishwasher.
+sources:
+- eureka-p4-16175000a42176-eureka-nen121wh-user-menual202506
+- eureka-web-nen121wh
+- eureka-web-nen121wh-20261209
+status: stub

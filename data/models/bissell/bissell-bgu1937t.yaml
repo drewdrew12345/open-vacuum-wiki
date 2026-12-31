@@ -1,0 +1,276 @@
+kind: model
+tier: A
+id: bissell-bgu1937t
+brand: bissell
+name: BISSELL BigGreen Commercial BGU1937T
+model_number:
+  v: BGU1937T
+  src: bissell-comm-bgu1937t-spec-20261121
+  loc: p.1
+  quote: '  Model:                     BGU1937T'
+  conf: high
+type: upright
+sources:
+- bissell-comm-bgu1937t-spec-20261121
+- bissell-comm-bgu1937t-page-20261121
+- bissell-manua-ls-vc-p1
+- bissell-comm-bgu1937t-page-20261127
+- bissell-bgu1937t-guide-20261230-105
+status: stub
+family: bissell-commercial-upright
+accuracy: sourced
+inherit_from_family: false
+type_basis:
+  quote: Bissell Commercial BGU1937T ProCup Upright Vacuum Specification Sheet
+  src: bissell-comm-bgu1937t-page-20261127
+  loc: line 163
+  v: Upright Vacuum
+  conf: high
+specs:
+  cleaning_width_in:
+    src: bissell-comm-bgu1937t-spec-20261121
+    loc: line 12
+    quote: ' • 13.5” Cleaning Path Width'
+    v: '13.5'
+    conf: high
+    unit: in
+  weight_lb:
+    src: bissell-comm-bgu1937t-spec-20261121
+    loc: line 13
+    quote: ' • Lightweight – 11.25 lbs. without cord'
+    v: '11.25'
+    conf: high
+    unit: lb
+    note: Excludes the cord.
+  motor_current_a:
+    src: bissell-comm-bgu1937t-spec-20261121
+    loc: line 19
+    quote: ' • 8 Amp'
+    v: '8'
+    conf: high
+    unit: A
+  filtration:
+    src: bissell-comm-bgu1937t-spec-20261121
+    loc: line 20
+    quote: ' • 3 Stage Filtration'
+    v: 3 Stage Filtration
+    conf: high
+  cord_length_ft:
+    src: bissell-comm-bgu1937t-spec-20261121
+    loc: line 21
+    quote: ' • 30 Ft. Cord'
+    v: '30'
+    conf: high
+    unit: ft
+consumables:
+- kind: belt
+  name: Style 7/9/10/12 drive belts (two-pack)
+  part_number:
+    v: '32074'
+    conf: high
+    src: bissell-bgu1937t-guide-20261230-105
+    loc: line 488
+    quote: ' 32074      Style 7/9/10/12 Drive Belt     203-1215    Pre-Motor Filter'
+- kind: filter
+  name: Pre-motor filter
+  part_number:
+    v: 203-1215
+    conf: high
+    src: bissell-bgu1937t-guide-20261230-105
+    loc: line 488
+    quote: ' 32074      Style 7/9/10/12 Drive Belt     203-1215    Pre-Motor Filter'
+- kind: filter
+  name: Outer foam filter
+  part_number:
+    v: 160-6016
+    conf: high
+    src: bissell-bgu1937t-guide-20261230-105
+    loc: line 499
+    quote: ' 203-8072   Brush Roll Assembly            160-6016    Outer Foam Filter'
+- kind: filter
+  name: Pleated circular filter
+  part_number:
+    v: 203-7913
+    conf: high
+    src: bissell-bgu1937t-guide-20261230-105
+    loc: line 503
+    quote: ' 203-7913   Pleated Circular Filter        203-1192    Inner Foam Filter'
+- kind: filter
+  name: Inner foam filter
+  part_number:
+    v: 203-1192
+    conf: high
+    src: bissell-bgu1937t-guide-20261230-105
+    loc: line 503
+    quote: ' 203-7913   Pleated Circular Filter        203-1192    Inner Foam Filter'
+maintenance:
+- task: Clean the circular filters
+  steps:
+  - Switch off and unplug. Unlock the lever and remove the dirt container. Lift the filter cup out before removing the foam filter.
+  - Twist the tab counterclockwise and separate the filters. Hand wash each in warm water, rinse well and air dry completely.
+  - Wash the cup with mild detergent and warm water. Keep it out of the dishwasher and dry it fully before reassembly.
+  refs:
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 303
+    quote: 1. Turn power OFF. Unplug vacuum cord from
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 304
+    quote: electrical outlet
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 305
+    quote: 2. Slide Lock ‘n Seal lever to unlock position.
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 306
+    quote: 3. Remove the dirt container and set aside. Grasp             outer foam               inner foam
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 307
+    quote: the filter cup, lift and pull straight up. DO NOT                filter                   filter
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 308
+    quote: PULL CIRCULAR FOAM FILTER OUT OF THE
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 309
+    quote: FILTER CUP WHILE IT IS STILL IN THE VACUUM.
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 310
+    quote: 4. Grasp the plastic tab on the top of the circular      2.                              3.
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 311
+    quote: foam filters. Twist counterclockwise to unlock
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 312
+    quote: and pull out.
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 313
+    quote: 5. Separate both outer foam filters and inner
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 314
+    quote: pleated circular filter. Wash each individually by
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 315
+    quote: hand in warm water. Mild detergent may be used
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 316
+    quote: if desired. Rinse well, let filters completely air dry
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 317
+    quote: before replacing in filter cup.
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 318
+    quote: 6. Wash filter cup in warm water with mild deter-
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 319
+    quote: gent. Completely air dry before reassembling
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 320
+    quote: with filters. DO NOT PUT IN DISHWASHER.
+- task: Rinse the pre-motor filter
+  steps:
+  - Switch off and unplug. Lift out the small round filter below the cup at the center of the locking lever.
+  - Clear debris, rinse under warm water and air dry completely before refitting.
+  refs:
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 338
+    quote: '    Cleaning the pre-motor filter'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 343
+    quote: '    1. Turn power OFF. Unplug vacuum cord from'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 344
+    quote: '    electrical outlet.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 346
+    quote: '    2. The pre motor filter is located underneath the'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 347
+    quote: '    filter cup in the center of the round part of the'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 348
+    quote: '    Lock ‘n Seal lever.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 349
+    quote: '    3. Remove the small round filter and any debris'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 350
+    quote: '    on top of it. Rinse under warm water; air dry'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 351
+    quote: '    completely before replacing.'
+- task: Check the brush and drive belt
+  steps:
+  - Check the brush and belt regularly. Turn off and unplug first. Lower the handle and turn the vacuum over. Remove the six screws and cover and lift the brush by both ends.
+  - Clear hair and threads from the brush, pulley and belt area. Inspect the belt for damage and clear the air passage.
+  - Refit the belt around the pulley and roll. Seat the right end first and tension the belt to fit the left end. Fasten the cover with all six screws.
+  refs:
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 356
+    quote: '    Check your vacuum’s rotating floor brush'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 357
+    quote: '    and drive belt regularly for wear or damage.         3.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 358
+    quote: '    1. Turn power OFF. Unplug vacuum cord'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 359
+    quote: '    from electrical outlet.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 360
+    quote: '    2. Place handle in low position and turn'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 361
+    quote: '    vacuum over so bottom side is facing up.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 362
+    quote: '    3. Using a screwdriver, remove the six'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 363
+    quote: '    screws and lift brush cover off.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 364
+    quote: '    4. Grasp rotating floor brush at both ends'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 365
+    quote: '    and lift.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 367
+    quote: '    5. Clean strings, hair and other debris from'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 368
+    quote: '    rotating floor brush, motor pulley, and drive'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 369
+    quote: '    belt areas.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 370
+    quote: '    6. Check drive belt for wear, cuts, or'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 371
+    quote: '    stressed areas.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 372
+    quote: '    7. Check air passageway for obstructions.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 373
+    quote: '    Remove debris from this area.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 374
+    quote: '    8. Place drive belt back onto motor pulley and'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 375
+    quote: '    brush roll. Put right side brush roll end cap back    7.'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 376
+    quote: '    into the housing. Pull on the brush roll applying'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 377
+    quote: '    tension to the drive belt. Put left side end cap'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 378
+    quote: '    back in the housing.                                                                               air'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 380
+    quote: '    9. Reposition brush cover and fasten six'
+  - src: bissell-bgu1937t-guide-20261230-105
+    loc: line 381
+    quote: '    screws back into place.                          motor'

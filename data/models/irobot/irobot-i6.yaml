@@ -1,0 +1,163 @@
+kind: model
+id: irobot-i6
+brand: irobot
+family: irobot-roomba
+name: iRobot Roomba i6 (RVB-Y1)
+model_number:
+  v: RVB-Y1
+  src: irobot-i6-manual
+  loc: line 7
+  quote: 'This owner''s guide includes information for Regulatory Model(s): RVB-Y1, RVB-Y2'
+  conf: high
+type: robot
+subtype: robot_vacuum
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Bin filter
+  standard_fit:
+    v: Filter
+    src: irobot-i6-manual
+    loc: line 293
+    quote: '      Filter                  Clean once a week (twice'
+    conf: high
+  interval:
+    v: Every 2 months
+    src: irobot-i6-manual
+    loc: line 295
+    quote: '                                                           Every 2 months             2 Open bin door to empty bin.    2 Remove  debris by'
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Tap out the filter weekly
+  steps:
+  - Tap the filter over a waste container. Keep it dry and never wash it. Clean twice a week if you have pets.
+  - Fit a new filter every two months.
+  refs:
+  - src: irobot-i6-manual
+    loc: line 293
+    quote: '      Filter                  Clean once a week (twice'
+  - src: irobot-i6-manual
+    loc: line 294
+    quote: '                              a week if you have a pet).'
+  - src: irobot-i6-manual
+    loc: line 295
+    quote: '                                                           Every 2 months             2 Open bin door to empty bin.    2 Remove  debris by'
+  - src: irobot-i6-manual
+    loc: line 296
+    quote: '                                                                                                                         tapping the filter against'
+  - src: irobot-i6-manual
+    loc: line 297
+    quote: '                                                                                                                           your trash container.'
+  - src: irobot-i6-manual
+    loc: line 298
+    quote: '                              Do not wash.'
+- task: Rinse the bin as needed
+  steps:
+  - Empty the bin and take out the filter first. Rinse the bin with warm water by hand. Keep it out of the dishwasher.
+  - Once the bin is completely dry, put the filter back and refit the bin.
+  refs:
+  - src: irobot-i6-manual
+    loc: line 291
+    quote: '      Bin                     Wash bin as needed'
+  - src: irobot-i6-manual
+    loc: line 325
+    quote: '1 Remove and empty the bin.                        Important: Do not wash the filter.'
+  - src: irobot-i6-manual
+    loc: line 326
+    quote: "                                                   Remove the filter before washing the bin.    1 \aUtoseremove"
+  - src: irobot-i6-manual
+    loc: line 332
+    quote: '                                               1    Release the bin, remove the filter,'
+  - src: irobot-i6-manual
+    loc: line 339
+    quote: '                                               2 Rinse the bin using warm water.                     then reinstall the brush.'
+  - src: irobot-i6-manual
+    loc: line 350
+    quote: '                                                   Note: Bin is not dishwasher safe.'
+  - src: irobot-i6-manual
+    loc: line 352
+    quote: '     Closed Door                               3 Make    sure bin is completely dry. Reinsert'
+  - src: irobot-i6-manual
+    loc: line 353
+    quote: '                                                 filter and place bin back in the robot.'
+- task: Service the brushes monthly
+  steps:
+  - Clean the edge brush and multi-surface brushes twice a month in homes with pets. Remove hair from under the multi-surface brush caps before refitting them.
+  - Plan to replace the brushes every 12 months.
+  refs:
+  - src: irobot-i6-manual
+    loc: line 303
+    quote: '      Edge-Sweeping           Clean once a month           Every 12 months'
+  - src: irobot-i6-manual
+    loc: line 304
+    quote: '      Brush and               (twice a month if you'
+  - src: irobot-i6-manual
+    loc: line 305
+    quote: '      Multi-Surface           have a pet)'
+  - src: irobot-i6-manual
+    loc: line 306
+    quote: '      Brushes'
+  - src: irobot-i6-manual
+    loc: line 375
+    quote: '                                                                     2 Remove   the brushes from the'
+  - src: irobot-i6-manual
+    loc: line 377
+    quote: '     3   Remove any debris from inside the wheel cavity.               robot. Remove the brush caps'
+  - src: irobot-i6-manual
+    loc: line 378
+    quote: '                                                                         from the ends of the brushes.'
+  - src: irobot-i6-manual
+    loc: line 379
+    quote: '                                                                         Remove any hair or debris that'
+  - src: irobot-i6-manual
+    loc: line 383
+    quote: '                                                                         has collected beneath the'
+  - src: irobot-i6-manual
+    loc: line 384
+    quote: '                                                                         caps. Reinstall the brush caps.'
+- task: Clean the front caster and full-bin sensors every two weeks
+  steps:
+  - Wipe the inner sensors with a clean dry cloth. Clear debris from the caster cavity and check that the wheel clicks back into place. Replace the caster every 12 months.
+  refs:
+  - src: irobot-i6-manual
+    loc: line 299
+    quote: '      Full Bin Sensor         Clean every 2 weeks'
+  - src: irobot-i6-manual
+    loc: line 301
+    quote: '      Front Caster            Clean every 2 weeks          Every 12 months'
+  - src: irobot-i6-manual
+    loc: line 302
+    quote: '      Wheel'
+  - src: irobot-i6-manual
+    loc: line 344
+    quote: 2 Wipe the inner sensors with a
+  - src: irobot-i6-manual
+    loc: line 345
+    quote: '  clean, dry cloth'
+  - src: irobot-i6-manual
+    loc: line 377
+    quote: '     3   Remove any debris from inside the wheel cavity.               robot. Remove the brush caps'
+  - src: irobot-i6-manual
+    loc: line 381
+    quote: '     4 Reinstall all parts when finished.'
+  - src: irobot-i6-manual
+    loc: line 382
+    quote: '       Make sure the wheel clicks back into place.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- irobot-i6-manual
+status: stub
+todo:
+- "The guide gives no battery capacity or bin volume."
+tier: A
+type_basis:
+  v: robot
+  src: irobot-i6-manual
+  loc: lines 7 and 14
+  quote: 'This owner''s guide includes information for Regulatory Model(s): RVB-Y1, RVB-Y2'
+  conf: high

@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: mova-v50-ultra
+brand: mova
+name: MOVA V50 Ultra
+model_number:
+  v: V50 Ultra
+  src: mova-us-v50-ultra-20261211
+  quote: Move freely across rooms with a dynamic chassis that climbs obstacles up to 6cm. This adaptability allows the V50 Ultra to cross high thresholds and navigate complex home layouts smoothly without getting stuck.
+  conf: high
+  loc: line 429
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: mova-us-v50-ultra-20261211
+  loc: line 315 and title
+  quote: Retractable DToF sensor makes tackling dead spots under low furniture easy. With its compact height, V50 Ultra Complete reaches even the most challenging areas, like narrow corridors and tight spaces under kitchen cabinets.
+  conf: high
+sources:
+- mova-gap-products-json
+- mova-us-v50-ultra-20261211
+status: stub
+family: mova-v50-ultra-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  battery:
+    v: 6400
+    unit: mAh
+    src: mova-us-v50-ultra-20261211
+    loc: line 392
+    quote: With powerful 6,400mAh battery, V50 Ultra Complete provides extended cleaning. It automatically returns to the base station to recharge and resumes cleaning.You may also select off-peak* charging to save energy costs plus 30% faster* charging speed.
+    conf: medium
+consumables:
+- kind: filter
+  name: Dust box filter
+  part_number:
+    v: '20010100001767'
+    src: mova-gap-products-json
+    loc: store record 9051873313004
+    quote: '20010100001767'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Box Filter for V70Ultra/V50Ultra/V60MOBIUS
+    src: mova-gap-products-json
+    loc: store record 9051873313004
+    quote: MOVA Dust Box Filter for V70Ultra/V50Ultra/V60MOBIUS
+    conf: high
+- kind: floor_detergent
+  name: Pet odor floor cleaner
+  part_number:
+    v: '20010100001753'
+    src: mova-gap-products-json
+    loc: store record 8992970932460, fit list
+    quote: '20010100001753'
+    conf: high
+  replacement_name:
+    v: MOVA Pet Odor Floor Cleaner
+    src: mova-gap-products-json
+    loc: store record 8992970932460, fit list
+    quote: MOVA Pet Odor Floor Cleaner
+    conf: high
+- kind: bag
+  name: Dust collection bag 3.2L
+  part_number:
+    v: '20010100001198'
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: '20010100001198'
+    conf: high
+  replacement_name:
+    v: MOVA Dust Collection Bag 3.2L*3
+    src: mova-gap-products-json
+    loc: store record 8789145682156, fit list
+    quote: MOVA Dust Collection Bag 3.2L*3
+    conf: high
+parts:
+- name: Side brush
+  category: other
+  part_number:
+    v: '20010100001370'
+    src: mova-gap-products-json
+    loc: store record 8934906233068, fit list
+    quote: '20010100001370'
+    conf: high
+  notes: 'Store title: MOVA Side Brush'

@@ -1,0 +1,37 @@
+kind: model
+tier: A
+id: kenmore-kw2005
+brand: kenmore
+name: Kenmore KW2005
+model_number:
+  v: KW2005
+  src: kenmore-kw2005-oem-manual-20261218
+  loc: line 16
+  quote: 'Model/Modelo/Modèle: KW2005'
+  conf: high
+type: carpet_cleaner
+type_basis:
+  v: carpet cleaner
+  src: kenmore-kw2005-oem-manual-20261218
+  loc: lines 16 and 40
+  quote: 'Model/Modelo/Modèle: KW2005'
+  conf: high
+sources:
+- kenmore-floorcare-use-care-guides
+- kenmore-manua-ls-kw2005
+- kenmore-kw2005-oem-manual-20261218
+status: stub
+family: kenmore-kw2005-family
+inherit_from_family: false
+accuracy: sourced
+maintenance:
+- task: Clean the hose
+  steps:
+  - Clean the hose with clean water after every use.
+  refs:
+  - src: kenmore-kw2005-oem-manual-20261218
+    loc: line 566
+    quote: It is recommended to clean the hose with
+  - src: kenmore-kw2005-oem-manual-20261218
+    loc: line 567
+    quote: clean water after each use.

@@ -1,0 +1,55 @@
+kind: model
+tier: A
+id: irobot-j557020
+brand: irobot
+name: iRobot Roomba Combo j5+ Self-Emptying Robot Vacuum and Mop J557020
+model_number:
+  v: J557020
+  src: irobot-live-j557020-20261211
+  quote: 'Item # J557020 j557020'
+  conf: medium
+  loc: line 92
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: irobot-live-j557020-20261211
+  loc: line 92 and title
+  quote: 'Item # J557020 j557020'
+  conf: high
+maintenance:
+- task: Wash the mop pad after each job
+  steps:
+  - Wash the pad after every job in cold, warm or hot water, by hand or in a washing machine.
+  - Swap in a new pad after 30 machine washes.
+  refs:
+  - src: irobot-live-j557020-20261211
+    loc: line 224, answer to line 223
+    quote: 'A: Yes, the mop pad is washable. It should be cleaned after each job in cold, warm, or hot water by hand or in the washing machine. The pad should be replaced after 30 machine washes for best performance.'
+sources:
+- irobot-wayback-j557020-20241119
+- irobot-live-j557020-20261211
+status: stub
+family: irobot-j557020-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  weight_lb:
+    v: '7.5'
+    unit: lb
+    src: irobot-live-j557020-20261211
+    loc: line 202, model line 92
+    quote: 'Robot Weight (lbs): 7.5'
+    conf: high
+  dimensions:
+    v: 3.4 x 13.3 x 13.3
+    unit: in
+    src: irobot-live-j557020-20261211
+    loc: line 203, model line 92
+    quote: 'Robot Dimensions (in): 3.4 x 13.3 x 13.3'
+    conf: high
+  battery:
+    v: Lithium-Ion
+    src: irobot-live-j557020-20261211
+    loc: line 204, model line 92
+    quote: 'Battery Type: Lithium-Ion'
+    conf: high

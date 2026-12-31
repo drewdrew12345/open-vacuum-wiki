@@ -1,0 +1,101 @@
+kind: model
+tier: A
+id: shark-rv2310ae
+brand: shark
+name: Shark Matrix Robot Vacuum RV2310AE
+model_number:
+  v: RV2310AE
+  src: shark-rv2310ae-pdp-20261211
+  loc: line 318
+  quote: 'Model: RV2310AE'
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: shark-rv2310ae-pdp-20261211
+  loc: line 318 and title
+  quote: 'Model: RV2310AE'
+  conf: high
+sources:
+- shark-part-xpmfrv2300-20261230
+- shark-part-xbpfrv2500-20261230
+- shark-part-rvbat850-20261230
+- shark-part-58mmsb2pk-20261230
+- shark-part-167kku2500-20261230
+- shark-browser-page-rv2310ae-20261105
+- shark-rv2310ae-pdp-20261211
+status: stub
+family: shark-rv2310ae-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '5.7'
+    unit: in
+    src: shark-browser-page-rv2310ae-20261105
+    loc: line 386, model line 380
+    quote: 'Cleaning Path Width:  5.7 in'
+    conf: high
+  runtime_min:
+    v: '90'
+    unit: min
+    src: shark-browser-page-rv2310ae-20261105
+    loc: line 392, model line 380
+    quote: 'Battery Life (mins):  90'
+    conf: high
+  voltage_v:
+    v: '14.4'
+    unit: V
+    src: shark-browser-page-rv2310ae-20261105
+    loc: line 394, model line 380
+    quote: 'Voltage:  14.4 volts'
+    conf: high
+  motor_power_w:
+    v: '35.3'
+    unit: W
+    src: shark-browser-page-rv2310ae-20261105
+    loc: line 395, model line 380
+    quote: 'Wattage:  35.3 watts'
+    conf: high
+consumables:
+- kind: filter
+  name: POWERDETECT Base Pre-Motor Filter
+  part_number:
+    v: XBPFRV2500
+    src: shark-part-xbpfrv2500-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: XBPFRV2500'
+    conf: high
+- kind: filter
+  name: Robot Self-Empty Base Post-Motor Filter
+  part_number:
+    v: XPMFRV2300
+    src: shark-part-xpmfrv2300-20261230
+    loc: line 2, fit list line 13
+    quote: 'Model: XPMFRV2300'
+    conf: high
+parts:
+- name: Robot Self-Cleaning Brushroll
+  category: brush_roll
+  part_number:
+    v: 167KKU2500
+    src: shark-part-167kku2500-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 167KKU2500'
+    conf: high
+- name: Robot Triple Side Brushes (2)
+  category: other
+  part_number:
+    v: 58MMSB2PK
+    src: shark-part-58mmsb2pk-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: 58MMSB2PK'
+    conf: high
+- name: Robot Li-ion Battery
+  category: battery
+  part_number:
+    v: RVBAT850
+    src: shark-part-rvbat850-20261230
+    loc: line 2, fit list line 15
+    quote: 'Model: RVBAT850'
+    conf: high

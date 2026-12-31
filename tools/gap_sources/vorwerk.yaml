@@ -1,0 +1,26 @@
+vorwerk:
+  label: Vorwerk
+  brand_words:
+  - Vorwerk
+  - Kobold
+  - Folletto
+  - KOBOLD
+  - FOLLETTO
+  needs: No US storefront / no machine-readable Vorwerk catalog (Kobold/Folletto is direct-sale in Europe); discovery checklist from Vorwerk Kobold Zeitstrahl PDF + Group timeline pages + Manua.ls Vorwerk/Kobold indexes (ManualsLib 404) -> Tier C only.
+  checklist: tools/gap_checklists/vorwerk.yaml
+  covered:
+    Kobold 118: vorwerk-vk118 (Zeitstrahl prints Kobold 118; Group timeline uses VK118)
+    Kobold 130: vorwerk-vk130 (Zeitstrahl prints Kobold 130; Group timeline uses VK130)
+    Kobold/Folletto 53: vorwerk-kobold-53 (same machine; Folletto is the Italian name)
+    Folletto 53: vorwerk-kobold-53
+    VK7 Titanium Limited Edition: vorwerk-kobold-vk7 (colourway of VK7)
+    Titanium Limited Edition: vorwerk-kobold-vk7
+  type_map:
+  - re: robot|Saugroboter
+    type: robot
+  - re: Saugwischer|vacuum-?mop
+    type: wet_clean
+  - re: Bodenstaubsauger
+    type: canister
+  - re: cordless handheld
+    type: handheld

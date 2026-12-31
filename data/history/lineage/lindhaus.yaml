@@ -1,0 +1,443 @@
+kind: lineage_set
+id: lineage-lindhaus
+brand: lindhaus
+method: 'authoring/history.py: brand/maker edges and design_lineage edges detected from keywords in each model/family page''s own OEM source text; each edge carries a <=12-word verbatim
+  fragment as evidence.'
+edges:
+- from: lindhaus-diamante
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-diamante
+    loc: p.1
+    quote: only 860g-1.89lb thanks to Lindhaus' patented weight distribution system. Stable, reliable
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-diamante
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-diamante
+    loc: p.1
+    quote: 1.19 gal Filtration level HEPA H13 filter at 0.3 μ 99.96%
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-diamante); type upright'
+- from: lindhaus-diamante
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-diamante
+    loc: p.1
+    quote: to hold and extra replacement bag), Diamante is the domestic 2-upright
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (lindhaus-us-diamante); type upright'
+- from: lindhaus-dynamic-eco-force
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: thanks to the patented Lindhaus weight distribution system. Stable, reliable and
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-dynamic-eco-force
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: Standard Standard Filtration level HEPA H13 filter at 0.3 μ 99,97%
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-dynamic-eco-force); type upright'
+- from: lindhaus-hpro
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.2
+    quote: am Kabel tragen oder Lindhaus
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-hpro
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.8
+    quote: R. Hepa filter
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.4
+    quote: Parts list Power nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.7
+    quote: the movement of the brush roller. If the
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.6
+    quote: switch and bag full light and push
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-lb4
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: be equipped with the Lindhaus PB14e L-ion power brush which, connected
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-lb4
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: Filtrate exhaust microfilter Standard Hepa filter H13 filtration efficiency 99.97% at
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-lb4-electric); type backpack'
+- from: lindhaus-lb4
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: facilities. Furthermore, the Rotafil brushless motor helps to reduce vibrations and
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (lindhaus-us-lb4-electric); type backpack'
+- from: lindhaus-lb4
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: 7.9 x 19.5 in Power Nozzle PB12e Optional Show all features
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (lindhaus-us-lb4-electric); type backpack'
+- from: lindhaus-ls38
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-ls38-electric
+    loc: p.1
+    quote: two high-speed counter-rotating rollers. Lindhaus’ environmentally friendly detergents are available for
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-ls38
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-ls38-electric
+    loc: p.1
+    quote: microfilter Standard Filtration level HEPA H13 filter at 0.3 μ 99,97%
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-ls38-electric); type sweeper'
+- from: lindhaus-lw38-cc
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-lw38-carpet-cleaner
+    loc: p.1
+    quote: cleaner It is the Lindhaus professional machine for deep cleaning of
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-pb-power-nozzles
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-pb14e-dcs
+    loc: p.1
+    quote: use it Description This Lindhaus dry cleaning system is the perfect
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-dynamic-eco-force-300e
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: thanks to the patented Lindhaus weight distribution system. Stable, reliable and
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-dynamic-eco-force-300e
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: Standard Standard Filtration level HEPA H13 filter at 0.3 μ 99,97%
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-dynamic-eco-force); type upright'
+- from: lindhaus-dynamic-eco-force-300e
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: Filter bag capacity (2-layer paper bag) 1.19 gal
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: lindhaus-dynamic-eco-force-380e
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: thanks to the patented Lindhaus weight distribution system. Stable, reliable and
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-dynamic-eco-force-380e
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: Standard Standard Filtration level HEPA H13 filter at 0.3 μ 99,97%
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-dynamic-eco-force); type upright'
+- from: lindhaus-dynamic-eco-force-380e
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: Filter bag capacity (2-layer paper bag) 1.19 gal
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: lindhaus-dynamic-eco-force-450e
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: thanks to the patented Lindhaus weight distribution system. Stable, reliable and
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-dynamic-eco-force-450e
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: Standard Standard Filtration level HEPA H13 filter at 0.3 μ 99,97%
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-dynamic-eco-force); type upright'
+- from: lindhaus-dynamic-eco-force-450e
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-dynamic-eco-force
+    loc: p.1
+    quote: Filter bag capacity (2-layer paper bag) 1.19 gal
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type upright'
+- from: lindhaus-hpro-12
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.2
+    quote: am Kabel tragen oder Lindhaus
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-hpro-12
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.8
+    quote: R. Hepa filter
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro-12
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.4
+    quote: Parts list Power nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro-12
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.7
+    quote: the movement of the brush roller. If the
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro-12
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.6
+    quote: switch and bag full light and push
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro-14
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.2
+    quote: am Kabel tragen oder Lindhaus
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-hpro-14
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.8
+    quote: R. Hepa filter
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro-14
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.4
+    quote: Parts list Power nozzle
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro-14
+  to: portable-electric-upright
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.7
+    quote: the movement of the brush roller. If the
+  conf: medium
+  basis: 'feature /brush ?roll|brush roller|revolving brush|rotating brush|beater bar|agitator/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-hpro-14
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-hpro-manual
+    loc: p.6
+    quote: switch and bag full light and push
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in the page''s own model-specific source (lindhaus-hpro-manual); type upright'
+- from: lindhaus-lb4-electric
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: be equipped with the Lindhaus PB14e L-ion power brush which, connected
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-lb4-electric
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: Filtrate exhaust microfilter Standard Hepa filter H13 filtration efficiency 99.97% at
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-lb4-electric); type backpack'
+- from: lindhaus-lb4-electric
+  to: brushless-digital-motor
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: facilities. Furthermore, the Rotafil brushless motor helps to reduce vibrations and
+  conf: medium
+  basis: 'feature /brushless (?:dc )?motor|\bbldc\b|digital motor/: keyword in the page''s own model-specific source (lindhaus-us-lb4-electric); type backpack'
+- from: lindhaus-lb4-electric
+  to: electric-power-nozzle
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: 7.9 x 19.5 in Power Nozzle PB12e Optional Show all features
+  conf: medium
+  basis: 'feature /power ?nozzle|electrobrush|electro-brush|electro brush|power ?head(?! latch)|powerbrush|power brush|motori[sz]ed (?:brush|nozzle|floor)|electric (?:power )?brush/:
+    keyword in the page''s own model-specific source (lindhaus-us-lb4-electric); type backpack'
+- from: lindhaus-lb4-electric
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-lb4-electric
+    loc: p.1
+    quote: Bag capacity (three-layer microfibre bag) 1.06 gal
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type backpack'
+- from: lindhaus-ls38-electric
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-ls38-electric
+    loc: p.1
+    quote: two high-speed counter-rotating rollers. Lindhaus’ environmentally friendly detergents are available for
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-ls38-electric
+  to: hepa-filtration
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-ls38-electric
+    loc: p.1
+    quote: microfilter Standard Filtration level HEPA H13 filter at 0.3 μ 99,97%
+  conf: medium
+  basis: 'feature /\bhepa\b/: keyword in the page''s own model-specific source (lindhaus-us-ls38-electric); type sweeper'
+- from: lindhaus-ls38-electric
+  to: disposable-paper-bag
+  rel: design_lineage
+  evidence:
+  - src: lindhaus-us-ls38-electric
+    loc: p.1
+    quote: Bag capacity (three-layer microfibre bag) 1 gal
+  conf: medium
+  basis: 'feature /dust ?bags?\b|filter ?bags?\b|paper (?:filter )?(?:dust )?bags?\b|vacuum bags?\b|disposable bags?\b|replacement bags?\b|bag (?:type|capacity|full|change)|\bbags? \(\d|\d[-
+    ]?pack/: keyword in a verified claim on this page; type sweeper'
+- from: lindhaus-lw38-carpet-cleaner
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-lw38-carpet-cleaner
+    loc: p.1
+    quote: cleaner It is the Lindhaus professional machine for deep cleaning of
+  conf: high
+  basis: brand/maker name in the page's own OEM source
+- from: lindhaus-pb14e-dcs
+  to: lindhaus
+  rel: brand_of
+  evidence:
+  - src: lindhaus-us-pb14e-dcs
+    loc: p.1
+    quote: use it Description This Lindhaus dry cleaning system is the perfect
+  conf: high
+  basis: brand/maker name in the page's own OEM source

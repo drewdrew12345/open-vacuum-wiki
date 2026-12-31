@@ -1,0 +1,99 @@
+kind: model
+tier: A
+id: karcher-1-325-141-0
+brand: karcher
+name: Kärcher NT 65/2 Eco *EU 1.325-141.0
+model_number:
+  v: NT 65/2 Eco
+  src: karcher-pi-13251410-en-20261211
+  loc: line 2
+  quote: The NT 65/2 Eco is a powerful, twin-engined wet/dry vacuum cleaner for professional applica-
+  conf: high
+aliases:
+- v: 1.325-141.0
+  src: karcher-pi-13251410-en-20261211
+  loc: line 22
+  quote: '                                                                                                    NT 65/2 Eco *EU, 1.325-141.0, 2021-01-19'
+  conf: high
+type: wet_dry
+type_basis:
+  v: wet/dry
+  src: karcher-pi-13251410-en-20261211
+  loc: line 2
+  quote: The NT 65/2 Eco is a powerful, twin-engined wet/dry vacuum cleaner for professional applica-
+  conf: high
+family: karcher-1-325-141-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-no-13251410
+- karcher-pi-13251410-en-20261211
+status: stub
+consumables:
+- kind: filter
+  name: Paper flat pleated filter
+  part_number:
+    src: karcher-pi-13251410-en-20261211
+    loc: line 93
+    quote: Flat pleated filter, paper                1 6.904-283.0       1 piece(s)                                        Paper flat pleated filter (BIA-(U,S,G,C) dust class M) suitable
+    v: 6.904-283.0
+    conf: high
+- kind: filter
+  name: HEPA flat pleated filter
+  part_number:
+    src: karcher-pi-13251410-en-20261211
+    loc: line 156
+    quote: HEPA flat pleated filter                 16 6.904-364.0       1 piece(s)                                        HEPA surface filter - dust class H (H 14) - with glass-fibre
+    v: 6.904-364.0
+    conf: high
+- kind: filter
+  name: PES flat pleated filter
+  part_number:
+    src: karcher-pi-13251410-en-20261211
+    loc: line 180
+    quote: 'Flat pleated filter, PES               17 6.904-284.0       1 piece(s)                                       Flat filter (PES) - BIA-(U,S,G,C) dust class M: rotproof polyes-'
+    v: 6.904-284.0
+    conf: high
+- kind: bag
+  name: Wet filter bags, 5 per pack
+  part_number:
+    src: karcher-pi-13251410-en-20261211
+    loc: line 184
+    quote: Wet filter bag                         18 6.904-252.0       5 piece(s)                                       Approved for dust class L, general cleaning, wet and dry,
+    v: 6.904-252.0
+    conf: high
+- kind: bag
+  name: Paper filter bags, 5 per pack
+  part_number:
+    src: karcher-pi-13251410-en-20261211
+    loc: line 188
+    quote: Paper filter bags                      19 6.904-285.0       5 piece(s)                                       5 3-ply, tear-resistant paper filter bags. BIA-(U, S, G, C) dust
+    v: 6.904-285.0
+    conf: high
+- kind: filter
+  name: Membrane filter
+  part_number:
+    src: karcher-pi-13251410-en-20261211
+    loc: line 194
+    quote: Membrane filter                        21 6.904-282.0       1 piece(s)                                       Polyester needle fleece membrane/fabric filter - BIA-C -,
+    v: 6.904-282.0
+    conf: high
+- kind: filter
+  name: PTFE flat pleated filter
+  part_number:
+    src: karcher-pi-13251410-en-20261211
+    loc: line 258
+    quote: Flat pleated filter, PTFE            36 6.907-449.0      1 piece(s)                                 Polyester fleece with PTFE coating, dust class M, for Tact²
+    v: 6.907-449.0
+    conf: high
+maintenance:
+- task: Wash the membrane filter
+  steps:
+  - If using the optional membrane filter 6.904-282.0, keep the wash temperature at or below 40 °C.
+  refs:
+  - src: karcher-pi-13251410-en-20261211
+    loc: line 194
+    quote: Membrane filter                        21 6.904-282.0       1 piece(s)                                       Polyester needle fleece membrane/fabric filter - BIA-C -,
+  - src: karcher-pi-13251410-en-20261211
+    loc: line 195
+    quote: '                                                                                                             washable up to 40°C, metal fibres for earthing. Suitable for    '

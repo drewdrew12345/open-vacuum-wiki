@@ -1,0 +1,86 @@
+kind: model
+tier: A
+id: numatic-rsv150
+brand: numatic
+name: Numatic RSV150
+model_number:
+  v: RSV150
+  src: numatic-live-rsv150-20261211
+  loc: line 130
+  quote: Compact, comfortable and convenient, the RSV150 goes wherever you go, making it the perfect cleaning solution for tight and awkward cleaning.
+  conf: high
+type: backpack
+region: UK/EU
+specs:
+  airflow_ls:
+    v: '31.2'
+    unit: l/s
+    src: numatic-auto-rsv150
+    loc: line 150, model line 128
+    quote: Airflow      31.2 l/s
+    conf: high
+  cord_length_ft:
+    v: '15'
+    unit: m
+    src: numatic-auto-rsv150
+    loc: line 147, model line 128
+    quote: Power Cord      15 m
+    conf: high
+  dimensions:
+    v: 330 mm x 330 mm x 570 mm
+    src: numatic-auto-rsv150
+    loc: line 151, model line 128
+    quote: Dimensions      330 mm x 330 mm x 570 mm
+    conf: high
+listed_attributes:
+- label: Capacity
+  value: 5 L
+- label: Cleaning Range
+  value: 36.4 m
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+- label: Weight Without Accessories
+  value: 5.4 kg
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/rsv150/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - RSV150
+sources:
+- numatic-auto-rsv150
+- numatic-rsv150-manual
+- numatic-live-rsv150-20261211
+status: stub
+family: numatic-rsv150-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-1AH
+    quote: NVM-1AH HepaFlo Filter Bags
+    src: numatic-auto-rsv150
+    loc: accessory card 1198
+    conf: high
+    note: "Available accessory."
+  part_number:
+    v: '604011'
+    quote: '604011'
+    src: numatic-auto-rsv150
+    loc: accessory card 1198
+    conf: high
+    note: "Available accessory."
+  replacement_name:
+    v: NVM-1AH HepaFlo Filter Bags
+    quote: NVM-1AH HepaFlo Filter Bags
+    src: numatic-auto-rsv150
+    loc: accessory card 1198
+    conf: high
+    note: "Available accessory."

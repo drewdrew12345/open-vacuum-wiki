@@ -1,0 +1,53 @@
+kind: manufacturer
+id: whirlpool
+name: Whirlpool Corporation
+founded: null
+founders: null
+hq:
+  v: Benton Harbor, Mich.
+  src: whirlpool-maytag-2006
+  loc: p.1
+  quote: headquartered in Benton Harbor, Mich.
+  conf: high
+relations:
+- rel: acquired
+  target: maytag
+  date: '2006'
+  event: whirlpool-acquires-maytag-2006
+  claim:
+    v: Maytag Corporation
+    src: whirlpool-maytag-2006
+    loc: p.1
+    quote: Whirlpool Corporation today completed its acquisition of Maytag Corporation.
+    conf: high
+- rel: made_for
+  target: sears
+  date: null
+  event: null
+  claim:
+    v: Kenmore-branded appliances
+    src: wp-sears
+    loc: p.1
+    quote: Whirlpool continued supplying Sears with Kenmore-branded appliances.
+    conf: medium
+- rel: sold_business_to
+  target: tti
+  date: 2006-12
+  event: tti-acquires-hoover-2007
+  claim:
+    v: sell the Hoover business
+    src: whirlpool-hoover-sale
+    loc: p.1
+    quote: Whirlpool and TTI reached an agreement to sell the Hoover business in December 2006.
+    conf: high
+gaps:
+- Whirlpool supplied Kenmore major appliances; there is no source here that it made Kenmore vacuums.
+key_dates:
+- date: '2006'
+  event: whirlpool-acquires-maytag-2006
+- date: '2007-01-31'
+  event: tti-acquires-hoover-2007
+sources:
+- whirlpool-hoover-sale
+- whirlpool-maytag-2006
+- wp-sears

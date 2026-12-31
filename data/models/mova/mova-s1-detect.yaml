@@ -1,0 +1,62 @@
+kind: model
+tier: A
+id: mova-s1-detect
+brand: mova
+family: mova-s1-detect-family
+name: "MOVA S1 Detect"
+model_number:
+  v: "S1 Detect"
+  src: mova-us-s1-detect-20261211
+  loc: line 345
+  quote: "Mova S1 Detect Cordless Stick Vacuum"
+  conf: high
+  note: model number as printed in this body sentence
+type: stick
+type_basis:
+  v: "Cordless Stick Vacuum"
+  src: mova-us-s1-detect-20261211
+  loc: line 345
+  quote: "Mova S1 Detect Cordless Stick Vacuum"
+  conf: high
+  note: the same sentence names this model and the machine form
+specs:
+  motor_power_w:
+    v: "310"
+    unit: W
+    src: mova-us-s1-detect-20261211
+    loc: line 267
+    quote: "[310W Powerful Suction]: MOVA S1 Detect boasts a powerful 100,000RPM motor with 310W suction power, capable of quickly and easily picking up dirt, debris, and pet hair from carpets and hard floors."
+    conf: high
+  battery:
+    v: 7×2,000mAh
+    src: mova-us-s1-detect-20261211
+    loc: lines 350 and 351, model line 253
+    quote: Battery Capacity 7×2,000mAh
+    conf: high
+  weight_lb:
+    v: '3.64'
+    unit: lb
+    src: mova-us-s1-detect-20261211
+    loc: lines 354 and 355, model line 253
+    quote: Machine Weight 3.64 lbs
+    conf: high
+  dust_cup_capacity:
+    v: '16.91'
+    unit: oz
+    src: mova-us-s1-detect-20261211
+    loc: lines 358 and 359, model line 253
+    quote: Dust Cup Capacity 16.91 fl oz
+    conf: high
+  charge_time_h:
+    v: '3.5'
+    unit: h
+    src: mova-us-s1-detect-20261211
+    loc: lines 356 and 357, model line 345
+    quote: Charging Time Approx. 3.5 hours
+    conf: high
+inherit_from_family: false
+accuracy: sourced
+region: US
+sources:
+- mova-us-s1-detect-20261211
+status: stub

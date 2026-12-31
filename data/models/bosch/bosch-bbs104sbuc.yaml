@@ -1,0 +1,108 @@
+kind: model
+tier: A
+id: bosch-bbs104sbuc
+brand: bosch
+name: Bosch BBS104SBUC Cordless vacuum cleaner Unlimited 10 Black
+model_number:
+  v: BBS104SBUC
+  conf: high
+  quote: '          BBS104SBUC                              HEPA Filtration                      Yes                                  Battery type                           Li-Ion'
+  src: bosch-us-spec-bbs104sbuc-20261211
+  loc: line 20
+type: stick
+region: US
+listed_attributes:
+- label: Type
+  value: Unlimited
+- label: Filtration system
+  value: Bagless
+- label: Color
+  value: Black
+- label: Number of batteries
+  value: '1'
+- label: Charging time
+  value: 01:05 h
+- label: Battery cell type
+  value: Accu Li-Ion
+- label: 10 years motor guarantee
+  value: 'Yes'
+- label: Performance levels
+  value: '6'
+- label: Auto mode
+  value: 'Yes'
+- label: Quick charger
+  value: 'Yes'
+- label: Battery capacity
+  value: 4.00 Ah
+- label: '2 in 1: handheld and handstick in one appliance'
+  value: 'No'
+- label: Carpet brush
+  value: electric
+- label: Optical charging indicator
+  value: 'Yes'
+- label: Intellig. Performance Control
+  value: 'No'
+auto:
+  extractor: extract_b/1:bosch_jsonld
+  page_url: https://www.bosch-home.com/us/en/product/vacuum-cleaners/cordless-vacuum-cleaners/unlimited/BBS104SBUC
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BBS104SBUC
+sources:
+- bosch-auto-bbs104sbuc
+- bosch-us-spec-bbs104sbuc-20261211
+specs:
+  battery:
+    v: 'Li-Ion'
+    src: bosch-us-spec-bbs104sbuc-20261211
+    loc: line 20
+    quote: '          BBS104SBUC                              HEPA Filtration                      Yes                                  Battery type                           Li-Ion'
+    conf: high
+  filtration:
+    v: 'HEPA'
+    src: bosch-us-spec-bbs104sbuc-20261211
+    loc: line 20
+    quote: '          BBS104SBUC                              HEPA Filtration                      Yes                                  Battery type                           Li-Ion'
+    conf: high
+  runtime_min:
+    v: '80'
+    unit: min
+    src: bosch-auto-bbs104sbuc
+    loc: lines 69 and 70, model line 47
+    quote: Maximum runtime 80 min
+    conf: high
+  voltage_v:
+    v: '18'
+    unit: V
+    src: bosch-auto-bbs104sbuc
+    loc: lines 73 and 74, model line 47
+    quote: Voltage 18.0 V
+    conf: high
+  dimensions:
+    v: 1300x250x216 mm
+    src: bosch-auto-bbs104sbuc
+    loc: lines 103 and 104, model line 47
+    quote: Dimensions 1300x250x216 mm
+    conf: high
+status: stub
+family: bosch-bbs104sbuc-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: battery
+  name: Compatible 3 Ah battery
+  part_number:
+    src: bosch-us-spec-bbs104sbuc-20261211
+    loc: line 43
+    quote: ' The MicroClean Brush                             Hard Floor Soft Brush                Yes                                  3 Ah Battery                           BHZUB3AHUC'
+    v: BHZUB3AHUC
+    conf: high
+- category: battery
+  name: Compatible 4 Ah battery
+  part_number:
+    src: bosch-us-spec-bbs104sbuc-20261211
+    loc: line 45
+    quote: ' – even invisible dust, down                      Mini Power Nozzle                    No                                   4 Ah Battery                           BHZUB4AHUC'
+    v: BHZUB4AHUC
+    conf: high

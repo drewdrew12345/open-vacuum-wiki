@@ -1,0 +1,76 @@
+kind: model
+tier: A
+id: bosch-bbh2p14l
+brand: bosch
+name: Bosch Readyy'y BBH2P14L
+model_number:
+  v: BBH2P14L
+  src: bosch-bbh2p14l-spec-fr-20261211
+  loc: line 32
+  quote: BBH2P14L
+  conf: high
+type: stick
+type_basis:
+  v: aspirateur balai
+  src: bosch-bbh2p14l-spec-fr-20261211
+  loc: lines 32 and 5
+  quote: BBH2P14L
+  conf: high
+specs:
+  weight_kg:
+    v: 2.4
+    unit: kg
+    src: bosch-bbh2p14l-spec-fr-20261211
+    loc: line 60
+    quote: '- Poids net : 2.4 kg'
+    conf: high
+  voltage_v:
+    v: '14.4'
+    unit: V
+    conf: high
+    quote: '- Voltage : 14.4 V'
+    src: bosch-bbh2p14l-spec-fr-20261211
+    loc: line 43
+  runtime_min:
+    v: '35'
+    unit: min
+    conf: high
+    quote: '- Grande autonomie : jusqu''à 35 min'
+    src: bosch-bbh2p14l-spec-fr-20261211
+    loc: line 45
+  dust_cup_capacity:
+    v: '0.4'
+    unit: l
+    conf: high
+    quote: '- Capacité du bac : 0.4 l'
+    src: bosch-bbh2p14l-spec-fr-20261211
+    loc: line 52
+  battery:
+    src: bosch-bbh2p14l-spec-fr-20261211
+    loc: line 44
+    quote: '- Batteries Lithium-ion longue durée'
+    v: Lithium-ion
+    conf: high
+  charge_time_h:
+    src: bosch-bbh2p14l-spec-fr-20261211
+    loc: line 55
+    quote: '- Temps de charge: 4-5 heures'
+    v: 4-5
+    conf: high
+    unit: h
+sources:
+- bosch-manua-ls-vacuum-cleaners-p5
+- bosch-bbh2p14l-spec-fr-20261211
+status: stub
+family: bosch-bbh2p14l-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filter
+  standard_fit:
+    src: bosch-bbh2p14l-spec-fr-20261211
+    loc: line 54
+    quote: '- Filtre lavable'
+    v: Filtre lavable
+    conf: high

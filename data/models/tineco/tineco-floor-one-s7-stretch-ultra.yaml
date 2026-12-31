@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: tineco-floor-one-s7-stretch-ultra
+brand: tineco
+name: Tineco FLOOR ONE S7 Stretch Ultra
+model_number:
+  v: FLOOR ONE S7 Stretch Ultra
+  conf: high
+  quote: The FLOOR ONE S7 Stretch Ultra will be available for $399 (regularly $649, 38.5% off), delivering powerful wet-dry cleaning in a flexible, space-saving design.
+  src: tineco-s7-stretch-ultra-release-20261224
+  loc: line 439
+type: wet_clean
+type_basis:
+  v: wet-dry
+  conf: high
+  quote: The FLOOR ONE S7 Stretch Ultra will be available for $399 (regularly $649, 38.5% off), delivering powerful wet-dry cleaning in a flexible, space-saving design.
+  src: tineco-s7-stretch-ultra-release-20261224
+  loc: line 439
+sources:
+- tineco-amazon-search-20261105
+- tineco-manua-ls-brand
+- tineco-s7-stretch-ultra-release-20261224
+- tineco-floor-one-s7-stretch-ultra-us-product-20261229
+status: stub
+family: tineco-floor-one-s7-stretch-ultra-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  runtime_min:
+    v: '50'
+    unit: min
+    src: tineco-floor-one-s7-stretch-ultra-us-product-20261229
+    loc: lines 24 and 25, model line 5
+    quote: Runtime 50min
+    conf: high
+  charge_time_h:
+    v: '5'
+    unit: h
+    src: tineco-floor-one-s7-stretch-ultra-us-product-20261229
+    loc: lines 26 and 27, model line 5
+    quote: Charging Time ≤5H
+    conf: high
+    note: Tineco gives five hours as the upper limit.
+parts:
+- name: Dirty water tank
+  category: recovery_tank
+  part_number:
+    v: 9FWWD060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 10383473213602, fit list
+    quote: 9FWWD060000
+    conf: high
+  notes: Tineco Canada lists the FLOOR ONE S7 Stretch Ultra, Switch S7 Stretch and S7 Stretch Steam for this tank.
+- name: Clean water tank
+  category: solution_tank
+  part_number:
+    v: 9FWWC060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 10383413641378, fit list
+    quote: 9FWWC060000
+    conf: high
+  notes: Tineco Canada lists this tank for the S7 Stretch Ultra.
+- name: Brush roller
+  category: brush_roll
+  part_number:
+    v: 9FWBR060000
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8820597293218, fit list
+    quote: 9FWBR060000
+    conf: high
+  notes: Tineco Canada also lists this roller for the S9 Artist Pro and S9 Artist Steam.

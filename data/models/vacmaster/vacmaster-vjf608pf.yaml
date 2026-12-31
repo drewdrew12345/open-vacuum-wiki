@@ -1,0 +1,61 @@
+kind: model
+tier: A
+id: vacmaster-vjf608pf
+brand: vacmaster
+name: Vacmaster Professional 6-Gallon* 4 Peak HP† Wet/Dry Vacuum
+model_number:
+  v: VJF608PF
+  src: vacmaster-vjf608pf-oem-20261210
+  quote: '                                  VJF608PF 0202'
+  conf: high
+  loc: line 15
+type: wet_dry
+subtype: portable
+sources:
+- vacmaster-cleva-us-vacmaster-collection
+- vacmaster-operator-manuals-wayback
+- vacmaster-vjf608pf-oem-20261210
+status: stub
+family: vacmaster-vjf608pf-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Cartridge Filter
+  part_number:
+    src: vacmaster-vjf608pf-oem-20261210
+    loc: line 733
+    quote: 14     551254103                   Cartridge Filter                    1
+    v: '551254103'
+    conf: high
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    src: vacmaster-vjf608pf-oem-20261210
+    loc: line 734
+    quote: 15     551002118                  Foam Wet Filter                      1
+    v: '551002118'
+    conf: high
+specs:
+  tank_capacity_gal:
+    src: vacmaster-vjf608pf-oem-20261210
+    loc: line 12
+    quote: '                             6 Gallon / 6 G l'
+    v: '6'
+    conf: high
+    unit: gal
+    note: "Nominal size."
+  blower:
+    src: vacmaster-vjf608pf-oem-20261210
+    loc: line 533
+    quote: This Wet/Dry Vacuum has blowing capabilities. To use the blower feature, follow the instructions
+    v: blowing capabilities
+    conf: high
+maintenance:
+- task: Empty the collection tank
+  steps:
+  - Empty the tank, then clean and dry it inside and out.
+  refs:
+  - src: vacmaster-vjf608pf-oem-20261210
+    loc: line 499
+    quote: 7. After use, empty the collection tank, clean and dry the inside and outside of the collection tank

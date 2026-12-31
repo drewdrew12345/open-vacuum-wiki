@@ -1,0 +1,131 @@
+kind: model
+tier: A
+id: vacmaster-uc0413euk
+brand: vacmaster
+name: Vacmaster Respira Pet | Upright Vacuum Cleaner
+model_number:
+  v: UC0413EUK
+  src: vacmaster-uc0413euk-oem-20261210
+  quote: UC0413EUK
+  conf: high
+  loc: line 235
+type: upright
+type_basis:
+  v: Upright Vacuum Cleaner
+  src: vacmaster-uc0413euk-oem-20261210
+  loc: line 162 and title
+  quote: UC0413EUK
+  conf: high
+region: UK
+sources:
+- vacmaster-cleva-uk-products-json-p2
+- vacmaster-uc0413euk-oem-20261210
+- vacmaster-uc0413euk-guide-20261230-315
+status: stub
+family: vacmaster-uc0413euk-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '9'
+    unit: m
+    src: vacmaster-uc0413euk-oem-20261210
+    loc: lines 246 and 247, model line 235
+    quote: Cord Length 9m
+    conf: high
+  weight_kg:
+    v: '6.58'
+    unit: kg
+    src: vacmaster-uc0413euk-oem-20261210
+    loc: lines 266 and 267, model line 235
+    quote: Weight 6.58kg
+    conf: high
+consumables:
+- kind: filter
+  name: Bin pre-filter
+  standard_fit:
+    v: pre-filter
+    conf: high
+    src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 372
+    quote: The pre-filter is located within the dust bin. It is recommended to clean the pre-filter every three
+- kind: filter
+  name: Foam pre-motor filter
+  standard_fit:
+    v: foam
+    conf: high
+    src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 399
+    quote: '     It is recommended to clean the foam and felt filters with cold water every three months.'
+- kind: filter
+  name: Felt pre-motor filter
+  standard_fit:
+    v: felt
+    conf: high
+    src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 399
+    quote: '     It is recommended to clean the foam and felt filters with cold water every three months.'
+- kind: filter
+  name: HEPA exhaust filter
+  standard_fit:
+    v: HEPA Exhaust Filter
+    conf: high
+    src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 407
+    quote: '     6. HEPA Exhaust Filter'
+maintenance:
+- task: Empty the bin and tap the pre-filter
+  steps:
+  - Empty the bin after every use. Gently tap dust from its pre-filter every three months.
+  refs:
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 360
+    quote: For best performance, empty dust bin after each use. Never operate vacuum cleaner without dust
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 372
+    quote: The pre-filter is located within the dust bin. It is recommended to clean the pre-filter every three
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 373
+    quote: months to optimize performance.
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 382
+    quote: '     4) Clean pre-filter by gently tapping.'
+- task: Wash the pre-motor and exhaust filters
+  steps:
+  - Rinse the foam and felt filters every three months and the HEPA exhaust filter once a year. Use cold water alone and keep them out of the dishwasher.
+  - Give each filter at least 24 hours to air-dry. Refit it only when completely dry.
+  refs:
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 392
+    quote: '     Rinse filters with cold water only. Allow all filters to air-dry for at least 24 hours before reinstalling'
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 399
+    quote: '     It is recommended to clean the foam and felt filters with cold water every three months.'
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 401
+    quote: '     2) Wash with cold water only. DO NOT use detergent or soap. Allow all filters to air dry before'
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 403
+    quote: '     NOTE: DO NOT operate without foam and felt filters installed. DO NOT wash in the dishwasher.'
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 407
+    quote: '     6. HEPA Exhaust Filter'
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 408
+    quote: '     It is recommended to clean the HEPA exhaust filter with cold water every year.'
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 413
+    quote: '     2) Wash with cold water only. DO NOT use detergent or soap. Allow to air dry. Allow parts to air'
+- task: Remove wrapped hair
+  steps:
+  - For hair caught on the roller, keep vacuuming tile or low-pile carpet in position II so the turning roller sheds the hair into the bin.
+  refs:
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 431
+    quote: If you see any hair wrapped around the brushroll, continue cleaning, ensuring the On/Off switch is
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 432
+    quote: in 'II' position with the brushroll rotating on low pile carpets or tile floors. Hair will be removed from
+  - src: vacmaster-uc0413euk-guide-20261230-315
+    loc: line 433
+    quote: the WrapFree brushroll and be sucked into the dust bin.

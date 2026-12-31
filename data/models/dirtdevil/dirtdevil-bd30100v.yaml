@@ -1,0 +1,88 @@
+kind: model
+tier: A
+id: dirtdevil-bd30100v
+brand: dirtdevil
+name: Dirt Devil Grab & Go+ 8V Cordless Hand Vacuum BD30100V
+model_number:
+  v: BD30100V
+  conf: high
+  quote: 'Model #:BD30100V'
+  src: dirtdevil-us-bd30100v-20261211
+  loc: line 86
+type: handheld
+type_basis:
+  v: Hand Vacuum
+  src: dirtdevil-us-bd30100v-20261211
+  loc: line 86 and title
+  quote: 'Model #:BD30100V'
+  conf: high
+region: US
+listed_attributes:
+- label: Assembled Unit Depth
+  value: 3.625 In
+- label: Assembled Unit Height
+  value: 13 In
+- label: Battery and Charger Included
+  value: 'Yes'
+- label: Color
+  value: Black
+- label: Cordless
+  value: 'Yes'
+- label: Handle
+  value: Fixed
+- label: Lightweight
+  value: 'Yes'
+- label: Tools Included
+  value: 2-in-1 Dusting and Crevice Tool
+- label: Wall Mountable
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://dirtdevil.com/products/grab-go-8v-hand-vacuum
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - BD30100V
+sources:
+- dirtdevil-auto-bd30100v
+- dirtdevil-auto-catalogue
+- dirtdevil-us-bd30100v-20261211
+- dirtdevil-bd30100v-parts-pf233-20261229
+status: stub
+family: dirtdevil-bd30100v-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Filter assembly
+  part_number:
+    v: '440015774'
+    src: dirtdevil-bd30100v-parts-pf233-20261229
+    loc: line 81
+    quote: 'Model #:440015774'
+    conf: high
+parts:
+- name: Charger
+  category: electrical
+  part_number:
+    v: BD00100
+    src: dirtdevil-auto-catalogue
+    loc: store record 7748011360422, fit list
+    quote: BD00100
+    conf: high
+  notes: 'Store title: Hand Vac Charger'
+specs:
+  voltage_v:
+    v: '8'
+    unit: V
+    src: dirtdevil-us-bd30100v-20261211
+    loc: line 148
+    quote: Powered by a rechargeable, 8V lithium-ion battery.
+    conf: high
+    note: Battery voltage.
+  battery:
+    v: lithium-ion
+    src: dirtdevil-us-bd30100v-20261211
+    loc: line 148
+    quote: Powered by a rechargeable, 8V lithium-ion battery.
+    conf: high

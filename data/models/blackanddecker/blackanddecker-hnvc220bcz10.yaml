@@ -1,0 +1,100 @@
+kind: model
+tier: B
+id: blackanddecker-hnvc220bcz10
+brand: blackanddecker
+name: BLACK+DECKER dustbuster Cordless Lithium-Ion Hand Vacuum HNVC220BCZ10
+model_number:
+  v: HNVC220BCZ10
+  src: blackanddecker-auto-hnvc220bcz10
+  loc: line 278
+  quote: HNVC220BCZ10
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: handheld
+type_basis:
+  v: Hand Vacuum
+  src: blackanddecker-auto-hnvc220bcz10
+  loc: line 336
+  quote: (1) HNVC220BCZ10 Hand Vacuum. (1) Washable Filter (HNVCF10). (1) Wall Mountable Base Charger. (1) On Board Crevice Tool. (1) Push-In Brush.
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+region: US
+specs:
+  runtime_min:
+    v: '15'
+    unit: min
+    src: blackanddecker-auto-hnvc220bcz10
+    loc: lines 327 and 328, model line 285
+    quote: 'Run Time: 15 min'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dust_cup_capacity:
+    v: '384'
+    unit: ml
+    src: blackanddecker-auto-hnvc220bcz10
+    loc: lines 331 and 332, model line 285
+    quote: 'Dustbin Capacity: 384 ml'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  voltage_v:
+    v: '7.2'
+    unit: V
+    src: blackanddecker-auto-hnvc220bcz10
+    loc: lines 319 and 320, model line 285
+    quote: 'Voltage: 7.2 V'
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+consumables:
+- kind: filter
+  name: Replacement Filter
+  part_number:
+    v: HNVCF10
+    src: blackanddecker-auto-hnvc220bcz10
+    loc: line 330
+    quote: HNVCF10
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Battery Amp Hours
+  value: 2 Ah
+- label: Cordless Vs Corded
+  value: Cordless
+- label: GTIN
+  value: 00885911665605
+- label: No. Of Batteries Required
+  value: '1'
+- label: Product Application
+  value: Cleaning
+- label: Height
+  value: 5.4 IN
+- label: Length
+  value: 17.2 IN
+- label: Width
+  value: 4.7 IN
+- label: Crevice Tools
+  value: 'Yes'
+- label: Washable Filter
+  value: 'Yes'
+- label: Best For
+  value: Dirt / Debris
+- label: Upholstery Brush
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://www.blackanddecker.com/products/hnvc220bcz10
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - HNVC220BCZ10
+sources:
+- blackanddecker-auto-catalogue
+- blackanddecker-auto-hnvc220bcz10
+status: partial
+todo:
+- "BLACK+DECKER lists 2.3 lb in the specifications and 1.4 lb in the description. The weight is unclear."

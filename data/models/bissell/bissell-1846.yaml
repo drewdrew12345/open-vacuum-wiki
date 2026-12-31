@@ -1,0 +1,48 @@
+kind: model
+tier: A
+id: bissell-1846
+brand: bissell
+name: BISSELL 1846
+model_number:
+  v: '1846'
+  src: bissell-us-guide-1846-20261211
+  loc: p.1
+  quote: 1846 SERIES
+  conf: high
+type: carpet_cleaner
+sources:
+- bissell-evacuumsandmore-parts-diagrams
+- bissell-us-guide-1846-20261211
+status: stub
+type_basis:
+  v: carpet cleaner
+  conf: high
+  quote: 1846 SERIES
+  src: bissell-us-guide-1846-20261211
+  loc: lines 6 and 86
+family: bissell-1846-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Tank lint screen
+  standard_fit:
+    src: bissell-us-guide-1846-20261211
+    loc: line 529
+    quote: '  lint screen.                       there is a danger of freezing. Freezing will damage'
+    v: lint screen
+    conf: high
+maintenance:
+- task: Rinse the lint screen
+  steps:
+  - Remove the tank lid after each use and rinse the lint screen.
+  refs:
+  - src: bissell-us-guide-1846-20261211
+    loc: line 527
+    quote: '  After each use, remove             NOTE: Store cleaner in a protected, dry area. Since'
+  - src: bissell-us-guide-1846-20261211
+    loc: line 528
+    quote: '  the tank lid and rinse the         this product uses water, it must not be stored where'
+  - src: bissell-us-guide-1846-20261211
+    loc: line 529
+    quote: '  lint screen.                       there is a danger of freezing. Freezing will damage'

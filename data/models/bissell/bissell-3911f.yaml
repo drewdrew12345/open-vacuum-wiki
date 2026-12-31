@@ -1,0 +1,140 @@
+kind: model
+tier: A
+id: bissell-3911f
+brand: bissell
+name: BISSELL SpotClean™ Turbo
+model_number:
+  v: 3911F
+  conf: high
+  quote: Model Number 3911F
+  src: bissell-au-3911f-20261211
+  loc: line 132
+type: carpet_cleaner
+sources:
+- bissell-au-products-p1
+- bissell-au-3911f-20261211
+- bissell-3911f-guide-20261230-77
+status: stub
+region: AU
+family: bissell-3911f-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  motor_power_w:
+    v: '420'
+    unit: W
+    src: bissell-au-3911f-20261211
+    loc: lines 176 and 177, model line 175
+    quote: Wattage 420w
+    conf: high
+  clean_tank_capacity:
+    v: '1.9'
+    unit: L
+    src: bissell-au-3911f-20261211
+    loc: lines 182 and 183, model line 175
+    quote: Clean Tank Capacity 1.9L
+    conf: high
+  dirty_tank_capacity:
+    v: '1.4'
+    unit: L
+    src: bissell-au-3911f-20261211
+    loc: lines 184 and 185, model line 175
+    quote: Dirty Water Tank Capacity 1.4L
+    conf: high
+  cord_length_ft:
+    v: '4.5'
+    unit: m
+    src: bissell-au-3911f-20261211
+    loc: lines 180 and 181, model line 175
+    quote: Power Cord Length 4.5m
+    conf: high
+maintenance:
+- task: Empty and rinse the dirty tank
+  steps:
+  - Empty the tank at MAX and after use. Support the bottom and lift the lid by its recessed handle.
+  - Rinse out debris. Press the lid down firmly before returning the tank.
+  refs:
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 311
+    quote: ' 1. Empty dirty water tank          2. Remove dirty water tank         3. To remove lid, hold bottom'
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 312
+    quote: ' when water reaches “MAX”           and carry to a water disposal      of dirty water tank and use'
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 313
+    quote: ' line. Do not let water overfill.   area.                              handle inset to lift up and off.'
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 318
+    quote: ' 4. Pour out dirty water. Rinse     5. Align lid with bottom of tank   6. Place dirty water tank back'
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 319
+    quote: ' tank to remove any debris.         and press down until secure.       onto machine.'
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 331
+    quote: 1. Be sure to empty dirty water   2. To disconnect tools, push      3. Remove tool lens.
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 332
+    quote: tank after use (see above).       down on button above hose
+- task: Rinse the tool lens
+  steps:
+  - Press the release above the hose grip. Pull the tool straight off without twisting.
+  - Remove the lens, rinse under running water and let it dry before refitting.
+  refs:
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 331
+    quote: 1. Be sure to empty dirty water   2. To disconnect tools, push      3. Remove tool lens.
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 332
+    quote: tank after use (see above).       down on button above hose
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 333
+    quote: '                                  grip and pull straight off. (Do'
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 334
+    quote: '                                  NOT twist tool to remove it.)'
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 339
+    quote: 4. Rinse lens under clean,        5. Wrap hose and cord storage. Store indoors in a secure, dry
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 340
+    quote: running water. Allow to dry       location where it is unlikely to experience freezing to prevent
+  - src: bissell-3911f-guide-20261230-77
+    loc: line 341
+    quote: before reinstalling.              damage to internal components.
+parts:
+- name: Dirt tank assembly
+  category: recovery_tank
+  part_number:
+    v: '1642985'
+    src: bissell-au-products-p1
+    loc: store record 8923955953908, fit list
+    quote: '1642985'
+    conf: high
+  notes: 'Store title: Dirt Tank Assembly for SpotClean™ Turbo'
+- name: Clean tank
+  category: solution_tank
+  part_number:
+    v: '1642989'
+    src: bissell-au-products-p1
+    loc: store record 8923889762548, fit list
+    quote: '1642989'
+    conf: high
+  notes: 'Store title: Clean Tank for SpotClean™ Turbo'
+- name: Castor wheels
+  category: wheel
+  part_number:
+    v: '1642981'
+    src: bissell-au-products-p1
+    loc: store record 8924004385012, fit list
+    quote: '1642981'
+    conf: high
+  notes: 'Store title: Castor Wheels for SpotClean™ Turbo'
+- name: Hose assembly
+  category: hose
+  part_number:
+    v: '1642977'
+    src: bissell-au-products-p1
+    loc: store record 8923924857076, fit list
+    quote: '1642977'
+    conf: high
+  notes: 'Store title: Hose Assembly for SpotClean™ Turbo'

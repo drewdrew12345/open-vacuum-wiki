@@ -1,0 +1,74 @@
+kind: model
+tier: A
+id: electrolux-ultimate-500-pet
+brand: electrolux
+name: Electrolux Ultimate500 Pet
+model_number:
+  v: Ultimate500 Pet
+  src: electrolux-ultimate500-pet-spec-20261223
+  loc: line 1
+  quote: '                                                               Ultimate500 Pet Upright Vacuum'
+  conf: high
+  retrieved: '2026-12-23'
+  note: Model name printed on the Electrolux specification sheet.
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: electrolux-ultimate500-pet-spec-20261223
+  loc: line 1
+  quote: '                                                               Ultimate500 Pet Upright Vacuum'
+  conf: high
+  retrieved: '2026-12-23'
+  note: The specification-sheet title line names this machine an upright vacuum.
+sources:
+- electrolux-amazon-search-vacuum
+- electrolux-ultimate500-pet-spec-20261223
+status: stub
+family: electrolux-ultimate-500-pet-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: HEPA Filter
+  standard_fit:
+    src: electrolux-ultimate500-pet-spec-20261223
+    loc: line 13
+    quote: Action Reach                                             30"                      HEPA Filter                                        Yes
+    v: HEPA Filter
+    conf: high
+- kind: filter
+  name: 2-Layer Foam Filter
+  standard_fit:
+    src: electrolux-ultimate500-pet-spec-20261223
+    loc: line 14
+    quote: '                                                                                  2-Layer Foam Filter Included                       Yes'
+    v: 2-Layer Foam Filter
+    conf: high
+specs:
+  filtration:
+    v: HEPA
+    src: electrolux-ultimate500-pet-spec-20261223
+    loc: line 13
+    quote: Action Reach                                             30"                      HEPA Filter                                        Yes
+    conf: high
+  voltage_v:
+    v: '120'
+    unit: V
+    src: electrolux-ultimate500-pet-spec-20261223
+    loc: line 28
+    quote: Safety Certifications and Approvals                                               Voltage Rating                                     120 V
+    conf: high
+  dust_cup_capacity:
+    v: '1.9'
+    unit: L
+    src: electrolux-ultimate500-pet-spec-20261223
+    loc: line 31
+    quote: UL Listed                                                Yes                      Dust Bin Capacity                                  1.9 L
+    conf: high
+  sound_dba:
+    v: '88'
+    unit: dBA
+    src: electrolux-ultimate500-pet-spec-20261223
+    loc: line 37
+    quote: '                                                                                  Sound Level                                        88 dBA'
+    conf: high

@@ -1,0 +1,81 @@
+kind: model
+tier: A
+id: karcher-1-023-206-0
+brand: karcher
+name: Kärcher CV 30/2 Bp Adv 1.023-206.0
+model_number:
+  v: 1.023-206.0
+  src: karcher-pi-10232060-20261211
+  loc: line 8
+  quote: Order no.                                      1.023-206.0
+  conf: high
+type: upright
+type_basis:
+  v: upright brush-type vacuum cleaner
+  src: karcher-pi-10232060-20261211
+  loc: lines 8 and 3
+  quote: Order no.                                      1.023-206.0
+  conf: high
+family: karcher-1-023-206-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-10232060
+- karcher-pi-10232060-20261211
+- karcher-accessory-28893420-at-20261230
+- karcher-accessory-69059983-at-20261230
+status: stub
+specs:
+  airflow_ls:
+    v: '34'
+    unit: l/s
+    src: karcher-int-10232060
+    loc: line 144, model line 119
+    quote: Air flow (l/s)       34
+    conf: high
+  sound_dba:
+    v: '64'
+    unit: dB(A)
+    src: karcher-int-10232060
+    loc: line 146, model line 119
+    quote: Sound pressure level (dB(A))       64
+    conf: high
+  dust_cup_capacity:
+    v: '3'
+    unit: L
+    src: karcher-int-10232060
+    loc: line 147, model line 119
+    quote: Container capacity (l)       3
+    conf: high
+  weight_kg:
+    v: 6.5
+    unit: kg
+    src: karcher-int-10232060
+    loc: line 156, model line 119
+    quote: Weight without accessories (kg)       6,5
+    conf: high
+  dimensions:
+    v: 260 x 310 x 1150
+    unit: mm
+    src: karcher-int-10232060
+    loc: line 158, model line 119
+    quote: Dimensions (L × W × H) (mm)       260 x 310 x 1150
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA 14 filter
+  part_number:
+    v: 2.889-342.0
+    src: karcher-accessory-28893420-at-20261230
+    loc: line 47, device list 1.023-206.0
+    quote: 'Artikelnummer: 2.889-342.0'
+    conf: high
+parts:
+- name: Upholstery nozzle, DN 35
+  category: upholstery_tool
+  part_number:
+    v: 6.905-998.3
+    src: karcher-accessory-69059983-at-20261230
+    loc: line 47, device list 1.023-206.0
+    quote: 'Artikelnummer: 6.905-998.3'
+    conf: high

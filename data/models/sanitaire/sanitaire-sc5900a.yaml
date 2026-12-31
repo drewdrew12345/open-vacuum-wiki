@@ -1,0 +1,72 @@
+kind: model
+tier: A
+id: sanitaire-sc5900a
+brand: sanitaire
+name: Sanitaire RESPONSE Multi-Surface Upright Vacuum SC5900A
+model_number:
+  v: SC5900A
+  src: sanitaire-sc5900a-schematic-20261213
+  loc: p.1
+  quote: '                                            SC5900A'
+  conf: high
+  retrieved: '2026-12-13'
+  note: Model number as printed on the OEM schematic cover.
+type: upright
+type_basis:
+  v: Upright Vacuum
+  src: sanitaire-sc5900a-schematic-20261213
+  loc: lines 2 and 1
+  quote: '                                            SC5900A'
+  conf: high
+  retrieved: '2026-12-13'
+  note: The schematic cover names this machine an upright vacuum.
+sources:
+- sanitaire-commercial-products-json
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-sc5900a-schematic-20261213
+status: stub
+family: sanitaire-sc5900a-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- category: brush_roll
+  name: Brush roll
+  part_number:
+    src: sanitaire-sc5900a-schematic-20261213
+    loc: line 76
+    quote: '  18      1644237   Brush Roll'
+    v: '1644237'
+    conf: high
+consumables:
+- kind: belt
+  name: Belt
+  part_number:
+    src: sanitaire-sc5900a-schematic-20261213
+    loc: line 79
+    quote: '  22      1608840   Belt'
+    v: '1608840'
+    conf: high
+- kind: filter
+  name: Pre-motor foam filter
+  part_number:
+    src: sanitaire-sc5900a-schematic-20261213
+    loc: line 90
+    quote: '  33      1603437   Filter - Pre Motor Foam'
+    v: '1603437'
+    conf: high
+- kind: filter
+  name: Pre-motor fiber filter
+  part_number:
+    src: sanitaire-sc5900a-schematic-20261213
+    loc: line 91
+    quote: '  34      1601972   Filter - Pre Motor Fiber'
+    v: '1601972'
+    conf: high
+- kind: filter
+  name: Exhaust filter
+  part_number:
+    src: sanitaire-sc5900a-schematic-20261213
+    loc: line 106
+    quote: '  49      1606751   Filter - Exhaust'
+    v: '1606751'
+    conf: high

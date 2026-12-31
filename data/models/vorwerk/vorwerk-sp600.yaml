@@ -1,0 +1,67 @@
+kind: model
+tier: A
+id: vorwerk-sp600
+brand: vorwerk
+name: Vorwerk Kobold SP600
+model_number:
+  v: SP600
+  src: vorwerk-vk200-manual
+  quote: 1. Operate the SP600 with the tank full.
+  conf: medium
+  note: operating step from Vorwerk's Kobold VK200 manual, which names the SP600
+  loc: line 2614
+type: wet_clean
+sources:
+- vorwerk-kobold-zeitstrahl
+- vorwerk-vk200-manual
+status: stub
+family: vorwerk-sp600-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: mop_pad
+  name: MF600 Universal cleaning cloth
+  replacement_name:
+    src: vorwerk-vk200-manual
+    loc: line 2019
+    quote: '            Kobold MF600 Universal'
+    v: Kobold MF600 Universal
+    conf: high
+- kind: mop_pad
+  name: MF600 Universal Soft cleaning cloth
+  replacement_name:
+    src: vorwerk-vk200-manual
+    loc: line 2023
+    quote: '            Kobold MF600 Universal Soft'
+    v: Kobold MF600 Universal Soft
+    conf: high
+- kind: mop_pad
+  name: MF600 Parquet cleaning cloth
+  replacement_name:
+    src: vorwerk-vk200-manual
+    loc: line 2027
+    quote: '            Kobold MF600 Parquet'
+    v: Kobold MF600 Parquet
+    conf: high
+- kind: mop_pad
+  name: MF600 Dry cleaning cloth
+  replacement_name:
+    src: vorwerk-vk200-manual
+    loc: line 2031
+    quote: '            Kobold MF600 Dry'
+    v: Kobold MF600 Dry
+    conf: high
+maintenance:
+- task: Prepare the cleaning cloths
+  steps:
+  - Before first use, wash MF600 cleaning cloths at 60 °C without fabric softener.
+  refs:
+  - src: vorwerk-vk200-manual
+    loc: line 2043
+    quote: '     For optimum cleaning performance, we rec-'
+  - src: vorwerk-vk200-manual
+    loc: line 2044
+    quote: ' ommend washing the MF600 cleaning cloths at'
+  - src: vorwerk-vk200-manual
+    loc: line 2045
+    quote: ' 60 °C without fabric softener before first use.'

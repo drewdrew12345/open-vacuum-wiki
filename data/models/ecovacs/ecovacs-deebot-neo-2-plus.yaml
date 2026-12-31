@@ -1,0 +1,108 @@
+kind: model
+tier: A
+id: ecovacs-deebot-neo-2-plus
+brand: ecovacs
+name: "ECOVACS DEEBOT NEO 2.0 PLUS"
+model_number:
+  v: "DEEBOT NEO 2.0 PLUS"
+  src: ecovacs-wayback-au-deebot-neo-2-plus-20240716
+  quote: "With 4 anti-drop sensors, DEEBOT NEO 2.0 PLUS can detect edges and prompt the vacuum to change direction near steps or ridges."
+  conf: high
+  loc: line 60
+type: robot
+sources:
+- ecovacs-wayback-au-deebot-neo-2-plus-20240716
+- ecovacs-deebot-neo-2-plus-guide-20261230-221
+status: stub
+family: ecovacs-deebot-neo-2-plus-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  dust_cup_capacity:
+    v: '200'
+    unit: ml
+    src: ecovacs-wayback-au-deebot-neo-2-plus-20240716
+    loc: lines 75 and 76, model line 63
+    quote: Dust Bin Capacity (ml) 200
+    conf: high
+consumables:
+- kind: bag
+  name: Dust bag (Australia)
+  replacement_name:
+    v: Dust Bag
+    src: ecovacs-wayback-au-deebot-neo-2-plus-20240716
+    loc: line 145
+    quote: Dust Bag for DEEBOT NEO 2.0 PLUS
+    conf: high
+    note: The replacement listing explicitly includes DEEBOT NEO 2.0 PLUS.
+- kind: mop_pad
+  name: Washable mop pad
+  standard_fit:
+    v: Washable Mopping Pad
+    conf: high
+    src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 522
+    quote: '      Washable Mopping Pad                                    every cleaning                                           every 1-2 months'
+  interval:
+    v: 1-2 months
+    conf: high
+    src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 522
+    quote: '      Washable Mopping Pad                                    every cleaning                                           every 1-2 months'
+- kind: filter
+  name: Dust box filter
+  standard_fit:
+    v: Filter
+    conf: high
+    src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 530
+    quote: '                Filter                                          every week                                             every 3-6 months'
+  interval:
+    v: 3-6 months
+    conf: high
+    src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 530
+    quote: '                Filter                                          every week                                             every 3-6 months'
+maintenance:
+- task: Maintain the dust box filter
+  steps:
+  - The Australian guide calls for weekly cleaning and replacement every 3–6 months. Keep fingers and brushes off the filter. Let it dry completely before use.
+  refs:
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 520
+    quote: '                 Part                                   Maintenance frequency                                       Replacement frequency'
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 530
+    quote: '                Filter                                          every week                                             every 3-6 months'
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 557
+    quote: '                        Do not use finger or brush to clean the filter.'
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 571
+    quote: '                        Note: Completely dry the filter before use.'
+- task: Maintain the main and side brushes
+  steps:
+  - Clean the main brush weekly and replace it every 6–12 months. Clean the side brush every two weeks and replace it every 3–6 months.
+  refs:
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 520
+    quote: '                 Part                                   Maintenance frequency                                       Replacement frequency'
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 526
+    quote: '             Side Brush                                       every 2 weeks                                            every 3-6 months'
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 528
+    quote: '             Main Brush                                         every week                                            every 6-12 months'
+- task: Care for the mop pad and dust bag
+  steps:
+  - Clean the pad after every run and replace it every 1–2 months. Change the bag when the app prompts you.
+  refs:
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 520
+    quote: '                 Part                                   Maintenance frequency                                       Replacement frequency'
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 522
+    quote: '      Washable Mopping Pad                                    every cleaning                                           every 1-2 months'
+  - src: ecovacs-deebot-neo-2-plus-guide-20261230-221
+    loc: line 524
+    quote: '              Dust Bag                                               /                                                follow APP remind'

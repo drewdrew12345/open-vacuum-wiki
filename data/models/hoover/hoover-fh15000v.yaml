@@ -1,0 +1,123 @@
+kind: model
+tier: A
+id: hoover-fh15000v
+brand: hoover
+name: Hoover CleanSlate XL Spot Cleaner FH15000V
+model_number:
+  v: FH15000V
+  conf: high
+  quote: 'Model #:FH15000V'
+  src: hoover-ca-fh15000v-20261211
+  loc: line 68
+type: carpet_cleaner
+subtype: portable_spot
+region: US
+listed_attributes:
+- label: Direct Path Technology
+  value: 'Yes'
+- label: Spot Sprayer
+  value: 'Yes'
+- label: Surface Type
+  value: Carpet and Rugs
+- label: Accessories Included
+  value: 2-in-1 Antimicrobial Bristle Brush and Rubber Nub Tool,Cleaning Solution,Storage Bag
+- label: Indoor Outdoor
+  value: Indoor and Outdoor
+- label: Removable Solution Tank
+  value: 'Yes'
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Ready to Use Hose
+  value: 'Yes'
+- label: Removable Brushes
+  value: 'Yes'
+- label: Removable Nozzle
+  value: 'Yes'
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/cleanslate-xl
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - FH15000V
+sources:
+- hoover-auto-catalogue
+- hoover-auto-fh15000v
+- hoover-ca-fh15000v-20261211
+- hoover-p4-961152284-r1-clnslt-xl-mnl
+status: stub
+family: hoover-fh15000v-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cleaning_width_in:
+    v: '7'
+    unit: in
+    src: hoover-auto-fh15000v
+    loc: line 397, model line 333
+    quote: Cleaning Path7 In
+    conf: high
+  clean_tank_capacity:
+    v: '96'
+    unit: oz
+    src: hoover-auto-fh15000v
+    loc: line 403, model line 333
+    quote: Clean Water Capacity96 Ounces
+    conf: high
+  cord_length_ft:
+    v: '22'
+    unit: ft
+    src: hoover-auto-fh15000v
+    loc: line 411, model line 333
+    quote: Cord Length22 Ft
+    conf: high
+  hose_length_ft:
+    v: '5'
+    unit: ft
+    src: hoover-auto-fh15000v
+    loc: line 412, model line 333
+    quote: Hose Length5 Ft
+    conf: high
+  weight_lb:
+    v: '11'
+    unit: lb
+    src: hoover-auto-fh15000v
+    loc: line 414, model line 333
+    quote: Product Weight11 Lbs
+    conf: high
+maintenance:
+- task: Clean the tank and filter grill
+  steps:
+  - Lift off the recovery tank. Empty it and rinse with warm water. Clear debris from the filter grill beneath the tank.
+  refs:
+  - src: hoover-p4-961152284-r1-clnslt-xl-mnl
+    loc: line 150
+    quote: '                                                                                                                                                       Empty excess water from the dirty water tank'
+  - src: hoover-p4-961152284-r1-clnslt-xl-mnl
+    loc: line 151
+    quote: '                                                                                                                                                       and rinse with warm water to clean.'
+  - src: hoover-p4-961152284-r1-clnslt-xl-mnl
+    loc: line 186
+    quote: '                                                  CLEANING THE FILTER GRILL                          If the thermal protector continues to activate'
+  - src: hoover-p4-961152284-r1-clnslt-xl-mnl
+    loc: line 190
+    quote: '                                                  Remove recovery tank from the machine by'
+  - src: hoover-p4-961152284-r1-clnslt-xl-mnl
+    loc: line 191
+    quote: '                                                  lifting the tank up and away from the machine.'
+  - src: hoover-p4-961152284-r1-clnslt-xl-mnl
+    loc: line 205
+    quote: '                                                  Remove any dirt and debris from the filter grill'
+  - src: hoover-p4-961152284-r1-clnslt-xl-mnl
+    loc: line 206
+    quote: '                                                  located underneath the recovery tank.'
+parts:
+- name: Crevice tool
+  category: attachment
+  part_number:
+    v: '440016338'
+    src: hoover-auto-catalogue
+    loc: store record 8441504596119, fit list
+    quote: '440016338'
+    conf: high
+  notes: 'Store title: Crevice Tool for Cleanslate XL'

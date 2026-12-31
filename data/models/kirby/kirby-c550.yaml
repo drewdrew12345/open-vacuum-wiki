@@ -1,0 +1,145 @@
+kind: model
+tier: A
+id: kirby-c550
+brand: kirby
+name: Kirby C550 Signature Series Canister Vacuum
+model_number:
+  v: C550
+  src: kirby-c550-manual-20261223
+  loc: line 192
+  quote: '                                                           Kirby C550 Signature Series ® Canister'
+  conf: high
+  retrieved: '2026-12-23'
+type: canister
+type_basis:
+  v: Canister
+  src: kirby-c550-manual-20261223
+  loc: line 192
+  quote: '                                                           Kirby C550 Signature Series ® Canister'
+  conf: high
+  retrieved: '2026-12-23'
+sources:
+- kirby-c550-manual-20261223
+status: stub
+family: kirby-c550-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  filtration:
+    v: PureAir Dual HEPA Filtration
+    src: kirby-c550-manual-20261223
+    loc: line 197
+    quote: '         Filtration Type                                            PureAir Dual HEPA Filtration'
+    conf: high
+    retrieved: '2026-12-23'
+  cleaning_width_in:
+    v: 13.5
+    src: kirby-c550-manual-20261223
+    loc: line 206
+    quote: '         Primary Nozzle Width                                                      13.5 inches'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: in
+  airflow_cfm:
+    v: 131
+    src: kirby-c550-manual-20261223
+    loc: line 212
+    quote: '         Airflow (motor rating)                                                    131 CFM'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: cfm
+    note: "Motor airflow rating."
+  sound_dba:
+    v: 60
+    src: kirby-c550-manual-20261223
+    loc: line 214
+    quote: '         Sound Level                                                                60 dBA'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: dBA
+  voltage_v:
+    v: 120
+    src: kirby-c550-manual-20261223
+    loc: line 215
+    quote: '         Voltage                                                                     120 V'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: V
+  motor_current_a:
+    v: 12
+    src: kirby-c550-manual-20261223
+    loc: line 217
+    quote: '         Current Draw                                                                 12 A'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: A
+  cord_length_ft:
+    v: 24
+    src: kirby-c550-manual-20261223
+    loc: line 218
+    quote: '         Cord Length                                                                  24 ft'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: ft
+  operating_radius_ft:
+    v: 37
+    src: kirby-c550-manual-20261223
+    loc: line 219
+    quote: '         Total Cleaning Radius                                                  37 ft'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: ft
+  weight_lb:
+    v: 14.5
+    src: kirby-c550-manual-20261223
+    loc: line 229
+    quote: '         Main Unit Weight                                                     14.5 lbs.'
+    conf: high
+    retrieved: '2026-12-23'
+    unit: lb
+consumables:
+- kind: bag
+  name: HEPA filter bag
+  replacement_name:
+    v: PureAir HEPA Filter Bag
+    src: kirby-c550-manual-20261223
+    loc: line 628
+    quote: '     Changing your PureAir HEPA Filter Bag  ®'
+    conf: high
+- kind: filter
+  name: HEPA system filter
+  replacement_name:
+    v: PureAir HEPA System Filter
+    src: kirby-c550-manual-20261223
+    loc: line 699
+    quote: '     Changing your PureAir HEPA System Filter ®'
+    conf: high
+maintenance:
+- task: Clean the pre-motor filter
+  steps:
+  - Tap off debris and rinse under lukewarm water without soap or cleaning products. Squeeze gently without twisting or stretching. Air-dry for at least 24 hours in a ventilated area. Avoid heated drying.
+  refs:
+  - src: kirby-c550-manual-20261223
+    loc: line 741
+    quote:  Clean Pre-motor Filter
+  - src: kirby-c550-manual-20261223
+    loc: line 746
+    quote: '      1. Tap away loose debris to dislodge any loose dust, hair, or large particles.'
+  - src: kirby-c550-manual-20261223
+    loc: line 747
+    quote: '      2. Rinse the filter under lukewarm running water. Do not use dish soaps, detergents, or'
+  - src: kirby-c550-manual-20261223
+    loc: line 748
+    quote: '         chemical cleaners as they can degrade the polymer structure.'
+  - src: kirby-c550-manual-20261223
+    loc: line 749
+    quote: '      3. Squeeze out excess water. Do not wring, twist, or stretch the filter.'
+  - src: kirby-c550-manual-20261223
+    loc: line 750
+    quote: '      4. Air dry completely on a towel or drying rack in a well-ventilated area. Allow it to air dry'
+  - src: kirby-c550-manual-20261223
+    loc: line 751
+    quote: '         for at least 24 hours. Do not use a hair dryer, clothes dryer, or place it on a radiator to'
+  - src: kirby-c550-manual-20261223
+    loc: line 752
+    quote: '         speed up drying.'

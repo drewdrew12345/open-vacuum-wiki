@@ -1,0 +1,176 @@
+kind: model
+tier: A
+id: roborock-qrevo-curvx
+brand: roborock
+name: Roborock Qrevo CurvX
+model_number:
+  v: Qrevo CurvX
+  src: roborock-live-qrevo-curvx-20261211
+  loc: line 398
+  quote: The Roborock Qrevo CurvX’s sleek, rounded dock enhances your home’s elegance, seamlessly blending into your living space while also serving as a highly functional cleaning companion.
+  conf: high
+type: robot
+type_basis:
+  v: Robot Vacuum
+  src: roborock-live-qrevo-curvx-20261211
+  loc: page title
+  quote: Roborock Qrevo CurvX Robot Vacuum with Multifunctional Dock 3.0 Thermo | Roborock US Official Store
+  conf: high
+region: US
+specs:
+  suction_pa:
+    v: '22000'
+    unit: Pa
+    src: roborock-live-qrevo-curvx-20261211
+    loc: line 334
+    quote: 'With powerful 22,000 Pa HyperForce® suction, the Roborock Qrevo CurvX takes on the toughest cleaning challenges—from deep carpets to stubborn floor gaps—ensuring your home remains impeccably spotless.'
+    conf: high
+  battery:
+    v: 6400 mAh lithium-ion battery
+    src: roborock-auto-qrevo-curvx
+    loc: line 492, heading line 487, store record 7743285657718
+    quote: 'Battery Type: 6400 mAh lithium-ion battery'
+    conf: high
+listed_attributes:
+- label: Retail Box Dimensions
+  value: 19.72 x 21.97 x 20.00 inches
+- label: Box Weight
+  value: 46.83 lbs
+- label: Robot Dimensions
+  value: 'Robot: 13.86 x 13.78 x 3.14 inches, Dock: 17.72 x 17.72 x 17.72 inches'
+auto:
+  extractor: add_model/1:table_pairs
+  page_url: https://us.roborock.com/products/roborock-qrevo-curv-x
+  retrieved: '2026-11-02'
+  confidence: medium
+  skus:
+  - Qrevo CurvX
+sources:
+- roborock-auto-qrevo-curvx
+- roborock-auto-catalogue
+- roborock-live-qrevo-curvx-20261211
+- roborock-qrevo-curvx-guide-20261230-201
+status: stub
+family: roborock-qrevo-curvx-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Washable filters (2-pack)
+  replacement_name:
+    v: Roborock Washable Filter*2 pcs
+    src: roborock-live-qrevo-curvx-20261211
+    loc: line 250
+    quote: Roborock Washable Filter*2 pcs for Roborock Saros 10 R and Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Saros 20 Sonic, S10 MaxV Ultra
+    conf: high
+    note: The replacement listing explicitly includes Qrevo CurvX.
+- kind: mop_pad
+  name: Mop cloth
+  replacement_name:
+    v: Roborock Mop Cloth*4pcs for Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7784126480502
+    quote: Roborock Mop Cloth*4pcs for Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  replacement_name:
+    v: Roborock Mop Cloth*4pcs for Qrevo S5V, Qrevo, Qrevo Pro, Qrevo S, Qrevo Master, Qrevo MaxV, Qrevo Plus, Qrevo Slim, Qrevo CurvX
+    src: roborock-auto-catalogue
+    loc: store record 6868946321526
+    quote: Roborock Mop Cloth*4pcs for Qrevo S5V, Qrevo, Qrevo Pro, Qrevo S, Qrevo Master, Qrevo MaxV, Qrevo Plus, Qrevo Slim, Qrevo CurvX
+    conf: high
+- kind: bag
+  name: Dock dust bag
+  standard_fit:
+    v: Disposable Dust Bag
+    conf: high
+    src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 203
+    quote: '                                                                                                A9 Disposable Dust Bag'
+- kind: filter
+  name: Dock cleaning tray filter
+  standard_fit:
+    v: Cleaning Tray Filter
+    conf: high
+    src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 232
+    quote: A1-5—Dock Locator                                   A5   Mop Cloth                              A10-13—Cleaning Tray Filter
+maintenance:
+- task: Clean the main and side brushes
+  steps:
+  - Every two weeks, clear hair and debris from both ends of the main brushes and their bearings. Replace the main brushes every 6–12 months.
+  - Clean the side brush monthly and replace it every 3–6 months.
+  refs:
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 419
+    quote: ' D1 Main Brushes                                          and tighten the screw to reinstall the side'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 422
+    quote: '* Clean every 2 weeks and replace every 6-12 months.'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 433
+    quote: D1-6—Lift the main brushes and pull them                  removed.                                                   D6-2— Rinse the filter repeatedly and tap it
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 434
+    quote: '     out, remove bearings and remove any                  D3-2— Rinse the wheel and the axle with                          to remove as much dirt as possible.'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 435
+    quote: '     entangled hair or dirt at both ends of                     water to remove any hair and dirt.                   Note: Do not touch the surface of the filter with hands,'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 436
+    quote: '     the main brushes and bearings.                             Air-dry, reinstall, and press the wheel              brushes, or hard objects to avoid potential damage.'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 409
+    quote: '                                                           D2 Side Brush                                             D5-3— Fill the dustbin with clean water,'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 411
+    quote: '  be removed from socket outlet before cleaning or        * Clean monthly and replace every 3-6 months.                       reinstall the washable filter and close'
+- task: Rinse the washable filter
+  steps:
+  - Every two weeks, rinse and gently tap the filter to dislodge dirt. Keep fingers, brushes and hard objects off the filter surface.
+  - Allow at least 24 hours for it to dry completely. Replace it every 6–12 months.
+  refs:
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 427
+    quote: D1-4—Main Brush Bearing                                                                                               D6 Washable Filter
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 429
+    quote: D1-5—Turn over the robot and press the                         omnidirectional wheel to pry it out                   * Clean every 2 weeks and replace every 6-12 months.
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 433
+    quote: D1-6—Lift the main brushes and pull them                  removed.                                                   D6-2— Rinse the filter repeatedly and tap it
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 434
+    quote: '     out, remove bearings and remove any                  D3-2— Rinse the wheel and the axle with                          to remove as much dirt as possible.'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 435
+    quote: '     entangled hair or dirt at both ends of                     water to remove any hair and dirt.                   Note: Do not touch the surface of the filter with hands,'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 436
+    quote: '     the main brushes and bearings.                             Air-dry, reinstall, and press the wheel              brushes, or hard objects to avoid potential damage.'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 438
+    quote: D1-7—Reinstall the main brush bearings. And                     and axle back in place.                              D6-3— Allow at least 24 hours for the filter to
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 439
+    quote: '     then, reinstall the main brushes and                                                                                  dry thoroughly before reinstalling it.'
+- task: Change the mop cloths
+  steps:
+  - Clean the cloths as needed and replace them every 1–3 months.
+  refs:
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 442
+    quote: '                                                          * Clean as required.                                        D7 Mop Cloths'
+  - src: roborock-qrevo-curvx-guide-20261230-201
+    loc: line 444
+    quote: '     the robot match.                                     Clean the main wheels with a soft, dry cloth.              * Clean as required and replace every 1-3 months.'
+parts:
+- name: Main brush
+  category: brush_roll
+  replacement_name:
+    v: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    src: roborock-auto-catalogue
+    loc: store record 7634916999286
+    quote: Main Brush for Roborock Qrevo Curv Series, Qrevo Edge Series, Saros 10, Saros 10R and Qrevo S5V, Qrevo CurvX, Qrevo EdgeT, QX Revo Ultra, Qrevo Edge S5A, Qrevo Curv S5X, Qrevo Curv 2 Flow, Saros 20 Sonic, S10 MaxV Ultra
+    conf: high

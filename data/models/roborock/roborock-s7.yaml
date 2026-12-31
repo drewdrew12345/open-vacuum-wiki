@@ -1,0 +1,78 @@
+kind: model
+id: roborock-s7
+brand: roborock
+family: roborock-s7
+name: Roborock S7
+model_number:
+  v: roborock S7
+  src: roborock-s7-manual
+  loc: line 130
+  quote: '                        Robotic Vacuum Cleaner Model: roborock S7'
+  conf: high
+type: robot
+type_basis:
+  v: Robotic Vacuum Cleaner
+  src: roborock-s7-manual
+  loc: line 130
+  quote: '                        Robotic Vacuum Cleaner Model: roborock S7'
+  conf: high
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Washable Filter
+  standard_fit:
+    src: roborock-s7-manual
+    loc: line 778
+    quote: '   Washable Filter                                 2 weeks                         6-12 months'
+    v: Washable Filter
+    conf: high
+  interval:
+    src: roborock-s7-manual
+    loc: line 778
+    quote: '   Washable Filter                                 2 weeks                         6-12 months'
+    v: 6-12 months
+    conf: high
+- kind: filter
+  name: Water Filter
+  standard_fit:
+    src: roborock-s7-manual
+    loc: line 366
+    quote: '               Water Filter'
+    v: Water Filter
+    conf: high
+- kind: mop_pad
+  name: VibraRise Mop Cloth
+  standard_fit:
+    src: roborock-s7-manual
+    loc: line 781
+    quote: '   VibraRise Mop Cloth                             After each use                  3-6 months                     Remove and clean the mop cloth after each use.'
+    v: VibraRise Mop Cloth
+    conf: high
+  interval:
+    src: roborock-s7-manual
+    loc: line 781
+    quote: '   VibraRise Mop Cloth                             After each use                  3-6 months                     Remove and clean the mop cloth after each use.'
+    v: 3-6 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Maintain the filter and mop
+  steps:
+  - Clean the washable filter every two weeks. Replace it every six to twelve months. Clean the mop cloth after use and replace it every three to six months.
+  refs:
+  - src: roborock-s7-manual
+    loc: line 778
+    quote: '   Washable Filter                                 2 weeks                         6-12 months'
+  - src: roborock-s7-manual
+    loc: line 781
+    quote: '   VibraRise Mop Cloth                             After each use                  3-6 months                     Remove and clean the mop cloth after each use.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- roborock-s7-manual
+status: stub
+todo:
+- The manual gives the robot model as 'roborock S7' (no separate SKU); the dock is CDZ11RR or CDZ12RR.

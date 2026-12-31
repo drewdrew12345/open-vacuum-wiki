@@ -1,0 +1,153 @@
+kind: model
+id: electrolux-pure-d9
+brand: electrolux
+family: electrolux-pure-d9
+name: Electrolux PURE D9
+model_number:
+  v: PURED9
+  src: electrolux-pure-d9-manual
+  loc: p.1
+  quote: PURED9
+  conf: high
+type: canister
+type_basis:
+  v: 'Canister vacuum cleaner'
+  src: electrolux-pure-d9-manual
+  loc: p.1
+  quote: 'Canister vacuum cleaner'
+  conf: high
+  note: machine type as printed on page 1 of the cited document
+region: APAC
+variants: []
+specs: {}
+consumables:
+- kind: bag
+  name: s-bag Ultra Long Performance
+  type_code: null
+  bag_type: null
+  part_number:
+    v: E210S
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: E210S'
+    conf: high
+  interval: null
+- kind: bag
+  name: s-bag Anti-allergy
+  type_code: null
+  bag_type: null
+  part_number:
+    v: E206S
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: E206S'
+    conf: high
+  interval: null
+- kind: bag
+  name: s-bag Anti-odour
+  type_code: null
+  bag_type: null
+  part_number:
+    v: E203S
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: E203S'
+    conf: high
+  interval: null
+- kind: bag
+  name: s-bag Classic Long Performance
+  type_code: null
+  bag_type: null
+  part_number:
+    v: E201S
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: E201S'
+    conf: high
+  interval: null
+- kind: filter
+  name: HEPA H13 washable filter
+  type_code: null
+  bag_type: null
+  part_number:
+    v: EFH 13WAPAC
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: EFH 13WAPAC'
+    conf: high
+  interval: null
+- kind: filter
+  name: Motor filters (2)
+  type_code: null
+  bag_type: null
+  part_number:
+    v: EF54
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: EF54'
+    conf: high
+  interval: null
+parts:
+- name: Turbo brush
+  category: power_head
+  part_number:
+    v: ZE119
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: ZE119'
+    conf: high
+- name: Silent Parketto nozzle
+  category: attachment
+  part_number:
+    v: ZE115
+    src: electrolux-pure-d9-manual
+    loc: p.28
+    quote: 'Ref: ZE115'
+    conf: high
+issues:
+- symptom: Poor pick-up / low suction
+  causes:
+  - cause: Full bag
+    fix: Fit a new bag.
+  - cause: Blockage in the airflow path
+    fix: Clear the hose, wand, inlet and nozzle.
+  refs:
+  - src: electrolux-pure-d9-manual
+    loc: p.5
+    quote: Check if the s-bag is full or blocked.
+  - src: electrolux-pure-d9-manual
+    loc: p.5
+    quote: the motor filter is clogged and needs changing.
+- symptom: Shuts off during use
+  causes:
+  - cause: Thermal (overheat) protector tripped
+    fix: Reset it as the manual describes (p.5).
+  refs:
+  - src: electrolux-pure-d9-manual
+    loc: p.5
+    quote: 'The cleaner might be overheated: disconnect it from the mains; check if'
+maintenance:
+- task: Change the bag
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Replacing the dustbag, s-bag” section (p.4) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: electrolux-pure-d9-manual
+    loc: p.4
+    quote: REPLACING THE DUSTBAG, S-BAG
+- task: Clean / replace filters
+  interval: null
+  parts_needed: []
+  steps:
+  - The manual's “Replacing the filters” section (p.4) gives the steps and figures; they are not reproduced here.
+  refs:
+  - src: electrolux-pure-d9-manual
+    loc: p.4
+    quote: REPLACING THE FILTERS
+inherit_from_family: false
+accuracy: sourced
+sources:
+- electrolux-pure-d9-manual
+status: partial
+todo: []

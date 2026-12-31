@@ -1,0 +1,45 @@
+kind: model
+tier: A
+id: kenmore-10438
+brand: kenmore
+name: Kenmore 10438 Go
+model_number:
+  v: '10438'
+  src: kenmore-wb-kcom-10438
+  quote: 'Item # A073400636 Model # 10438'
+  conf: medium
+  loc: line 63
+type: stick
+sources:
+- kenmore-wb-kcom-10438
+status: stub
+family: kenmore-10438-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: '21'
+    conf: medium
+    unit: V
+    quote: 21V Lithium Ion Battery Power
+    src: kenmore-wb-kcom-10438
+    loc: line 74
+  battery:
+    v: 21V Lithium Ion
+    conf: medium
+    quote: 21V Lithium Ion Battery Power
+    src: kenmore-wb-kcom-10438
+    loc: line 74
+  filtration:
+    v: "HEPA"
+    src: kenmore-wb-kcom-10438
+    loc: line 73
+    quote: "HEPA Filtration"
+    conf: high
+  runtime_min:
+    v: "40"
+    unit: min
+    src: kenmore-wb-kcom-10438
+    loc: line 77
+    quote: "40+ Minute Run Time"
+    conf: high

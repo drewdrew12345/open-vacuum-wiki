@@ -1,0 +1,129 @@
+kind: model
+tier: A
+id: tineco-floor-one-i6-stretch
+brand: tineco
+name: Tineco Floor One i6 Stretch series
+model_number:
+  v: FLOOR ONE i6 STRETCH
+  src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+  loc: line 1
+  quote: '    FLOOR ONE i6 STRETCH SERIES'
+  conf: high
+  retrieved: '2026-12-18'
+type: wet_clean
+subtype: wet_dry_hard_floor
+type_basis:
+  v: Cordless Floor Washer
+  src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+  loc: lines 1 and 2
+  quote: '    FLOOR ONE i6 STRETCH SERIES'
+  conf: high
+  retrieved: '2026-12-18'
+region: US
+sources:
+- tineco-p4-cl2458h-01-floor-one-i6-stretch
+- tineco-ca-store-rollers-20261230
+status: stub
+family: tineco-floor-one-i6-stretch-series
+inherit_from_family: false
+accuracy: sourced
+specs:
+  voltage_v:
+    v: 21.6
+    unit: V
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 276
+    quote: '   Voltage                        21.6V     4000mAh Li-Ion'
+    conf: high
+    retrieved: '2026-12-18'
+  battery:
+    v: 4000mAh
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 276
+    quote: '   Voltage                        21.6V     4000mAh Li-Ion'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Lithium-ion battery.
+  clean_tank_capacity:
+    v: 0.8
+    unit: L
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 286
+    quote: '   CWT Capacity                   ≈0.8L'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Approximate clean water capacity.
+  dirty_tank_capacity:
+    v: 0.72
+    unit: L
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 288
+    quote: '   DWT Capacity                   ≈0.72L'
+    conf: high
+    retrieved: '2026-12-18'
+    note: Approximate dirty water capacity.
+  charge_time_h:
+    v: 4-5
+    unit: h
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 552
+    quote: • A full charge takes approximately 4-5 hours.
+    conf: high
+    retrieved: '2026-12-18'
+    note: Approximate time to fully charge.
+  motor_power_w:
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 278
+    quote: '   Rated Power                    220W'
+    v: '220'
+    conf: high
+    unit: W
+  runtime_min:
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 280
+    quote: '   Running Time                   25-40 mins'
+    v: 25-40
+    conf: high
+    unit: min
+    note: Estimated run time in Tineco lab tests.
+consumables:
+- kind: filter
+  name: Dry Filter
+  standard_fit:
+    src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 390
+    quote: '                                Dry Filter'
+    v: Dry Filter
+    conf: high
+maintenance:
+- task: Clean the tanks, dry filter and roller
+  steps:
+  - Clean both water tanks, the filter and the roller after each use. Dry them thoroughly.
+  - Lift the filter by its side recesses and rinse it under the tap. Let it dry fully before refitting it to the dirty tank lid.
+  - Replace the brush roller every six months.
+  refs:
+  - src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 563
+    quote: EN   • For optimal performance and to prevent odors, always clean and dry DWT, CWT, filters, brush
+  - src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 564
+    quote: '       roller completely after each use.'
+  - src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 611
+    quote: • Grasp recessed area on each side of the dry filter and pull upward. Rinse under running water and
+  - src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 612
+    quote: '  must be completely dry before recombining with the lid of the DWT.'
+  - src: tineco-p4-cl2458h-01-floor-one-i6-stretch
+    loc: line 686
+    quote: • To maintain optimal performance, replace the brush roller every 6 months.
+parts:
+- category: brush_roll
+  name: Replacement brush roller
+  replacement_name:
+    v: Tineco FLOOR ONE S7 Pro/Floor One i6 Stretch/ SWITCH S6 STRETCH/S7 Flashdry/S6 Stretch Lite/Stretch S6/switch S7 Replacement Brush Roller
+    conf: high
+    src: tineco-ca-store-rollers-20261230
+    loc: store record 8681480454306
+    quote: Tineco FLOOR ONE S7 Pro/Floor One i6 Stretch/ SWITCH S6 STRETCH/S7 Flashdry/S6 Stretch Lite/Stretch S6/switch S7 Replacement Brush Roller
+    note: Tineco Canada lists FLOOR ONE i6 STRETCH in the compatible models for this roller. Check the part number on your machine before ordering.

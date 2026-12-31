@@ -1,0 +1,116 @@
+kind: model
+tier: A
+id: ecovacs-winbot-w2-pro-omni
+brand: ecovacs
+family: ecovacs-winbot-w2-pro-omni-family
+name: ECOVACS WINBOT W2 PRO Omni
+model_number:
+  v: WINBOT W2 PRO Omni
+  src: ecovacs-winbot-w2-pro-omni-us-20261223
+  loc: line 127
+  quote: Voice notification in more than 11 languages, allowing users to always stay in control of the robot status. The elderly and children can also easily control the WINBOT W2 PRO OMNI - making cleaning more intuitive and easier.
+  conf: high
+  note: "US product name."
+type: robot
+type_basis:
+  v: robot
+  src: ecovacs-winbot-w2-pro-omni-us-20261223
+  loc: line 127
+  quote: Voice notification in more than 11 languages, allowing users to always stay in control of the robot status. The elderly and children can also easily control the WINBOT W2 PRO OMNI - making cleaning more intuitive and easier.
+  conf: high
+region: US
+sources:
+- ecovacs-winbot-w2-pro-omni-20261222
+- ecovacs-winbot-w2-pro-omni-us-20261223
+- ecovacs-winbot-w2-pad-us-20261224
+- ecovacs-winbot-w2-pro-omni-us-manual-20261223
+- ecovacs-w2-pro-omni-pads-20261230
+status: partial
+inherit_from_family: false
+accuracy: sourced
+specs:
+  dock:
+    v: multi-purpose dock
+    conf: high
+    note: The window cleaning station can serve as a control panel and provide portable storage.
+    quote: WINBOT W2 PRO OMNI introduced the cutting-edge window cleaning station - an all-in-one multi-purpose dock that can serve as a control panel, changer, stabler and the portable storage room for your window cleaning task.
+    src: ecovacs-winbot-w2-pro-omni-us-20261223
+    loc: line 87
+  control_method:
+    v: control panel
+    conf: high
+    note: The window cleaning station doubles as the control panel.
+    quote: WINBOT W2 PRO OMNI introduced the cutting-edge window cleaning station - an all-in-one multi-purpose dock that can serve as a control panel, changer, stabler and the portable storage room for your window cleaning task.
+    src: ecovacs-winbot-w2-pro-omni-us-20261223
+    loc: line 87
+  voice_notification_languages:
+    v: more than 11 languages
+    conf: high
+    note: The robot gives spoken updates on its status.
+    quote: Voice notification in more than 11 languages, allowing users to always stay in control of the robot status. The elderly and children can also easily control the WINBOT W2 PRO OMNI - making cleaning more intuitive and easier.
+    src: ecovacs-winbot-w2-pro-omni-us-20261223
+    loc: line 127
+  window_edge_mode:
+    v: along-the-edge cleaning mode
+    conf: high
+    quote: The WINBOT W2 PRO OMNI is equipped with mutiple sensors that can smoothly bypass obstacles and prevent jamming. The along-the-edge cleaning mode improves edge cleaning by 65% to ensure the windows are cleaned thoroughly in all aspects.
+    src: ecovacs-winbot-w2-pro-omni-us-20261223
+    loc: line 103
+  window_protection_system:
+    v: 12-stage protection system
+    conf: high
+    quote: With the 12-stage protection system from both hardware and software support, WINBOT W2 PRO OMNI offers the highest level of window cleaning safety along with cleanliness.
+    src: ecovacs-winbot-w2-pro-omni-us-20261223
+    loc: line 117
+    note: ECOVACS counts both hardware and software features in these 12 stages.
+  voltage_v:
+    v: '24'
+    unit: V
+    src: ecovacs-winbot-w2-pro-omni-20261222
+    loc: lines 204 and 205, model line 55
+    quote: Battery Voltage(V) 24
+    conf: high
+  charge_time_h:
+    v: '3'
+    unit: h
+    src: ecovacs-winbot-w2-pro-omni-20261222
+    loc: lines 198 and 199, model line 55
+    quote: Charging Time (H) ≤3h
+    conf: high
+maintenance:
+- task: Prepare and fit the wiping pad
+  steps:
+  - Replace the pad if it is worn or no longer sticks securely.
+  - Wet the pad and wring out as much water as you can.
+  - Press the pad firmly onto the fastener underneath the robot. Keep the spherical sensors uncovered.
+  refs:
+  - quote: WINBOT users can follow these steps, using the WINBOT W2 PRO OMNI as an example.
+    src: ecovacs-winbot-w2-pad-us-20261224
+    loc: line 51
+  - quote: 'Attach cleaning pads: Wet the wiping pad and wring it out before attaching. Press the pad firmly onto the velcro underneath the device to make sure it stays in place.'
+    src: ecovacs-winbot-w2-pad-us-20261224
+    loc: line 54
+  - quote: If the Wiping Pad is worn or cannot adhere closely with the Velcro, replace it with a new one for optimal cleaning performance.
+    src: ecovacs-winbot-w2-pro-omni-us-manual-20261223
+    loc: line 659
+  - quote: '    Wring water out as much as possible.'
+    src: ecovacs-winbot-w2-pro-omni-us-manual-20261223
+    loc: line 430
+  - quote: '* Make sure Wiping Pad does not cover the Spherical Sensors.'
+    src: ecovacs-winbot-w2-pro-omni-us-manual-20261223
+    loc: line 639
+consumables:
+- kind: mop_pad
+  name: Wiping pad
+  standard_fit:
+    src: ecovacs-winbot-w2-pro-omni-us-20261223
+    loc: line 359
+    quote: WINBOT*1, Station*1, Safety Rope*1, Carabiner*1, Wiping Pad*2, Cleaning Solution*1（Empty Bottle）, User Manual*1
+    v: Wiping Pad
+    conf: high
+  replacement_name:
+    v: Washable Mopping Pads*2pcs
+    conf: high
+    src: ecovacs-w2-pro-omni-pads-20261230
+    loc: line 59
+    quote: Washable Mopping Pads*2pcs

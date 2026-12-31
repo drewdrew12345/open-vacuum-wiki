@@ -1,0 +1,39 @@
+dreame:
+  label: Dreame
+  checklist: tools/gap_checklists/dreame.yaml
+  needs: 'Promotion lane later 2026-11-21 ET (branch cursor/dreame-promotion-81fe), corrected after review: 3 cited source keys are registered; sha256 matches the saved HTML. 3 stay C->A (C30 Plus 19,000 Pa, GoVac 400 13,000 Pa, X40 Ultra 12,000 Pa and 6,400 mAh) on a full html_to_text body line that names the model. 9 returned to Tier C as on e493a26f (FloorX 300, L10s Plus, L10s Pro Gen 2, X30 Ultra: the naming line is over the 40-word quote cap or 300 characters; H12 GT, H13S Flexreach, H16 FlexReach, H16 GT, H16 Pro TriForce: the figure is on the h1). 0 C->B. Aero Plus / Aero Pro Plus / Aero Pro Steam Plus tables match the non-Plus siblings and do not name Plus. FloorX 301/302/500, CleanX W10, U10, other GoVac pages, L10s Pro Ultra, H13 Dual FlexReach, and H14 Ultra stayed C. Promotion lane (2026-11-21 ET; store folder dreame-promotion-2026-11-21/ is a UTC stamp): 30 Tier C leftovers from 2026-11-18 stayed C. Live recheck of Aero / Aero Plus / FloorX 300 / FloorX 500 still has no exact-model spec block (Aero Plus table matches Aero; FloorX Specifications empty). add_model.py table_pairs was 0 on the US H-series pages, so nothing was written as Tier B. 6 existing Tier B wet-dry pages promoted B->A from hand-checked specification lines on each model US www.dreametech.com page (H14, H14 Pro, H12 Pro, H12 Pro FlexReach, H15 Pro, H15 Pro CarpetFlex). support.dreametech.com HTTP 403, not bypassed. sg/my/au/jp products.json robots-disallowed. de.dreametech.com catalogue pages 1-2 have no H12 GT, H14 Ultra, or H16 product. Promotion lane (2026-11-18 ET; store folder dreame-promotion-2026-11-18/ is a UTC stamp): 33 existing Dreame Tier C known-number pages tried. 0 C->B (no exact-model label/value spec table extractable by add_model.py b on a crawl_brands.yaml host). 3 C->A from live www.dreametech.com OEM PDPs (L10s Ultra / L50 Ultra / X50 Ultra). 30 skipped (sibling spec-table copies; empty Specifications tabs; marketing/comparison tables; no extractable pairs; TH PDPs with no English spec table; no live US OEM page). Wet-dry C leftovers were not promoted: Aero Plus tables match existing Aero; FloorX Specifications empty; TH H12/H13/H14/H16 have no English spec table. Coverage Aero Plus (2026-11-13 ET; store folder dreame-coverage-2026-11-13/ is a UTC stamp): live www.dreametech.com OEM PDPs added Aero Plus / Aero Pro Plus / Aero Pro Steam Plus as Tier C stubs (h1 Wet Dry Vacuum; specs not taken because Aero Plus/Pro Plus spec tables match existing Aero/Aero Pro and those two HTML titles omit Plus). Mira Mop Essential held (cordless electric mop). D20 Ultra White 3P and N10 for-Business wholesale held. nz.dreametech.com robots 599 disallow_all, not bypassed.'
+  brand_words:
+  - Dreametech
+  type_map:
+  - re: robot(?:ic)? vacuum
+    type: robot
+  - re: wet (?:and )?dry vacuum
+    type: wet_clean
+    subtype: wet_dry_hard_floor
+  - re: floor washer
+    type: wet_clean
+    subtype: wet_dry_hard_floor
+  - re: cordless stick vacuum
+    type: stick
+  - re: carpet cleaner
+    type: carpet_cleaner
+    subtype: portable_spot
+  - re: steam cleaner
+    type: steam_mop
+    subtype: steam_cleaner
+  sources:
+  - kind: shopify
+    base: https://www.dreametech.com
+    types: robot(?:ic)? vacuum|stick vacuum|wet (?:and )?dry vacuum|floor washer|steam cleaner|carpet cleaner
+    exclude: battery|membership|live only|app only|flash sale|% off|bundle|\+|\bkit\b|filter|solution|accessor|brush|mop pad|dust bag|replacement|limited offer|for business|gift|compelete|lawn|pool|styler|-3p$|electric mop
+    model_re: ^(?i:dreame\s+)?(.+?)(?=\s+(?:Robot(?:ic)? Vacuum|Cordless|Wet Dry|Wet and Dry|Steam|Floor Washer|2-in-1)\b|,|$)
+  - kind: shopify
+    base: https://global.dreametech.com
+    types: wet (?:and )?dry vacuum|floor washer
+    exclude: battery|membership|live only|app only|flash sale|% off|bundle|\+|\bkit\b|filter|solution|accessor|brush|mop pad|dust bag|replacement|limited offer|for business|gift|washer l9|dishwasher|humidifier|lawn
+    model_re: ^(?i:dreame\s+)?(.+?)(?=\s+(?:Robot(?:ic)? Vacuum|Cordless|Wet Dry|Wet and Dry|Steam|Floor Washer|2-in-1)\b|,|$)
+  - kind: shopify
+    base: https://dreame.co.nz
+    types: wet (?:and )?dry vacuum|floor washer
+    exclude: battery|membership|solution|accessor|brush|filter|kit\b|mop pad|dust bag|lawn
+    model_re: ^(?i:dreame\s+)?(.+?)(?=\s+(?:Robot(?:ic)? Vacuum|Cordless|Wet Dry|Wet and Dry|Steam|Floor Washer|2-in-1)\b|,|$)

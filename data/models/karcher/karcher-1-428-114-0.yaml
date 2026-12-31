@@ -1,0 +1,136 @@
+kind: model
+tier: A
+id: karcher-1-428-114-0
+brand: karcher
+name: 'Kärcher NT 27/1 Me Advanced 1.428-114.0'
+model_number:
+  v: 'NT 27/1 Me Advanced'
+  src: karcher-pi-14281140-en-20261211
+  loc: 'line 2'
+  quote: 'The NT 27/1 Me Advanced is a powerful wet and dry vacuum cleaner with stainless steel container and large cartridge filter for'
+  conf: high
+aliases:
+- v: 1.428-114.0
+  src: karcher-pi-14281140-en-20261211
+  loc: line 17
+  quote: '                                                                                                                                  NT 27/1 Me Advanced, 1.428-114.0, 2026-12-04'
+  conf: high
+type: wet_dry
+type_basis:
+  v: 'wet and dry'
+  src: karcher-pi-14281140-en-20261211
+  loc: 'line 2'
+  quote: 'The NT 27/1 Me Advanced is a powerful wet and dry vacuum cleaner with stainless steel container and large cartridge filter for'
+  conf: high
+family: karcher-1-428-114-0-family
+inherit_from_family: false
+accuracy: sourced
+sources:
+- karcher-int-14281140
+- karcher-pi-14281140-en-20261211
+status: stub
+consumables:
+- kind: filter
+  name: PES cartridge filter
+  part_number:
+    src: karcher-pi-14281140-en-20261211
+    loc: line 83
+    quote: PES cartridge filter, for wet and dry vacuum        4 2.889-219.0   Moisture-resistant PES cartridge filter for wet and dry vacuum cleaning. Dust class L-certified.     
+    v: 2.889-219.0
+    conf: high
+- kind: filter
+  name: Foam filter for wet pickup
+  part_number:
+    src: karcher-pi-14281140-en-20261211
+    loc: line 74
+    quote: Foam filter for wet applications using wet and      1 5.731-595.0   Quick-drying foam filter for wet applications using wet and dry vacuum cleaners from Kärcher that 
+    v: 5.731-595.0
+    conf: high
+- kind: bag
+  name: Wet filter bag (optional)
+  part_number:
+    src: karcher-pi-14281140-en-20261211
+    loc: line 77
+    quote: Wet filter bag                                      2 6.904-171.0   Approved for dust class L, general cleaning, wet and dry, tear-resistant.                            
+    v: 6.904-171.0
+    conf: high
+- kind: filter
+  name: Membrane filter (optional)
+  part_number:
+    src: karcher-pi-14281140-en-20261211
+    loc: line 79
+    quote: Membrane filter, NT 27/1, NT 48/1                   3 6.906-103.0   The membrane/fabric filter made of polyester needle fleece for wet and dry vacuum cleaners is        
+    v: 6.906-103.0
+    conf: high
+- kind: bag
+  name: Paper filter bags (5-pack, optional)
+  part_number:
+    src: karcher-pi-14281140-en-20261211
+    loc: line 153
+    quote: Paper filter bags, 5 Piece(s), NT 27/1              18 6.904-290.0   Premium paper filter bags of dust class M, suitable for Kärcher wet and dry vacuum cleaners.        
+    v: 6.904-290.0
+    conf: high
+maintenance:
+- task: Wash the correct filter
+  steps:
+  - The PES cartridge filter can be washed. Kärcher says this cartridge does not need to dry before use.
+  - If using the optional membrane filter, wash it at no more than 40 °C.
+  refs:
+  - src: karcher-pi-14281140-en-20261211
+    loc: line 44
+    quote: ' and conveniently carried on the machine,          ■ The PES cartridge filter does not need to be'
+  - src: karcher-pi-14281140-en-20261211
+    loc: line 46
+    quote: ' meaning they are always ready to hand.             dried before use.'
+  - src: karcher-pi-14281140-en-20261211
+    loc: line 48
+    quote: '                                                   ■ The PES cartridge filter is washable.'
+  - src: karcher-pi-14281140-en-20261211
+    loc: line 79
+    quote: Membrane filter, NT 27/1, NT 48/1                   3 6.906-103.0   The membrane/fabric filter made of polyester needle fleece for wet and dry vacuum cleaners is        
+  - src: karcher-pi-14281140-en-20261211
+    loc: line 80
+    quote: '                                                                    washable up to 40°C.'
+specs:
+  airflow_ls:
+    v: '72'
+    unit: l/s
+    src: karcher-int-14281140
+    loc: line 139, model line 120
+    quote: Air flow (l/s)       72
+    conf: high
+  tank_capacity_gal:
+    v: '27'
+    unit: L
+    src: karcher-int-14281140
+    loc: line 141, model line 120
+    quote: Container capacity (l)       27
+    conf: high
+  cord_length_ft:
+    v: '7.5'
+    unit: m
+    src: karcher-int-14281140
+    loc: line 145, model line 120
+    quote: Cable length (m)       7,5
+    conf: high
+  sound_dba:
+    v: '71'
+    unit: dB(A)
+    src: karcher-int-14281140
+    loc: line 146, model line 120
+    quote: Sound pressure level (dB(A))       71
+    conf: high
+  weight_kg:
+    v: '7.8'
+    unit: kg
+    src: karcher-int-14281140
+    loc: line 148, model line 120
+    quote: Weight without accessories (kg)       7,8
+    conf: high
+  dimensions:
+    v: 420 x 420 x 540
+    unit: mm
+    src: karcher-int-14281140
+    loc: line 149, model line 120
+    quote: Dimensions (L × W × H) (mm)       420 x 420 x 540
+    conf: high

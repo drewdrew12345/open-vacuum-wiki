@@ -1,0 +1,121 @@
+kind: model
+id: kenmore-kw3030
+brand: kenmore
+family: kenmore-kw-series
+name: Kenmore KW3030
+model_number:
+  v: KW3030
+  src: kenmore-kw3030-manual
+  quote: 'Model/Modelo/Modèle: KW3030'
+  conf: high
+  loc: line 13
+type: wet_dry
+type_basis:
+  v: Wet/Dry
+  src: kenmore-web-kenmore-household-wet-dry-canister-vacuum-kw3030
+  loc: line 103, title and line 129
+  quote: KW3030
+  conf: high
+subtype: portable
+region: US/CA
+variants: []
+specs:
+  cord_length_ft:
+    v: '15'
+    unit: ft
+    src: kenmore-web-kenmore-household-wet-dry-canister-vacuum-kw3030
+    loc: line 160, model line 119
+    quote: Cord Length (ft.)            15'
+    conf: high
+  hose_length_ft:
+    v: '6'
+    unit: ft
+    src: kenmore-web-kenmore-household-wet-dry-canister-vacuum-kw3030
+    loc: line 161, model line 119
+    quote: Hose Length (ft.)            6'
+    conf: high
+  tank_capacity_gal:
+    v: '3.2'
+    unit: gal
+    src: kenmore-web-kenmore-household-wet-dry-canister-vacuum-kw3030
+    loc: line 176, model line 119
+    quote: Tank Capacity (Gal)            3.2
+    conf: high
+consumables:
+- kind: filter
+  name: Reusable Cloth Filter
+  part_number:
+    v: '551715106'
+    src: kenmore-kw3030-manual
+    loc: line 238
+    quote: ' Reusable Cloth Filter              551715106         551715106'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: filter
+  name: Foam Wet Filter
+  part_number:
+    v: '551009111'
+    src: kenmore-kw3030-manual
+    loc: line 239
+    quote: ' Foam Wet Filter                    551009111         551009111'
+    conf: high
+    note: The US and Canadian columns list the same number.
+- kind: bag
+  name: Dust Bag
+  part_number:
+    v: '551098110'
+    src: kenmore-kw3030-manual
+    loc: line 242
+    quote: ' Dust Bag                           551098110         551098110'
+    conf: high
+    note: The US and Canadian columns list the same number.
+parts: []
+issues: []
+maintenance:
+- task: Wash the cloth and foam filters
+  steps:
+  - Wash the reusable cloth filter and the foam wet filter with mild soap and water. Rinse in clean water and let each filter air-dry for 24 hours before fitting it to the cage.
+  refs:
+  - src: kenmore-kw3030-manual
+    loc: line 683
+    quote: '   completely covered.                               3. Use a mild soap and water solution to'
+  - src: kenmore-kw3030-manual
+    loc: line 684
+    quote: '                                                        wash reusable cloth filter and rinse with'
+  - src: kenmore-kw3030-manual
+    loc: line 685
+    quote: '                                                        clean water.'
+  - src: kenmore-kw3030-manual
+    loc: line 693
+    quote: '                                                     4. Allow the wet filter to air dry for 24'
+  - src: kenmore-kw3030-manual
+    loc: line 694
+    quote: '                                                        hours before installing onto the filter'
+  - src: kenmore-kw3030-manual
+    loc: line 695
+    quote: REMOVING & CLEANING REUSABLE                            cage.
+  - src: kenmore-kw3030-manual
+    loc: line 714
+    quote: '   upside-down position. Follow instructions       2. Use a mild soap and water solution to'
+  - src: kenmore-kw3030-manual
+    loc: line 715
+    quote: '   to remove the reusable cloth filter on             wash the foam wet filter and rinse with'
+  - src: kenmore-kw3030-manual
+    loc: line 716
+    quote: '   page 18.                                           clean water.'
+  - src: kenmore-kw3030-manual
+    loc: line 724
+    quote: '                                                   3. Allow the wet filter to air dry for 24'
+  - src: kenmore-kw3030-manual
+    loc: line 725
+    quote: '                                                      hours before installing onto the filter'
+  - src: kenmore-kw3030-manual
+    loc: line 726
+    quote: '                                                      cage.'
+inherit_from_family: false
+sources:
+- kenmore-kw3030-manual
+- kenmore-web-kenmore-household-wet-dry-canister-vacuum-kw3030
+status: stub
+todo: []
+cleaning_methods: []

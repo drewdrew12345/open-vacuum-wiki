@@ -1,0 +1,85 @@
+kind: model
+id: tineco-pure-one-air
+brand: tineco
+family: tineco-pure-one-air-series
+name: Tineco Pure One Air series
+model_number:
+  v: PURE ONE AIR
+  src: tineco-blog-pure-one-air-dorms-20261209
+  quote: Here we present the PURE ONE AIR, a smart stick vacuum that incorporates all the listed features; a perfect value-buy choice for students.
+  conf: high
+  loc: line 109
+type: stick
+type_basis:
+  v: stick vacuum
+  src: tineco-blog-pure-one-air-dorms-20261209
+  quote: Here we present the PURE ONE AIR, a smart stick vacuum that incorporates all the listed features; a perfect value-buy choice for students.
+  conf: medium
+  note: "This identification applies to PURE ONE AIR. The Pet and Pro versions may differ."
+  loc: line 109
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: Mesh Filter
+  standard_fit:
+    src: tineco-p4-pure-one-air
+    loc: line 484
+    quote: Dustbin and Mesh Filter
+    v: Mesh Filter
+    conf: high
+- kind: filter
+  name: Sponge filter
+  standard_fit:
+    src: tineco-p4-pure-one-air
+    loc: line 479
+    quote: • To maintain high performance, wash and dry the sponge filter monthly,
+    v: sponge filter
+    conf: high
+  interval:
+    src: tineco-p4-pure-one-air
+    loc: line 480
+    quote: '  replacing it every 6 months. Wash and dry the HEPA filter every 2'
+    v: 6 months
+    conf: high
+- kind: filter
+  name: HEPA Filter
+  standard_fit:
+    src: tineco-p4-pure-one-air
+    loc: line 277
+    quote: A. Dust Sensor                 D. HEPA Filter
+    v: HEPA Filter
+    conf: high
+  interval:
+    src: tineco-p4-pure-one-air
+    loc: line 481
+    quote: '  months, replacing it every 6 months.'
+    v: 6 months
+    conf: high
+parts: []
+issues: []
+maintenance:
+- task: Clean the bin and filters
+  steps:
+  - Clean the bin and filters after each use. Wash and dry the sponge filter monthly and the HEPA filter every two months. Replace both every six months.
+  refs:
+  - src: tineco-p4-pure-one-air
+    loc: line 478
+    quote: • Clean the dustbin and filters after each use.
+  - src: tineco-p4-pure-one-air
+    loc: line 479
+    quote: • To maintain high performance, wash and dry the sponge filter monthly,
+  - src: tineco-p4-pure-one-air
+    loc: line 480
+    quote: '  replacing it every 6 months. Wash and dry the HEPA filter every 2'
+  - src: tineco-p4-pure-one-air
+    loc: line 481
+    quote: '  months, replacing it every 6 months.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- tineco-p4-pure-one-air
+- tineco-blog-pure-one-air-dorms
+- tineco-blog-pure-one-air-dorms-20261209
+status: stub

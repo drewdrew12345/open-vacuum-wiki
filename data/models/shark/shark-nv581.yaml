@@ -1,0 +1,71 @@
+kind: model
+tier: A
+id: shark-nv581
+brand: shark
+family: shark-nv581-family
+name: "Shark Navigator Powered Lift-Away NV581"
+model_number:
+  v: "NV581"
+  src: shark-thd-nv581-20261211
+  loc: line 2
+  quote: "                                                    NV581"
+  conf: high
+type: upright
+type_basis:
+  v: "UPRIGHT"
+  src: shark-thd-nv581-20261211
+  loc: lines 2 and 219
+  quote: "                                                    NV581"
+  conf: high
+sources:
+- shark-part-p200w-20261230
+- shark-wayback-shark-navigator-powered-lift-away-20170710
+- shark-thd-nv581-20261211
+status: stub
+consumables:
+- kind: filter
+  name: Pre-motor foam and felt filter kit
+  part_number:
+    src: shark-thd-nv581-20261211
+    loc: line 401
+    quote: '    Pre-Motor Filter Kit (Foam & Felt): XFFT580 Every 3 months'
+    v: XFFT580
+    conf: high
+- kind: filter
+  name: HEPA filter
+  part_number:
+    src: shark-thd-nv581-20261211
+    loc: line 402
+    quote: '    HEPA Filter:                        XHEP580 Every year'
+    v: XHEP580
+    conf: high
+- kind: mop_pad
+  name: Dust-Away Microfiber Pad
+  part_number:
+    v: P200W
+    src: shark-part-p200w-20261230
+    loc: line 2, fit list line 14
+    quote: 'Model: P200W'
+    conf: high
+specs:
+  voltage_v:
+    src: shark-thd-nv581-20261211
+    loc: line 22
+    quote: '                                                                                                                                                                                       Voltage:    120V., 60Hz'
+    v: '120'
+    conf: high
+    unit: V
+maintenance:
+- task: Clean the filters
+  steps:
+  - Clean the foam and felt filters every three months and the HEPA filter annually.
+  refs:
+  - src: shark-thd-nv581-20261211
+    loc: line 400
+    quote: '    RECOMMENDED FILTER CLEANING SCHEDULE:'
+  - src: shark-thd-nv581-20261211
+    loc: line 401
+    quote: '    Pre-Motor Filter Kit (Foam & Felt): XFFT580 Every 3 months'
+  - src: shark-thd-nv581-20261211
+    loc: line 402
+    quote: '    HEPA Filter:                        XHEP580 Every year'

@@ -1,0 +1,144 @@
+kind: model
+tier: A
+id: karcher-1-527-204-0
+brand: karcher
+name: Kärcher T 11/1 Classic HEPA 1.527-204.0
+model_number:
+  v: '1.527-204.0'
+  src: karcher-live-1-527-204-0-20261211
+  loc: line 44
+  quote: 'Order number: 1.527-204.0'
+  conf: high
+type: canister
+type_basis:
+  v: Canister vacuum
+  src: karcher-live-1-527-204-0-20261211
+  loc: line 44 and title
+  quote: 'Order number: 1.527-204.0'
+  conf: high
+region: US
+specs:
+  airflow_cfm:
+    v: '89'
+    unit: CFM
+    src: karcher-auto-1-527-204-0
+    loc: line 48, model line 44
+    quote: Air flow (cfm)     89
+    conf: high
+  dust_cup_capacity:
+    v: '2.9'
+    unit: gal
+    src: karcher-auto-1-527-204-0
+    loc: line 50, model line 44
+    quote: Container capacity (gal)     2.9
+    conf: high
+  cord_length_ft:
+    v: '33'
+    unit: ft
+    src: karcher-auto-1-527-204-0
+    loc: line 52, model line 44
+    quote: Length of cord (ft)     33
+    conf: high
+  sound_dba:
+    v: '64'
+    unit: dB(A)
+    src: karcher-auto-1-527-204-0
+    loc: line 53, model line 44
+    quote: Sound pressure level (dB(A))     64
+    conf: high
+  weight_lb:
+    v: '9.7'
+    unit: lb
+    src: karcher-auto-1-527-204-0
+    loc: line 55, model line 44
+    quote: Weight without accessories (lb)     9.7
+    conf: high
+  dimensions:
+    v: 11.2 x 15.2 x 15.2
+    unit: in
+    src: karcher-auto-1-527-204-0
+    loc: line 58, model line 44
+    quote: Dimensions (L x W x H) (in)     11.2 x 15.2 x 15.2
+    conf: high
+listed_attributes:
+- label: Waterlift ( mm )
+  value: '2325'
+- label: Standard nominal width ( in )
+  value: '1.38'
+- label: Color
+  value: anthracite
+- label: Weight (with accessories) ( lb )
+  value: '12.9'
+- label: Weight incl. packaging ( lb )
+  value: '14.6'
+auto:
+  extractor: extract_b/1:karcher_table
+  page_url: https://www.karcher.com/us/en/commercial/products/t-11-1-classic-hepa-p15272040
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - 1.527-204.0
+  - T 11/1 Classic HEPA
+sources:
+- karcher-auto-1-527-204-0
+- karcher-live-1-527-204-0-20261211
+- karcher-accessory-26434640-us-20261230
+- karcher-accessory-28400400-us-20261230
+- karcher-accessory-28601160-us-20261230
+- karcher-accessory-28891000-us-20261230
+- karcher-accessory-28893100-us-20261230
+- karcher-accessory-69043160-us-20261230
+status: stub
+family: karcher-1-527-204-0-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: Suction tube set
+  category: wand
+  part_number:
+    v: 2.643-464.0
+    src: karcher-accessory-26434640-us-20261230
+    loc: line 43, device list 1.527-204.0
+    quote: 'Order number: 2.643-464.0'
+    conf: high
+- name: Elbow, NW35
+  category: attachment
+  part_number:
+    v: 2.840-040.0
+    src: karcher-accessory-28400400-us-20261230
+    loc: line 43, device list 1.527-204.0
+    quote: 'Order number: 2.840-040.0'
+    conf: high
+- name: Nozzle and dusting brush kit
+  category: attachment
+  part_number:
+    v: 2.860-116.0
+    src: karcher-accessory-28601160-us-20261230
+    loc: line 43, device list 1.527-204.0
+    quote: 'Order number: 2.860-116.0'
+    conf: high
+- name: Replacement suction hose
+  category: hose
+  part_number:
+    v: 2.889-100.0
+    src: karcher-accessory-28891000-us-20261230
+    loc: line 43, device list 1.527-204.0
+    quote: 'Order number: 2.889-100.0'
+    conf: high
+consumables:
+- kind: filter
+  name: HEPA retrofit set
+  part_number:
+    v: 2.889-310.0
+    src: karcher-accessory-28893100-us-20261230
+    loc: line 43, device list 1.527-204.0
+    quote: 'Order number: 2.889-310.0'
+    conf: high
+- kind: bag
+  name: Fabric filter bag
+  part_number:
+    v: 6.904-316.0
+    src: karcher-accessory-69043160-us-20261230
+    loc: line 43, device list 1.527-204.0
+    quote: 'Order number: 6.904-316.0'
+    conf: high

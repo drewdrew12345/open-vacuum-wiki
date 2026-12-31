@@ -1,0 +1,29 @@
+roborock:
+  label: Roborock
+  brand_words:
+  - Rockrobo
+  needs: 'Coverage 2026-11-10 (ET; store folder roborock-coverage-2026-11-10/ is a UTC stamp): historic/regional OEM PDPs on de/uk/ca/us.roborock.com plus global Xiaowa pages, Manua.ls listings, Wikipedia Q5 recapture. Coverage 2 2026-11-10 (ET; store folder roborock-coverage-2-2026-11-10/ is a UTC stamp): E25 / E35 from global.roborock.com news; Qrevo CurvC / Qrevo L Pro / Q7B / Q7T / Q10P+ from jp.roborock.com; G10 from files.roborock.com OEM manuals. Xiaowa Lite held vs existing roborock-c10; T7 held vs existing roborock-s6-pure / S6 family. US S8 Pro Ultra / Qrevo Master / Qrevo Plus 200-redirected to other products (not cited). eu.roborock.com robots 599, support.roborock.com 403, ManualsLib/manuals.plus/fcc.gov 403, Wayback HostBlocked after CDX — not bypassed. Plus/colour/regional suffixes of existing keys held unconfirmed.'
+  checklist: tools/gap_checklists/roborock.yaml
+  covered:
+    Qrevo Curv 2 Flow: roborock-qrevo-curv-2-flow-roller-mop (same machine; the store titles it "... Roller Mop")
+    F25 Pro Turbo Combo: roborock-f25-pro-turbo (the Combo is the same machine sold with an accessory set)
+  type_map:
+  - re: robot
+    type: robot
+  - re: wet (?:&|and) dry|wet/dry
+    type: wet_clean
+    subtype: wet_dry_hard_floor
+  - re: cordless|stick
+    type: stick
+  sources:
+  - kind: shopify
+    base: https://us.roborock.com
+    types: robot|vacuum|wet|cleaner
+    exclude: refurb|renewed|bundle|accessor|filter|brush|mop pad|\bbag|replacement|kit\b|cleaning solution|gift|warranty|protection|dock only|station only|water tank|trade.?in|anniversary|charging|cable|dock for|\d years?\b|^1-|pro-n\b
+    stop: Smart
+  - kind: pages
+    sitemap: https://global.roborock.com/sitemap.xml
+    include: /pages/roborock-(?!app|auto-empty|thegarfield|starsight|spiraflow|trust|security|report|vulnerability|time-to-rock)[a-z0-9-]+$
+    exclude: zeo|washer|xiaowa|-series$|launch|compare
+    title_strip: \s*[|\u2013-]\s*Roborock.*$
+    stop: Sonic|Smart

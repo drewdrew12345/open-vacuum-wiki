@@ -1,0 +1,114 @@
+kind: model
+tier: B
+id: numatic-pph320
+brand: numatic
+name: Numatic PPH320
+model_number:
+  v: PPH320
+  src: numatic-auto-pph320
+  loc: page title
+  quote: PPH320
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+type: canister
+type_basis:
+  v: Advanced Filtration
+  src: numatic-auto-pph320
+  loc: jsonld
+  quote: 'BreadcrumbList: Home > Products > CleanCare > Advanced Filtration > PPH320'
+  conf: medium
+  method: jsonld
+  retrieved: '2026-11-02'
+  note: maker's category only; 'Advanced Filtration' does not name a machine type and no cached text for
+    this model says canister, tub or cylinder, so the wiki type canister is an editor's call (flagged
+    in truth audit 17)
+region: UK/EU
+specs:
+  cord_length_ft:
+    v: '12.5'
+    unit: m
+    src: numatic-auto-pph320
+    loc: line 146, model line 128
+    quote: Power Cord      12.5 m
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_kg:
+    v: '10'
+    unit: kg
+    src: numatic-auto-pph320
+    loc: line 147, model line 128
+    quote: Weight      10 kg
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  dimensions:
+    v: 360 mm x 370 mm x 465 mm
+    src: numatic-auto-pph320
+    loc: line 150, model line 128
+    quote: Dimensions      360 mm x 370 mm x 465 mm
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  filtration:
+    v: Type H13 (EN1822)
+    src: numatic-auto-pph320
+    loc: line 151, model line 128
+    quote: Filter Type      Type H13 (EN1822)
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Capacity
+  value: 12 L
+- label: Cleaning Range
+  value: 31.4 m
+- label: Airflow
+  value: 48 l/s
+- label: Power
+  value: 230V AC 50/60Hz
+- label: Suction
+  value: 2300 mm
+- label: Vacuum Motor
+  value: 1 x 620 W
+auto:
+  extractor: extract_b/1:numatic_woo
+  page_url: https://numatic.com/products/pph320/
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - PPH320
+sources:
+- numatic-auto-pph320
+status: partial
+consumables:
+- kind: bag
+  name: HepaFlo Filter Bags
+  type_code:
+    v: NVM-2BH
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-pph320
+    loc: accessory card 255
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  part_number:
+    v: '604016'
+    quote: '604016'
+    src: numatic-auto-pph320
+    loc: accessory card 255
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'
+  replacement_name:
+    v: NVM-2BH HepaFlo Filter Bags
+    quote: NVM-2BH HepaFlo Filter Bags
+    src: numatic-auto-pph320
+    loc: accessory card 255
+    conf: high
+    note: Numatic lists it under "Available Kits and Accessories" on this model's own page.
+    method: data_layer
+    retrieved: '2026-11-02'

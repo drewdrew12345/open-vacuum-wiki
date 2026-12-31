@@ -1,0 +1,49 @@
+kind: model
+tier: A
+id: sanitaire-sc899
+brand: sanitaire
+name: Sanitaire Quick Kleen SC899
+model_number:
+  v: SC899
+  src: sanitaire-sc899-switch-20261211
+  loc: line 118
+  quote: The on/off switch for the SC899 Upright
+  conf: high
+  note: One body line on the manufacturer's site names this model.
+type: upright
+sources:
+- sanitaire-manualslib-vacuum-cleaner
+- sanitaire-sc899-switch-20261211
+- sanitaire-commercial-catalogue-p2-20261230
+status: stub
+type_basis:
+  quote: The on/off switch for the SC899 Upright
+  src: sanitaire-sc899-switch-20261211
+  loc: line 118
+  v: Upright
+  conf: high
+  note: The same line names the model and the machine form.
+family: sanitaire-sc899-family
+inherit_from_family: false
+accuracy: sourced
+parts:
+- name: 16" VGI brush roll 53273
+  category: brush_roll
+  part_number:
+    v: '53273'
+    src: sanitaire-commercial-catalogue-p2-20261230
+    loc: store record 1905891246178, fit list
+    quote: '53273'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: 16" VGI Brush Roll 53273'
+- name: 16" brush roll VGII 53271
+  category: brush_roll
+  part_number:
+    v: '53271'
+    src: sanitaire-commercial-catalogue-p2-20261230
+    loc: store record 1965644185698, fit list
+    quote: '53271'
+    conf: high
+    note: The fit list in the product description names this model.
+  notes: 'Store title: 16" Brush Roll VGII 53271'

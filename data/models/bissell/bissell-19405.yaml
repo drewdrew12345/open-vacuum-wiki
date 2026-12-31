@@ -1,0 +1,89 @@
+kind: model
+tier: A
+id: bissell-19405
+brand: bissell
+name: BISSELL Powerfresh Scrubbing & Sanitizing Steam Mop 19405
+model_number:
+  v: '19405'
+  conf: high
+  quote: Model No. 19405
+  src: bissell-wb-19405-20250319194316
+  loc: line 18
+type: steam_mop
+type_basis:
+  v: steam cleaner
+  src: bissell-guide-56-d68c62a272-20261230
+  loc: lines 3 and 61
+  quote: 19405 SERIES
+  conf: high
+subtype: steam_mop
+sources:
+- bissell-auto-sitemap
+- bissell-wb-19405-20250319194316
+- bissell-guide-56-d68c62a272-20261230
+status: stub
+family: bissell-19405-family
+inherit_from_family: false
+accuracy: sourced
+specs:
+  cord_length_ft:
+    v: '23'
+    unit: ft
+    src: bissell-wb-19405-20250319194316
+    loc: lines 22 and 23, model line 34
+    quote: Power Cord Length 23'
+    conf: high
+  motor_power_w:
+    v: '1500'
+    unit: W
+    src: bissell-wb-19405-20250319194316
+    loc: lines 24 and 25, model line 34
+    quote: Power Rating 1500 watts
+    conf: high
+  cleaning_width_in:
+    v: '12'
+    unit: in
+    src: bissell-wb-19405-20250319194316
+    loc: lines 40 and 41, model line 34
+    quote: Cleaning Path Width 12"
+    conf: high
+  clean_tank_capacity:
+    v: '16'
+    unit: oz
+    src: bissell-wb-19405-20250319194316
+    loc: lines 44 and 45, model line 34
+    quote: Clean Tank Capacity 16 oz
+    conf: high
+  weight_lb:
+    v: '6.2'
+    unit: lb
+    src: bissell-wb-19405-20250319194316
+    loc: lines 51 and 52, model line 34
+    quote: Weight 6.2 lbs
+    conf: high
+consumables:
+- kind: mop_pad
+  name: Washable microfiber mop pads
+  standard_fit:
+    src: bissell-guide-56-d68c62a272-20261230
+    loc: line 107
+    quote: "                         9\t\aWashable Microfiber Mop Pads"
+    v: Washable Microfiber Mop Pads
+    conf: high
+maintenance:
+- task: Wash the mop pad
+  steps:
+  - Machine-wash the pad in warm water with liquid detergent. Skip bleach and fabric softener. Air-dry for best results.
+  refs:
+  - src: bissell-guide-56-d68c62a272-20261230
+    loc: line 341
+    quote: 4. Mop pad can be machine washed in warm
+  - src: bissell-guide-56-d68c62a272-20261230
+    loc: line 342
+    quote: water. Use only liquid detergents. Do not use       Upright storage of the cleaner with a wet mop pad
+  - src: bissell-guide-56-d68c62a272-20261230
+    loc: line 343
+    quote: fabric softeners or bleach. For best results, air   may result in the formation of white marks on your floor.
+  - src: bissell-guide-56-d68c62a272-20261230
+    loc: line 344
+    quote: dry.

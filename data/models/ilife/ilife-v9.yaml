@@ -1,0 +1,112 @@
+kind: model
+tier: A
+id: ilife-v9
+brand: ilife
+name: ILIFE V9
+model_number:
+  v: V9
+  src: ilife-v9-manual-20261218
+  loc: line 20
+  quote: '  Thank you for purchasing the ILIFE V9 Robotic Vacuum Cleaner!'
+  conf: high
+type: robot
+type_basis:
+  v: Robotic
+  src: ilife-v9-manual-20261218
+  loc: line 20
+  quote: '  Thank you for purchasing the ILIFE V9 Robotic Vacuum Cleaner!'
+  conf: high
+sources:
+- ilife-wayback-cdx-product-urls
+- ilife-v9-manual-20261218
+status: stub
+family: ilife-v9-family
+inherit_from_family: false
+accuracy: sourced
+consumables:
+- kind: filter
+  name: Primary filter
+  standard_fit:
+    src: ilife-v9-manual-20261218
+    loc: line 299
+    quote: '                                               Primary ﬁlter'
+    v: Primary ﬁlter
+    conf: high
+- kind: filter
+  name: High-efficiency filter
+  standard_fit:
+    src: ilife-v9-manual-20261218
+    loc: line 301
+    quote: '                                               High-efﬁciency ﬁlter'
+    v: High-efﬁciency ﬁlter
+    conf: high
+- kind: mop_pad
+  name: Mop cloth
+  standard_fit:
+    src: ilife-v9-manual-20261218
+    loc: line 313
+    quote: '                    Mop cloth'
+    v: Mop cloth
+    conf: high
+maintenance:
+- task: Clean the high-performance filter
+  steps:
+  - Remove the high-performance filter and gently tap it to dislodge debris.
+  refs:
+  - src: ilife-v9-manual-20261218
+    loc: line 857
+    quote: '                                                2. Remove the high-performance ﬁlter.'
+  - src: ilife-v9-manual-20261218
+    loc: line 858
+    quote: '                                                   Gently tap to empty the debris it'
+  - src: ilife-v9-manual-20261218
+    loc: line 859
+    quote: '                                                   contains.'
+specs:
+  weight_kg:
+    v: '2.2'
+    unit: kg
+    src: ilife-v9-manual-20261218
+    loc: line 424
+    quote: '                  Weight                                         2.2kg'
+    conf: high
+  battery:
+    v: Li-ion
+    src: ilife-v9-manual-20261218
+    loc: line 426
+    quote: '               Battery type                                      Li-ion'
+    conf: high
+  robot_body_height_mm:
+    v: '79'
+    unit: mm
+    src: ilife-v9-manual-20261218
+    loc: line 422
+    quote: '                   Height                                       79mm'
+    conf: high
+  bin_capacity:
+    v: '0.2'
+    unit: L
+    src: ilife-v9-manual-20261218
+    loc: line 430
+    quote: '            Dustbin capacity                                     0.2L'
+    conf: high
+  water_tank_capacity:
+    v: '0.2'
+    unit: L
+    src: ilife-v9-manual-20261218
+    loc: line 432
+    quote: '           Water tank capacity                                   0.2L'
+    conf: high
+  cleaning_modes:
+    v: Auto, Spot, Edge, Daily Schedule
+    src: ilife-v9-manual-20261218
+    loc: line 434
+    quote: '            Cleaning modes                          Auto, Spot, Edge, Daily Schedule'
+    conf: high
+  charge_time_h:
+    v: <300
+    unit: min
+    src: ilife-v9-manual-20261218
+    loc: line 436
+    quote: '              Charging time                                    <300mins'
+    conf: high

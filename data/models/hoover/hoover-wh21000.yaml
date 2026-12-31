@@ -1,0 +1,156 @@
+kind: model
+tier: A
+id: hoover-wh21000
+brand: hoover
+name: Hoover Steam Complete Pet WH21000
+model_number:
+  v: WH21000
+  src: hoover-auto-wh21000
+  loc: line 330
+  quote: WH21000
+  conf: high
+  method: spec_table
+  retrieved: '2026-11-02'
+type: steam_mop
+subtype: steam_mop
+type_basis:
+  v: Steam Cleaner
+  src: hoover-auto-wh21000
+  loc: line 330 and title
+  quote: WH21000
+  conf: high
+  method: page_title
+  retrieved: '2026-11-02'
+region: US
+specs:
+  clean_tank_capacity:
+    v: '12.8'
+    unit: oz
+    src: hoover-auto-wh21000
+    loc: line 380, model line 330
+    quote: Clean Water Capacity12.8 Ounces
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  cord_length_ft:
+    v: '26'
+    unit: ft
+    src: hoover-auto-wh21000
+    loc: line 392, model line 330
+    quote: Cord Length26 Ft
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+  weight_lb:
+    v: '6.8'
+    unit: lb
+    src: hoover-auto-wh21000
+    loc: line 398, model line 330
+    quote: Product Weight6.8 Lbs
+    conf: high
+    method: spec_table
+    retrieved: '2026-11-02'
+listed_attributes:
+- label: Perfect for Pets
+  value: 'Yes'
+- label: Steam Intensity Adjustment
+  value: 'Yes'
+- label: SteamStream Technology
+  value: 'Yes'
+- label: Surface Type
+  value: Sealed Hard Floor
+- label: Accessories Included
+  value: Micro Fiber Cloth Pad,Micro Fiber Cloth Pad for Multi Surface,Squeegee,Steam Connector Hose,Storage Bag
+- label: Removable Water Tank
+  value: 'Yes'
+- label: Tank System
+  value: Dual Tank System
+- label: Grip Type
+  value: D-Shaped Handle
+- label: Handle
+  value: Removable Handle
+- label: Handle Material
+  value: Plastic
+- label: Steerable
+  value: 'Yes'
+- label: Detachable Handle
+  value: 'Yes'
+- label: Swivel Head
+  value: 'Yes'
+- label: Tile and Grout Scrub Brush
+  value: 'Yes'
+- label: Assembled Unit Depth
+  value: 8.25 In
+- label: Assembled Unit Height
+  value: 45.25 In
+- label: Assembled Unit Width
+  value: 11 In
+- label: Lightweight
+  value: 'Yes'
+- label: Storage
+  value: Self-Standing
+auto:
+  extractor: extract_b/1:shopify_tti
+  page_url: https://hoover.com/products/steam-complete-pet
+  retrieved: '2026-11-02'
+  confidence: high
+  skus:
+  - WH21000
+sources:
+- hoover-auto-catalogue
+- hoover-auto-wh21000
+- hoover-p4-wh21000
+status: partial
+consumables:
+- kind: filter
+  name: Hard water filter
+  standard_fit:
+    v: Hard Water Filter
+    conf: high
+    src: hoover-p4-wh21000
+    loc: line 51
+    quote: '                                                                               "Replacing the Hard Water Filter" section.'
+- kind: mop_pad
+  name: Microfiber cleaning pad
+  part_number:
+    v: WH01100
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6387077415063, fit list
+    quote: WH01100
+    conf: high
+  replacement_name:
+    v: SteamScrub Microfiber Pads 2 Pack
+    src: hoover-auto-parts-p2-20261102
+    loc: store record 6387077415063, fit list
+    quote: SteamScrub Microfiber Pads 2 Pack
+    conf: high
+  standard_fit:
+    v: Microfiber pad
+    conf: high
+    src: hoover-p4-wh21000
+    loc: line 52
+    quote: Microfiber pad      1. The cleaning pad may already be saturated with 1. Wash or replace with clean pad. Please refer to the
+maintenance:
+- task: Check the filter and pad
+  steps:
+  - If steam stops, check that the hard water filter is seated and clear. Clean or replace it if clogged.
+  - Wash or replace the pad if it is saturated and stops picking up dirt.
+  refs:
+  - src: hoover-p4-wh21000
+    loc: line 39
+    quote: Steam Cleaner not 1. Main Water Tank may be empty.                          1. Please refer to the “Filling Tanks” section.
+  - src: hoover-p4-wh21000
+    loc: line 43
+    quote: '                    3. Water Filter may be clogged and needs to be          3. Check Water Filter and clean or replace.'
+  - src: hoover-p4-wh21000
+    loc: line 49
+    quote: '                    6. Hard water filter not installed.                     6. Ensure hard water filter is properly snapped back in place'
+  - src: hoover-p4-wh21000
+    loc: line 52
+    quote: Microfiber pad      1. The cleaning pad may already be saturated with 1. Wash or replace with clean pad. Please refer to the
+  - src: hoover-p4-wh21000
+    loc: line 53
+    quote: doesn’t pick up dirt dirt and needs washing.                                   “Removing Cleaning Pads” section.
+family: hoover-wh21000-family
+inherit_from_family: false
+accuracy: sourced

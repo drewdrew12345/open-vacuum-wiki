@@ -1,0 +1,79 @@
+kind: model
+id: eureka-nen180
+brand: eureka
+family: eureka-nen180-series
+name: Eureka Bagless Canister NEN180
+model_number:
+  v: NEN180
+  src: eureka-p4-nen180c-user-manual-min
+  loc: line 1
+  quote: '                                                            NEN180 series'
+  conf: high
+type: canister
+region: US
+variants: []
+specs: {}
+consumables:
+- kind: filter
+  name: HEPA filter
+  standard_fit:
+    v: HEPA filter
+    src: eureka-p4-nen180c-user-manual-min
+    loc: line 277
+    quote: '    Rinse both the HEPA filter and the pre-motor     Allow the filters to air dry for 24 hours before placing'
+    conf: high
+- kind: filter
+  name: Pre-motor filter
+  standard_fit:
+    v: pre-motor filter
+    src: eureka-p4-nen180c-user-manual-min
+    loc: line 272
+    quote: '    pull out the pre-motor filter.                   dust and debris.'
+    conf: high
+parts:
+- name: Dust cup, filter and HEPA cartridge kit
+  category: other
+  replacement_name:
+    v: NEN180 Replacement Kit – Dust Cup, Filter & HEPA for Canister
+    quote: NEN180 Replacement Kit – Dust Cup, Filter & HEPA for Canister
+    src: eureka-auto-parts
+    loc: store record 9585856971042
+    conf: high
+issues: []
+maintenance:
+- task: Empty the dust cup
+  steps:
+  - The care steps here follow Eureka’s Canadian NEN180 series guide. Empty after each use or sooner if debris passes the fill mark.
+  refs:
+  - src: eureka-p4-nen180c-user-manual-min
+    loc: line 237
+    quote: Emptying the dust cup
+  - src: eureka-p4-nen180c-user-manual-min
+    loc: line 238
+    quote: Empty the dust cup after each use or whenever the level of debris goes above the indicated max fill
+  - src: eureka-p4-nen180c-user-manual-min
+    loc: line 239
+    quote: line mark on the side of the dust cup. A full dust cup will reduce the efficiency of the vacuum cleaner
+- task: Rinse both filters
+  steps:
+  - Rinse the HEPA and pre-motor filters with lukewarm water. Air dry both for 24 hours before refitting.
+  refs:
+  - src: eureka-p4-nen180c-user-manual-min
+    loc: line 277
+    quote: '    Rinse both the HEPA filter and the pre-motor     Allow the filters to air dry for 24 hours before placing'
+  - src: eureka-p4-nen180c-user-manual-min
+    loc: line 278
+    quote: '    filter in lukewarm water.                        them back.'
+inherit_from_family: false
+accuracy: sourced
+sources:
+- eureka-p4-nen180c-user-manual-min
+- eureka-auto-parts
+status: stub
+tier: A
+type_basis:
+  v: Canister vacuum cleaner
+  src: eureka-p4-nen180c-user-manual-min
+  loc: lines 1 and 2
+  quote: '                                                            NEN180 series'
+  conf: high
