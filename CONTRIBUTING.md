@@ -13,6 +13,10 @@ python3 tools/plausibility.py
 python3 site/build.py --validate-schema
 ```
 
+`site/build.py` empties its output folder. It refuses a `--out` folder that has other files in it.
+
+The tools that download pages follow `robots.txt` and stop when a site refuses them. Please don't work around a refusal. If you run them from your own copy, put your own name and link in `UA` in `tools/crawl.py`.
+
 Don't add manuals, saved web pages or makers' photos to the repository. Pictures need a public-domain, CC0, CC BY or CC BY-SA licence.
 
 Contributions are accepted under the same licences as the project: MIT for code, CC BY 4.0 for data and text.

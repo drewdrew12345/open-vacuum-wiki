@@ -1,8 +1,8 @@
 # Open Vacuum Wiki
 
-An open, sourced database of vacuum cleaners: specs, part numbers, which parts fit, care steps, recalls and company history. Every fact carries a source and the exact words it came from.
+An open, sourced database of vacuum cleaners: specs, part numbers, which parts fit, care steps, recalls and company history. Every fact names its source and carries a quote from it.
 
-About 3,300 models have a full page. Another 19,000 or so are listed by model number only.
+About 3,300 models have their own page. Most are partial: 53 are full, about 2,350 are partial and about 900 have only a few facts. Another 19,000 or so are listed by model number only.
 
 ## What a fact looks like
 
@@ -20,14 +20,16 @@ A value the source doesn't print is left out. Values that look doubtful stay in 
 
 | Tier | Meaning |
 |---|---|
-| A (or no tier) | Facts quoted from the maker's manual, data sheet or product page |
+| A (or no tier) | Facts quoted from the maker's manual, data sheet or product page. A few come from old store-brand manuals or Wikipedia |
 | B | Extracted automatically from the maker's own pages |
-| C | Model number only |
+| C | Model number only, often from a retailer or manual library |
 
 ## How far to trust it
 
 - **AI agents compiled most of this.** Scripts check that each quote is in its source. Nobody has read every value.
+- A quote doesn't always spell out the fact. This is most common for the machine type, where the quote may only show the model number.
 - Some older quotes still fail the checker, and some pages have gaps.
+- Some makers' sites refused the crawler. Their pages were read in a browser or from the Internet Archive instead. Notes in `data/sources/` usually say how a page was read.
 - Always check your model plate and the maker's manual before you buy a part or do a repair.
 - "Fits" means the maker says so. Nobody has tested the parts.
 
@@ -64,6 +66,6 @@ This is a finished snapshot, not an actively maintained project. Corrections are
 
 - **Code:** [MIT](LICENSE)
 - **Data and text:** [CC BY 4.0](LICENSE-DATA). Credit "Open Vacuum Wiki" with a link to this repository.
-- **Not covered:** short quotes from makers' documents, which belong to their owners, and pictures, which carry their own licence in `data/images/`.
+- **Not covered:** quotes, which belong to whoever wrote the source (makers, retailers, manual libraries, Wikipedia's authors and others), and pictures, which carry their own licence in `data/images/`.
 
 This project is independent. No manufacturer sponsors or endorses it. Brand and model names belong to their owners and are used only to identify products.

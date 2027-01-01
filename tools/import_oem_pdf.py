@@ -12,6 +12,7 @@ import re
 import ssl
 from urllib.parse import urlsplit
 
+import crawl
 
 PATHS = {
     "support.roborock.com": r"/hc/en-us/article_attachments/[0-9]{10,18}",
@@ -37,10 +38,13 @@ def source(url):
 
 
 def fetch(host, path):
+    crawler = crawl.Crawler()
+    crawler.check(f"https://{host}{path}")  # opt-out list, blocked hosts and robots.txt
+    crawler._wait(host)
     # One HTTPS request. A redirect cannot move this request to another host.
     conn = http.client.HTTPSConnection(host, timeout=30, context=ssl.create_default_context())
     try:
-        conn.request("GET", path, headers={"User-Agent": "VacuumWikiBot/0.1", "Accept": "application/pdf"})
+        conn.request("GET", path, headers={"User-Agent": crawl.UA, "Accept": "application/pdf"})
         reply = conn.getresponse()
         if reply.status != 200:
             raise ValueError(f"Manufacturer HTTP status {reply.status}")
