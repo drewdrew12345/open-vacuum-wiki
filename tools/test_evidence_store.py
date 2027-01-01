@@ -231,18 +231,8 @@ class EvidenceStore(unittest.TestCase):
         self._use_store()
         body = b"manual-bytes"
 
-        class Resp:
-            def __enter__(self):
-                return self
-
-            def __exit__(self, *a):
-                return False
-
-            def read(self):
-                return body
-
         dest = os.path.join(self.tmp, "cache", "pdf", "acme-manual.pdf")
-        with mock.patch("urllib.request.urlopen", return_value=Resp()):
+        with mock.patch.object(crawl.Crawler, "get", return_value=({"status": 200}, body)):
             got = fetch.download("https://example.test/manual.pdf", dest)
         self.assertEqual(got, body)
         self.assertEqual(open(dest, "rb").read(), body)

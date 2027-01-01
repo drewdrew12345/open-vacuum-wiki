@@ -63,8 +63,17 @@ class ImportTest(unittest.TestCase):
             pdf.ingest(URL, SHA, self.root / "missing")
         fetch.assert_not_called()
 
+    @patch.object(pdf.crawl.Crawler, "check", side_effect=pdf.crawl.Disallowed("robots.txt"))
     @patch.object(pdf.http.client, "HTTPSConnection")
-    def test_redirect_never_followed(self, connection):
+    def test_robots_refusal_stops_before_the_request(self, connection, check):
+        with self.assertRaises(pdf.crawl.Disallowed):
+            pdf.ingest(URL, SHA, self.root)
+        check.assert_called_once_with(URL)
+        connection.assert_not_called()
+
+    @patch.object(pdf.crawl.Crawler, "check")
+    @patch.object(pdf.http.client, "HTTPSConnection")
+    def test_redirect_never_followed(self, connection, check):
         reply = connection.return_value.getresponse.return_value
         reply.status = 302
         with self.assertRaises(ValueError):

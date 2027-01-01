@@ -7,15 +7,19 @@ committed or rehosted; the wiki links to the URL. When EVIDENCE_DIR is set, the 
 are also stored at $EVIDENCE_DIR/by-sha256/<sha256>, and the registry entry is refused
 unless that file is present and hashes to the sha256. Text is extracted with
 pdftotext (-layout) so the validator can verify quotes.
+
+The download goes through tools/crawl.py, so robots.txt, the opt-out list and the delay between
+requests apply. A refusal (401/403/451, a challenge page, robots.txt) is final: nothing is
+registered and the page is not tried again another way.
 """
-import sys, os, re, hashlib, subprocess, datetime, argparse, yaml, urllib.request, fcntl, html as _html
+import sys, os, re, hashlib, subprocess, datetime, argparse, yaml, fcntl, html as _html
 from html.parser import HTMLParser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sources
 import evidence
+import crawl
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOCK = os.path.join(sources.shard_dir(), ".lock")
-UA = "VacuumWikiBot/0.1 (+https://github.com/drewdrew12345/open-vacuum-wiki; research crawler; facts only)"
 
 def load():
     return sources.load_sources(include_auto=False)
@@ -36,14 +40,9 @@ def cache_paths(sid):
     return (os.path.join(ROOT, "cache", "pdf", sid + ".pdf"), os.path.join(ROOT, "cache", "txt", sid + ".txt"))
 
 def download(url, dest):
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=40) as r:
-            data = r.read()
-    except Exception:
-        # public page fallback: plain curl with a browser UA (same public URL, no auth)
-        data = subprocess.run(["curl", "-sSL", "--max-time", "60", "-A", UA, "-H", "Accept-Language: en", url], capture_output=True, check=True).stdout
-        if len(data) < 500: raise RuntimeError(f"curl got {len(data)} bytes")
+    """Get url through the polite crawler. Raises crawl.HostBlocked / crawl.Disallowed, or RuntimeError unless HTTP 200."""
+    meta, data = crawl.Crawler().get(url, fresh=True, accept="*/*")
+    if meta["status"] != 200: raise RuntimeError(f"HTTP {meta['status']} for {url}")
     if data[:2] == b"\x1f\x8b":  # gzip body served without Content-Encoding handling (e.g. archive id_ copies)
         import gzip; data = gzip.decompress(data)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -107,7 +106,10 @@ def main():
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import sot
         sot.require_flag(f"fetch.py --force {a.sid} (replaces the registered hash/date that existing quotes rely on)")
     pdf, txt = cache_paths(a.sid)
-    data = download(a.url, pdf)
+    try:
+        data = download(a.url, pdf)
+    except (crawl.HostBlocked, crawl.Disallowed, RuntimeError) as e:
+        sys.exit(f"refused, nothing registered: {e}")
     n = extract(pdf, txt) if data[:4] == b"%PDF" else html_to_text(data, txt)
     os.makedirs(os.path.dirname(LOCK), exist_ok=True)
     lock = open(LOCK, "w"); fcntl.flock(lock, fcntl.LOCK_EX)

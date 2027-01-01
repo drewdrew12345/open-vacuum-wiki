@@ -9,7 +9,7 @@ Checks per file: (1) JSON Schema; (2) every claim/ref: src registered, cached te
 exists, quote occurs in the source (on the stated page), claim value occurs in
 quote unless `derived`; (3) computed status (full/partial/stub) vs declared status.
 """
-import os, sys, glob, json, random, re, argparse, hashlib, subprocess, tempfile, datetime, urllib.request
+import os, sys, glob, json, random, re, argparse, hashlib, subprocess, tempfile, datetime
 import yaml, jsonschema, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from srctext import find, find_exact, value_in_quote, norm, pages, ROOT
@@ -566,14 +566,16 @@ def spot(all_claims, n, seed, live):
            "| # | file | field | value | source (page) | live sha match | quote found | value in quote |", "|---|---|---|---|---|---|---|---|"]
     ctxs = []
     fresh = {}
+    if live:
+        import crawl
+        crawler = crawl.Crawler()  # robots.txt, opt-out list and delays apply here too
     for i, (path, cpath, node, ck, ok) in enumerate(pick, 1):
         sid = node["src"]; s = REG[sid]; shamatch = "n/a"
         if live:
             if sid not in fresh:
                 try:
-                    req = urllib.request.Request(s["url"], headers={"User-Agent": "Mozilla/5.0"})
-                    data = urllib.request.urlopen(req, timeout=60).read()
-                    fresh[sid] = hashlib.sha256(data).hexdigest() == s["sha256"]
+                    meta, data = crawler.get(s["url"], fresh=True, accept="*/*")
+                    fresh[sid] = hashlib.sha256(data).hexdigest() == s["sha256"] if meta["status"] == 200 else f"fetch failed: HTTP {meta['status']}"
                 except Exception as e:
                     fresh[sid] = f"fetch failed: {e}"
             shamatch = fresh[sid]

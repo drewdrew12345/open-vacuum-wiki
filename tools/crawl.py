@@ -13,6 +13,8 @@ Rules (enforced here, not by convention):
     are reused, so re-runs do not re-hit the site. When EVIDENCE_DIR is set, the body
     (including a cache hit) is also stored at $EVIDENCE_DIR/by-sha256/<sha256>;
   * retries with exponential backoff on 429 / 5xx / network errors (Retry-After honoured);
+  * a redirect is followed only after the new address passes the same opt-out, block and
+    robots.txt checks and the same delay;
   * NEVER bypasses blocks: 401/403/451, a captcha / bot-challenge page, or 429 after the
     retries marks the host blocked in cache/crawl/blocked.json and every later request to
     that host raises HostBlocked. No UA rotation, no proxies, no header tricks.
@@ -148,7 +150,25 @@ class _RedirectCheck(urllib.request.HTTPRedirectHandler):
 class Crawler:
     def __init__(self, min_delay=MIN_DELAY):
         self.min_delay = min_delay; self.last = {}; self.robots = {}
-        self.redirect_check = None
+        self.redirect_check = None  # optional extra check, called with each redirect target
+        self._reading_robots = False
+
+    def check(self, url):
+        """Raise HostBlocked / Disallowed unless we may request url: opt-out list, blocked hosts, then robots.txt."""
+        host = urllib.parse.urlsplit(url).netloc
+        if host.lower() in opted_out(): raise HostBlocked(f"{host} opted out (tools/crawl_optout.yaml)")
+        if host in blocked_hosts(): raise HostBlocked(f"{host} is marked blocked: {blocked_hosts()[host]['why']}")
+        if self._reading_robots: return  # robots.txt itself may redirect; asking for its robots.txt again would loop
+        if not self.allowed(url):
+            if host in blocked_hosts(): raise HostBlocked(f"{host} is marked blocked: {blocked_hosts()[host]['why']}")
+            log({"event": "robots_disallow", "url": url}); raise Disallowed(f"robots.txt disallows {url} for {UA_TOKEN}")
+
+    def _on_redirect(self, newurl):
+        if self.redirect_check: self.redirect_check(newurl)
+        u = urllib.parse.urlsplit(newurl)
+        if u.scheme not in ("http", "https"): raise Disallowed(f"redirect to {u.scheme}: address refused")
+        self.check(newurl)
+        self._wait(u.netloc)
 
     def _wait(self, host, extra=0.0):
         delay = max(self.min_delay, (self.robots.get(host) or {}).get("delay") or 0, extra)
@@ -158,7 +178,7 @@ class Crawler:
 
     def _raw(self, url, accept="*/*"):
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip", "Accept-Language": "en-US,en;q=0.8"})
-        opener = urllib.request.build_opener(_RedirectCheck(self.redirect_check) if self.redirect_check else urllib.request.HTTPRedirectHandler())
+        opener = urllib.request.build_opener(_RedirectCheck(self._on_redirect))
         try:
             r = opener.open(req, timeout=TIMEOUT)
             body, status, hdrs, final = r.read(), r.status, dict(r.headers), r.geturl()
@@ -180,21 +200,23 @@ class Crawler:
         url = f"{scheme}://{host}/robots.txt"
         cp = self._cache_path(url)
         meta = json.load(open(cp + ".json")) if os.path.exists(cp + ".json") else None
-        if meta and meta["status"] < 500:
+        if meta and meta["status"] < 500 and meta["status"] != 429:
             status = meta["status"]; body = open(cp + ".body", "rb").read()
             evidence.store_evidence(body)
         else:
             self._wait(host)
+            self._reading_robots = True
             try: status, body, hdrs, _ = self._raw(url, "text/plain")
             except Exception as e:
                 status, body = 599, str(e).encode()
+            finally: self._reading_robots = False
             self.last[host] = time.time()
             self._store(url, status, body, {}, url)
             log({"event": "robots", "host": host, "status": status})
         if status in (401, 403):
             rb = {"mode": "blocked", "status": status, "group": None, "delay": None}
             mark_blocked(host, url, f"robots.txt HTTP {status}")
-        elif status >= 500:
+        elif status >= 500 or status == 429:  # rules unknown for now, so stay out
             rb = {"mode": "disallow_all", "status": status, "group": None, "delay": None}
         elif status >= 400:
             rb = {"mode": "allow_all", "status": status, "group": {"rules": []}, "delay": None}
@@ -240,16 +262,14 @@ class Crawler:
         if not fresh:  # cached copies are served even for a blocked host (no network request)
             meta, body = self.cached(url)
             if meta and meta["status"] < 500 and meta["status"] != 429 and meta["status"] not in (401, 403, 451): return meta, body
-        if host.lower() in opted_out(): raise HostBlocked(f"{host} opted out (tools/crawl_optout.yaml)")
-        if host in blocked_hosts(): raise HostBlocked(f"{host} is marked blocked: {blocked_hosts()[host]['why']}")
-        if not self.allowed(url):
-            log({"event": "robots_disallow", "url": url}); raise Disallowed(f"robots.txt disallows {url} for {UA_TOKEN}")
-        if host in blocked_hosts(): raise HostBlocked(host)
+        self.check(url)
         backoff = 4.0
         for attempt in range(RETRIES + 1):
             self._wait(host)
             try:
                 status, body, hdrs, final = self._raw(url, accept)
+            except (HostBlocked, Disallowed):  # a redirect led somewhere we may not go
+                self.last[host] = time.time(); raise
             except Exception as e:
                 status, body, hdrs, final = 599, str(e).encode(), {}, url
             self.last[host] = time.time()  # gap is measured from the end of the previous response
